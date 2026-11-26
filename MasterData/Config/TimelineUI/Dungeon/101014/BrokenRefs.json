@@ -1,0 +1,27 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[effect]/follow",
+            "targetPath": "[assets]/weapon_other_3083/weapon_other_3083/fbx_weapon_other_3083_lod0/Global/WeaponK01/WeaponK02"
+        },
+        {
+            "componentPath": "[effect]/pre_101014_07_loop",
+            "targetPath": "[assets]/re_1_04_101014/pre_1_04_101014/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_101014_07_loop",
+            "targetPath": "[assets]/re_1_04_101014/pre_1_04_101014/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_101014_09",
+            "targetPath": "[assets]/re_1_04_101014/pre_1_04_101014/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_101014_10",
+            "targetPath": "[assets]/re_1_04_101014/pre_1_04_101014/Global/RightWorldWeapon"
+        }
+    ],
+    "shadowSetterRefs": null,
+    "followTargetListRefs": null
+}

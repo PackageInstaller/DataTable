@@ -1,0 +1,58 @@
+[
+    {
+        "timelineName": "timeline_uibtof",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIBToF",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIBToF",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uifinish",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIFinish",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIFinish",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uifinish",
+        "trackName": "Control Track (1)",
+        "clipName": "coin02",
+        "nodePath": "VFX/pre_coin/coin02",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uifinish",
+        "trackName": "coin",
+        "clipName": "coin",
+        "nodePath": "VFX/pre_coin/coin01",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uiftob",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIFToB",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIFToB",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uiidle_b",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIIdle_B",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIIdle_B",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uiidle_f",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIIdle_F",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIIdle_F",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_uiistart",
+        "trackName": "Control Track",
+        "clipName": "pre_700008@camera_UIIStart",
+        "nodePath": "[assets]/cam_G/pre_700008@camera_UIIStart",
+        "fieldName": "sourceGameObject"
+    }
+]

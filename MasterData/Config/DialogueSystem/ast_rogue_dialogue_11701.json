@@ -1,0 +1,1254 @@
+{
+    "rootNodeId": -123930,
+    "dialogueType": "rogue_dialogue",
+    "nodes": {
+        "-123930": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -123932
+            ],
+            "id": -123930,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-123932": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170101,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -123930
+            ],
+            "nextNodeIdList": [
+                -208956
+            ],
+            "id": -123932,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123936": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170102,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -208956
+            ],
+            "nextNodeIdList": [
+                -209028
+            ],
+            "id": -123936,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123940": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170103,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209028
+            ],
+            "nextNodeIdList": [
+                -209038
+            ],
+            "id": -123940,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123952": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170106,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209038
+            ],
+            "nextNodeIdList": [
+                -209076
+            ],
+            "id": -123952,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123956": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170107,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209076
+            ],
+            "nextNodeIdList": [
+                -209090
+            ],
+            "id": -123956,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123960": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170108,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209038
+            ],
+            "nextNodeIdList": [
+                -209120
+            ],
+            "id": -123960,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123972": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170111,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209120
+            ],
+            "nextNodeIdList": [
+                -209546
+            ],
+            "id": -123972,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123976": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170112,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209546
+            ],
+            "nextNodeIdList": [
+                -209556
+            ],
+            "id": -123976,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123980": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170113,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209120
+            ],
+            "nextNodeIdList": [
+                -209162
+            ],
+            "id": -123980,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123984": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170114,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209162
+            ],
+            "nextNodeIdList": [
+                -209342
+            ],
+            "id": -123984,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123988": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170115,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209348
+            ],
+            "nextNodeIdList": [
+                -209380
+            ],
+            "id": -123988,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-123992": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170116,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209380
+            ],
+            "nextNodeIdList": [
+                -209414
+            ],
+            "id": -123992,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-124008": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170120,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209414,
+                -209536
+            ],
+            "nextNodeIdList": [
+                -209452
+            ],
+            "id": -124008,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-124012": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170121,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209414,
+                -209536
+            ],
+            "nextNodeIdList": [
+                -209502
+            ],
+            "id": -124012,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-124016": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170122,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209414
+            ],
+            "nextNodeIdList": [
+                -209528
+            ],
+            "id": -124016,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-208956": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123936,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123932
+            ],
+            "nextNodeIdList": [
+                -123936
+            ],
+            "id": -208956,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209028": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123940,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123936
+            ],
+            "nextNodeIdList": [
+                -123940
+            ],
+            "id": -209028,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209038": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170104,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123952,
+                    "dialogueStyle": 0
+                },
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170105,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123960,
+                    "dialogueStyle": 0
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123940
+            ],
+            "nextNodeIdList": [
+                -123952,
+                -123960
+            ],
+            "id": -209038,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209076": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123956,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123952
+            ],
+            "nextNodeIdList": [
+                -123956
+            ],
+            "id": -209076,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209090": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -209092,
+                    "dialogueStyle": 2
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123956
+            ],
+            "nextNodeIdList": [
+                -209092
+            ],
+            "id": -209090,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209092": {
+            "haveNextDialogue": false,
+            "stopTag": 1,
+            "prevNodeIdList": [
+                -209090
+            ],
+            "nextNodeIdList": [],
+            "id": -209092,
+            "nodeType": "stopNode",
+            "luaScriptPath": "rogueNode.rogueStopNode"
+        },
+        "-209120": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170109,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123980,
+                    "dialogueStyle": 0
+                },
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170110,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123972,
+                    "dialogueStyle": 0
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123960
+            ],
+            "nextNodeIdList": [
+                -123980,
+                -123972
+            ],
+            "id": -209120,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209162": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123984,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123980
+            ],
+            "nextNodeIdList": [
+                -123984
+            ],
+            "id": -209162,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209342": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "attrubute": {
+                        "nodeID": -209346,
+                        "portID": 0,
+                        "variableType": 1,
+                        "variableInfo": null
+                    },
+                    "count": {
+                        "nodeID": 0,
+                        "portID": 0,
+                        "variableType": 1,
+                        "variableInfo": {
+                            "isLocal": true,
+                            "variableType": 1,
+                            "boolVal": false,
+                            "intVal": 5,
+                            "floatVal": 0.0,
+                            "guid": 0,
+                            "variableName": ""
+                        }
+                    },
+                    "outValue": {
+                        "nodeID": -209348,
+                        "portID": 0,
+                        "variableType": 2,
+                        "variableInfo": null
+                    },
+                    "luaScriptPath": "rogueAction.rollDiceRogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -123984
+            ],
+            "nextNodeIdList": [
+                -209348
+            ],
+            "id": -209342,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-209346": {
+            "guid": 3,
+            "inputs": [],
+            "outputs": [
+                {
+                    "nodeID": -209342,
+                    "portID": 0,
+                    "variableType": 1,
+                    "variableInfo": null
+                }
+            ],
+            "id": -209346,
+            "nodeType": "variableNode",
+            "luaScriptPath": "logicNode.variableNode"
+        },
+        "-209348": {
+            "input": {
+                "nodeID": -209342,
+                "portID": 0,
+                "variableType": 2,
+                "variableInfo": null
+            },
+            "trueNextNode": -123988,
+            "falseNextNode": -209396,
+            "prevNodeIdList": [
+                -209342
+            ],
+            "nextNodeIdList": [
+                -123988,
+                -209396
+            ],
+            "id": -209348,
+            "nodeType": "switchNode",
+            "luaScriptPath": "node.switchNode"
+        },
+        "-209380": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123992,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123988
+            ],
+            "nextNodeIdList": [
+                -123992
+            ],
+            "id": -209380,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209396": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170115,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -209348
+            ],
+            "nextNodeIdList": [
+                -209536
+            ],
+            "id": -209396,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-209414": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170117,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -124008,
+                    "dialogueStyle": 0
+                },
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170118,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -124012,
+                    "dialogueStyle": 0
+                },
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170119,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -124016,
+                    "dialogueStyle": 0
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123992
+            ],
+            "nextNodeIdList": [
+                -124008,
+                -124012,
+                -124016
+            ],
+            "id": -209414,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209452": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -209484,
+                    "dialogueStyle": 2
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -124008
+            ],
+            "nextNodeIdList": [
+                -209484
+            ],
+            "id": -209452,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209484": {
+            "haveNextDialogue": false,
+            "stopTag": 2,
+            "prevNodeIdList": [
+                -209452
+            ],
+            "nextNodeIdList": [],
+            "id": -209484,
+            "nodeType": "stopNode",
+            "luaScriptPath": "rogueNode.rogueStopNode"
+        },
+        "-209502": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -209512,
+                    "dialogueStyle": 2
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -124012
+            ],
+            "nextNodeIdList": [
+                -209512
+            ],
+            "id": -209502,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209512": {
+            "haveNextDialogue": false,
+            "stopTag": 3,
+            "prevNodeIdList": [
+                -209502
+            ],
+            "nextNodeIdList": [],
+            "id": -209512,
+            "nodeType": "stopNode",
+            "luaScriptPath": "rogueNode.rogueStopNode"
+        },
+        "-209528": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -209530,
+                    "dialogueStyle": 2
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -124016
+            ],
+            "nextNodeIdList": [
+                -209530
+            ],
+            "id": -209528,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209530": {
+            "haveNextDialogue": false,
+            "stopTag": 4,
+            "prevNodeIdList": [
+                -209528
+            ],
+            "nextNodeIdList": [],
+            "id": -209530,
+            "nodeType": "stopNode",
+            "luaScriptPath": "rogueNode.rogueStopNode"
+        },
+        "-209536": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170117,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -124008,
+                    "dialogueStyle": 0
+                },
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 1170118,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -124012,
+                    "dialogueStyle": 0
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -209396
+            ],
+            "nextNodeIdList": [
+                -124008,
+                -124012
+            ],
+            "id": -209536,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209546": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -123976,
+                    "dialogueStyle": 1
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123972
+            ],
+            "nextNodeIdList": [
+                -123976
+            ],
+            "id": -209546,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209556": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 0,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "paramModule": {
+                        "dialogueParams": []
+                    },
+                    "preNodeId": 0,
+                    "prePortId": 0,
+                    "nextNodeId": -209558,
+                    "dialogueStyle": 2
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -123976
+            ],
+            "nextNodeIdList": [
+                -209558
+            ],
+            "id": -209556,
+            "nodeType": "branchNode",
+            "luaScriptPath": "node.branchNode"
+        },
+        "-209558": {
+            "haveNextDialogue": false,
+            "stopTag": 5,
+            "prevNodeIdList": [
+                -209556
+            ],
+            "nextNodeIdList": [],
+            "id": -209558,
+            "nodeType": "stopNode",
+            "luaScriptPath": "rogueNode.rogueStopNode"
+        }
+    },
+    "actors": [],
+    "variableInfos": [
+        {
+            "isLocal": true,
+            "variableType": 1,
+            "boolVal": false,
+            "intVal": 1,
+            "floatVal": 0.0,
+            "guid": 1,
+            "variableName": "1"
+        },
+        {
+            "isLocal": true,
+            "variableType": 1,
+            "boolVal": false,
+            "intVal": 2,
+            "floatVal": 0.0,
+            "guid": 2,
+            "variableName": "PERCEPTION"
+        },
+        {
+            "isLocal": true,
+            "variableType": 1,
+            "boolVal": false,
+            "intVal": 3,
+            "floatVal": 0.0,
+            "guid": 3,
+            "variableName": "APPERCEIVE"
+        }
+    ],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": false,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

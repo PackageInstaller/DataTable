@@ -1,0 +1,11 @@
+namespace Azur.Gameplay.Table;
+
+public enum GameClientConstType
+{
+	PERSONAL_WAIT_TIME,
+	CAMERA_SPEED,
+	CATCH_CAMERA_SPEED,
+	CAMERA_SPEED_GAMEPAD,
+	CATCH_CAMERA_SPEED_GAMEPAD,
+	Max
+}

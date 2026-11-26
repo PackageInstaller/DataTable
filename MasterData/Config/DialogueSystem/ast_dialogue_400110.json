@@ -1,0 +1,141 @@
+{
+    "rootNodeId": -859848,
+    "dialogueType": "dialogue_world",
+    "nodes": {
+        "-859848": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -859850
+            ],
+            "id": -859848,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-859850": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 40011001,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -859848
+            ],
+            "nextNodeIdList": [
+                -859854
+            ],
+            "id": -859850,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-859854": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 40011002,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -859850
+            ],
+            "nextNodeIdList": [
+                -859858
+            ],
+            "id": -859854,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-859858": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 40011003,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -859854
+            ],
+            "nextNodeIdList": [
+                -859862
+            ],
+            "id": -859858,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-859862": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -859858
+            ],
+            "nextNodeIdList": [],
+            "id": -859862,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": false,
+            "dialogueDelayEndTime": 2000,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": false,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": true
+        }
+    }
+}

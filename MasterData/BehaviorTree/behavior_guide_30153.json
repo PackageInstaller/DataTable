@@ -1,0 +1,314 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3015301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageAbbysMain",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "operation" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.guideInputPhaseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "4",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageAbbysMain",
+                "targetPath" : "board",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "99999|99999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015301|3015302|3015303",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageAbbysMain",
+                "targetPath" : "board/content/entrys/newbeeModeEntry/animroot/newbeeModeEntry/normal/btn_newbee",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "550|425",
+                "effectScale"      : "",
+                "offset"           : "0|-25\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015304",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageAbbysMain",
+                "targetPath" : "board/content/entrys/recidentModeEntry/animroot/recidentModeEntry/normal/btn_recident",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "550|425",
+                "effectScale"      : "",
+                "offset"           : "0|-25\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015305",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageAbbysMain",
+                "targetPath" : "board/content/entrys/rotationModeEntry/animroot/rotationModeEntry /normal/btn_rotation",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "550|425",
+                "effectScale"      : "",
+                "offset"           : "0|-25\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015306|3015307|3015308",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageAbbysMain",
+                "targetPath" : "board",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "99999|99999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015309|3015310",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "operation" : "2"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.guideInputPhaseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

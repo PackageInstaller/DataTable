@@ -1,0 +1,398 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "30201",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                10,
+                16,
+                20,
+                21
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "operation" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.guideInputPhaseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 4,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                5
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 5,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                6,
+                7
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageShortcutGuidePc",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageHomeCropEditor",
+                "targetPath" : "",
+                "effectPath" : "",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "30201",
+                "storyTextId"           : "",
+                "arrowDirection"        : "0",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "Cancel",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "UI/Cancel|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "delayTime"                 : "0",
+                "skipDetect"                : "0",
+                "isForce"                   : "1",
+                "gamepadNoPushArea"         : "0",
+                "gamepadPushArea"           : "0"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "2"
+            },
+            "taskType" : 2,
+            "id"       : 10,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                11
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 11,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                12,
+                13
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 13,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                14,
+                15
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageShortcutGuidePc",
+                "isReverse"  : "1",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageHomeCropEditor",
+                "targetPath" : "board/tran_mobile/LandEnterBtn/btn_close",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "260|60",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "30202",
+                "storyTextId"           : "",
+                "arrowDirection"        : "3",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "UI/Cancel|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0",
+                "gamepadInputAction"        : "GamepadUI/GamepadUI_Option",
+                "gamepadAreaName"           : "",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 16,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                17,
+                18,
+                19
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "operation" : "2"
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "guide.guideInputPhaseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guidePic" : "1002|1003|1004",
+                "tutorialId" : "",
+                "showTime"   : ""
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.showInfoWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

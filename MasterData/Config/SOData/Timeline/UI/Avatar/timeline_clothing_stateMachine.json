@@ -1,0 +1,157 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "Clothing",
+      "loopClipName": "Clothing",
+      "guid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "position": [
+        211.46151733398438,
+        40.71154022216797
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Headdress",
+      "loopClipName": "Headdress",
+      "guid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "position": [
+        654.826904296875,
+        43.76923370361328
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Rear",
+      "loopClipName": "Rear",
+      "guid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "position": [
+        130.98077392578125,
+        319.90380859375
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Plastron",
+      "loopClipName": "Plastron",
+      "guid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "position": [
+        419.0,
+        436.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Weapon",
+      "loopClipName": "Weapon",
+      "guid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "position": [
+        694.0,
+        321.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "toStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "name": "HeaddressToClothing"
+    },
+    {
+      "fromStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "toStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "name": "ClothingToHeaddress"
+    },
+    {
+      "fromStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "toStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "name": "ClothingToRear"
+    },
+    {
+      "fromStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "toStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "name": "RearToClothing"
+    },
+    {
+      "fromStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "toStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "name": "PlastronToClothing"
+    },
+    {
+      "fromStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "toStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "name": "ClothingToPlastron"
+    },
+    {
+      "fromStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "toStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "name": "WeaponToClothing"
+    },
+    {
+      "fromStateGuid": "8a2b0592-4d4e-4ecf-8d11-2d953e70588f",
+      "toStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "name": "ClothingToWeapon"
+    },
+    {
+      "fromStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "toStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "name": "RearToPlastron"
+    },
+    {
+      "fromStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "toStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "name": "PlastronToRear"
+    },
+    {
+      "fromStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "toStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "name": "WeaponToPlastron"
+    },
+    {
+      "fromStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "toStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "name": "PlastronToWeapon"
+    },
+    {
+      "fromStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "toStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "name": "HeaddressToWeapon"
+    },
+    {
+      "fromStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "toStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "name": "WeaponToHeaddress"
+    },
+    {
+      "fromStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "toStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "name": "RearToHeaddress"
+    },
+    {
+      "fromStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "toStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "name": "HeaddressToRear"
+    },
+    {
+      "fromStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "toStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "name": "PlastronToHeaddress"
+    },
+    {
+      "fromStateGuid": "63b0e820-17f1-401c-9b10-472662a3ac8c",
+      "toStateGuid": "fe4bd9d7-a1bc-4c72-845f-5a8d6936f8bc",
+      "name": "HeaddressToPlastron"
+    },
+    {
+      "fromStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "toStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "name": "WeaponToRear"
+    },
+    {
+      "fromStateGuid": "44b2bca6-0176-48ce-9485-2d700c41e29e",
+      "toStateGuid": "f6189bb6-1255-4303-9a5f-552c9926be42",
+      "name": "RearToWeapon"
+    }
+  ]
+}

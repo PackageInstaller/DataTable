@@ -1,0 +1,305 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "5000901",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageActivityScenarioMain",
+                "targetPath" : "board",
+                "guideClickPathId" : "",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "99999|99999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5000901|5000902",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageActivityScenarioMain",
+                "targetPath" : "board/content/moduleActivityFuncEntries/PlatformRoot3/btnEndlessTrain",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "85|480",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "199008",
+                "headDirection"         : "1",
+                "tipsKey"               : "5000903",
+                "storyTextId"           : "",
+                "arrowDirection"        : "4",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "skipCurTreeAfterShowTime" : "0",
+                "showKeys"                 : "",
+                "longPressKeys"            : "",
+                "longPressTime"            : "0",
+                "isHideMask"               : "0",
+                "isListItem"               : "0",
+                "isClickBlock"             : "0",
+                "skipNotSave"              : "0",
+                "useEventTransfer"         : "0",
+                "inputActions"             : "UI/Click|UI/Point|UI/Submit",
+                "validPages"               : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "NavigateSubmit",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "2",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageScenarioEndlessTrialSave_Qiandai",
+                "targetPath" : "board",
+                "guideClickPathId" : "",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "99999|99999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5000904",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageScenarioEndlessTrialSave_Qiandai",
+                "targetPath" : "board/animRoot/BottomRight/btnRoot/btn_enter",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "520|100",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "199008",
+                "headDirection"         : "1",
+                "tipsKey"               : "5000905",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "skipCurTreeAfterShowTime" : "0",
+                "showKeys"                 : "",
+                "longPressKeys"            : "",
+                "longPressTime"            : "0",
+                "isHideMask"               : "0",
+                "isListItem"               : "0",
+                "isClickBlock"             : "0",
+                "skipNotSave"              : "0",
+                "useEventTransfer"         : "0",
+                "inputActions"             : "UI/Click|UI/Point|UI/Submit",
+                "validPages"               : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "NavigateSubmit",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageScenarioEndlessInfo_Qiandai",
+                "targetPath" : "board/animRoot/trialInfosRoot",
+                "guideClickPathId" : "",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "935|275",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5000906",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "PageScenarioEndlessTrialSave_Qiandai",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

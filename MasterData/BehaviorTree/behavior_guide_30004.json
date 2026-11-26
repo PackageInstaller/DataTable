@@ -1,0 +1,295 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000401",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                7
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 3,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                4,
+                5,
+                6
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000401"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.setGuideStepFinish",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "3000401",
+                "showKeys" : "",
+                "showTime" : "5",
+                "longPressKeys" : "MainInput/MainAttack",
+                "longPressTime" : "1",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "2"
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9,
+                10
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000401"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.setGuideStepFinish",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "gamepadChild" : "1",
+                "otherControlChild" : "2",
+                "unForbidInput"     : "1"
+            },
+            "taskType" : 2,
+            "id"       : 10,
+            "className" : "guide.guideGamepadControlSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                11,
+                12
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlGamePad(Clone)/NodeRightBottom/west_slot/skillRoot/moduleBattleAttackBtn",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "110|110",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3000401",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "3",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "1",
+                "isHideMask"            : "1",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0",
+                "gamepadInputAction"        : "MainAttack",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlMobile(Clone)/Node_Main/moduleBattleAttackBtn",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "250|250",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3000401",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "3",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "1",
+                "isHideMask"            : "1",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "MainInput/MainAttack|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0",
+                "gamepadInputAction"        : "",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "3000401",
+                "showKeys" : "",
+                "showTime" : "5",
+                "longPressKeys" : "MainAttack",
+                "longPressTime" : "1",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

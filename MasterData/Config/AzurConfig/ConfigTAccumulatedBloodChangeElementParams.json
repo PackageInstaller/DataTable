@@ -1,0 +1,249 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_1800116.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "47975bf621a538f4aa825e497f3b33ed",
+      "describe": "",
+      "elementName": "血量变化累计 测试",
+      "elementIndex": "",
+      "cancelWithTags": [],
+      "types": [],
+      "customVector3s": [],
+      "clearElementTypes": [
+        "SwitchHeroClearElement"
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        2000,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseEffectParams": [],
+      "clearCountTypes": [
+        3,
+        "SwitchHeroClearCount"
+      ],
+      "autoInjectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_1800118.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_1800119.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_1800120.asset",
+          "localId": 0
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          2000,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "accumulateCamp": "All",
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "AccumulatedBloodChange",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "triggerType": "Threshold",
+      "injectTargetType": "Self",
+      "mutuallyExclusiveId": 0,
+      "maxCount": 0,
+      "areaType": 2,
+      "time": -1,
+      "timeInterval": 0,
+      "thresholdFormulaId": 263,
+      "protectDuration": 0,
+      "elementConfigId": 1800116,
+      "combineNumber": 0,
+      "stateType": 0,
+      "snapshot": false,
+      "isLasting": false,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "__type": "ConfigTAccumulatedBloodChangeElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_18011070.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "47975bf621a538f4aa825e497f3b33ed",
+      "describe": "",
+      "elementName": "背水系  圣物SR-2 buff 血量变化累计",
+      "elementIndex": "",
+      "cancelWithTags": [],
+      "types": [],
+      "customVector3s": [],
+      "clearElementTypes": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        1000,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseEffectParams": [],
+      "clearCountTypes": [
+        3
+      ],
+      "autoInjectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_18011071.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_18011072.asset",
+          "localId": 0
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          1000,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "accumulateCamp": "All",
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "AccumulatedBloodChange",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "triggerType": "Threshold",
+      "injectTargetType": "Self",
+      "mutuallyExclusiveId": 0,
+      "maxCount": 0,
+      "areaType": 2,
+      "time": -1,
+      "timeInterval": 0,
+      "thresholdFormulaId": 263,
+      "protectDuration": 20000,
+      "elementConfigId": 18011070,
+      "combineNumber": 0,
+      "stateType": 0,
+      "snapshot": false,
+      "isLasting": false,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "__type": "ConfigTAccumulatedBloodChangeElementParams"
+    }
+  }
+]

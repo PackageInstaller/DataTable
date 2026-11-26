@@ -1,0 +1,51 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/pre_107002_branc_new/pos",
+            "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_10700201/weapon_battle_10700201_R",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_05_107002/pre_1_05_107002/Global/Hips/HipsWeapon"
+                }
+            ]
+        }
+    ]
+}

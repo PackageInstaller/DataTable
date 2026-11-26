@@ -1,0 +1,10 @@
+return {id=915, 
+ playModule="Dungeon", 
+ meshCombine=1, 
+ artScene="unity_dungeon_art", 
+ navMesh="NavMesh/ast_navmesh_unity_dungeon_art.asset", 
+ camera={screenY=0.5, screenX=0.5, cameraDistance=6, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=15, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-50, maxValue=90}, horizontal={value=180, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ borthPos={{position={x=-131.583, y=3.129, z=-106.763}, rotation={x=0, y=0, z=0}}}, 
+ blockSize={x=50, y=1, z=2}, 
+ additionPrefab={}, 
+ map={offset={x=0, y=0}, zRot=0, mapSize={x=512, y=512}, imgSize={x=512, y=512}, miniMap="UI/Texture/MiniMap/tex_unity_dungeon_art.png", bigMap="UI/Texture/MiniMap/tex_unity_dungeon_art.png"}}

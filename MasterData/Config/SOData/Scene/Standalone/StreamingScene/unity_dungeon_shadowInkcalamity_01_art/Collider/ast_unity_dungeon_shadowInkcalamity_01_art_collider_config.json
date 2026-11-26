@@ -1,0 +1,8181 @@
+{
+  "type": "ColliderConfigData2SOData",
+  "version": 1,
+  "blockSize": 2,
+  "maxLoadedBoxColliderNum": 64,
+  "maxLoadedSphereColliderNum": 0,
+  "maxLoadedCapsuleColliderNum": 0,
+  "existBlocksCount": 0,
+  "resultBlocksCount": 0,
+  "colliderInfosCount": 195,
+  "meshNames": [
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_003_01.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_009_01.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_003_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_002_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_small_001_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision_low.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_007_01.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_004_01_lod0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_009_01_lod0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_007_01_lod0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_06.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_07.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_08.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_09.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_10.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_03_collision.asset"
+  ],
+  "soundNames": [
+    "Rock",
+    "Wood"
+  ],
+  "colliders": [
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_0_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_1_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_2_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -512.0,
+        0.0,
+        -256.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_dungeon_shadowInkcalamity_01_art/Visible/TerrainRenderer/ast_terrain_1_0_collison_3_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -417.46002197265625,
+        107.12000274658203,
+        155.36000061035156
+      ],
+      "eulerAngles": [
+        -0.0,
+        264.86248779296875,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_003_01.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -209.1716766357422,
+        93.4524154663086,
+        181.024169921875
+      ],
+      "eulerAngles": [
+        353.5934143066406,
+        77.37183380126953,
+        358.3243103027344
+      ],
+      "lossyScale": [
+        1.3491517305374146,
+        1.349151372909546,
+        1.3491517305374146
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -288.67169189453125,
+        79.3524169921875,
+        46.62417221069336
+      ],
+      "eulerAngles": [
+        353.5934143066406,
+        77.37183380126953,
+        358.3243103027344
+      ],
+      "lossyScale": [
+        1.3491517305374146,
+        1.349151372909546,
+        1.3491517305374146
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -201.99998474121094,
+        62.099998474121094,
+        165.1999969482422
+      ],
+      "eulerAngles": [
+        353.5934143066406,
+        77.37183380126953,
+        358.3243103027344
+      ],
+      "lossyScale": [
+        1.3491517305374146,
+        1.349151372909546,
+        1.3491517305374146
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -281.5,
+        48.0,
+        30.799999237060547
+      ],
+      "eulerAngles": [
+        353.5934143066406,
+        77.37183380126953,
+        358.3243103027344
+      ],
+      "lossyScale": [
+        1.3491517305374146,
+        1.349151372909546,
+        1.3491517305374146
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        629.4000244140625,
+        64.0,
+        73.0
+      ],
+      "eulerAngles": [
+        359.74090576171875,
+        95.2501449584961,
+        357.06182861328125
+      ],
+      "lossyScale": [
+        4.218121528625488,
+        4.218122482299805,
+        4.21812105178833
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        514.4000244140625,
+        -91.0,
+        -138.0
+      ],
+      "eulerAngles": [
+        359.74090576171875,
+        95.2501449584961,
+        357.06182861328125
+      ],
+      "lossyScale": [
+        4.218121528625488,
+        4.218122482299805,
+        4.21812105178833
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_007_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -408.79998779296875,
+        116.72000122070312,
+        135.5
+      ],
+      "eulerAngles": [
+        349.0958251953125,
+        310.24444580078125,
+        6.290738105773926
+      ],
+      "lossyScale": [
+        0.2913706302642822,
+        0.2913706302642822,
+        0.2913706302642822
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -419.29998779296875,
+        117.0,
+        135.25
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.2200518399477005,
+        0.2200518399477005,
+        0.2200518399477005
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -424.28155517578125,
+        121.70974731445312,
+        147.11000061035156
+      ],
+      "eulerAngles": [
+        358.3453369140625,
+        0.6820738911628723,
+        359.6726379394531
+      ],
+      "lossyScale": [
+        0.2200518399477005,
+        0.22005189955234528,
+        0.2200518697500229
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -415.10003662109375,
+        114.8499984741211,
+        116.5999984741211
+      ],
+      "eulerAngles": [
+        -0.0,
+        4.7716498374938965,
+        0.0
+      ],
+      "lossyScale": [
+        0.2200518399477005,
+        0.2200518399477005,
+        0.2200518399477005
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -407.08001708984375,
+        119.22000122070312,
+        107.80999755859375
+      ],
+      "eulerAngles": [
+        -0.0,
+        359.6707458496094,
+        0.0
+      ],
+      "lossyScale": [
+        0.2200518399477005,
+        0.2200518399477005,
+        0.2200518399477005
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -415.780029296875,
+        124.58000183105469,
+        81.33300018310547
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.1911909282207489,
+        0.1911909282207489,
+        0.1911909282207489
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -416.1700439453125,
+        113.62000274658203,
+        52.599998474121094
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.1630265861749649,
+        0.1630265861749649,
+        0.1630265861749649
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -410.530029296875,
+        115.26000213623047,
+        49.560001373291016
+      ],
+      "eulerAngles": [
+        -0.0,
+        306.15313720703125,
+        0.0
+      ],
+      "lossyScale": [
+        0.1630266010761261,
+        0.1630265861749649,
+        0.1630266010761261
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -415.510009765625,
+        118.11000061035156,
+        28.6200008392334
+      ],
+      "eulerAngles": [
+        -0.0,
+        15.914839744567871,
+        0.0
+      ],
+      "lossyScale": [
+        0.181285560131073,
+        0.181285560131073,
+        0.181285560131073
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -411.92999267578125,
+        113.2300033569336,
+        -78.58000183105469
+      ],
+      "eulerAngles": [
+        -0.0,
+        20.843984603881836,
+        0.0
+      ],
+      "lossyScale": [
+        1.06887686252594,
+        1.0688767433166504,
+        1.06887686252594
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.80999755859375,
+        102.04000091552734,
+        93.67500305175781
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.26721760630607605,
+        0.26721760630607605,
+        0.26721760630607605
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_009_01.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -416.08001708984375,
+        117.05999755859375,
+        81.33000183105469
+      ],
+      "eulerAngles": [
+        3.1830153465270996,
+        166.24368286132812,
+        186.5189971923828
+      ],
+      "lossyScale": [
+        0.20552250742912292,
+        0.20552262663841248,
+        0.20552261173725128
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -400.780029296875,
+        113.58999633789062,
+        111.30000305175781
+      ],
+      "eulerAngles": [
+        6.145666599273682,
+        29.847240447998047,
+        352.0708923339844
+      ],
+      "lossyScale": [
+        0.4467282295227051,
+        0.44672825932502747,
+        0.44672834873199463
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -403.4100341796875,
+        120.29461669921875,
+        149.97999572753906
+      ],
+      "eulerAngles": [
+        0.13227911293506622,
+        270.81732177734375,
+        350.80706787109375
+      ],
+      "lossyScale": [
+        0.49323010444641113,
+        0.4932299852371216,
+        0.49323004484176636
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -417.1629638671875,
+        126.51000213623047,
+        101.2210464477539
+      ],
+      "eulerAngles": [
+        355.0843505859375,
+        79.1418228149414,
+        166.79368591308594
+      ],
+      "lossyScale": [
+        0.07151707261800766,
+        0.07151705771684647,
+        0.07151706516742706
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_002_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -383.84002685546875,
+        107.97000122070312,
+        83.2300033569336
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.2906774878501892,
+        0.2906774878501892,
+        0.2906774878501892
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -383.07000732421875,
+        101.69999694824219,
+        97.54000091552734
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.2906774878501892,
+        0.2906774878501892,
+        0.2906774878501892
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -376.47003173828125,
+        108.5,
+        88.94000244140625
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.4376882016658783,
+        0.4376882016658783,
+        0.4376882016658783
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -401.33001708984375,
+        103.91000366210938,
+        23.719999313354492
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.35773569345474243,
+        0.42863890528678894,
+        0.35773569345474243
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -413.69049072265625,
+        95.34262084960938,
+        15.359999656677246
+      ],
+      "eulerAngles": [
+        353.71929931640625,
+        277.24114990234375,
+        355.9927062988281
+      ],
+      "lossyScale": [
+        0.32611551880836487,
+        0.39075151085853577,
+        0.3261154890060425
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -417.6099853515625,
+        96.95999908447266,
+        0.14000000059604645
+      ],
+      "eulerAngles": [
+        354.9533996582031,
+        348.09771728515625,
+        352.64630126953125
+      ],
+      "lossyScale": [
+        0.3261154294013977,
+        0.39075157046318054,
+        0.3261154890060425
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -424.6700439453125,
+        91.87999725341797,
+        8.050000190734863
+      ],
+      "eulerAngles": [
+        339.61041259765625,
+        280.3346252441406,
+        358.07867431640625
+      ],
+      "lossyScale": [
+        0.3261154294013977,
+        0.39075151085853577,
+        0.3261154294013977
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -410.1400146484375,
+        93.86642456054688,
+        38.47999954223633
+      ],
+      "eulerAngles": [
+        345.241943359375,
+        338.2347106933594,
+        355.47784423828125
+      ],
+      "lossyScale": [
+        0.3261153995990753,
+        0.39075151085853577,
+        0.3261153995990753
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -417.3900146484375,
+        93.69999694824219,
+        7.78000020980835
+      ],
+      "eulerAngles": [
+        346.9910888671875,
+        231.53175354003906,
+        358.32550048828125
+      ],
+      "lossyScale": [
+        0.32611554861068726,
+        0.39075157046318054,
+        0.32611554861068726
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -389.0174560546875,
+        91.38520812988281,
+        8.934904098510742
+      ],
+      "eulerAngles": [
+        0.7916444540023804,
+        48.33096694946289,
+        0.43731018900871277
+      ],
+      "lossyScale": [
+        0.5369254350662231,
+        0.6433441638946533,
+        0.5369255542755127
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -401.44000244140625,
+        101.43000030517578,
+        11.510000228881836
+      ],
+      "eulerAngles": [
+        2.6405506134033203,
+        48.281612396240234,
+        358.789794921875
+      ],
+      "lossyScale": [
+        0.43252041935920715,
+        0.5182458758354187,
+        0.4325203597545624
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -432.0,
+        91.4000015258789,
+        -48.599998474121094
+      ],
+      "eulerAngles": [
+        0.6254273056983948,
+        48.21723556518555,
+        356.5315856933594
+      ],
+      "lossyScale": [
+        0.43252032995224,
+        0.5182458758354187,
+        0.4325203001499176
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -430.280029296875,
+        101.41000366210938,
+        -50.619998931884766
+      ],
+      "eulerAngles": [
+        355.19818115234375,
+        302.604248046875,
+        2.600642681121826
+      ],
+      "lossyScale": [
+        0.43252032995224,
+        0.5182459354400635,
+        0.4325203597545624
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -375.32000732421875,
+        111.91000366210938,
+        -62.650001525878906
+      ],
+      "eulerAngles": [
+        0.25886932015419006,
+        222.75709533691406,
+        356.83953857421875
+      ],
+      "lossyScale": [
+        0.47093117237091064,
+        0.5642696619033813,
+        0.47093120217323303
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -406.9779052734375,
+        96.74592590332031,
+        24.98394012451172
+      ],
+      "eulerAngles": [
+        359.4183044433594,
+        307.5317077636719,
+        353.8728942871094
+      ],
+      "lossyScale": [
+        0.35773569345474243,
+        0.42863890528678894,
+        0.35773569345474243
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -398.6500244140625,
+        123.48999786376953,
+        148.75999450683594
+      ],
+      "eulerAngles": [
+        10.027514457702637,
+        322.70892333984375,
+        358.2364196777344
+      ],
+      "lossyScale": [
+        0.3846888244152069,
+        0.3846888244152069,
+        0.3846888244152069
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -416.6700439453125,
+        111.1500015258789,
+        154.8699951171875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.569819986820221,
+        0.569819986820221,
+        0.569819986820221
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.8355712890625,
+        144.42205810546875,
+        191.13194274902344
+      ],
+      "eulerAngles": [
+        5.26102352142334,
+        239.25074768066406,
+        202.0456085205078
+      ],
+      "lossyScale": [
+        0.8998299837112427,
+        0.8998301029205322,
+        0.8998299837112427
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -429.69000244140625,
+        99.01264190673828,
+        172.85000610351562
+      ],
+      "eulerAngles": [
+        2.260366439819336,
+        186.62327575683594,
+        188.88720703125
+      ],
+      "lossyScale": [
+        1.0,
+        1.000000238418579,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -413.77001953125,
+        170.72999572753906,
+        176.2100067138672
+      ],
+      "eulerAngles": [
+        356.3427429199219,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -400.562744140625,
+        174.73739624023438,
+        161.38978576660156
+      ],
+      "eulerAngles": [
+        354.4615783691406,
+        80.12016296386719,
+        357.07464599609375
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_cave_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -419.68389892578125,
+        126.00408935546875,
+        164.27793884277344
+      ],
+      "eulerAngles": [
+        359.0274963378906,
+        23.84259605407715,
+        357.6329345703125
+      ],
+      "lossyScale": [
+        0.9999998807907104,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_small_001_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -410.66717529296875,
+        117.6500015258789,
+        21.39204978942871
+      ],
+      "eulerAngles": [
+        -0.0,
+        264.7492980957031,
+        0.0
+      ],
+      "lossyScale": [
+        0.183227077126503,
+        0.18322700262069702,
+        0.183227077126503
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_009_01.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -337.9000244140625,
+        165.39999389648438,
+        -77.5999984741211
+      ],
+      "eulerAngles": [
+        -0.0,
+        13.350468635559082,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -338.20001220703125,
+        188.3000030517578,
+        -92.4000015258789
+      ],
+      "eulerAngles": [
+        -0.0,
+        322.9501647949219,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -351.10003662109375,
+        130.6999969482422,
+        -65.9000015258789
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.7642999887466431,
+        0.7642999887466431,
+        0.7642999887466431
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -358.0,
+        116.17616271972656,
+        -106.01972961425781
+      ],
+      "eulerAngles": [
+        2.234966278076172,
+        291.64404296875,
+        354.3872375488281
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -358.29998779296875,
+        105.80000305175781,
+        -120.69999694824219
+      ],
+      "eulerAngles": [
+        2.1412582397460938,
+        248.12631225585938,
+        0.9201657772064209
+      ],
+      "lossyScale": [
+        0.8114401698112488,
+        0.811440110206604,
+        0.811440110206604
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -389.70001220703125,
+        60.599998474121094,
+        -54.70000076293945
+      ],
+      "eulerAngles": [
+        355.4154968261719,
+        291.69964599609375,
+        351.6788330078125
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -413.08245849609375,
+        126.99864196777344,
+        -115.10548400878906
+      ],
+      "eulerAngles": [
+        21.589021682739258,
+        168.83665466308594,
+        358.5525207519531
+      ],
+      "lossyScale": [
+        0.43649086356163025,
+        0.5277171730995178,
+        0.28220000863075256
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.8900146484375,
+        136.97000122070312,
+        -132.7100067138672
+      ],
+      "eulerAngles": [
+        5.879842281341553,
+        290.3760681152344,
+        357.9079895019531
+      ],
+      "lossyScale": [
+        0.483508825302124,
+        0.5781868696212769,
+        0.5781869292259216
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -432.8599853515625,
+        111.12999725341797,
+        -118.5
+      ],
+      "eulerAngles": [
+        353.4064636230469,
+        308.5318298339844,
+        0.7611293792724609
+      ],
+      "lossyScale": [
+        0.5781869888305664,
+        0.5781868696212769,
+        0.5781869888305664
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -353.29998779296875,
+        90.30000305175781,
+        -82.5999984741211
+      ],
+      "eulerAngles": [
+        -0.0,
+        310.6849060058594,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -378.60003662109375,
+        104.18130493164062,
+        -98.19112396240234
+      ],
+      "eulerAngles": [
+        1.5965111255645752,
+        222.9227294921875,
+        357.0718078613281
+      ],
+      "lossyScale": [
+        0.6641302108764648,
+        0.664129912853241,
+        0.6641303300857544
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -350.4000244140625,
+        100.9000015258789,
+        -51.79999923706055
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0042419433594,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999998807907104,
+        1.0,
+        0.9999998807907104
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -418.90814208984375,
+        69.50000762939453,
+        -119.5598373413086
+      ],
+      "eulerAngles": [
+        -0.0,
+        211.80462646484375,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000003576278687,
+        1.0,
+        1.0000003576278687
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -442.8599853515625,
+        69.70999908447266,
+        -60.060001373291016
+      ],
+      "eulerAngles": [
+        5.278627872467041,
+        56.00798034667969,
+        349.8500671386719
+      ],
+      "lossyScale": [
+        0.876259982585907,
+        0.876259982585907,
+        0.8762601017951965
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -443.29998779296875,
+        146.69000244140625,
+        -69.76000213623047
+      ],
+      "eulerAngles": [
+        357.7138366699219,
+        239.47189331054688,
+        182.74000549316406
+      ],
+      "lossyScale": [
+        0.569567859172821,
+        0.5695682168006897,
+        0.5695680379867554
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -427.71405029296875,
+        145.94000244140625,
+        -100.75898742675781
+      ],
+      "eulerAngles": [
+        357.7138366699219,
+        176.26812744140625,
+        182.74000549316406
+      ],
+      "lossyScale": [
+        0.7781538963317871,
+        0.7781537771224976,
+        0.7781537771224976
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -431.73004150390625,
+        145.72999572753906,
+        -89.18231201171875
+      ],
+      "eulerAngles": [
+        359.3644714355469,
+        176.2708740234375,
+        182.63235473632812
+      ],
+      "lossyScale": [
+        0.7781538963317871,
+        0.778154194355011,
+        0.7781539559364319
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -393.10003662109375,
+        104.5,
+        -0.4000000059604645
+      ],
+      "eulerAngles": [
+        1.5965523719787598,
+        126.35228729248047,
+        0.8677279353141785
+      ],
+      "lossyScale": [
+        0.8762601613998413,
+        0.8762601017951965,
+        0.8762600421905518
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -403.8800048828125,
+        80.0,
+        -7.840000152587891
+      ],
+      "eulerAngles": [
+        1.5965522527694702,
+        103.35054779052734,
+        0.8677271008491516
+      ],
+      "lossyScale": [
+        0.8762601017951965,
+        0.8762601017951965,
+        0.8762600421905518
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -390.60601806640625,
+        103.06269836425781,
+        -1.6388299465179443
+      ],
+      "eulerAngles": [
+        1.7553056478500366,
+        85.51443481445312,
+        0.7845459580421448
+      ],
+      "lossyScale": [
+        0.8762602210044861,
+        0.9792205095291138,
+        0.8762602210044861
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -417.54998779296875,
+        54.619998931884766,
+        7.03000020980835
+      ],
+      "eulerAngles": [
+        1.5965509414672852,
+        109.36360931396484,
+        0.8677259087562561
+      ],
+      "lossyScale": [
+        0.7754384279251099,
+        0.7754383087158203,
+        0.7754383087158203
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_006_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -218.40000915527344,
+        68.19999694824219,
+        204.6999969482422
+      ],
+      "eulerAngles": [
+        5.490296363830566,
+        299.4453125,
+        3.0916037559509277
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -297.9000244140625,
+        54.099998474121094,
+        70.30000305175781
+      ],
+      "eulerAngles": [
+        5.490296363830566,
+        299.4453125,
+        3.0916037559509277
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -225.6000213623047,
+        88.69999694824219,
+        175.5
+      ],
+      "eulerAngles": [
+        355.351318359375,
+        78.40089416503906,
+        355.74542236328125
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        0.9999999403953552,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -305.10003662109375,
+        74.5999984741211,
+        41.099998474121094
+      ],
+      "eulerAngles": [
+        355.351318359375,
+        78.40089416503906,
+        355.74542236328125
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        0.9999999403953552,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_004_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -441.6400146484375,
+        139.13999938964844,
+        -88.58999633789062
+      ],
+      "eulerAngles": [
+        340.0102233886719,
+        293.73577880859375,
+        8.452106475830078
+      ],
+      "lossyScale": [
+        0.3326517939567566,
+        0.33265164494514465,
+        0.3326517343521118
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -395.010009765625,
+        136.1300048828125,
+        -108.94999694824219
+      ],
+      "eulerAngles": [
+        353.91668701171875,
+        151.4954071044922,
+        14.504652976989746
+      ],
+      "lossyScale": [
+        0.45613205432891846,
+        0.45613205432891846,
+        0.45613205432891846
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_big_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.46002197265625,
+        125.677001953125,
+        93.62999725341797
+      ],
+      "eulerAngles": [
+        0.592585027217865,
+        23.275617599487305,
+        356.86419677734375
+      ],
+      "lossyScale": [
+        0.670009970664978,
+        0.6700099110603333,
+        0.6700098514556885
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision.asset",
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision_low.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.46002197265625,
+        123.1500015258789,
+        26.780000686645508
+      ],
+      "eulerAngles": [
+        0.5925848484039307,
+        38.10777282714844,
+        356.86419677734375
+      ],
+      "lossyScale": [
+        1.0292694568634033,
+        1.0292694568634033,
+        1.0292690992355347
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision.asset",
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision_low.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -419.6300048828125,
+        130.08999633789062,
+        80.66999816894531
+      ],
+      "eulerAngles": [
+        0.7723463177680969,
+        48.24419403076172,
+        0.47698017954826355
+      ],
+      "lossyScale": [
+        0.4703202545642853,
+        0.4703201949596405,
+        0.4703201949596405
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision.asset",
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision_low.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -411.1500244140625,
+        120.7300033569336,
+        116.80999755859375
+      ],
+      "eulerAngles": [
+        3.9755196571350098,
+        29.31749725341797,
+        355.30755615234375
+      ],
+      "lossyScale": [
+        1.1465660333633423,
+        1.1465660333633423,
+        1.1465661525726318
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision.asset",
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_a_rock_small_003_01_collision_low.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -414.70001220703125,
+        123.81999969482422,
+        65.98999786376953
+      ],
+      "eulerAngles": [
+        -0.0,
+        280.36492919921875,
+        179.9997100830078
+      ],
+      "lossyScale": [
+        0.3613737225532532,
+        0.36137378215789795,
+        0.3613736629486084
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_k_rock_common_007_01.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -286.58038330078125,
+        168.3000030517578,
+        20.043100357055664
+      ],
+      "eulerAngles": [
+        6.16274881362915,
+        98.77870178222656,
+        341.5527038574219
+      ],
+      "lossyScale": [
+        1.5303000211715698,
+        1.5303000211715698,
+        1.5303000211715698
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_004_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -398.6700439453125,
+        146.0,
+        14.619999885559082
+      ],
+      "eulerAngles": [
+        -0.0,
+        71.71859741210938,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -319.32000732421875,
+        136.11000061035156,
+        62.58000183105469
+      ],
+      "eulerAngles": [
+        341.6141357421875,
+        69.29734802246094,
+        351.9511413574219
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -410.989990234375,
+        128.5500030517578,
+        141.16000366210938
+      ],
+      "eulerAngles": [
+        356.4313049316406,
+        359.82928466796875,
+        359.72418212890625
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_009_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -407.7900390625,
+        120.25,
+        50.54999923706055
+      ],
+      "eulerAngles": [
+        352.7653503417969,
+        359.9564514160156,
+        0.2610580325126648
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_009_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -386.0,
+        133.5399932861328,
+        82.61000061035156
+      ],
+      "eulerAngles": [
+        11.5383939743042,
+        238.38699340820312,
+        356.5006103515625
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -324.760009765625,
+        145.7899932861328,
+        30.3700008392334
+      ],
+      "eulerAngles": [
+        43.66484832763672,
+        227.3555450439453,
+        322.8269348144531
+      ],
+      "lossyScale": [
+        1.14139986038208,
+        1.14139986038208,
+        1.1413999795913696
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -299.9100341796875,
+        143.13999938964844,
+        66.38999938964844
+      ],
+      "eulerAngles": [
+        36.48938751220703,
+        67.87731170654297,
+        357.88800048828125
+      ],
+      "lossyScale": [
+        1.982155203819275,
+        1.9821555614471436,
+        1.982155442237854
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -288.510009765625,
+        197.10000610351562,
+        50.599998474121094
+      ],
+      "eulerAngles": [
+        36.48938751220703,
+        97.09680938720703,
+        357.88800048828125
+      ],
+      "lossyScale": [
+        1.982155203819275,
+        1.9821550846099854,
+        1.9821550846099854
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -225.49000549316406,
+        155.8000030517578,
+        203.97999572753906
+      ],
+      "eulerAngles": [
+        36.489376068115234,
+        54.79130172729492,
+        357.88800048828125
+      ],
+      "lossyScale": [
+        1.9821555614471436,
+        1.982155442237854,
+        1.982155442237854
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -232.02000427246094,
+        212.94000244140625,
+        178.32000732421875
+      ],
+      "eulerAngles": [
+        358.1442565917969,
+        59.97087097167969,
+        352.01837158203125
+      ],
+      "lossyScale": [
+        1.9821553230285645,
+        1.982155203819275,
+        1.9821555614471436
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -238.5500030517578,
+        175.1999969482422,
+        167.0
+      ],
+      "eulerAngles": [
+        36.489383697509766,
+        228.2115478515625,
+        357.88800048828125
+      ],
+      "lossyScale": [
+        1.5733559131622314,
+        1.5733554363250732,
+        1.5733556747436523
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -408.989990234375,
+        133.61000061035156,
+        19.350000381469727
+      ],
+      "eulerAngles": [
+        5.439760208129883,
+        39.60544204711914,
+        3.933258295059204
+      ],
+      "lossyScale": [
+        0.8998301029205322,
+        0.8998299837112427,
+        0.8998299837112427
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -387.1199951171875,
+        125.94999694824219,
+        97.76000213623047
+      ],
+      "eulerAngles": [
+        17.306461334228516,
+        314.0397644042969,
+        2.1138670444488525
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -404.05999755859375,
+        126.41999816894531,
+        137.14999389648438
+      ],
+      "eulerAngles": [
+        17.306476593017578,
+        234.65122985839844,
+        2.113872766494751
+      ],
+      "lossyScale": [
+        0.9999998807907104,
+        0.9999999403953552,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -401.6400146484375,
+        150.25999450683594,
+        -10.3100004196167
+      ],
+      "eulerAngles": [
+        16.716707229614258,
+        253.17376708984375,
+        23.908124923706055
+      ],
+      "lossyScale": [
+        1.2946001291275024,
+        1.294600009918213,
+        1.294600009918213
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -385.85003662109375,
+        182.69000244140625,
+        7.829999923706055
+      ],
+      "eulerAngles": [
+        16.71670150756836,
+        114.42903137207031,
+        23.908123016357422
+      ],
+      "lossyScale": [
+        1.2946003675460815,
+        1.294600009918213,
+        1.294600486755371
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -342.9000244140625,
+        184.9199981689453,
+        -52.11000061035156
+      ],
+      "eulerAngles": [
+        13.413415908813477,
+        86.92318725585938,
+        23.428157806396484
+      ],
+      "lossyScale": [
+        1.6912659406661987,
+        1.691265344619751,
+        1.6912654638290405
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -374.489990234375,
+        158.1699981689453,
+        -60.66999816894531
+      ],
+      "eulerAngles": [
+        12.252018928527832,
+        83.69852447509766,
+        8.983457565307617
+      ],
+      "lossyScale": [
+        1.5517359972000122,
+        1.5517363548278809,
+        1.5517358779907227
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 128,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "Wood",
+      "position": [
+        -369.6199951171875,
+        199.44000244140625,
+        -104.73999786376953
+      ],
+      "eulerAngles": [
+        18.895172119140625,
+        271.8294677734375,
+        10.815727233886719
+      ],
+      "lossyScale": [
+        1.5517359972000122,
+        1.5517362356185913,
+        1.5517362356185913
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_003_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.83001708984375,
+        128.00999450683594,
+        144.42999267578125
+      ],
+      "eulerAngles": [
+        5.708205699920654,
+        5.531909465789795,
+        0.475696325302124
+      ],
+      "lossyScale": [
+        0.9292899966239929,
+        0.9292899966239929,
+        0.9292901158332825
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_007_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -424.530029296875,
+        128.00999450683594,
+        161.99000549316406
+      ],
+      "eulerAngles": [
+        359.2058410644531,
+        5.504925727844238,
+        359.8472595214844
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_007_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -411.42999267578125,
+        120.19541931152344,
+        48.939998626708984
+      ],
+      "eulerAngles": [
+        359.2058410644531,
+        5.504925727844238,
+        359.8472595214844
+      ],
+      "lossyScale": [
+        0.7878699898719788,
+        0.7878699898719788,
+        0.7878698706626892
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_j_tree_trunk_007_01_lod0.asset"
+      ]
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.15000000596046448,
+      "height": 2.359999895095825,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -409.35003662109375,
+        125.54000091552734,
+        109.2699966430664
+      ],
+      "eulerAngles": [
+        -2.668042782261182e-07,
+        311.502685546875,
+        358.6684875488281
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.664129912853241
+      ],
+      "center": [
+        0.0,
+        1.0099999904632568,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.14000000059604645,
+      "height": 3.7799999713897705,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -409.35003662109375,
+        125.54000091552734,
+        109.2699966430664
+      ],
+      "eulerAngles": [
+        -8.537736562175269e-07,
+        311.502685546875,
+        15.058477401733398
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.664129912853241
+      ],
+      "center": [
+        0.6000000238418579,
+        3.740000009536743,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.1599999964237213,
+      "height": 4.900000095367432,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -409.35003662109375,
+        125.54000091552734,
+        109.2699966430664
+      ],
+      "eulerAngles": [
+        0.05110860615968704,
+        313.70208740234375,
+        39.539459228515625
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.664129912853241
+      ],
+      "center": [
+        2.799999952316284,
+        7.199999809265137,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.17000000178813934,
+      "height": 5.460000038146973,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -409.35003662109375,
+        125.54000091552734,
+        109.2699966430664
+      ],
+      "eulerAngles": [
+        1.4347338676452637,
+        303.4875183105469,
+        67.02095794677734
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.664129912853241
+      ],
+      "center": [
+        7.0,
+        9.680000305175781,
+        0.4300000071525574
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.15000000596046448,
+      "height": 2.359999895095825,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.10003662109375,
+        130.3699951171875,
+        80.29000091552734
+      ],
+      "eulerAngles": [
+        -3.468455531674408e-07,
+        326.71234130859375,
+        358.6684875488281
+      ],
+      "lossyScale": [
+        0.5349899530410767,
+        0.5349898934364319,
+        0.5349898934364319
+      ],
+      "center": [
+        0.0,
+        1.0099999904632568,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.14000000059604645,
+      "height": 3.7799999713897705,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.10003662109375,
+        130.3699951171875,
+        80.29000091552734
+      ],
+      "eulerAngles": [
+        -0.0,
+        326.71234130859375,
+        15.058477401733398
+      ],
+      "lossyScale": [
+        0.5349899530410767,
+        0.5349898934364319,
+        0.5349898934364319
+      ],
+      "center": [
+        0.6000000238418579,
+        3.740000009536743,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.1599999964237213,
+      "height": 4.900000095367432,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.10003662109375,
+        130.3699951171875,
+        80.29000091552734
+      ],
+      "eulerAngles": [
+        0.05110860615968704,
+        328.9117431640625,
+        39.53945541381836
+      ],
+      "lossyScale": [
+        0.5349899530410767,
+        0.5349898934364319,
+        0.5349898934364319
+      ],
+      "center": [
+        2.799999952316284,
+        7.199999809265137,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.17000000178813934,
+      "height": 5.460000038146973,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.10003662109375,
+        130.3699951171875,
+        80.29000091552734
+      ],
+      "eulerAngles": [
+        1.4347389936447144,
+        318.6971740722656,
+        67.02095794677734
+      ],
+      "lossyScale": [
+        0.5349899530410767,
+        0.5349898934364319,
+        0.5349898934364319
+      ],
+      "center": [
+        7.0,
+        9.680000305175781,
+        0.4300000071525574
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.15000000596046448,
+      "height": 2.359999895095825,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -395.21002197265625,
+        145.3000030517578,
+        -98.0
+      ],
+      "eulerAngles": [
+        -2.6680426756797715e-08,
+        331.4661865234375,
+        358.6684875488281
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.6641300320625305
+      ],
+      "center": [
+        0.0,
+        1.0099999904632568,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.14000000059604645,
+      "height": 3.7799999713897705,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -395.21002197265625,
+        145.3000030517578,
+        -98.0
+      ],
+      "eulerAngles": [
+        -2.1344341405438172e-07,
+        331.4661865234375,
+        15.058477401733398
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.6641300320625305
+      ],
+      "center": [
+        0.6000000238418579,
+        3.740000009536743,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.1599999964237213,
+      "height": 4.900000095367432,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -395.21002197265625,
+        145.3000030517578,
+        -98.0
+      ],
+      "eulerAngles": [
+        0.05110945925116539,
+        333.66558837890625,
+        39.539459228515625
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.6641300320625305
+      ],
+      "center": [
+        2.799999952316284,
+        7.199999809265137,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.17000000178813934,
+      "height": 5.460000038146973,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -395.21002197265625,
+        145.3000030517578,
+        -98.0
+      ],
+      "eulerAngles": [
+        1.4347338676452637,
+        323.4510192871094,
+        67.02095794677734
+      ],
+      "lossyScale": [
+        0.6641299724578857,
+        0.6641299724578857,
+        0.6641300320625305
+      ],
+      "center": [
+        7.0,
+        9.680000305175781,
+        0.4300000071525574
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.15000000596046448,
+      "height": 2.359999895095825,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.0400390625,
+        145.3000030517578,
+        -107.8499984741211
+      ],
+      "eulerAngles": [
+        1.334021391130591e-07,
+        147.3508758544922,
+        358.6684875488281
+      ],
+      "lossyScale": [
+        0.7424312829971313,
+        0.7424310445785522,
+        0.7424311637878418
+      ],
+      "center": [
+        0.0,
+        1.0099999904632568,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.14000000059604645,
+      "height": 3.7799999713897705,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.0400390625,
+        145.3000030517578,
+        -107.8499984741211
+      ],
+      "eulerAngles": [
+        8.537736562175269e-07,
+        147.3508758544922,
+        15.058477401733398
+      ],
+      "lossyScale": [
+        0.7424312829971313,
+        0.7424310445785522,
+        0.7424311637878418
+      ],
+      "center": [
+        0.6000000238418579,
+        3.740000009536743,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.1599999964237213,
+      "height": 4.900000095367432,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.0400390625,
+        145.3000030517578,
+        -107.8499984741211
+      ],
+      "eulerAngles": [
+        0.05110945925116539,
+        149.55029296875,
+        39.539459228515625
+      ],
+      "lossyScale": [
+        0.7424312829971313,
+        0.7424310445785522,
+        0.7424311637878418
+      ],
+      "center": [
+        2.799999952316284,
+        7.199999809265137,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.17000000178813934,
+      "height": 5.460000038146973,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.0400390625,
+        145.3000030517578,
+        -107.8499984741211
+      ],
+      "eulerAngles": [
+        1.4347355365753174,
+        139.33572387695312,
+        67.02095794677734
+      ],
+      "lossyScale": [
+        0.7424312829971313,
+        0.7424310445785522,
+        0.7424311637878418
+      ],
+      "center": [
+        7.0,
+        9.680000305175781,
+        0.4300000071525574
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -410.239990234375,
+        125.90274810791016,
+        111.37000274658203
+      ],
+      "eulerAngles": [
+        6.330841541290283,
+        359.88421630859375,
+        359.72491455078125
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -410.239990234375,
+        125.90274810791016,
+        111.37000274658203
+      ],
+      "eulerAngles": [
+        7.220832347869873,
+        359.8799133300781,
+        3.6744091510772705
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.47003173828125,
+        121.83000183105469,
+        118.08999633789062
+      ],
+      "eulerAngles": [
+        6.330843925476074,
+        6.625738143920898,
+        359.72491455078125
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -412.47003173828125,
+        121.83000183105469,
+        118.08999633789062
+      ],
+      "eulerAngles": [
+        7.220834255218506,
+        6.621431350708008,
+        3.6744091510772705
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -396.0999755859375,
+        145.66275024414062,
+        -95.89999389648438
+      ],
+      "eulerAngles": [
+        6.330841541290283,
+        359.88421630859375,
+        359.72491455078125
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -396.0999755859375,
+        145.66275024414062,
+        -95.89999389648438
+      ],
+      "eulerAngles": [
+        7.220832347869873,
+        359.8799133300781,
+        3.6744091510772705
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -393.09002685546875,
+        145.38999938964844,
+        -93.54000091552734
+      ],
+      "eulerAngles": [
+        1.7574914693832397,
+        359.9061584472656,
+        359.7264709472656
+      ],
+      "lossyScale": [
+        1.457871675491333,
+        1.4578717947006226,
+        1.4578713178634644
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -393.09002685546875,
+        145.38999938964844,
+        -93.54000091552734
+      ],
+      "eulerAngles": [
+        2.6474814414978027,
+        359.90191650390625,
+        3.6763110160827637
+      ],
+      "lossyScale": [
+        1.457871675491333,
+        1.4578717947006226,
+        1.4578713178634644
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -391.3699951171875,
+        145.66275024414062,
+        -87.12000274658203
+      ],
+      "eulerAngles": [
+        3.9247117042541504,
+        53.523841857910156,
+        359.72979736328125
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -391.3699951171875,
+        145.66275024414062,
+        -87.12000274658203
+      ],
+      "eulerAngles": [
+        4.814702033996582,
+        53.51962661743164,
+        3.679487466812134
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.92999267578125,
+        145.66275024414062,
+        -105.74999237060547
+      ],
+      "eulerAngles": [
+        6.330838203430176,
+        175.76895141601562,
+        359.72491455078125
+      ],
+      "lossyScale": [
+        1.1179007291793823,
+        1.1178998947143555,
+        1.1179006099700928
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.92999267578125,
+        145.66275024414062,
+        -105.74999237060547
+      ],
+      "eulerAngles": [
+        7.220828056335449,
+        175.7646484375,
+        3.6744086742401123
+      ],
+      "lossyScale": [
+        1.1179007291793823,
+        1.1178998947143555,
+        1.1179006099700928
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.10000000149011612,
+      "height": 3.2200000286102295,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -436.489990234375,
+        145.66275024414062,
+        -88.29000091552734
+      ],
+      "eulerAngles": [
+        7.871593475341797,
+        257.1904296875,
+        6.327759742736816
+      ],
+      "lossyScale": [
+        1.1179002523422241,
+        1.117900013923645,
+        1.1179002523422241
+      ],
+      "center": [
+        0.0,
+        1.5399999618530273,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.07999999821186066,
+      "height": 3.509999990463257,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -436.489990234375,
+        145.66275024414062,
+        -88.29000091552734
+      ],
+      "eulerAngles": [
+        8.756158828735352,
+        257.2896728515625,
+        10.29211139678955
+      ],
+      "lossyScale": [
+        1.1179002523422241,
+        1.117900013923645,
+        1.1179002523422241
+      ],
+      "center": [
+        0.20999999344348907,
+        4.78000020980835,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -408.52740478515625,
+        125.30000305175781,
+        110.53093719482422
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        117.51789855957031,
+        1.740193486213684
+      ],
+      "lossyScale": [
+        0.7584003210067749,
+        0.7584001421928406,
+        0.7584002017974854
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -411.62738037109375,
+        121.22725677490234,
+        116.76093292236328
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        124.2593765258789,
+        1.7401939630508423
+      ],
+      "lossyScale": [
+        0.7584003210067749,
+        0.7584001421928406,
+        0.7584002017974854
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -411.27740478515625,
+        130.1300048828125,
+        81.55094146728516
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        80.020263671875,
+        1.7401939630508423
+      ],
+      "lossyScale": [
+        0.6109291315078735,
+        0.6109292507171631,
+        0.6109291911125183
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -394.38739013671875,
+        145.0600128173828,
+        -96.73905944824219
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        117.51789855957031,
+        1.740193486213684
+      ],
+      "lossyScale": [
+        0.7584003210067749,
+        0.7584001421928406,
+        0.7584002017974854
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -389.65740966796875,
+        145.0600128173828,
+        -87.95906829833984
+      ],
+      "eulerAngles": [
+        359.195556640625,
+        171.20773315429688,
+        359.606201171875
+      ],
+      "lossyScale": [
+        0.7584000825881958,
+        0.7584001421928406,
+        0.758400022983551
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -414.2174072265625,
+        145.0600128173828,
+        -106.58905792236328
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        293.4025573730469,
+        1.7401949167251587
+      ],
+      "lossyScale": [
+        0.8478153944015503,
+        0.8478155136108398,
+        0.8478153944015503
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -434.77740478515625,
+        145.0600128173828,
+        -89.12906646728516
+      ],
+      "eulerAngles": [
+        351.55389404296875,
+        14.155447006225586,
+        0.09682919830083847
+      ],
+      "lossyScale": [
+        0.8478153944015503,
+        0.8478153944015503,
+        0.8478153944015503
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -410.9100341796875,
+        125.30000305175781,
+        109.80999755859375
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        347.5015563964844,
+        1.7401939630508423
+      ],
+      "lossyScale": [
+        0.758400022983551,
+        0.758400022983551,
+        0.758400022983551
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -413.6600341796875,
+        130.1300048828125,
+        80.83000183105469
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        310.00390625,
+        1.7401944398880005
+      ],
+      "lossyScale": [
+        0.6109292507171631,
+        0.6109292507171631,
+        0.6109291315078735
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -413.6600341796875,
+        130.1300048828125,
+        82.86000061035156
+      ],
+      "eulerAngles": [
+        4.3334126472473145,
+        309.8462219238281,
+        354.28375244140625
+      ],
+      "lossyScale": [
+        0.4705315828323364,
+        0.47053149342536926,
+        0.47053149342536926
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -396.77001953125,
+        145.0600128173828,
+        -97.45999908447266
+      ],
+      "eulerAngles": [
+        358.082763671875,
+        347.5015563964844,
+        1.7401939630508423
+      ],
+      "lossyScale": [
+        0.758400022983551,
+        0.758400022983551,
+        0.758400022983551
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -395.98004150390625,
+        145.0600128173828,
+        -90.7699966430664
+      ],
+      "eulerAngles": [
+        358.0825500488281,
+        97.85953521728516,
+        1.2977914810180664
+      ],
+      "lossyScale": [
+        0.7583998441696167,
+        0.758400022983551,
+        0.7583998441696167
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -392.0400390625,
+        145.0600128173828,
+        -88.68000793457031
+      ],
+      "eulerAngles": [
+        355.7337646484375,
+        41.11256790161133,
+        2.262216806411743
+      ],
+      "lossyScale": [
+        0.758400022983551,
+        0.7584001421928406,
+        0.7584000825881958
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -415.9100341796875,
+        145.0600128173828,
+        -108.19999694824219
+      ],
+      "eulerAngles": [
+        346.3584899902344,
+        41.51127624511719,
+        14.625853538513184
+      ],
+      "lossyScale": [
+        0.8478153944015503,
+        0.8478153944015503,
+        0.8478153944015503
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 3,
+      "direction": 1,
+      "colliderCategory": 128,
+      "radius": 0.20000000298023224,
+      "height": 12.600000381469727,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 2,
+      "soundName": "",
+      "position": [
+        -436.47003173828125,
+        145.0600128173828,
+        -90.74000549316406
+      ],
+      "eulerAngles": [
+        349.9986572265625,
+        123.3022232055664,
+        8.840654373168945
+      ],
+      "lossyScale": [
+        0.8478153944015503,
+        0.8478155136108398,
+        0.8478155136108398
+      ],
+      "center": [
+        0.0,
+        6.159999847412109,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": []
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.7699890136719,
+        117.5199966430664,
+        52.72999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.7418199777603149
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_06.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.7699890136719,
+        117.5199966430664,
+        52.72999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.7418199777603149
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_07.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.7699890136719,
+        117.5199966430664,
+        52.72999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.7418199777603149
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_08.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.7699890136719,
+        117.5199966430664,
+        52.72999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.7418199777603149
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_09.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.7699890136719,
+        117.5199966430664,
+        52.72999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.7418199777603149
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_woodenbridge_02_10.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.076416015625,
+        125.41000366210938,
+        131.77999877929688
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0000457763672,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        124.06999969482422,
+        109.4050064086914
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        128.05999755859375,
+        84.66000366210938
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        126.16000366210938,
+        139.47000122070312
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        123.86000061035156,
+        18.06999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.8244699835777283
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        124.83999633789062,
+        11.350000381469727
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.6342647671699524
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        132.0500030517578,
+        5.849999904632568
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.6342647671699524
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -417.2300109863281,
+        131.55999755859375,
+        2.933500051498413
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.6253663301467896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.3999938964844,
+        125.6500015258789,
+        39.40999984741211
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.3999938964844,
+        133.92999267578125,
+        25.020000457763672
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.3189697265625,
+        126.89102935791016,
+        144.66000366210938
+      ],
+      "eulerAngles": [
+        330.00006103515625,
+        180.00001525878906,
+        -4.700909258213704e-13
+      ],
+      "lossyScale": [
+        1.0000004768371582,
+        1.0,
+        1.0000003576278687
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.69000244140625,
+        131.74000549316406,
+        4.25
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.2754000425338745
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -416.3299865722656,
+        128.0800018310547,
+        79.41000366210938
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_lihuazhou_wood_baihe_03_collision.asset"
+      ]
+    }
+  ]
+}

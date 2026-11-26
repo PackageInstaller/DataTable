@@ -1,0 +1,58 @@
+[
+    {
+        "timelineName": "timeline_UIMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_108005@camera_UIDetail",
+        "nodePath": "[assets]/cam_G/pre_108005@camera_UIDetail",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track",
+        "clipName": "pre_108005@camera_UIDetail_Start",
+        "nodePath": "[assets]/cam_G/pre_108005@camera_UIDetail_Start",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track (1)",
+        "clipName": "bullet_hit",
+        "nodePath": "[vfx]/bullet_hit",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "bullet",
+        "clipName": "waterball_light",
+        "nodePath": "[vfx]/bullet/waterball_light",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "dg01",
+        "clipName": "dg01",
+        "nodePath": "[vfx]/dg01",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "dg02",
+        "clipName": "dg02",
+        "nodePath": "[vfx]/dg02",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "shield",
+        "clipName": "dun_hstart",
+        "nodePath": "[vfx]/shield/dun_hstart",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_108005@camera_UIEquip",
+        "nodePath": "[assets]/cam_G/pre_108005@camera_UIEquip",
+        "fieldName": "sourceGameObject"
+    }
+]

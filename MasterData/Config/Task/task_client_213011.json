@@ -1,0 +1,1283 @@
+{
+  "conditionDic": 2,
+  "taskId": 213011,
+  "mainTaskName": "",
+  "mainTaskDesc": "",
+  "endNodeId": 14,
+  "isNPCOperate": 0,
+  "nodes": [
+    {
+      "__type_TaskBaseNodeData": {
+        "nodeText": 0,
+        "id": 2,
+        "nodeType": 10,
+        "nextNodeIdList": 10,
+        "infoTaskId": 0,
+        "infoNodeId": 0,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    },
+    {
+      "__type_TaskBaseNodeData": {
+        "__type_TaskConditionNodeData": {
+          "conditionList": {
+            "__type_TaskConditionBaseData": {
+              "__type_TaskCondRangeTriggerData": {
+                "listenObject": 18446744073709551615,
+                "shapeType": 3,
+                "areaId": 0,
+                "position": {
+                  "x": 159.2,
+                  "y": 130.1064,
+                  "z": -322.3
+                },
+                "scale": {
+                  "x": 50.0,
+                  "y": 100.0,
+                  "z": 50.0
+                },
+                "count": 1,
+                "createNpcId": 0,
+                "listenOnlyOnceIN": 1,
+                "listenOnlyOnceOut": 0,
+                "destroyNodeType": 0,
+                "destroyNodeId": 0,
+                "notifyBlueprint": 1,
+                "softLockNotify": 0
+              },
+              "dataType": 0,
+              "mapData": {
+                "birthId": 630501301,
+                "sceneId": 6305013,
+                "triggerType": 1,
+                "isGuide": 0,
+                "targetId": 0,
+                "targetPos": {
+                  "x": 119.77,
+                  "y": 131.48,
+                  "z": -348.12
+                },
+                "isNeedShowRange": 0,
+                "showRange": 0.0,
+                "triggerRange": 0.0,
+                "inRangeShowGuide": 0,
+                "isNeedMerge": 0,
+                "mergeId": 0,
+                "isClientCreate": 0
+              },
+              "conditionInfoId": 21301101,
+              "unneedCompleted": 0,
+              "hideOptional": 0,
+              "useMultiData": 0,
+              "mergeTarget": 0
+            },
+            "conditionId": 2519,
+            "contentType": 16370,
+            "index": 0
+          },
+          "beforActionList": [
+            {
+              "dataType": {
+                "__type_TaskBlackData": {
+                  "fadeInTime": 0.0,
+                  "fadeOutTime": 0.0,
+                  "isWhite": 0,
+                  "dialogType": 1,
+                  "isContinuous": 0,
+                  "duringTime": 3.0,
+                  "closeKiboLoading": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2900,
+              "index": 0
+            },
+            {
+              "dataType": {
+                "__type_TaskCreatNPCExportData": {
+                  "checkNameType": 0,
+                  "isList": 1,
+                  "npcSceneId": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 1400,
+              "index": 1
+            },
+            {
+              "dataType": {
+                "__type_TaskCreatNPCExportData": {
+                  "checkNameType": 0,
+                  "isList": 1,
+                  "npcSceneId": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 1400,
+              "index": 2
+            },
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 208016,
+                  "isContinuous": 0,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 1
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 3
+            },
+            {
+              "dataType": {
+                "__type_TaskCreateBattleUnitData": "",
+                "dataType": 0
+              },
+              "conditionId": 2723,
+              "contentType": 2700,
+              "index": 4
+            }
+          ],
+          "isKeyPoint": 0
+        },
+        "nodeText": 0,
+        "id": 10,
+        "nodeType": 30,
+        "prevNodeIdList": 2,
+        "nextNodeIdList": 11,
+        "infoTaskId": 213011,
+        "infoNodeId": 10,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    },
+    {
+      "__type_TaskBaseNodeData": {
+        "__type_TaskConditionNodeData": {
+          "conditionList": [
+            {
+              "__type_TaskConditionBaseData": {
+                "__type_TaskCondEnemiesGroupData": {
+                  "allEnter": 0,
+                  "isAllForce": 0,
+                  "findLength": 0,
+                  "isOverrideFinde": 0,
+                  "useExistEnemy": 1,
+                  "createNpcId": 213011006
+                },
+                "dataType": 0,
+                "mapData": {
+                  "birthId": 630501301,
+                  "sceneId": 6305013,
+                  "triggerType": 0,
+                  "isGuide": 0,
+                  "targetId": 213011005,
+                  "targetPos": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isNeedShowRange": 1,
+                  "showRange": 30.0,
+                  "triggerRange": 30.0,
+                  "inRangeShowGuide": 0,
+                  "isNeedMerge": 0,
+                  "mergeId": 0,
+                  "isClientCreate": 1
+                },
+                "conditionInfoId": 21301102,
+                "unneedCompleted": 0,
+                "hideOptional": 0,
+                "useMultiData": 0,
+                "mergeTarget": 0
+              },
+              "conditionId": 2519,
+              "contentType": 16000,
+              "index": 0
+            },
+            {
+              "__type_TaskConditionBaseData": {
+                "__type_TaskCondActiveNPCTriggerData": {
+                  "createNpcId": 213011005,
+                  "npcData": {
+                    "__type_TaskNpcOverrideData": "",
+                    "npcId": 0,
+                    "posX": 0,
+                    "posY": 0,
+                    "posZ": 0,
+                    "isOverride": 0,
+                    "sceneId": 0,
+                    "createNpcId": 0,
+                    "spawnerId": 0,
+                    "isFloor": 0,
+                    "isNowDelete": 1,
+                    "entityType": 0,
+                    "rotX": 0,
+                    "rotY": 0,
+                    "rotZ": 0,
+                    "objType": 0,
+                    "overrideBP": 0,
+                    "overrideAI": 0,
+                    "uniqueKey": 0,
+                    "npcDeletType": 3,
+                    "isAllTask": 0,
+                    "isFront": 0,
+                    "hideInBattle": 0,
+                    "initAction": "",
+                    "needGhostFade": 0,
+                    "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+                    "ignoreAOI": 0,
+                    "npcCreateType": 0
+                  },
+                  "isNowCreate": 0,
+                  "interactNpcData": 35,
+                  "targetNpcData": 1,
+                  "sceneId": 8201009,
+                  "interactNpcSourceType": 18446744073709551615,
+                  "targetNpcSourceType": 0,
+                  "hideInteractNpc": 0,
+                  "endTime": 0,
+                  "interactID": 13,
+                  "isContinuous": 0
+                },
+                "dataType": 0,
+                "mapData": {
+                  "birthId": 630501301,
+                  "sceneId": 6305013,
+                  "triggerType": 0,
+                  "isGuide": 0,
+                  "targetId": 213011005,
+                  "targetPos": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isNeedShowRange": 0,
+                  "showRange": 0.0,
+                  "triggerRange": 0.0,
+                  "inRangeShowGuide": 0,
+                  "isNeedMerge": 0,
+                  "mergeId": 0,
+                  "isClientCreate": 1
+                },
+                "conditionInfoId": 0,
+                "unneedCompleted": 1,
+                "hideOptional": 1,
+                "useMultiData": 0,
+                "mergeTarget": 0
+              },
+              "conditionId": 2519,
+              "contentType": 15950,
+              "index": 1
+            }
+          ],
+          "isKeyPoint": 0,
+          "taskCondAfterActionList": {
+            "coditionIndex": 1,
+            "conditionAfterAction": {
+              "dataType": {
+                "__type_TaskCameraGazeData": {
+                  "lookAtMode": 1,
+                  "lookAtHeightOffset": 0.0,
+                  "lookAtWorldPosition": {
+                    "x": 155.191,
+                    "y": 127.647,
+                    "z": -333.511
+                  },
+                  "boomArmLength": 5.0,
+                  "boomArmHeight": 1.2,
+                  "boomYawDegrees": 180.0,
+                  "enterDuration": 0.5,
+                  "sustainDuration": 3.0,
+                  "exitDuration": 0.5,
+                  "lookAtWorldSceneId": 6305013,
+                  "enterBlendStyle": 4,
+                  "exitBlendStyle": 5,
+                  "returnToOrigin": 1,
+                  "protectRadius": 1.0,
+                  "exitBoomYawDegrees": -30.0,
+                  "exitBoomArmHeight": 0.5
+                },
+                "dataType": 0
+              },
+              "conditionId": 2789,
+              "contentType": 3330,
+              "index": 0
+            }
+          }
+        },
+        "nodeText": 0,
+        "id": 11,
+        "nodeType": 30,
+        "prevNodeIdList": 10,
+        "nextNodeIdList": 12,
+        "infoTaskId": 213011,
+        "infoNodeId": 11,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    },
+    {
+      "__type_TaskBaseNodeData": {
+        "__type_TaskConditionNodeData": {
+          "conditionList": {
+            "__type_TaskConditionBaseData": {
+              "__type_TaskCondEnemiesGroupData": {
+                "enemiesDatas": [
+                  {
+                    "__type_TaskEnemiesOverrideData": {
+                      "enemiesGroupId": 423,
+                      "isForcedBattle": 1,
+                      "battleLength": 15,
+                      "posAssetId": 0,
+                      "invisibleLength": 130,
+                      "battlePreStoryId": 0,
+                      "needStoryDoneThenBattle": 0,
+                      "needMultiPlayStoryInOnceLogin": 0,
+                      "useInlineEnemySlots": 1,
+                      "enemySlots": [
+                        {
+                          "posX": 18446744073709551403,
+                          "posY": 24,
+                          "posZ": 18446744073709551475,
+                          "rotX": 0,
+                          "rotY": 8454,
+                          "rotZ": 0,
+                          "rotW": 5342
+                        },
+                        {
+                          "posX": 74,
+                          "posY": 18446744073709551600,
+                          "posZ": 18446744073709551604,
+                          "rotX": 0,
+                          "rotY": 8827,
+                          "rotZ": 0,
+                          "rotW": 4700
+                        },
+                        {
+                          "posX": 3,
+                          "posY": 18446744073709551608,
+                          "posZ": 282,
+                          "rotX": 0,
+                          "rotY": 9133,
+                          "rotZ": 0,
+                          "rotW": 4074
+                        }
+                      ],
+                      "corpseTime": 0.0,
+                      "worldMapId": 2200018
+                    },
+                    "npcId": 0,
+                    "posX": 15939,
+                    "posY": 12801,
+                    "posZ": 18446744073709518797,
+                    "isOverride": 0,
+                    "sceneId": 6305013,
+                    "createNpcId": 213002097,
+                    "spawnerId": 99010,
+                    "isFloor": 0,
+                    "isNowDelete": 0,
+                    "entityType": 0,
+                    "rotX": 0,
+                    "rotY": 8612,
+                    "rotZ": 0,
+                    "objType": 50,
+                    "overrideBP": 0,
+                    "overrideAI": 0,
+                    "uniqueKey": 213002097,
+                    "npcDeletType": 0,
+                    "isAllTask": 0,
+                    "isFront": 0,
+                    "hideInBattle": 0,
+                    "needGhostFade": 0,
+                    "ignoreAOI": 0,
+                    "npcCreateType": 0
+                  },
+                  {
+                    "__type_TaskEnemiesOverrideData": {
+                      "enemiesGroupId": 427,
+                      "isForcedBattle": 1,
+                      "battleLength": 15,
+                      "posAssetId": 0,
+                      "invisibleLength": 130,
+                      "battlePreStoryId": 0,
+                      "needStoryDoneThenBattle": 0,
+                      "needMultiPlayStoryInOnceLogin": 0,
+                      "useInlineEnemySlots": 1,
+                      "enemySlots": {
+                        "posX": 0,
+                        "posY": 0,
+                        "posZ": 0,
+                        "rotX": 0,
+                        "rotY": 9511,
+                        "rotZ": 0,
+                        "rotW": 18446744073709548526
+                      },
+                      "corpseTime": 0.0,
+                      "worldMapId": 2200020
+                    },
+                    "npcId": 0,
+                    "posX": 15538,
+                    "posY": 12811,
+                    "posZ": 18446744073709518775,
+                    "isOverride": 0,
+                    "sceneId": 6305013,
+                    "createNpcId": 213002096,
+                    "spawnerId": 99010,
+                    "isFloor": 0,
+                    "isNowDelete": 0,
+                    "entityType": 0,
+                    "rotX": 0,
+                    "rotY": 33782,
+                    "rotZ": 0,
+                    "objType": 50,
+                    "overrideBP": 0,
+                    "overrideAI": 0,
+                    "uniqueKey": 213002096,
+                    "npcDeletType": 0,
+                    "isAllTask": 0,
+                    "isFront": 0,
+                    "hideInBattle": 0,
+                    "needGhostFade": 0,
+                    "ignoreAOI": 0,
+                    "npcCreateType": 0
+                  },
+                  {
+                    "__type_TaskEnemiesOverrideData": {
+                      "enemiesGroupId": 427,
+                      "isForcedBattle": 1,
+                      "battleLength": 15,
+                      "posAssetId": 0,
+                      "invisibleLength": 130,
+                      "battlePreStoryId": 0,
+                      "needStoryDoneThenBattle": 0,
+                      "needMultiPlayStoryInOnceLogin": 0,
+                      "useInlineEnemySlots": 1,
+                      "enemySlots": {
+                        "posX": 0,
+                        "posY": 0,
+                        "posZ": 0,
+                        "rotX": 0,
+                        "rotY": 9877,
+                        "rotZ": 0,
+                        "rotW": 1564
+                      },
+                      "corpseTime": 0.0,
+                      "worldMapId": 2200021
+                    },
+                    "npcId": 0,
+                    "posX": 16010,
+                    "posY": 12725,
+                    "posZ": 18446744073709518065,
+                    "isOverride": 0,
+                    "sceneId": 6305013,
+                    "createNpcId": 213002095,
+                    "spawnerId": 99010,
+                    "isFloor": 0,
+                    "isNowDelete": 0,
+                    "entityType": 0,
+                    "rotX": 0,
+                    "rotY": 526,
+                    "rotZ": 0,
+                    "objType": 50,
+                    "overrideBP": 0,
+                    "overrideAI": 0,
+                    "uniqueKey": 213002095,
+                    "npcDeletType": 0,
+                    "isAllTask": 0,
+                    "isFront": 0,
+                    "hideInBattle": 0,
+                    "needGhostFade": 0,
+                    "ignoreAOI": 0,
+                    "npcCreateType": 0
+                  }
+                ],
+                "allEnter": 1,
+                "isAllForce": 0,
+                "findLength": 50,
+                "isOverrideFinde": 0,
+                "useExistEnemy": 0,
+                "createNpcId": 0
+              },
+              "dataType": 0,
+              "mapData": {
+                "birthId": 630501301,
+                "sceneId": 6305013,
+                "triggerType": 0,
+                "isGuide": 0,
+                "targetId": 213002097,
+                "targetPos": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "isNeedShowRange": 1,
+                "showRange": 30.0,
+                "triggerRange": 30.0,
+                "inRangeShowGuide": 0,
+                "isNeedMerge": 0,
+                "mergeId": 0,
+                "isClientCreate": 1
+              },
+              "conditionInfoId": 21301103,
+              "unneedCompleted": 0,
+              "hideOptional": 0,
+              "useMultiData": 0,
+              "mergeTarget": 0
+            },
+            "conditionId": 2520,
+            "contentType": 16000,
+            "index": 0
+          },
+          "beforActionList": [
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 208018,
+                  "isContinuous": 0,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 0
+            },
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 8201010,
+                  "isContinuous": 0,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 1
+            },
+            {
+              "dataType": {
+                "__type_TaskCreateBattleUnitData": "",
+                "dataType": 0
+              },
+              "conditionId": 2723,
+              "contentType": 2700,
+              "index": 2
+            }
+          ],
+          "isKeyPoint": 0
+        },
+        "nodeText": 0,
+        "id": 12,
+        "nodeType": 30,
+        "prevNodeIdList": 11,
+        "nextNodeIdList": 13,
+        "infoTaskId": 213011,
+        "infoNodeId": 12,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    },
+    {
+      "__type_TaskBaseNodeData": {
+        "__type_TaskConditionNodeData": {
+          "conditionList": {
+            "__type_TaskConditionBaseData": {
+              "__type_TaskCondCompletePlayableData": {
+                "playableId": 62308,
+                "posX": 167.98,
+                "posY": 126.827,
+                "posZ": -339.79,
+                "count": 1,
+                "playableData": {
+                  "__type_TaskPlayableOverrideData": "",
+                  "npcId": 0,
+                  "posX": 16798,
+                  "posY": 12683,
+                  "posZ": 18446744073709517637,
+                  "isOverride": 0,
+                  "sceneId": 6305013,
+                  "createNpcId": 62308,
+                  "spawnerId": 1,
+                  "isFloor": 0,
+                  "isNowDelete": 0,
+                  "entityType": 0,
+                  "rotX": 0,
+                  "rotY": 0,
+                  "rotZ": 0,
+                  "objType": 0,
+                  "overrideBP": 0,
+                  "overrideAI": 0,
+                  "uniqueKey": 0,
+                  "npcDeletType": 0,
+                  "isAllTask": 0,
+                  "isFront": 0,
+                  "hideInBattle": 0,
+                  "needGhostFade": 0,
+                  "ignoreAOI": 0,
+                  "npcCreateType": 0
+                },
+                "isHidePalyableTrace": 0,
+                "hideGuidePointDuringPlayable": 1
+              },
+              "dataType": 0,
+              "mapData": {
+                "birthId": 630501301,
+                "sceneId": 6305013,
+                "triggerType": 1,
+                "isGuide": 0,
+                "targetId": 0,
+                "targetPos": {
+                  "x": 180.87,
+                  "y": 127.2253,
+                  "z": -345.71
+                },
+                "isNeedShowRange": 0,
+                "showRange": 0.0,
+                "triggerRange": 0.0,
+                "inRangeShowGuide": 0,
+                "isNeedMerge": 0,
+                "mergeId": 0,
+                "isClientCreate": 1
+              },
+              "conditionInfoId": 21301104,
+              "unneedCompleted": 0,
+              "hideOptional": 0,
+              "useMultiData": 0,
+              "mergeTarget": 0
+            },
+            "conditionId": 2525,
+            "contentType": 16200,
+            "index": 0
+          },
+          "beforActionList": [
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 208020,
+                  "isContinuous": 1,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 0
+            },
+            {
+              "dataType": {
+                "__type_TaskTransferBaseData": {
+                  "transferPointId": 2010045706,
+                  "second": 0,
+                  "showType": 2,
+                  "fadeInTime": 0.0,
+                  "fadeOutTime": 0.0,
+                  "isContinuous": 1
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2300,
+              "index": 1
+            },
+            {
+              "dataType": {
+                "__type_TaskSetLookAtData": {
+                  "selectType": 0,
+                  "selectPosition": {
+                    "x": 189.96,
+                    "y": 127.766,
+                    "z": -352.39
+                  },
+                  "selectNpcId": 0,
+                  "sceneId": 0,
+                  "cameraMove": 0,
+                  "animTime": 1.0,
+                  "finalAngle": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "cameraCurveData": {
+                    "keys": [
+                      {
+                        "time": 0.0,
+                        "value": 0.0,
+                        "inSlope": 0.0,
+                        "outSlope": 0.0
+                      },
+                      {
+                        "time": 1.0,
+                        "value": 1.0,
+                        "inSlope": 0.0,
+                        "outSlope": 0.0
+                      }
+                    ],
+                    "wrapMode": 8
+                  },
+                  "playTurnAnimation": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2500,
+              "index": 2
+            }
+          ],
+          "afterActionList": [
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 208030,
+                  "isContinuous": 1,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 0
+            },
+            {
+              "dataType": {
+                "__type_TaskOpenStoryData": {
+                  "storyId": 208031,
+                  "isContinuous": 1,
+                  "isPlayEndCb": 0,
+                  "storyRange": 0.0,
+                  "storyBirthId": 0,
+                  "storySceneId": 0,
+                  "storyPosition": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "isSkipFadeIn": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2200,
+              "index": 1
+            },
+            {
+              "dataType": {
+                "__type_TaskBlackData": {
+                  "fadeInTime": 0.0,
+                  "fadeOutTime": 0.0,
+                  "isWhite": 0,
+                  "dialogType": 1,
+                  "isContinuous": 0,
+                  "duringTime": 3.0,
+                  "closeKiboLoading": 0
+                },
+                "dataType": 0
+              },
+              "conditionId": 0,
+              "contentType": 2900,
+              "index": 2
+            }
+          ],
+          "isKeyPoint": 0
+        },
+        "nodeText": 0,
+        "id": 13,
+        "nodeType": 30,
+        "prevNodeIdList": 12,
+        "nextNodeIdList": 14,
+        "infoTaskId": 213011,
+        "infoNodeId": 13,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    },
+    {
+      "__type_TaskBaseNodeData": {
+        "__type_TaskEndExportData": {
+          "isHasAfterTask": 0,
+          "isOpenPage": 0
+        },
+        "nodeText": 0,
+        "id": 14,
+        "nodeType": 50,
+        "prevNodeIdList": 13,
+        "infoTaskId": 0,
+        "infoNodeId": 0,
+        "showActWait": 0,
+        "actWaitEnd": 0,
+        "disableTaskBarAnim": 0
+      },
+      "nodeMember": 0
+    }
+  ],
+  "createNpcData": [
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200119,
+      "posX": 18446744073709543740,
+      "posY": 10386,
+      "posZ": 18446744073709515413,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011028,
+      "spawnerId": 70002,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 10784,
+      "rotZ": 0,
+      "objType": 1,
+      "overrideBP": 0,
+      "overrideAI": 200101,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200120,
+      "posX": 18446744073709543751,
+      "posY": 10354,
+      "posZ": 18446744073709515132,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011029,
+      "spawnerId": 70000,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 8061,
+      "rotZ": 0,
+      "objType": 1,
+      "overrideBP": 0,
+      "overrideAI": 200100,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200121,
+      "posX": 18446744073709543586,
+      "posY": 10366,
+      "posZ": 18446744073709515284,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011030,
+      "spawnerId": 70313,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 10124,
+      "rotZ": 0,
+      "objType": 1,
+      "overrideBP": 0,
+      "overrideAI": 200102,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200122,
+      "posX": 18446744073709543427,
+      "posY": 10359,
+      "posZ": 18446744073709515276,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011031,
+      "spawnerId": 331,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 9586,
+      "rotZ": 0,
+      "objType": 2,
+      "overrideBP": 0,
+      "overrideAI": 200103,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200125,
+      "posX": 18446744073709543423,
+      "posY": 10350,
+      "posZ": 18446744073709515031,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011002,
+      "spawnerId": 134,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 0,
+      "rotZ": 0,
+      "objType": 2,
+      "overrideBP": 0,
+      "overrideAI": 200103,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200008,
+      "posX": 15520,
+      "posY": 12765,
+      "posZ": 18446744073709518265,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11
+      ],
+      "createNpcId": 213011005,
+      "spawnerId": 334,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 31,
+      "rotX": 0,
+      "rotY": 6596,
+      "rotZ": 0,
+      "objType": 2,
+      "overrideBP": 0,
+      "overrideAI": 0,
+      "uniqueKey": 0,
+      "npcDeletType": 0,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200124,
+      "posX": 19810,
+      "posY": 12745,
+      "posZ": 18446744073709519956,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011001,
+      "spawnerId": 25052,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 0,
+      "rotX": 0,
+      "rotY": 1652,
+      "rotZ": 0,
+      "objType": 71,
+      "overrideBP": 0,
+      "overrideAI": 0,
+      "uniqueKey": 0,
+      "npcDeletType": 0,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    },
+    {
+      "__type_TaskNpcOverrideData": "",
+      "npcId": 2200126,
+      "posX": 17940,
+      "posY": 12745,
+      "posZ": 18446744073709513626,
+      "isOverride": 0,
+      "sceneId": 6305013,
+      "field_520407": [
+        10,
+        11,
+        12
+      ],
+      "createNpcId": 213011004,
+      "spawnerId": 25052,
+      "isFloor": 0,
+      "isNowDelete": 1,
+      "entityType": 0,
+      "rotX": 0,
+      "rotY": 1652,
+      "rotZ": 0,
+      "objType": 71,
+      "overrideBP": 0,
+      "overrideAI": 0,
+      "uniqueKey": 0,
+      "npcDeletType": 3,
+      "isAllTask": 0,
+      "isFront": 0,
+      "hideInBattle": 0,
+      "initAction": "",
+      "needGhostFade": 0,
+      "ghostPrefabID": "TASK_DEFAULT_GHOST_PREFAB_PATH",
+      "ignoreAOI": 0,
+      "npcCreateType": 0
+    }
+  ],
+  "commonControllerData": [
+    {
+      "__type_TaskCreateBattleUnitDataController": {
+        "enemiesDatas": {
+          "__type_TaskEnemiesOverrideData": {
+            "enemiesGroupId": 423,
+            "isForcedBattle": 1,
+            "battleLength": 30,
+            "posAssetId": 0,
+            "invisibleLength": 130,
+            "battlePreStoryId": 0,
+            "needStoryDoneThenBattle": 0,
+            "needMultiPlayStoryInOnceLogin": 0,
+            "useInlineEnemySlots": 1,
+            "enemySlots": [
+              {
+                "posX": 18446744073709551129,
+                "posY": 18446744073709551615,
+                "posZ": 112,
+                "rotX": 0,
+                "rotY": 7962,
+                "rotZ": 0,
+                "rotW": 6050
+              },
+              {
+                "posX": 89,
+                "posY": 41,
+                "posZ": 18446744073709551148,
+                "rotX": 0,
+                "rotY": 18446744073709550530,
+                "rotZ": 0,
+                "rotW": 9941
+              },
+              {
+                "posX": 21,
+                "posY": 18446744073709551576,
+                "posZ": 403,
+                "rotX": 0,
+                "rotY": 9998,
+                "rotZ": 0,
+                "rotW": 18446744073709551426
+              }
+            ],
+            "corpseTime": 0.0,
+            "worldMapId": 2200012
+          },
+          "npcId": 0,
+          "posX": 15568,
+          "posY": 12782,
+          "posZ": 18446744073709518252,
+          "isOverride": 0,
+          "sceneId": 6305013,
+          "createNpcId": 213011006,
+          "spawnerId": 99010,
+          "isFloor": 0,
+          "isNowDelete": 0,
+          "entityType": 0,
+          "rotX": 0,
+          "rotY": 11691,
+          "rotZ": 0,
+          "objType": 50,
+          "overrideBP": 0,
+          "overrideAI": 0,
+          "uniqueKey": 213011006,
+          "npcDeletType": 0,
+          "isAllTask": 0,
+          "isFront": 0,
+          "hideInBattle": 0,
+          "needGhostFade": 0,
+          "ignoreAOI": 0,
+          "npcCreateType": 0
+        }
+      },
+      "taskId": 213011,
+      "nodeId": 10,
+      "field_530003": [
+        10,
+        11
+      ]
+    },
+    {
+      "__type_TaskCreateBattleUnitDataController": {
+        "enemiesDatas": {
+          "__type_TaskEnemiesOverrideData": {
+            "enemiesGroupId": 641,
+            "isForcedBattle": 0,
+            "battleLength": 5,
+            "posAssetId": 0,
+            "invisibleLength": 130,
+            "battlePreStoryId": 0,
+            "needStoryDoneThenBattle": 0,
+            "needMultiPlayStoryInOnceLogin": 0,
+            "useInlineEnemySlots": 0,
+            "corpseTime": 0.0,
+            "worldMapId": 2200123
+          },
+          "npcId": 0,
+          "posX": 14467,
+          "posY": 12878,
+          "posZ": 18446744073709517529,
+          "isOverride": 0,
+          "sceneId": 6305013,
+          "createNpcId": 213011003,
+          "spawnerId": 99010,
+          "isFloor": 0,
+          "isNowDelete": 0,
+          "entityType": 0,
+          "rotX": 0,
+          "rotY": 21524,
+          "rotZ": 0,
+          "objType": 50,
+          "overrideBP": 0,
+          "overrideAI": 0,
+          "uniqueKey": 213011003,
+          "npcDeletType": 0,
+          "isAllTask": 0,
+          "isFront": 0,
+          "hideInBattle": 0,
+          "needGhostFade": 0,
+          "ignoreAOI": 0,
+          "npcCreateType": 0
+        }
+      },
+      "taskId": 213011,
+      "nodeId": 12,
+      "field_530003": 12
+    }
+  ]
+}

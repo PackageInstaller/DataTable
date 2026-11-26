@@ -1,0 +1,233 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "5001101",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "PageRaisingScenarioMain_Qiandai",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain_Qiandai",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "880|400",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5001101",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips_Qiandai",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain_Qiandai",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/groupRoleList",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_arrowhaed.prefab",
+                "dimension"        : "100|100",
+                "effectScale"      : "",
+                "offset"           : "0|445",
+                "isShowEffectArrow" : "1",
+                "effectArrowDirection" : "4",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5001102",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "0|-100",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips_Qiandai",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain_Qiandai",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/go_Percent",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "550|200",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5001103",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips_Qiandai",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain_Qiandai",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/go_Percent",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "99999|99999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "5001104",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips_Qiandai",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

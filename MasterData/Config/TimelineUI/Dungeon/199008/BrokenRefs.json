@@ -1,0 +1,39 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "effect/01/GameObject",
+            "targetPath": "[assets]/pre_1_04_199008/pre_1_04_199008/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+        },
+        {
+            "componentPath": "effect/03/follow",
+            "targetPath": "[assets]/pre_1_04_199008/pre_1_04_199008/Global/Hips/MidClothTailA01/MidClothTailA02/MidClothTailA03"
+        },
+        {
+            "componentPath": "effect/09/follow",
+            "targetPath": "[assets]/pre_1_04_199008/pre_1_04_199008/Global/Hips/MidClothTailA01/MidClothTailA02/MidClothTailA03"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_199008/pre_1_04_199008"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_19900801/weapon_battle_19900801_L",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_199008/pre_1_04_199008/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+                }
+            ]
+        }
+    ]
+}

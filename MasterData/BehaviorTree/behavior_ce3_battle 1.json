@@ -1,0 +1,602 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "1000101",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                12,
+                13,
+                14,
+                15,
+                16,
+                19,
+                20,
+                21,
+                22,
+                23,
+                27,
+                28,
+                29,
+                30,
+                38,
+                39
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "notice_guide_word_10001_1",
+                "showKeys" : "W|A|S|D",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "5"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "W"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "A"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "S"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "D"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "notice_guide_word_10001_2",
+                "showKeys" : "",
+                "specialIcons" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 16,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                17,
+                18
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "5"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "Mouse0"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "notice_guide_word_10001_3",
+                "showKeys" : "L-SHIFT",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 22,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 23,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                24,
+                25,
+                26
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "5"
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "LeftShift"
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "Mouse1"
+            },
+            "taskType" : 4,
+            "id"       : 26,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 27,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 28,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "notice_guide_word_10001_4",
+                "showKeys" : "E",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 29,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 30,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                31,
+                32,
+                37
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "5"
+            },
+            "taskType" : 4,
+            "id"       : 31,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 32,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                33,
+                34
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/moduleHeroSkillBtn/Skill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 33,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 34,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                35,
+                36
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 35,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/moduleHeroSkillBtn/Skill",
+                "tipsKey"    : "notice_guide_word_10001_4",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 36,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "E"
+            },
+            "taskType" : 4,
+            "id"       : 37,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/moduleHeroSkillBtn/Skill",
+                "tipsKey"    : "notice_guide_word_10001_4",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 38,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 39,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

@@ -1,0 +1,8508 @@
+{
+  "type": "ColliderConfigData2SOData",
+  "version": 1,
+  "blockSize": 2,
+  "maxLoadedBoxColliderNum": 64,
+  "maxLoadedSphereColliderNum": 0,
+  "maxLoadedCapsuleColliderNum": 0,
+  "existBlocksCount": 0,
+  "resultBlocksCount": 0,
+  "colliderInfosCount": 199,
+  "meshNames": [
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_door_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_doorframe_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_doorframe_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_ground_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_ground_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_roof_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_roof_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_05_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_06_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_07_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_carpet_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_stair_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_stair_01_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_slippers_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_tub_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101008_vase_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101008_furniture_chair_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_shelf_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_windmill_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_chandelierr_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_shelf_05_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_shelf_11_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_platform_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_teaware_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_teaware_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_lantern_10_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_bed_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101010_bed_01_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_carpet_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_stair_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_stair_01_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_shorts_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_bow_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_pillow_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_pillow_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_toy_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_toy_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_socks_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_flower_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_blanket_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_lantern_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_chandelier_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_chandelier_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_05_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_carpet_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_cushion_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_toybricks_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_base_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_shelf_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_05_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_06_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_table_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bambootube_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_decorative_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_decorative_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_ceiling_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_18_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_lamp_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_lamp_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_06_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_05_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_lamp_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_plate_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_plant_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_hydrangea_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_tiger_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_ceiling_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_panda_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_cup_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bingtanghulu_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_plate_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_carpet_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_rockery_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_rockery_08_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_04_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_basket_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_cushion_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_desk_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_desk_01_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_03_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_02_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_carpet_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_scroll_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101010_sand_01_collision.asset"
+  ],
+  "soundNames": [
+    "Wood",
+    "Dirt",
+    "Fabric"
+  ],
+  "colliders": [
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.822999954223633,
+        0.0031702518463134766,
+        7.521999835968018
+      ],
+      "eulerAngles": [
+        -0.0,
+        14.99996280670166,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.703000068664551,
+        0.2590000033378601,
+        7.7789998054504395
+      ],
+      "eulerAngles": [
+        -0.0,
+        135.00009155273438,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_door_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_doorframe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_doorframe_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_doorframe_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_ground_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_ground_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_ground_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        2.2790000438690186,
+        0.06800000369548798,
+        10.053999900817871
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -11.84000015258789,
+        0.06800001859664917,
+        10.053999900817871
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        2.2790000438690186,
+        0.06800001859664917,
+        4.256999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -11.84000015258789,
+        0.06800001859664917,
+        4.256999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -0.06400000303983688,
+        0.0,
+        -4.974999904632568
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -9.572999954223633,
+        0.0,
+        -4.974999904632568
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -9.609999656677246,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        4.794000148773193,
+        0.0,
+        3.056999921798706
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -4.7179999351501465,
+        0.0,
+        2.994999885559082
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_pillar_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_roof_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_roof_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_wall_07_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dormroom101008_build_window_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.378000020980835,
+        0.2669999897480011,
+        5.980000019073486
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_carpet_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.6679999828338623,
+        0.2460000067949295,
+        5.96999979019165
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_stair_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.6679999828338623,
+        0.2460000067949295,
+        5.96999979019165
+      ],
+      "eulerAngles": [
+        2.5044780613825424e-06,
+        270.00018310546875,
+        1.0177775099486433e-13
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_stair_01_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.369999885559082,
+        0.26899999380111694,
+        6.743000030517578
+      ],
+      "eulerAngles": [
+        -0.0,
+        105.00007629394531,
+        0.0
+      ],
+      "lossyScale": [
+        0.8114400506019592,
+        0.8114399909973145,
+        0.8114400506019592
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.638000011444092,
+        0.2770000100135803,
+        6.63100004196167
+      ],
+      "eulerAngles": [
+        -0.0,
+        285.00006103515625,
+        0.0
+      ],
+      "lossyScale": [
+        1.650002360343933,
+        1.649999976158142,
+        1.650002360343933
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.1459999084472656,
+        0.2865999937057495,
+        5.636000156402588
+      ],
+      "eulerAngles": [
+        -0.0,
+        225.00025939941406,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_slippers_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.02400016784668,
+        0.20900000631809235,
+        5.9720001220703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.00006103515625,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_tub_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.7129998207092285,
+        0.9800000190734863,
+        6.482999801635742
+      ],
+      "eulerAngles": [
+        -0.0,
+        209.99960327148438,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999998807907104,
+        1.0,
+        0.9999998807907104
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.245999813079834,
+        0.814300000667572,
+        5.485000133514404
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.730999946594238,
+        0.8252999782562256,
+        6.010000228881836
+      ],
+      "eulerAngles": [
+        -0.0,
+        285.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.436999797821045,
+        0.3529999852180481,
+        8.543999671936035
+      ],
+      "eulerAngles": [
+        -0.0,
+        226.8822021484375,
+        0.0
+      ],
+      "lossyScale": [
+        0.8350102305412292,
+        0.8350099921226501,
+        0.8350102305412292
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bathtub_toy_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.98799991607666,
+        0.9240000247955322,
+        3.509999990463257
+      ],
+      "eulerAngles": [
+        -0.0,
+        285.000244140625,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101008_vase_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.283999919891357,
+        0.2630000114440918,
+        3.502000093460083
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101008_furniture_chair_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        4.040999889373779,
+        0.2639999985694885,
+        8.557000160217285
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0002899169922,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_shelf_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.613999843597412,
+        0.921999990940094,
+        3.509999990463257
+      ],
+      "eulerAngles": [
+        -0.0,
+        315.0000915527344,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_windmill_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Fabric",
+      "position": [
+        5.053999900817871,
+        0.7300000190734863,
+        5.9670000076293945
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_chandelierr_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        6.673999786376953,
+        -0.013000000268220901,
+        5.960999965667725
+      ],
+      "eulerAngles": [
+        -0.0,
+        179.99993896484375,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_shelf_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        6.428999900817871,
+        0.21199999749660492,
+        4.059000015258789
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.00001525878906,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_shelf_11_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        6.426000118255615,
+        0.21199999749660492,
+        7.877999782562256
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.00001525878906,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_shelf_11_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        6.067999839782715,
+        0.25999999046325684,
+        5.9720001220703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        179.99996948242188,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_furniture_platform_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.415999889373779,
+        0.9929999709129333,
+        6.784999847412109
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_teaware_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.565000057220459,
+        0.9883999824523926,
+        6.676000118255615
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_teaware_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        5.019000053405762,
+        0.9879999756813049,
+        6.866000175476074
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_teaware_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.993000030517578,
+        4.034999847412109,
+        5.979000091552734
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_lantern_10_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -3.5840001106262207,
+        0.0,
+        1.1299999952316284
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_bed_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -3.5840001106262207,
+        0.19313523173332214,
+        1.1299999952316284
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101010_bed_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Fabric",
+      "position": [
+        -2.3580002784729004,
+        0.0,
+        1.630000114440918
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_carpet_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.4720001220703125,
+        0.017999999225139618,
+        1.7370001077651978
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_stair_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -2.4720001220703125,
+        0.017999999225139618,
+        1.7370001077651978
+      ],
+      "eulerAngles": [
+        2.5044785161298933e-06,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_stair_01_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.319000244140625,
+        0.013000000268220901,
+        1.0910000801086426
+      ],
+      "eulerAngles": [
+        -0.0,
+        109.15132141113281,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_shorts_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.1470000743865967,
+        0.02199999988079071,
+        0.8220001459121704
+      ],
+      "eulerAngles": [
+        292.1145324707031,
+        121.0726318359375,
+        4.809395790100098
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0000001192092896,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_bow_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.063000202178955,
+        0.9459999799728394,
+        1.402999997138977
+      ],
+      "eulerAngles": [
+        51.47737121582031,
+        126.72144317626953,
+        5.466041564941406
+      ],
+      "lossyScale": [
+        1.0000003576278687,
+        1.0000001192092896,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_pillow_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.22599983215332,
+        0.9070000052452087,
+        0.5529998540878296
+      ],
+      "eulerAngles": [
+        67.1763916015625,
+        89.87813568115234,
+        3.7141330242156982
+      ],
+      "lossyScale": [
+        1.171700119972229,
+        1.171700119972229,
+        1.1717002391815186
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_pillow_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.5240001678466797,
+        0.6940000057220459,
+        0.8650000095367432
+      ],
+      "eulerAngles": [
+        -0.0,
+        40.31231689453125,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_toy_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.3560001850128174,
+        0.7059999704360962,
+        0.7100000381469727
+      ],
+      "eulerAngles": [
+        -0.0,
+        39.232757568359375,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_toy_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.5940001010894775,
+        0.5325000286102295,
+        1.8436000347137451
+      ],
+      "eulerAngles": [
+        -0.0,
+        41.25776290893555,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_socks_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.24500036239624,
+        0.8740000128746033,
+        1.75
+      ],
+      "eulerAngles": [
+        67.1763916015625,
+        89.87813568115234,
+        3.7141330242156982
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_pillow_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.6700000762939453,
+        1.4839999675750732,
+        -0.04499995708465576
+      ],
+      "eulerAngles": [
+        359.900634765625,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_flower_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.687000274658203,
+        1.4859999418258667,
+        2.2810001373291016
+      ],
+      "eulerAngles": [
+        3.1471872329711914,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        0.9999999403953552,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_flower_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Fabric",
+      "position": [
+        -3.138000011444092,
+        -0.00800000037997961,
+        0.7630000114440918
+      ],
+      "eulerAngles": [
+        0.0,
+        -6.830189249740215e-06,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bed_blanket_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.5680999755859375,
+        3.316999912261963,
+        -0.25099992752075195
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_lantern_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.5681002140045166,
+        3.316999912261963,
+        2.506899833679199
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_lantern_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -0.004000000189989805,
+        2.7009999752044678,
+        -1.2089999914169312
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.1906417608261108,
+        1.1906417608261108,
+        1.1906417608261108
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.436000108718872,
+        3.246999979019165,
+        -1.1890000104904175
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.4560000896453857,
+        3.246999979019165,
+        -1.1890000104904175
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -0.004000000189989805,
+        2.7009999752044678,
+        -1.1640000343322754
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.1906417608261108,
+        1.1906417608261108,
+        -1.19064199924469
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.960400104522705,
+        2.5329999923706055,
+        5.956999778747559
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.2000010013580322,
+        1.2000000476837158,
+        1.2000010013580322
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.9137001037597656,
+        2.5329999923706055,
+        5.956999778747559
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.2000010013580322,
+        1.2000000476837158,
+        -1.2000010013580322
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.9607999324798584,
+        2.5329999923706055,
+        5.956999778747559
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.2000010013580322,
+        1.2000000476837158,
+        -1.2000010013580322
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.9098000526428223,
+        2.5329999923706055,
+        5.956999778747559
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.2000010013580322,
+        1.2000000476837158,
+        1.2000010013580322
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        3.9660000801086426,
+        3.992000102996826,
+        0.9459999799728394
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.99982452392578,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0000016689300537,
+        1.0,
+        1.0000016689300537
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_chandelier_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.934999942779541,
+        3.4790000915527344,
+        5.954037666320801
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.99983215332031,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_chandelier_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.937999963760376,
+        3.5339999198913574,
+        5.954037666320801
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_chandelier_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -0.014999999664723873,
+        3.6010000705718994,
+        -1.1929999589920044
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.441999912261963,
+        3.6010000705718994,
+        -1.2359999418258667
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.4619998931884766,
+        3.6010000705718994,
+        -1.2359999418258667
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.812999963760376,
+        3.5869998931884766,
+        -1.2170000076293945
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_curtain_01_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.804999828338623,
+        1.1109999418258667,
+        0.9380000233650208
+      ],
+      "eulerAngles": [
+        -0.0,
+        254.99996948242188,
+        0.0
+      ],
+      "lossyScale": [
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.525355100631714,
+        0.010999999940395355,
+        -1.376401662826538
+      ],
+      "eulerAngles": [
+        -0.0,
+        99.67855072021484,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_carpet_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.5239999294281006,
+        0.009999999776482582,
+        -0.8399999737739563
+      ],
+      "eulerAngles": [
+        -0.0,
+        150.70535278320312,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_cushion_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.2219998836517334,
+        0.010999999940395355,
+        -0.8230000138282776
+      ],
+      "eulerAngles": [
+        -0.0,
+        39.999996185302734,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_horse_toybricks_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.931000232696533,
+        0.2590000033378601,
+        6.074999809265137
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_base_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.35699987411499,
+        0.26100000739097595,
+        3.575000047683716
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_shelf_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -6.263000011444092,
+        0.2619999945163727,
+        3.808000087738037
+      ],
+      "eulerAngles": [
+        -0.0,
+        235.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.7471345663070679,
+        0.7471330761909485,
+        0.7471345663070679
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.389200210571289,
+        0.2750999927520752,
+        4.804999828338623
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.99993896484375,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.0447001457214355,
+        0.2743000090122223,
+        5.187600135803223
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.175000190734863,
+        0.2750000059604645,
+        5.526000022888184
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.99999237060547,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.139999866485596,
+        0.2736999988555908,
+        5.947999954223633
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.00006103515625,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.583000183105469,
+        0.27570000290870667,
+        6.535999774932861
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.99999237060547,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.013999938964844,
+        1.2549999952316284,
+        7.21999979019165
+      ],
+      "eulerAngles": [
+        -0.0,
+        104.99996948242188,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000003576278687,
+        1.0,
+        1.0000003576278687
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.02400016784668,
+        0.2709999978542328,
+        7.238999843597412
+      ],
+      "eulerAngles": [
+        -0.0,
+        105.00007629394531,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_spiling_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.839000225067139,
+        0.5490000247955322,
+        8.420000076293945
+      ],
+      "eulerAngles": [
+        -0.0,
+        179.9999542236328,
+        0.0
+      ],
+      "lossyScale": [
+        0.4756501019001007,
+        0.4756501019001007,
+        0.4756501019001007
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.5706000328063965,
+        0.5549999475479126,
+        8.32229995727539
+      ],
+      "eulerAngles": [
+        -0.0,
+        179.9999237060547,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.366000175476074,
+        0.2621000111103058,
+        3.9570000171661377
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.5676870346069336,
+        0.5676870346069336,
+        0.5676870346069336
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_table_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.4303998947143555,
+        0.5340999960899353,
+        3.839400053024292
+      ],
+      "eulerAngles": [
+        -0.0,
+        149.99972534179688,
+        0.0
+      ],
+      "lossyScale": [
+        0.7442185282707214,
+        0.7442156076431274,
+        0.7442185282707214
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_bambootube_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.408999919891357,
+        0.6399999856948853,
+        3.8187999725341797
+      ],
+      "eulerAngles": [
+        342.5382385253906,
+        89.492919921875,
+        4.242950916290283
+      ],
+      "lossyScale": [
+        0.3155542314052582,
+        0.3155541718006134,
+        0.31555405259132385
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_decorative_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.2881999015808105,
+        0.5626999735832214,
+        3.9052000045776367
+      ],
+      "eulerAngles": [
+        -0.0,
+        45.000118255615234,
+        0.0
+      ],
+      "lossyScale": [
+        0.23441894352436066,
+        0.2344188243150711,
+        0.23441894352436066
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_decorative_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.400000095367432,
+        0.526699960231781,
+        3.959199905395508
+      ],
+      "eulerAngles": [
+        -0.0,
+        29.9999942779541,
+        0.0
+      ],
+      "lossyScale": [
+        0.1625744253396988,
+        0.1625744253396988,
+        0.1625744253396988
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -5.293399810791016,
+        0.5263000130653381,
+        3.902400016784668
+      ],
+      "eulerAngles": [
+        -0.0,
+        75.00003814697266,
+        0.0
+      ],
+      "lossyScale": [
+        0.5549451112747192,
+        0.554945170879364,
+        0.5549451112747192
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.4149999618530273,
+        0.2619999647140503,
+        8.338000297546387
+      ],
+      "eulerAngles": [
+        -0.0,
+        119.99994659423828,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        -5.011000156402588,
+        4.166999816894531,
+        5.939000129699707
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_ceiling_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -4.781000137329102,
+        0.25,
+        4.360000133514404
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        0.8999999761581421,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_18_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.9820001125335693,
+        -0.12700000405311584,
+        -1.0080000162124634
+      ],
+      "eulerAngles": [
+        -0.0,
+        285.0000305175781,
+        0.0
+      ],
+      "lossyScale": [
+        -0.25666314363479614,
+        0.25666311383247375,
+        0.25666314363479614
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.805999994277954,
+        -0.07999999821186066,
+        1.6230000257492065
+      ],
+      "eulerAngles": [
+        350.33428955078125,
+        240.71206665039062,
+        350.8732604980469
+      ],
+      "lossyScale": [
+        0.2913326621055603,
+        0.29133251309394836,
+        0.2913327217102051
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.236000061035156,
+        -0.11100000143051147,
+        1.031000018119812
+      ],
+      "eulerAngles": [
+        358.19189453125,
+        270.17584228515625,
+        18.680105209350586
+      ],
+      "lossyScale": [
+        0.6331234574317932,
+        0.6331220865249634,
+        0.6331232786178589
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.7790000438690186,
+        -0.17000000178813934,
+        0.029999999329447746
+      ],
+      "eulerAngles": [
+        2.3265332856681198e-05,
+        285.00018310546875,
+        352.6380615234375
+      ],
+      "lossyScale": [
+        0.4833592474460602,
+        0.4833585023880005,
+        0.4833593964576721
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.3399999141693115,
+        -0.009999990463256836,
+        3.5759999752044678
+      ],
+      "eulerAngles": [
+        -0.0,
+        45.00004577636719,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_lamp_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.3399999141693115,
+        -0.009999990463256836,
+        8.354999542236328
+      ],
+      "eulerAngles": [
+        -0.0,
+        134.99996948242188,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000028610229492,
+        1.0,
+        1.0000028610229492
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_lamp_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.374000072479248,
+        -0.009999990463256836,
+        3.5980000495910645
+      ],
+      "eulerAngles": [
+        -0.0,
+        315.00030517578125,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000009536743164,
+        1.0,
+        1.0000009536743164
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_lamp_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.3359999656677246,
+        -0.009999990463256836,
+        8.352999687194824
+      ],
+      "eulerAngles": [
+        -0.0,
+        225.0003662109375,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000008344650269,
+        1.0,
+        1.0000008344650269
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_lamp_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.12099999934434891,
+        -4.760000228881836
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_lamp_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.6823999881744385,
+        -4.849800109863281
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.6430000066757202,
+        -4.841000080108643
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.7210000157356262,
+        -4.838000297546387
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.7730000019073486,
+        -4.827000141143799
+      ],
+      "eulerAngles": [
+        -0.0,
+        123.81074523925781,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        0.5,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9720001220703125,
+        0.6340000033378601,
+        -5.210000991821289
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101008_vase_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.8420000076293945,
+        0.793999969959259,
+        -4.359001159667969
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.7361384630203247,
+        0.7361384630203247,
+        0.7361384630203247
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_lamp_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9260001182556152,
+        0.8273999691009521,
+        -4.828999996185303
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_plate_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.8792002201080322,
+        0.8269999623298645,
+        -4.878300189971924
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.9776999950408936,
+        0.8269999623298645,
+        -4.878300189971924
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.973400115966797,
+        0.8269999623298645,
+        -4.788400173187256
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.877700090408325,
+        0.8285999894142151,
+        -4.7860002517700195
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.715000152587891,
+        -0.43700000643730164,
+        0.921999990940094
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_plant_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.4539999961853027,
+        0.20000000298023224,
+        -2.9553000926971436
+      ],
+      "eulerAngles": [
+        -0.0,
+        345.0000305175781,
+        0.0
+      ],
+      "lossyScale": [
+        1.2297993898391724,
+        1.2297999858856201,
+        1.2297993898391724
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_hydrangea_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.843000054359436,
+        0.10700000077486038,
+        -3.3580000400543213
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_table_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.121999979019165,
+        0.10999999940395355,
+        -3.063999891281128
+      ],
+      "eulerAngles": [
+        -0.0,
+        29.6195011138916,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_tiger_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.1649998426437378,
+        0.08500000834465027,
+        -3.2909998893737793
+      ],
+      "eulerAngles": [
+        -0.0,
+        345.0000305175781,
+        0.0
+      ],
+      "lossyScale": [
+        0.8851402401924133,
+        0.8851402401924133,
+        0.8851402401924133
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.01200008392334,
+        0.10000000149011612,
+        -5.577000141143799
+      ],
+      "eulerAngles": [
+        -0.0,
+        320.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.867000102996826,
+        0.10400000214576721,
+        -5.4079999923706055
+      ],
+      "eulerAngles": [
+        -0.0,
+        24.999996185302734,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        0.4569999873638153,
+        0.10999999940395355,
+        -5.923999786376953
+      ],
+      "eulerAngles": [
+        -0.0,
+        355.9303894042969,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_screen_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        0.014000000432133675,
+        4.164999961853027,
+        -4.556000232696533
+      ],
+      "eulerAngles": [
+        -0.0,
+        4.131893634796143,
+        0.0
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_ceiling_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -0.02160000056028366,
+        2.8989999294281006,
+        -4.061699867248535
+      ],
+      "eulerAngles": [
+        340.8841552734375,
+        334.5074768066406,
+        350.99273681640625
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_panda_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.0673000812530518,
+        0.5806000232696533,
+        -3.421600103378296
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_cup_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.8420000076293945,
+        0.5857999920845032,
+        -3.6740000247955322
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_windmill_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.7393622398376465,
+        0.10740000009536743,
+        -3.8484549522399902
+      ],
+      "eulerAngles": [
+        -0.0,
+        5.1226412324467674e-05,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_doll_bun_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.8389999866485596,
+        0.07000000029802322,
+        -4.697000026702881
+      ],
+      "eulerAngles": [
+        -0.0,
+        315.0000305175781,
+        0.0
+      ],
+      "lossyScale": [
+        0.7336790561676025,
+        0.7336788773536682,
+        0.7336790561676025
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.6380000114440918,
+        0.05357800051569939,
+        -5.256999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.8909568190574646,
+        0.8909568190574646,
+        0.8909568190574646
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_kungfu_bamboo_shoot_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.9470000267028809,
+        -0.003000000026077032,
+        -5.056000232696533
+      ],
+      "eulerAngles": [
+        0.4123001992702484,
+        340.9389953613281,
+        2.459394693374634
+      ],
+      "lossyScale": [
+        1.0,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.4474999904632568,
+        0.6266000270843506,
+        -3.5153000354766846
+      ],
+      "eulerAngles": [
+        -0.0,
+        320.0,
+        270.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bingtanghulu_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.4776999950408936,
+        0.6269999742507935,
+        -3.650599956512451
+      ],
+      "eulerAngles": [
+        -0.0,
+        316.9325866699219,
+        270.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.000000238418579,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bingtanghulu_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.9638999700546265,
+        0.5965999960899353,
+        -3.1347999572753906
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.6754690408706665,
+        0.6754690408706665,
+        0.6754690408706665
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        2.0002999305725098,
+        0.597599983215332,
+        -3.1977999210357666
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.9041332006454468,
+        0.9041332006454468,
+        0.9041332006454468
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.9485000371932983,
+        0.5996999740600586,
+        -3.2632999420166016
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0746526718139648,
+        1.0746526718139648,
+        1.0746526718139648
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.9048999547958374,
+        0.59579998254776,
+        -3.1877999305725098
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        0.8998299837112427,
+        0.8998299837112427,
+        0.8998299837112427
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_pastry_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.7089999914169312,
+        0.5867999792098999,
+        -3.3680999279022217
+      ],
+      "eulerAngles": [
+        -0.0,
+        55.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_plate_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        1.9509999752044678,
+        0.5907999873161316,
+        -3.2035999298095703
+      ],
+      "eulerAngles": [
+        -0.0,
+        55.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        0.8816808462142944
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_plate_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        0.16099999845027924,
+        0.10300000011920929,
+        -4.131999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_carpet_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.298999786376953,
+        -0.21400000154972076,
+        2.2669999599456787
+      ],
+      "eulerAngles": [
+        -0.0,
+        105.00003814697266,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.6019999980926514,
+        -0.3100000023841858,
+        -0.11800000071525574
+      ],
+      "eulerAngles": [
+        -0.0,
+        195.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000016689300537,
+        1.0,
+        1.0000016689300537
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.927000045776367,
+        -0.17800000309944153,
+        -0.6690000295639038
+      ],
+      "eulerAngles": [
+        325.552490234375,
+        4.08059024810791,
+        355.38726806640625
+      ],
+      "lossyScale": [
+        1.0000014305114746,
+        0.9999999403953552,
+        1.0000015497207642
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_sofa_bamboo_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        4.008999824523926,
+        -0.0989999994635582,
+        1.9019999504089355
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.344442367553711,
+        1.344442367553711,
+        1.344442367553711
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_rockery_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.937999963760376,
+        -0.08900000154972076,
+        1.6959999799728394
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.000244140625,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000011920928955,
+        1.8674999475479126,
+        1.0000011920928955
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.089000225067139,
+        0.017000000923871994,
+        2.375999927520752
+      ],
+      "eulerAngles": [
+        1.0672170702719086e-07,
+        270.0,
+        357.80621337890625
+      ],
+      "lossyScale": [
+        1.4689971208572388,
+        1.4689956903457642,
+        1.4689960479736328
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.9210000038146973,
+        -0.16099999845027924,
+        0.36899998784065247
+      ],
+      "eulerAngles": [
+        1.481215238571167,
+        270.2405090332031,
+        356.7143859863281
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0,
+        1.0000005960464478
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_rockery_08_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.6689999103546143,
+        -0.05700000002980232,
+        2.1089999675750732
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0001220703125,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_rockery_08_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.10699987411499,
+        -0.05299999937415123,
+        -0.10199999809265137
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.8896458745002747
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        1.0,
+        0.9999994039535522
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.4120001792907715,
+        -0.03500000014901161,
+        1.2330000400543213
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        -1.0000011920928955,
+        1.0,
+        1.0000011920928955
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_jinghuazhou_props_101010_rockery_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.13700008392334,
+        0.10100001096725464,
+        -1.7760000228881836
+      ],
+      "eulerAngles": [
+        -0.0,
+        300.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_basket_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.341000080108643,
+        0.6851000189781189,
+        -2.473400115966797
+      ],
+      "eulerAngles": [
+        -0.0,
+        322.54229736328125,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.294300079345703,
+        0.4794999957084656,
+        -2.4260001182556152
+      ],
+      "eulerAngles": [
+        -0.0,
+        262.310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.1413992643356323,
+        1.1413999795913696,
+        1.1413992643356323
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.292900085449219,
+        0.5983999967575073,
+        -3.8989999294281006
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0001220703125,
+        0.0
+      ],
+      "lossyScale": [
+        1.2396013736724854,
+        0.8667399883270264,
+        1.177983045578003
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.285600185394287,
+        0.48100000619888306,
+        -2.8060998916625977
+      ],
+      "eulerAngles": [
+        -0.0,
+        78.54891204833984,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        0.5318715572357178,
+        1.1347484588623047
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_04_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.337700366973877,
+        0.6004999876022339,
+        -2.417099952697754
+      ],
+      "eulerAngles": [
+        -0.0,
+        269.99993896484375,
+        0.0
+      ],
+      "lossyScale": [
+        1.1827014684677124,
+        1.1827000379562378,
+        1.1827014684677124
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_05_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.26200008392334,
+        0.48399999737739563,
+        -3.910799980163574
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.0877574682235718,
+        1.539980411529541,
+        1.484322428703308
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.298999786376953,
+        0.5870000123977661,
+        -2.825000047683716
+      ],
+      "eulerAngles": [
+        1.7587585716682952e-06,
+        251.09425354003906,
+        179.99969482421875
+      ],
+      "lossyScale": [
+        1.0153135061264038,
+        0.6173240542411804,
+        1.0000003576278687
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.3134000301361084,
+        0.29109999537467957,
+        -3.7715001106262207
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        351.7265625
+      ],
+      "lossyScale": [
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.632200002670288,
+        0.2930000126361847,
+        -3.7607998847961426
+      ],
+      "eulerAngles": [
+        2.1344342258089455e-06,
+        93.90457916259766,
+        9.432730674743652
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.5039000511169434,
+        0.2935999929904938,
+        -3.5917000770568848
+      ],
+      "eulerAngles": [
+        -3.2016512818699994e-07,
+        30.000001907348633,
+        353.8780822753906
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_crayon_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.5190000534057617,
+        0.13699999451637268,
+        -3.7820000648498535
+      ],
+      "eulerAngles": [
+        -0.0,
+        345.0000305175781,
+        0.0
+      ],
+      "lossyScale": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_cushion_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        4.050000190734863,
+        0.10700000077486038,
+        -3.0739998817443848
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_desk_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        4.050000190734863,
+        0.10700000077486038,
+        -3.0739998817443848
+      ],
+      "eulerAngles": [
+        2.5044785161298933e-06,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101008_desk_01_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.8675999641418457,
+        0.3790999948978424,
+        -2.5836000442504883
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        3.865999937057495,
+        0.3781000077724457,
+        -2.884000062942505
+      ],
+      "eulerAngles": [
+        -0.0,
+        285.00018310546875,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.191999912261963,
+        0.10781830549240112,
+        -1.7310508489608765
+      ],
+      "eulerAngles": [
+        1.8337314128875732,
+        284.9093322753906,
+        350.8426513671875
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_decorative_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.164999961853027,
+        0.5680000185966492,
+        -3.380000114440918
+      ],
+      "eulerAngles": [
+        32.68911361694336,
+        356.6570739746094,
+        359.0932922363281
+      ],
+      "lossyScale": [
+        -1.0,
+        1.0000001192092896,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_02_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.33050012588501,
+        0.4805999994277954,
+        -3.584199905395508
+      ],
+      "eulerAngles": [
+        -0.0,
+        188.7865753173828,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000004768371582,
+        1.0,
+        1.0000004768371582
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_03_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.253500461578369,
+        0.6883000135421753,
+        -3.931299924850464
+      ],
+      "eulerAngles": [
+        -0.0,
+        98.61886596679688,
+        0.0
+      ],
+      "lossyScale": [
+        1.042184829711914,
+        0.6385692358016968,
+        1.2604049444198608
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_book_06_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.00600004196167,
+        0.10599999874830246,
+        -3.186000108718872
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_carpet_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.116000175476074,
+        0.5008999705314636,
+        -1.694100022315979
+      ],
+      "eulerAngles": [
+        8.251202583312988,
+        8.195688678824808e-06,
+        91.6598129272461
+      ],
+      "lossyScale": [
+        1.15460205078125,
+        1.0000001192092896,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_scroll_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.2708001136779785,
+        0.4927000105381012,
+        -1.7226999998092651
+      ],
+      "eulerAngles": [
+        28.306739807128906,
+        3.543541431427002,
+        86.96695709228516
+      ],
+      "lossyScale": [
+        1.0059007406234741,
+        1.0059014558792114,
+        1.0059000253677368
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_scroll_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.212299823760986,
+        0.42989999055862427,
+        -1.8240000009536743
+      ],
+      "eulerAngles": [
+        339.4075622558594,
+        6.177162170410156,
+        82.4821548461914
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        0.9999999403953552
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_scroll_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.14870023727417,
+        0.4187999963760376,
+        -1.8451000452041626
+      ],
+      "eulerAngles": [
+        351.5972900390625,
+        6.095668315887451,
+        95.47894287109375
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0000003576278687,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_scroll_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.295000076293945,
+        0.7379999756813049,
+        -3.9149999618530273
+      ],
+      "eulerAngles": [
+        -0.0,
+        284.99945068359375,
+        0.0
+      ],
+      "lossyScale": [
+        1.0000001192092896,
+        1.0,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_herofurniture_101008_books_toy_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 2,
+      "isTerrain": false,
+      "convex": true,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Dirt",
+      "position": [
+        3.6500000953674316,
+        0.05800000578165054,
+        0.9340063333511353
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_home_101010_sand_01_collision.asset"
+      ]
+    }
+  ]
+}

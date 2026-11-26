@@ -1,0 +1,27 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+
+enum CollectionHandbookType {
+  CHT_NONE = 0;
+  CHT_HERO = 1;
+  CHT_MOUNT = 2;
+  CHT_VEHICLE = 3;
+  CHT_SOUL_ESSENCE = 4;
+  CHT_EQUIPMENT = 5;
+  CHT_ENEMY = 6;
+}
+
+message CollectionHandbookInfo {
+  optional uint32 type = 1;
+  optional uint32 id = 2;
+  optional uint64 first_get_time = 3;
+}
+
+message EnemyHandbookInfo {
+  optional uint32 enemy_id = 1;
+  optional bool discovered = 2;
+  optional uint64 kill_count = 3;
+}

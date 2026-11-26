@@ -1,0 +1,3214 @@
+{
+  "type": "ColliderConfigData2SOData",
+  "version": 1,
+  "blockSize": 2,
+  "maxLoadedBoxColliderNum": 64,
+  "maxLoadedSphereColliderNum": 0,
+  "maxLoadedCapsuleColliderNum": 0,
+  "existBlocksCount": 0,
+  "resultBlocksCount": 0,
+  "colliderInfosCount": 75,
+  "meshNames": [
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_0.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_dualtrislope.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_complex_shape.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_concavesteps.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope4.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest3.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest2.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest1.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stair_03_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stair_03_ikcol.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stairs_01_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stairs_01_ikcol.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_02_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_02_ikcol.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_03_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_03_ikcol.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_forestfield_stair_07_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_forestfield_stair_07_ik_col.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_01_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_02_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_01_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_01_ik_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_02_collision.asset",
+    "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_02_ik_collision.asset"
+  ],
+  "soundNames": [
+    "Rock",
+    "Wood",
+    "Reverb_T",
+    "Default"
+  ],
+  "colliders": [
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_0_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_1_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_2_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_0.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 1,
+      "isTerrain": true,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -128.0,
+        -99.5,
+        -128.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/StreamingScene/unity_battle_test_art/Visible/TerrainRenderer/ast_terrain_0_0_collison_3_3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        256.0,
+        1.0,
+        256.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        32.83984375,
+        1.0,
+        8.71923828125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        32.839942932128906,
+        1.0,
+        3.4299802780151367
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        32.83984375,
+        1.0,
+        -1.47021484375
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        41.7197265625,
+        1.0,
+        -1.33740234375
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        4.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        18.2294921875,
+        1.0,
+        -1.47021484375
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        32.83984375,
+        1.0,
+        13.62939453125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        32.83984375,
+        1.0,
+        18.81005859375
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        1.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        35.689453125,
+        1.0,
+        8.72998046875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        35.689453125,
+        1.0,
+        3.45947265625
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        35.689453125,
+        1.0,
+        -1.46044921875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        44.5703125,
+        1.0,
+        -1.32763671875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        5.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        14.1796875,
+        1.0,
+        -20.85986328125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        35.689453125,
+        1.0,
+        13.64013671875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        35.689453125,
+        1.0,
+        18.81982421875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        2.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        38.669921875,
+        1.0,
+        3.45947265625
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        38.669921875,
+        1.0,
+        8.72998046875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        38.669921875,
+        1.0,
+        -1.46044921875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        47.5498046875,
+        1.0,
+        -1.32763671875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        6.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        21.208984375,
+        1.0,
+        -1.46044921875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        15.3095703125,
+        1.0,
+        -1.46044921875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        29.859375,
+        1.0,
+        -20.88720703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        6.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        26.87890625,
+        1.0,
+        -20.90966796875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        23.9794921875,
+        1.0,
+        -20.88720703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        6.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        17.119140625,
+        1.0,
+        -20.88720703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        6.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        11.240234375,
+        1.0,
+        -20.88720703125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        6.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        38.669921875,
+        1.0,
+        13.64013671875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        38.669921875,
+        1.0,
+        18.81982421875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_cube.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -76.5,
+        1.0,
+        -43.56999969482422
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_dualtrislope.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -26.399999618530273,
+        0.6000000238418579,
+        -67.5
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0,
+        0.0
+      ],
+      "lossyScale": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_complex_shape.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -19.419921875,
+        0.5,
+        -47.14013671875
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        2.000000476837158,
+        2.0,
+        2.000000476837158
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_concavesteps.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        10.69970703125,
+        0.5,
+        -47.3505859375
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope4.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -3.06982421875,
+        0.5,
+        -47.72998046875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -9.8798828125,
+        0.5,
+        -48.1044921875
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.1298828125,
+        0.5,
+        -47.68994140625
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_trislope3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        11.43017578125,
+        2.609999895095825,
+        -37.70578384399414
+      ],
+      "eulerAngles": [
+        82.6895751953125,
+        180.0,
+        180.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0000001192092896,
+        1.0000001192092896
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest3.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        4.31005859375,
+        2.630000114440918,
+        -37.75
+      ],
+      "eulerAngles": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.000000238418579,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest2.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -2.7099609375,
+        0.5,
+        -37.87158203125
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_steptest1.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -29.81005859375,
+        0.5,
+        -50.56005859375
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        5.000000953674316,
+        3.0,
+        3.0000009536743164
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_concavesteps.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -44.0,
+        0.5,
+        -56.0
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        10.000001907348633,
+        3.0,
+        3.0000009536743164
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_test_concavesteps.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -88.22322082519531,
+        0.49999988079071045,
+        18.255224227905273
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.00013732910156,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stair_03_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -88.22322082519531,
+        0.49999988079071045,
+        18.255224227905273
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.00013732910156,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stair_03_ikcol.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -89.91000366210938,
+        0.5,
+        79.3684310913086
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stairs_01_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -89.91000366210938,
+        0.5,
+        79.3684310913086
+      ],
+      "eulerAngles": [
+        -0.0,
+        270.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonborndungeon_stairs_01_ikcol.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -92.0999984741211,
+        0.11807417869567871,
+        31.200000762939453
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_02_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -92.0999984741211,
+        0.11807417869567871,
+        31.200000762939453
+      ],
+      "eulerAngles": [
+        -0.0,
+        180.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_02_ikcol.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -91.47254180908203,
+        0.5000017881393433,
+        43.851436614990234
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_03_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -91.47254180908203,
+        0.5000017881393433,
+        43.851436614990234
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_dragonbornruin_city_05_stairs_03_ikcol.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -98.02474212646484,
+        -2.2780909538269043,
+        58.259578704833984
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.9996566772461,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_forestfield_stair_07_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 256,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -98.02474212646484,
+        -2.2780909538269043,
+        58.259578704833984
+      ],
+      "eulerAngles": [
+        -0.0,
+        89.9996566772461,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_forestfield_stair_07_ik_col.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 0,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -94.0,
+        0.5880550742149353,
+        96.69999694824219
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 0,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -94.0,
+        0.5880550742149353,
+        96.69999694824219
+      ],
+      "eulerAngles": [
+        2.5044780613825424e-06,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_01_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 0,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -94.14387512207031,
+        1.3192524909973145,
+        103.34468841552734
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 0,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Rock",
+      "position": [
+        -94.14387512207031,
+        1.3192524909973145,
+        103.34468841552734
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_orctribes_stone_stairs_01_02_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -90.3574447631836,
+        0.5008566975593567,
+        111.8772964477539
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_01_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -90.3574447631836,
+        0.5008566975593567,
+        111.8772964477539
+      ],
+      "eulerAngles": [
+        2.5044785161298933e-06,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_01_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -90.79935455322266,
+        0.4999980926513672,
+        119.04097747802734
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_02_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 2,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 24,
+      "attribBits": 0,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": false,
+      "collisionForceBehavior": 0,
+      "soundName": "Wood",
+      "position": [
+        -90.79935455322266,
+        0.4999980926513672,
+        119.04097747802734
+      ],
+      "eulerAngles": [
+        -0.0,
+        90.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.000000238418579,
+        1.0,
+        1.000000238418579
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lodMeshes": [
+        "Assets/ResourcesAssets/Scene/Standalone/CommonResource/Mesh/ast_fbx_windbreakrock_platform_staircase_02_ik_collision.asset"
+      ]
+    },
+    {
+      "colliderType": 0,
+      "direction": 0,
+      "colliderCategory": 1,
+      "radius": 0.0,
+      "height": 0.0,
+      "layer": 0,
+      "attribBits": 4,
+      "isTerrain": false,
+      "convex": false,
+      "isTrigger": true,
+      "collisionForceBehavior": 0,
+      "soundName": "",
+      "position": [
+        -12.300000190734863,
+        9.600000381469727,
+        -72.5999984741211
+      ],
+      "eulerAngles": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "lossyScale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "lodMeshes": []
+    }
+  ]
+}

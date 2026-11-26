@@ -1,0 +1,1908 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+
+enum BattleType {
+  BT_SINGLE = 0;
+  BT_TEAM = 1;
+}
+
+enum BattleEntryType {
+  BET_COMPAIGN = 1;
+  BET_ROUGUE = 2;
+  BET_TOWER = 3;
+  BET_INTERIMER = 4;
+  BET_BATTLE_COMPAIGN = 5;
+}
+
+enum BattleEnemyLevelPolicyType {
+  BELPT_WORLD_DIFFICULT = 1;
+  BELPT_FIX = 2;
+  BELPT_DUNGEON = 3;
+  BELPT_TASK = 4;
+}
+
+enum WorldMapActionType {
+  WMAT_JUMP = 1;
+  WMAT_DASH = 2;
+  WMAT_SKILL = 3;
+}
+
+enum FightObjType {
+  FO_None = 0;
+  FO_Hero = 1;
+  FO_Pet = 2;
+  FO_Monster = 3;
+  FO_Task_Monster = 4;
+  FO_Trial_Hero = 5;
+  FO_Puzzle_Obj = 6;
+  FO_Puzzle_Monster = 7;
+  FO_Tranform = 8;
+  FO_Trial_Pet = 9;
+  FO_Transform_Pet = 14;
+  FO_KiboDuel_Trial_Pet = 15;
+  FO_Bullet = 16;
+  FO_Summoner = 17;
+  FO_Rogue_Hero = 18;
+  FO_Rogue_Pet = 19;
+  FO_KiboDuel_Pet = 20;
+  FO_KiboDuel_Tower = 21;
+  FO_KiboDuel_ThisClam = 22;
+  FO_Bot_Hero = 23;
+  FO_Player = 24;
+  FO_MobMonster = 25;
+  FO_MapItem = 26;
+  FO_Copy_Hero = 27;
+  FO_Party_KiboCard = 28;
+  FO_Dungeon_Item = 29;
+  FO_Abyss_Hero = 30;
+  FO_Abyss_Pet = 31;
+  FO_Vehicle = 32;
+}
+
+enum FightObjSourceType {
+  FOST_WORLD = 0;
+  FOST_TASK = 1;
+}
+
+enum SkillResultType {
+  SRT_DAMAGE = 1;
+  SRT_HEAL = 2;
+  SRT_BUFF = 3;
+}
+
+enum FightObjState {
+  FOS_Normal = 1;
+  FOS_Fight = 2;
+  FOS_Reset = 3;
+}
+
+enum SkillCastMask {
+  SkillCastMask_None = 0;
+  SkillCastMask_BreakCombine = 1;
+}
+
+enum HeroAttrModuleType {
+  HAMT_HERO_BASIC = 0;
+  HAMT_SOULESSENCE = 1;
+  HAMT_ORNAMENT = 2;
+  HAMT_WORLD_BUFF = 3;
+  HAMT_PET_INHERENT = 4;
+  HAMT_PET_GEN = 5;
+  HAMT_PET_SPEED = 6;
+  HAMT_ELEMENT = 7;
+  HAMT_GLOBAL_BONUS = 8;
+  HAMT_HERO_PLAYBALE = 9;
+  HAMT_HERO_GRADE = 10;
+  HAMT_PET_FAVOR = 11;
+  HAMT_HOME_TOTEM = 12;
+}
+
+enum ModuleGamingType {
+  MGT_WORLD_BATTLE = 0;
+  MGT_KIBO_DUEL = 1;
+}
+
+enum BuffOperator {
+  BuffOpe_Add = 1;
+  BuffOpe_Del = 2;
+  BuffOpe_Chg = 3;
+  BuffOpe_RND = 4;
+  BuffOpe_LOG = 5;
+  BuffOpe_CleanData = 6;
+  BuffOpe_Combine = 7;
+  BuffOpe_DotDoExecute = 8;
+  BuffOpe_DotDoEnd = 9;
+  BuffOpe_RemoteAdd = 10;
+  BuffOpe_BornElement = 11;
+  BuffOpe_RemoteDel = 12;
+}
+
+enum SkillVerifyType {
+  SkillVerifyType_None = 0;
+  SkillVerifyType_Skill = 1;
+  SkillVerifyType_Elem = 2;
+  SkillVerifyType_Bullet = 3;
+  SkillVerifyType_Summon = 4;
+  SkillVerifyType_Behavior = 5;
+  SkillVerifyType_System = 6;
+  SkillVerifyType_GM = 7;
+  SkillVerifyType_HeroGrade = 8;
+  SkillVerifyType_Equip = 9;
+  SkillVerifyType_SMonster = 10;
+  SkillVerifyType_MapItem = 11;
+  SkillVerifyType_SAdd = 12;
+  SkillVerifyType_SWaitClient = 13;
+}
+
+enum FightFinishStatus {
+  FFS_Success = 0;
+  FFS_Fail = 1;
+  FFS_Escape = 2;
+  FFS_Timeout = 3;
+}
+
+enum FightRewardReason {
+  FRR_Kill = 0;
+  FRR_Catch = 1;
+}
+
+enum HeroBattleInfoSyncReason {
+  HBISR_COMMON = 0;
+  HBISR_TRANS_POINT = 1;
+  HBISR_ACED = 2;
+  HBISR_CHARGE = 3;
+  HBISR_DUNGEON_ENTRUST = 4;
+  HBISR_FSM_FIGHT_TO_NORMAL = 5;
+}
+
+enum GetCatchPetInfoReason {
+  GCPIR_SCAN = 1;
+  GCPIR_CATCH = 2;
+}
+
+enum BattleSkillOp {
+  RELEASE = 1;
+  CHANGE_CD = 2;
+  STOP = 3;
+  INTERUPT = 4;
+}
+
+enum BattleEntityOp {
+  ADD = 1;
+  DEAD = 2;
+  DEL = 3;
+}
+
+enum DamageTagMask {
+  DamageTagMask_None = 0;
+  DamageTagMask_Heal = 1;
+  DamageTagMask_Critical = 2;
+  DamageTagMask_BreakCombine = 4;
+}
+
+enum SummonType {
+  monster = 1;
+  item = 2;
+  independent = 3;
+  kibo_pet = 4;
+  kibo_monster = 5;
+}
+
+enum DungeonItemType {
+  DIT_INVALID = 0;
+  DIT_PARTY_KIBO_CARD = 1;
+}
+
+enum EEntityScene {
+  None = 0;
+  Battle = 1;
+  World = 2;
+  BattlePerform = 3;
+}
+
+enum ElementSwapSource {
+  ESS_DEFAULT = 0;
+  ESS_SERVER = 1;
+}
+
+enum ElementSyncReason {
+  ESR_None = 0;
+  ESR_HeroGrade = 1;
+  ESR_EnterMap = 2;
+  ESR_ChangeGroup = 3;
+}
+
+enum BlackboardValueType {
+  Int = 0;
+  Float = 1;
+  Bool = 2;
+  Vector3 = 3;
+  Entity = 4;
+}
+
+enum ElemSourceBehaviorType {
+  ElemSourceBehaviorType_None = 0;
+  ElemSourceBehaviorType_SkillId = 1;
+  ElemSourceBehaviorType_SkillIndex = 2;
+  ElemSourceBehaviorType_ElemConfigId = 3;
+  ElemSourceBehaviorType_BulletUid = 4;
+}
+
+enum BuffInfoMask {
+  BuffInfoMask_None = 0;
+  BuffInfoMask_IsBreak = 1;
+}
+
+message BattleContext {
+  optional uint32 conf_id = 1;
+  optional uint32 type = 2;
+  optional uint32 entry = 3;
+  optional bool in_battle = 4;
+  optional uint32 battle_id = 5;
+  optional uint32 tower_id = 7;
+  optional uint32 order = 8;
+  optional uint32 start_time = 9;
+  optional bool backstab = 10;
+  optional uint32 rogue = 11;
+  optional uint32 battle_campaign_obj = 12;
+}
+
+message FightSoulEssenceInfo {
+  optional uint32 wid = 1;
+  optional cs.FightAttr attrs = 2;
+  optional uint32 pos = 3;
+  optional uint32 wguid = 4;
+  optional uint32 level = 5;
+  optional uint32 advance = 6;
+  optional uint32 rank = 7;
+  optional cs.HeroSkillInfos skills = 8;
+}
+
+message FightWeaponAppInfo {
+  optional uint32 id = 1;
+}
+
+message FightOrnamentInfo {
+  optional uint32 id = 1;
+  optional cs.FightAttr attrs = 2;
+  optional cs.FightAttr main_attrs = 3;
+}
+
+message FightOrnamentSuitInfo {
+  optional cs.FightAttr attrs = 1;
+  optional cs.HeroSkillInfos skills = 2;
+}
+
+message FightHeroInfo {
+  optional uint32 hero_guid = 1;
+  optional uint32 hero_conf_id = 2;
+  optional cs.FightSoulEssenceInfo winfo = 3;
+  optional cs.FightPetInfo pinfo = 4;
+  optional uint32 strategy = 5;
+  optional cs.FightAttr attrs = 6;
+  optional uint32 hp = 7;
+  optional uint32 sp = 8;
+  optional uint32 lv = 9;
+  optional uint32 rank = 10;
+  optional uint32 star = 11;
+  optional cs.WardrobeInfo wardrobeinfos = 12;
+  repeated cs.FightOrnamentInfo oinfo = 13;
+  optional cs.FightWeaponAppInfo wainfo = 14;
+  optional cs.FightOrnamentSuitInfo suitSkills = 15;
+  repeated uint32 star_gifts = 16;
+  optional uint32 favor_lv = 17;
+  optional cs.HeroSkillInfos skills = 18;
+  optional uint32 time = 19;
+  optional cs.FightAttr buffs = 20;
+}
+
+message FightPetInfo {
+  optional bytes pet_name = 1;
+  optional uint32 lv = 2;
+  optional uint32 config_id = 3;
+  optional uint32 rank = 4;
+  repeated cs.PetSkillInfo inherent_skills = 5;
+  repeated cs.HeroSkillInfo gene_skills = 6;
+  optional cs.FightAttr attrs = 7;
+  optional uint32 guid = 8;
+}
+
+message FightEntity {
+  optional uint32 pid = 1;
+  repeated cs.FightHeroInfo heros = 2;
+  optional uint32 control = 3;
+}
+
+message FightInfo {
+  repeated cs.FightEntity entities = 1;
+}
+
+message CSBattleCreate {
+  optional uint32 conf_id = 1;
+  optional uint32 debug_arg = 2;
+  optional uint32 type = 4;
+  optional uint32 entry = 5;
+  optional uint32 tower_id = 7;
+  optional uint32 order = 8;
+  optional bool backstab = 9;
+  optional uint32 rogue = 10;
+  optional uint32 battle_campaign_obj = 11;
+}
+
+message SCBattleCreate {
+  optional cs.FightInfo bt_info = 1;
+  optional uint32 morale = 2;
+  optional uint32 total_morale = 3;
+  optional uint32 battle_conf_id = 4;
+  repeated cs.BattleFormation battle_fomations = 6;
+  optional uint32 type = 7;
+  optional uint32 battle_id = 8;
+  optional bytes ip = 9;
+  optional uint32 port = 10;
+  optional uint32 multi_player_conf_id = 11;
+  optional uint32 entry = 12;
+  optional uint32 backstab = 13;
+  optional uint32 rogue = 14;
+}
+
+message CSBattleFin {
+  optional uint32 res = 1;
+  repeated cs.GroupHero heros = 2;
+  repeated cs.BattleConditionKill kill_cond = 10;
+}
+
+message BattleConditionKill {
+  optional uint32 id = 1;
+  optional uint32 num = 2;
+}
+
+message SCBattleFin {
+  optional uint32 res = 1;
+  optional cs.Rewards items = 2;
+  optional uint32 player_exp = 3;
+  repeated uint32 conds = 4;
+  optional uint32 mvp_guid = 5;
+  optional uint32 star = 6;
+  optional uint32 morale = 7;
+  optional uint32 total_morale = 8;
+  optional uint32 item_id = 9;
+}
+
+message ObjKey {
+  optional uint32 obj_id = 1;
+  optional uint32 obj_index = 2;
+  optional uint32 group_id = 3;
+  optional uint32 task_id = 4;
+}
+
+message ObjGroupKey {
+  optional uint32 obj_id = 1;
+  optional uint32 battle_group_id = 2;
+  optional uint32 task_id = 3;
+  optional uint32 group_type = 4;
+}
+
+message CatchPetTimes {
+  optional uint32 catch_color = 1;
+  optional uint32 catch_times = 2;
+  optional uint32 player_id = 3;
+}
+
+message MonsterDungeonAttrInfo {
+  optional uint32 dungeon_id = 1;
+  optional uint32 dungeon_group_id = 2;
+}
+
+message FObjInfo {
+  optional uint64 uid = 1;
+  optional cs.FightObjType obj_type = 2;
+  optional uint32 guid = 3;
+  optional uint32 id = 4;
+  optional uint32 level = 5;
+  optional cs.ObjKey obj_key = 6;
+  optional uint32 enemy_pack = 7;
+  repeated uint32 randPropSkills = 40;
+  optional uint32 time = 8;
+  optional uint32 hp = 9;
+  optional uint32 sp = 10;
+  repeated cs.SkillCD skills = 11;
+  repeated cs.BuffInfo buffs = 12;
+  optional cs.MoveInfo move = 13;
+  optional uint32 special = 14;
+  optional cs.BreakVal breakVal = 15;
+  optional uint32 player_id = 16;
+  optional uint32 color = 17;
+  optional uint32 catch_pet_seed = 18;
+  repeated cs.CatchPetTimes catch_pet_times = 19;
+  optional uint32 difficulty_level = 20;
+  optional uint32 pet_len_id = 21;
+  optional uint32 mob_cfg_id = 22;
+  optional uint32 area_id = 23;
+  optional uint32 colorful = 24;
+  optional cs.MonsterDungeonAttrInfo dungeon_attr_info = 25;
+  optional uint32 play_id = 26;
+  repeated uint32 syn_client_elements = 41;
+}
+
+message CSFightInfo {
+  repeated cs.ObjGroupKey objs = 1;
+  repeated cs.ObjKey obj_keys = 2;
+}
+
+message SCFightInfo {
+  optional uint32 battle_id = 1;
+  repeated cs.FObjInfo objs = 2;
+  repeated cs.ObjKey obj_keys = 3;
+  optional uint32 fightStart = 4;
+  optional uint32 ai_player_id = 5;
+}
+
+message FightStateInfo {
+  optional uint64 uuid = 1;
+  optional uint32 state = 2;
+  optional uint32 ai_player_id = 3;
+}
+
+message PlayerStateInfo {
+  optional uint32 state = 1;
+}
+
+message CSFightState {
+  repeated cs.FightStateInfo objs_state = 1;
+  optional cs.PlayerStateInfo player_state = 2;
+}
+
+message HatredData {
+  optional uint64 id = 1;
+  repeated uint64 target_obj_ids = 2;
+  repeated uint32 player_obj_ids = 3;
+}
+
+message CSObjHatredChange {
+  optional bool inc = 1;
+  optional cs.HatredData info = 2;
+  optional bool force_reset = 3;
+}
+
+message SCObjHatredChange {
+  optional bool inc = 1;
+  optional cs.HatredData info = 2;
+}
+
+message CSHatredReset {
+  optional bool is_player = 1;
+  optional uint64 obj_id = 2;
+  optional bool force_reset = 3;
+}
+
+message SCHatredReset {
+  optional bool is_player = 1;
+  optional uint64 obj_id = 2;
+  optional int32 reason = 3;
+}
+
+message CSHatredResetToHome {
+  optional uint64 obj_id = 1;
+  optional bool force_reset = 2;
+}
+
+message SCHatredResetToHome {
+  optional uint64 obj_id = 1;
+}
+
+message SCFightState {
+  repeated cs.FightStateInfo objs_state = 1;
+}
+
+message SCFightBeginTime {
+  optional uint64 uuid = 1;
+  optional uint32 begin_time = 2;
+}
+
+message ShieldInfo {
+  optional uint32 id = 1;
+  optional int32 val = 2;
+}
+
+message HurtInfo {
+  optional uint64 from_id = 1;
+  optional uint64 tar_id = 2;
+  optional uint32 skill_id = 3;
+  optional sint32 hp_change = 4;
+  optional uint32 cur_hp = 5;
+  optional bool hpLocked = 7;
+  repeated cs.ShieldInfo shield_chg = 8;
+  repeated cs.ShieldInfo shield_cur = 9;
+  optional uint32 element_tempId = 10;
+  optional uint32 cur_phase = 11;
+  optional int32 from_sp = 12;
+  optional int32 tar_sp = 13;
+  optional uint64 element_uniqueId = 14;
+  optional int32 from_hp = 15;
+  optional cs.BattleVerifyInfo verify_info = 16;
+  optional int32 delta_sp = 17;
+  optional uint32 dmg_inc_id = 18;
+  optional int32 change_break_val = 19;
+  optional string dps_debug_info = 20;
+  optional sint32 real_damage = 21;
+  optional bool is_break = 22;
+}
+
+message SkillInfo {
+  optional uint32 skill_id = 1;
+  optional sint32 angle = 2;
+  optional sint32 posx = 3;
+  optional sint32 posy = 4;
+  optional sint32 posz = 5;
+  optional int32 slot = 8;
+  optional uint64 begin_time = 9;
+  optional uint64 cd_time_p = 10;
+  optional uint64 lock_id = 11;
+  optional uint32 segment = 12;
+  optional uint32 index = 13;
+  optional uint64 self_cd = 14;
+  optional uint64 public_cd = 15;
+  optional uint64 gcd = 16;
+  optional uint32 cast_mask = 17;
+  optional bool play_timeline = 18;
+}
+
+message SCFightHeroInfoSync {
+  repeated cs.FightHeroInfo heros = 1;
+}
+
+message HeroAttrSubModuleInfo {
+  optional uint32 sub_module_id = 1;
+  optional cs.FightAttr attrs = 2;
+  optional cs.FightSkillInfo skills = 3;
+}
+
+message HeroAttrModuleInfo {
+  optional uint32 module_type = 1;
+  repeated cs.HeroAttrSubModuleInfo sub_modules = 2;
+}
+
+message HeroAttrInfo {
+  optional uint64 hero_guid = 1;
+  optional uint32 hero_conf_id = 2;
+  optional uint32 type = 3;
+  repeated cs.HeroAttrModuleInfo modules = 4;
+}
+
+message PetAttrInfo {
+  optional uint64 guid = 1;
+  optional uint32 conf_id = 2;
+  optional uint32 type = 3;
+  optional uint32 special = 4;
+  optional uint32 color = 5;
+  optional uint32 level = 6;
+  repeated cs.HeroAttrModuleInfo modules = 7;
+}
+
+message SCHeroAttrInfoSync {
+  repeated cs.HeroAttrInfo heros = 1;
+}
+
+message CSSkillRelease {
+  optional uint64 unit_id = 1;
+  optional cs.SkillInfo skill = 2;
+}
+
+message SCSkillRelease {
+  optional uint64 uint_id = 1;
+  optional cs.SkillInfo skill = 2;
+}
+
+message BufChgInfo {
+  optional cs.BuffOperator op = 1;
+  optional uint64 tar_id = 2;
+  optional cs.BuffInfo buff = 3;
+  optional uint32 clientTmpID = 4;
+  optional uint64 uniqueId = 5;
+  optional uint64 parentUniqueId = 6;
+  repeated uint64 op_params = 7;
+  optional cs.BattleVerifyInfo verify_info = 8;
+}
+
+message CSBufChange {
+  repeated cs.BufChgInfo chgInfo = 1;
+}
+
+message SCBufChange {
+  repeated cs.BufChgInfo chgInfo = 1;
+}
+
+message CSCatchPet {
+  optional uint64 tar_id = 1;
+  optional uint32 item_id = 2;
+  optional uint32 day_weather = 3;
+  optional cs.EntityPosition position = 4;
+  optional uint32 catch_key = 5;
+}
+
+message CSCatchPetPlayOver {
+  optional uint64 tar_id = 1;
+  optional uint32 day_weather = 2;
+}
+
+message CSCatchKeyExpireNtf {
+  optional int32 catch_key = 1;
+  optional int32 item_id = 2;
+  optional uint32 error = 3;
+}
+
+message SCCatchPetPlayOver {
+  optional uint64 tar_id = 1;
+}
+
+message SCCatchPet {
+  optional uint64 tar_id = 1;
+  optional bool success = 2;
+  optional uint64 guid = 3;
+  optional float rand_rate = 4;
+  optional cs.Rewards rewards = 5;
+}
+
+message CSCatchPetCard {
+  optional uint64 client_param = 1;
+  optional uint32 item_id = 2;
+  optional bool is_create = 3;
+  optional uint32 catch_key = 4;
+}
+
+message SCCatchPetCard {
+  optional uint32 catch_key = 1;
+  optional uint32 item_id = 2;
+  optional bool is_create = 3;
+  optional uint64 client_param = 4;
+}
+
+message SCFightFinish {
+  optional uint32 status = 1;
+  optional cs.Rewards rewards = 2;
+}
+
+message SCFightReward {
+  optional cs.Rewards rewards = 1;
+  optional uint32 reason = 2;
+  optional cs.Rewards element_rewards = 3;
+  optional uint64 obj_id = 4;
+}
+
+message SPChangeInfo {
+  optional uint32 uid = 1;
+  optional uint32 sp = 2;
+}
+
+message CSSpChange {
+  repeated cs.SPChangeInfo chg_infos = 1;
+}
+
+message SCObjDeadNtf {
+  optional uint64 tar_id = 1;
+}
+
+message BreakVal {
+  optional int32 val = 1;
+  optional uint64 chg_time_p = 3;
+  optional uint32 weak_state = 4;
+  optional int32 max_val = 5;
+  optional uint32 weak_break_times = 6;
+  optional bool use_one_break = 7;
+}
+
+message BreakInfo {
+  optional uint64 tarId = 1;
+  optional cs.BreakVal val = 2;
+  optional uint64 attackerId = 3;
+}
+
+message CSFightBreak {
+  repeated cs.BreakInfo infos = 1;
+}
+
+message SCFightBreak {
+  repeated cs.BreakInfo infos = 1;
+}
+
+message SCFightSkillNtf {
+  repeated cs.SkillCD skills = 1;
+  repeated cs.BuffInfo buffs = 2;
+}
+
+message HeroBattleInfo {
+  optional uint64 guid = 1;
+  optional uint32 conf_id = 2;
+  optional uint32 hp = 3;
+  optional uint32 sp = 4;
+  optional uint32 reason = 5;
+}
+
+message SCHeroBattleInfoSync {
+  optional uint32 pid = 1;
+  repeated cs.HeroBattleInfo infos = 2;
+}
+
+message ObjBattleInfo {
+  optional uint64 uuid = 1;
+  optional uint32 hp = 3;
+  optional uint32 sp = 4;
+  optional uint32 reason = 5;
+  optional uint32 alive_state = 6;
+  optional uint32 rescue_val = 7;
+  optional uint64 final_blow_guid = 8;
+  optional string debug_info = 9;
+}
+
+message SCObjBattleInfoSync {
+  repeated cs.ObjBattleInfo infos = 1;
+}
+
+message CSShieldInfo {
+  optional uint64 uuid = 1;
+  repeated cs.ShieldInfo shield = 2;
+}
+
+message SCShieldInfo {
+  optional uint64 uuid = 1;
+  repeated cs.ShieldInfo shield = 2;
+}
+
+message CSShieldInfoDel {
+  optional uint64 uuid = 1;
+  repeated uint32 shield_id = 2;
+}
+
+message AIOwnerInfo {
+  message OwnerInfo {
+    optional uint64 uuid = 1;
+    optional uint32 owner = 2;
+  }
+  repeated cs.AIOwnerInfo.OwnerInfo infos = 1;
+}
+
+message AITreeInfo {
+  message AIInfo {
+    optional uint64 uuid = 1;
+    repeated uint32 params = 2;
+  }
+  repeated cs.AITreeInfo.AIInfo infos = 1;
+}
+
+message EntityPosition {
+  optional float x = 1;
+  optional float y = 2;
+  optional float z = 3;
+}
+
+message EntityRotation {
+  optional float angle = 1;
+}
+
+message EntityTransform {
+  optional cs.EntityPosition position = 1;
+  optional cs.EntityRotation rotation = 2;
+}
+
+message KiboEntityInfo {
+  optional uint64 entity_id = 1;
+  optional int32 conf_id = 2;
+  optional cs.EntityTransform transform = 3;
+}
+
+message StoryKillReq {
+  repeated uint64 guid = 1;
+}
+
+message FightAttChange {
+  optional uint32 max_hp = 1;
+  optional uint32 over_time = 2;
+  optional uint64 guid = 3;
+  optional bool is_add_max_hp = 4;
+}
+
+message SkillChg {
+  optional uint64 guid = 1;
+  repeated cs.SkillCD skill_info = 2;
+  optional bool force_flush = 3;
+}
+
+message CSGetCatchPetInfo {
+  repeated uint64 tar_id = 1;
+  optional uint32 day_weather = 2;
+  optional uint32 reason = 3;
+  optional uint32 pet_len_id = 4;
+}
+
+message CatchPetInfo {
+  optional uint64 uuid = 1;
+  optional uint32 grade = 2;
+  optional uint32 gene_size = 3;
+  repeated cs.NewGeneInfo gene_infos = 4;
+  optional uint32 rank = 5;
+  repeated cs.CatchPetTimes catch_pet_times = 6;
+  optional uint32 pet_len_id = 7;
+  repeated cs.Comprehension comprehension = 8;
+}
+
+message SCGetCatchPetInfo {
+  repeated cs.CatchPetInfo pets = 1;
+  optional uint32 reason = 2;
+}
+
+message ObjBattlePhaseInfo {
+  optional uint64 uuid = 1;
+  optional uint32 phase = 2;
+  optional uint32 base_hp = 3;
+  optional uint32 extra_hp = 4;
+  optional uint32 max_hp = 5;
+  optional uint64 from_id = 6;
+}
+
+message SCObjBattlePhaseInfoSync {
+  repeated cs.ObjBattlePhaseInfo infos = 1;
+}
+
+message FsmParamChange {
+  optional uint64 targetId = 1;
+  optional string paramName = 2;
+  optional int32 paramType = 3;
+  optional sint32 intValue = 4;
+  optional float floatValue = 5;
+  optional bool boolValue = 6;
+  optional bool triggerValue = 7;
+  optional uint64 customParama = 8;
+  optional uint64 elementUniqueId = 9;
+  optional uint32 paramNameIndex = 10;
+}
+
+message FsmStateChange {
+  optional uint64 targetId = 1;
+  optional int32 sourceStateType = 2;
+  optional int32 targetStateType = 3;
+  optional bytes stateArgs = 4;
+  optional uint64 elementUniqueId = 5;
+}
+
+message FsmChange {
+  optional uint64 targetId = 1;
+  repeated cs.FsmParamChange paramChanges = 2;
+  optional cs.FsmStateChange stateChanges = 3;
+}
+
+message CSFsmInfo {
+  repeated cs.FsmParamChange paramChanges = 1;
+  repeated cs.FsmStateChange stateChanges = 2;
+  repeated string stringMap = 3;
+  repeated cs.FsmChange changes = 4;
+}
+
+message AnimatorInfo {
+  optional uint64 targetId = 1;
+  optional float speed = 2;
+  repeated cs.AnimatorStateInfo stateInfo = 3;
+}
+
+message CSAnimatorSyncInfo {
+  repeated cs.FsmParamChange paramChanges = 1;
+  repeated cs.AnimatorInfo animator_info = 2;
+}
+
+message AnimatorStateInfo {
+  optional int32 layerIndex = 1;
+  optional int32 stateHash = 2;
+  optional float normalizedTime = 3;
+}
+
+message BattleSkillInfo {
+  optional uint64 tar_id = 1;
+  optional uint32 op = 2;
+  optional cs.SkillInfo skill = 3;
+}
+
+message BattleEntityInfo {
+  optional uint64 tar_id = 1;
+  optional uint64 tar_index = 2;
+  optional uint32 op = 3;
+}
+
+message CSBattleInfo {
+  optional uint64 op_time = 1;
+  optional uint64 op_tick = 2;
+  optional cs.BufChgInfo element_info = 3;
+  optional cs.HurtInfo hurt_info = 4;
+  optional cs.BattleSkillInfo skill_info = 5;
+  optional cs.BattleEntityInfo entity_info = 6;
+}
+
+message BattleInfoData {
+  optional cs.BufChgInfo element_info = 1;
+  optional cs.HurtInfo hurt_info = 2;
+  optional cs.CSBattleAttrbuteChange attr_change = 3;
+}
+
+message BattleInfoReduce {
+  optional uint64 base_time = 1;
+  repeated uint64 uint64_dic = 2;
+  repeated cs.BattleInfoData battle_info = 3;
+}
+
+message CSElementInfo {
+  repeated cs.BufChgInfo info = 1;
+  optional uint64 op_time = 2;
+}
+
+message SyncElementInfo {
+  repeated cs.BufChgInfo info = 1;
+  optional uint64 op_time = 2;
+}
+
+message AddBuffInfoData {
+  optional uint32 cfg_id = 1;
+  optional uint64 attacker_id = 2;
+  optional uint64 executor_id = 3;
+  optional uint64 source_id = 4;
+  optional uint64 creator_id = 5;
+  optional uint32 from_type = 6;
+  optional uint32 from_params = 7;
+  optional uint64 uniqueId = 8;
+  optional uint32 collisionType = 9;
+}
+
+message CSAddBuffInfo {
+  repeated cs.BufChgInfo data = 1;
+}
+
+message SCAddBuffInfo {
+  repeated cs.BufChgInfo data = 1;
+}
+
+message BattleAttrValue {
+  optional uint32 attr_type = 1;
+  optional float value = 2;
+  optional uint32 attr_tag = 3;
+}
+
+message BattleAttrbuteChangeInfo {
+  optional uint32 attrId = 1;
+  repeated cs.BattleAttrValue attr_values = 2;
+}
+
+message CSBattleAttrbuteChange {
+  optional uint64 uuid = 1;
+  repeated cs.BattleAttrbuteChangeInfo attrButeInfos = 2;
+}
+
+message SyncBattleAttrbuteChange {
+  optional uint64 uuid = 1;
+  repeated cs.BattleAttrbuteChangeInfo attrButeInfos = 2;
+}
+
+message SCBattleAttrbute {
+  optional uint64 uuid = 1;
+  repeated cs.BattleAttrbuteChangeInfo attrButeInfos = 2;
+}
+
+message SCDamageInfo {
+  optional uint64 from_id = 1;
+  optional uint64 tar_id = 2;
+  optional uint32 val = 3;
+  optional uint32 tar_hp = 5;
+  optional uint32 mask = 6;
+  optional uint32 element_conf_id = 7;
+}
+
+message ElementBaseDataInfo {
+  optional uint32 element_conf_id = 1;
+  optional uint32 layer = 2;
+  optional uint32 run_msec = 3;
+  optional uint32 skill_id = 4;
+  optional uint64 attacker_uid = 5;
+  optional uint64 source_uid = 6;
+  optional uint64 creator_uid = 7;
+  optional uint64 pause_start_time = 8;
+}
+
+message ShieldElementData {
+  optional uint32 shield_val = 1;
+}
+
+message ChangePropertyElementConditionArrayObject {
+  optional uint64 change_value = 1;
+  optional uint64 last_out_put = 2;
+  optional sint32 change_count = 3;
+  optional uint32 layer = 4;
+  optional uint32 index = 5;
+}
+
+message ChangePropertyElementData {
+  repeated cs.ChangePropertyElementConditionArrayObject arr_objs = 1;
+  repeated uint32 del_obj_indexs = 2;
+}
+
+message ElementDataInfo {
+  optional cs.ShieldElementData shield_data = 1;
+  optional cs.ChangePropertyElementData change_property_data = 2;
+}
+
+message SCAddElementInfo {
+  optional uint64 uid = 1;
+  optional uint64 element_uid = 2;
+  optional cs.ElementBaseDataInfo base_data = 3;
+  optional cs.ElementDataInfo elem_data = 4;
+}
+
+message SCDelElementInfo {
+  optional uint64 uid = 1;
+  optional uint64 element_uid = 2;
+}
+
+message SCElementDataSync {
+  optional uint64 uid = 1;
+  optional uint64 element_uid = 2;
+  optional cs.ElementDataInfo elem_data = 3;
+}
+
+message CSSkillStart {
+  optional uint64 unit_id = 1;
+  optional cs.SkillInfo skill = 2;
+  optional uint64 op_time = 3;
+  optional cs.BattleVerifyInfo verify_info = 4;
+  optional cs.AceAntiData4 ace_data_4 = 5;
+}
+
+message SCSkillStart {
+}
+
+message SyncSSkillStart {
+  optional uint64 unit_id = 1;
+  optional cs.SkillInfo skill = 2;
+  optional uint64 op_time = 3;
+}
+
+message CSSkillStop {
+  optional uint64 unit_id = 1;
+  optional uint64 skill_id = 2;
+  optional uint64 op_time = 3;
+  optional cs.BattleVerifyInfo verify_info = 4;
+}
+
+message SyncSkillStop {
+  optional uint64 unit_id = 1;
+  optional uint32 skill_id = 2;
+  optional uint64 op_time = 3;
+}
+
+message CSSkillGetFailVec {
+  optional uint64 unit_id = 1;
+}
+
+message SCSkillGetFailVec {
+  optional uint64 unit_id = 1;
+  repeated bool fail_vec = 2;
+  optional bool success = 3;
+}
+
+message SummonInfo {
+  optional uint64 unit_id = 1;
+  optional uint32 config_id = 2;
+  optional cs.SummonType summon_type = 3;
+  optional uint32 skill_id = 4;
+  optional sint64 skill_track_id = 5;
+  optional uint32 element_id = 6;
+  optional uint64 op_time = 7;
+  optional sint32 pos_x = 8;
+  optional sint32 pos_y = 9;
+  optional sint32 pos_z = 10;
+  optional sint32 dir_x = 11;
+  optional sint32 dir_y = 12;
+  optional sint32 dir_z = 13;
+  repeated cs.BattleAttrbuteChangeInfo attrButeInfos = 14;
+  optional uint32 skill_start_frame = 15;
+  optional uint32 lv = 16;
+  optional sint32 hp_offset_y = 17;
+  optional bool use_hp_bar = 18;
+}
+
+message CliSummonControlData {
+  optional uint32 camp_type = 1;
+  optional uint32 summonInherit_type = 2;
+  optional uint32 status_mask = 3;
+  optional uint32 die_out_time_skill = 4;
+  optional uint32 die_out_max_count_skill = 5;
+  optional uint32 die_with_change_hero_skill = 6;
+  optional uint32 die_with_owner_skill = 7;
+  optional uint32 summon_count_type = 8;
+  optional sint32 summon_life_time = 9;
+  optional uint32 base_id = 10;
+  optional uint32 summon_level = 11;
+}
+
+message CSCreateSummon {
+  optional uint64 unit_id = 1;
+  optional cs.SummonInfo summon_info = 2;
+  optional uint64 op_time = 3;
+  optional uint64 owner_unit_id = 4;
+  optional cs.BattleVerifyInfo verify_info = 5;
+  optional cs.CliSummonControlData cli_ctr_data = 6;
+}
+
+message SCCreateSummon {
+  optional uint64 unit_id = 1;
+  optional uint64 battle_index = 2;
+}
+
+message CSRemoveSummon {
+  optional uint64 unit_id = 1;
+  optional uint32 op = 2;
+  optional uint64 op_time = 3;
+  optional cs.BattleVerifyInfo verify_info = 4;
+}
+
+message SyncRemoveSummon {
+  optional uint64 unit_id = 1;
+  optional uint32 op = 2;
+  optional uint64 op_time = 3;
+}
+
+message SCServerRemoveSummon {
+  optional uint64 unit_id = 1;
+  optional uint32 reason = 2;
+}
+
+message BulletInfo {
+  optional uint32 skill_id = 1;
+  optional uint64 bullet_id = 2;
+  optional uint32 config_id = 3;
+  optional sint32 pos_x = 4;
+  optional sint32 pos_y = 5;
+  optional sint32 pos_z = 6;
+  optional sint32 dir_x = 7;
+  optional sint32 dir_y = 8;
+  optional sint32 dir_z = 9;
+  optional uint64 target_id = 10;
+  optional cs.Position shoot_pos = 11;
+  optional cs.Position shoot_dir = 12;
+  optional cs.Position owner_pos = 13;
+  optional cs.Position owner_dir = 14;
+  optional cs.Position skill_target_pos = 15;
+  optional cs.Position skill_target_dir = 16;
+  optional cs.Position rotation = 17;
+  optional uint64 creator_id = 18;
+  optional int32 rebound_bullet_config_id = 19;
+  optional cs.BattleVerifyInfo verify_info = 20;
+  optional uint32 link_target_count = 21;
+  optional int32 damage_effect_id = 22;
+}
+
+message CSBulletCreate {
+  optional uint64 unit_id = 1;
+  repeated cs.BulletInfo bullet_info = 2;
+  optional uint64 op_time = 3;
+}
+
+message SCBulletCreate {
+}
+
+message SyncBulletCreate {
+  optional uint64 unit_id = 1;
+  repeated cs.BulletInfo bullet_info = 2;
+  optional uint64 op_time = 3;
+}
+
+message BulletActionInfo {
+  optional uint64 unit_id = 1;
+  optional uint64 bullet_id = 2;
+  optional uint32 action_type = 3;
+  optional uint32 action_id = 4;
+  optional uint64 target_id = 5;
+  optional cs.Position dir = 6;
+  optional cs.Position pos = 7;
+  optional cs.BattleVerifyInfo verify_info = 8;
+}
+
+message CSBulletActionChange {
+  repeated cs.BulletActionInfo action_info = 1;
+  optional uint64 op_time = 2;
+}
+
+message SyncCBulletActionChange {
+  repeated cs.BulletActionInfo action_info = 1;
+  optional uint64 op_time = 2;
+}
+
+message HateInfo {
+  optional uint64 uuid = 1;
+  optional uint32 value = 2;
+  optional uint32 op_time = 3;
+}
+
+message HateListInfo {
+  optional uint64 uuid = 1;
+  repeated cs.HateInfo info = 2;
+}
+
+message HateListInfoChange {
+  repeated cs.HateListInfo info = 1;
+}
+
+message WorldSyncCommonValue {
+  message Value {
+    optional sint32 intValue = 1;
+    optional float floatValue = 2;
+    optional bool boolValue = 3;
+  }
+  optional uint32 key = 1;
+  optional cs.WorldSyncCommonValue.Value value = 2;
+}
+
+message PresentationInfoData {
+  optional cs.DissolveEntityMsg dissolve = 1;
+  repeated cs.SetPrefabEffectActiveMsg prefab_effect = 2;
+}
+
+message FightObjBaseData {
+  repeated cs.ShieldInfo shield = 1;
+  optional uint32 hp = 2;
+  optional uint32 sp = 3;
+  optional cs.MoveInfo move_info = 4;
+}
+
+message MonsterCombineAttackState {
+  optional uint32 break_stage = 1;
+  optional uint64 break_stage_end_time = 2;
+  repeated uint32 triggered_players = 3;
+  optional uint64 break_stage_begin_trigger_time = 4;
+}
+
+message MonsterBreakCombineTriggered {
+  optional uint64 uuid = 1;
+  optional uint32 hero_id = 2;
+  optional uint32 player_id = 3;
+}
+
+message MonsterBreakCombineAttackState {
+  optional uint64 end_time = 1;
+  repeated cs.MonsterBreakCombineTriggered triggereds = 2;
+  optional uint32 player_num = 3;
+  optional uint64 sum_damage = 4;
+}
+
+message MonsterBaseData {
+  optional cs.ObjBattlePhaseInfo info = 1;
+  optional uint64 break_time = 2;
+  optional uint32 break_val = 3;
+  optional uint32 enemy_pack = 4;
+  optional uint32 mob_cfg_id = 5;
+  optional cs.MonsterDungeonAttrInfo dungeon_attr_info = 6;
+  repeated uint32 randPropSkills = 7;
+  optional cs.MonsterCombineAttackState combine_attack_state = 8;
+  repeated uint32 syn_client_elements = 9;
+  optional cs.MonsterBreakCombineAttackState break_combine_attack_state = 10;
+  optional cs.BreakVal break_info = 11;
+}
+
+message SkillMovePoint {
+  optional string index = 1;
+  optional cs.Position pos = 2;
+  optional cs.Position dir = 3;
+}
+
+message SummonerBaseData {
+  optional uint64 top_unit_id = 1;
+  optional uint32 config_id = 2;
+  optional cs.SummonType summon_type = 3;
+  optional uint32 skill_id = 4;
+  optional sint64 skill_track_id = 5;
+  optional uint32 element_id = 6;
+  optional uint32 base_id = 7;
+  optional uint32 summon_count_type = 8;
+  optional uint32 skill_start_frame = 9;
+  optional uint64 battle_index = 10;
+  optional uint64 alive_duration_time = 11;
+}
+
+message BattleEntitySyncInfo {
+  optional uint64 unit_id = 1;
+  repeated cs.BufChgInfo element_infos = 2;
+  optional cs.CSFsmInfo fsm_info = 3;
+  repeated cs.BattleAttrbuteChangeInfo attr_infos = 4;
+  repeated cs.AttributeEntry entry_infos = 5;
+  optional cs.SummonerBaseData summon_base_data = 6;
+  repeated cs.WorldSyncCommonValue common_key_values = 7;
+  optional cs.PresentationInfoData presentation_info = 8;
+  optional cs.FightObjBaseData fobj_base_data = 9;
+  optional cs.MonsterBaseData mon_base_data = 10;
+  optional cs.CSAnimatorSyncInfo animator_sync_info = 11;
+  optional cs.PetBaseData pet_base_data = 12;
+  optional cs.DungeonItemData dungeon_item_data = 13;
+  repeated cs.SkillMovePoint skill_points = 15;
+}
+
+message DungeonItemData {
+  optional cs.DungeonItemType type = 1;
+  optional cs.PartyKiboCard kibo_card = 2;
+}
+
+message DungeonItemInitParam {
+  optional cs.DungeonItemType type = 1;
+  optional uint32 config_id = 2;
+}
+
+message PartyKiboCard {
+  optional uint32 config_id = 1;
+  optional uint64 cooldown = 2;
+}
+
+message PetBaseData {
+  optional uint64 source_pet_guid = 1;
+  optional bool in_fight = 2;
+  optional uint32 skin_id = 3;
+}
+
+message SCBattleEntitySyncInfo {
+  repeated cs.BattleEntitySyncInfo infos = 1;
+}
+
+message DamageTextInfo {
+  optional uint64 attack_uid = 1;
+  optional uint64 receive_uid = 2;
+  optional uint32 value = 3;
+  optional cs.Position hitPoint = 4;
+  optional uint32 elementId = 5;
+  optional bool isWeak = 6;
+  optional bool isCritical = 7;
+  optional sint32 restraintValue = 8;
+}
+
+message CSDamageText {
+  repeated cs.DamageTextInfo damageTextInfos = 1;
+  optional uint64 attack_uid = 2;
+}
+
+message SyncDamageText {
+  repeated cs.DamageTextInfo damageTextInfos = 1;
+}
+
+message CSDamageDoge {
+  optional uint64 attack_uid = 2;
+  optional uint64 unit_id = 4;
+}
+
+message SyncDamageDoge {
+  optional uint64 unit_id = 3;
+  optional uint64 attack_uid = 4;
+}
+
+message FlashInfo {
+  optional uint64 unit_id = 1;
+  optional uint32 collisionType = 2;
+  optional cs.Position hitPoint = 3;
+  optional uint32 burstId = 4;
+}
+
+message CSFlashInfo {
+  repeated cs.FlashInfo flashInfos = 1;
+}
+
+message SyncFlashInfo {
+  repeated cs.FlashInfo flashInfos = 1;
+}
+
+message BoneShake {
+  optional uint32 boneShakeIndex = 1;
+  optional cs.Position dir = 2;
+  optional uint32 ramp = 3;
+}
+
+message CSBoneShake {
+  repeated cs.BoneShake boneShakes = 1;
+}
+
+message SyncBoneShake {
+  repeated cs.BoneShake boneShakes = 1;
+}
+
+message HealTextInfo {
+  optional uint64 source_uid = 1;
+  optional uint64 receive_uid = 2;
+  optional uint32 value = 3;
+}
+
+message CSHealTextInfo {
+  repeated cs.HealTextInfo healTextInfos = 1;
+  optional uint64 receive_uid = 2;
+}
+
+message SyncHealTextInfo {
+  repeated cs.HealTextInfo healTextInfos = 1;
+}
+
+message StackEffect {
+  optional uint64 unit_id = 1;
+  optional uint32 element_id = 2;
+}
+
+message CSStackEffect {
+  optional uint64 source_id = 1;
+  repeated cs.StackEffect stackEffects = 2;
+}
+
+message SyncStackEffect {
+  optional uint64 source_id = 1;
+  repeated cs.StackEffect stackEffects = 2;
+}
+
+message MonsterSceneInfo {
+  optional uint64 tar_id = 1;
+  optional cs.EEntityScene scene = 2;
+}
+
+message CSMonsterScene {
+  repeated cs.MonsterSceneInfo infos = 1;
+}
+
+message BTTreeMsg {
+  repeated cs.DispatchEventMsg dispatch_event_msg = 1;
+  repeated cs.MediaPackPlayMsg media_pack_play_msg = 2;
+  repeated cs.CustomMediaPackPlayMsg custom_media_pack_play_msg = 3;
+  repeated cs.DissolveEntityMsg dissolve_entity_msg = 4;
+  repeated cs.SetPrefabEffectActiveMsg set_prefab_effect_active_msg = 5;
+  repeated cs.PlayVoiceMsg play_voice_msg = 6;
+  repeated cs.SetPerformActionMsg set_perform_action_msg = 7;
+  repeated cs.StopPerformActionMsg stop_perform_action_msg = 8;
+}
+
+message DispatchEventMsg {
+  optional uint64 unit_id = 1;
+  optional uint32 eventType = 2;
+  optional sint32 intValue1 = 3;
+  optional sint32 intValue2 = 4;
+}
+
+message MediaPackPlayMsg {
+  optional uint64 unit_id = 1;
+  optional string effectKey = 2;
+  optional int32 duration = 3;
+  optional uint32 bindType = 4;
+  optional cs.Position offset = 5;
+}
+
+message CustomMediaPackPlayMsg {
+  optional uint64 unit_id = 1;
+  optional uint32 battleEvent = 2;
+}
+
+message DissolveEntityMsg {
+  optional uint64 unit_id = 1;
+  optional int32 time = 2;
+  optional bool isShow = 3;
+}
+
+message SetPrefabEffectActiveMsg {
+  optional uint64 unit_id = 1;
+  optional bool active = 2;
+  repeated string effectNames = 3;
+  repeated string meshNames = 4;
+}
+
+message PlayVoiceMsg {
+  optional uint64 unit_id = 1;
+  optional int32 voiceId = 2;
+}
+
+message SetPerformActionMsg {
+  optional uint64 unit_id = 1;
+  optional uint32 actionType = 2;
+  optional string animName = 3;
+  optional int32 crossfadeTime = 4;
+  optional int32 waitTime = 5;
+  optional bool hideHud = 6;
+  optional bool needAutoStop = 7;
+  optional int32 performID = 8;
+}
+
+message StopPerformActionMsg {
+  optional uint64 unit_id = 1;
+  optional int32 performID = 2;
+}
+
+message BlackboardValue {
+  optional int32 treeId = 1;
+  optional string name = 2;
+  optional int32 type = 3;
+  optional sint32 intValue = 4;
+  optional float floatValue = 5;
+  optional bool boolValue = 6;
+  optional cs.Position vector3Value = 7;
+  optional uint64 entityValue = 8;
+}
+
+message BlackboardUpdate {
+  optional uint64 uuid = 1;
+  repeated cs.BlackboardValue values = 2;
+}
+
+message CSBlackboardUpdate {
+  repeated cs.BlackboardUpdate infos = 1;
+}
+
+message MonsterGrorpWallActive {
+  optional uint32 enemy_group_id = 1;
+  optional cs.Position pos = 2;
+}
+
+message SCMonsterGroupWallActives {
+  repeated cs.MonsterGrorpWallActive wall = 1;
+}
+
+message SCMonsterGroupWallInactives {
+  repeated uint32 enemy_group_id = 1;
+}
+
+message CSCombineAttack {
+  optional uint64 attack_id = 1;
+  optional uint64 target_id = 2;
+}
+
+message CSRescueObj {
+  message RescueInfo {
+    optional uint64 from_uuid = 1;
+    optional uint64 tar_uuid = 2;
+    optional uint32 val = 3;
+  }
+  repeated cs.CSRescueObj.RescueInfo rescue_infos = 1;
+}
+
+message SCRescueObjNtf {
+  message RescueInfo {
+    optional uint64 from_uuid = 1;
+    optional uint64 tar_uuid = 2;
+    optional uint32 final_val = 3;
+  }
+  repeated cs.SCRescueObjNtf.RescueInfo rescue_infos = 1;
+}
+
+message CSReviveHero {
+  optional uint64 hero_uuid = 1;
+  optional uint32 revive_val = 2;
+}
+
+message ServerElementInfo {
+  optional uint32 element_temp_id = 1;
+  optional uint32 element_conf_id = 2;
+  optional uint64 attacker_id = 3;
+  optional uint64 executor_id = 4;
+  optional uint64 source_id = 5;
+  optional uint64 creator_id = 6;
+  optional uint32 skill_id = 7;
+  optional uint32 number_layers = 8;
+}
+
+message SCServerElementSync {
+  repeated cs.ServerElementInfo elements = 1;
+  repeated cs.ServerElementInfo del_elements = 2;
+  optional bool force_sync = 3;
+}
+
+message CSReboundBullet {
+  optional uint64 target_id = 1;
+  optional uint64 cast_id = 2;
+  optional uint32 skill_id = 3;
+  optional uint64 op_time = 4;
+}
+
+message SCReboundBulletNtf {
+  optional uint64 target_id = 1;
+  optional uint64 cast_id = 2;
+  optional uint32 skill_id = 3;
+  optional uint32 result = 4;
+  optional uint64 op_time = 5;
+}
+
+message BattleVerifyInfo {
+  optional uint64 battle_index = 1;
+  optional uint64 related_index = 2;
+  optional uint64 op_time = 3;
+  optional cs.SkillVerifyType source_type = 4;
+  optional int64 source_id = 5;
+}
+
+message PresentationMsgs {
+  repeated cs.DispatchEventMsg dispatch_event_msg = 1;
+  repeated cs.MediaPackPlayMsg media_pack_play_msg = 2;
+  repeated cs.CustomMediaPackPlayMsg custom_media_pack_play_msg = 3;
+  repeated cs.DissolveEntityMsg dissolve_entity_msg = 4;
+  repeated cs.SetPrefabEffectActiveMsg set_prefab_effect_active_msg = 5;
+  repeated cs.PlayVoiceMsg play_voice_msg = 6;
+  repeated cs.SetPerformActionMsg set_perform_action_msg = 7;
+  repeated cs.StopPerformActionMsg stop_perform_action_ms = 8;
+}
+
+message SCElementInfo {
+  optional uint64 element_guid = 1;
+  optional uint32 element_conf_id = 2;
+  optional uint64 attacker_id = 3;
+  optional uint64 executor_id = 4;
+  optional uint64 source_id = 5;
+  optional uint64 creator_id = 6;
+  optional uint32 skill_id = 7;
+  optional uint32 number_layers = 8;
+  optional uint32 verify_source_id = 9;
+  optional cs.SkillVerifyType verify_source_type = 10;
+}
+
+message SCElementSync {
+  repeated cs.SCElementInfo add_elements = 1;
+  repeated cs.SCElementInfo del_elements = 2;
+  optional uint64 force_flush_agent = 3;
+  optional cs.ElementSyncReason reason = 4;
+}
+
+message BTTreeNodeState {
+  optional string uid = 1;
+  optional uint32 state = 2;
+}
+
+message ServerBTTreeState {
+  optional uint64 uuid = 1;
+  repeated cs.BlackboardValue blackboard = 2;
+  repeated cs.BTTreeNodeState node_state = 3;
+}
+
+message ServerBTTreeDebugSync {
+  repeated cs.ServerBTTreeState state = 1;
+}
+
+message CSWitchTimeReq {
+  optional uint64 uuid = 1;
+}
+
+message SkillCD {
+  optional uint32 skill_id = 1;
+  optional uint64 begin_time = 2;
+  optional uint32 cd = 3;
+  optional uint64 cd_time_p = 4;
+  optional uint32 segment = 5;
+  optional uint64 self_cd = 6;
+  optional uint64 public_cd = 7;
+  optional uint64 gcd = 8;
+}
+
+message SkillCDList {
+  repeated cs.SkillCD cds = 1;
+}
+
+message GroupHero {
+  optional uint64 hero_id = 1;
+  optional uint32 hp = 2;
+  optional uint32 sp = 3;
+  repeated cs.SkillCD skills = 4;
+  repeated cs.BuffInfo buffs = 5;
+  optional uint32 time = 6;
+  optional uint32 alive_state = 7;
+  optional uint32 rescue_val = 8;
+}
+
+message BuffInfo {
+  optional uint32 buf_id = 1;
+  optional uint32 cfg_id = 4;
+  optional uint32 layer = 5;
+  optional uint64 begin_time = 6;
+  optional uint64 duration_time_p = 7;
+  optional uint64 attacker_id = 8;
+  optional uint64 executor_id = 9;
+  optional uint64 source_id = 10;
+  optional uint64 creator_id = 11;
+  optional uint64 source_behavior_id = 12;
+  optional uint32 collision_type = 13;
+  repeated cs.BuffRandomInfo random = 14;
+  optional uint32 from_type = 15;
+  optional uint32 from_params = 16;
+  optional uint32 collider_index = 17;
+  optional cs.Position collider_point = 18;
+  optional cs.Position attack_point = 19;
+  optional cs.Position attack_dir = 20;
+  repeated cs.AttributeEntry entrys = 21;
+  optional sint32 change_value = 22;
+  optional int32 attribute_id = 23;
+  optional int32 calculate_type = 24;
+  optional bool remove_when_switch_client = 25;
+  optional uint32 damage_cri_pct = 26;
+  optional uint64 total_time = 27;
+  optional uint64 pause_time = 28;
+  optional uint64 custom_rebound_id = 29;
+  optional uint32 custom_rebound_type = 30;
+  optional cs.SCElementDataSync server_data = 31;
+  repeated cs.BattleLinkNode link_nodes = 32;
+  optional uint32 current_link_id = 33;
+  optional uint32 bullet_config_id = 34;
+  optional uint32 skill_index = 35;
+  optional uint64 buff_mask = 36;
+}
+
+message CSSkillEffectDone {
+  optional uint64 uuid = 1;
+  optional uint32 skill_id = 2;
+}
+
+message BattleLinkNodeData {
+  optional uint32 type = 1;
+  optional uint64 target_uid = 2;
+  optional cs.Position pos = 3;
+}
+
+message BattleLinkNode {
+  optional uint32 node_id = 1;
+  optional cs.BattleLinkNodeData data = 2;
+}
+
+message AddElementBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 elem_uid = 2;
+  optional cs.BattleLinkNode node = 3;
+}
+
+message DelElementBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 elem_uid = 2;
+  optional uint32 node_id = 3;
+}
+
+message UpdateElementBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 elem_uid = 2;
+  optional uint32 node_id = 3;
+  optional cs.BattleLinkNodeData data = 4;
+}
+
+message AddBulletBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 bullet_uid = 2;
+  optional cs.BattleLinkNode node = 3;
+}
+
+message DelBulletBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 bullet_uid = 2;
+  optional uint32 node_id = 3;
+}
+
+message UpdateBulletBattleLinkNode {
+  optional uint64 uid = 1;
+  optional uint64 bullet_uid = 2;
+  optional uint32 node_id = 3;
+  optional cs.BattleLinkNodeData data = 4;
+}
+
+message TeamCombineAttackTimerBegin {
+  optional uint64 uuid = 1;
+  optional uint32 index = 2;
+  optional uint64 begin_time = 3;
+  optional uint64 end_time = 4;
+  optional bool is_little = 5;
+}
+
+message TeamCombineAttackTimerEnd {
+  optional uint64 uuid = 1;
+}
+
+message ReqTeamCombineAttackBegin {
+  optional uint64 target_uuid = 1;
+  optional uint32 index = 2;
+  optional uint64 uuid = 3;
+}
+
+message RspTeamCombineAttackBegin {
+  optional uint64 target_uuid = 1;
+  optional uint32 index = 2;
+  optional bool success = 3;
+  optional uint64 uuid = 4;
+}
+
+message CSBattleAutoFightSync {
+  enum Status {
+    INVALID = 0;
+    START = 1;
+    STOP = 2;
+  }
+  optional cs.CSBattleAutoFightSync.Status status = 1;
+}
+
+message CSComboStart {
+}
+
+message CSComboEnd {
+  optional uint32 combo_num = 1;
+  optional uint64 combo_damage = 2;
+}
+
+message CSPerfectDefense {
+  optional uint64 uuid = 1;
+  optional uint64 target_uuid = 2;
+}
+
+message BreakCombineAttackTimerBegin {
+  optional uint64 uuid = 1;
+  optional uint64 end_time = 2;
+  optional uint32 player_num = 3;
+}
+
+message BreakCombineAttackTimerEnd {
+  optional uint64 uuid = 1;
+}
+
+message ReqBreakCombineAttackBegin {
+  optional uint64 target_uuid = 1;
+  optional uint64 uuid = 2;
+}
+
+message RspBreakCombineAttackBegin {
+  optional uint64 target_uuid = 1;
+  optional cs.MonsterBreakCombineTriggered obj_info = 2;
+}
+
+message RspBreakCombineAttackFinish {
+  optional uint64 target_uuid = 1;
+}
+
+message RspBreakCombineSkillAttackStart {
+  optional uint64 target_uuid = 1;
+  optional uint32 last_attack_player_id = 2;
+  optional uint64 sum_damage = 3;
+  optional uint32 player_num = 4;
+}
+
+message ReqBreakCombineAttackPlayerEnd {
+  optional uint64 target_uuid = 1;
+}
+
+message CSCoopSkillUnit {
+  optional uint64 unit_id = 1;
+  optional uint32 skill_id = 2;
+}
+
+message CSCoopSkillReq {
+  optional uint64 unit_id = 1;
+  optional uint64 target_id = 2;
+  repeated cs.CSCoopSkillUnit participant_units = 3;
+  optional uint32 ban_slot_min = 4;
+  optional uint32 ban_slot_max = 5;
+  repeated uint32 control_types = 6;
+  optional uint64 min_pass = 7;
+}
+
+message SCCoopSkillRsp {
+  optional uint64 unit_id = 1;
+  optional bool success = 2;
+  repeated cs.CSCoopSkillUnit pass_unit_units = 3;
+  optional uint64 target_id = 4;
+}
+
+message CSDungeonBuffExtendNotify {
+  optional uint32 extend_seconds = 1;
+  optional uint32 change = 2;
+}
+
+message CSReportSKillVector3 {
+  repeated cs.SkillMovePoint skill_move_points = 1;
+  optional uint64 tar_id = 2;
+  optional bool clear = 3;
+}
+
+message SCSkillMovePointSync {
+  optional uint64 unit_id = 1;
+  repeated cs.SkillMovePoint skill_move_points = 2;
+  optional bool clear = 3;
+}
+
+message SkillTimelinePosInfo {
+  optional uint64 uuid = 1;
+  optional uint32 skill_id = 2;
+  optional cs.Position pos = 3;
+  optional cs.Position rotation = 4;
+}

@@ -1,0 +1,63 @@
+syntax = "proto2";
+
+import "descriptor.proto";
+
+enum SaveType {
+  SAVE_NONE = 0;
+  SAVE_SPLIT = 1;
+  SAVE_BYTES = 2;
+}
+
+enum DBObjectType {
+  DB_OBJECT_PLAYER = 0;
+  DB_OBJECT_SCENE = 1;
+  DB_GLOBAL_MAIL = 2;
+  DB_DIRTY_WORDS = 3;
+  DB_SYSTEM_INFO = 4;
+  DB_BAN_PID = 5;
+}
+
+extend google.protobuf.EnumValueOptions {
+  optional string req = 51000;
+  optional string rsp = 51001;
+  optional string desc = 51002;
+  optional int32 obsolete = 51003;
+  optional int32 norsp = 51004;
+  optional int32 platform = 51005;
+}
+
+extend google.protobuf.MessageOptions {
+  optional bytes redis_key = 51010;
+  optional bytes list_req = 51011;
+  optional bytes update_req = 51012;
+  optional bytes redis_build_way = 51013;
+  optional bool need_del = 51014;
+  optional bool need_mongo = 51015;
+  optional int32 sql_split = 51016;
+  optional int32 zcore = 51017;
+  optional bytes zchandler = 51018;
+  optional bytes msg_gen = 51019;
+  optional bool need_truncate = 51020;
+  optional bool export_msg = 51021;
+  optional bool self_def_msg = 51022;
+  optional bytes sql_way = 51023;
+  optional bool nolistcode = 51024;
+  optional bool noupcode = 51025;
+  optional bytes sql_table_name = 51026;
+  optional bytes sql_build_way = 51027;
+  optional bytes sql_column_name = 51028;
+  optional bool msg_to_server = 52000;
+  optional bool constructor_to_server = 52002;
+  optional SaveType save_type = 55003;
+  optional DBObjectType save_obj_type = 55004;
+}
+
+extend google.protobuf.FieldOptions {
+  optional bool key = 51000;
+  optional bool del_key = 51001;
+  optional bool reset_key = 51002;
+  optional bytes redis_field_name = 51011;
+  optional bytes compare_way = 51012;
+  optional bool field_to_server = 52001;
+  optional bool not_save = 55003;
+}

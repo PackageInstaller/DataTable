@@ -1,0 +1,1807 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000040.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "【Boss转阶段】转阶段时判断是否Break",
+      "describe": "非Break直接注入Buff，Break注入触发器以延迟注入",
+      "elementIndex": "",
+      "groupGuid": "98847f543aeb1fe49b263a29cf309782",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000014,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000050.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "1297166022744064",
+                "__pointer": 897735
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000012,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000041.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 41000040,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": -1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510160402.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "选择元素",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "acfe7626863c0864b9e3e1d0f684e493",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_14003.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "7516489120743936",
+                "__pointer": 900819
+              }
+            }
+          ],
+          "conditionType": "OR",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_14001.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "7516523480482048",
+                "__pointer": 900859
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_14005.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "7516553545255936",
+                "__pointer": 900899
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600075.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Probability",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510160402,
+      "areaType": 2,
+      "maxCount": -1,
+      "lastTime": -1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_400072008.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "水岩卫攻击时钟信号选择封装",
+      "describe": "判断是否是深渊",
+      "elementIndex": "",
+      "groupGuid": "666f04c36eec1c34099db76ede004a01",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 600046,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_400072009.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "6532224350421248",
+                "__pointer": 899811
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_400072001.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 400072008,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": -1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_533802005.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "随机触发器",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "c9eadcd7c7ab7494d9c49c73291b1070",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_533802003.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "UI/Icon/Item/tex_icon_item_dishes232.png",
+                "__pointer": 902567
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_533802004.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38672327914815744",
+                "__pointer": 902607
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_533802002.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [
+        60
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Cover",
+      "conditionalSelectionType": "Probability",
+      "clearType": 66,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 533802005,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": 10000.0,
+      "exitBattleClear": true,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_109002403.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "（废弃）",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "d8cd59f2453e6be4da713314891706f8",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 10000,
+              "conditionParam2": 101200,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_109002402.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "1721001985442560",
+                "__pointer": 898783
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 10000,
+              "conditionParam2": 1007,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_109002404.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        1,
+        109002401,
+        0,
+        0,
+        109002401,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        5
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          1,
+          109002401,
+          0,
+          0,
+          109002401,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 5,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 1,
+      "elementConfigId": 109002403,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": 1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_111001557.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "根据是否有追击buff，生效特定轨道组（分支选择）",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "768e3bb40f2c56b4f9f90ee666e676a4",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 10000,
+              "conditionParam2": 102100,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_111001556.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "4724532745077248",
+                "__pointer": 899311
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_111001555.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        111001553,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          111001553,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 111001557,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": 1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099002.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "元素回响-效果封装",
+      "describe": "7选1",
+      "elementIndex": "",
+      "groupGuid": "acfe7626863c0864b9e3e1d0f684e493",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099003.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38655568952429568",
+                "__pointer": 901891
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099004.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38656011334058752",
+                "__pointer": 901931
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099005.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38657291234312448",
+                "__pointer": 901971
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099006.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38657729320979456",
+                "__pointer": 902011
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099007.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38659438717960704",
+                "__pointer": 902051
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099008.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "38659881099591936",
+                "__pointer": 902091
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_520099009.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Cover",
+      "conditionalSelectionType": "Probability",
+      "clearType": "ExitBattleClear",
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 520099002,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": -1.0,
+      "exitBattleClear": true,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_480141036.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "兰香子 棺材出生加层选择",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "91dc64f63acabc449bc763de7c068a63",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 2,
+              "conditionParam2": 101014087,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            },
+            {
+              "conditionParamList": [],
+              "conditionParam1": 10000,
+              "conditionParam2": 120003,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_480141027.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "6588539961606400",
+                "__pointer": 900339
+              }
+            }
+          ],
+          "conditionType": "OR",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_480141034.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 480141036,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": 1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600082.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "【停止使用】【Boss大招】转阶段时清除标记，回满Break",
+      "describe": "转阶段大招首帧注入",
+      "elementIndex": "",
+      "groupGuid": "98847f543aeb1fe49b263a29cf309782",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000002,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000061.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            },
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600040.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "Sleepwear",
+                "__pointer": 896999
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000004,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000062.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            },
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600040.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "DungeonEntrustMultipleDamageUP",
+                "__pointer": 897083
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000006,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000063.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            },
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600040.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "XiangZiSpawnDamage",
+                "__pointer": 897167
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 1,
+              "conditionParam2": 41000008,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_41000064.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            },
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600040.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "BattleDepleteDisorderCount",
+                "__pointer": 897251
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [],
+          "conditionType": "AND",
+          "selectionParam1": 0
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 600082,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": -1.0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510164202.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "超级好运选择buff",
+      "describe": "",
+      "elementIndex": "",
+      "groupGuid": "acfe7626863c0864b9e3e1d0f684e493",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510164207.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "9449147094532352",
+                "__pointer": 901371
+              }
+            }
+          ],
+          "conditionType": "OR",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [
+            {
+              "conditionParamList": [],
+              "conditionParam1": 10000,
+              "conditionParam2": 200001,
+              "conditionParam3": 0,
+              "conditionParam4": 0
+            }
+          ],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510164205.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "OR",
+          "selectionParam1": 4
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8000
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8000
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "conditionalSelectionType": "Conditional",
+      "clearType": 66,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510164202,
+      "areaType": 2,
+      "maxCount": -1,
+      "lastTime": 16000.0,
+      "exitBattleClear": true,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_53110407.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementName": "因子效果-计时-封装随机",
+      "describe": "闪光 ",
+      "elementIndex": "",
+      "groupGuid": "c9eadcd7c7ab7494d9c49c73291b1070",
+      "triggerDataList": [
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_53110402.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "1331585890648832",
+                "__pointer": 898239
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_53110405.asset",
+                "localId": 0
+              },
+              "targetElement": {
+                "__type": "1331641725223168",
+                "__pointer": 898279
+              }
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        },
+        {
+          "triggerConditionList": [],
+          "triggerEffectList": [
+            {
+              "targetElementUID": {
+                "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_53110406.asset",
+                "localId": 0
+              },
+              "targetElement": null
+            }
+          ],
+          "conditionType": "AND",
+          "selectionParam1": 1
+        }
+      ],
+      "baseEffectParams": [],
+      "types": [
+        60
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Cover",
+      "conditionalSelectionType": "Probability",
+      "clearType": 66,
+      "inheritType": "None",
+      "elementType": "ConditionalSelectionElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 53110407,
+      "areaType": 2,
+      "maxCount": 0,
+      "lastTime": 10000.0,
+      "exitBattleClear": true,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTConditionalSelectionElementParams"
+    }
+  }
+]

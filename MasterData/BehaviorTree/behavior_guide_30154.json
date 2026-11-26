@@ -1,0 +1,335 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3015401",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                9,
+                10
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board2/list_level",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "999999|999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015401",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : "",
+                "gamepadInputAction"        : ""
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board1/module_detail/pnlList/list/down/chestReward/title_chestReward",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "655|425",
+                "effectScale"      : "",
+                "offset"           : "0|15.2\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015402",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : "",
+                "gamepadInputAction"        : ""
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board1/bottom/btn_StoreName",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "415|110",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015403",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "0|100",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : "",
+                "gamepadInputAction"        : ""
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                8
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board1/module_detail/pnlList/list/down/chestReward/list_chestReward",
+                "guideClickPathId" : "0",
+                "targetId"         : "0",
+                "listType"         : "0",
+                "listIndex"        : "1",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "childPath"        : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board2/list_level",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "150|180",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015404",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "1",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : "",
+                "gamepadInputAction"        : ""
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "commonTopBar/Board/top/rightLayout/moduleExtraDropTipItemTop(Clone)",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "410|70",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015405",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "1",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageGameActRedungeonLevel",
+                "targetPath" : "board1/bottom/btn_ActivityTask",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "415|110",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3015406",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "0|100",
+                "gamepadNoUseSubmit"        : "0",
+                "gamepadText"               : "",
+                "gamepadInputAction"        : ""
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

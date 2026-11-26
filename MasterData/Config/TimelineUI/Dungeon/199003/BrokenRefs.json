@@ -1,0 +1,44 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": null,
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_01_199003/pre_1_01_199003"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/pinecone",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_01_199003/pre_1_01_199003/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+                }
+            ]
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_19900301_L",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_01_199003/pre_1_01_199003/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+                }
+            ]
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_19900301_R",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_01_199003/pre_1_01_199003/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+                }
+            ]
+        }
+    ]
+}

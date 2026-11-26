@@ -1,0 +1,214 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+import "BattlePass.proto";
+
+enum MallRefreshType {
+  MallRefreshType_None = 0;
+  MallRefreshType_NoRefresh = 1;
+  MallRefreshType_Minute = 2;
+  MallRefreshType_Month = 3;
+  MallRefreshType_Day = 4;
+  MallRefreshType_Week = 5;
+  MallRefreshType_BeginTime = 6;
+}
+
+enum MallType {
+  MallType_General = 0;
+  MallType_Gift = 1;
+  MallType_SixYuanNewbie = 2;
+  MallType_Furniture = 3;
+}
+
+enum NonMallType {
+  NonMallType_None = 0;
+  NonMallType_RechargeDiamond = 1;
+  NonMallType_MonthlyCard = 2;
+  NonMallType_BattlePass = 3;
+}
+
+enum NovicePackStatus {
+  NPS_UNBOUGHT = 0;
+  NPS_BOUGHT = 1;
+  NPS_PAUSE = 2;
+}
+
+message PlayerMallGoods {
+  optional bool is_pay_goods = 1;
+  optional uint32 goods_id = 2;
+  optional uint64 begin_time = 3;
+  optional uint64 end_time = 4;
+  optional uint32 curr_purchase_num = 5;
+  optional uint64 reset_time = 6;
+  repeated uint32 unlock_cond_id = 7;
+  repeated uint32 unlock_progress = 8;
+  optional bool is_all_cond_done = 9;
+}
+
+message CSPlayerMallGetDiamondGoodsList {
+  optional uint32 diamond_shop_id = 1;
+}
+
+message SCPlayerMallGetDiamondGoodsList {
+  optional uint32 diamond_shop_id = 1;
+  repeated cs.PlayerMallGoods diamond_goods_list = 2;
+}
+
+message CSPlayerMallBuyDiamondGoods {
+  optional uint32 diamond_shop_id = 1;
+  optional uint32 diamond_goods_id = 2;
+  optional uint32 buy_count = 3;
+}
+
+message SCPlayerMallBuyDiamondGoods {
+  optional uint32 diamond_shop_id = 1;
+  optional cs.PlayerMallGoods diamond_goods = 2;
+  optional cs.Rewards diamond_rewards = 3;
+}
+
+message CSPlayerMallGetPayGoodsList {
+  optional uint32 pay_shop_id = 1;
+  optional uint32 pay_goods_id = 2;
+}
+
+message SCPlayerMallGetPayGoodsList {
+  optional uint32 pay_shop_id = 1;
+  optional uint32 pay_goods_id = 2;
+  repeated cs.PlayerMallGoods pay_goods_list = 3;
+}
+
+message CSPlayerMallBuyPayGoods {
+  optional uint32 pay_shop_id = 1;
+  optional uint32 pay_goods_id = 2;
+  optional uint32 buy_count = 3;
+}
+
+message SCPlayerMallBuyPayGoods {
+  optional uint32 pay_shop_id = 1;
+  optional cs.PlayerMallGoods pay_goods = 2;
+  optional cs.Rewards pay_rewards = 3;
+}
+
+message CSPlayerMallCreatePayOrder {
+  optional uint32 pay_shop_id = 1;
+  optional uint32 pay_goods_id = 2;
+  optional uint32 buy_count = 3;
+  optional string product_id = 4;
+  optional string amount = 5;
+}
+
+message SCPlayerMallCreatePayOrderNtf {
+  optional uint32 errcode = 1;
+  optional uint32 pay_shop_id = 2;
+  optional uint32 pay_goods_id = 3;
+  optional uint32 buy_count = 4;
+  optional uint32 purchase_sdk_id = 5;
+  optional string purchase_sdk_item = 6;
+  optional uint64 order_id = 7;
+  optional string callback_url = 8;
+  optional string order_sign = 9;
+  optional string ext_info = 10;
+}
+
+message SCPlayerMallPaySuccessNtf {
+  optional uint32 pay_shop_id = 1;
+  optional uint32 pay_goods_id = 2;
+  optional cs.Rewards pay_rewards = 3;
+  optional bool is_oversold = 4;
+  optional uint64 order_id = 5;
+  optional uint32 send_type = 6;
+}
+
+message CSNonMallCreatePayOrder {
+  optional uint32 purchase_sdk_id = 1;
+  optional uint32 buy_count = 2;
+  optional string product_id = 3;
+  optional string amount = 4;
+}
+
+message SCNonMallCreatePayOrderNtf {
+  optional uint32 errcode = 1;
+  optional uint64 order_id = 2;
+  optional uint32 purchase_sdk_id = 3;
+  optional string purchase_sdk_item = 4;
+  optional string callback_url = 5;
+  optional string order_sign = 6;
+  optional string ext_info = 7;
+  optional uint32 buy_count = 8;
+}
+
+message SCPlayerNoMallPaySuccessNtf {
+  optional uint32 purchase_sdk_id = 1;
+  optional bool is_oversold = 2;
+  optional cs.Rewards oversold_rewards = 3;
+  optional uint64 order_id = 4;
+  optional uint32 send_type = 5;
+}
+
+message NovicePackInfo {
+  optional uint32 id = 1;
+  optional bool bought = 2;
+  optional uint32 login_days = 3;
+  repeated uint32 already_fetched = 4;
+  optional uint32 group_id = 5;
+  optional cs.NovicePackStatus status = 6;
+}
+
+message DebtInfo {
+  optional uint32 item_type = 1;
+  optional uint32 item_id = 2;
+  optional uint64 item_debt = 3;
+}
+
+message DebtPackInfo {
+  repeated cs.DebtInfo debt_list = 1;
+}
+
+message MallGoodsReddot {
+  optional uint32 goods_id = 1;
+  optional uint32 status = 2;
+  optional uint64 cycle_time = 3;
+}
+
+message MallReddotInfo {
+  repeated cs.MallGoodsReddot diamond_reddot = 1;
+  repeated cs.MallGoodsReddot pay_reddot = 2;
+}
+
+message MallMailOrderInfo {
+  optional uint64 mail_guid = 1;
+}
+
+message SCPlayerMallGetRechargeDiamond {
+  repeated uint32 purchase_sdk_id_list = 1;
+  repeated uint64 first_recharge_time_list = 2;
+  optional uint32 purchase_sdk_id = 3;
+  optional uint32 buy_count = 4;
+  optional uint32 recharge_diamond_num = 5;
+  optional uint32 first_recharge_bonus = 6;
+  optional uint32 recharge_bonus = 7;
+  optional cs.Rewards rewards = 8;
+  optional uint64 first_recharge_time = 9;
+}
+
+message RechargePopupData {
+  optional uint32 popup_id = 1;
+  optional cs.SCPlayerMallPaySuccessNtf mall_data = 2;
+  optional cs.SCPlayerNoMallPaySuccessNtf non_mall_data = 3;
+  optional cs.SCBattlePassPayRewards battlepass_data = 4;
+  optional cs.SCPlayerMallGetRechargeDiamond recharge_diamond = 5;
+  optional cs.SCPlayerMonthlyCardSuccessNtf monthly_card_data = 6;
+  optional uint32 pay_source = 7;
+  optional uint32 purchase_sdk_id = 8;
+}
+
+message SCPlayerMonthlyCardSuccessNtf {
+  optional cs.Rewards rewards = 1;
+}
+
+message TodoNoSense3 {
+  repeated uint32 reward_list = 2;
+}

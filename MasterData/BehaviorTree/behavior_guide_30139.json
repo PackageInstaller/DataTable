@@ -1,0 +1,501 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3013901",
+                "isAutoSaveOnFinish" : "0"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "PageRaisingScenarioMain",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 4,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                5,
+                6
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady",
+                "isDetectHide" : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.checkShowOrHide",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                8
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "PageRaisingScenarioMain",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.checkCloseWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "0.5"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.finishGuideTree",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "2",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "880|400",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3013901|3013902",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingActorInfo/animRoot/list_ActorAttributes",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "500|500",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3013903",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/groupRoleList/scroll_TrainHelp",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "190|250",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3013904|3013905",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem",
+                "guideClickPathId" : "0",
+                "targetId"         : "0",
+                "listType"         : "0",
+                "listIndex"        : "1",
+                "inputActions"     : "",
+                "childPath"        : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem",
+                "guideClickPathId" : "",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"        : "300|300",
+                "effectScale"      : "",
+                "offset"           : "0|35\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3013906|3013907",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "1",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem",
+                "guideClickPathId" : "0",
+                "targetId"         : "0",
+                "listType"         : "0",
+                "listIndex"        : "1",
+                "inputActions"     : "",
+                "childPath"        : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"        : "300|300",
+                "effectScale"      : "",
+                "offset"           : "0|35\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "",
+                "tipsKey"               : "3013908",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "skipCurTreeAfterShowTime" : "0",
+                "showKeys"                 : "",
+                "longPressKeys"            : "",
+                "longPressTime"            : "0",
+                "isHideMask"               : "0",
+                "isListItem"               : "1",
+                "isClickBlock"             : "0",
+                "skipNotSave"              : "0",
+                "useEventTransfer"         : "0",
+                "inputActions"             : "UI/Click|UI/Point|UI/Submit",
+                "validPages"               : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "NavigateSubmit",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3013901"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.setGuideStepFinish",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/trainDay/topInfo/Fx_topInfo/bg",
+                "isDetectHide" : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.checkShowOrHide",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/trainDay/topInfo/Fx_topInfo/bg",
+                "guideClickPathId" : "",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "475|110",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3013909",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "1",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageScenarioTips",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "PageRaisingScenarioMain",
+                "targetPath" : "board/animRoot/moduleTrainInfo/moduleRaisingTrainReady/listTrainItem/cellTrainItem(Clone)/Root/go_Failed",
+                "isDetectHide" : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "guide.checkShowOrHide",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

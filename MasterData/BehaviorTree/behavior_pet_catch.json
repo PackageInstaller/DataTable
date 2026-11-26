@@ -1,0 +1,586 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "100301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageBattlePetCatch",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus/node_bonustip/Board",
+                "isDetectHide" : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkShowOrHide",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "100301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 5,
+            "className" : "parallelFailureSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                6
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "100301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                11,
+                12,
+                13,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9,
+                10
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isLockScreenTouch" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.setScreenTouch",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus/node_bonustip",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "430|235",
+                "effectScale" : "",
+                "offset"      : "-234.6|33",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "100301",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "250|-90",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 13,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                14,
+                18
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 14,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                15
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 15,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                16,
+                17
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "tipsKey"  : "100302",
+                "showKeys" : "BattleGeneTipSwitch",
+                "showTime" : "0",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "PageBattlePetCatch/BattleGeneTipSwitch|UI/Click|UI/Point|UI/Submit",
+                "isForce"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "BattleGeneTipSwitch"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "16"
+            },
+            "taskType" : 2,
+            "id"       : 18,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                19
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "tipsKey"  : "100303",
+                "showKeys" : "",
+                "showTime" : "0",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "PageBattlePetCatch/BattleGeneTipSwitch|UI/Click|UI/Point|UI/Submit",
+                "isForce"       : "1",
+                "time"          : "1",
+                "targetPath"    : "moduleBattlePetCatchBonus/node_bonustip/Board/mask/Bg/btn",
+                "effectPath"    : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"     : "400|60",
+                "effectScale"   : "",
+                "offset"        : "0|-18.7\t",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "storyTextId"           : "",
+                "arrowDirection"        : "3",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus/node_bonusdetailsTip/Board/mask/Bg/catchRateInfo",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "545|165",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "100304|100305",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "3",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "250|-90",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "100306|100307|100308",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "125|-90",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guidePic" : "2404",
+                "tutorialId" : "",
+                "showTime"   : "",
+                "pageType"   : ""
+            },
+            "taskType" : 4,
+            "id"       : 22,
+            "className" : "guide.showInfoWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "100309",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "170|-90",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 23,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputMapNames" : "PageBattlePetCatch"
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "guide.forceEnableGamepadUIInput",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isLockScreenTouch" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.setScreenTouch",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 26,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                27,
+                28
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageBattlePetCatch",
+                "targetPath" : "moduleBattlePetCatchBonus/node_bonustip/Board",
+                "isDetectHide" : "1",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 27,
+            "className" : "guide.checkShowOrHide",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 4,
+            "id"       : 28,
+            "className" : "failure",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

@@ -1,0 +1,5140 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                156
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 156,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                234,
+                234
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000701",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 234,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                236,
+                236,
+                238,
+                238,
+                273,
+                273,
+                308,
+                308,
+                310,
+                310
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000701",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 234,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                236,
+                236,
+                238,
+                238,
+                273,
+                273,
+                308,
+                308,
+                310,
+                310
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 156,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                234,
+                234
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000701",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 234,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                236,
+                236,
+                238,
+                238,
+                273,
+                273,
+                308,
+                308,
+                310,
+                310
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3000701",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 234,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                236,
+                236,
+                238,
+                238,
+                273,
+                273,
+                308,
+                308,
+                310,
+                310
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3"
+            },
+            "taskType" : 4,
+            "id"       : 236,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "tipsKey" : "103502",
+                "showKeys" : "R",
+                "specialIcons" : ""
+            },
+            "taskType" : 4,
+            "id"       : 238,
+            "className" : "guide.showGuideTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 273,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                275,
+                275,
+                291,
+                291,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "10"
+            },
+            "taskType" : 4,
+            "id"       : 275,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 291,
+            "className" : "parallel",
+            "abortableSiblings" : null,
+            "children"          : [
+                293,
+                293,
+                300,
+                300
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "150|150",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 293,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 300,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                302,
+                302,
+                304,
+                304,
+                306
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : ".5"
+            },
+            "taskType" : 4,
+            "id"       : 302,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-280",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 304,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "R"
+            },
+            "taskType" : 4,
+            "id"       : 306,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageWorldBattlePC",
+                "targetPath" : "moduleSkillControl/moduleSkillControl/moduleSkillControlPc(Clone)/Node/UltimateSkill",
+                "tipsKey"    : "103504",
+                "isFlipX"    : "0",
+                "offsetX"    : "-265",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 308,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageGuideTipsPanel"
+            },
+            "taskType" : 4,
+            "id"       : 310,
+            "className" : "guide.closeWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

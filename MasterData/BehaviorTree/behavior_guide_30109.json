@@ -1,0 +1,382 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "guideStep" : "3010901",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                8,
+                9,
+                10,
+                11,
+                15,
+                16,
+                17,
+                18
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMultiTeamHub",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 4,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                5,
+                6,
+                7
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guidePic" : "13701",
+                "tutorialId" : "",
+                "showTime"   : ""
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.showInfoWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMultiTeamHub",
+                "targetPath" : "content/AnimRoot/board/teamModules/moduleMultiTeamHubNestCoop/content/btn_filter_black",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3010901",
+                "storyTextId"           : "",
+                "arrowDirection"        : "4",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMultiTeamHubNestCoopSortFilter",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 11,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                12,
+                13,
+                14
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMultiTeamHubNestCoopSortFilter",
+                "targetPath" : "moduleCommonTipLarge/contentRoot/AnimRoot/content/scrollView_group/Viewport/Content/nestCoopBossGroup/title (1)",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "1565|650",
+                "effectScale" : "",
+                "offset"      : "0|-118.1",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3010902",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageMultiTeamHub",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMultiTeamHubNestCoopSortFilter",
+                "targetPath" : "moduleCommonTipLarge/contentRoot/AnimRoot/btn_close",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "43",
+                "storyTextId"           : "",
+                "arrowDirection"        : "4",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageMultiTeamHub",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMultiTeamHubNestCoopSortFilter",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.checkCloseWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMultiTeamHub",
+                "targetPath" : "content/AnimRoot/board/teamModules/moduleMultiTeamHubNestCoop/content/btnRefresh",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "200|80",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "700000",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3010903",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "4",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+namespace Lens.Gameplay.Modules.BigWorld;
+
+public enum EAliveUnitStateMachineType
+{
+	Any = -1,
+	Born,
+	Idle,
+	Skill,
+	Move,
+	Hit,
+	Stun,
+	KnockUp,
+	KnockBack,
+	Down,
+	Stand,
+	Dead,
+	Engage,
+	Victory,
+	Defeat,
+	RunOver,
+	Jump,
+	Dodge,
+	Rotate,
+	Fall,
+	Run,
+	Jump_Loop,
+	JumpGroup,
+	RunFast,
+	SkillGroup,
+	DodgeGroup,
+	AnimatorDodge,
+	WeakBreak,
+	EngageBehind,
+	WeakGroup,
+	WeakEnd
+}

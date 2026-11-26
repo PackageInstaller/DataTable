@@ -1,0 +1,101 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+import "CommonMsg.proto";
+
+message SCGetGachaInfo {
+  repeated cs.GachaPoolInfo gacha_pools = 1;
+}
+
+message CSDoGachaReq {
+  optional uint32 pool_id = 1;
+  optional uint32 draw_count = 2;
+}
+
+message SCDoGachaRsp {
+  repeated cs.GachaResult gacha_results = 1;
+  optional cs.GachaPoolInfo pool_info = 2;
+  repeated cs.GachaPoolInfo other_pool_infos = 3;
+}
+
+message CSGacheChooseReq {
+  optional uint32 pool_id = 1;
+  optional uint32 item_id = 2;
+  repeated uint32 item_id_repeated = 3;
+}
+
+message CSGachaAimTargetReq {
+  optional uint32 pool_id = 1;
+  optional uint32 item_id = 2;
+}
+
+message SCGachaAimTargetRsp {
+  optional cs.GachaPool gacha_pool = 1;
+}
+
+message SCGachaRewardRsp {
+  optional cs.Rewards rewards = 1;
+  optional cs.GachaPool gachaPool = 2;
+}
+
+message CSGetGachaHistoryReq {
+  optional uint32 gacha_type = 1;
+  optional uint64 cursor = 2;
+  optional uint32 select_num = 3;
+}
+
+message SCGachaHistoryNtf {
+  repeated cs.GachaHistoryItem items = 1;
+  optional uint64 total_count = 2;
+  optional uint64 next_cursor = 3;
+  optional bool has_more = 4;
+}
+
+message GachaPoolInfo {
+  optional cs.GachaPool gacha_pool = 1;
+  repeated cs.GachaPity pity = 2;
+}
+
+message GachaPool {
+  optional uint32 pool_id = 1;
+  optional uint32 pool_draw_count = 2;
+  optional uint64 last_gacha_time = 3;
+  repeated uint32 triggered_special_rules = 4;
+  optional uint32 received_stage_count = 5;
+  optional uint32 draw_up_hero_count = 6;
+  optional uint32 received_up_count = 7;
+  optional bool received_self_choose = 8;
+  repeated uint32 aimed_item_ids = 9;
+  optional uint32 received_self_choose_count = 10;
+}
+
+message GachaPity {
+  optional uint32 pity_id = 1;
+  optional uint32 pity_count = 2;
+  optional bool is_completed = 3;
+}
+
+message GachaHistoryItem {
+  optional uint64 record_id = 1;
+  repeated cs.RewardItemInfo item = 2;
+  optional uint32 pool_id = 3;
+  optional uint64 gacha_time = 4;
+}
+
+message GachaResult {
+  required cs.RewardItemInfo main_item = 1;
+  repeated cs.RewardItemInfo extra_item = 2;
+  optional cs.RewardItemInfo transform_item = 3;
+  optional cs.GachaSurprise gacha_surprise = 4;
+}
+
+message GachaSurprise {
+  enum SurpriseType {
+    SURPRISE_TYPE_UNSPECIFIED = 0;
+    BLUE_TO_GOLD = 1;
+    PURPLE_TO_GOLD = 2;
+  }
+  required cs.GachaSurprise.SurpriseType surprise_type = 1;
+}

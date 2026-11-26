@@ -1,0 +1,169 @@
+{
+    "rootNodeId": -1535430,
+    "dialogueType": "dialogue_world",
+    "nodes": {
+        "-1535430": {
+            "id": -1535430,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.ui.manager.dialogue.node.startNode",
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -179892
+            ]
+        },
+        "-1535432": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 900104001,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "luaScriptPath": "modules.dialogue.action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "id": -1535432,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.ui.manager.dialogue.node.actionNode",
+            "prevNodeIdList": [
+                -179892
+            ],
+            "nextNodeIdList": [
+                -1562614
+            ]
+        },
+        "-1535440": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 900104003,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "luaScriptPath": "modules.dialogue.action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "id": -1535440,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.ui.manager.dialogue.node.actionNode",
+            "prevNodeIdList": [
+                -1562614
+            ],
+            "nextNodeIdList": []
+        },
+        "-1562614": {
+            "branches": [
+                {
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 900104002,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "nextNodeId": -1535440
+                }
+            ],
+            "actor": "None",
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "id": -1562614,
+            "nodeType": "branchNode",
+            "luaScriptPath": "modules.dialogue.node.branchNode",
+            "prevNodeIdList": [
+                -1535432
+            ],
+            "nextNodeIdList": [
+                -1535440
+            ]
+        },
+        "-179892": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "actorName": "",
+                    "targetActorName": "玩家",
+                    "actorType": "",
+                    "targetActorType": "actor3DPlayer",
+                    "turnTime": 500.0,
+                    "noTurnViewAngle": 0.0,
+                    "actors": [
+                        {
+                            "actorRemark": "兽人村民C(浣熊)_5103",
+                            "actorType": "actor3DNpc"
+                        }
+                    ],
+                    "luaScriptPath": "modules.dialogue.action.actor3DTurnTargetAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "targetActorName": "兽人村民C(浣熊)_5103",
+                    "actorType": "",
+                    "targetActorType": "actor3DNpc",
+                    "turnTime": 500.0,
+                    "noTurnViewAngle": 0.0,
+                    "actors": [
+                        {
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        }
+                    ],
+                    "luaScriptPath": "modules.dialogue.action.actor3DTurnTargetAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "id": -179892,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.ui.manager.dialogue.node.actionNode",
+            "prevNodeIdList": [
+                -1535430
+            ],
+            "nextNodeIdList": [
+                -1535432
+            ]
+        }
+    },
+    "actors": [
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        },
+        {
+            "actorNpcId": 5103,
+            "actorRemark": "兽人村民C(浣熊)_5103",
+            "actorType": "actor3DNpc"
+        }
+    ],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogWriter3D": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false
+        }
+    }
+}

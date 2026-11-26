@@ -1,0 +1,936 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+
+enum ActivityType {
+  AT_SIGN = 1;
+  AT_Main = 2;
+  AT_DAILY_SIGN = 3;
+  AT_VERSION_SIGN = 4;
+  AT_Level = 7;
+  AT_Kibo_Tour_Group = 8;
+  AT_KIBO_DUEL = 20;
+  AT_SUBMIT_ITEM_TASK = 30;
+  AT_DOUBLE_DROP = 40;
+  AT_PARTY = 50;
+  AT_GROWUP = 60;
+  AT_NDAY = 70;
+  AT_JADEGAME_WEB = 80;
+  AT_Companion = 90;
+  AT_REPEAT_EVENT = 100;
+  AT_TeachingUp = 110;
+  AT_JOURNEY = 120;
+  AT_KIBO_SURVEY = 130;
+  AT_SUNSET = 131;
+  AT_APP_SHARE = 140;
+  AT_FOLLOW = 150;
+  AT_GENERAL = 161;
+  AT_Main_Plot = 200;
+  AT_Unlock_Map = 210;
+  AT_RewardsGuide = 220;
+  AT_Mass_Kibo = 230;
+  AT_Link_Vehicle = 290;
+  AT_SIMPLE_SIGN = 350;
+  AT_Only_Show = 998;
+  AT_DAILY_TASK = 999;
+}
+
+enum ActivityTimeType {
+  ATT_NORAML = 0;
+  ATT_CYCLE = 1;
+}
+
+enum ActivityTaskState {
+  KDT_NONE = 0;
+  KDT_GUIDE = 1;
+  KDT_END = 2;
+}
+
+enum ActivityRewardState {
+  ARS_NONE = 0;
+  ARS_FINISH = 1;
+  ARS_REWARDED = 2;
+}
+
+enum CommonState {
+  CS_NONE = 0;
+  CS_ACCEPT = 1;
+  CS_FINISH = 2;
+}
+
+enum GrowUpStage {
+  GUS_Primary = 1;
+  GUS_Middle = 2;
+  GUS_Advanced = 3;
+  GUS_Endless = 4;
+}
+
+enum ActivityGrowUpTrainAttrType {
+  ATTR_STRENGTH = 101;
+  ATTR_BODY = 102;
+  ATTR_REALIZE = 103;
+  ATTR_WAKAN = 104;
+  ATTR_STRENGTH_Q = 201;
+  ATTR_BODY_Q = 202;
+  ATTR_REALIZE_Q = 203;
+  ATTR_WAKAN_Q = 204;
+}
+
+enum GROWUP_EVENT_TYPE {
+  GROWUP_NONE = 0;
+  GROWUP_STAMINA_ADD = 1;
+  GROWUP_STAMINA_REDUCE = 2;
+  GROWUP_TRAINING_ADD = 3;
+  GROWUP_TRAINING_REDUCE = 4;
+  GROWUP_MOOD_LEVEL = 5;
+  GROWUP_MOOD_DOWN = 6;
+  GROWUP_GETONE_FEATURES = 7;
+  GROWUP_RANDONE_FEATURES = 8;
+  GROWUP_RANDOM_FEATURES = 9;
+  GROWUP_GETONE_STATUS = 10;
+  GROWUP_RANDONE_STATUS = 11;
+  GROWUP_RANDOM_STATUS = 12;
+  GROWUP_BONDS_ADD = 13;
+  GROWUP_ACTIVATE_HERO = 14;
+  GROWUP_TRAINING_ADD_PER = 15;
+  GROWUP_TOUZI_ADD = 16;
+  GROWUP_TOUZI_REDUCE = 17;
+  GROWUP_BUILD_UP = 18;
+  GROWUP_EVENT_ATTR_ADD = 19;
+  GROWUP_EVENT_ATTR_REDUCE = 20;
+  GROWUP_TRIAL_ATTR_ADD = 21;
+  GROWUP_TRIAL_ATTR_REDUCE = 22;
+  GROWUP_FAIL_RATE_REDUDE = 23;
+  GROWUP_STAMINA_USE_REDUCE = 24;
+  GROWUP_BOND_ENHANCE = 25;
+  GROWUP_EVENT_ENHANCE = 26;
+  GROWUP_STAMINA_RECOVER_INCREASE = 27;
+  GROWUP_TRIAL_ENHANCE = 28;
+  GROWUP_UNLOCK_EVENT = 29;
+  GROWUP_ADD_MONEY = 32;
+  GROWUP_REDUCE_MONEY = 33;
+  GROWUP_ADD_ACTIVITYCREDITCARD1 = 34;
+  GROWUP_ADD_ACTIVITYCREDITCARD2 = 35;
+  GROWUP_SHOP_PRICE_CHANGE = 36;
+  GROWUP_TRAINING_PRICE_CHANGE = 37;
+  GROWUP_ADD_MONEY_PER = 38;
+  GROWUP_UNLOCK_SHOP_OBJ = 39;
+  GROWUP_ADD_SHOP_OBJ_MAXNUM = 40;
+  GROWUP_REFERSH_EVENT = 41;
+  GROWUP_EVENTPER_CHANGE = 42;
+  GROWUP_RANDOM_ADD = 43;
+  GROWUP_RANDOM_REDUCE = 44;
+  GROWUP_ADD_MONEY_SHILIAN = 45;
+  GROWUP_ADD_MONEY_YOULI = 46;
+  GROWUP_ADD_LIMIT_BYALL_ALL = 47;
+  GROWUP_ADD_LIMIT_BYALL_DAY = 48;
+  GROWUP_ADD_TRAINOPTION_EXP = 49;
+  GROWUP_RANDOM_EFFECT = 50;
+  GROWUP_RIGHTNOW_REFRESH_SHOP = 51;
+  GROWUP_TRAINING_GAIN_PER = 52;
+  GROWUP_STAMINA_MAX_ADD = 53;
+  GROWUP_ASSIST_CHAR_POS_WEIGHT_CHANGE = 54;
+  GROWUP_ASSIST_TYPE_POS_WEIGHT_CHANGE = 55;
+  GROWUP_REST_MONEY_BASE_CHANGE = 56;
+  GROWUP_TRAIN_COUNT_YOULI_ATTR_ADD_PER = 57;
+  GROWUP_WORK_COUNT_YOULI_ATTR_ADD_PER = 58;
+  GROWUP_TRAIN_COUNT_ALL_ATTR_ADD_PER = 59;
+  GROWUP_WORK_COUNT_ALL_ATTR_ADD_PER = 60;
+  GROWUP_BOUNTY_COUNT_CHECK_ADD = 61;
+  GROWUP_BOUNTY_COUNT_ALL_ATTR_ADD_PER = 62;
+  GROWUP_YOULI_COUNT_STAMINA_USE_REDUCE = 63;
+  GROWUP_EVENT_MONEY_ADD_PER_DECAY = 64;
+  GROWUP_MAX = 65;
+}
+
+enum ACTIVITYCREDITCARD_CHANGE_TYPE {
+  CHANGE_TYPE_NONE = 0;
+  CHANGE_TYPE_1 = 1;
+  CHANGE_TYPE_2 = 2;
+  CHANGE_TYPE_3 = 3;
+  CHANGE_TYPE_4 = 4;
+  CHANGE_TYPE_5 = 5;
+  CHANGE_TYPE_6 = 6;
+  CHANGE_TYPE_7 = 7;
+  CHANGE_TYPE_8 = 8;
+  CHANGE_TYPE_MAX = 9;
+}
+
+enum ACTIVITYMONEY_TYPE {
+  ACTIVITY_MONEY_NONE = 0;
+  ACTIVITY_MONEY_TRAIN = 1;
+  ACTIVITY_MONEY_EVENT = 2;
+  ACTIVITY_MONEY_TRIAL = 3;
+  ACTIVITY_MONEY_REST = 4;
+  ACTIVITY_MONEY_OTHER = 5;
+}
+
+enum GROWUP_ATTR_CHANGE_TYPE {
+  GROWUP_ATTR_CHANGE_NONE = 0;
+  GROWUP_ATTR_CHANGE_TRAIN = 1;
+  GROWUP_ATTR_CHANGE_EVENT = 2;
+  GROWUP_ATTR_CHANGE_TRIAL = 3;
+  GROWUP_ATTR_CHANGE_SHOP = 4;
+  GROWUP_ATTR_CHANGE_MAX = 5;
+}
+
+enum RANK_TYPE {
+  RT_INVALID = 0;
+  RT_ACTIVITY_ENDLESS = 1;
+  RT_ACTIVITY_REPET_EVENT = 2;
+}
+
+enum GrowUpEndStateType {
+  GROWUP_END_INVALID = 0;
+  GROWUP_END_COMPLETE = 1;
+  GROWUP_END_UNCOMPLETE = 2;
+  GROWUP_END_UNLOCK = 3;
+}
+
+enum GrowUpAssistChangeType {
+  GROWUP_ASSIST_CHANGE_INVALID = 0;
+  GROWUP_ASSIST_CHANGE_STARTING = 1;
+  GROWUP_ASSIST_CHANGE_EVENT = 2;
+  GROWUP_ASSIST_CHANGE_TRAIN = 3;
+  GROWUP_ASSIST_CHANGE_REST = 4;
+  GROWUP_ASSIST_CHANGE_SHOP = 5;
+}
+
+enum GrowUpShopGoodStateType {
+  GROWUP_SHOP_GOOD_STATE_INVALID = 0;
+  GROWUP_SHOP_GOOD_STATE_NORMAL = 1;
+  GROWUP_SHOP_GOOD_STATE_SELL_OUT = 2;
+  GROWUP_SHOP_GOOD_STATE_OUT_DAY = 3;
+}
+
+message Sign {
+  optional uint32 count = 1;
+  optional uint32 time = 2;
+  optional bool show = 3;
+}
+
+message StaminaBoxUp {
+}
+
+message DailySign {
+  optional uint32 count = 1;
+  optional uint32 time = 2;
+  optional uint32 reward_count = 3;
+}
+
+message VersionSign {
+  optional uint32 count = 1;
+  optional uint32 time = 2;
+  optional uint32 reward_count = 3;
+}
+
+message DailyTask {
+  optional uint32 cur_order = 1;
+  optional bool finish = 2;
+}
+
+message ActivityReward {
+  optional uint32 id = 1;
+  optional uint32 val = 2;
+  optional cs.ActivityRewardState state = 3;
+  optional uint32 flag = 4;
+}
+
+message ActKiBoDuel {
+  repeated uint32 duel_uids = 1;
+}
+
+message SubmitItemData {
+  optional uint32 id = 1;
+  optional cs.CommonState state = 2;
+}
+
+message SubmitItemTask {
+  optional uint32 cur_order = 1;
+  optional bool finish = 2;
+  repeated cs.SubmitItemData data_list = 3;
+}
+
+message DoubleDropData {
+  optional uint32 id = 1;
+  optional uint32 times = 2;
+}
+
+message DoubleDrop {
+  repeated cs.DoubleDropData data = 1;
+  optional uint64 reset_time = 2;
+}
+
+message TourGroup {
+  optional uint32 tour_id = 1;
+  optional uint64 start_time = 2;
+  optional uint64 end_time = 3;
+  optional cs.ActivityRewardState state = 4;
+  repeated uint64 pet_ids = 5;
+}
+
+message KiboTourGroup {
+  optional uint32 total_times = 1;
+  repeated cs.TourGroup tour_data = 2;
+}
+
+message PlayerJadeGameData {
+  repeated uint32 task_list = 1;
+}
+
+message GrowUpStartingData {
+  optional uint32 starting_id = 1;
+  optional uint32 state = 2;
+}
+
+message GrowUpEventData {
+  optional uint32 event_id = 1;
+  optional uint32 cur_step = 2;
+  optional bool finish = 3;
+  repeated uint32 event_option_ids = 4;
+  optional uint32 duration = 5;
+}
+
+message GrowUpStamina {
+  optional uint32 stamina = 1;
+  optional uint32 max_stamina = 2;
+}
+
+message GrowUpMood {
+  optional uint32 mood_level = 1;
+}
+
+message GrowUpStatus {
+  optional uint32 status_id = 1;
+  optional uint32 cur_duration_time = 2;
+  optional uint32 cur_enable_time = 3;
+  optional uint32 cur_count = 4;
+}
+
+message GrowUpTrainAttr {
+  optional cs.ActivityGrowUpTrainAttrType attr_id = 1;
+  optional uint32 attr_value = 2;
+  optional uint32 cur_node = 3;
+}
+
+message GrowUpTrait {
+  optional uint32 trait_id = 1;
+}
+
+message GrowUpTrailData {
+  optional uint32 trail_id = 1;
+  optional uint32 star = 2;
+  optional uint64 score = 3;
+  optional uint32 rate = 4;
+  optional string guid = 5;
+}
+
+message GrowUpTrainAssistCharData {
+  optional uint32 assist_char_id = 1;
+  optional uint32 bond = 2;
+  optional bool is_bond_train = 3;
+}
+
+message GrowUpTrainOptionData {
+  optional uint32 train_option_id = 1;
+  optional uint32 train_lv = 2;
+  repeated uint32 assist_char_ids = 3;
+  optional uint32 train_exp = 4;
+}
+
+message GrowUpSelectEffectData {
+  optional uint32 type = 1;
+  repeated uint32 effect_ids = 2;
+}
+
+message SkillTreeChainData {
+  optional uint32 head_node_id = 1;
+  optional uint32 cur_node_id = 2;
+}
+
+message GrowUpSkillTreeData {
+  repeated cs.SkillTreeChainData chains = 1;
+  repeated uint32 unlocked_nodes = 2;
+}
+
+message GrowUpOutSideData {
+  optional uint32 progress_id = 1;
+  optional uint32 level = 2;
+}
+
+message GrowUpFinalWinStartList {
+  optional uint32 starting_id = 1;
+  optional uint64 score = 2;
+  repeated cs.GrowUpTrainAssistCharData assist_chars = 3;
+  repeated uint32 finish_ends = 4;
+}
+
+message GrowUpDayStartSnapshot {
+  repeated cs.GrowUpTrainAttr train_attrs = 1;
+  repeated cs.GrowUpStatus statuses = 2;
+}
+
+message SCActivityGrowUpDayChangeSync {
+  optional uint32 activity_id = 1;
+  optional cs.GrowUpDayStartSnapshot snapshot = 2;
+}
+
+message GrowUpEndlessInfo {
+  optional uint32 rank_id = 1;
+  optional uint32 best_time = 2;
+  optional uint64 best_score = 3;
+  optional cs.GrowUpTrainAttr attr = 4;
+}
+
+message GrowUpEndData {
+  optional uint32 id = 1;
+  optional uint64 top_rating = 2;
+  repeated cs.GrowUpTrainAssistCharData chrs = 3;
+  repeated cs.GrowUpTrainAttr attrs = 4;
+  repeated cs.GrowUpTrailData trails = 5;
+  repeated uint32 starting_ids = 6;
+  optional cs.ActivityCreditCardBase credit_card = 7;
+}
+
+message GrowUpEndBookData {
+  repeated cs.GrowUpEndData complete_end = 1;
+}
+
+message GrowUpEventRecord {
+  optional uint32 id = 1;
+  optional uint32 complete_cnt = 2;
+}
+
+message GrowUpRandIdInfo {
+  optional uint32 id = 1;
+  optional uint32 value = 2;
+}
+
+message GrowUpCondKV {
+  optional uint32 key = 1;
+  optional uint32 value = 2;
+}
+
+message GrowUpCondKKV {
+  optional uint32 key1 = 1;
+  optional uint32 key2 = 2;
+  optional uint32 value = 3;
+}
+
+message GrowUpCondAccumData {
+  repeated cs.GrowUpCondKV train_count = 1;
+  optional uint32 rest_count = 2;
+  optional uint32 event_step_count = 3;
+  optional uint32 train_stamina = 4;
+  repeated cs.GrowUpCondKV event_money = 5;
+}
+
+message GrowUpCondRoundData {
+  repeated cs.GrowUpCondKV train_count = 1;
+  optional uint32 rest_count = 2;
+  optional uint32 train_stamina = 3;
+  repeated cs.GrowUpCondKV event_money = 4;
+  repeated cs.GrowUpCondKV effect_count = 5;
+  repeated cs.GrowUpCondKKV spend_money = 6;
+}
+
+message GrowUp {
+  optional uint32 cur_stage = 1;
+  optional uint32 cur_growup_stage = 2;
+  optional uint32 cur_growup_trail_stage = 3;
+  optional uint32 cur_starting_id = 4;
+  optional uint32 cur_cost_expedition_count = 5;
+  repeated cs.GrowUpEventData event_datas = 6;
+  optional uint32 action_count = 7;
+  optional cs.GrowUpStamina growup_stamina = 8;
+  optional cs.GrowUpMood growup_mood = 9;
+  repeated cs.GrowUpStatus growup_status = 10;
+  repeated cs.GrowUpTrainAttr growup_train_attr = 11;
+  repeated cs.GrowUpTrait growup_trait = 12;
+  repeated cs.GrowUpTrailData trails = 13;
+  repeated cs.GrowUpTrainOptionData train_options = 14;
+  repeated cs.GrowUpTrainAssistCharData assist_chars = 15;
+  optional uint32 growup_train_exp = 16;
+  repeated cs.GrowUpSelectEffectData select_effects = 17;
+  repeated cs.GrowUpFinalWinStartList final_wins = 18;
+  optional uint32 select_trail_id = 19;
+  optional cs.GrowUpSkillTreeData skill_tree_data = 21;
+  repeated cs.GrowUpOutSideData outside_datas = 22;
+  optional uint32 outside_score = 23;
+  optional cs.GrowUpEndlessInfo endless_info = 24;
+  optional cs.GrowUpEndBookData end_data = 25;
+  repeated uint32 unlock_events = 26;
+  optional uint64 final_score = 27;
+  repeated cs.GrowUpEventRecord evt_records = 28;
+  optional uint32 rest_interact_pending_id = 29;
+  optional cs.GrowUpDayStartSnapshot day_start_snapshot = 30;
+  optional uint64 guid = 31;
+  optional uint64 archive_guid = 32;
+  optional cs.SCActivityGrowUpEventInfoRsp cur_event_data = 33;
+  optional uint32 cur_starting_difficult_lv = 34;
+  optional uint32 is_touch_head = 35;
+  repeated cs.GrowUpRandIdInfo rand_info = 36;
+  optional cs.ATCheckResult last_check_result = 37;
+  optional cs.GrowUpCondAccumData cond_accum_data = 38;
+  optional cs.GrowUpCondRoundData cond_round_data = 39;
+  optional uint32 rest_interact_chance = 40;
+}
+
+message ActivityCreditCard {
+  optional uint32 activity_id = 1;
+  optional cs.ActivityCreditCardBase datas = 2;
+}
+
+message ActivityCreditCardBase {
+  optional uint32 cur_money = 1;
+  repeated cs.CardBase card_base = 2;
+  optional uint32 cur_liability = 3;
+  repeated cs.ActivityCreditCardUseHistory history = 4;
+  optional uint32 total_loan_money = 5;
+  optional uint32 type = 6;
+}
+
+message CardBase {
+  optional uint32 day = 1;
+  optional uint32 stage = 2;
+  optional uint32 money = 3;
+  optional uint32 type = 4;
+}
+
+message ActivityCreditCardUseHistory {
+  optional cs.CardBase history = 1;
+  optional uint32 card_type = 2;
+}
+
+message KiboSurveyInfo {
+  optional uint32 survey_id = 1;
+  optional uint32 score = 2;
+  repeated cs.KiboSurveyData data = 3;
+}
+
+message KiboSurveyData {
+  optional uint32 kibo_id = 1;
+  optional uint32 num = 2;
+}
+
+message KiboSurvey {
+  repeated cs.KiboSurveyInfo data = 1;
+  optional uint32 refresh_time = 2;
+  optional uint32 day_count = 3;
+}
+
+message ActFollow {
+  repeated uint32 claimed_click_ids = 1;
+  repeated uint32 claimed_sdk_ids = 2;
+  repeated uint32 claimed_types = 3;
+}
+
+message ActivityData {
+  optional cs.Sign sign = 1;
+  optional cs.StaminaBoxUp stamina_box_up = 2;
+  optional cs.DailySign daily_sign = 3;
+  optional cs.DailyTask daily_task = 4;
+  optional cs.ActKiBoDuel act_kibo_duel = 5;
+  optional cs.SubmitItemTask submit_item_task = 6;
+  optional cs.DoubleDrop double_drop = 7;
+  optional cs.PopperParty popper_party = 8;
+  optional cs.KiboTourGroup tour_group = 9;
+  optional cs.PlayerJadeGameData jade_web_game = 10;
+  optional cs.GrowUp grow_up = 11;
+  optional cs.KiboSurvey kibo_survey = 12;
+  optional cs.VersionSign version_sign = 13;
+  optional cs.ActFollow activity_follow = 14;
+}
+
+message PopperParty {
+  optional uint32 score = 1;
+  optional uint32 score_limit = 2;
+  optional uint32 pt = 3;
+  optional uint32 pt_limit = 4;
+  optional int64 last_time = 5;
+}
+
+message Activity {
+  optional uint32 id = 1;
+  optional uint32 time = 2;
+  optional cs.ActivityData data = 3;
+  repeated cs.ActivityReward rewards = 4;
+  optional uint32 quick_unlock_status = 5;
+  optional uint32 event_closed_status = 6;
+  optional uint32 app_share_reward_fetched = 7;
+  optional uint32 status_flags = 8;
+}
+
+message ActivityConf {
+  optional uint32 activity_id = 1;
+  optional uint32 start_time = 2;
+  optional uint32 end_time = 3;
+}
+
+message ActivitySync {
+  repeated cs.Activity activitys = 1;
+  repeated cs.ActivityConf confs = 2;
+  repeated uint32 del_activitys = 3;
+}
+
+message SCShareFirstRewardSync {
+  optional uint32 share_first_reward_type = 1;
+}
+
+message SCActivityGet {
+  repeated cs.ActivityConf confs = 1;
+}
+
+message CSActivityReward {
+  optional uint32 activity_id = 1;
+  repeated uint32 reward_id_list = 2;
+}
+
+message CSActivityFollowReward {
+  optional uint32 activity_id = 1;
+  optional uint32 follow_id = 2;
+}
+
+message CSActivitySubmitItem {
+  optional uint32 activity_id = 1;
+  optional uint32 submit_id = 2;
+}
+
+message CSStartKiboTour {
+  optional uint32 activity_id = 1;
+  optional uint32 tour_id = 2;
+  repeated uint64 pet_id_list = 3;
+}
+
+message CSKiboTourReward {
+  optional uint32 activity_id = 1;
+  optional uint32 tour_id = 2;
+}
+
+message CSKiboTourCancel {
+  optional uint32 activity_id = 1;
+  optional uint32 tour_id = 2;
+}
+
+message CSActivityGrowUpStartSelectReq {
+  optional uint32 activity_id = 1;
+  optional uint32 starting_id = 2;
+  repeated uint32 select_assist_char_ids = 3;
+  optional uint32 starting_difficult_lv = 4;
+}
+
+message CSActivityGrowUpEventSelectReq {
+  optional uint32 activity_id = 1;
+  optional uint32 event_id = 2;
+  optional uint32 optional_id = 3;
+}
+
+message SCActivityGrowUpEventSelectRsp {
+  optional uint32 activity_id = 1;
+  optional uint32 event_id = 2;
+  optional uint32 optional_id = 3;
+  optional bool is_identify_success = 4;
+  optional cs.ATCheckResult check_result = 5;
+}
+
+message CSActivityGrowUpRestReq {
+  optional uint32 activity_id = 1;
+}
+
+message CSActivityGrowUpRestRsp {
+  optional uint32 activity_id = 1;
+  optional uint32 rest_id = 2;
+}
+
+message CSActivityGrowUpRestInteractSubmitReq {
+  optional uint32 activity_id = 1;
+  optional uint32 rest_id = 2;
+  optional uint32 add_mood_val = 3;
+}
+
+message CSActivityGrowUpTrainReq {
+  optional uint32 activity_id = 1;
+  optional uint32 train_option_id = 2;
+}
+
+message SCActivityGrowUpTrainRsp {
+  optional uint32 activity_id = 1;
+  optional uint32 train_option_id = 2;
+  optional uint32 train_prob_result = 3;
+}
+
+message CSActivityGrowUpResetReq {
+  optional uint32 activity_id = 1;
+}
+
+message CSActivityGrowUpSelectEffectReq {
+  optional uint32 activity_id = 1;
+  optional uint32 type = 2;
+  optional uint32 index = 3;
+}
+
+message ATCheckResult {
+  optional int32 roll = 1;
+  optional int32 attrBonus = 2;
+  optional int32 traitBonus = 3;
+  optional int32 totalBonus = 4;
+  optional int32 total = 5;
+  optional int32 optionId = 6;
+  optional int32 difficulty = 7;
+  optional bool success = 8;
+}
+
+message ATCheckPreview {
+  optional int32 attrBonus = 1;
+  optional int32 traitBonus = 2;
+  optional int32 totalBonus = 3;
+  optional int32 optionId = 4;
+  optional int32 difficulty = 5;
+  optional float probability = 6;
+}
+
+message CSActivityGrowUpOutSideReq {
+  optional uint32 activity_id = 1;
+  optional uint32 progress_id = 2;
+}
+
+message GrowUpAttrChange {
+  optional cs.ActivityGrowUpTrainAttrType attr_id = 1;
+  optional int32 attr_value = 2;
+}
+
+message ActivityGrowUpAttrChangeSync {
+  optional uint32 activity_id = 1;
+  optional cs.GROWUP_ATTR_CHANGE_TYPE change_type = 2;
+  repeated cs.GrowUpAttrChange growup_attr_change = 3;
+  optional uint32 money = 4;
+}
+
+message RankKey {
+  optional cs.RANK_TYPE typ = 1;
+  optional uint32 activity_id = 2;
+  optional uint32 conf_id = 3;
+}
+
+message GetRankDetailReq {
+  optional cs.RankKey rank_key = 1;
+}
+
+message GetRankDetailRsp {
+  optional cs.RankKey rank_key = 1;
+  optional int64 rank = 2;
+  optional int64 rank_size = 3;
+  optional int64 permyriad = 4;
+}
+
+message RankMember {
+  optional uint32 player_id = 1;
+  optional int64 timestamp = 2;
+  optional int64 score = 3;
+}
+
+message GrowUpEnd {
+  optional uint32 id = 1;
+  optional uint32 state = 2;
+  optional uint64 history_top_rating = 3;
+  repeated cs.GrowUpTrainAssistCharData chrs = 4;
+  repeated cs.GrowUpTrainAttr attrs = 5;
+  repeated cs.GrowUpTrailData trails = 6;
+  repeated uint32 starting_ids = 7;
+  optional cs.ActivityCreditCardBase credit_card = 8;
+}
+
+message CSActivityGrowUpEndQueryReq {
+  optional uint32 activity_id = 1;
+}
+
+message SCActivityGrowUpEndQueryRsp {
+  optional uint32 activity_id = 1;
+  repeated cs.GrowUpEnd end_data = 2;
+}
+
+message CultivateFloatEntry {
+  optional uint32 entry_key = 1;
+  optional float entry_val = 2;
+}
+
+message CultivateIntEntry {
+  optional uint32 entry_key = 1;
+  optional uint32 entry_val = 2;
+}
+
+message CultivateCharacter {
+  optional uint32 mood_level = 1;
+  optional uint32 result = 2;
+  repeated uint32 traits = 3;
+  repeated cs.CultivateFloatEntry attrs = 4;
+  repeated cs.GrowUpTrainAssistCharData extra_bases = 5;
+  repeated cs.GrowUpTrainAssistCharData companions = 6;
+  repeated cs.GrowUpTrainAssistCharData bonds = 7;
+}
+
+message CultivateContext {
+  optional cs.CultivateCharacter character = 1;
+  optional uint32 attr_type = 2;
+  optional int32 train_count_all_attr_add_per = 3;
+  optional int32 work_count_all_attr_add_per = 4;
+  optional int32 bounty_count_all_attr_add_per = 5;
+}
+
+message CultivateModDetail {
+  optional uint32 mod_id = 1;
+  optional float mod_value = 2;
+}
+
+message AttrResult {
+  optional uint32 attr_type = 1;
+  optional float base = 2;
+  optional float final_value = 3;
+  optional float total_multiplier = 4;
+  repeated cs.CultivateModDetail details = 5;
+}
+
+message GrowUpExcultivationData {
+  optional uint32 type = 1;
+  optional uint32 level = 2;
+}
+
+message GrowUpExcultivation {
+  optional uint32 activity_id = 1;
+  repeated cs.GrowUpExcultivationData datas = 2;
+}
+
+message GrowUpTrainAssistChar {
+  optional uint32 starting_id = 1;
+  repeated cs.GrowUpTrainAssistCharData datas = 2;
+}
+
+message GrowUpExcultivationAssistChar {
+  repeated uint32 assist_chars = 1;
+}
+
+message GrowUpAssistChar {
+  optional uint32 activity_id = 1;
+  optional cs.GrowUpExcultivationAssistChar excultivation_data = 2;
+  optional cs.GrowUpTrainAssistChar train_data = 3;
+}
+
+message GrowUpTrainOption {
+  optional uint32 activity_id = 1;
+  repeated cs.GrowUpTrainOptionData datas = 2;
+}
+
+message SyncGrowUpTrainOptionData {
+  repeated cs.GrowUpTrainOptionData data = 1;
+}
+
+message CSActivityGrowUpExcultivationReq {
+  optional uint32 activity_id = 1;
+  optional uint32 type = 2;
+}
+
+message SyncGrowupExcultivationData {
+  repeated cs.GrowUpExcultivation data = 1;
+}
+
+message SyncGrowupTrainAssistCharData {
+  optional uint32 activity_id = 1;
+  optional uint32 starting_id = 2;
+  repeated cs.GrowUpTrainAssistCharData train_datas = 3;
+}
+
+message SyncGrowupExcultivationAssistCharData {
+  optional uint32 activity_id = 1;
+  repeated uint32 excultivation_assist_chars = 2;
+}
+
+message GetRankListReq {
+  optional cs.RankKey rank_key = 1;
+  optional int64 from = 2;
+  optional int64 to = 3;
+}
+
+message SyncGrowupCreditCardData {
+  optional cs.ActivityCreditCard data = 1;
+}
+
+message CSActivityGrowUpEventFinishReq {
+  optional uint32 activity_id = 1;
+}
+
+message GetRankListRsp {
+  optional cs.RankKey rank_key = 1;
+  repeated cs.RankMember member_list = 2;
+}
+
+message CSActivityGrowUpEventInfoReq {
+  optional uint32 activity_id = 1;
+}
+
+message GrowUpEventInfo {
+  optional uint32 optional_id = 1;
+  optional bool is_identify_success = 2;
+  optional cs.ATCheckResult check_result = 3;
+}
+
+message SCActivityGrowUpEventInfoRsp {
+  optional uint32 activity_id = 1;
+  optional uint32 event_id = 2;
+  optional uint32 cur_step = 3;
+  repeated cs.GrowUpEventInfo event_option_infos = 4;
+}
+
+message GrowUpShopGoodData {
+  optional uint32 id = 1;
+  optional uint32 start_sell_day = 2;
+  optional cs.GrowUpShopGoodStateType state = 3;
+  optional bool is_sold = 4;
+  optional uint32 cost = 5;
+}
+
+message GrowUpShopGoodSubTypeData {
+  optional uint32 sub_type = 1;
+  optional uint32 day_buy_max_times = 2;
+  optional uint32 total_buy_times = 3;
+  optional uint32 cur_day_buy_times = 4;
+  optional uint32 cur_buy_times = 5;
+}
+
+message GrowUpShopAllGoodData {
+  optional uint32 type = 1;
+  repeated cs.GrowUpShopGoodData data = 2;
+  optional uint32 max_good_num = 3;
+}
+
+message SyncGrowupShopData {
+  optional uint32 activity_id = 1;
+  repeated cs.GrowUpShopAllGoodData datas = 2;
+  repeated cs.GrowUpShopGoodSubTypeData sub_type_datas = 3;
+}
+
+message CSActivityGrowUpShopBuyReq {
+  optional uint32 activity_id = 1;
+  optional uint32 good_id = 2;
+}
+
+message GrowUpShop {
+  optional uint32 activity_id = 1;
+  repeated cs.GrowUpShopAllGoodData datas = 2;
+  repeated cs.GrowUpShopGoodSubTypeData sub_type_datas = 3;
+  repeated uint32 effect_enable_ids = 4;
+}
+
+message SyncGrowupShopEventData {
+  optional uint32 activity_id = 1;
+  optional uint32 event_id = 2;
+}
+
+message CSActivityGrowUpEnterReq {
+  optional uint32 activity_id = 1;
+}
+
+message CSActivityGrowUpTouchHeadReq {
+  optional uint32 activity_id = 1;
+}

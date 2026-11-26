@@ -1,0 +1,566 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525410001.asset",
+      "localId": -7026744334320696206
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.0,
+        0.5,
+        0.0
+      ],
+      "amplitude": 0.5,
+      "frequency": 1.0,
+      "behaviorIndexStr": "2885ad24-1d2a-4f54-99dc-501b70bee261",
+      "frameDatas": [
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 0,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        }
+      ],
+      "elementList": [],
+      "shakeType": "NoiseProfiler",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": 12,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1172417936,
+      "fadeOut": 2,
+      "startFrame": 112,
+      "frameCount": 12,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400011/SubSkill/ast_17198355707160001.asset",
+      "localId": 11227563665597379
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "posFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "amplitude": 3.0,
+      "frequency": 4.0,
+      "behaviorIndexStr": "340394a0-5835-4c7b-9eba-be5c8d445ab2",
+      "frameDatas": [],
+      "elementList": [],
+      "shakeType": "Random",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": 0,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 583993971,
+      "fadeOut": 20,
+      "startFrame": 100,
+      "frameCount": 30,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": true,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480040/SubSkill/ast_17198088374240001.asset",
+      "localId": -5367489546930315437
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        5.0,
+        5.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.1999969482421875,
+        0.5,
+        0.0
+      ],
+      "amplitude": 0.4499969482421875,
+      "frequency": 0.5,
+      "behaviorIndexStr": "8d3bee31-fac4-4601-a14c-b9d1e6bf6a84",
+      "frameDatas": [
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 1,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 1.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 2,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        }
+      ],
+      "elementList": [],
+      "shakeType": "NoiseProfiler",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": -1,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1578542123,
+      "fadeOut": 180,
+      "startFrame": 602,
+      "frameCount": 20,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480048/SubSkill/ast_17198090164340001.asset",
+      "localId": 8992411284074974800
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        5.0,
+        5.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.1999969482421875,
+        0.5,
+        0.0
+      ],
+      "amplitude": 0.4499969482421875,
+      "frequency": 0.5,
+      "behaviorIndexStr": "8d3bee31-fac4-4601-a14c-b9d1e6bf6a84",
+      "frameDatas": [
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 1,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 1.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 2,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        }
+      ],
+      "elementList": [],
+      "shakeType": "NoiseProfiler",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": -1,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1578542123,
+      "fadeOut": 180,
+      "startFrame": 602,
+      "frameCount": 20,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500755/SubSkill/ast_17784938070290000.asset",
+      "localId": -2628439686265610233
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "amplitude": 3.0,
+      "frequency": 2.0,
+      "behaviorIndexStr": "8f15d345-9142-4d83-a7bb-9d0e6b48f847",
+      "frameDatas": [],
+      "elementList": [],
+      "shakeType": "Random",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": -1,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1293372144,
+      "fadeOut": 0,
+      "startFrame": 163,
+      "frameCount": 10,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500081/SubSkill/ast_17198186884530003.asset",
+      "localId": -3919935288002547425
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "amplitude": 10.0,
+      "frequency": 5.0,
+      "behaviorIndexStr": "0ce2e420-9482-44d8-847c-2ec27f0f9265",
+      "frameDatas": [],
+      "elementList": [],
+      "shakeType": "Random",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": -1,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -436814647,
+      "fadeOut": 150,
+      "startFrame": 40,
+      "frameCount": 10,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17199186091220001.asset",
+      "localId": -5399238888713553840
+    },
+    "value": {
+      "rotAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posFreParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posAmpParam": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "amplitude": 1.0,
+      "frequency": 1.0,
+      "behaviorIndexStr": "568bf23e-1a5f-487f-9ad0-16bbb09252a0",
+      "frameDatas": [
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 0,
+          "currentDuration": 0.0,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.6000000238418579,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 1,
+          "currentDuration": 0.03333333507180214,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": -0.5249999761581421,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 2,
+          "currentDuration": 0.06666667014360428,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.44999998807907104,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 3,
+          "currentDuration": 0.10000000894069672,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": -0.375,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 4,
+          "currentDuration": 0.13333334028720856,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.2999899983406067,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 5,
+          "currentDuration": 0.1666666716337204,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": -0.22498999536037445,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 6,
+          "currentDuration": 0.20000001788139343,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.1499900072813034,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 7,
+          "currentDuration": 0.23333334922790527,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": -0.07500000298023224,
+          "fov": 0.0
+        },
+        {
+          "currentRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "frame": 8,
+          "currentDuration": 0.2666666805744171,
+          "screenXOffset": 0.0,
+          "screenYOffset": 0.0,
+          "cameraDistance": 0.0,
+          "fov": 0.0
+        }
+      ],
+      "elementList": [],
+      "shakeType": "Custom",
+      "targetExecutionEnvironment": "AllClient",
+      "duration": 8,
+      "independentSkillGroup": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -546437347,
+      "fadeOut": 0,
+      "startFrame": 35,
+      "frameCount": 22,
+      "behaviorGroupId": 0,
+      "independentUse": false,
+      "flag": true,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraShakeBehaviorData"
+    }
+  }
+]

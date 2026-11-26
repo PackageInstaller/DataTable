@@ -1,0 +1,606 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "102001",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "102001"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.setGuideStepFinish",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guidePic" : "504|503",
+                "tutorialId" : "",
+                "showTime"   : "",
+                "pageType"   : ""
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.showInfoWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                10
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "useDefaultHero" : "1",
+                "heroId"         : "",
+                "isReverse"      : "1",
+                "isQuickCheck"   : "0"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.checkMainControlEntity",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "0.5"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.finishGuideTree",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 10,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                11,
+                19
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 11,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                12
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 12,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                13,
+                14
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "useDefaultHero" : "1",
+                "heroId"         : "",
+                "freezeEnterSkill" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.changeMainControl",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 14,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                15,
+                18
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "gamepadChild" : "1",
+                "otherControlChild" : "2",
+                "unForbidInput"     : "1"
+            },
+            "taskType" : 2,
+            "id"       : 15,
+            "className" : "guide.guideGamepadControlSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                16,
+                17
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlGamePad(Clone)/NodeRightBottom/left_slot/skillRoot/petSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "120|120",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "102004",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "MainPetSkill",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "1",
+                "isListItem"       : "0",
+                "inputActions"     : "",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceSuccess"          : "0",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlPc(Clone)/Node/petSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "120|120",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "102004",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "MainPetSkill",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "1",
+                "isListItem"       : "0",
+                "inputActions"     : "",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceSuccess"          : "0",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "102001",
+                "showKeys" : "MainPetSkill",
+                "showTime" : "8",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "2"
+            },
+            "taskType" : 2,
+            "id"       : 19,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                20
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 20,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                21,
+                22
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "useDefaultHero" : "1",
+                "heroId"         : "",
+                "freezeEnterSkill" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.changeMainControl",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "gamepadChild" : "1",
+                "otherControlChild" : "2",
+                "unForbidInput"     : "1"
+            },
+            "taskType" : 2,
+            "id"       : 22,
+            "className" : "guide.guideGamepadControlSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                23,
+                26
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 23,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                24,
+                25
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "102001",
+                "showKeys" : "MainPetSkill",
+                "showTime" : "8",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlGamePad(Clone)/NodeRightBottom/left_slot/skillRoot/petSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "120|120",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "102004",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "1",
+                "isListItem"       : "0",
+                "inputActions"     : "",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceSuccess"          : "0",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "MainPetSkill",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 26,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                27,
+                28
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "102001",
+                "showKeys" : "",
+                "showTime" : "8",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 27,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleSkillControl/moduleSkillControl/moduleBattleControl(Clone)/moduleSkillControlMobile(Clone)/Node/petSkillParent/petSkill",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "120|120",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "102004",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "1",
+                "isListItem"       : "0",
+                "inputActions"     : "",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceSuccess"          : "0",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadInputAction"        : "",
+                "gamepadSwitchAreaName"     : "",
+                "gamepadSwitchAreaType"     : "1"
+            },
+            "taskType" : 4,
+            "id"       : 28,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

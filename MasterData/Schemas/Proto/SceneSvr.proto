@@ -1,0 +1,179 @@
+syntax = "proto2";
+
+package scene;
+
+import "CommonMsg.proto";
+import "KiboDuelArena.proto";
+import "Team.proto";
+
+enum EvalLuaType {
+  ELT_Scene_Init = 1;
+  ELT_Scene_Quit = 2;
+  ELT_Scene_Query = 3;
+  ELT_Scene_Assign = 4;
+  ELT_Scene_SyncOnline = 5;
+}
+
+message PointInfo {
+  optional uint32 posx = 1;
+  optional uint32 posy = 2;
+  optional uint32 posz = 3;
+  optional uint32 angle = 4;
+}
+
+message GetGSSvrInfoReq {
+  optional uint32 map_id = 1;
+  optional uint32 creator_id = 2;
+  optional int32 line_id = 4;
+  optional string now_gsId = 5;
+  optional uint32 roleId = 6;
+  optional scene.PointInfo point_info = 7;
+}
+
+message GetGSSvrInfoRsp {
+  optional uint32 errCode = 1;
+  optional string gsId = 2;
+  optional uint32 zoneId = 3;
+  optional uint32 map_id = 4;
+  optional uint32 creator_id = 5;
+  optional string realSvrId = 8;
+  optional scene.PointInfo point_info = 9;
+}
+
+message EvalLuaReq {
+  optional scene.EvalLuaType evId = 1;
+  repeated int32 param1 = 2;
+}
+
+message EvalLuaRsp {
+  optional scene.EvalLuaType evId = 1;
+  optional int32 param = 2;
+}
+
+message PlayerSwitchSvrReq {
+  optional string oldGs = 1;
+  optional string gsId = 2;
+  optional cs.SwitchSvrInfo switch_info = 3;
+}
+
+message PlayerSetRounterReq {
+  optional string gateId = 1;
+  optional string gsId = 2;
+  optional uint32 statue = 3;
+}
+
+message PlayerSetRounterRsp {
+  optional int32 err = 1;
+}
+
+message SSGetSwitchGsReq {
+  optional uint32 line_id = 1;
+  optional uint32 map_id = 2;
+  optional string from_gs = 3;
+  optional uint32 type = 4;
+  optional uint32 dungeon_id = 5;
+  optional uint32 owner_player_id = 6;
+  optional scene.InitMapParam map_param = 7;
+  optional bool create = 8;
+  optional uint32 area_id = 9;
+  optional uint32 area_line = 10;
+}
+
+message InitMapMember {
+  optional uint32 pid = 1;
+  optional cs.TeamV2MemberData data = 2;
+}
+
+message InitMapParam {
+  optional uint32 captain_id = 1;
+  repeated uint32 player_ids = 2;
+  repeated uint32 npc_ids = 3;
+  optional uint32 site_id = 4;
+  optional uint32 site_lv = 5;
+  optional uint32 dungeon_id = 6;
+  repeated scene.InitMapMember member_list = 7;
+  optional uint32 dungeon_scene_id = 8;
+  optional uint32 area_id = 9;
+  optional uint32 area_line = 10;
+  optional uint32 stage_id = 11;
+  optional int64 team_id = 13;
+  optional cs.KIBO_DUEL_ARENA_PVP_ENTER_TYPE enter_type = 14;
+  optional uint32 robot_id = 15;
+}
+
+message SSGetSwitchGsRsp {
+  optional string gs_id = 1;
+  optional uint32 line_id = 2;
+  optional uint32 map_id = 3;
+  optional uint32 area_id = 6;
+  optional uint32 area_line = 5;
+  optional uint32 err = 4;
+  optional string world_uid_str = 7;
+}
+
+message SSEnterMapPreReq {
+  optional uint32 playerId = 1;
+  optional uint32 map_id = 2;
+  optional uint32 line_id = 3;
+  optional string from_gate = 4;
+  optional bool re_line = 5;
+}
+
+message SSEnterMapPreRsp {
+  optional uint32 playerId = 1;
+  optional uint32 map_id = 2;
+  optional uint32 line_id = 3;
+  optional int32 err = 4;
+}
+
+message SSCreatePubMapReq {
+  optional uint32 line_id = 1;
+  optional uint32 map_id = 2;
+  optional string from_gate = 3;
+  optional uint32 dungeon_id = 4;
+  optional uint32 owner_player_id = 5;
+  optional scene.InitMapParam map_param = 6;
+}
+
+message SSCreatePubMapRsp {
+  optional uint32 line_id = 1;
+  optional uint32 map_id = 2;
+  optional int32 err = 3;
+  optional string world_uid_str = 4;
+}
+
+message SSCreateAreaLineReq {
+  optional uint32 area_id = 1;
+  optional uint32 area_line = 2;
+  optional string from_gate = 3;
+}
+
+message SSCreateAreaLineRsp {
+  optional uint32 err = 1;
+}
+
+message SSCheckChatDecorReq {
+  optional string from_gate = 1;
+  optional uint32 pid = 2;
+  optional uint32 bubble_id = 3;
+  optional uint32 emoji_id = 4;
+}
+
+message SSCheckChatDecorRsp {
+  optional uint32 err = 1;
+}
+
+message SSEnterMapNtf {
+  optional uint32 player_id = 1;
+  optional uint32 line_id = 2;
+}
+
+message SSQuitMapNtf {
+  optional uint32 player_id = 1;
+  optional uint32 line_id = 2;
+}
+
+message SSSyncTeamChatNtf {
+  optional uint32 player_id = 1;
+  optional int64 team_id = 2;
+}

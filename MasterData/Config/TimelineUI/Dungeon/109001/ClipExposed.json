@@ -1,0 +1,37 @@
+[
+    {
+        "timelineName": "timeline_UIMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_109001@camera_UISkill",
+        "nodePath": "[assets]/cam_G/pre_109001@camera_UISkill",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track",
+        "clipName": "pre_109001@camera_UIDToS",
+        "nodePath": "[assets]/cam_G/pre_109001@camera_UIDToS",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track (1)",
+        "clipName": "pre_molyln_show_trail",
+        "nodePath": "[effect]/pre_109001_show_trail01",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track (2)",
+        "clipName": "canying",
+        "nodePath": "[effect]/canying",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_109001@camera_UIEquip",
+        "nodePath": "[assets]/cam_G/pre_109001@camera_UIEquip",
+        "fieldName": "sourceGameObject"
+    }
+]

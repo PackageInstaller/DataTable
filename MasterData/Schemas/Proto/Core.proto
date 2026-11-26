@@ -1,0 +1,52 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "Battle.proto";
+
+message CSStatInfo {
+}
+
+message BagInfo {
+  repeated cs.CommonItem items = 1;
+}
+
+message SoulEssenceBagInfo {
+  repeated cs.SoulEssence soulessences = 1;
+  repeated uint32 del_pos = 2;
+  repeated uint32 cfg_story_id = 3;
+}
+
+message RedPointInfos {
+  repeated cs.PlayerRedPointBase redpoints = 1;
+  repeated cs.PlayerRedPointBase dredpoints = 2;
+}
+
+message PlayerHerosInfo {
+  repeated cs.HeroItemInfo heros = 1;
+  repeated cs.GroupHero battle_infos = 2;
+}
+
+message BattleBasicInfo {
+  optional uint32 dungeon_id = 1;
+  optional uint32 battle_lost_time = 2;
+}
+
+message GuideInfo {
+  repeated cs.GuideBase infos = 1;
+}
+
+message PlayerData {
+  optional cs.PlayerBasicInfo basic_info = 1;
+  optional cs.PlayerHerosInfo heros_info = 3;
+  optional cs.BagInfo sbag_infos = 5;
+  optional cs.PlayerAttrInfo attr_infos = 6;
+  optional cs.SoulEssenceBagInfo soulessence_infos = 8;
+  repeated cs.GroupManager group_mgrs = 20;
+  optional cs.GuideInfo guide_infos = 27;
+  optional cs.GameClientSetting settings = 29;
+  optional cs.GameClientSetting home_settings = 30;
+  optional cs.PlayerCatchWorldBossInfo catch_world_boss_info = 31;
+  optional cs.ClientCustomOptions custom_options = 32;
+}

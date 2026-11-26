@@ -1,0 +1,317 @@
+[
+    {
+        "timelineName": "timeline_Clothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_ClothingToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_Headdress",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_HeaddressToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_Plastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_PlastronToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_Rear",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_RearToWeapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_Weapon",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "clothing_cam",
+        "nodePath": "[assets]/CamGrp/clothing_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToClothing",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "headdress_cam",
+        "nodePath": "[assets]/CamGrp/headdress_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToHeaddress",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "plastron_cam",
+        "nodePath": "[assets]/CamGrp/plastron_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToPlastron",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "rear_cam",
+        "nodePath": "[assets]/CamGrp/rear_cam",
+        "fieldName": "VirtualCamera"
+    },
+    {
+        "timelineName": "timeline_WeaponToRear",
+        "trackName": "Cinemachine Track",
+        "clipName": "weapon_cam",
+        "nodePath": "[assets]/CamGrp/weapon_cam",
+        "fieldName": "VirtualCamera"
+    }
+]

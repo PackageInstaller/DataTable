@@ -1,0 +1,85 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AzurLoader</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../dll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="YooAsset">
+      <HintPath>../../../dll/YooAsset.dll</HintPath>
+    </Reference>
+    <Reference Include="CriMw.CriWare.Runtime">
+      <HintPath>../../../dll/CriMw.CriWare.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>../../../dll/UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>../../../dll/Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurShell">
+      <HintPath>../../../dll/AzurShell.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurAudio.Runtime">
+      <HintPath>../../../dll/AzurAudio.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>../../../dll/UnityEngine.AssetBundleModule.dll</HintPath>
+    </Reference>
+    <Reference Include="LitJson">
+      <HintPath>../../../dll/LitJson.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../dll/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>../../../dll/Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>../../../dll/UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurPrecompile">
+      <HintPath>../../../dll/AzurPrecompile.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>../../../dll/UnityEngine.JSONSerializeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="COSXML">
+      <HintPath>../../../dll/COSXML.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurCore">
+      <HintPath>../../../dll/AzurCore.dll</HintPath>
+    </Reference>
+    <Reference Include="Azur.BackgroundDownload">
+      <HintPath>../../../dll/Azur.BackgroundDownload.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask.YooAsset">
+      <HintPath>../../../dll/UniTask.YooAsset.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,912 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "2002401",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                27
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "2002401",
+                "isAutoSaveOnFinish" : "0",
+                "platformType"       : "1"
+            },
+            "taskType" : 2,
+            "id"       : 3,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                4,
+                5,
+                6,
+                7,
+                12,
+                16,
+                19,
+                20,
+                24,
+                25,
+                26
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pagePetDuel",
+                "isReverse"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/moduleDuelResult",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "999999|999999",
+                "delayPlayTime" : "0",
+                "headIcon"      : "108001",
+                "arrowDirection" : "5",
+                "wordsIds"       : "2002401",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "0",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/Bottom/Standard/moduleDuelCardList/list_pet",
+                "targetId"   : "0",
+                "listType"   : "0",
+                "listIndex"  : "4",
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "childPath"    : "btnSelect",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 9,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                10,
+                11
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "175|240",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "1",
+                "effectArrowDirection" : "1",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3003101",
+                "storyTextId"           : "",
+                "arrowDirection"        : "3",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "SelectKiBo4",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "1",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "KiBoDuel/SelectKiBo4|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : ""
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "SelectKiBo4"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 12,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                13,
+                14,
+                15
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 16,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                17,
+                18
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "ConfirmKiBo"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "3003102",
+                "showKeys" : "ConfirmKiBo",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "KiBoSummon/ConfirmKiBo",
+                "isForce"       : "1"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 20,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                21,
+                22,
+                23
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 22,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 23,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/moduleDuelResult",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "999999|999999",
+                "delayPlayTime" : "0",
+                "headIcon"      : "108001",
+                "arrowDirection" : "5",
+                "wordsIds"       : "2002402|2002403",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "0",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "forceCloseRecoverInputOne" : "0",
+                "tipOffset"                 : ""
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 26,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "2002401",
+                "isAutoSaveOnFinish" : "0",
+                "platformType"       : "2"
+            },
+            "taskType" : 2,
+            "id"       : 27,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                28,
+                29,
+                30,
+                31,
+                36,
+                40,
+                41,
+                42,
+                46,
+                47,
+                48
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pagePetDuel",
+                "isReverse"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 28,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 29,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/moduleDuelResult",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "999999|999999",
+                "delayPlayTime" : "0",
+                "headIcon"      : "108001",
+                "arrowDirection" : "5",
+                "wordsIds"       : "2002401",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "0",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "forceCloseRecoverInputOne" : "1",
+                "tipOffset"                 : ""
+            },
+            "taskType" : 4,
+            "id"       : 30,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 31,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                32,
+                33
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/Bottom/Standard/moduleDuelCardList/list_pet",
+                "targetId"   : "0",
+                "listType"   : "0",
+                "listIndex"  : "4",
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "childPath"    : "btnSelect",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 32,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 33,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                34,
+                35
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "175|240",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "1",
+                "effectArrowDirection" : "1",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3003101",
+                "storyTextId"           : "",
+                "arrowDirection"        : "3",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "1",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "KiBoDuel/SelectKiBo4|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : ""
+            },
+            "taskType" : 4,
+            "id"       : 34,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "SelectKiBo4"
+            },
+            "taskType" : 4,
+            "id"       : 35,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 36,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                37,
+                38,
+                39
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 37,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 38,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 39,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/Bottom/Standard/buttonContent/mobileSummonNode/btn_confirmSummon",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "180|180",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "1",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "3003102",
+                "storyTextId"           : "",
+                "arrowDirection"        : "4",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "showKeys"              : "",
+                "longPressKeys"         : "",
+                "longPressTime"         : "0",
+                "isHideMask"            : "0",
+                "isListItem"            : "0",
+                "isClickBlock"          : "0",
+                "skipNotSave"           : "0",
+                "useEventTransfer"      : "0",
+                "inputActions"          : "KiBoSummon/ConfirmKiBo|UI/Click|UI/Point|UI/Submit",
+                "validPages"            : ""
+            },
+            "taskType" : 4,
+            "id"       : 40,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 41,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 42,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                43,
+                44,
+                45
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 43,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 44,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 45,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 46,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/moduleDuelResult",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "999999|999999",
+                "delayPlayTime" : "0",
+                "headIcon"      : "108001",
+                "arrowDirection" : "5",
+                "wordsIds"       : "2002402|2002403",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "0",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "forceCloseRecoverInputOne" : "0",
+                "tipOffset"                 : ""
+            },
+            "taskType" : 4,
+            "id"       : 47,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 48,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

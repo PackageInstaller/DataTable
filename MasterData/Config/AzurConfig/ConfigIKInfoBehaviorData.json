@@ -1,0 +1,30 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400064/SubSkill/ast_17770197870560000.asset",
+      "localId": -6538887084992123788
+    },
+    "value": {
+      "behaviorIndexStr": "581cc806-e50b-4b82-b42a-2a074dece4b6",
+      "target": "Hips",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "frameCount": 126,
+      "startFrame": 10,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 539233558,
+      "independentSkillGroup": 0,
+      "lookAtAngelLimit": 180.0,
+      "weightSmoothTime": 200.0,
+      "targetSwitchSmoothTime": 500.0,
+      "maxRootAngel": 180.0,
+      "rotateAngelLimit": 0.0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigIKInfoBehaviorData"
+    }
+  }
+]

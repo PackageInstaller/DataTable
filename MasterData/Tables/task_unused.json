@@ -1,0 +1,40 @@
+[
+  {
+    "id": 106003,
+    "type": 1,
+    "tabType": 1,
+    "unlockcondition": "",
+    "filter": 1,
+    "autoAccept": 1,
+    "newShow": 1,
+    "canRepeat": 0,
+    "name": "序章 星轨起始之迹",
+    "desc": "455279418280192",
+    "taskReward": "",
+    "pic": "UI/Texture/TaskPic/tex_task_bg_10100.png",
+    "worldShow": 0,
+    "mapShow": 0,
+    "levelParameter": 0,
+    "difficultIndex": "",
+    "name_id": "455279418279936"
+  },
+  {
+    "id": 106004,
+    "type": 1,
+    "tabType": 1,
+    "unlockcondition": "2007#106003",
+    "filter": 1,
+    "autoAccept": 1,
+    "newShow": 1,
+    "canRepeat": 0,
+    "name": "序章 星轨起始之迹",
+    "desc": "455283713247488",
+    "taskReward": "",
+    "pic": "UI/Texture/TaskPic/tex_task_bg_10100.png",
+    "worldShow": 0,
+    "mapShow": 0,
+    "levelParameter": 0,
+    "difficultIndex": "",
+    "name_id": "455283713247232"
+  }
+]

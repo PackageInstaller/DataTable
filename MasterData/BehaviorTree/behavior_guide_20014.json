@@ -1,0 +1,934 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "2001401",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                21,
+                25,
+                26,
+                27,
+                28,
+                43,
+                47,
+                48,
+                49,
+                50,
+                51
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "999999|999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "2001401|2001402",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.kiboSummonEnable",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "gamepadChild" : "1",
+                "otherControlChild" : "2",
+                "noDisableInput"    : "1",
+                "unForbidInput"     : "0",
+                "resetFinishNode"   : "1"
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "guide.guideGamepadControlSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                14
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                9,
+                12,
+                13
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.resetKiboArenaCardSelect",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 9,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                10,
+                11
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000405",
+                "showKeys" : "GamepadUI/GamepadUI_NavigateRight",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "GamepadUI/GamepadUI_NavigateRight",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : "1"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "cardIndex" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.waitKiboArenaCardSelect",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Submit",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000406",
+                "showKeys" : "Submit",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "Submit",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 14,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                15,
+                18
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 15,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                16,
+                17
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000404",
+                "showKeys" : "",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadNoPushArea" : "1",
+                "controlCount"      : "",
+                "gamepadPushArea"   : "0"
+            },
+            "taskType" : 4,
+            "id"       : 17,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 18,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                19,
+                20
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/Bottom/Standard/moduleArenaCards/moduleArenaCards(Clone)/listArena_pet",
+                "guideClickPathId" : "0",
+                "targetId"         : "0",
+                "listType"         : "0",
+                "listIndex"        : "1",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "childPath"        : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect_kibo.prefab",
+                "dimension"  : "285|285",
+                "effectScale" : "",
+                "offset"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "guide.petDuelCardDrag",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 21,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                22,
+                23
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "kiboArenaUIState" : "4",
+                "isReverse"        : "1"
+            },
+            "taskType" : 4,
+            "id"       : 22,
+            "className" : "guide.checkKiboArenaUIState",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 23,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                24
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000404",
+                "showKeys" : "Submit",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "Submit",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 26,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 27,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "gamepadChild" : "1",
+                "otherControlChild" : "2",
+                "noDisableInput"    : "1",
+                "unForbidInput"     : "0",
+                "resetFinishNode"   : "1"
+            },
+            "taskType" : 2,
+            "id"       : 28,
+            "className" : "guide.guideGamepadControlSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                29,
+                36
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 29,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                30,
+                31,
+                34,
+                35
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 4,
+            "id"       : 30,
+            "className" : "guide.resetKiboArenaCardSelect",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 31,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                32,
+                33
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000405",
+                "showKeys" : "GamepadUI/GamepadUI_NavigateRight",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "GamepadUI/GamepadUI_NavigateRight",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : "1"
+            },
+            "taskType" : 4,
+            "id"       : 32,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "cardIndex" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 33,
+            "className" : "guide.waitKiboArenaCardSelect",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Submit",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 34,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000406",
+                "showKeys" : "Submit",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "Submit",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 35,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 36,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                37,
+                40
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 37,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                38,
+                39
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 38,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000404",
+                "showKeys" : "",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadNoPushArea" : "1",
+                "controlCount"      : "",
+                "gamepadPushArea"   : "0"
+            },
+            "taskType" : 4,
+            "id"       : 39,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 40,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                41,
+                42
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board/Bottom/Standard/moduleArenaCards/moduleArenaCards(Clone)/listArena_pet",
+                "guideClickPathId" : "0",
+                "targetId"         : "0",
+                "listType"         : "0",
+                "listIndex"        : "1",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "childPath"        : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 41,
+            "className" : "guide.findTargetListItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect_kibo.prefab",
+                "dimension"  : "285|285",
+                "effectScale" : "",
+                "offset"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 42,
+            "className" : "guide.petDuelCardDrag",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 43,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                44,
+                45
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "kiboArenaUIState" : "4",
+                "isReverse"        : "1"
+            },
+            "taskType" : 4,
+            "id"       : 44,
+            "className" : "guide.checkKiboArenaUIState",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 45,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                46
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "tipsKey"  : "2000404",
+                "showKeys" : "Submit",
+                "showTime" : "",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "Submit",
+                "isForce"       : "1",
+                "gamepadNoPushArea" : "1",
+                "gamepadPushArea"   : "0",
+                "controlCount"      : ""
+            },
+            "taskType" : 4,
+            "id"       : 46,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 47,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "3",
+                "isPause" : "0",
+                "limitInput" : "1",
+                "inputActions" : ""
+            },
+            "taskType" : 4,
+            "id"       : 48,
+            "className" : "guideWait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 49,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pagePetDuel",
+                "targetPath" : "board",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"        : "",
+                "effectScale"      : "",
+                "offset"           : "999999|999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "2001403",
+                "storyTextIds"          : "",
+                "bubbleArrowDirection"  : "0",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "",
+                "forceCloseRecoverInputOne" : "0",
+                "gamepadOffset"             : "",
+                "gamepadInputAction"        : "",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 50,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 51,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

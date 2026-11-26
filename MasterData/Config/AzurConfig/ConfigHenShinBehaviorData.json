@@ -1,0 +1,87 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199999/SubSkill/ast_17755464403180000.asset",
+      "localId": -8854566359776237783
+    },
+    "value": {
+      "offsetPos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "behaviorIndexStr": "079e40f5-d380-4d4a-a4dd-e7bc923560e2",
+      "animationFrameDatas": [
+        {
+          "stateName": "Skill_Dash_Start",
+          "frame": 0,
+          "transitionFrameCount": 200
+        },
+        {
+          "stateName": "Skill_Dash_Loop",
+          "frame": 86,
+          "transitionFrameCount": 200
+        },
+        {
+          "stateName": "Skill_Dash_End",
+          "frame": 106,
+          "transitionFrameCount": 200
+        }
+      ],
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "enemyId": 300032,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1271920302,
+      "startFrame": 0,
+      "frameCount": 170,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigHenShinBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199999/SubSkill/ast_17755464403180000.asset",
+      "localId": 3181588772712218860
+    },
+    "value": {
+      "offsetPos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "behaviorIndexStr": "f1f504c1-47c1-4ab2-8830-945ef6dc5927",
+      "animationFrameDatas": [
+        {
+          "stateName": "Skill_Dash_Loop",
+          "frame": 0,
+          "transitionFrameCount": 200
+        },
+        {
+          "stateName": "Skill_Dash_End",
+          "frame": 21,
+          "transitionFrameCount": 200
+        }
+      ],
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "enemyId": 300032,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2058953108,
+      "startFrame": 0,
+      "frameCount": 85,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigHenShinBehaviorData"
+    }
+  }
+]

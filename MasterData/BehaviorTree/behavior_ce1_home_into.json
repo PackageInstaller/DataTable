@@ -1,0 +1,258 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+                "guideStep" : "100601",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/main/group_rightTop_Menu/btnMenu/btn_menu_white",
+                "tipsKey"    : "1",
+                "isFlipX"    : "0",
+                "offsetX"    : "-240",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/main/group_rightTop_Menu/btnMenu/btn_menu_white",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "95|95",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "0"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/main/group_rightTop_Menu/btnMenu/btn_menu_white",
+                "tipsKey"    : "1",
+                "isFlipX"    : "0",
+                "offsetX"    : "-240",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainMenu"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/group_botomBtn/horGroup_btn/btn_home",
+                "tipsKey"    : "ui_home_common_2",
+                "isFlipX"    : "0",
+                "offsetX"    : "-240",
+                "offsetY"    : "0",
+                "isDestroy"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/group_botomBtn/horGroup_btn/btn_home",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "effectScale" : "",
+                "dimension"   : "95|95",
+                "offset"      : "",
+                "isListItem"  : "0",
+                "useEventTransfer" : "0",
+                "delayPlayTime"    : "0",
+                "isHideMask"       : "0"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.forceClickAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/group_botomBtn/horGroup_btn/btn_home",
+                "tipsKey"    : "ui_home_common_2",
+                "isFlipX"    : "0",
+                "offsetX"    : "-240",
+                "offsetY"    : "0",
+                "isDestroy"  : "1"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.showComponentTips",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "isDisableHighLevelControl" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 13,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

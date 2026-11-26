@@ -1,0 +1,31 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[effect]/pre_111001_evade_001",
+            "targetPath": "[assets]/pre_1_05_111001/pre_1_05_111001/Global/Hips/HipsTail"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_05_111001/pre_1_05_111001"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_11100101/weapon_battle_11100101_R",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_05_111001/pre_1_05_111001/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+                }
+            ]
+        }
+    ]
+}

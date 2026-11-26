@@ -1,0 +1,38 @@
+namespace Lens.Gameplay.Home;
+
+public enum HomeBuffId
+{
+	CropSeedSaveProb = 1011,
+	CropUpgradeProb = 1012,
+	CropReduceTimePercent = 1013,
+	CropDoWaterValue = 1021,
+	CropFieldWaterPercent = 1022,
+	CropHarvestMultiplyProb = 1031,
+	CropHarvestAddValue = 1032,
+	CropHarvestExtraItemProb = 1036,
+	CropHarvestSeedHarvest = 1037,
+	CollectReduceTimePercent = 2001,
+	CollectRewardAddValue = 2002,
+	CollectToolDamagePercent = 2006,
+	ProductReduceTimePercent = 2011,
+	ProductRewardExtraItemProb = 2012,
+	ProductIncPercent = 2026,
+	AccessoryReduceTimePercent = 2027,
+	ProductCollectionUnlock = 2028,
+	ProductCollectionConst = 2029,
+	RanchReduceTimePercent = 3001,
+	PetEggHatchTimeDecreaseValue = 4001,
+	PetEggHatchTimeDecreasePercent = 4002,
+	PetEggInc = 4005,
+	HomeCollectionStorageLimitInc = 4006,
+	ProductStaticTimeValue = 5007,
+	ParticleStorageLimitInc = 5011,
+	CollectionToolRarityUnlock = 5027,
+	PetCaptureStrength = 10000,
+	FormationHeroAttribute = 20000,
+	FormationPetAttribute = 30000,
+	CropOpenHyperNum = 90001,
+	CropPlantHyperNum = 90002,
+	CropWaterHyperNum = 90003,
+	ProductTimeReduce = CollectReduceTimePercent
+}

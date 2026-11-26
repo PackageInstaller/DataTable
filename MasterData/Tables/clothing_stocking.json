@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "icon": "",
+    "color": "#5a5d65",
+    "baseMapCfg": "tex_06_cloth_004_d__y0a3",
+    "denierCfg": "tex_06_cloth_004_denier__y0a3",
+    "range": "0.4|2",
+    "initialValue": 0.0,
+    "mainColor": "#3F3535",
+    "fresnelMax": 20.0,
+    "fresnelMin": 0.4000000059604645,
+    "matParam": "06_silk_p0_00"
+  },
+  {
+    "id": 2,
+    "icon": "",
+    "color": "#FFFFFF",
+    "baseMapCfg": "tex_06_cloth_004_d1__y0a3",
+    "denierCfg": "tex_06_cloth_004_denier1__y0a3",
+    "range": "0.6|2",
+    "initialValue": 0.0,
+    "mainColor": "#D9DBDE",
+    "fresnelMax": 14.5,
+    "fresnelMin": 0.1599999964237213,
+    "matParam": "06_silk_p0_01"
+  },
+  {
+    "id": 3,
+    "icon": "",
+    "color": "#5a5d65",
+    "baseMapCfg": "tex_06_cloth_005_d1__y0a3",
+    "denierCfg": "tex_06_cloth_005_denier1__y0a3",
+    "range": "0.4|2",
+    "initialValue": 0.0,
+    "mainColor": "#343338",
+    "fresnelMax": 13.0,
+    "fresnelMin": 0.30000001192092896,
+    "matParam": "06_silk_p1_00"
+  },
+  {
+    "id": 4,
+    "icon": "",
+    "color": "#FFFFFF",
+    "baseMapCfg": "tex_06_cloth_005_d__y0a3",
+    "denierCfg": "tex_06_cloth_005_denier__y0a3",
+    "range": "0.6|2",
+    "initialValue": 0.0,
+    "mainColor": "#D9DBDE",
+    "fresnelMax": 7.400000095367432,
+    "fresnelMin": 0.5,
+    "matParam": "06_silk_p1_01"
+  }
+]

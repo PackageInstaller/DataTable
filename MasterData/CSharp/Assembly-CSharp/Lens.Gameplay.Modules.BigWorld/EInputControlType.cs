@@ -1,0 +1,35 @@
+namespace Lens.Gameplay.Modules.BigWorld;
+
+public enum EInputControlType
+{
+	None = 0,
+	Attack = 1,
+	Skill1 = 2,
+	Skill2 = 3,
+	Skill3 = 4,
+	Move = 5,
+	Jump = 6,
+	Dodge = 7,
+	Switch1 = 8,
+	Switch2 = 9,
+	Switch3 = 10,
+	Switch4 = 11,
+	FormationFollow = 12,
+	FormationDefence = 13,
+	FormationEngage = 14,
+	AISkill1 = 15,
+	AISkill2 = 16,
+	AISkill3 = 17,
+	AISkill4 = 18,
+	WarPathSkill = 19,
+	PetUltimate = 20,
+	Auto = 50,
+	Move_UP = 100,
+	Move_Down = 101,
+	Move_Left = 102,
+	Move_Right = 103,
+	Interaction = 200,
+	SummonMount = 201,
+	OpenChat = 202,
+	DisplayCursor = 203
+}

@@ -1,0 +1,21 @@
+{
+    "smrRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_19900301_R/fbx_weapon_battle_19900301_lod0/mesh_weapon_battle_19900301_lod0",
+            "rootBonePath": "[assets]/weapon_battle_19900301_R/fbx_weapon_battle_19900301_lod0/Global",
+            "bonePaths": [
+                "[assets]/weapon_battle_19900301_R/fbx_weapon_battle_19900301_lod0/Global"
+            ]
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_19900301_L/fbx_weapon_battle_19900301_lod0/mesh_weapon_battle_19900301_lod0",
+            "rootBonePath": "[assets]/weapon_battle_19900301_L/fbx_weapon_battle_19900301_lod0/Global",
+            "bonePaths": [
+                "[assets]/weapon_battle_19900301_L/fbx_weapon_battle_19900301_lod0/Global"
+            ]
+        }
+    ],
+    "followTargetRefs": null,
+    "shadowSetterRefs": null,
+    "followTargetListRefs": null
+}

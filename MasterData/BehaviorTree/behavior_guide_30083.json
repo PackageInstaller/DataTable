@@ -1,0 +1,1269 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : ""
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3008301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                28
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3008301",
+                "isAutoSaveOnFinish" : "1",
+                "platformType"       : "1"
+            },
+            "taskType" : 2,
+            "id"       : 3,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                4,
+                5,
+                8,
+                9,
+                10,
+                13,
+                16,
+                17,
+                20,
+                21,
+                22,
+                25,
+                26,
+                27
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 5,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                6,
+                7
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/module_btnFunc/moduleMainCityBtnFunc(Clone)/content/offset_group_rightTop_Menu/group_rightTop_Menu/btnMenu/btn_menu_white",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "1",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "0|25",
+                "delayPlayTime"    : "0.25",
+                "showKeys"         : "MainBack",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit|MainInput/MainBack",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "0|-25",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 8,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/offset_btn_more/btn_more",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "46",
+                "arrowDirection"   : "2",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "skipNotSave"      : "0",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideClickPathId"          : "",
+                "skipCurTreeAfterShowTime"  : "0"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 10,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                11,
+                12
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 13,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                14,
+                15
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/group_expend/horGroup_btn",
+                "targetId"   : "0",
+                "listType"   : "0",
+                "listIndex"  : "5",
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "childPath"    : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideSerializeId"          : "8",
+                "guideParam"                : "1401",
+                "isExecuteOnly"             : "0"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.findTargetCellItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "0|47.04",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "3008301",
+                "arrowDirection"   : "2",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "1",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "skipNotSave"      : "0",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageRogueEntry",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 17,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                18,
+                19
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 18,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "2.5"
+            },
+            "taskType" : 4,
+            "id"       : 19,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueEntry",
+                "targetPath" : "bg",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "108001",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008302|3008303",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageEntrustPages",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 20,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueEntry",
+                "targetPath" : "board/Content/ContentAnim/rightContent/btn_enterNormal",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "525|200",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "3008304",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "",
+                "showKeys"         : "",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 21,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 22,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                23,
+                24
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 23,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 24,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueChallenge",
+                "targetPath" : "content/content/rightPage/btns/startTheChallenge",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "565|105",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "30083041",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "skipCurTreeAfterShowTime" : "0",
+                "showKeys"                 : "",
+                "longPressKeys"            : "",
+                "longPressTime"            : "0",
+                "isHideMask"               : "0",
+                "isListItem"               : "0",
+                "isClickBlock"             : "0",
+                "skipNotSave"              : "0",
+                "useEventTransfer"         : "0",
+                "inputActions"             : "UI/Click|UI/Point|UI/Submit",
+                "validPages"               : "pageRogueEntry",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 25,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueQuickFormation",
+                "targetPath" : "bg",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "108001",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008305",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageRogueEntry|pageRogueChallenge",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 26,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueQuickFormation",
+                "targetPath" : "Board/contentRoot/list/moduleSolidBtnBlack",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "325|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008306",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageRogueEntry|pageRogueChallenge",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 27,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3008301",
+                "isAutoSaveOnFinish" : "1",
+                "platformType"       : "2"
+            },
+            "taskType" : 2,
+            "id"       : 28,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                29,
+                30,
+                33,
+                36,
+                37,
+                40,
+                43,
+                44,
+                47,
+                48,
+                49,
+                52,
+                53,
+                54
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 29,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 30,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                31,
+                32
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 31,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 32,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 33,
+            "className" : "parallelSelector",
+            "abortableSiblings" : null,
+            "children"          : [
+                34,
+                35
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/module_btnFunc/moduleMainCityBtnFunc(Clone)/content/offset_group_rightTop_Menu/group_rightTop_Menu/btnMenu/btn_menu_white",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "1",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "0|25",
+                "delayPlayTime"    : "0.25",
+                "showKeys"         : "",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit|MainInput/MainBack",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "0|-25",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 34,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isOnlyTouch" : "0",
+                "detectKeycode" : "MainBack"
+            },
+            "taskType" : 4,
+            "id"       : 35,
+            "className" : "guide.checkAnyInputs",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/offset_btn_more/btn_more",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "46",
+                "arrowDirection"   : "2",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "skipNotSave"      : "0",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : ""
+            },
+            "taskType" : 4,
+            "id"       : 36,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 37,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                38,
+                39
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 38,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 39,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 40,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                41,
+                42
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "board/group_expend/horGroup_btn",
+                "targetId"   : "0",
+                "listType"   : "0",
+                "listIndex"  : "5",
+                "inputActions" : "UI/Click|UI/Point|UI/Submit",
+                "childPath"    : "",
+                "forceCloseRecoverInputOne" : "0",
+                "guideSerializeId"          : "8",
+                "guideParam"                : "1401",
+                "isExecuteOnly"             : "0"
+            },
+            "taskType" : 4,
+            "id"       : 41,
+            "className" : "guide.findTargetCellItem",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainMenu",
+                "targetPath" : "",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_circleButtonEffect.prefab",
+                "dimension"  : "95|95",
+                "effectScale" : "",
+                "offset"      : "0|47.04",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "3008301",
+                "arrowDirection"   : "2",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "0",
+                "showKeys"         : "",
+                "showTime"         : "",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "1",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "skipNotSave"      : "0",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 42,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageRogueEntry",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 43,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 44,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                45,
+                46
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 45,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "2.5"
+            },
+            "taskType" : 4,
+            "id"       : 46,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueEntry",
+                "targetPath" : "bg",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "108001",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008302|3008303",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageEntrustPages",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 47,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueEntry",
+                "targetPath" : "board/Content/ContentAnim/rightContent/btn_enterNormal",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "525|200",
+                "effectScale" : "",
+                "offset"      : "",
+                "useEventTransfer" : "0",
+                "tipsKey"          : "3008304",
+                "arrowDirection"   : "4",
+                "tipPos"           : "",
+                "arrowPos"         : "",
+                "delayPlayTime"    : "",
+                "showKeys"         : "",
+                "showTime"         : "0",
+                "longPressKeys"    : "",
+                "longPressTime"    : "0",
+                "isHideMask"       : "0",
+                "isListItem"       : "0",
+                "inputActions"     : "UI/Click|UI/Point|UI/Submit",
+                "isClickBlock"     : "0",
+                "validPages"       : "",
+                "skipNotSave"      : "0",
+                "headIcon"         : "",
+                "headDirection"    : "",
+                "storyTextId"      : "",
+                "tipOffset"        : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "guideClickPathId"      : "",
+                "skipCurTreeAfterShowTime" : "0",
+                "forceCloseRecoverInputOne" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 48,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 49,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                50,
+                51
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "inputActions" : "",
+                "isDisableHighLevelControl" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 50,
+            "className" : "guide.inputControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "time" : "1"
+            },
+            "taskType" : 4,
+            "id"       : 51,
+            "className" : "wait",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueChallenge",
+                "targetPath" : "content/content/rightPage/btns/startTheChallenge",
+                "guideClickPathId" : "0",
+                "effectPath"       : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"        : "565|105",
+                "effectScale"      : "",
+                "offset"           : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "headDirection"         : "0",
+                "tipsKey"               : "30083041",
+                "storyTextId"           : "",
+                "arrowDirection"        : "2",
+                "arrowPos"              : "",
+                "tipPos"                : "",
+                "tipOffset"             : "",
+                "showTime"              : "0",
+                "skipCurTreeAfterShowTime" : "0",
+                "showKeys"                 : "",
+                "longPressKeys"            : "",
+                "longPressTime"            : "0",
+                "isHideMask"               : "0",
+                "isListItem"               : "0",
+                "isClickBlock"             : "0",
+                "skipNotSave"              : "0",
+                "useEventTransfer"         : "0",
+                "inputActions"             : "UI/Click|UI/Point|UI/Submit",
+                "validPages"               : "pageRogueEntry",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 52,
+            "className" : "guide.guideClick",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueQuickFormation",
+                "targetPath" : "bg",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "",
+                "effectScale" : "",
+                "offset"      : "9999999|9999999",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "108001",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008305",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "0",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageRogueEntry|pageRogueChallenge",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "1",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 53,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageRogueQuickFormation",
+                "targetPath" : "Board/contentRoot/list/moduleSolidBtnBlack",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "325|95",
+                "effectScale" : "",
+                "offset"      : "",
+                "isShowEffectArrow" : "0",
+                "effectArrowDirection" : "0",
+                "isOnlyShowEffectArrow" : "0",
+                "delayPlayTime"         : "0",
+                "headIcon"              : "",
+                "arrowDirection"        : "5",
+                "wordsIds"              : "3008306",
+                "storyTextIds"          : "",
+                "tipPos"                : "",
+                "isUseMask"             : "1",
+                "isListItem"            : "0",
+                "inputActions"          : "UI/Click|UI/Point|UI/Submit",
+                "validPages"            : "pageRogueEntry|pageRogueChallenge",
+                "guideClickPathId"      : "",
+                "bubbleArrowDirection"  : "2",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "tipOffset"             : "",
+                "forceCloseRecoverInputOne" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 54,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

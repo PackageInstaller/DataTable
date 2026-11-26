@@ -1,0 +1,25 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[effect]/weapon/pre_chap_107001_skill1_arrow_loop",
+            "targetPath": "[assets]/pre_1_04_107001_p1/pre_1_04_107001_p1/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/weapon/pre_chap_107001_skill1_arrow_small_loop",
+            "targetPath": "[assets]/pre_1_04_107001_p1/pre_1_04_107001_p1/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+        }
+    ],
+    "shadowSetterRefs": null,
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_10700101/weapon_battle_10700101_L",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_107001_p1/pre_1_04_107001_p1/Global/LeftWorldWeapon"
+                }
+            ]
+        }
+    ]
+}

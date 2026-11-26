@@ -1,0 +1,81 @@
+{
+    "rootNodeId": -8457814,
+    "dialogueType": "dialogue_timeline",
+    "nodes": {
+        "-8457814": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -8457840
+            ],
+            "id": -8457814,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-8457840": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "id": 699012,
+                    "cameraCover": false,
+                    "useDefault": true,
+                    "xAxis": 0,
+                    "yAxis": 0,
+                    "blendTime": 1000,
+                    "actors": [
+                        {
+                            "path": "pre_guide_fly699012/[Assets]/fly_loc_02/girl_loc02/pre_human_girl_playgirl",
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        }
+                    ],
+                    "luaScriptPath": "action.timelineAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -8457814
+            ],
+            "nextNodeIdList": [
+                -8457872
+            ],
+            "id": -8457840,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-8457872": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -8457840
+            ],
+            "nextNodeIdList": [],
+            "id": -8457872,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": false,
+            "showBlackMask": false,
+            "canControl": true
+        }
+    }
+}

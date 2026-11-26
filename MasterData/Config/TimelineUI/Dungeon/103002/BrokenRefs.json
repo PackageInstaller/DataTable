@@ -1,0 +1,39 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[effect]/pre_103002_eyes_flash",
+            "targetPath": "[assets]/pre_1_07_103002/pre_1_07_103002/Global/Hips/LowerBack/Spine/Spine1/Neck/Head/LeftHeadEyeallA01/LeftHeadEyeA01/LeftHeadEyeA02"
+        },
+        {
+            "componentPath": "[effect]/pre_103002_eyes_glow",
+            "targetPath": "[assets]/pre_1_07_103002/pre_1_07_103002/Global/Hips/LowerBack/Spine/Spine1/Neck/Head/LeftHeadEyeallA01/LeftHeadEyeA01/LeftHeadEyeA02"
+        },
+        {
+            "componentPath": "[effect]/pre_103002_zhuan",
+            "targetPath": "[assets]/weapon_other_3186_lod0/weapon_other_3186_lod0_R/fbx_weapon_other_3186_lod0/Global/HandgunA01/HandgunB06"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_07_103002/pre_1_07_103002"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_other_3186_lod0/weapon_other_3186_lod0_R",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_07_103002/pre_1_07_103002/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+                }
+            ]
+        }
+    ]
+}

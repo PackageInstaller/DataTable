@@ -1,0 +1,250 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3010301",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                8
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 3,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                4,
+                5,
+                6,
+                7
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleBossHpList/moduleBossHpList(Clone)/content/moduleOne/moduleOne(Clone)/cellBattleBossHp/BreakBar/bg/pre_battle_HP_petlink_BOSS/line/Image",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "25|25",
+                "effectScale" : "",
+                "offset"      : "",
+                "delayPlayTime" : "0",
+                "headIcon"      : "",
+                "arrowDirection" : "0",
+                "wordsIds"       : "3010301|3010302",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "1",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "1",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "tipOffset"                 : "",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "200|-100",
+                "gamepadInputAction"        : "UI/Submit",
+                "gamepadText"               : "",
+                "gamepadNoUseSubmit"        : "0"
+            },
+            "taskType" : 4,
+            "id"       : 6,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 7,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "2"
+            },
+            "taskType" : 2,
+            "id"       : 8,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                9,
+                10,
+                11,
+                12
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageMainCity",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 9,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "targetPath" : "board/moduleBossHpList/moduleBossHpList(Clone)/content/moduleOne/moduleOne(Clone)/cellBattleBossHp/BreakBar/bg/pre_battle_HP_petlink_BOSS/line/Image",
+                "effectPath" : "UI/UIEffect/GuideEffect/pre_squareButtonEffect.prefab",
+                "dimension"  : "25|25",
+                "effectScale" : "",
+                "offset"      : "",
+                "delayPlayTime" : "0",
+                "headIcon"      : "",
+                "arrowDirection" : "0",
+                "wordsIds"       : "3010301|3010302",
+                "storyTextIds"   : "",
+                "tipPos"         : "",
+                "isUseMask"      : "1",
+                "isListItem"     : "0",
+                "inputActions"   : "UI/Click|UI/Point|UI/Submit",
+                "validPages"     : "",
+                "isShowEffectArrow" : "",
+                "effectArrowDirection" : "",
+                "isOnlyShowEffectArrow" : "",
+                "bubbleArrowDirection"  : "1",
+                "bubbleArrowPos"        : "",
+                "alignTip"              : "0",
+                "forceCloseRecoverInputOne" : "0",
+                "tipOffset"                 : "",
+                "guideClickPathId"          : "",
+                "gamepadOffset"             : "200|-100",
+                "gamepadInputAction"        : "",
+                "gamepadText"               : ""
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.describeAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "isResume" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 12,
+            "className" : "guide.setWorldPauseAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

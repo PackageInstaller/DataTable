@@ -1,0 +1,37 @@
+namespace Azur.Gameplay.PlayerModule;
+
+public enum EPlayerEvent
+{
+	MyPlayerPosUpdate = 0,
+	ESetMainControl = 1,
+	ERefreshPlayerBaseDataEvent = 2,
+	ERefreshPlayerLevelEvent = 201,
+	ERefreshPlayerAttributeChangeEvent = 3,
+	EPlayerUnitCreateEvent = 9,
+	EPlayerUnitDispose = 10,
+	ERefreshPetCreateEvent = 11,
+	EServerSyncPlayerData = 12,
+	ETransformMonsterEvent = 13,
+	EKIBoTransformServerEvent = 14,
+	EPlayerFightStateChangeEvent = 15,
+	ETranferToClosestEvent = 16,
+	EPlayerOwnedEntityToClear = 17,
+	EPlayerSwitchHeroFinish = 18,
+	EPlayerPetCatchFinish = 21,
+	ESyncBagInfo = 22,
+	EPlayerMountStateChangeEvent = 23,
+	EFormationAllDying = 24,
+	EFormationAllDead = 25,
+	ERefreshDayChange = 26,
+	OnCutWorldEnd = 27,
+	EOnOtherPlayerReady = 28,
+	MultipleTeamChangeLevel = 29,
+	EMultiPlayerNumUpdate = 30,
+	ECampaignPingSync = 31,
+	ERequestLeaveMount = 32,
+	ECancelEntityAvatarChange = 33,
+	OnCutWorldStart = 34,
+	EOnOtherPlayerHeroEntityCreate = 35,
+	EDoReviveFlowClosePage = 36,
+	EMultiPlayerForbidChange = 40
+}

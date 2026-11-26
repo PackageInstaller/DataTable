@@ -1,0 +1,57 @@
+{
+    "rootNodeId": -1277666,
+    "dialogueType": "dialogue_timeline",
+    "nodes": {
+        "-1277654": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "id": 699013,
+                    "cameraCover": false,
+                    "useDefault": true,
+                    "xAxis": 0,
+                    "yAxis": 0,
+                    "blendTime": 1000,
+                    "actors": [],
+                    "luaScriptPath": "action.timelineAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1277666
+            ],
+            "nextNodeIdList": [],
+            "id": -1277654,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1277666": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -1277654
+            ],
+            "id": -1277666,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        }
+    },
+    "actors": [],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": true
+        }
+    }
+}

@@ -1,0 +1,45 @@
+using DG.Tweening;
+using Lens.Framework.UI;
+
+[BinderParams(typeof(DOTweenAnimation))]
+public enum DOTweenAnimationBinderWrapAttributeType
+{
+	delay = 10006,
+	duration = 20006,
+	loops = 30004,
+	id = 40005,
+	isRelative = 50003,
+	isFrom = 60003,
+	isIndependentUpdate = 70003,
+	autoKill = 80003,
+	isActive = 90003,
+	isValid = 100003,
+	autoPlay = 110003,
+	useTargetAsV3 = 120003,
+	endValueFloat = 130006,
+	endValueV3 = 140001,
+	endValueV2 = 150000,
+	endValueColor = 160007,
+	endValueString = 170005,
+	endValueRect = 180010,
+	optionalBool0 = 190003,
+	optionalFloat0 = 200006,
+	optionalInt0 = 210004,
+	optionalString = 220005,
+	isSpeedBased = 230003,
+	hasOnStart = 240003,
+	hasOnPlay = 250003,
+	hasOnUpdate = 260003,
+	hasOnStepComplete = 270003,
+	hasOnComplete = 280003,
+	hasOnTweenCreated = 290003,
+	hasOnRewind = 300003,
+	onStart = 310100,
+	onPlay = 320100,
+	onUpdate = 330100,
+	onStepComplete = 340100,
+	onComplete = 350100,
+	onTweenCreated = 360100,
+	onRewind = 370100,
+	enabled = 380003
+}

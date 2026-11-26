@@ -1,0 +1,37 @@
+[
+    {
+        "timelineName": "timeline_UIMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_108001@camera_UIEquip",
+        "nodePath": "[assets]/cam_G/pre_108001@camera_UIEquip",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "AttachEffectTrack_4",
+        "clipName": "star",
+        "nodePath": "[effect]/weapon/star",
+        "fieldName": "attachInfos.0.effect"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track",
+        "clipName": "pre_108001@camera_UIDToE",
+        "nodePath": "[assets]/cam_G/pre_108001@camera_UIDToE",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track (1)",
+        "clipName": "GameObject",
+        "nodePath": "[effect]/pre_108001_skill1_tuowei/liudong/GameObject",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_108001@camera_UISkill",
+        "nodePath": "[assets]/cam_G/pre_108001@camera_UISkill",
+        "fieldName": "sourceGameObject"
+    }
+]

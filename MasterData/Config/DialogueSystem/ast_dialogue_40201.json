@@ -1,0 +1,475 @@
+{
+    "rootNodeId": -107272,
+    "dialogueType": "dialogue_text",
+    "nodes": {
+        "-107272": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -107356
+            ],
+            "id": -107272,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-107274": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "星临者阁下！久仰大名！！",
+                        "speakerName": "赫洛斯"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107356
+            ],
+            "nextNodeIdList": [
+                -1707130
+            ],
+            "id": -107274,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107278": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "一早就听闻阁下的英勇事迹，正是久闻不如一见。",
+                        "speakerName": "赫洛斯"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1707130
+            ],
+            "nextNodeIdList": [
+                -1885592
+            ],
+            "id": -107278,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107282": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "夸得我都有些不好意思了，奉承的话点到为止就好……还是习惯直白一些的交流方式。",
+                        "speakerName": "{playerName}"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1885592
+            ],
+            "nextNodeIdList": [
+                -1739372
+            ],
+            "id": -107282,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107286": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "既然阁下如此爽快，那鄙人就直说了。",
+                        "speakerName": "赫洛斯"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1739372
+            ],
+            "nextNodeIdList": [
+                -107290
+            ],
+            "id": -107286,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107290": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "鄙人有个不情之请，不知道阁下愿不愿意帮个忙呢？当然，费用之类的都好商量！！",
+                        "speakerName": "赫洛斯"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107286
+            ],
+            "nextNodeIdList": [
+                -1740302
+            ],
+            "id": -107290,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107294": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "当然，正好我最近也在四处游历……（小声）为钱奔波，（恢复音量）只要有委托这里会尽力完成。",
+                        "speakerName": "{playerName}"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1740302
+            ],
+            "nextNodeIdList": [
+                -107298
+            ],
+            "id": -107294,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107298": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "鄙人最近花高价入手了一个宝物匣，这个宝物匣是著名佣兵王“黄昏”遇难前收藏的珍贵宝藏。",
+                        "speakerName": "赫洛斯"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107294
+            ],
+            "nextNodeIdList": [
+                -107698
+            ],
+            "id": -107298,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107356": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "sceneId": "900",
+                    "cameraStartPos": {
+                        "x": 4570.580078125,
+                        "y": 21.6800003051758,
+                        "z": 4630.89013671875
+                    },
+                    "cameraStartEuler": {
+                        "x": 16.8400001525879,
+                        "y": 335.940002441406,
+                        "z": 0.0
+                    },
+                    "fov": 60.0,
+                    "luaScriptPath": "action.sceneAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107272
+            ],
+            "nextNodeIdList": [
+                -107274
+            ],
+            "id": -107356,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-107698": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -107298
+            ],
+            "nextNodeIdList": [],
+            "id": -107698,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        },
+        "-1707130": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "startPos": {
+                        "x": 4570.580078125,
+                        "y": 21.6800003051758,
+                        "z": 4630.89013671875
+                    },
+                    "startEuler": {
+                        "x": 16.8400001525879,
+                        "y": 335.940002441406,
+                        "z": 0.0
+                    },
+                    "targetPos": {
+                        "x": 4578.3798828125,
+                        "y": 25.1800003051758,
+                        "z": 4622.47021484375
+                    },
+                    "targetEuler": {
+                        "x": 17.5300006866455,
+                        "y": 39.5299987792969,
+                        "z": 0.0
+                    },
+                    "durationTime": 2000,
+                    "tweenStyle": 4,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107274
+            ],
+            "nextNodeIdList": [
+                -107278
+            ],
+            "id": -1707130,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1739372": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "actorName": "",
+                    "actorAniName": "Jump",
+                    "isLoop": false,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "女主角",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107282
+            ],
+            "nextNodeIdList": [
+                -107286
+            ],
+            "id": -1739372,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1740302": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "actorName": "",
+                    "actorAniName": "Jump",
+                    "isLoop": false,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "赫洛斯",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107290
+            ],
+            "nextNodeIdList": [
+                -107294
+            ],
+            "id": -1740302,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1885592": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "startPos": {
+                        "x": 4578.3798828125,
+                        "y": 25.1800003051758,
+                        "z": 4622.47021484375
+                    },
+                    "startEuler": {
+                        "x": 17.5300006866455,
+                        "y": 39.5299987792969,
+                        "z": 0.0
+                    },
+                    "targetPos": {
+                        "x": 4570.580078125,
+                        "y": 21.6800003051758,
+                        "z": 4630.89013671875
+                    },
+                    "targetEuler": {
+                        "x": 16.8400001525879,
+                        "y": 335.940002441406,
+                        "z": 0.0
+                    },
+                    "durationTime": 2000,
+                    "tweenStyle": 2,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -107278
+            ],
+            "nextNodeIdList": [
+                -107282
+            ],
+            "id": -1885592,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 104001,
+            "actorDefaultAniName": "None",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4570.240234375,
+                "y": 20.0400009155273,
+                "z": 4633.3701171875
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 260.299987792969,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "女主角",
+            "actorType": "actor3D"
+        },
+        {
+            "actorRoleId": 104002,
+            "actorDefaultAniName": "None",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4569.0400390625,
+                "y": 20.0499992370605,
+                "z": 4632.91015625
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 70.0,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "赫洛斯",
+            "actorType": "actor3D"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

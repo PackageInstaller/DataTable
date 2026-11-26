@@ -1,0 +1,36 @@
+namespace Lens.Gameplay.Modules.BigWorld;
+
+public enum EExternalDrive
+{
+	Initialized,
+	BattleFinished,
+	Close,
+	ExitBattle,
+	Pause,
+	Resume,
+	Restart,
+	Loading,
+	EnterStory,
+	EntityBirth,
+	EntityDead,
+	EnterBattle,
+	StartBattle,
+	FinalKill,
+	FinishBattle,
+	BuffRefresh,
+	PreEnterBattleEffect,
+	CreateTeamEnd,
+	TransPosEnd,
+	BattleServerActionEnd,
+	RevertPlayerEnd,
+	HeroAllDead,
+	RevertSceneEnd,
+	OnServerBattleReslut,
+	TeamRefresh,
+	EnterBossField,
+	KiBoBattleUITimeOver,
+	SystemUnlock,
+	DoGuideEnd,
+	ProtoPlayableEnd,
+	HideBreakEffect
+}

@@ -1,0 +1,16 @@
+namespace Lens.Gameplay.Home;
+
+public enum HomeLaborType
+{
+	PLANT = 1001,
+	WATER = 1002,
+	HARVEST = 1003,
+	WOOD = 2001,
+	STONE = 2002,
+	MINE = 2003,
+	HUNT = MINE,
+	SMELT = 3003,
+	RANCH_GATHER = 6001,
+	RANCH_PRODUCT = 6002,
+	SATIETY_RESTORE = 7001
+}

@@ -1,0 +1,786 @@
+[
+  {
+    "id": 1,
+    "enemyGroupRandom": "0#1,50,6,50",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 2,
+    "enemyGroupRandom": "1#1,40,2,40,3,20|2#4,90,5,10",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1040,
+    "enemyGroupRandom": "0#1013,25,1020,10",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1101,
+    "enemyGroupRandom": "1#1711,100,1020,100,1730,100|2#1711,100,1720,10,1020,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "1#1720,50,2010,10|2#1711,100,1720,20",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1102,
+    "enemyGroupRandom": "0#1006,50,1000,50,1020,1000",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#1422,50,1300,50,1420,50",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1110,
+    "enemyGroupRandom": "0#2000,100,1800,50",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#1422,20",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1111,
+    "enemyGroupRandom": "0#1111,50",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#1121,100,1120,50",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1120,
+    "enemyGroupRandom": "0#1730,100,1711,100,1020,50,1800,50",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#1720,50",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1121,
+    "enemyGroupRandom": "0#1220,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#1240,50,3121,2",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 1122,
+    "enemyGroupRandom": "0#3142,100,3140,5",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#3142,50,3144,100,3143,50",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3000,
+    "enemyGroupRandom": "0#5178,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5179,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3001,
+    "enemyGroupRandom": "0#5182,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5183,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3002,
+    "enemyGroupRandom": "0#5151,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5113,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3003,
+    "enemyGroupRandom": "0#5134,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5018,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3004,
+    "enemyGroupRandom": "0#5253,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5254,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3005,
+    "enemyGroupRandom": "0#5260,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5261,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3006,
+    "enemyGroupRandom": "0#5215,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5216,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3007,
+    "enemyGroupRandom": "0#5227,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5228,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3008,
+    "enemyGroupRandom": "0#5240,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5241,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3009,
+    "enemyGroupRandom": "0#5234,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5235,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3010,
+    "enemyGroupRandom": "0#5323,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5327,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3011,
+    "enemyGroupRandom": "0#5511,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5505,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3012,
+    "enemyGroupRandom": "2#5200,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "2#5203,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3013,
+    "enemyGroupRandom": "1#5065,100|2#5066,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3014,
+    "enemyGroupRandom": "1#5064,100|2#5067,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3015,
+    "enemyGroupRandom": "1#5063,100|2#5068,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3016,
+    "enemyGroupRandom": "1#5301,100|2#5310,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3017,
+    "enemyGroupRandom": "1#5302,100|2#5311,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3018,
+    "enemyGroupRandom": "1#5307,100|2#5313,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3019,
+    "enemyGroupRandom": "1#5303,100|2#5356,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3020,
+    "enemyGroupRandom": "1#5304,100|2#5357,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3021,
+    "enemyGroupRandom": "1#5306,100|2#5358,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3022,
+    "enemyGroupRandom": "1#5300,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3023,
+    "enemyGroupRandom": "1#5305,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3024,
+    "enemyGroupRandom": "1#5308,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3025,
+    "enemyGroupRandom": "2#5312,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3026,
+    "enemyGroupRandom": "2#5069,4,5070,3,5314,18,5315,22,5316,18,5317,35",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3027,
+    "enemyGroupRandom": "2#5172,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3028,
+    "enemyGroupRandom": "2#5015,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3029,
+    "enemyGroupRandom": "2#5173,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3030,
+    "enemyGroupRandom": "1#5116,50,5149,50",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "1#5129,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3031,
+    "enemyGroupRandom": "0#5017,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5018,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3032,
+    "enemyGroupRandom": "0#5042,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5043,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3033,
+    "enemyGroupRandom": "0#5037,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5036,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3034,
+    "enemyGroupRandom": "1#5047,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "1#5239,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3035,
+    "enemyGroupRandom": "0#5052,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5053,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3036,
+    "enemyGroupRandom": "0#5089,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5090,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3037,
+    "enemyGroupRandom": "0#5040,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5038,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3038,
+    "enemyGroupRandom": "0#5026,100",
+    "commonCondition": "2007#400201",
+    "conditionCompleteEnemyGroup": "0#5027,100",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 3039,
+    "enemyGroupRandom": "2#5200,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4000,
+    "enemyGroupRandom": "1#6004,100|2#6015,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4001,
+    "enemyGroupRandom": "1#6005,100|2#6016,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4002,
+    "enemyGroupRandom": "1#6108,100|2#6139,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4003,
+    "enemyGroupRandom": "1#6109,100|2#6140,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4004,
+    "enemyGroupRandom": "1#6110,100|2#6141,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4005,
+    "enemyGroupRandom": "1#6111,100|2#6142,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4006,
+    "enemyGroupRandom": "2#6006,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4007,
+    "enemyGroupRandom": "2#6007,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4008,
+    "enemyGroupRandom": "2#6112,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4009,
+    "enemyGroupRandom": "2#6114,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4010,
+    "enemyGroupRandom": "2#6113,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4011,
+    "enemyGroupRandom": "2#6115,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4012,
+    "enemyGroupRandom": "2#6117,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4013,
+    "enemyGroupRandom": "2#6031,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4014,
+    "enemyGroupRandom": "2#6032,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4015,
+    "enemyGroupRandom": "2#6247,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4016,
+    "enemyGroupRandom": "2#6249,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4017,
+    "enemyGroupRandom": "2#6248,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4018,
+    "enemyGroupRandom": "2#6250,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4019,
+    "enemyGroupRandom": "1#6044,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4020,
+    "enemyGroupRandom": "1#6045,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4021,
+    "enemyGroupRandom": "1#6327,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4022,
+    "enemyGroupRandom": "1#6329,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4023,
+    "enemyGroupRandom": "1#6328,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4024,
+    "enemyGroupRandom": "1#6330,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4025,
+    "enemyGroupRandom": "1#6332,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4026,
+    "enemyGroupRandom": "2#6051,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4027,
+    "enemyGroupRandom": "2#6052,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4028,
+    "enemyGroupRandom": "2#6404,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4029,
+    "enemyGroupRandom": "2#6406,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4030,
+    "enemyGroupRandom": "2#6405,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4031,
+    "enemyGroupRandom": "2#6407,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4032,
+    "enemyGroupRandom": "2#6053,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4033,
+    "enemyGroupRandom": "2#6054,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4034,
+    "enemyGroupRandom": "2#6055,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4035,
+    "enemyGroupRandom": "2#6056,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4036,
+    "enemyGroupRandom": "2#6408,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4037,
+    "enemyGroupRandom": "2#6410,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4038,
+    "enemyGroupRandom": "2#6412,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4039,
+    "enemyGroupRandom": "2#6417,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4040,
+    "enemyGroupRandom": "2#6414,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4041,
+    "enemyGroupRandom": "2#6409,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4042,
+    "enemyGroupRandom": "2#6411,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4043,
+    "enemyGroupRandom": "2#6413,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4044,
+    "enemyGroupRandom": "2#6415,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4045,
+    "enemyGroupRandom": "2#6416,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4046,
+    "enemyGroupRandom": "2#6418,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  },
+  {
+    "id": 4047,
+    "enemyGroupRandom": "2#6419,100",
+    "commonCondition": "",
+    "conditionCompleteEnemyGroup": "",
+    "slotTemplateGuid": 0,
+    "slotNum": 0
+  }
+]

@@ -1,0 +1,2378 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510755005.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "7cbf24c2f3c98434692cc67e8e186d1c",
+      "elementName": "【擂台】天气控制-风",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175024.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175025.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175027.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -2251868533161984.0,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Windy",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510755005,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510755006.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "7cbf24c2f3c98434692cc67e8e186d1c",
+      "elementName": "【擂台】天气控制-光",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175024.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175025.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175027.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -1.547472272771554e+26,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Windy",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510755006,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500046023.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementIndex": "",
+      "groupGuid": "9a02efd9d6908ad41b09b23c395bbd7a",
+      "elementName": "【擂台】天气控制-木属性",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500046024.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500046025.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": 9.219422856485836e-41,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": -2.864462139706703e-14,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "ForestBreath",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500046023,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510755007.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "7cbf24c2f3c98434692cc67e8e186d1c",
+      "elementName": "【擂台】天气控制-暗",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175024.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175025.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175027.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.632110644118019e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_windday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -1.0634148484832985e+37,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Windy",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510755007,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175021.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "dd16ac6997431524295613d1b20ada72",
+      "elementName": "【擂台】天气控制-雷天",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175024.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175025.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500175027.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.63202656621016e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Thunder",
+          "bindPoint": "pre_weather_thunderday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.63202656621016e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Thunder",
+          "bindPoint": "pre_weather_thunderday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -8.000244140625,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Thunderstorm",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500175021,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500116051.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "949e7e30971c0104aa34e602bf2611fe",
+      "elementName": "【擂台】天气控制-雪天",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500116053.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631970514271587e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_snowyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631970514271587e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_snowyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -1.1641887454061361e-10,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Snow",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500116051,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500048016.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementIndex": "",
+      "groupGuid": "d825791ce12d75a4ebe7e662bcb904a6",
+      "elementName": "【擂台】天气控制-木属性",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500048017.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500048015.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Wood",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": 9.219422856485836e-41,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Wood",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": -4.805770004168153e-07,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "ForestBreath",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500048016,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500047019.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementIndex": "",
+      "groupGuid": "11f5854d1704af04a81286a89f1296db",
+      "elementName": "【擂台】天气控制-木属性",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500047024.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500047025.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": 9.219422856485836e-41,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631872423379084e-40,
+            7.656470601316509e-40
+          ],
+          "path": "",
+          "bindPoint": "pre_weather_forestday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": -1.1732836924238654e-10,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "ForestBreath",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500047019,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500007079.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -16941057,
+      "elementIndex": "",
+      "groupGuid": "4932624c4b0c2204cba9ae7a8ee29db0",
+      "elementName": "【擂台】天气控制-烈阳",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [],
+      "notMatchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500007078.asset",
+          "localId": 0
+        }
+      ],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500007074.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631802358455868e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Fire",
+          "bindPoint": "pre_weather_sunnyday_01",
+          "audioPackName": "FixedStringReserved_4",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": 9.219422856485836e-41,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631802358455868e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Fire",
+          "bindPoint": "pre_weather_sunnyday_01",
+          "audioPackName": "FixedStringReserved_4",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": -6.993315770768317e-18,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Sunny",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500007079,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510208711.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementIndex": "",
+      "groupGuid": "7cbf24c2f3c98434692cc67e8e186d1c",
+      "elementName": "【擂台】天气控制-冰属性",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [],
+      "notMatchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510208713.asset",
+          "localId": 0
+        }
+      ],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_510208712.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631970514271587e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Ice",
+          "bindPoint": "pre_weather_snowyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": 3.587324068671532e-43,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631970514271587e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Ice",
+          "bindPoint": "pre_weather_snowyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 0,
+          "playSpeedRatio": -32769.0,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Snow",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 510208711,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500004040.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "elementIndex": "",
+      "groupGuid": "cb7324f2132c0eb4e8526c9414704016",
+      "elementName": "【擂台】天气控制-雨天",
+      "describe": "",
+      "customVector3s": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "types": [],
+      "unconditionalElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500004041.asset",
+          "localId": 0
+        }
+      ],
+      "notMatchElementDataList": [],
+      "matchElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_500004033.asset",
+          "localId": 0
+        }
+      ],
+      "baseEffectParams": [
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631718280548008e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Water",
+          "bindPoint": "pre_weather_rainyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": 9.219422856485836e-41,
+          "freezeRotZ": false,
+          "freezeRotX": false,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        },
+        {
+          "overrideDuration": 0,
+          "overridePath": "",
+          "boneOffsetPosition": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "euler": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "boneOffsetRotation": [
+            0.0,
+            0.0,
+            8.631718280548008e-40,
+            7.656470601316509e-40
+          ],
+          "path": "Play_SFX_CREAT_Common_Weather_Water",
+          "bindPoint": "pre_weather_rainyday_01",
+          "audioPackName": "",
+          "mediaPackName": "",
+          "rotateType": "Source",
+          "hideFadeType": "None",
+          "effectExecutionEnvironment": 0,
+          "unitId": -1,
+          "layer": 0,
+          "duration": 1,
+          "effectScaleType": 0,
+          "effectBindType": 257,
+          "playSpeedRatio": -1.7073524830977337e-21,
+          "freezeRotZ": true,
+          "freezeRotX": true,
+          "isScaleByCfg": false,
+          "isBindBones": false,
+          "ownDeadRemove": false,
+          "retrigger": false,
+          "freezeRotY": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "WeatherControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "weatherType": "Rain",
+      "mutuallyExclusiveId": 705283765,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 500004040,
+      "duration": 30000,
+      "areaType": 2,
+      "maxCount": 0,
+      "exitBattleClear": false,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "__type": "ConfigTWeatherControlElementParams"
+    }
+  }
+]

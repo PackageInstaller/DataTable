@@ -1,0 +1,81 @@
+{
+    "rootNodeId": -3132792,
+    "dialogueType": "dialogue_timeline",
+    "nodes": {
+        "-3132776": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "id": 100501,
+                    "cameraCover": false,
+                    "useDefault": true,
+                    "xAxis": 0,
+                    "yAxis": 0,
+                    "blendTime": 1000,
+                    "actors": [
+                        {
+                            "path": "pre_prologue_sc05_1/assets/女主/pre_human_girl_playgirl",
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        }
+                    ],
+                    "luaScriptPath": "action.timelineAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -3132792
+            ],
+            "nextNodeIdList": [
+                -3133200
+            ],
+            "id": -3132776,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-3132792": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -3132776
+            ],
+            "id": -3132792,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-3133200": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -3132776
+            ],
+            "nextNodeIdList": [],
+            "id": -3133200,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

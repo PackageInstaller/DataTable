@@ -1,0 +1,7 @@
+cs/il2cpp.cs filter=lfs diff=lfs merge=lfs -text
+dll/Assembly-CSharp.dll filter=lfs diff=lfs merge=lfs -text
+MasterData/Config/AzurConfig/ConfigBehaviorlineTrackControlData.json filter=lfs diff=lfs merge=lfs -text
+MasterData/Config/AzurConfig/ConfigEffectBehaviorData.json filter=lfs diff=lfs merge=lfs -text
+MasterData/Config/AzurConfig/ConfigSkillControlConfig.json filter=lfs diff=lfs merge=lfs -text
+MasterData/Config/AzurConfig/ConfigTDamageElementParams.json filter=lfs diff=lfs merge=lfs -text
+MasterData/Config/AzurConfig/UObjectId.json filter=lfs diff=lfs merge=lfs -text

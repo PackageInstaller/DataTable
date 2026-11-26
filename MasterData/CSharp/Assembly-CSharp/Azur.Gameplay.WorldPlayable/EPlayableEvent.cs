@@ -1,0 +1,35 @@
+namespace Azur.Gameplay.WorldPlayable;
+
+public enum EPlayableEvent
+{
+	OnPlayableStepCreated = 1,
+	OnPlayableNodeCreated = 2,
+	OnPlayableStarted = 3,
+	OnPlayableStopped = 4,
+	OnPlayableStepChanged = 10,
+	OnChallengeResult = 121,
+	OnPlayableMiniGameUIClosed = 130,
+	OnWumiOneTouchDrawSuccess = 150,
+	OnWumiOneTouchDrawCancel = 151,
+	OnFlightChaseStartPlay = 160,
+	OnFlightChaseRestart = 161,
+	OnFlightChaseFail = 162,
+	OnFlightChaseSuccess = 163,
+	OnFlightChaseBossHpChanged = 164,
+	OnFlightChaseHeroHpChanged = 165,
+	OnFlightChaseFailUiRestartClick = 166,
+	OnFlightChaseFailUiClose = 167,
+	OnPlayablePauseResume = 172,
+	OnCoolRunningRestart = 180,
+	OnCoolRunningFail = 181,
+	OnCoolRunningSuccess = 182,
+	OnCoolRunningHeroHpChanged = 183,
+	OnCoolRunningFailUiRestartClick = 184,
+	OnCoolRunningFailUiClose = 185,
+	OnMainCityModuleStateChanged = 200,
+	OnFleeseChasingInRange = 220,
+	OnFleeseChasingOutRange = 221,
+	OnFleeseChasingFaraway = 222,
+	OnFleeseChasingReachPathPoint = 223,
+	OnFleeseChasingOutHintRange = 224
+}

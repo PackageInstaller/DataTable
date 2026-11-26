@@ -1,0 +1,4788 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703403.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条2",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16576,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16576,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703403,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702203.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "【正式】连锁闪电-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702204.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": true
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": true
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "LineLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30702203,
+      "time": 900,
+      "interval": 0,
+      "maxLimit": 3,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703404.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条3",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16656,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16656,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703404,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702203.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "46145fd711c6dea4583fa2ca88470681",
+      "elementIndex": "",
+      "elementName": "【正式】连锁闪电-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702204.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": true
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              4.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": true
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "LineLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 50702203,
+      "time": 900,
+      "interval": 0,
+      "maxLimit": 3,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30705203.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "【正式】拘束标枪-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30705204.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "Play_SFX_Enemy_Common_Thunder_507001_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": 16320,
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "Play_SFX_Enemy_Common_Thunder_507001_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": 16320,
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Cover",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30705203,
+      "time": 500,
+      "interval": 0,
+      "maxLimit": 4,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703405.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条4",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16704,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16704,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703405,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703406.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条5",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16752,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16752,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703406,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703407.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条6",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16784,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16784,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703407,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703409.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）超频电浆炮-链条2-空放",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16576,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16576,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "SkillTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703409,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_55060202.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "22a18df4470925c45a27041149df40c0",
+      "elementIndex": "",
+      "elementName": "【正式+临时特效】雷-闪电链-链条元素",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_55060203.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 600,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 600,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "AdGround",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "Again",
+      "linkType": "LineLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 55060202,
+      "time": 1500,
+      "interval": 100,
+      "maxLimit": 5,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702404.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "【正式】电话会议-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702405.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_Enemy_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_Enemy_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30702404,
+      "time": 500,
+      "interval": 0,
+      "maxLimit": 4,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702404.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "46145fd711c6dea4583fa2ca88470681",
+      "elementIndex": "",
+      "elementName": "【正式】电话会议-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702405.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_CREAT_Common_Thunder_General_DoneHit_Mid",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_CREAT_Common_Thunder_General_DoneHit_Mid",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 50702404,
+      "time": 500,
+      "interval": 0,
+      "maxLimit": 4,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702103.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "【正式】放电-链条-有目标",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702104.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_Enemy_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              5.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_Enemy_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              5.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "Again",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30702103,
+      "time": 700,
+      "interval": 0,
+      "maxLimit": 1,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702102.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "46145fd711c6dea4583fa2ca88470681",
+      "elementIndex": "",
+      "elementName": "【正式】放电-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50702103.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_CREAT_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              5.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "Play_SFX_CREAT_507011_Common_Thunder_SmallBall_Missile",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              5.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.60133705331478e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 700,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "Again",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 50702102,
+      "time": 700,
+      "interval": 0,
+      "maxLimit": 1,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30702105.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "（废弃）放电-链条-空放",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Overlying",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30702105,
+      "time": 1000,
+      "interval": 0,
+      "maxLimit": 1,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 30702103,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703400.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "6051ab0b0bbbdf741b65ab6b888003c0",
+      "elementIndex": "",
+      "elementName": "【正式】超频电浆炮-链条1",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_30703401.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16448,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000064",
+          "audioPackName": "",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 16448,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": -1,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Self",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 30703400,
+      "time": 3000,
+      "interval": 0,
+      "maxLimit": 2,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50705202.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": -1,
+      "groupGuid": "46145fd711c6dea4583fa2ca88470681",
+      "elementIndex": "",
+      "elementName": "【正式】拘束标枪-链条",
+      "describe": "",
+      "functionParams": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cancelWithTags": [],
+      "baseEffectParams": [],
+      "customVector3s": [],
+      "types": [],
+      "baseIntParams": [
+        1,
+        0
+      ],
+      "injectElementDataList": [
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_50705203.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600072.asset",
+          "localId": 0
+        },
+        {
+          "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_600073.asset",
+          "localId": 0
+        }
+      ],
+      "linkElementEffect": [
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "Play_SFX_CREAT_Common_Thunder_General_DoneHit_Mid",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": 16358,
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        },
+        {
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mediaPackName": "12_07_000081",
+          "audioPackName": "Play_SFX_CREAT_Common_Thunder_General_DoneHit_Mid",
+          "start": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": 16358,
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "end": {
+            "endPosInfo": null,
+            "boneOffsetRotation": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boneOffsetPosition": [
+              0.0,
+              3.587324068671532e-43,
+              0.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "euler": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "bindPoint": "",
+            "rotateType": "BindPoint",
+            "effectBindType": 0,
+            "isBindBones": false,
+            "freezeRotX": false,
+            "freezeRotY": false,
+            "freezeRotZ": false
+          },
+          "effectScaleType": 0,
+          "duration": 500,
+          "unitId": 0,
+          "playSpeedRatio": 0.0,
+          "adGround": false,
+          "isScaleByCfg": false
+        }
+      ],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "combineType": "Cover",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "LinkElement",
+      "endPointType": "ColliderTarget",
+      "executeTargetType": "Rider",
+      "forkedTargetDeadProcess": "Remove",
+      "kiBoApplyType": "ApplyForToBattle",
+      "linkTargetDeadProcess": "AdGround",
+      "linkType": "ForkedLink",
+      "startPointType": "Bullet",
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 50705202,
+      "time": 500,
+      "interval": 0,
+      "maxLimit": 4,
+      "areaType": 2,
+      "maxCount": 0,
+      "mutuallyExclusiveId": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "deleteChildElement": false,
+      "snapshot": false,
+      "closeLink": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTLinkElementParams"
+    }
+  }
+]

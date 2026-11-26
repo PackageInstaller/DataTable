@@ -1,0 +1,95 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17915606141200000.asset",
+      "localId": 9221975812256895018
+    },
+    "value": {
+      "behaviorIndexStr": "32b1c1d6-77f1-461d-946a-cd313d486fc1",
+      "timelinePath": "Timeline/SkillTimeline/500286_Camera@Boss_skill2.prefab",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "frameCount": 250,
+      "startFrame": 0,
+      "behaviorIndex": -1570356410,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "showUI": -1,
+      "timelineGroupIndex": 1,
+      "defaultDistance": 0.0,
+      "defaultY": 0.0,
+      "defaultX": 0.0,
+      "crossFadeTime": 0.0,
+      "independentUse": false,
+      "isFormationControlBehavior": false,
+      "cameraSmooth": false,
+      "followParent": false,
+      "resetWhenEnd": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": true,
+      "__type": "ConfigTimelineBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17915600893680000.asset",
+      "localId": 4463824387673125434
+    },
+    "value": {
+      "behaviorIndexStr": "4c64745d-8644-4d37-be04-1f5dc0e0d745",
+      "timelinePath": "Timeline/SkillTimeline/500286_Camera@Boss_skill2.prefab",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "frameCount": 250,
+      "startFrame": 0,
+      "behaviorIndex": -1543760210,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "showUI": -1,
+      "timelineGroupIndex": 1,
+      "defaultDistance": 0.0,
+      "defaultY": 0.0,
+      "defaultX": 0.0,
+      "crossFadeTime": 0.0,
+      "independentUse": false,
+      "isFormationControlBehavior": false,
+      "cameraSmooth": false,
+      "followParent": false,
+      "resetWhenEnd": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": true,
+      "__type": "ConfigTimelineBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17878279702200000.asset",
+      "localId": 7630208064585547316
+    },
+    "value": {
+      "behaviorIndexStr": "920153ff-ea5b-4f15-aa1e-2926ca65f42c",
+      "timelinePath": "Timeline/SkillTimeline/500286_Camera@Boss_skill2.prefab",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "frameCount": 250,
+      "startFrame": 0,
+      "behaviorIndex": 257670392,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "showUI": -1,
+      "timelineGroupIndex": 1,
+      "defaultDistance": 0.0,
+      "defaultY": 0.0,
+      "defaultX": 0.0,
+      "crossFadeTime": 0.0,
+      "independentUse": false,
+      "isFormationControlBehavior": false,
+      "cameraSmooth": false,
+      "followParent": false,
+      "resetWhenEnd": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": true,
+      "__type": "ConfigTimelineBehaviorData"
+    }
+  }
+]

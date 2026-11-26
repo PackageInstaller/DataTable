@@ -1,0 +1,53 @@
+using ProtoBuf;
+
+namespace Protocal.Cs;
+
+[ProtoContract]
+public class CSHomeOrderAccept : ProtoPoolBase, IExtensible
+{
+	private IExtension __pbn__extensionData;
+
+	private uint? __pbn__orderGuid;
+
+	[ProtoMember(1, Name = "order_guid")]
+	public uint orderGuid
+	{
+		get
+		{
+			return __pbn__orderGuid.GetValueOrDefault();
+		}
+		set
+		{
+			__pbn__orderGuid = value;
+		}
+	}
+
+	IExtension IExtensible.GetExtensionObject(bool createIfMissing)
+	{
+		return Extensible.GetExtensionObject(ref __pbn__extensionData, createIfMissing);
+	}
+
+	public void SetOrderGuid(uint orderGuid)
+	{
+		if (!ProtoPoolBase.CheckDefault(orderGuid))
+		{
+			this.orderGuid = orderGuid;
+		}
+	}
+
+	public bool ShouldSerializeOrderGuid()
+	{
+		return __pbn__orderGuid.HasValue;
+	}
+
+	public void ResetOrderGuid()
+	{
+		__pbn__orderGuid = null;
+	}
+
+	public override void Reset()
+	{
+		__pbn__extensionData = null;
+		ResetOrderGuid();
+	}
+}

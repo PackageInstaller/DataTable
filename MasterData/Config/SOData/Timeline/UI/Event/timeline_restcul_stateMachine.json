@@ -1,0 +1,67 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "position": [
+        -406.0,
+        268.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "idle",
+      "loopClipName": "uiculidle",
+      "guid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "position": [
+        -128.0,
+        270.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "doing",
+      "loopClipName": "uiculdoing",
+      "guid": "9328aad0-598a-4971-9783-b51f97726755",
+      "position": [
+        149.0,
+        269.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "end",
+      "loopClipName": "uiculidle",
+      "guid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "position": [
+        -127.0,
+        406.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "uiculidle"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "name": "uiculstart"
+    },
+    {
+      "fromStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "uiculcheer"
+    },
+    {
+      "fromStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "toStateGuid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "name": "uiculend"
+    }
+  ]
+}

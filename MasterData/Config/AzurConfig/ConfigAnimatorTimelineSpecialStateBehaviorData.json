@@ -1,0 +1,1136 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500180/ast_W_Personal1_End_timeline.asset",
+      "localId": 8927035077029234127
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 8,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500575/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 2128613971815552304
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 80,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500314/ast_Dead_timeline.asset",
+      "localId": -6046253532931558860
+    },
+    "value": {
+      "effectName": "pre_500314_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": true,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500324/ast_Break_Start_timeline.asset",
+      "localId": 6317505087140611096
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 42,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500315/ast_Dead_timeline.asset",
+      "localId": 8319017738342106805
+    },
+    "value": {
+      "effectName": "pre_500315_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 61,
+      "childMotionMask": -1,
+      "startFrame": 75,
+      "canStopWeight": 0.0,
+      "canStartWeight": -0.5699999928474426,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500178/ast_W_Alert_Loop_timeline.asset",
+      "localId": 982907528556025690
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500053/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -9180709554436806970
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 20,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500180/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -6341579328513341079
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500052/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -4227112940547913136
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 21,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500324/ast_Break_End_Air_timeline.asset",
+      "localId": -4780060038384091932
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": true,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500558/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 7879774485688215673
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 100,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500315/ast_Dead_timeline.asset",
+      "localId": -2263571646421159416
+    },
+    "value": {
+      "effectName": "pre_500315_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 61,
+      "childMotionMask": -1,
+      "startFrame": 75,
+      "canStopWeight": 0.0,
+      "canStartWeight": -0.5699999928474426,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500067/ast_W_Personal101_timeline.asset",
+      "localId": 3095303294783841282
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 174,
+      "childMotionMask": -1,
+      "startFrame": 111,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500178/ast_W_Alert_Loop_timeline.asset",
+      "localId": 3923367871849825006
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500168/ast_Sprint_timeline.asset",
+      "localId": -3977060227141770307
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 10,
+      "childMotionMask": -1,
+      "startFrame": 9,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500324/ast_Break_End_timeline.asset",
+      "localId": 929606785327763148
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": true,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500061/ast_W_Personal2_Loop_timeline.asset",
+      "localId": -7286837663151008636
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 110,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500314/ast_Dead_timeline.asset",
+      "localId": 6365369998448717636
+    },
+    "value": {
+      "effectName": "pre_500314_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": true,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500558/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 1746847071519745102
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 100,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500180/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -8699965062211384261
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500314/ast_Dead_timeline.asset",
+      "localId": 3900546935955544075
+    },
+    "value": {
+      "effectName": "pre_500314_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 62,
+      "childMotionMask": -1,
+      "startFrame": 75,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500062/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 2479119927565988892
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 20,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500315/ast_Dead_timeline.asset",
+      "localId": -1119399533630465092
+    },
+    "value": {
+      "effectName": "pre_500315_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": true,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500575/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -7066224447649598856
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 80,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500067/ast_W_Personal101_timeline.asset",
+      "localId": 39179346110121588
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 174,
+      "childMotionMask": -1,
+      "startFrame": 111,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500324/ast_Break_End_timeline.asset",
+      "localId": 3756156136220979564
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": true,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500324/ast_Break_Start_Air_timeline.asset",
+      "localId": 2839181619697023648
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 42,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500053/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 3722332844705462890
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 20,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101014/ast_Personal1_timeline.asset",
+      "localId": -8213424965395756891
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 147,
+      "childMotionMask": -1,
+      "startFrame": 103,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500178/ast_W_Alert_Loop_timeline.asset",
+      "localId": 4135233796072134897
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500062/ast_W_Personal1_Loop_timeline.asset",
+      "localId": 4586511097467129357
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 20,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500052/ast_W_Personal1_Loop_timeline.asset",
+      "localId": -7619780076867085687
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 21,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500314/ast_Dead_timeline.asset",
+      "localId": 6846316396525454831
+    },
+    "value": {
+      "effectName": "pre_500314_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 62,
+      "childMotionMask": -1,
+      "startFrame": 75,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500324/ast_Break_Start_timeline.asset",
+      "localId": 9116146305560100306
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 42,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500061/ast_W_Personal2_Loop_timeline.asset",
+      "localId": 8006811453867189713
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 110,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": true,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500315/ast_Dead_timeline.asset",
+      "localId": -4187479822504790026
+    },
+    "value": {
+      "effectName": "pre_500315_idle",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": true,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500180/ast_W_Personal1_End_timeline.asset",
+      "localId": -1983935026981380489
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 8,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500178/ast_W_Alert_Loop_timeline.asset",
+      "localId": 2392320854622948158
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 60,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": true,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101014/ast_Personal1_timeline.asset",
+      "localId": 8629011875859629490
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 147,
+      "childMotionMask": -1,
+      "startFrame": 103,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_2_81_500324/ast_Break_End_Air_timeline.asset",
+      "localId": 3418568532254731459
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": true,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500324/ast_Break_Start_Air_timeline.asset",
+      "localId": 5669175876924435322
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "mesh_bodyeffect",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 1,
+      "childMotionMask": -1,
+      "startFrame": 42,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": true,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": false,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_2_81_500168/ast_Sprint_timeline.asset",
+      "localId": -5363803735885584365
+    },
+    "value": {
+      "effectName": "",
+      "skinMeshName": "",
+      "behaviorType": "AnimatorTimelineSpecialStateBehavior",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "delayEffectFrame": 0,
+      "frameCount": 10,
+      "childMotionMask": -1,
+      "startFrame": 9,
+      "canStopWeight": 0.0,
+      "canStartWeight": 0.0,
+      "isLoop": false,
+      "operateSkinMesh": false,
+      "active": false,
+      "operateEffect": false,
+      "hideModel": true,
+      "skinMeshActive": false,
+      "ignoreCollision": false,
+      "__type": "ConfigAnimatorTimelineSpecialStateBehaviorData"
+    }
+  }
+]

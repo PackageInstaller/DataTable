@@ -1,0 +1,187 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+import "KiboDuel.proto";
+
+enum KiboDuelArenaStatus {
+  KIBO_DUEL_ARENA_STATUS_NONE = 0;
+  KIBO_DUEL_ARENA_STATUS_READY = 1;
+  KIBO_DUEL_ARENA_STATUS_START = 2;
+  KIBO_DUEL_ARENA_STATUS_FIRST = 3;
+  KIBO_DUEL_ARENA_STATUS_REGULAR = 4;
+  KIBO_DUEL_ARENA_STATUS_FINISH = 5;
+  KIBO_DUEL_ARENA_STATUS_STINGER = 6;
+  KIBO_DUEL_ARENA_STATUS_EXIT = 7;
+}
+
+enum KiboDuelArenaFinReason {
+  KIBO_DUEL_ARENA_FIN_REASON_INVALID = 0;
+  KIBO_DUEL_ARENA_FIN_REASON_BATTLE = 1;
+  KIBO_DUEL_ARENA_FIN_REASON_TIMEOUT = 2;
+  KIBO_DUEL_ARENA_FIN_REASON_PLAYER_QUIT = 3;
+}
+
+enum KiboDuelArenaStingerStage {
+  KIBO_DUEL_ARENA_STINGER_STAGE_INVALID = 0;
+  KIBO_DUEL_ARENA_STINGER_STAGE_START = 1;
+  KIBO_DUEL_ARENA_STINGER_STAGE_FIRST = 2;
+  KIBO_DUEL_ARENA_STINGER_STAGE_FINISH = 3;
+}
+
+enum KIBO_DUEL_ARENA_PVP_ENTER_TYPE {
+  NORMAL = 0;
+  INVITE = 1;
+  MATCH = 2;
+  COMPETITION = 3;
+}
+
+message KiboDuelArenaScoreInfo {
+  optional uint32 camp = 1;
+  optional uint32 score = 2;
+}
+
+message KiboDuelArenaPlayerBaseInfo {
+  optional uint32 player_id = 1;
+  optional string name = 2;
+  optional uint32 player_camp = 3;
+  optional uint32 rank = 4;
+  optional uint64 hero_guid = 5;
+  optional uint32 hero_conf_id = 6;
+}
+
+message SCKiboDuelArenaPlayerBaseInfo {
+  repeated cs.KiboDuelArenaPlayerBaseInfo infos = 1;
+}
+
+message SCKiboDuelArenaInfo {
+  optional cs.KiboDuelArenaStatus status = 1;
+  optional uint64 status_endtime = 2;
+  repeated cs.KiboDuelTrainerInfo trainerInfos = 3;
+  optional uint64 status_elapsed_time = 4;
+  optional bool is_competition = 5;
+  optional bool in_speed_stage = 6;
+  optional cs.KIBO_DUEL_ARENA_PVP_ENTER_TYPE enter_type = 7;
+  optional bool cost_change = 8;
+}
+
+message SCKiboDuelArenaCardInfo {
+  repeated uint64 pet_guids = 1;
+  optional uint64 global_cd_endtime = 2;
+}
+
+message SCKiboDuelArenaFirstInfo {
+  optional uint32 id = 1;
+  optional uint64 pet_guid = 2;
+  optional uint32 catch_item = 3;
+}
+
+message KiboDuelArenaFirstConfirmInfo {
+  optional uint32 player_id = 1;
+  optional bool isConfirm = 2;
+}
+
+message SCKiboDuelArenaFirstConfirmInfo {
+  repeated cs.KiboDuelArenaFirstConfirmInfo confirm_infos = 1;
+}
+
+message SCKiboDuelArenaScoreInfo {
+  repeated cs.KiboDuelArenaScoreInfo score_infos = 1;
+}
+
+message SCKiboDuelArenaResultInfo {
+  optional cs.KiboDuelFinType result = 1;
+  optional cs.KiboDuelArenaFinReason reason = 2;
+  optional uint32 star = 3;
+  optional uint64 clearance_time = 4;
+  optional bool is_competition = 5;
+  optional bool is_first = 6;
+}
+
+message SCKiboDuelArenaStingerInfo {
+  optional uint64 stage = 1;
+  optional uint64 end_time = 2;
+  repeated string args = 3;
+}
+
+message CSKiboDuelArenaSummonReq {
+  optional uint64 pet_guid = 1;
+  optional cs.Position pos = 2;
+  optional int32 angle = 3;
+  optional uint64 source_pet_guid = 4;
+  optional uint64 replace_kibo_guid = 5;
+}
+
+message CSKiboDuelArenaSetFirstReq {
+  optional uint64 pet_guid = 1;
+}
+
+message CSKiboDuelArenaFirstConfirmReq {
+}
+
+message KiboInFight {
+  optional uint64 kibo_guid = 1;
+  optional bool in_fight = 2;
+  optional cs.Position pos = 3;
+  optional int32 angle = 4;
+  optional bool is_first = 5;
+}
+
+message SCKiboInFightChange {
+  repeated cs.KiboInFight changes = 1;
+}
+
+message SCKiboDuelArenaActionPointSync {
+  optional int32 current_points = 1;
+  optional int32 max_points = 2;
+  optional uint64 next_recover_time = 3;
+}
+
+message CSKiboDuelArenaRestartConfirm {
+  enum ConfirmOp {
+    INVITE = 0;
+    ACCEPT = 1;
+    REJECT = 2;
+  }
+  optional cs.CSKiboDuelArenaRestartConfirm.ConfirmOp op = 1;
+  optional uint32 ret_code = 2;
+}
+
+message SCKiboDuelArenaCompetitionSeasonSync {
+  optional uint32 season = 1;
+  optional int64 start_time = 2;
+  optional int64 end_time = 3;
+  optional bool is_new_season = 4;
+}
+
+message CSKiboDuelArenaAutoFightSync {
+  enum Status {
+    INVALID = 0;
+    START = 1;
+    STOP = 2;
+  }
+  optional cs.CSKiboDuelArenaAutoFightSync.Status status = 1;
+}
+
+message CSControlMapAI {
+  enum ControlObjType {
+    ALL = 0;
+    NPC = 1;
+    KIBO = 2;
+  }
+  optional cs.CSControlMapAI.ControlObjType control_type = 1;
+  optional uint32 status = 2;
+}
+
+message SummonTimelinePlaySync {
+  optional bool play = 1;
+  optional uint64 start_time = 2;
+  optional bool is_key_summon = 3;
+}
+
+message KiboDuelSkillPauseSync {
+  optional uint64 guid = 1;
+  optional bool pause = 2;
+}

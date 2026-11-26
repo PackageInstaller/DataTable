@@ -1,0 +1,62 @@
+using System.Collections.Generic;
+using Azur.Gameplay.Core.Play;
+using UnityEngine;
+
+namespace Azur.Gameplay.Task;
+
+public class TaskTitleOnlyShowAnim : TaskAnimationState
+{
+	private float enterAnimTime;
+
+	private string enterAnimName = "";
+
+	public TaskTitleOnlyShowAnim(string enterAnimName, float enterAnimTime)
+	{
+		taskAnimType = TaskAnimType.Title;
+		taskAnimState = TaskAnimState.OnlyShow;
+		this.enterAnimTime = enterAnimTime;
+		this.enterAnimName = enterAnimName;
+	}
+
+	public override void OnEnter()
+	{
+		base.OnEnter();
+	}
+
+	public override void OnExit()
+	{
+		base.OnExit();
+	}
+
+	public override void OnExecute(TaskAnimType LastTaskAnimType = TaskAnimType.None, TaskAnimState LastTaskAnimState = TaskAnimState.None)
+	{
+		base.OnExecute();
+		List<Animation> animations = UIInitExecuteCallBack();
+		CompleteDataUpdate();
+		animCount = 0;
+		if (animations == null || animations.Count == 0)
+		{
+			ForceEndCallBack();
+			return;
+		}
+		foreach (Animation item2 in animations)
+		{
+			PlayAnimation(item2, enterAnimName);
+			int item = TimerMgr.instance.Once((float d) =>
+			{
+				animCount++;
+				if (animCount >= animations.Count)
+				{
+					UIShowExecuteEndCallBack(1, TaskChangeStateType.None);
+				}
+			}, enterAnimTime);
+			newAnimationTimerId.Add(item);
+		}
+	}
+
+	protected override List<Animation> UIInitExecuteCallBack()
+	{
+		RegisterTaskEvent();
+		return GetTaskGetNewAnimations();
+	}
+}

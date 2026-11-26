@@ -1,0 +1,245 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+
+enum MailCategory {
+  MAIL_CATEGORY_UNSPECIFIED = 0;
+  MAIL_CATEGORY_PLAYER = 1;
+  MAIL_CATEGORY_SYSTEM = 2;
+  MAIL_CATEGORY_REWARD = 3;
+  MAIL_CATEGORY_GIFTCODE = 4;
+  MAIL_CATEGORY_SHOP_REWARD = 5;
+  MAIL_CATEGORY_EVENT_NOTIFY = 6;
+}
+
+enum MailListType {
+  MAIL_LIST_TYPE_UNSPECIFIED = 0;
+  MAIL_LIST_TYPE_ALL = 1;
+  MAIL_LIST_TYPE_UNREAD = 2;
+  MAIL_LIST_TYPE_FAVORITE = 3;
+}
+
+enum MailOperationCode {
+  MAIL_OPERATION_OK = 0;
+  MAIL_OPERATION_NOT_READY = 1;
+  MAIL_OPERATION_INVALID_ARGUMENT = 2;
+  MAIL_OPERATION_INVALID_CURSOR = 3;
+  MAIL_OPERATION_NOT_FOUND = 4;
+  MAIL_OPERATION_PROTECTED = 5;
+  MAIL_OPERATION_CONFLICT = 6;
+  MAIL_OPERATION_RESPONSE_TOO_LARGE = 7;
+  MAIL_OPERATION_UNKNOWN_ENUM = 8;
+  MAIL_OPERATION_FAVORITE_LIMIT = 9;
+  MAIL_OPERATION_CLAIM_CAPACITY_FULL = 10;
+  MAIL_OPERATION_CLAIM_PARTIAL_CAPACITY_FULL = 11;
+  MAIL_OPERATION_CLAIM_BUSY = 12;
+  MAIL_OPERATION_START_EXPIRED = 13;
+  MAIL_OPERATION_CLAIM_PARTIAL_FAILED = 14;
+  MAIL_OPERATION_NO_CLAIMABLE_REWARD = 15;
+}
+
+enum MailboxChangeType {
+  MAILBOX_CHANGE_TYPE_UNSPECIFIED = 0;
+  MAILBOX_CHANGE_TYPE_UPSERT = 1;
+  MAILBOX_CHANGE_TYPE_DELETE = 2;
+}
+
+enum MailDeleteSelector {
+  MAIL_DELETE_SELECTOR_UNSPECIFIED = 0;
+  MAIL_DELETE_SELECTOR_MAIL_IDS = 1;
+  MAIL_DELETE_SELECTOR_ALL_READ = 2;
+}
+
+enum MailClaimSelector {
+  MAIL_CLAIM_SELECTOR_UNSPECIFIED = 0;
+  MAIL_CLAIM_SELECTOR_MAIL_IDS = 1;
+}
+
+enum MailClaimStatus {
+  MAIL_CLAIM_STATUS_UNSPECIFIED = 0;
+  MAIL_CLAIM_STATUS_PREPARED = 1;
+  MAIL_CLAIM_STATUS_PROCESSING = 2;
+  MAIL_CLAIM_STATUS_SUCCEEDED = 3;
+  MAIL_CLAIM_STATUS_FAILED = 4;
+}
+
+enum MailClaimAllState {
+  MAIL_CLAIM_ALL_STATE_UNSPECIFIED = 0;
+  MAIL_CLAIM_ALL_STATE_RUNNING = 1;
+  MAIL_CLAIM_ALL_STATE_FINISHED = 2;
+  MAIL_CLAIM_ALL_STATE_INTERRUPTED = 3;
+}
+
+message MailView {
+  optional uint64 mail_id = 1;
+  optional uint32 create_time = 2;
+  optional bytes sender_id = 3;
+  optional uint32 template_id = 4;
+  repeated cs.ExtraInfo args = 5;
+  optional bytes title = 6;
+  optional bytes content = 7;
+  optional cs.Rewards reward = 8;
+  optional uint32 visible_time = 9;
+  optional uint32 expire_time = 10;
+  optional bool read = 11;
+  optional bool claimed = 12;
+  optional bool favorite = 13;
+  optional cs.MailCategory category = 14;
+  optional uint64 gm_id = 15;
+  optional uint32 business_event_time = 16;
+}
+
+message MailboxSummary {
+  optional uint32 total_visible_count = 1;
+  optional uint32 unread_count = 2;
+  optional uint32 favorite_count = 3;
+  optional uint64 mailbox_version = 4;
+  optional uint32 unclaimed_reward_mail_count = 5;
+}
+
+message MailOperationResult {
+  optional uint64 mail_id = 1;
+  optional cs.MailOperationCode code = 2;
+  optional bytes detail = 3;
+}
+
+message CSListMails {
+  optional cs.MailListType list_type = 1;
+  optional bytes cursor = 2;
+  optional uint32 limit = 3;
+  optional uint64 known_mailbox_version = 4;
+}
+
+message SCListMails {
+  repeated cs.MailView mails = 1;
+  optional bytes cursor = 2;
+  optional bool has_more = 3;
+  optional uint64 mailbox_version = 4;
+  optional cs.MailboxSummary summary = 5;
+  optional cs.MailOperationCode code = 6;
+}
+
+message CSGetMailboxSummary {
+  optional uint64 known_mailbox_version = 1;
+}
+
+message SCGetMailboxSummary {
+  optional cs.MailboxSummary summary = 1;
+  optional cs.MailOperationCode code = 2;
+}
+
+message MailboxChange {
+  optional cs.MailboxChangeType type = 1;
+  optional uint64 mail_id = 2;
+  optional cs.MailView mail = 3;
+}
+
+message MailboxDelta {
+  optional uint64 base_version = 1;
+  optional uint64 mailbox_version = 2;
+  optional cs.MailboxSummary summary = 3;
+  repeated cs.MailboxChange changes = 4;
+  optional bool reset_required = 5;
+}
+
+message CSSyncMailbox {
+  optional uint64 since_version = 1;
+  optional uint32 max_deltas = 2;
+}
+
+message SCSyncMailbox {
+  repeated cs.MailboxDelta deltas = 1;
+  optional uint64 last_version = 2;
+  optional bool has_more = 3;
+  optional uint64 mailbox_version = 4;
+  optional cs.MailOperationCode code = 5;
+}
+
+message SCMailboxDelta {
+  optional cs.MailboxDelta delta = 1;
+  optional bool capacity_full_notice = 2;
+}
+
+message CSMailRead {
+  optional uint64 mail_id = 1;
+}
+
+message SCMailRead {
+  optional cs.MailOperationResult result = 1;
+  optional cs.MailboxDelta delta = 2;
+  optional cs.MailOperationCode code = 3;
+}
+
+message CSMailDelete {
+  optional cs.MailDeleteSelector selector = 1;
+  repeated uint64 mail_ids = 2;
+  optional bytes request_id = 3;
+}
+
+message SCMailDelete {
+  repeated cs.MailOperationResult results = 1;
+  optional cs.MailboxDelta delta = 2;
+  optional cs.MailOperationCode code = 3;
+  optional bool has_more = 4;
+}
+
+message CSMailFavorite {
+  optional uint64 mail_id = 1;
+  optional bool favorite = 2;
+}
+
+message SCMailFavorite {
+  optional cs.MailOperationResult result = 1;
+  optional cs.MailboxDelta delta = 2;
+  optional cs.MailOperationCode code = 3;
+}
+
+message MailClaimTarget {
+  optional uint64 mail_id = 1;
+  optional bytes claim_id = 2;
+}
+
+message CSMailClaim {
+  optional cs.MailClaimSelector selector = 1;
+  repeated cs.MailClaimTarget mails = 2;
+  optional bytes request_id = 3;
+}
+
+message MailClaimResult {
+  optional uint64 mail_id = 1;
+  optional bytes claim_id = 2;
+  optional cs.MailOperationCode code = 3;
+  optional cs.MailClaimStatus status = 4;
+  optional cs.Rewards rewards = 5;
+  optional bytes detail = 6;
+}
+
+message SCMailClaim {
+  repeated cs.MailClaimResult results = 1;
+  optional cs.MailboxDelta delta = 2;
+  optional cs.MailOperationCode code = 3;
+}
+
+message CSStartMailClaimAll {
+  optional uint64 request_seq = 1;
+}
+
+message SCStartMailClaimAll {
+  optional uint64 request_seq = 1;
+  optional string operation_id = 2;
+  optional cs.MailClaimAllState state = 3;
+  optional cs.MailOperationCode code = 4;
+}
+
+message SCMailClaimAllUpdate {
+  optional string operation_id = 1;
+  optional uint64 update_seq = 2;
+  optional cs.MailClaimAllState state = 3;
+  repeated cs.MailClaimResult results = 4;
+  repeated cs.MailOperationResult skipped_results = 5;
+  optional cs.MailboxDelta delta = 6;
+  optional cs.MailOperationCode summary_code = 7;
+  optional bool has_pending = 8;
+}

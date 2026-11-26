@@ -1,0 +1,137 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "758bc3b7-06ae-4b20-b9dd-744446b0c0b7",
+      "position": [
+        160.0,
+        37.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "MalePray",
+      "loopClipName": "Male_loop",
+      "guid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "position": [
+        442.0,
+        40.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "FemalePray",
+      "loopClipName": "Female_loop",
+      "guid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "position": [
+        161.9091033935547,
+        209.90908813476562
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "MaleHalfBody",
+      "loopClipName": "Male_enter_cut01_loop",
+      "guid": "bbd8bb4d-4b3a-484f-8824-3c3abb6a11e8",
+      "position": [
+        700.9090576171875,
+        39.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "MaleWholeBody",
+      "loopClipName": "Male_enter_cut02_loop",
+      "guid": "fb0beb3d-7939-44f5-9c73-e1ebc6716f19",
+      "position": [
+        701.272705078125,
+        202.0909423828125
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "FemaleHalfBody",
+      "loopClipName": "Female_enter_cut01_loop",
+      "guid": "e13d7fe5-c89a-44fb-aec4-f488dbe77e69",
+      "position": [
+        161.27272033691406,
+        351.9091491699219
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "FemaleWholeBody",
+      "loopClipName": "Female_enter_cut02_loop",
+      "guid": "d10169b1-281c-47fd-aedb-4fe3f2fa13e9",
+      "position": [
+        428.9090576171875,
+        350.81817626953125
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "758bc3b7-06ae-4b20-b9dd-744446b0c0b7",
+      "toStateGuid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "name": "Female_enter"
+    },
+    {
+      "fromStateGuid": "758bc3b7-06ae-4b20-b9dd-744446b0c0b7",
+      "toStateGuid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "name": "Male_enter"
+    },
+    {
+      "fromStateGuid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "toStateGuid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "name": "Female_select"
+    },
+    {
+      "fromStateGuid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "toStateGuid": "fb0beb3d-7939-44f5-9c73-e1ebc6716f19",
+      "name": "Male_enter_cut03"
+    },
+    {
+      "fromStateGuid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "toStateGuid": "bbd8bb4d-4b3a-484f-8824-3c3abb6a11e8",
+      "name": "Male_enter_cut01"
+    },
+    {
+      "fromStateGuid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "toStateGuid": "77a8435f-610b-4a10-8441-f1fe8c8c5ba2",
+      "name": "Male_select"
+    },
+    {
+      "fromStateGuid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "toStateGuid": "e13d7fe5-c89a-44fb-aec4-f488dbe77e69",
+      "name": "Female_enter_cut01"
+    },
+    {
+      "fromStateGuid": "82252856-3b2e-415b-83d1-1e53f13863e1",
+      "toStateGuid": "d10169b1-281c-47fd-aedb-4fe3f2fa13e9",
+      "name": "Female_enter_cut03"
+    },
+    {
+      "fromStateGuid": "e13d7fe5-c89a-44fb-aec4-f488dbe77e69",
+      "toStateGuid": "d10169b1-281c-47fd-aedb-4fe3f2fa13e9",
+      "name": "Female_enter_cut02"
+    },
+    {
+      "fromStateGuid": "d10169b1-281c-47fd-aedb-4fe3f2fa13e9",
+      "toStateGuid": "e13d7fe5-c89a-44fb-aec4-f488dbe77e69",
+      "name": "Female_back_cut02"
+    },
+    {
+      "fromStateGuid": "bbd8bb4d-4b3a-484f-8824-3c3abb6a11e8",
+      "toStateGuid": "fb0beb3d-7939-44f5-9c73-e1ebc6716f19",
+      "name": "Male_enter_cut02"
+    },
+    {
+      "fromStateGuid": "fb0beb3d-7939-44f5-9c73-e1ebc6716f19",
+      "toStateGuid": "bbd8bb4d-4b3a-484f-8824-3c3abb6a11e8",
+      "name": "Male_back_cut02"
+    }
+  ]
+}

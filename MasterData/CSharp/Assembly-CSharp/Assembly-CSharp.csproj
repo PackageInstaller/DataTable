@@ -1,0 +1,335 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurPrecompile">
+      <HintPath>../../../dll/AzurPrecompile.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../dll/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Azur.Core.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Azur.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurEngine">
+      <HintPath>../../../dll/AzurEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>../../../dll/Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Azur.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Azur.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>../../../dll/Unity.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Protobuf-net">
+      <HintPath>../../../dll/Protobuf-net.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurProto">
+      <HintPath>../../HotfixDlls/AzurProto.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="YooAsset">
+      <HintPath>../../../dll/YooAsset.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurFramework">
+      <HintPath>../../HotfixDlls/AzurFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../dll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="proxima-websocket-sharp">
+      <HintPath>../../../dll/proxima-websocket-sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>../../../dll/DOTween.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurAudio.Runtime">
+      <HintPath>../../../dll/AzurAudio.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>../../../dll/UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>../../../dll/UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>../../../dll/Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>../../../dll/UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurFrameworkRuntime">
+      <HintPath>../../../dll/AzurFrameworkRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>../../../dll/UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>../../../dll/UnityEngine.ImageConversionModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>../../../dll/UnityEngine.ScreenCaptureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="TaggedAlloc">
+      <HintPath>../../../dll/TaggedAlloc.dll</HintPath>
+    </Reference>
+    <Reference Include="AstarPathfindingProject">
+      <HintPath>../../../dll/AstarPathfindingProject.dll</HintPath>
+    </Reference>
+    <Reference Include="BurstAOT">
+      <HintPath>../../../dll/BurstAOT.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../dll/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>../../../dll/Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>../../../dll/UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>../../../dll/Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="AlibabaCloud.OpenApiClient">
+      <HintPath>../../../dll/AlibabaCloud.OpenApiClient.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurShell">
+      <HintPath>../../../dll/AzurShell.dll</HintPath>
+    </Reference>
+    <Reference Include="AlibabaCloud.SDK.Csas20230120">
+      <HintPath>../../../dll/AlibabaCloud.SDK.Csas20230120.dll</HintPath>
+    </Reference>
+    <Reference Include="AlibabaCloud.TeaUtil">
+      <HintPath>../../../dll/AlibabaCloud.TeaUtil.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../../dll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>../../../dll/UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>../../../dll/Sirenix.OdinInspector.Attributes.dll</HintPath>
+    </Reference>
+    <Reference Include="HlLOD">
+      <HintPath>../../../dll/HlLOD.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>../../../dll/UnityEngine.TerrainPhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>../../../dll/UnityEngine.TerrainModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>../../../dll/Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="MagicaCloth">
+      <HintPath>../../../dll/MagicaCloth.dll</HintPath>
+    </Reference>
+    <Reference Include="MagicaClothV2">
+      <HintPath>../../../dll/MagicaClothV2.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurCore">
+      <HintPath>../../../dll/AzurCore.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask.YooAsset">
+      <HintPath>../../../dll/UniTask.YooAsset.dll</HintPath>
+    </Reference>
+    <Reference Include="com.bennykok.runtime-debug-action">
+      <HintPath>../../../dll/com.bennykok.runtime-debug-action.dll</HintPath>
+    </Reference>
+    <Reference Include="Drawing">
+      <HintPath>../../../dll/Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurEngine.WorldPartition.Abstractions">
+      <HintPath>../../../dll/AzurEngine.WorldPartition.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Dreamteck.Splines">
+      <HintPath>../../../dll/Dreamteck.Splines.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>../../../dll/UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.SharpZipLib">
+      <HintPath>../../../dll/Unity.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Streaming.Utils">
+      <HintPath>../../../dll/Streaming.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="ZString">
+      <HintPath>../../../dll/ZString.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>../../../dll/System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>../../../dll/UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="RenderHeads.AVProMovieCapture.Runtime">
+      <HintPath>../../../dll/RenderHeads.AVProMovieCapture.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>../../../dll/UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>../../../dll/UnityEngine.JSONSerializeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Splines">
+      <HintPath>../../../dll/Unity.Splines.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurEngine.Events">
+      <HintPath>../../../dll/AzurEngine.Events.dll</HintPath>
+    </Reference>
+    <Reference Include="BrgData">
+      <HintPath>../../../dll/BrgData.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API">
+      <HintPath>../../../dll/AK.Wwise.Unity.API.dll</HintPath>
+    </Reference>
+    <Reference Include="Vuplex.WebView">
+      <HintPath>../../../dll/Vuplex.WebView.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTweenPro">
+      <HintPath>../../../dll/DOTweenPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>../../../dll/UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="com.olegknyazev.softmask">
+      <HintPath>../../../dll/com.olegknyazev.softmask.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-csharp">
+      <HintPath>../../../dll/spine-csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-unity">
+      <HintPath>../../../dll/spine-unity.dll</HintPath>
+    </Reference>
+    <Reference Include="MJUnionSDK">
+      <HintPath>../../../dll/MJUnionSDK.dll</HintPath>
+    </Reference>
+    <Reference Include="RootMotion">
+      <HintPath>../../../dll/RootMotion.dll</HintPath>
+    </Reference>
+    <Reference Include="Live2D.Cubism">
+      <HintPath>../../../dll/Live2D.Cubism.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>../../../dll/UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Lens.Framework.Animancer">
+      <HintPath>../../../dll/Lens.Framework.Animancer.dll</HintPath>
+    </Reference>
+    <Reference Include="LitJson">
+      <HintPath>../../../dll/LitJson.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>../../../dll/UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="BestHTTP">
+      <HintPath>../../../dll/BestHTTP.dll</HintPath>
+    </Reference>
+    <Reference Include="CriMw.CriWare.Runtime">
+      <HintPath>../../../dll/CriMw.CriWare.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="RuntimeInspector.Runtime">
+      <HintPath>../../../dll/RuntimeInspector.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="COSXML">
+      <HintPath>../../../dll/COSXML.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ProBuilder">
+      <HintPath>../../../dll/Unity.ProBuilder.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.MonoBehaviour">
+      <HintPath>../../../dll/AK.Wwise.Unity.MonoBehaviour.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-timeline">
+      <HintPath>../../../dll/spine-timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.Timeline">
+      <HintPath>../../../dll/AK.Wwise.Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem.PS5" />
+    <Reference Include="Clipper2Lib">
+      <HintPath>../../../dll/Clipper2Lib.dll</HintPath>
+    </Reference>
+    <Reference Include="ThirdPart">
+      <HintPath>../../HotfixDlls/ThirdPart.dll</HintPath>
+    </Reference>
+    <Reference Include="Tea">
+      <HintPath>../../../dll/Tea.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>../../../dll/Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>../../../dll/UnityEngine.TilemapModule.dll</HintPath>
+    </Reference>
+    <Reference Include="NativeGallery.Runtime">
+      <HintPath>../../../dll/NativeGallery.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="AVProVideo.Runtime">
+      <HintPath>../../../dll/AVProVideo.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="AntiCheatExpert">
+      <HintPath>../../../dll/AntiCheatExpert.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>../../../dll/UnityEngine.ClothModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Profiling.Core">
+      <HintPath>../../../dll/Unity.Profiling.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="AssetsLoader">
+      <HintPath>../../../dll/AssetsLoader.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>../../../dll/UnityEngine.UIElementsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>../../../dll/UnityEngine.WindModule.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>../../../dll/System.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography">
+      <HintPath>../../../dll/BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="HybridCLR.Runtime">
+      <HintPath>../../../dll/HybridCLR.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurEngine.QualityOverride">
+      <HintPath>../../../dll/AzurEngine.QualityOverride.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityWebSocket.Runtime">
+      <HintPath>../../../dll/UnityWebSocket.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

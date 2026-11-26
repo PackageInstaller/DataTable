@@ -1,0 +1,283 @@
+{
+    "rootNodeId": -19810,
+    "dialogueType": "dialogue_text",
+    "nodes": {
+        "-19810": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -20946
+            ],
+            "id": -19810,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-19812": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 20120201,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2023992
+            ],
+            "nextNodeIdList": [
+                -19816
+            ],
+            "id": -19812,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-19816": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 20120202,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -19812
+            ],
+            "nextNodeIdList": [
+                -19820
+            ],
+            "id": -19816,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-19820": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": true,
+                        "textId": 20120203,
+                        "content": "",
+                        "speakerName": ""
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -19816
+            ],
+            "nextNodeIdList": [
+                -2024008
+            ],
+            "id": -19820,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-19856": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -2024008
+            ],
+            "nextNodeIdList": [],
+            "id": -19856,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        },
+        "-20946": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "sceneId": "100",
+                    "cameraStartPos": {
+                        "x": 4784.02978515625,
+                        "y": 120.819999694824,
+                        "z": 4390.9501953125
+                    },
+                    "cameraStartEuler": {
+                        "x": 357.070007324219,
+                        "y": 194.139999389648,
+                        "z": 0.980000019073486
+                    },
+                    "fov": 30.0,
+                    "luaScriptPath": "action.sceneAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -19810
+            ],
+            "nextNodeIdList": [
+                -2023992
+            ],
+            "id": -20946,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2023992": {
+            "prevNodeIdList": [
+                -20946
+            ],
+            "nextNodeIdList": [
+                -19812,
+                -2024014
+            ],
+            "id": -2023992,
+            "nodeType": "parallelNode",
+            "luaScriptPath": "core.node.parallelNode"
+        },
+        "-2024008": {
+            "prevNodeIdList": [
+                -19820
+            ],
+            "nextNodeIdList": [
+                -19856
+            ],
+            "id": -2024008,
+            "nodeType": "parallelCompleteNode",
+            "luaScriptPath": "core.node.parallelCompleteNode"
+        },
+        "-2024014": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "cameraPos": {
+                        "x": 4784.02978515625,
+                        "y": 120.819999694824,
+                        "z": 4390.9501953125
+                    },
+                    "cameraEuler": {
+                        "x": 357.070007324219,
+                        "y": 194.139999389648,
+                        "z": 0.980000019073486
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                },
+                {
+                    "startPos": {
+                        "x": 4784.02978515625,
+                        "y": 120.819999694824,
+                        "z": 4390.9501953125
+                    },
+                    "startEuler": {
+                        "x": 357.070007324219,
+                        "y": 194.139999389648,
+                        "z": 0.980000019073486
+                    },
+                    "targetPos": {
+                        "x": 4783.93994140625,
+                        "y": 120.839996337891,
+                        "z": 4390.580078125
+                    },
+                    "targetEuler": {
+                        "x": 357.070007324219,
+                        "y": 194.139999389648,
+                        "z": 0.980000019073486
+                    },
+                    "durationTime": 8000,
+                    "tweenStyle": 3,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -2023992
+            ],
+            "nextNodeIdList": [],
+            "id": -2024014,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 104001,
+            "actorDefaultAniName": "Idle",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4783.0,
+                "y": 119.599998474121,
+                "z": 4388.93017578125
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 129.470001220703,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "女主角",
+            "actorType": "actor3D"
+        },
+        {
+            "actorRoleId": 112007,
+            "actorDefaultAniName": "Idle",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4783.85009765625,
+                "y": 119.629997253418,
+                "z": 4388.3798828125
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 304.339996337891,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "古格",
+            "actorType": "actor3D"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

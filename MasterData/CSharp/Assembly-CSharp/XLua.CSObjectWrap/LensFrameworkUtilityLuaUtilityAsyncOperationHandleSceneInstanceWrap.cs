@@ -1,0 +1,73 @@
+using System;
+using Lens.Framework.Utility;
+using XLua.LuaDLL;
+using YooAsset;
+
+namespace XLua.CSObjectWrap;
+
+public class LensFrameworkUtilityLuaUtilityAsyncOperationHandleSceneInstanceWrap
+{
+	public static void __Register(IntPtr L)
+	{
+		ObjectTranslator translator = ObjectTranslatorPool.Instance.Find(L);
+		Type typeFromHandle = typeof(LuaUtility.AsyncOperationHandleSceneInstance);
+		Utils.BeginObjectRegister(typeFromHandle, L, translator, 0, 0, 1, 1);
+		Utils.RegisterFunc(L, -2, "handle", _g_get_handle);
+		Utils.RegisterFunc(L, -1, "handle", _s_set_handle);
+		Utils.EndObjectRegister(typeFromHandle, L, translator, null, null, null, null, null);
+		Utils.BeginClassRegister(typeFromHandle, L, __CreateInstance, 1, 0, 0);
+		Utils.EndClassRegister(typeFromHandle, L, translator);
+	}
+
+	[MonoPInvokeCallback(typeof(lua_CSFunction))]
+	private static int __CreateInstance(IntPtr L)
+	{
+		try
+		{
+			ObjectTranslator objectTranslator = ObjectTranslatorPool.Instance.Find(L);
+			if (LuaRef.lua_gettop(L) == 1)
+			{
+				objectTranslator.Push(L, default(LuaUtility.AsyncOperationHandleSceneInstance));
+				return 1;
+			}
+		}
+		catch (Exception ex)
+		{
+			return Lua.luaL_error(L, "c# exception:" + ex);
+		}
+		return Lua.luaL_error(L, "invalid arguments to Lens.Framework.Utility.LuaUtility.AsyncOperationHandleSceneInstance constructor!");
+	}
+
+	[MonoPInvokeCallback(typeof(lua_CSFunction))]
+	private static int _g_get_handle(IntPtr L)
+	{
+		try
+		{
+			ObjectTranslator objectTranslator = ObjectTranslatorPool.Instance.Find(L);
+			objectTranslator.Get(L, 1, out LuaUtility.AsyncOperationHandleSceneInstance v);
+			objectTranslator.Push(L, v.handle);
+		}
+		catch (Exception ex)
+		{
+			return Lua.luaL_error(L, "c# exception:" + ex);
+		}
+		return 1;
+	}
+
+	[MonoPInvokeCallback(typeof(lua_CSFunction))]
+	private static int _s_set_handle(IntPtr L)
+	{
+		try
+		{
+			ObjectTranslator objectTranslator = ObjectTranslatorPool.Instance.Find(L);
+			objectTranslator.Get(L, 1, out LuaUtility.AsyncOperationHandleSceneInstance v);
+			v.handle = (SceneHandle)objectTranslator.GetObject(L, 2, typeof(SceneHandle));
+			objectTranslator.Update(L, 1, v);
+		}
+		catch (Exception ex)
+		{
+			return Lua.luaL_error(L, "c# exception:" + ex);
+		}
+		return 0;
+	}
+}

@@ -1,0 +1,20 @@
+namespace Lens.Gameplay.Home;
+
+public enum EHomeBuildGroupType
+{
+	WORK_BENCH = 1000,
+	PET_DINING_TABLR = 1001,
+	DRY_FARMLAND = 2016,
+	FARMING_HUT = 2017,
+	FERTILE_FARMLAND = 2033,
+	HATCHING_PILE = 3023,
+	DORM = 5001,
+	DORM_FLSF = 5002,
+	WEAPON = 2005,
+	FORGE = 2024,
+	ARMOR = 2025,
+	ARMORPLATFORM = 2020,
+	Order = 6001,
+	ElementStore = 8001,
+	ELEMENT_ALTAR = 13004
+}

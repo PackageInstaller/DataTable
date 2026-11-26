@@ -1,0 +1,21 @@
+public enum EBattleVerifySourceId
+{
+	EggTakeUp,
+	DodgeWitchTimeSuccess,
+	HeroSwitchEnter,
+	HeroSwitchExit,
+	QiBoVersusUnbelievable,
+	BreakInjectElement,
+	WorldBuff,
+	PetBreak,
+	RogueBuff,
+	BattleNodeBuff,
+	PetHenShin,
+	PetDecrypt,
+	WorldTriggerMap,
+	KiBoFinishStart,
+	KiBoSummon,
+	HeroGrade,
+	SummonItem,
+	RealTimePetCatchInvincible
+}

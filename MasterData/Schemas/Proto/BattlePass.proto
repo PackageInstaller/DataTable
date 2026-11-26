@@ -1,0 +1,79 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+
+enum BattlePassTaskType {
+  BattlePassTaskType_DAY = 1;
+  BattlePassTaskType_WEEK = 2;
+  BattlePassTaskType_FOREVER = 3;
+  BattlePassTaskType_INVALID = 4;
+}
+
+message BattlePassTaskInfo {
+  enum TaskState {
+    BEGIN = 0;
+    FINISH = 1;
+    REWARD = 2;
+    EXPIRED = 3;
+    INVALID = 4;
+  }
+  optional uint32 task_id = 1;
+  optional uint32 curr_count = 2;
+  optional cs.BattlePassTaskInfo.TaskState state = 3;
+  optional uint64 end_time = 4;
+}
+
+message BattlePassInfo {
+  optional uint32 battlepass_id = 1;
+  optional uint32 level = 2;
+  optional uint32 exp = 3;
+  optional uint32 curr_week_exp = 4;
+  repeated cs.BattlePassTaskInfo day_task = 5;
+  repeated cs.BattlePassTaskInfo week_task = 6;
+  repeated cs.BattlePassTaskInfo forever_task = 7;
+  optional uint32 pay_state = 8;
+  repeated uint32 recved_free_rewards = 9;
+  repeated uint32 recved_pay_rewards = 10;
+  optional bool is_refund = 11;
+}
+
+message SCBattlePassSync {
+  optional cs.BattlePassInfo info = 1;
+  optional uint64 week_end_time = 2;
+  optional uint64 battlepass_end_time = 3;
+}
+
+message CSBattlePassGetLevelReward {
+  optional uint32 level = 1;
+  optional bool is_paid = 2;
+}
+
+message CSBattlePassGetTaskReward {
+  optional uint32 task_id = 1;
+}
+
+message SCBattlePassLevelExpPaySync {
+  optional uint32 battlepass_id = 1;
+  optional uint32 level = 2;
+  optional uint32 exp = 3;
+  optional uint32 curr_week_exp = 4;
+  optional uint32 pay_state = 5;
+}
+
+message SCBattlePassBatchTaskSync {
+  repeated cs.BattlePassTaskInfo one_task = 1;
+  optional cs.SCBattlePassLevelExpPaySync info = 2;
+}
+
+message SCBattlePassLevelRewardSync {
+  repeated uint32 recved_free_rewards = 1;
+  repeated uint32 recved_pay_rewards = 2;
+}
+
+message SCBattlePassPayRewards {
+  optional cs.Rewards rewards = 1;
+  optional uint32 up_level = 2;
+}

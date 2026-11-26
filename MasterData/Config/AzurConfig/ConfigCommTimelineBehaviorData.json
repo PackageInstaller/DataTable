@@ -1,0 +1,48 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480106/SubSkill/ast_17198371502700001.asset",
+      "localId": -7447504138343679280
+    },
+    "value": {
+      "timelinePath": "Timeline/Skill/Public/pre_public_camera@VictoryEffect.prefab",
+      "behaviorIndexStr": "840f80c0-b455-41ad-8734-890608e4f0a5",
+      "elementList": [],
+      "targetExecutionEnvironment": "LocalClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 495389043,
+      "startFrame": 0,
+      "frameCount": 20,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigCommTimelineBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480106/SubSkill/ast_17198371502570001.asset",
+      "localId": 8501071161584131695
+    },
+    "value": {
+      "timelinePath": "Timeline/Skill/Public/pre_public_camera@VictoryEffect.prefab",
+      "behaviorIndexStr": "7d5deb5c-596b-42a1-805f-1d77c0e239a1",
+      "elementList": [],
+      "targetExecutionEnvironment": "LocalClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1769919085,
+      "startFrame": 0,
+      "frameCount": 15,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigCommTimelineBehaviorData"
+    }
+  }
+]

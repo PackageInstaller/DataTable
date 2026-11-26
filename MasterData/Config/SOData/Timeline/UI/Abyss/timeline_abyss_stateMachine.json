@@ -1,0 +1,107 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "loop1",
+      "loopClipName": "loop",
+      "guid": "5cb37686-d35b-4157-a9cf-9bc3ff5aaf79",
+      "position": [
+        -32.72734069824219,
+        159.9090576171875
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "enter_1",
+      "loopClipName": "",
+      "guid": "1e78962c-47e0-422e-806e-e09c942e573a",
+      "position": [
+        478.46588134765625,
+        123.28921508789062
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "enter_2",
+      "loopClipName": "",
+      "guid": "79c9aaad-a518-4063-bc4d-994ad5957eb1",
+      "position": [
+        481.62335205078125,
+        269.9107360839844
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "enter_3",
+      "loopClipName": "",
+      "guid": "8342bd3d-1ca2-44fd-a83b-699eba724b83",
+      "position": [
+        480.9090270996094,
+        412.922119140625
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "position": [
+        -401.0,
+        267.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "loop2",
+      "loopClipName": "loop",
+      "guid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "position": [
+        -20.0,
+        415.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "5cb37686-d35b-4157-a9cf-9bc3ff5aaf79",
+      "toStateGuid": "1e78962c-47e0-422e-806e-e09c942e573a",
+      "name": "enter_1"
+    },
+    {
+      "fromStateGuid": "5cb37686-d35b-4157-a9cf-9bc3ff5aaf79",
+      "toStateGuid": "79c9aaad-a518-4063-bc4d-994ad5957eb1",
+      "name": "enter_2"
+    },
+    {
+      "fromStateGuid": "5cb37686-d35b-4157-a9cf-9bc3ff5aaf79",
+      "toStateGuid": "8342bd3d-1ca2-44fd-a83b-699eba724b83",
+      "name": "enter_3"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "1e78962c-47e0-422e-806e-e09c942e573a",
+      "name": "enter_1"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "79c9aaad-a518-4063-bc4d-994ad5957eb1",
+      "name": "enter_2"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "8342bd3d-1ca2-44fd-a83b-699eba724b83",
+      "name": "enter_3"
+    },
+    {
+      "fromStateGuid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "toStateGuid": "5cb37686-d35b-4157-a9cf-9bc3ff5aaf79",
+      "name": "start1"
+    },
+    {
+      "fromStateGuid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "start2"
+    }
+  ]
+}

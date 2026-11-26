@@ -1,0 +1,1257 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+import "CommonMsg.proto";
+import "Pet.proto";
+
+enum WorldMapBuildStatusType {
+  WMBST_NORMAL = 1;
+  WMBST_BUILDING = 2;
+  WMBST_UPGRADING = 3;
+  WMBST_PRODUCT = 4;
+}
+
+enum WorldMapBuildType {
+  WMBT_HOUSE = 1;
+  WMBT_PRODUCT = 2;
+  WMBT_DECORATE = 3;
+  WMBT_CANTEEN = 4;
+  WMBT_DORM = 5;
+  WMBT_PET_CANTEEN = 6;
+  WMBT_PRO_BUILD = 7;
+  WMBT_PRO_ORNAMENT = 8;
+  WMBT_PRO_COMMON = 9;
+  WMBT_COOK = 10;
+  WMBT_HATCH = 12;
+  WMBT_MANAGE = 13;
+  WMBT_STOREHOUSE = 14;
+  WMBT_FIELD_NEW = 15;
+  WMBT_FIELD_HOUSE = 16;
+  WMBT_PARTICLE_STORE = 17;
+  WMBT_HOME_ORDER = 18;
+  WMBT_FIELD_NEW2 = 19;
+  WMBT_WAR_GOD_TOWER = 23;
+  WMBT_HOME_COLLECT = 24;
+  WMBT_RANCH = 53;
+  WMBT_FIELD = 54;
+  WMBT_WILD_COLLECT = 55;
+  WMBT_ACHIEVEMENT_SHOW = 61;
+  WMBT_ACTIVITY_SHOW = 62;
+  WMBT_WORLD_GAMEPLAY = 63;
+  WMBT_BATCH_HATCH = 64;
+  WMBT_TOTEM = 65;
+  WMBT_PET_SHOW = 66;
+}
+
+enum ProductType {
+  PT_Unkown2 = 2;
+  PT_Cook = 3;
+  PT_Unkown6 = 6;
+  PT_Unkown7 = 7;
+}
+
+enum FreeType {
+  FT_PASSIVE = 1;
+  FT_ACTIVE = 2;
+  FT_RECYCBUILD = 3;
+}
+
+enum WorldMapFieldStatusType {
+  WMFST_CLOSE = 1;
+  WMFST_OPEN = 2;
+  WMFST_CROP = 3;
+}
+
+enum WorldMapCropStatusType {
+  WMCST_SEED = 0;
+  WMCST_GROW = 1;
+  WMCST_PRE_HARVEST = 2;
+  WMCST_HARVEST = 3;
+}
+
+enum HomeResidentSpecialWorkType {
+  HRSW_SCIENCE = 1;
+  HRSW_MAX = 2;
+}
+
+enum PetStationedWorkStatusType {
+  PSWST_NONE = 0;
+  PSWST_HOME_REST = 1;
+  PSWST_HOME_WORK = 2;
+  PSWST_WILD_REST = 3;
+  PSWST_WILD_WORK = 4;
+  PSWST_FIELD_WORK = 5;
+  PSWST_RANCH_WORK = 6;
+  PSWST_CENTER = 7;
+}
+
+enum TechSyncType {
+  TST_EXP = 1;
+}
+
+enum StationEventType {
+  SET_COLLECT = 1;
+  SET_HOME_PRODUCT = 2;
+  SET_HOME_FIELD = 3;
+  SET_HOME_RANCH = 4;
+}
+
+enum HomeShortcutBarType {
+  HSBT_BUILD = 1;
+  HSBT_CROP = 2;
+}
+
+enum HomePetAutoWorkType {
+  HPAWT_WATER = 1;
+  HPAWT_HARVEST = 2;
+  HPAWT_PLANT = 3;
+  HRANCH_WORK = 4;
+  HRANCH_HARVEST = 5;
+}
+
+enum HomeOperateAutoWorkType {
+  HOAWT_ADD = 1;
+  HOAWT_DEL = 2;
+}
+
+enum HomeBuffValType {
+  HBVT_NUM = 1;
+  HBVT_RATIO = 2;
+  HBVT_TIME = 3;
+  HBVT_CATCH_PET = 4;
+  HBVT_BATTLE_ATTR = 5;
+}
+
+enum HomeBuffValCalcType {
+  HBVCT_Uncalc = 0;
+  HBVCT_OUTVAL = 2;
+  HBVCT_ADD = 3;
+  HBVCT_MAX = 4;
+  HBVCT_ADDMUL = 5;
+  HBVCT_SUBMUL = 6;
+  HBVCT_MIN = 7;
+  HBVCT_UNION = 8;
+  HBVCT_PRIORITY = 9;
+}
+
+enum HomeCropStateType {
+  HCST_NONE = 0;
+  HCST_SEED = 1;
+  HCST_GROW1 = 2;
+  HCST_GROW2 = 3;
+  HCST_HARVEST = 4;
+}
+
+enum HomeCropHarvestType {
+  HCHT_NONE = 0;
+  HCHT_COMMON_PLANT = 1;
+  HCHT_COMMON_FRUIT_TREE = 2;
+  HCHT_DNA_FRUIT_TREE = 3;
+}
+
+enum HomeHubTabType {
+  HHTT_PRODUCT = 1;
+  HHTT_AUTO_WORK = 2;
+  HHTT_RANCH = 3;
+  HHTT_COLLECT = 4;
+}
+
+enum HomeBuildingID {
+  FIELD_BUILDING = 20161;
+  GOOD_FIELD_BULDING = 20331;
+}
+
+enum PetEggHatchState {
+  PEHS_NORMAL = 0;
+  PEHS_IN_HATCH_QUEUE = 1;
+  PEHS_START_HATCH = 2;
+  PEHS_FINISH_HATCH = 3;
+}
+
+enum EUpDown {
+  EUD_None = 0;
+  EUD_Up = 1;
+  EUD_Down = 2;
+}
+
+enum EOrderType {
+  EOT_None = 0;
+  EOT_Plot = 1;
+  EOT_Fixed = 2;
+  EOT_Middle = 3;
+  EOT_Hight = 4;
+}
+
+enum EOrderState {
+  EOS_None = 0;
+  EOS_Accept = 1;
+  EOS_Complete = 2;
+}
+
+message CSQuickAddSeed {
+  repeated cs.CommonItem items = 1;
+  optional uint32 build_guid = 2;
+}
+
+message HomeBuildLocate {
+  optional uint32 block_id = 1;
+  optional uint32 anchor = 2;
+  optional uint32 direction = 3;
+  optional cs.Position3f position = 4;
+  optional cs.Position3f rotation = 5;
+  optional cs.Position3f scale = 6;
+  optional cs.Position3f center = 7;
+}
+
+message HomeBuildProduct {
+  optional uint32 product_id = 1;
+  optional uint32 start_time = 2;
+  optional uint32 total_count = 3;
+  optional uint32 finish_count = 4;
+  optional uint32 product_guid = 5;
+  optional uint32 finish_time = 6;
+  optional uint32 state = 7;
+  optional uint32 total_finish_time = 8;
+  optional uint64 pet_guid = 9;
+}
+
+message SpecialProductInfos {
+  optional uint32 product_guid = 1;
+  optional uint32 extra_guid = 2;
+  repeated cs.CommonItem items = 3;
+  optional uint32 extra_type = 4;
+  optional uint32 designate_item_id = 5;
+  repeated cs.CommonItem designate_cost = 6;
+  repeated cs.cook_product product_infos = 7;
+  optional uint32 designate_item_type = 8;
+}
+
+message cook_product {
+  optional uint32 product_id = 1;
+  optional uint32 index = 2;
+}
+
+message HomeBuildPetCanteen {
+  repeated cs.PetEatInfo pets = 1;
+  optional uint32 food_value = 2;
+  repeated cs.CommonItem foods = 3;
+  repeated uint32 food_extra_ids = 5;
+  repeated uint32 food_extra_values = 6;
+}
+
+message HatchInfo {
+  optional uint32 egg_guid = 1;
+  optional uint32 start_time = 2;
+  optional uint32 finish_time = 3;
+  optional uint32 state = 4;
+  optional uint32 slot = 5;
+}
+
+message HomeBuildHatchInfo {
+  repeated cs.HatchInfo hatch_infos = 1;
+}
+
+message HomeBuildBatchHatchSlot {
+  optional uint32 slot = 1;
+  optional uint32 egg_guid = 2;
+  optional uint32 remain_time = 3;
+  optional uint32 last_update_time = 4;
+  optional uint32 state = 5;
+  optional uint32 time_ratio_percent = 6;
+}
+
+message HomeBuildBatchHatchInfo {
+  repeated cs.HomeBuildBatchHatchSlot slots = 1;
+}
+
+message ExtraProduct {
+  optional uint32 guid = 1;
+  repeated cs.CommonItem item = 2;
+}
+
+message WorldMapHomeBuild {
+  optional uint32 guid = 1;
+  optional uint32 build_id = 2;
+  optional cs.HomeBuildLocate locate = 3;
+  optional uint32 status = 4;
+  optional uint32 start_time = 5;
+  repeated cs.HomeBuildProduct product = 6;
+  optional uint64 station_pet_guid = 9;
+  repeated cs.ExtraProduct extra_product = 10;
+  optional cs.HomeBuildPetCanteen pet_canteen = 11;
+  optional cs.HomeBuildHatchInfo hatch = 12;
+  repeated cs.SpecialProductInfos specials = 13;
+  optional cs.HomePetAutoWorkInfo auto_info = 14;
+  optional cs.CollectBuildData collect_build_data = 15;
+  optional cs.HomeRanchPetWorkInfo ranch_pet_work_info = 16;
+  repeated cs.techExpInfo tech_exp = 17;
+  optional cs.WorldMapBuildCrop crop_info = 18;
+  optional cs.HomeDormInfo dorm = 19;
+  optional uint32 build_type = 20;
+  optional uint32 satiety_reduce_per = 21;
+  optional uint32 satiety_reduce_remainder = 22;
+  optional cs.HomeBuildBatchHatchInfo batch_hatch = 23;
+  optional uint32 build_level = 24;
+  optional cs.HomeBuildPetShowInfo pet_show_info = 25;
+}
+
+message FieldKey {
+  optional uint32 field_id = 1;
+  optional uint32 block_id = 2;
+}
+
+message buildPosInfo {
+  optional uint32 pos = 1;
+  optional uint32 build_guid = 2;
+}
+
+message MineralsInfo {
+  optional uint32 region_id = 1;
+  repeated uint32 mineral_id = 2;
+}
+
+message buildsInfo {
+  optional uint32 build_type = 1;
+  repeated cs.buildPosInfo builds = 2;
+}
+
+message FruitTreeExp {
+  optional uint32 seed_id = 1;
+  optional uint32 exp = 2;
+}
+
+message SatietyZeroWorkPet {
+  optional uint64 pet_guid = 1;
+  optional uint32 start_time = 2;
+}
+
+message HomeHub {
+  repeated cs.buildsInfo pos_infos = 1;
+  repeated uint64 station_pets = 2;
+  repeated cs.FruitTreeExp fruit_tree_exp = 3;
+  repeated cs.FruitTreeExp fruit_dna_tree_drop_exp = 4;
+  repeated cs.SatietyZeroWorkPet satiety_zero_work_pets = 5;
+}
+
+message WorldMapBuildCrop {
+  optional uint32 seed_id = 1;
+  optional uint32 state = 2;
+  optional uint32 state_start_time = 3;
+  optional uint32 water_num = 4;
+  optional uint32 water_max = 5;
+  optional uint32 state_finish_time = 6;
+  optional uint64 water_pet = 7;
+  optional bool is_player_water = 8;
+  optional uint32 grow_cost_time = 9;
+  optional uint32 pre_cost_time = 10;
+  optional bool is_fixed = 11;
+  optional uint32 fruit_tree_exp = 12;
+  optional uint32 fruit_grow_water_num = 13;
+  optional uint32 fruit_grow_finish_water_time = 14;
+  optional uint32 dna_fruit_exp = 15;
+  optional uint32 dna_fruit_drop_index = 16;
+  optional cs.CSHomeHarvestResult dna_fruit_drop_result = 17;
+  optional uint32 field_type = 18;
+  optional uint32 main_build_guid = 19;
+  repeated uint32 follower_build_guids = 20;
+  optional uint32 fruit_grow_start_water_time = 21;
+  optional cs.CSHomeHarvestResult drop_result = 22;
+  optional uint32 grow_less_reduction_bp = 23;
+  optional uint32 planting_grow_cost_time = 24;
+  optional uint32 planting_pre_cost_time = 25;
+  optional bool water_grow_time_applied = 26;
+  optional uint32 water_normal_grow_cost_time = 27;
+  optional uint32 water_normal_pre_cost_time = 28;
+  optional bool fruit_water_penalty_applied = 29;
+}
+
+message WorldMapHome {
+}
+
+message BuildLevelCount {
+  optional uint32 level = 1;
+  optional uint32 count = 2;
+}
+
+message Build {
+  optional uint32 build_id = 1;
+  optional uint32 total_num = 2;
+  optional uint32 used_num = 3;
+  optional bool unlock = 4;
+  repeated cs.BuildLevelCount level_counts = 5;
+}
+
+message CSEnterHome {
+  optional uint32 creator_id = 1;
+}
+
+message WorldBuffBuild {
+  optional uint32 guid = 1;
+  optional uint32 build_id = 2;
+}
+
+message HomeTree {
+  optional uint32 stage = 1;
+  optional uint32 process = 2;
+  optional bool is_new = 3;
+  repeated uint32 sub_process = 4;
+}
+
+message HomeFormulaInfo {
+  optional uint32 product_id = 1;
+  optional uint32 craft_count = 2;
+}
+
+message HomeMaterialWishlist {
+  optional uint32 uid = 1;
+  optional uint32 product_id = 2;
+  repeated uint32 selects = 3;
+  optional bool trace = 4;
+  optional uint32 count = 5;
+}
+
+message RecentProductInfo {
+  optional uint32 product_id = 1;
+  optional uint32 build_id = 2;
+}
+
+message HomeRecentProduction {
+  optional uint32 type = 1;
+  repeated cs.RecentProductInfo products = 2;
+}
+
+message HomeLevelNewBase {
+  optional uint32 level = 1;
+  optional uint32 exp = 2;
+  optional uint32 option_setting = 3;
+}
+
+message SCHomeSync {
+  optional uint32 home_lv = 1;
+  optional bytes home_name = 2;
+  repeated cs.Build builds = 3;
+  repeated uint32 del_builds = 4;
+  repeated cs.WorldMapHomeBuild home_builds = 5;
+  repeated cs.ShortcutBar shortcut_bars = 6;
+  optional cs.TechnologyTypeList technology = 7;
+  repeated cs.WorldBuffBuild buff_builds = 8;
+  optional cs.HomeTree tree = 9;
+  repeated cs.HomeFormulaInfo formula = 10;
+  optional cs.HomeHub home_hub = 11;
+  repeated cs.HomeMaterialWishlist wishlist = 12;
+  repeated uint32 del_wishlist = 13;
+  optional cs.HomeDormData dorm = 14;
+  repeated cs.HomeRecentProduction recent_products = 15;
+  optional cs.HomeLevelNewBase home_level_new_base = 16;
+}
+
+message ShortcutBar {
+  optional uint32 type = 1;
+  repeated int32 item_id = 2;
+}
+
+message CSShortcutBarChange {
+  repeated cs.ShortcutBar shortcut_bar = 1;
+}
+
+message CSBuildCreate {
+  optional uint32 guid = 1;
+  optional uint32 build_id = 2;
+  optional cs.HomeBuildLocate locate = 3;
+  optional bool from_hub = 4;
+}
+
+message CSBuildCreateFinish {
+  optional uint32 guid = 1;
+}
+
+message CSBuildLocate {
+  optional uint32 guid = 1;
+  optional uint32 build_id = 2;
+  optional cs.HomeBuildLocate locate = 3;
+  optional uint32 build_level = 4;
+}
+
+message CSBuildUnlocate {
+  optional uint32 guid = 1;
+}
+
+message UnlockVal {
+  optional uint32 unlock_id = 1;
+  optional uint32 unlock_val = 2;
+}
+
+message UnlockScience {
+  optional uint32 sci_id = 1;
+  optional uint32 state = 2;
+  repeated cs.UnlockVal unlock_val = 3;
+}
+
+message HomeScienceInfos {
+  repeated cs.UnlockScience unlock_science = 1;
+  optional uint32 research_id = 2;
+  optional uint32 finish_time = 3;
+}
+
+message Technology {
+  optional uint32 subType = 1;
+  optional uint32 subLevel = 2;
+  optional uint32 lastTime = 3;
+  optional uint32 maxSubLevel = 4;
+  optional bool isOpened = 5;
+}
+
+message TechnologyTypeInfo {
+  repeated cs.Technology list = 1;
+  optional uint32 type = 2;
+}
+
+message TechnologyTypeList {
+  repeated cs.TechnologyTypeInfo list = 1;
+  optional uint32 point = 2;
+  optional uint32 totalPoint = 3;
+  optional uint32 level = 4;
+}
+
+message CSProductStart {
+  optional uint32 build_guid = 1;
+  optional uint32 product_id = 2;
+  optional uint32 count = 3;
+  repeated uint32 select_material = 4;
+}
+
+message CSProductOrnament {
+  optional uint32 build_guid = 1;
+  optional uint32 product_id = 2;
+  optional uint32 ornament_guid = 3;
+  optional uint32 designated_item_id = 4;
+  optional uint32 count = 5;
+  repeated uint32 select_material = 6;
+}
+
+message CSCookRequest {
+  optional uint32 build_guid = 1;
+  optional uint32 cook_id = 2;
+  repeated cs.SimpleItem cook_material = 3;
+  optional uint32 cook_count = 4;
+}
+
+message SCProductFinish {
+  optional cs.WorldMapHomeBuild build = 1;
+  optional cs.Rewards reward = 2;
+  optional cs.Rewards special_reward = 3;
+  repeated uint32 triggered_affix_ids = 4;
+}
+
+message CSProductsOps {
+  optional uint32 guid = 1;
+  repeated uint32 product_guids = 2;
+  optional bool is_all = 3;
+}
+
+message CSCropPlant {
+  optional uint32 seed_id = 1;
+  optional uint32 build_guid = 2;
+  repeated uint32 follower_build_guids = 3;
+}
+
+message CSCropPlantReq {
+  repeated cs.CSCropPlant plant_info = 1;
+  optional bool is_pet = 2;
+}
+
+message CSBuildTargetLocate {
+  optional uint32 guid = 1;
+  optional cs.HomeBuildLocate locate = 2;
+}
+
+message CSCropRePlant {
+  optional cs.CSBuildTargetLocate main_build = 1;
+  repeated cs.CSBuildTargetLocate follower_builds = 2;
+}
+
+message CSCropOptionSetting {
+  optional uint32 option_setting = 1;
+}
+
+message CSOperateCanteenItem {
+  optional uint32 counts = 1;
+  optional uint32 guid = 2;
+}
+
+message CollectProductInfo {
+  optional uint32 product_id = 1;
+  optional uint32 collect_num = 2;
+  optional uint32 last_collect_time = 3;
+  optional uint32 next_collect_time = 4;
+}
+
+message CollectItem {
+  optional uint32 item_id = 1;
+  optional uint32 item_type = 2;
+  optional uint32 item_num = 3;
+  optional uint32 source_product_id = 4;
+  optional uint32 sort_arg1 = 5;
+  optional uint32 sort_arg2 = 6;
+}
+
+message CollectBuildData {
+  optional uint32 guid = 1;
+  optional uint32 build_id = 2;
+  repeated cs.CollectProductInfo product_infos = 3;
+  optional uint32 start_time = 4;
+  optional uint64 pet_guid = 5;
+  repeated cs.CollectItem items = 7;
+  optional uint32 product_choose_id = 8;
+  optional uint64 choose_time = 9;
+}
+
+message CSCollectStart {
+  optional uint32 guid = 1;
+  optional uint32 plan_time = 2;
+}
+
+message CSCollectGetReward {
+  repeated uint32 guid = 1;
+  optional uint32 source_build = 2;
+}
+
+message CSFieldOperate {
+  optional cs.HomeBuildLocate locate = 1;
+  optional uint32 field_type = 2;
+}
+
+message SCFieldCloseReq {
+  optional uint32 field_id = 1;
+}
+
+message CSWaterField {
+  optional uint32 build_guid = 1;
+  optional bool is_pet = 2;
+}
+
+message CSPetStationed {
+  optional uint64 pet_guid = 1;
+  optional uint32 build_type = 2;
+  optional uint32 build_guid = 3;
+  optional uint32 source_build = 4;
+  optional uint32 sub_work_type = 5;
+  optional bool out_hub = 6;
+}
+
+message AutoPetInfo {
+  optional uint64 pet_guid = 1;
+  optional uint32 last_work_time = 2;
+}
+
+message techExpInfo {
+  optional uint32 type = 1;
+  optional uint32 exp = 2;
+}
+
+message HomePetAutoWorkInfo {
+  optional uint64 plant_pet = 1;
+  optional uint64 water_pet = 2;
+  optional uint64 harvest_pet = 3;
+  repeated cs.CommonItem seeds = 4;
+  repeated cs.CommonItem crops = 5;
+  optional uint32 block_id = 6;
+  optional uint32 water_target = 7;
+  repeated cs.CommonItem got_crops = 8;
+  repeated cs.SlotSatietyReduceInfo slot_satiety_reduce = 14;
+}
+
+message SlotSatietyReduceInfo {
+  optional uint32 capacity_id = 1;
+  optional uint32 per = 2;
+  optional uint32 remainder = 3;
+}
+
+message CSOperateSeedStorehouse {
+  optional uint32 operate_type = 1;
+  optional cs.CommonItem seed = 2;
+  optional uint32 build_guid = 3;
+}
+
+message CSChoseAutoWorkPet {
+  optional uint64 pet_guid = 1;
+  optional uint32 work_type = 2;
+  optional uint32 operate_type = 3;
+  optional uint32 build_guid = 4;
+  optional bool out_hub = 5;
+}
+
+message CSExchangeSeedLoc {
+  optional uint32 build_guid = 1;
+  optional uint32 guid = 2;
+  optional uint32 target_guid = 3;
+}
+
+message CSHomeHarvest {
+  optional uint32 build_guid = 1;
+  optional bool is_pet = 2;
+}
+
+message CSHomeHarvestResult {
+  optional uint32 build_guid = 1;
+  optional cs.Rewards reward = 2;
+  repeated uint32 drop_ids = 3;
+}
+
+message CSHomeHarvestResultList {
+  repeated cs.CSHomeHarvestResult results = 1;
+}
+
+message CSHomeHarvestList {
+  repeated uint32 build_guids = 1;
+  optional bool is_pet = 2;
+}
+
+message HomeRanchDropReward {
+  optional uint32 guid = 1;
+  optional cs.CommonItem item = 2;
+  optional uint64 pet_guid = 3;
+  optional uint32 drop_id = 4;
+}
+
+message HomeRanchPetDropTime {
+  optional uint32 drop_id = 1;
+  optional uint32 time = 2;
+}
+
+message HomeRanchProductPetInfo {
+  optional uint32 slot = 1;
+  optional uint64 pet_guid = 2;
+  repeated cs.HomeRanchPetDropTime drop_times = 3;
+}
+
+message SCHomeUnlockInfo {
+  optional uint32 type = 1;
+  optional uint32 id = 2;
+}
+
+message SCHomeUnlockSync {
+  repeated cs.SCHomeUnlockInfo infos = 1;
+}
+
+message HomeRanchDailyBuffLimit {
+  optional uint32 buff_type = 1;
+  optional uint32 used = 2;
+}
+
+message HomeRanchPetWorkInfo {
+  optional uint32 block_id = 1;
+  repeated cs.HomeRanchProductPetInfo product_pets = 2;
+  optional uint64 harvest_pet = 3;
+  repeated cs.HomeRanchDropReward drops = 4;
+  repeated cs.PetEggbaseInfo eggs = 5;
+  repeated cs.CommonItem stores = 6;
+  optional uint32 lv = 7;
+  optional uint32 daily_buff_egg_count = 8;
+  optional uint32 daily_buff_egg_reset_time = 9;
+  optional uint32 buff_prob_extra_accum = 10;
+  optional uint32 buff_drop_egg_accum = 11;
+  repeated cs.HomeRanchDailyBuffLimit daily_buff_limits = 12;
+}
+
+message CSHomeRanchPlayerGetReward {
+  optional uint32 block_id = 1;
+  repeated uint32 reward_guids = 2;
+  repeated uint32 egg_guids = 3;
+}
+
+message CSHomeRanchPetAutoGetReward {
+  optional uint32 block_id = 1;
+  optional uint32 reward_guid = 2;
+}
+
+message CSHomeRanchSetPetOption {
+  optional uint32 block_id = 1;
+  optional uint32 slot = 2;
+  optional uint64 pet_guid = 3;
+  optional uint32 work_type = 4;
+  optional bool out_hub = 5;
+}
+
+message CSTechnologyTypeInfo {
+  optional uint32 type = 1;
+}
+
+message SCTechnologyTypeInfo {
+  optional cs.TechnologyTypeInfo info = 1;
+}
+
+message SCTechnologyTypeSync {
+  optional cs.TechnologyTypeList info = 1;
+  optional uint32 sync_type = 2;
+}
+
+message CSTechnologyLevelUp {
+  optional uint32 type = 1;
+  optional uint32 subType = 2;
+}
+
+message SCTechnologyLevelUp {
+  optional uint32 errorCode = 1;
+}
+
+message CSTechnologyFirstOpen {
+  optional uint32 type = 1;
+  optional uint32 subType = 2;
+}
+
+message SCHomeBuildInfo {
+  repeated cs.WorldMapHomeBuild builds = 1;
+}
+
+message PlayerPlanInfo {
+  optional uint32 seed_id = 1;
+  optional uint32 plan_num = 2;
+}
+
+message CSHatchOperator {
+  optional uint32 build_guid = 1;
+  optional uint32 egg_guid = 2;
+}
+
+message CSSetEggCatchCard {
+  optional uint32 egg_guid = 1;
+  optional uint32 catch_card_id = 2;
+}
+
+message CSSetDefaultCatchCard {
+  optional uint32 catch_card_id = 1;
+}
+
+message SCHatchFinish {
+  optional uint64 pet_guid = 1;
+  repeated uint32 triggered_affix_ids = 2;
+}
+
+message CSCollectBuildCreate {
+  optional uint32 collect_id = 1;
+  optional uint32 source_build = 2;
+}
+
+message SCPetHandingProduct {
+  optional uint64 pet_guid = 1;
+  optional cs.Rewards reward = 2;
+}
+
+message SCPetEatFinish {
+  optional uint64 pet_guid = 1;
+  optional uint32 food_id = 2;
+}
+
+message HomeBuildsCheckCallbackData {
+  optional uint32 area = 1;
+  optional uint32 partition = 2;
+  optional uint32 platid = 3;
+  optional string openid = 4;
+  optional uint32 timestamp = 5;
+  optional uint32 build_id = 6;
+  optional string client_version = 7;
+}
+
+message RelativeRotation {
+  optional float pitch_degree = 1;
+  optional float yaw_degree = 2;
+  optional float roll_degree = 3;
+}
+
+message RelativeScale3D {
+  optional float scale_x = 1;
+  optional float scale_y = 2;
+  optional float scale_z = 3;
+}
+
+message HomeBuildsCheckBuildData {
+  optional uint32 obj_id = 1;
+  optional uint32 assetid = 2;
+  optional cs.Position3f RelativeLocation = 3;
+  optional cs.RelativeRotation RelativeRotation = 4;
+  optional cs.RelativeScale3D RelativeScale3D = 5;
+  optional cs.Position3f Barycenter = 6;
+  optional uint32 Material_id1 = 7;
+  optional uint32 Material_id2 = 8;
+}
+
+message HomeBuildsCheck {
+  optional cs.HomeBuildsCheckCallbackData callback_data = 1;
+  repeated cs.HomeBuildsCheckBuildData build_data = 2;
+}
+
+message SSHomeBuildsCheck {
+  optional uint32 playerId = 1;
+  optional cs.HomeBuildsCheck info = 2;
+}
+
+message CSHomeBuildsCheck {
+  optional uint32 err_code = 1;
+  optional uint32 err_label = 2;
+  optional string err_url = 3;
+}
+
+message BagSimpleProduct {
+  optional uint32 product_guid = 1;
+  optional uint32 product_id = 2;
+  optional uint32 start_time = 3;
+  optional uint32 total_count = 4;
+  optional uint32 finish_time = 5;
+}
+
+message SCSimpleProductInfo {
+  repeated cs.BagSimpleProduct products = 1;
+  optional cs.Rewards reward = 2;
+  optional cs.Rewards special_reward = 3;
+  repeated uint32 dels = 4;
+}
+
+message CSPetStationedHomeHub {
+  optional uint64 pet_guid = 1;
+  optional uint32 type = 2;
+}
+
+message CSChangeHomeHubPos {
+  optional uint32 type = 1;
+  optional uint32 source_pos = 2;
+  optional uint32 target_pos = 3;
+}
+
+message CSGetAllBuildRewardReq {
+  repeated uint32 build_guid = 1;
+}
+
+message SCGetAllBuildRewardReq {
+  repeated cs.BuildRewardBase base = 1;
+  optional uint32 home_exp = 2;
+  repeated cs.Rewards new_awards = 3;
+}
+
+message SCGetAutoWorkCropReward {
+  optional cs.Rewards reward = 1;
+  optional uint32 home_exp = 2;
+}
+
+message BuildRewardBase {
+  optional uint32 type = 1;
+  optional cs.Rewards award = 2;
+}
+
+message CSSmeltOrnament {
+  optional uint32 build_guid = 1;
+  repeated uint32 ornament_guid = 2;
+}
+
+message HomeDormInfo {
+  optional uint32 block_id = 1;
+  optional string name = 2;
+  repeated uint64 hero_ids = 3;
+  repeated cs.DormHerosInfo dorm_heros = 4;
+}
+
+message CSChangeHeroBackGround {
+  optional uint64 hero_id = 1;
+  optional uint32 build_guid = 2;
+  optional uint32 itemid = 3;
+  optional bool is_change = 4;
+}
+
+message HomeDormData {
+  repeated cs.DormHeroPajamas hero_pajamas = 1;
+  optional cs.Rewards back_ground_scene = 2;
+  repeated cs.DormHeroBackGround hero_back_ground = 3;
+}
+
+message DormHeroPajamas {
+  optional uint64 hero_id = 1;
+  optional uint32 pajamas_itemid = 2;
+}
+
+message DormHeroBackGround {
+  optional uint64 hero_id = 1;
+  optional uint32 sceneid = 2;
+  optional uint32 night_sceneid = 3;
+  optional uint32 itemid = 4;
+}
+
+message DormHerosInfo {
+  optional uint64 hero_id = 1;
+  optional uint32 dorm_index = 2;
+}
+
+message CSRoleDormDressUp {
+  optional uint64 hero_id = 1;
+  optional uint32 item_id = 2;
+}
+
+message CSHomeDormCheckInfo {
+  optional uint32 build_guid = 1;
+  optional uint32 dorm_index = 2;
+  optional uint64 hero_in = 3;
+  optional uint64 hero_out = 4;
+}
+
+message CSHomeDormName {
+  optional uint32 build_guid = 1;
+  optional string name = 2;
+}
+
+message SCDormHeroInfo {
+  optional uint64 hero_id = 1;
+}
+
+message CSHomeDormEnter {
+  optional uint32 build_guid = 1;
+  optional uint64 hero_id = 2;
+  optional bool is_change = 3;
+}
+
+message ItemParam {
+  optional uint32 item_type = 1;
+  optional uint32 item_id = 2;
+  optional uint32 item_count = 3;
+  optional uint64 item_guid = 4;
+}
+
+message HomeOrder {
+  optional uint32 order_guid = 1;
+  optional uint32 order_id = 2;
+  optional uint32 order_state = 3;
+  optional uint32 event_id = 4;
+  optional int32 updown_value = 5;
+  optional uint32 order_type = 6;
+}
+
+message HomeOrderEvent {
+  optional uint32 event_id = 1;
+}
+
+message HomeOrderReplace {
+  optional uint32 guid = 1;
+  optional uint32 new_guid = 2;
+}
+
+message SCHomeOrderSync {
+  optional uint64 refresh_time = 1;
+  optional uint64 next_refresh_time = 2;
+  repeated cs.HomeOrder orders = 3;
+  repeated cs.HomeOrderEvent events = 4;
+  repeated cs.HomeOrderEvent future_events = 5;
+  repeated uint32 del_orders = 6;
+  optional uint32 refresh_count = 7;
+  optional bool is_all = 8;
+  optional uint32 home_money = 9;
+  repeated cs.HomeOrderReplace order_replace = 10;
+}
+
+message CSHomeOrderAccept {
+  optional uint32 order_guid = 1;
+}
+
+message CSHomeOrderSubmit {
+  optional uint32 order_guid = 1;
+  repeated cs.ItemParam items = 2;
+}
+
+message CSHomeOrderRefresh {
+  optional uint32 order_guid = 1;
+}
+
+message SCHomeFurnitureRecommend {
+  repeated uint32 id = 1;
+}
+
+message HomeHeroStoryInfo {
+  optional uint32 heor_id = 1;
+  optional uint32 story_id = 2;
+}
+
+message SCHomeHeroStoryInfo {
+  repeated cs.HomeHeroStoryInfo storys = 1;
+}
+
+message CSHomeHeroStoryReward {
+  optional cs.HomeHeroStoryInfo storys = 1;
+}
+
+message SCHomeHeroStoryReward {
+  optional cs.HomeHeroStoryInfo storys = 1;
+  optional uint32 favorability = 2;
+}
+
+message HomeExchangeNewInfo {
+  optional uint32 nowEventId = 1;
+  optional uint32 NextEventId = 2;
+  repeated cs.ObjChangePerchent cinfo = 3;
+  repeated uint32 tag = 4;
+}
+
+message ObjChangePerchent {
+  optional uint32 objid = 1;
+  optional bool isupper = 2;
+  optional uint32 percent = 3;
+}
+
+message ExchangeObjInfo {
+  optional uint32 id = 1;
+  optional uint32 num = 2;
+  optional cs.Ornament orname = 3;
+}
+
+message CSExchangeObjInfo {
+}
+
+message CSAddExchangeObj {
+  optional uint32 id = 1;
+  optional uint32 num = 2;
+  optional uint32 guid = 3;
+  optional uint32 type = 4;
+}
+
+message CSCancelExangeObj {
+  optional uint32 id = 1;
+  optional uint32 guid = 2;
+}
+
+message CSCancelAllObj {
+}
+
+message SCExchangeObj {
+  repeated cs.ExchangeObjInfo obj_info = 1;
+  optional uint32 settle_num = 2;
+}
+
+message CSSettleImmediately {
+}
+
+message SCSettleImmediatelyAward {
+  optional cs.Rewards award = 1;
+  optional cs.SCExchangeObj obj_info = 2;
+}
+
+message CSHistoryReport {
+}
+
+message SCHistoryReport {
+  repeated cs.HistoryReportBase info = 1;
+  optional cs.ExchangeExtraAward extra_info = 2;
+}
+
+message HistoryReportBase {
+  optional uint32 history_time = 1;
+  optional uint32 profit = 2;
+  optional uint32 settle_num = 3;
+  optional uint32 extra_num = 4;
+}
+
+message ExchangeExtraAward {
+  optional cs.Rewards award = 1;
+}
+
+message ExchangeOrderBoard {
+  optional uint32 start_time = 1;
+  optional uint32 end_time = 2;
+  optional uint32 refresh_times = 3;
+  repeated cs.OrderBase order_guid = 4;
+}
+
+message OrderBase {
+  optional uint32 guid = 1;
+  optional uint32 order_id = 2;
+}
+
+message CSExchangeOrderBoard {
+}
+
+message SCExchangeOrderBoard {
+  optional cs.ExchangeOrderBoard base = 1;
+  repeated cs.Rewards rewards = 2;
+}
+
+message CSRefrshOneOrder {
+  optional uint32 order_guid = 1;
+}
+
+message CSFinishOrder {
+  optional uint32 order_guid = 1;
+}
+
+message SCHomeExchangeInfo {
+  optional cs.SCHistoryReport history = 1;
+  optional cs.SCExchangeOrderBoard order_board = 2;
+}
+
+message ExchangeBaseInfo {
+  optional bool is_update = 1;
+  optional uint32 curtime = 2;
+  optional uint32 lasttime = 3;
+  optional bool settle_flag = 4;
+  optional uint32 curday_settle_num = 5;
+  optional uint32 all_num = 6;
+  optional uint32 all_settle_num = 7;
+  optional cs.ExchangeExtraAward extra_award = 8;
+  optional uint32 max_guid = 9;
+  optional uint32 extra_num = 10;
+}
+
+message HatchSlotParam {
+  optional uint32 slot = 1;
+  optional uint32 egg_guid = 2;
+}
+
+message BatchHatchResult {
+  optional uint32 slot = 1;
+  optional uint32 egg_guid = 2;
+  optional uint64 pet_guid = 3;
+  repeated uint32 triggered_affix_ids = 4;
+}
+
+message CSBatchHatchPetEgg {
+  optional uint32 build_guid = 1;
+  repeated cs.HatchSlotParam slots = 2;
+}
+
+message SCBatchHatchPetEggRsp {
+}
+
+message CSCancelBatchHatch {
+  optional uint32 build_guid = 1;
+  repeated uint32 slots = 2;
+}
+
+message SCCancelBatchHatchRsp {
+}
+
+message CSBatchHatchOut {
+  optional uint32 build_guid = 1;
+  repeated uint32 slots = 2;
+}
+
+message SCBatchHatchOutRsp {
+  repeated cs.BatchHatchResult results = 1;
+}
+
+message SCHatchSlotFinish {
+  optional uint32 build_guid = 1;
+}
+
+message CSHomeBuildTotemUpgrade {
+  optional uint32 guid = 1;
+}
+
+message HomeBuildPetShowInfo {
+  optional uint64 pet_guid = 1;
+}
+
+message CSHomePetShowSet {
+  optional uint32 build_guid = 1;
+  optional uint64 pet_guid = 2;
+}
+
+message CSCollectSwitchProduct {
+  optional uint32 build_guid = 1;
+  optional uint32 product_choose_id = 2;
+}

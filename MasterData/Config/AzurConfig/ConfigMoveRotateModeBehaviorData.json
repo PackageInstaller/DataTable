@@ -1,0 +1,104 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17664814550850000.asset",
+      "localId": -5193725943184491152
+    },
+    "value": {
+      "behaviorIndexStr": "49f80455-ce41-4ec7-98b3-1f24e8e6f797",
+      "moveRotateModeFrameDatas": [
+        {
+          "combineType": "Cover",
+          "velocityType": "RootMotion",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientWithRootMotion",
+          "kiboBattleRotationType": "None",
+          "frame": 0,
+          "kiboBattleOver": false
+        },
+        {
+          "combineType": "Cover",
+          "velocityType": "Logic",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientToMovement",
+          "kiboBattleRotationType": "None",
+          "frame": 124,
+          "kiboBattleOver": false
+        },
+        {
+          "combineType": "Cover",
+          "velocityType": "RootMotion",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientWithRootMotion",
+          "kiboBattleRotationType": "None",
+          "frame": 166,
+          "kiboBattleOver": false
+        }
+      ],
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -524845815,
+      "startFrame": 0,
+      "frameCount": 1250,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigMoveRotateModeBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17702932342210000.asset",
+      "localId": 1460653780648490392
+    },
+    "value": {
+      "behaviorIndexStr": "721117bc-1845-4975-9dc9-3ca32e976591",
+      "moveRotateModeFrameDatas": [
+        {
+          "combineType": "Cover",
+          "velocityType": "RootMotion",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientWithRootMotion",
+          "kiboBattleRotationType": "None",
+          "frame": 0,
+          "kiboBattleOver": false
+        },
+        {
+          "combineType": "Cover",
+          "velocityType": "Logic",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientToMovement",
+          "kiboBattleRotationType": "None",
+          "frame": 115,
+          "kiboBattleOver": false
+        },
+        {
+          "combineType": "Cover",
+          "velocityType": "RootMotion",
+          "kiboBattleVelocityType": "None",
+          "rotationType": "OrientWithRootMotion",
+          "kiboBattleRotationType": "None",
+          "frame": 166,
+          "kiboBattleOver": false
+        }
+      ],
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1379213800,
+      "startFrame": 0,
+      "frameCount": 1250,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigMoveRotateModeBehaviorData"
+    }
+  }
+]

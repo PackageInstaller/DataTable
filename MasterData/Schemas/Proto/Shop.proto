@@ -1,0 +1,84 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+
+message ShopItem {
+  optional uint32 slot_id = 1;
+  optional uint32 goods_id = 2;
+  optional uint32 shop_store_num = 3;
+  optional uint32 buy_times = 4;
+  optional uint32 dead_time = 5;
+  repeated uint32 unlock_progress = 6;
+  optional uint32 begin_time = 7;
+  optional uint32 end_time = 8;
+}
+
+message ShopInfo {
+  optional uint32 shop_id = 1;
+  repeated cs.ShopItem shop_items = 2;
+  optional uint32 begin_time = 4;
+  optional uint32 end_time = 5;
+}
+
+message CSShopInfoReq {
+  optional uint32 shop_id = 1;
+}
+
+message SCShopInfoSync {
+  optional uint32 shop_id = 1;
+  optional cs.ShopInfo shop_info = 2;
+}
+
+message ShopBuyItem {
+  optional uint32 slot_id = 1;
+  optional uint32 times = 2;
+  optional uint32 goods_id = 3;
+}
+
+message CSShopBuyItems {
+  optional uint32 shop_id = 1;
+  repeated cs.ShopBuyItem items = 2;
+  optional uint32 sign = 3;
+}
+
+message SCShopBuyItems {
+  optional uint32 shop_id = 1;
+  repeated cs.Rewards rewards = 2;
+}
+
+message CSListShopItemsArray {
+  repeated uint32 shop_ids = 1;
+}
+
+message SCListShopItemsArray {
+  repeated cs.ShopInfo infos = 1;
+}
+
+message CSBuyShopItem {
+  optional uint32 slot_id = 1;
+  optional uint32 times = 2;
+  optional uint32 sign = 3;
+}
+
+message SCBuyShopItem {
+  optional cs.ShopItem info = 1;
+  optional cs.Rewards rewards = 2;
+}
+
+message CSShopGoodsTipReq {
+  optional uint32 shop_id = 1;
+  optional uint32 slot_id = 2;
+  optional uint32 goods_id = 3;
+}
+
+message SCShopGoodsTipSync {
+  repeated uint32 tipInfos = 1;
+  optional bool isAll = 2;
+}
+
+message ShopRefreshTimeNtf {
+  repeated cs.ShopInfo data = 1;
+}

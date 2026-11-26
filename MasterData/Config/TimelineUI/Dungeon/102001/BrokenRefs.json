@@ -1,0 +1,40 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[vfx]/pre_102001_skill3_shield",
+            "targetPath": "[assets]/weapon_battle_10200102/weapon_battle_10200102_L"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_102001/pre_1_04_102001"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_10200101/weapon_battle_10200101_R",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_102001/pre_1_04_102001/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+                }
+            ]
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10200102/weapon_battle_10200102_L",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_04_102001/pre_1_04_102001/Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+return {
+id=700, 
+ playModule="Home", 
+ isBigWorld=false, 
+ bgm="Play_Music_City_MyHome", 
+ amb="Play_SFX_World_AMB_Pad_City_MyHome", 
+ meshCombine=1, 
+ artScene="unity_home_pv_art", 
+ navMesh="NavMesh/ast_navmesh_unity_home_pv_art.asset", 
+ enableAStarPathfind=true, 
+ map={offset={x=184, y=219}, zRot=270, mapSize={x=310, y=310}, imgSize={x=8192, y=8192}, miniMap="UI/Texture/MiniMap/tex_miniMap_700000.png", bigMap="UI/Texture/MiniMap/tex_miniMap_700000.png"}, 
+ camera={screenY=0.45, screenX=0.5, cameraDistance=6, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=0, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-70, maxValue=70}, horizontal={value=0, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ homePetPlant={{position={x=222.66, y=29.995, z=204.01}, rotation={x=0, y=0, z=0}}, {position={x=222.6, y=29.995, z=190.852}, rotation={x=0, y=0, z=0}}, {position={x=201.1, y=29.995, z=203.383}, rotation={x=0, y=0, z=0}}, {position={x=202, y=29.995, z=189.212}, rotation={x=0, y=0, z=0}}}, 
+ homePetWater={{position={x=224.13, y=29.69, z=201.56}, rotation={x=0, y=0, z=0}}, {position={x=222.54, y=29.994, z=189.086}, rotation={x=0, y=0, z=0}}, {position={x=201.51, y=29.995, z=202.335}, rotation={x=0, y=0, z=0}}, {position={x=201.8, y=29.995, z=189.028}, rotation={x=0, y=0, z=0}}}, 
+ homePetHarvest={{position={x=223.89, y=29.995, z=193.34}, rotation={x=0, y=0, z=0}}, {position={x=222.7, y=29.995, z=184.25}, rotation={x=0, y=0, z=0}}, {position={x=201.16, y=30.005, z=194.3}, rotation={x=0, y=0, z=0}}, {position={x=201.34, y=29.995, z=184.1}, rotation={x=0, y=0, z=0}}}, 
+ homeBoxPosition={{position={x=217.55, y=29.995, z=207.43}, rotation={x=0, y=0, z=0}}, {position={x=195.45, y=29.995, z=207.438}, rotation={x=0, y=0, z=0}}, {position={x=223.49, y=29.995, z=198.372}, rotation={x=0, y=0, z=0}}, {position={x=224.74, y=29.995, z=184.634}, rotation={x=0, y=0, z=0}}, {position={x=202.42, y=29.994, z=197.895}, rotation={x=0, y=0, z=0}}, {position={x=203.8, y=29.995, z=186.429}, rotation={x=0, y=0, z=0}}}, 
+ blockSize={x=50, y=0, z=0}, 
+ additionPrefab={}}

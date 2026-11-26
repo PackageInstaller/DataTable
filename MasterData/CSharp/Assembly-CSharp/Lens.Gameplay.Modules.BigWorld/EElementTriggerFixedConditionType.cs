@@ -1,0 +1,61 @@
+using System.ComponentModel;
+
+namespace Lens.Gameplay.Modules.BigWorld;
+
+public enum EElementTriggerFixedConditionType
+{
+	[Description("Self单位类型")]
+	SelfEntityType,
+	[Description("Self单位ID")]
+	SelfEntityId,
+	[Description("Target单位类型")]
+	TargetEntityType,
+	[Description("Target单位ID")]
+	TargetEntityId,
+	[Description("伤害类型")]
+	CheckDamageType,
+	[Description("事件技能ID")]
+	CheckSkillId,
+	[Description("事件技能槽位")]
+	CheckSkillSlot,
+	[Description("Self拥有元素ID")]
+	CheckSelfElementId,
+	[Description("事件元素类型")]
+	CheckElementType,
+	[Description("任意触发目标拥有元素类型")]
+	HasElementType,
+	[Description("任意触发目标拥有元素ID")]
+	HasElementId,
+	[Description("事件技能Tag")]
+	CheckSkillType,
+	[Description("Target拥有元素ID")]
+	CheckTargetElementId,
+	[Description("事件元素ID是")]
+	CheckElementId,
+	[Description("Self驻场类型")]
+	CheckSelfStayType,
+	[Description("Target驻场类型")]
+	CheckTargetStayType,
+	[Description("切换前血条索引")]
+	HpChangeIndex,
+	[Description("逻辑状态是")]
+	CheckFsmState,
+	[Description("逻辑状态不是")]
+	CheckFsmStateNot,
+	[Description("Self怪物类型")]
+	CheckSelfMonsterType,
+	[Description("Target怪物类型")]
+	CheckTargetMonsterType,
+	[Description("Self属性类型")]
+	CheckSelfElementalType,
+	[Description("Target属性类型")]
+	CheckTargetElementalType,
+	[Description("坐骑进入运动状态")]
+	CheckMountMoveTypeEnter,
+	[Description("坐骑退出运动状态")]
+	CheckMountMoveTypeExit,
+	[Description("Self英雄策略职业")]
+	CheckSelfHeroPosition,
+	[Description("Target英雄策略职业")]
+	CheckTargetHeroPosition
+}

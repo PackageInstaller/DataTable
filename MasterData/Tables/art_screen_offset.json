@@ -1,0 +1,677 @@
+[
+  {
+    "id": 0,
+    "path": "UI/Texture/GameActBg/tex_gameevents_charactorplay_mainmain_bg01.png",
+    "type": 0,
+    "uipages": "pageGameAct",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 360
+  },
+  {
+    "id": 1,
+    "path": "Story_Loop/usm_10132901_2.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 500
+  },
+  {
+    "id": 2,
+    "path": "Story_Loop/usm_10132901_2.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 500
+  },
+  {
+    "id": 3,
+    "path": "Story_Loop/usm_10132901_2.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -240,
+    "offset_x": 0
+  },
+  {
+    "id": 4,
+    "path": "Story_Loop/usm_101246_4.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 500
+  },
+  {
+    "id": 5,
+    "path": "Story_Loop/usm_101246_4.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": 0
+  },
+  {
+    "id": 6,
+    "path": "Story_Loop/usm_1015142.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 500
+  },
+  {
+    "id": 7,
+    "path": "Story_Loop/usm_101243.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 500
+  },
+  {
+    "id": 8,
+    "path": "Story_Loop/usm_101243.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 9,
+    "path": "Story_Loop/usm_10132901_1.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -600,
+    "offset_x": 0
+  },
+  {
+    "id": 10,
+    "path": "Gacha/usm_hero_video_gacha_107002.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": 0
+  },
+  {
+    "id": 11,
+    "path": "SoulEssence/usm_soulessence_109001_037.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": 0
+  },
+  {
+    "id": 12,
+    "path": "SoulEssence/usm_soulessence_109002_071.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -310,
+    "offset_x": 0
+  },
+  {
+    "id": 13,
+    "path": "SoulEssence/usm_soulessence_101014_083.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -390,
+    "offset_x": 0
+  },
+  {
+    "id": 14,
+    "path": "SoulEssence/usm_soulessence_111001_076.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -390,
+    "offset_x": 0
+  },
+  {
+    "id": 15,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101008_021.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 230,
+    "offset_x": 0
+  },
+  {
+    "id": 16,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_111001_076.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -390,
+    "offset_x": 0
+  },
+  {
+    "id": 17,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_109001_037.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": 0
+  },
+  {
+    "id": 18,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_109002_071.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -310,
+    "offset_x": 0
+  },
+  {
+    "id": 19,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101014_083.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -390,
+    "offset_x": 0
+  },
+  {
+    "id": 20,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_104001_164.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -200,
+    "offset_x": 0
+  },
+  {
+    "id": 21,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_112001_255.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": 0
+  },
+  {
+    "id": 22,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101007_011.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 23,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_108003_018.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 120,
+    "offset_x": 0
+  },
+  {
+    "id": 24,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_108001_044.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -620,
+    "offset_x": 0
+  },
+  {
+    "id": 25,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_109001_078.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -250,
+    "offset_x": 0
+  },
+  {
+    "id": 26,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_107001_084.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -700,
+    "offset_x": 0
+  },
+  {
+    "id": 27,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_104001_086.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 28,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_109002_094.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -530,
+    "offset_x": 0
+  },
+  {
+    "id": 29,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_109002_098.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -450,
+    "offset_x": 0
+  },
+  {
+    "id": 30,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_111001_101.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 31,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_108002_107.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 32,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101014_120.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -230,
+    "offset_x": 0
+  },
+  {
+    "id": 33,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101010_121.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -300,
+    "offset_x": 0
+  },
+  {
+    "id": 34,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101010_123.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -230,
+    "offset_x": 0
+  },
+  {
+    "id": 35,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_112001_130.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -400,
+    "offset_x": 0
+  },
+  {
+    "id": 36,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_107002_132.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -500,
+    "offset_x": -240
+  },
+  {
+    "id": 37,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_104001_148.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -250,
+    "offset_x": -347
+  },
+  {
+    "id": 38,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101003_149.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -700,
+    "offset_x": 0
+  },
+  {
+    "id": 39,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_103002_155.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -160,
+    "offset_x": -140
+  },
+  {
+    "id": 40,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_112002_175.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -460,
+    "offset_x": 0
+  },
+  {
+    "id": 41,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_199008_200.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -460,
+    "offset_x": 0
+  },
+  {
+    "id": 42,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101008_248.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -440,
+    "offset_x": 0
+  },
+  {
+    "id": 43,
+    "path": "SoulEssence/usm_soulessence_101014_083.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -350
+  },
+  {
+    "id": 44,
+    "path": "SoulEssence/usm_soulessence_112001_255.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 360
+  },
+  {
+    "id": 45,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101014_083.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -350
+  },
+  {
+    "id": 46,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_112001_255.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 360
+  },
+  {
+    "id": 47,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101010_121.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 410
+  },
+  {
+    "id": 48,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101010_123.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -410
+  },
+  {
+    "id": 49,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_112001_130.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -230
+  },
+  {
+    "id": 50,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_107002_132.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -370
+  },
+  {
+    "id": 51,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_104001_148.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -250
+  },
+  {
+    "id": 52,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101003_149.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": -15,
+    "offset_x": -75
+  },
+  {
+    "id": 53,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_103002_155.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -500
+  },
+  {
+    "id": 54,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_199008_200.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 300
+  },
+  {
+    "id": 55,
+    "path": "UI/SoulEssenceL/SoulEssenceLPre/pre_soulessencel_101008_248.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 600
+  },
+  {
+    "id": 56,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500355.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -350,
+    "offset_x": 0
+  },
+  {
+    "id": 57,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500313.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -240,
+    "offset_x": 0
+  },
+  {
+    "id": 58,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500258.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 650,
+    "offset_x": 0
+  },
+  {
+    "id": 59,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500256.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -525,
+    "offset_x": 0
+  },
+  {
+    "id": 60,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500244.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 250,
+    "offset_x": 0
+  },
+  {
+    "id": 61,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500209.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -200,
+    "offset_x": 0
+  },
+  {
+    "id": 62,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500206.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 240,
+    "offset_x": 0
+  },
+  {
+    "id": 63,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500068.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -450,
+    "offset_x": 0
+  },
+  {
+    "id": 64,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500024.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": 500,
+    "offset_x": 0
+  },
+  {
+    "id": 65,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500355.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": -150,
+    "offset_x": -340
+  },
+  {
+    "id": 66,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500220.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 110
+  },
+  {
+    "id": 67,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500206.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": -280
+  },
+  {
+    "id": 68,
+    "path": "UI/StoryAnim2D/pre_storyAnim2D_500068.prefab",
+    "type": 1,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 350
+  },
+  {
+    "id": 69,
+    "path": "Story_Loop/usm_208307.usm",
+    "type": 2,
+    "uipages": "pageMainMenu|pageMainMenuBgChange",
+    "screentype": 1,
+    "offset_y": -600,
+    "offset_x": 0
+  },
+  {
+    "id": 70,
+    "path": "UI/Texture/GameActBg/tex_game_events_subitem_bg_01_1.png",
+    "type": 0,
+    "uipages": "pageGameAct",
+    "screentype": 1,
+    "offset_y": -367,
+    "offset_x": 568
+  },
+  {
+    "id": 71,
+    "path": "UI/Texture/GameActBg/tex_game_events_subitem_bg_01_1.png",
+    "type": 0,
+    "uipages": "pageActivitySubmitItem",
+    "screentype": 1,
+    "offset_y": -433,
+    "offset_x": 0
+  },
+  {
+    "id": 72,
+    "path": "UI/Texture/GameActBg/tex_game_events_subitem_bg_01_1.png",
+    "type": 0,
+    "uipages": "pageGameAct",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 599
+  },
+  {
+    "id": 73,
+    "path": "UI/Texture/GameActBg/tex_game_events_subitem_bg_01_1.png",
+    "type": 0,
+    "uipages": "pageActivitySubmitItem",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 216
+  },
+  {
+    "id": 74,
+    "path": "UI/Texture/ActivityVersionSign/ActivityVersionSignBg/tex_version_sign_bg_max_2002__z81_blur.png",
+    "type": 0,
+    "uipages": "pageGameAct",
+    "screentype": 0,
+    "offset_y": 0,
+    "offset_x": 340
+  }
+]

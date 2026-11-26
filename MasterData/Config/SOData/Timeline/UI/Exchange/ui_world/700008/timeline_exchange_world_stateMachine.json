@@ -1,0 +1,32 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "eca3a004-1f83-499a-ae80-22d8663907f9",
+      "position": [
+        269.0,
+        35.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Idle",
+      "loopClipName": "uiidle",
+      "guid": "f1259683-961a-452d-9e82-75b70062abc3",
+      "position": [
+        291.0,
+        269.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "eca3a004-1f83-499a-ae80-22d8663907f9",
+      "toStateGuid": "f1259683-961a-452d-9e82-75b70062abc3",
+      "name": "uiwalk"
+    }
+  ]
+}

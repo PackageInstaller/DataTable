@@ -1,0 +1,967 @@
+{
+  "version": 6,
+  "table_count": 120,
+  "total_records": 923652,
+  "tables": [
+    {
+      "index": 0,
+      "type_name": "Azur.Core.MMap.ConfigStoryAnimAsset, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigStoryAnimAsset",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigStoryAnimAsset.json",
+      "fingerprint": "68c729043318c530af697e6445c85cf1"
+    },
+    {
+      "index": 1,
+      "type_name": "Azur.Core.MMap.ConfigIKInfoBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigIKInfoBehaviorData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigIKInfoBehaviorData.json",
+      "fingerprint": "0f6c7c91febb9ae7b936ffa4813bdec8"
+    },
+    {
+      "index": 2,
+      "type_name": "Azur.Core.MMap.ConfigJumpBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigJumpBehaviorData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigJumpBehaviorData.json",
+      "fingerprint": "ea9b4094c1483a36bec29cf505d554d3"
+    },
+    {
+      "index": 3,
+      "type_name": "Azur.Core.MMap.ConfigCameraMixData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCameraMixData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigCameraMixData.json",
+      "fingerprint": "e9151658eea497f5c0e0e4f55c8e6541"
+    },
+    {
+      "index": 4,
+      "type_name": "Azur.Core.MMap.ConfigMountSearchBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigMountSearchBehaviorData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigMountSearchBehaviorData.json",
+      "fingerprint": "f0af1ca4939357647599229118fb632e"
+    },
+    {
+      "index": 5,
+      "type_name": "Azur.Core.MMap.ConfigTGuideMoveElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTGuideMoveElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTGuideMoveElementParams.json",
+      "fingerprint": "9d15b9ce66faebb359912df67750382e"
+    },
+    {
+      "index": 6,
+      "type_name": "Azur.Core.MMap.ConfigChargingBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigChargingBehaviorData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigChargingBehaviorData.json",
+      "fingerprint": "8c1580c5f71cb84b3434d9313ec33bb6"
+    },
+    {
+      "index": 7,
+      "type_name": "Azur.Core.MMap.ConfigTPauseSkillCDElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTPauseSkillCDElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTPauseSkillCDElementParams.json",
+      "fingerprint": "df3a906fd46b08683c377f0f59c50d0a"
+    },
+    {
+      "index": 8,
+      "type_name": "Azur.Core.MMap.ConfigTArenaControlElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTArenaControlElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTArenaControlElementParams.json",
+      "fingerprint": "f9264a41a4084b4fd4e5635c81a9512f"
+    },
+    {
+      "index": 9,
+      "type_name": "Azur.Core.MMap.ConfigTBoardCastElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTBoardCastElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTBoardCastElementParams.json",
+      "fingerprint": "0049c04ab0280905fbedb2f4ca8e1e33"
+    },
+    {
+      "index": 10,
+      "type_name": "Azur.Core.MMap.ConfigTShieldBarElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTShieldBarElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTShieldBarElementParams.json",
+      "fingerprint": "44712dd74d92353b20986948a8e24845"
+    },
+    {
+      "index": 11,
+      "type_name": "Azur.Core.MMap.ConfigTChangeMaterialParamsElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTChangeMaterialParamsElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTChangeMaterialParamsElementParams.json",
+      "fingerprint": "f8ec3739e84a64c810f0ce6d4ae01b8b"
+    },
+    {
+      "index": 12,
+      "type_name": "Azur.Core.MMap.ConfigTPetHenshinElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTPetHenshinElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTPetHenshinElementParams.json",
+      "fingerprint": "95b672e1ef4e02d206cebe9fde1b5ee4"
+    },
+    {
+      "index": 13,
+      "type_name": "Azur.Core.MMap.ConfigTReviveElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTReviveElementParams",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigTReviveElementParams.json",
+      "fingerprint": "e295abbfff29a7b3b0c75811c1c145a6"
+    },
+    {
+      "index": 14,
+      "type_name": "Azur.Core.MMap.ConfigElementCollection, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigElementCollection",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigElementCollection.json",
+      "fingerprint": "be184ba7d43d4d0b4250eb43cbf2a18b"
+    },
+    {
+      "index": 15,
+      "type_name": "Azur.Core.MMap.ConfigCollisionForceBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCollisionForceBehaviorData",
+      "entry_count": 1,
+      "json_file": "AzurConfig/ConfigCollisionForceBehaviorData.json",
+      "fingerprint": "5204d4c55be9165568190ecffa3ebbc6"
+    },
+    {
+      "index": 16,
+      "type_name": "Azur.Core.MMap.ConfigTAccumulatedBloodChangeElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTAccumulatedBloodChangeElementParams",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigTAccumulatedBloodChangeElementParams.json",
+      "fingerprint": "1d6b94776fd217467c326a12c8c246cc"
+    },
+    {
+      "index": 17,
+      "type_name": "Azur.Core.MMap.ConfigCommTimelineBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCommTimelineBehaviorData",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigCommTimelineBehaviorData.json",
+      "fingerprint": "fed311c0dadaf96d292cd7188a627c64"
+    },
+    {
+      "index": 18,
+      "type_name": "Azur.Core.MMap.ConfigHenShinBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigHenShinBehaviorData",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigHenShinBehaviorData.json",
+      "fingerprint": "d45c73b2ea1c74514183b3866198e209"
+    },
+    {
+      "index": 19,
+      "type_name": "Azur.Core.MMap.ConfigMoveRotateModeBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigMoveRotateModeBehaviorData",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigMoveRotateModeBehaviorData.json",
+      "fingerprint": "cb22a2bba885b48ad73f7760d1f280ca"
+    },
+    {
+      "index": 20,
+      "type_name": "Azur.Core.MMap.ConfigReStartKeyFrameBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigReStartKeyFrameBehaviorData",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigReStartKeyFrameBehaviorData.json",
+      "fingerprint": "62c027c46fbd877f4ca20194867e6d30"
+    },
+    {
+      "index": 21,
+      "type_name": "Azur.Core.MMap.ConfigTAccumulatedHitElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTAccumulatedHitElementParams",
+      "entry_count": 2,
+      "json_file": "AzurConfig/ConfigTAccumulatedHitElementParams.json",
+      "fingerprint": "2176a6b62a24dedda57084a08af955e1"
+    },
+    {
+      "index": 22,
+      "type_name": "Azur.Core.MMap.ConfigTClearBloodDecayCountElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTClearBloodDecayCountElementParams",
+      "entry_count": 3,
+      "json_file": "AzurConfig/ConfigTClearBloodDecayCountElementParams.json",
+      "fingerprint": "71cd0867b3f492e15e6f478b510610d3"
+    },
+    {
+      "index": 23,
+      "type_name": "Azur.Core.MMap.ConfigTLocalStaggerElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTLocalStaggerElementParams",
+      "entry_count": 3,
+      "json_file": "AzurConfig/ConfigTLocalStaggerElementParams.json",
+      "fingerprint": "76a3c70b8c89ed13c31187cfdd250b8f"
+    },
+    {
+      "index": 24,
+      "type_name": "Azur.Core.MMap.ConfigTimelineBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTimelineBehaviorData",
+      "entry_count": 3,
+      "json_file": "AzurConfig/ConfigTimelineBehaviorData.json",
+      "fingerprint": "dd173469795e50f3ecc8ef510ce9dbf8"
+    },
+    {
+      "index": 25,
+      "type_name": "Azur.Core.MMap.ConfigBattleQTEBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigBattleQTEBehaviorData",
+      "entry_count": 3,
+      "json_file": "AzurConfig/ConfigBattleQTEBehaviorData.json",
+      "fingerprint": "1da1f389d2fec639f062f91e33a80435"
+    },
+    {
+      "index": 26,
+      "type_name": "Azur.Core.MMap.ConfigCameraShakeBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCameraShakeBehaviorData",
+      "entry_count": 7,
+      "json_file": "AzurConfig/ConfigCameraShakeBehaviorData.json",
+      "fingerprint": "5065fb04ce75ca3eb1af2b40f435e5ee"
+    },
+    {
+      "index": 27,
+      "type_name": "Azur.Core.MMap.ConfigTChangeLockTargetElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTChangeLockTargetElementParams",
+      "entry_count": 9,
+      "json_file": "AzurConfig/ConfigTChangeLockTargetElementParams.json",
+      "fingerprint": "496a6d80fd11ec981c3264f4974fa165"
+    },
+    {
+      "index": 28,
+      "type_name": "Azur.Core.MMap.ConfigTConditionalSelectionElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTConditionalSelectionElementParams",
+      "entry_count": 11,
+      "json_file": "AzurConfig/ConfigTConditionalSelectionElementParams.json",
+      "fingerprint": "d50fbbee40c83e6d0025194a2647e570"
+    },
+    {
+      "index": 29,
+      "type_name": "Azur.Core.MMap.ConfigTWeatherControlElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTWeatherControlElementParams",
+      "entry_count": 11,
+      "json_file": "AzurConfig/ConfigTWeatherControlElementParams.json",
+      "fingerprint": "745d31afbb229f6a133d9cacf45fe5a7"
+    },
+    {
+      "index": 30,
+      "type_name": "Azur.Core.MMap.ConfigTChangeBreakParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTChangeBreakParams",
+      "entry_count": 15,
+      "json_file": "AzurConfig/ConfigTChangeBreakParams.json",
+      "fingerprint": "fbc30d834ab80064f08ec4584092d1cd"
+    },
+    {
+      "index": 31,
+      "type_name": "Azur.Core.MMap.ConfigTLockHpElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTLockHpElementParams",
+      "entry_count": 15,
+      "json_file": "AzurConfig/ConfigTLockHpElementParams.json",
+      "fingerprint": "2e1915ef4b0ffa15a8c7e3b8e1685555"
+    },
+    {
+      "index": 32,
+      "type_name": "Azur.Core.MMap.ConfigHideTargetBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigHideTargetBehaviorData",
+      "entry_count": 15,
+      "json_file": "AzurConfig/ConfigHideTargetBehaviorData.json",
+      "fingerprint": "7f71c5365965f69f3fe1b4b3848909e8"
+    },
+    {
+      "index": 33,
+      "type_name": "Azur.Core.MMap.ConfigTChangeKiBoVersusCostParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTChangeKiBoVersusCostParams",
+      "entry_count": 16,
+      "json_file": "AzurConfig/ConfigTChangeKiBoVersusCostParams.json",
+      "fingerprint": "0e6f5d19c1a32901be545b9939d4d37f"
+    },
+    {
+      "index": 34,
+      "type_name": "Azur.Core.MMap.ConfigSwitchCameraIndexBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSwitchCameraIndexBehaviorData",
+      "entry_count": 16,
+      "json_file": "AzurConfig/ConfigSwitchCameraIndexBehaviorData.json",
+      "fingerprint": "d8259d265d138ffd0642457db5cbecc4"
+    },
+    {
+      "index": 35,
+      "type_name": "Azur.Core.MMap.ConfigTLinkElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTLinkElementParams",
+      "entry_count": 17,
+      "json_file": "AzurConfig/ConfigTLinkElementParams.json",
+      "fingerprint": "4bb746f1bca8bd5565d365be6ddd40df"
+    },
+    {
+      "index": 36,
+      "type_name": "Azur.Core.MMap.ConfigTPartyStateElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTPartyStateElementParams",
+      "entry_count": 21,
+      "json_file": "AzurConfig/ConfigTPartyStateElementParams.json",
+      "fingerprint": "93a560603503ea66b2bbc442c7428636"
+    },
+    {
+      "index": 37,
+      "type_name": "Azur.Core.MMap.ConfigPlayStoryBehaviourData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigPlayStoryBehaviourData",
+      "entry_count": 30,
+      "json_file": "AzurConfig/ConfigPlayStoryBehaviourData.json",
+      "fingerprint": "2eb5bbca3165233ced1e625a5a8d64b6"
+    },
+    {
+      "index": 38,
+      "type_name": "Azur.Core.MMap.ConfigTAccumulatedConsumeElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTAccumulatedConsumeElementParams",
+      "entry_count": 31,
+      "json_file": "AzurConfig/ConfigTAccumulatedConsumeElementParams.json",
+      "fingerprint": "d47835331759a17206ba8588f067cf8f"
+    },
+    {
+      "index": 39,
+      "type_name": "Azur.Core.MMap.ConfigTDotDamageElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTDotDamageElementParams",
+      "entry_count": 32,
+      "json_file": "AzurConfig/ConfigTDotDamageElementParams.json",
+      "fingerprint": "150a4ff8eed45701fb28f1bc511dd0aa"
+    },
+    {
+      "index": 40,
+      "type_name": "Azur.Core.MMap.ConfigTTrackGroupSelectElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTTrackGroupSelectElementParams",
+      "entry_count": 35,
+      "json_file": "AzurConfig/ConfigTTrackGroupSelectElementParams.json",
+      "fingerprint": "73ca3a47db91aefb462dba89fbfaf235"
+    },
+    {
+      "index": 41,
+      "type_name": "Azur.Core.MMap.ConfigMagicClothWeightBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigMagicClothWeightBehaviorData",
+      "entry_count": 39,
+      "json_file": "AzurConfig/ConfigMagicClothWeightBehaviorData.json",
+      "fingerprint": "95e05018058b9dab646ccfe502d192ab"
+    },
+    {
+      "index": 42,
+      "type_name": "Azur.Core.MMap.ConfigTranslateBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTranslateBehaviorData",
+      "entry_count": 39,
+      "json_file": "AzurConfig/ConfigTranslateBehaviorData.json",
+      "fingerprint": "d64fc02f0eaa1773cafa4d22f2df6373"
+    },
+    {
+      "index": 43,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineSpecialStateBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineSpecialStateBehaviorData",
+      "entry_count": 42,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineSpecialStateBehaviorData.json",
+      "fingerprint": "f58def7db5ac07a97c518707ced43d19"
+    },
+    {
+      "index": 44,
+      "type_name": "Azur.Core.MMap.ConfigIndicatorStateData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigIndicatorStateData",
+      "entry_count": 42,
+      "json_file": "AzurConfig/ConfigIndicatorStateData.json",
+      "fingerprint": "6f8943eb4863da5c3aa09c53b7cfb1d9"
+    },
+    {
+      "index": 45,
+      "type_name": "Azur.Core.MMap.ConfigTimelineBehaviorV2Data, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTimelineBehaviorV2Data",
+      "entry_count": 51,
+      "json_file": "AzurConfig/ConfigTimelineBehaviorV2Data.json",
+      "fingerprint": "c3880ba00321b45a4df74448dca167b4"
+    },
+    {
+      "index": 46,
+      "type_name": "Azur.Core.MMap.ConfigPositionRecorderBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigPositionRecorderBehaviorData",
+      "entry_count": 54,
+      "json_file": "AzurConfig/ConfigPositionRecorderBehaviorData.json",
+      "fingerprint": "2757db52eac1db9bfefaa46e1be579d4"
+    },
+    {
+      "index": 47,
+      "type_name": "Azur.Core.MMap.ConfigStealthElementParamas, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigStealthElementParamas",
+      "entry_count": 56,
+      "json_file": "AzurConfig/ConfigStealthElementParamas.json",
+      "fingerprint": "0194fffd74a74a1a35b924d78cc0bcb3"
+    },
+    {
+      "index": 48,
+      "type_name": "Azur.Core.MMap.ConfigJumpStrikeBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigJumpStrikeBehaviorData",
+      "entry_count": 58,
+      "json_file": "AzurConfig/ConfigJumpStrikeBehaviorData.json",
+      "fingerprint": "2db5fe7fc5ea22ed0333bf87686c6318"
+    },
+    {
+      "index": 49,
+      "type_name": "Azur.Core.MMap.ConfigCreateThrowableBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCreateThrowableBehaviorData",
+      "entry_count": 64,
+      "json_file": "AzurConfig/ConfigCreateThrowableBehaviorData.json",
+      "fingerprint": "9603797f2dfeb5b587a8f01ddb5896dc"
+    },
+    {
+      "index": 50,
+      "type_name": "Azur.Core.MMap.ConfigTSpecialElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTSpecialElementParams",
+      "entry_count": 78,
+      "json_file": "AzurConfig/ConfigTSpecialElementParams.json",
+      "fingerprint": "fa0fefe4f0254545fa08ceebf2682eb7"
+    },
+    {
+      "index": 51,
+      "type_name": "Azur.Core.MMap.ConfigChangeTargetAnimationStateBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigChangeTargetAnimationStateBehaviorData",
+      "entry_count": 81,
+      "json_file": "AzurConfig/ConfigChangeTargetAnimationStateBehaviorData.json",
+      "fingerprint": "c40effc9700fa48594f8a5af21278f2f"
+    },
+    {
+      "index": 52,
+      "type_name": "Azur.Core.MMap.ConfigWeaponAnimationBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigWeaponAnimationBehaviorData",
+      "entry_count": 85,
+      "json_file": "AzurConfig/ConfigWeaponAnimationBehaviorData.json",
+      "fingerprint": "8fdcae6af9d818f21f4ac1d56685fb28"
+    },
+    {
+      "index": 53,
+      "type_name": "Azur.Core.MMap.ConfigCantCatchBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCantCatchBehaviorData",
+      "entry_count": 87,
+      "json_file": "AzurConfig/ConfigCantCatchBehaviorData.json",
+      "fingerprint": "035c0c5147dcf88906847e36eff8c170"
+    },
+    {
+      "index": 54,
+      "type_name": "Azur.Core.MMap.ConfigTStackElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTStackElementParams",
+      "entry_count": 87,
+      "json_file": "AzurConfig/ConfigTStackElementParams.json",
+      "fingerprint": "9b686e20853cbe15a158799a475fa51a"
+    },
+    {
+      "index": 55,
+      "type_name": "Azur.Core.MMap.ConfigTAreaElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTAreaElementParams",
+      "entry_count": 87,
+      "json_file": "AzurConfig/ConfigTAreaElementParams.json",
+      "fingerprint": "a2b1bd79a33a5c0eaf89e5b815595750"
+    },
+    {
+      "index": 56,
+      "type_name": "Azur.Core.MMap.ConfigDodgeBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigDodgeBehaviorData",
+      "entry_count": 89,
+      "json_file": "AzurConfig/ConfigDodgeBehaviorData.json",
+      "fingerprint": "95195e972367d0df149c699b479b4172"
+    },
+    {
+      "index": 57,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineBindModelBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineBindModelBehaviorData",
+      "entry_count": 92,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineBindModelBehaviorData.json",
+      "fingerprint": "58e50331f86965bcf563cf539af80408"
+    },
+    {
+      "index": 58,
+      "type_name": "Azur.Core.MMap.ConfigLoopBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigLoopBehaviorData",
+      "entry_count": 97,
+      "json_file": "AzurConfig/ConfigLoopBehaviorData.json",
+      "fingerprint": "110ff9ac24cb810384c213d606b66085"
+    },
+    {
+      "index": 59,
+      "type_name": "Azur.Core.MMap.ConfigBulletBoardCastBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigBulletBoardCastBehaviorData",
+      "entry_count": 99,
+      "json_file": "AzurConfig/ConfigBulletBoardCastBehaviorData.json",
+      "fingerprint": "9bc0391173a5d43377e4d5fa200bb02f"
+    },
+    {
+      "index": 60,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorOverrideTypeChangeData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorOverrideTypeChangeData",
+      "entry_count": 101,
+      "json_file": "AzurConfig/ConfigAnimatorOverrideTypeChangeData.json",
+      "fingerprint": "353c019db066b608ff2ed7a6a2896e42"
+    },
+    {
+      "index": 61,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineEventBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineEventBehaviorData",
+      "entry_count": 104,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineEventBehaviorData.json",
+      "fingerprint": "1456e24528d2306a84397f9e92b51671"
+    },
+    {
+      "index": 62,
+      "type_name": "Azur.Core.MMap.ConfigTShieldElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTShieldElementParams",
+      "entry_count": 118,
+      "json_file": "AzurConfig/ConfigTShieldElementParams.json",
+      "fingerprint": "9864f98ddf1e94a0f9c04913a5ff48ef"
+    },
+    {
+      "index": 63,
+      "type_name": "Azur.Core.MMap.ConfigTControlElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTControlElementParams",
+      "entry_count": 129,
+      "json_file": "AzurConfig/ConfigTControlElementParams.json",
+      "fingerprint": "a87405f1faaf9f7cc852968b0231fc2c"
+    },
+    {
+      "index": 64,
+      "type_name": "Azur.Core.MMap.ConfigTSummonElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTSummonElementParams",
+      "entry_count": 150,
+      "json_file": "AzurConfig/ConfigTSummonElementParams.json",
+      "fingerprint": "b0b3171d40c7cb0493e72389bd57f2b9"
+    },
+    {
+      "index": 65,
+      "type_name": "Azur.Core.MMap.ConfigChangeMaterialParamBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigChangeMaterialParamBehaviorData",
+      "entry_count": 151,
+      "json_file": "AzurConfig/ConfigChangeMaterialParamBehaviorData.json",
+      "fingerprint": "8d34ac214c0ca71481a2d42728e30e73"
+    },
+    {
+      "index": 66,
+      "type_name": "Azur.Core.MMap.ConfigHeroReboundBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigHeroReboundBehaviorData",
+      "entry_count": 153,
+      "json_file": "AzurConfig/ConfigHeroReboundBehaviorData.json",
+      "fingerprint": "e6b7f221cbd8ff112d41ec2a93818d02"
+    },
+    {
+      "index": 67,
+      "type_name": "Azur.Core.MMap.ConfigTrackGroupSelectBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTrackGroupSelectBehaviorData",
+      "entry_count": 163,
+      "json_file": "AzurConfig/ConfigTrackGroupSelectBehaviorData.json",
+      "fingerprint": "b1d74342970cf1217d894869f8769a95"
+    },
+    {
+      "index": 68,
+      "type_name": "Azur.Core.MMap.ConfigIndependentSkillBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigIndependentSkillBehaviorData",
+      "entry_count": 174,
+      "json_file": "AzurConfig/ConfigIndependentSkillBehaviorData.json",
+      "fingerprint": "8038aa1973dc60f98ecd4a5e228c0e28"
+    },
+    {
+      "index": 69,
+      "type_name": "Azur.Core.MMap.ConfigInjectToTargetElementBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigInjectToTargetElementBehaviorData",
+      "entry_count": 211,
+      "json_file": "AzurConfig/ConfigInjectToTargetElementBehaviorData.json",
+      "fingerprint": "c1a78ef47c6a835585b39c8886a38227"
+    },
+    {
+      "index": 70,
+      "type_name": "Azur.Core.MMap.ConfigPetUltimateConfigCustomBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigPetUltimateConfigCustomBehaviorData",
+      "entry_count": 226,
+      "json_file": "AzurConfig/ConfigPetUltimateConfigCustomBehaviorData.json",
+      "fingerprint": "59af8d01c77999f8c672e9e34022705f"
+    },
+    {
+      "index": 71,
+      "type_name": "Azur.Core.MMap.ConfigTSwitchSkillIndexElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTSwitchSkillIndexElementParams",
+      "entry_count": 227,
+      "json_file": "AzurConfig/ConfigTSwitchSkillIndexElementParams.json",
+      "fingerprint": "732c76b270d8f7b11e226cedf82d7ba8"
+    },
+    {
+      "index": 72,
+      "type_name": "Azur.Core.MMap.ConfigTEffectElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTEffectElementParams",
+      "entry_count": 266,
+      "json_file": "AzurConfig/ConfigTEffectElementParams.json",
+      "fingerprint": "c510e5286a5637c6822f300b96cdb3d1"
+    },
+    {
+      "index": 73,
+      "type_name": "Azur.Core.MMap.ConfigSpecialCameraBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSpecialCameraBehaviorData",
+      "entry_count": 284,
+      "json_file": "AzurConfig/ConfigSpecialCameraBehaviorData.json",
+      "fingerprint": "39a2ed1fa417cdfd8aeee8344d6f1456"
+    },
+    {
+      "index": 74,
+      "type_name": "Azur.Core.MMap.ConfigMoveControlBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigMoveControlBehaviorData",
+      "entry_count": 303,
+      "json_file": "AzurConfig/ConfigMoveControlBehaviorData.json",
+      "fingerprint": "aa73de6c89bea7ee0a5f29578e4c0865"
+    },
+    {
+      "index": 75,
+      "type_name": "Azur.Core.MMap.ConfigTDisplacementElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTDisplacementElementParams",
+      "entry_count": 305,
+      "json_file": "AzurConfig/ConfigTDisplacementElementParams.json",
+      "fingerprint": "257ae4bf8087dabf2620eae38d4f9ecd"
+    },
+    {
+      "index": 76,
+      "type_name": "Azur.Core.MMap.ConfigSummonBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSummonBehaviorData",
+      "entry_count": 325,
+      "json_file": "AzurConfig/ConfigSummonBehaviorData.json",
+      "fingerprint": "5011d2b4b31d86a9b7177888c3050501"
+    },
+    {
+      "index": 77,
+      "type_name": "Azur.Core.MMap.ConfigTConsumePackElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTConsumePackElementParams",
+      "entry_count": 431,
+      "json_file": "AzurConfig/ConfigTConsumePackElementParams.json",
+      "fingerprint": "45614c2ae5ac998d03f3ee056b2727b8"
+    },
+    {
+      "index": 78,
+      "type_name": "Azur.Core.MMap.ConfigSetLockTargetBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSetLockTargetBehaviorData",
+      "entry_count": 567,
+      "json_file": "AzurConfig/ConfigSetLockTargetBehaviorData.json",
+      "fingerprint": "fb6d7ae7444a3918eae024fd2eb184ab"
+    },
+    {
+      "index": 79,
+      "type_name": "Azur.Core.MMap.ConfigPreCheckBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigPreCheckBehaviorData",
+      "entry_count": 569,
+      "json_file": "AzurConfig/ConfigPreCheckBehaviorData.json",
+      "fingerprint": "662b37e50bf05cec218757e6ce4993b7"
+    },
+    {
+      "index": 80,
+      "type_name": "Azur.Core.MMap.ConfigInputIgnoreData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigInputIgnoreData",
+      "entry_count": 595,
+      "json_file": "AzurConfig/ConfigInputIgnoreData.json",
+      "fingerprint": "4ee4239797a5e8df4f629781f6b85cc2"
+    },
+    {
+      "index": 81,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorStateTimeLineConfigPreloadData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorStateTimeLineConfigPreloadData",
+      "entry_count": 611,
+      "json_file": "AzurConfig/ConfigAnimatorStateTimeLineConfigPreloadData.json",
+      "fingerprint": "6a3f942667333e6dd77373c02d745035"
+    },
+    {
+      "index": 82,
+      "type_name": "Azur.Core.MMap.ConfigSkillTimelineData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSkillTimelineData",
+      "entry_count": 620,
+      "json_file": "AzurConfig/ConfigSkillTimelineData.json",
+      "fingerprint": "14b140f62cb436748e1de1e2d248fc00"
+    },
+    {
+      "index": 83,
+      "type_name": "Azur.Core.MMap.ConfigEmoteBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigEmoteBehaviorData",
+      "entry_count": 666,
+      "json_file": "AzurConfig/ConfigEmoteBehaviorData.json",
+      "fingerprint": "9ef249b50c2e3cb07799ddebc5af02fb"
+    },
+    {
+      "index": 84,
+      "type_name": "Azur.Core.MMap.ConfigTLayerControlElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTLayerControlElementParams",
+      "entry_count": 679,
+      "json_file": "AzurConfig/ConfigTLayerControlElementParams.json",
+      "fingerprint": "83ee043173d88f8768c8bd34e5d1de41"
+    },
+    {
+      "index": 85,
+      "type_name": "Azur.Core.MMap.ConfigCullEntityTimeScaleData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCullEntityTimeScaleData",
+      "entry_count": 795,
+      "json_file": "AzurConfig/ConfigCullEntityTimeScaleData.json",
+      "fingerprint": "120ff41032a2f32b552a863d209e8795"
+    },
+    {
+      "index": 86,
+      "type_name": "Azur.Core.MMap.ConfigTImmuneElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTImmuneElementParams",
+      "entry_count": 913,
+      "json_file": "AzurConfig/ConfigTImmuneElementParams.json",
+      "fingerprint": "1c6fe5a85c7bb1d77807a3fb1bf15380"
+    },
+    {
+      "index": 87,
+      "type_name": "Azur.Core.MMap.ConfigTSpElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTSpElementParams",
+      "entry_count": 936,
+      "json_file": "AzurConfig/ConfigTSpElementParams.json",
+      "fingerprint": "7caf639790d2573a3c3b8dcdf5a77c7a"
+    },
+    {
+      "index": 88,
+      "type_name": "Azur.Core.MMap.ConfigElementConfigObject, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigElementConfigObject",
+      "entry_count": 1060,
+      "json_file": "AzurConfig/ConfigElementConfigObject.json",
+      "fingerprint": "22158190dfcc641d9f54de74fe28adae"
+    },
+    {
+      "index": 89,
+      "type_name": "Azur.Core.MMap.ConfigCameraBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCameraBehaviorData",
+      "entry_count": 1346,
+      "json_file": "AzurConfig/ConfigCameraBehaviorData.json",
+      "fingerprint": "40e49918371915f3cd7ec4f5ace7fde9"
+    },
+    {
+      "index": 90,
+      "type_name": "Azur.Core.MMap.ConfigTFreezeFrameElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTFreezeFrameElementParams",
+      "entry_count": 1765,
+      "json_file": "AzurConfig/ConfigTFreezeFrameElementParams.json",
+      "fingerprint": "d9d299b7a840579d3fc2015174d7ace7"
+    },
+    {
+      "index": 91,
+      "type_name": "Azur.Core.MMap.ConfigPreCheckBehaviorV2Data, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigPreCheckBehaviorV2Data",
+      "entry_count": 1779,
+      "json_file": "AzurConfig/ConfigPreCheckBehaviorV2Data.json",
+      "fingerprint": "d9cb509dca285ccf7b18594e702fdaa1"
+    },
+    {
+      "index": 92,
+      "type_name": "Azur.Core.MMap.ConfigTFxElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTFxElementParams",
+      "entry_count": 2323,
+      "json_file": "AzurConfig/ConfigTFxElementParams.json",
+      "fingerprint": "7a6e8badfb98361c54f7217e659f7a9f"
+    },
+    {
+      "index": 93,
+      "type_name": "Azur.Core.MMap.ConfigFxBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigFxBehaviorData",
+      "entry_count": 2423,
+      "json_file": "AzurConfig/ConfigFxBehaviorData.json",
+      "fingerprint": "e491d14d301748a37d86647612fcdf43"
+    },
+    {
+      "index": 94,
+      "type_name": "Azur.Core.MMap.ConfigTBuffElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTBuffElementParams",
+      "entry_count": 2478,
+      "json_file": "AzurConfig/ConfigTBuffElementParams.json",
+      "fingerprint": "f8a767ba3d489133e7d9b7b94c4977cd"
+    },
+    {
+      "index": 95,
+      "type_name": "Azur.Core.MMap.ConfigBoardCastBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigBoardCastBehaviorData",
+      "entry_count": 2663,
+      "json_file": "AzurConfig/ConfigBoardCastBehaviorData.json",
+      "fingerprint": "2b08078d24f79ed40867067b69a35b66"
+    },
+    {
+      "index": 96,
+      "type_name": "Azur.Core.MMap.ConfigTTriggerElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTTriggerElementParams",
+      "entry_count": 3063,
+      "json_file": "AzurConfig/ConfigTTriggerElementParams.json",
+      "fingerprint": "47fba5f46c07b55f97998fb9bccd8535"
+    },
+    {
+      "index": 97,
+      "type_name": "Azur.Core.MMap.ConfigSkillEarlyWaringBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSkillEarlyWaringBehaviorData",
+      "entry_count": 3725,
+      "json_file": "AzurConfig/ConfigSkillEarlyWaringBehaviorData.json",
+      "fingerprint": "11b2ba11d70429a95f3098db7cf1f1e0"
+    },
+    {
+      "index": 98,
+      "type_name": "Azur.Core.MMap.ConfigTranslateBehaviorV2Data, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTranslateBehaviorV2Data",
+      "entry_count": 3800,
+      "json_file": "AzurConfig/ConfigTranslateBehaviorV2Data.json",
+      "fingerprint": "f5aa4d853fe93cf81d2491658873f894"
+    },
+    {
+      "index": 99,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineEffectBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineEffectBehaviorData",
+      "entry_count": 4731,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineEffectBehaviorData.json",
+      "fingerprint": "e42ab2732a079ac89b65ad70b424107e"
+    },
+    {
+      "index": 100,
+      "type_name": "Azur.Core.MMap.ConfigInjectToTargetKeyFrameBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigInjectToTargetKeyFrameBehaviorData",
+      "entry_count": 4736,
+      "json_file": "AzurConfig/ConfigInjectToTargetKeyFrameBehaviorData.json",
+      "fingerprint": "f5d1e5b50444879fb131df245e86763e"
+    },
+    {
+      "index": 101,
+      "type_name": "Azur.Core.MMap.ConfigTChangePropertyElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTChangePropertyElementParams",
+      "entry_count": 4774,
+      "json_file": "AzurConfig/ConfigTChangePropertyElementParams.json",
+      "fingerprint": "af6f221a905e20dde61005fcf39a422c"
+    },
+    {
+      "index": 102,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineEmoteBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineEmoteBehaviorData",
+      "entry_count": 4867,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineEmoteBehaviorData.json",
+      "fingerprint": "330de05cd418ee9fc78211490314c94f"
+    },
+    {
+      "index": 103,
+      "type_name": "Azur.Core.MMap.ConfigEventBridgeBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigEventBridgeBehaviorData",
+      "entry_count": 4967,
+      "json_file": "AzurConfig/ConfigEventBridgeBehaviorData.json",
+      "fingerprint": "6da7f5eacae1a7725112588f1aa44b26"
+    },
+    {
+      "index": 104,
+      "type_name": "Azur.Core.MMap.ConfigBulletConfig, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigBulletConfig",
+      "entry_count": 5230,
+      "json_file": "AzurConfig/ConfigBulletConfig.json",
+      "fingerprint": "ab172f80e16dd944f8b5297eb0953784"
+    },
+    {
+      "index": 105,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineFrameFootAudioBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineFrameFootAudioBehaviorData",
+      "entry_count": 5392,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineFrameFootAudioBehaviorData.json",
+      "fingerprint": "6483b375e569982cfd30dbad14050caa"
+    },
+    {
+      "index": 106,
+      "type_name": "Azur.Core.MMap.ConfigSkillControlConfig, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSkillControlConfig",
+      "entry_count": 6736,
+      "json_file": "AzurConfig/ConfigSkillControlConfig.json",
+      "fingerprint": "5b77858c8ecf30797e9799e78efd012a"
+    },
+    {
+      "index": 107,
+      "type_name": "Azur.Core.MMap.ConfigInjectToTargetBehaviorV2Data, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigInjectToTargetBehaviorV2Data",
+      "entry_count": 6928,
+      "json_file": "AzurConfig/ConfigInjectToTargetBehaviorV2Data.json",
+      "fingerprint": "50f66aedfaebe4fa87a97556a187ab26"
+    },
+    {
+      "index": 108,
+      "type_name": "Azur.Core.MMap.ConfigRotateBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigRotateBehaviorData",
+      "entry_count": 8898,
+      "json_file": "AzurConfig/ConfigRotateBehaviorData.json",
+      "fingerprint": "f4fd0f4b6b34eb7b40beb699c53ca69a"
+    },
+    {
+      "index": 109,
+      "type_name": "Azur.Core.MMap.ConfigTDamageElementParams, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigTDamageElementParams",
+      "entry_count": 9430,
+      "json_file": "AzurConfig/ConfigTDamageElementParams.json",
+      "fingerprint": "f3c38fde1120bc43e905d7031674487d"
+    },
+    {
+      "index": 110,
+      "type_name": "Azur.Core.MMap.ConfigInjectToOwnElementBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigInjectToOwnElementBehaviorData",
+      "entry_count": 10521,
+      "json_file": "AzurConfig/ConfigInjectToOwnElementBehaviorData.json",
+      "fingerprint": "cd73ae663df3a00b76cb17cc438f5623"
+    },
+    {
+      "index": 111,
+      "type_name": "Azur.Core.MMap.ConfigCreateBulletBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigCreateBulletBehaviorData",
+      "entry_count": 13165,
+      "json_file": "AzurConfig/ConfigCreateBulletBehaviorData.json",
+      "fingerprint": "026fc7c40cf36a323ac54ac13eb2013d"
+    },
+    {
+      "index": 112,
+      "type_name": "Azur.Core.MMap.ConfigSpecialStateBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigSpecialStateBehaviorData",
+      "entry_count": 16118,
+      "json_file": "AzurConfig/ConfigSpecialStateBehaviorData.json",
+      "fingerprint": "8f285c8088aea1988347eb21fd49bbec"
+    },
+    {
+      "index": 113,
+      "type_name": "Azur.Core.MMap.ConfigAudioBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAudioBehaviorData",
+      "entry_count": 21194,
+      "json_file": "AzurConfig/ConfigAudioBehaviorData.json",
+      "fingerprint": "fe8c1dc3284974cf61dab0f6c246b860"
+    },
+    {
+      "index": 114,
+      "type_name": "Azur.Core.MMap.ConfigAnimationBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimationBehaviorData",
+      "entry_count": 22204,
+      "json_file": "AzurConfig/ConfigAnimationBehaviorData.json",
+      "fingerprint": "13d8b69938f8fed7c28a3cf547a7baec"
+    },
+    {
+      "index": 115,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorStateTimeLineData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorStateTimeLineData",
+      "entry_count": 27813,
+      "json_file": "AzurConfig/ConfigAnimatorStateTimeLineData.json",
+      "fingerprint": "38837bb9cdb8e1713bdc3b2fd90dc201"
+    },
+    {
+      "index": 116,
+      "type_name": "Azur.Core.MMap.ConfigEffectBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigEffectBehaviorData",
+      "entry_count": 33496,
+      "json_file": "AzurConfig/ConfigEffectBehaviorData.json",
+      "fingerprint": "35c3f67b186b70a0630d9f564d5ff124"
+    },
+    {
+      "index": 117,
+      "type_name": "Azur.Core.MMap.ConfigAnimatorTimelineSoundBehaviorData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigAnimatorTimelineSoundBehaviorData",
+      "entry_count": 50604,
+      "json_file": "AzurConfig/ConfigAnimatorTimelineSoundBehaviorData.json",
+      "fingerprint": "87ab5f6fd683dcc58fe71437ec830625"
+    },
+    {
+      "index": 118,
+      "type_name": "Azur.Core.MMap.ConfigBehaviorlineTrackControlData, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "ConfigBehaviorlineTrackControlData",
+      "entry_count": 161177,
+      "json_file": "AzurConfig/ConfigBehaviorlineTrackControlData.json",
+      "fingerprint": "9bfa91ecb72e1588ef5536815fb2d2b1"
+    },
+    {
+      "index": 119,
+      "type_name": "Azur.Core.MMap.UObjectId, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "short_name": "UObjectId",
+      "entry_count": 461826,
+      "json_file": "AzurConfig/UObjectId.json",
+      "fingerprint": "00000000000000000000000000000000"
+    }
+  ]
+}

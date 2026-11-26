@@ -1,0 +1,1679 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529530001.asset",
+      "localId": 3342516325162375697
+    },
+    "value": {
+      "behaviorIndexStr": "c5a9acc8-0160-4550-9665-51cdb29f913c",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.06999206543,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.07164001465,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 700,
+      "startFrame": 59,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 909772738,
+      "frameCount": 42,
+      "maxHeight": 0.0,
+      "speed": 7.0,
+      "moveDistance": 7.5,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300041/SubSkill/ast_17198205646660001.asset",
+      "localId": -4329622966388771841
+    },
+    "value": {
+      "behaviorIndexStr": "ec99e1b5-8dbd-46be-b7ff-9146944bbcd9",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.9647216797,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.96588134766,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 200,
+      "startFrame": 83,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 693390288,
+      "frameCount": 6,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 1.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": true,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529460001.asset",
+      "localId": 4966084975255795280
+    },
+    "value": {
+      "behaviorIndexStr": "7f3c08b4-d919-43a6-944c-bfefa3d67ba7",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.06594848633,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.06759643555,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1500,
+      "startFrame": 117,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1667857514,
+      "frameCount": 90,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 60.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529040001.asset",
+      "localId": -6562187103716449811
+    },
+    "value": {
+      "behaviorIndexStr": "b7bca448-9506-4760-a7ae-e01cb9109990",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.04621887207,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.04737854004,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 100,
+      "startFrame": 50,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1377705060,
+      "frameCount": 1,
+      "maxHeight": 0.0,
+      "speed": -1.0,
+      "moveDistance": 99.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249526340001.asset",
+      "localId": -3301062527498522275
+    },
+    "value": {
+      "behaviorIndexStr": "8ca4893b-6194-4b79-8272-46e7639d2c63",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.0305328369,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.03169250488,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1500,
+      "startFrame": 41,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -327018673,
+      "frameCount": 90,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 20.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525040001.asset",
+      "localId": -6475792632030959619
+    },
+    "value": {
+      "behaviorIndexStr": "93a2bfe8-8deb-4300-b0ec-f88034f1b6c5",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.99462890625,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.99627685547,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 200,
+      "startFrame": 100,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -726832990,
+      "frameCount": 12,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 0.800000011920929,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310001/SubSkill/ast_17198222014250003.asset",
+      "localId": 5327691811212846676
+    },
+    "value": {
+      "behaviorIndexStr": "61bd8efa-5037-4d6a-817f-7344d1a0188f",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.9758758545,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.97703552246,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 600,
+      "startFrame": 31,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -97004622,
+      "frameCount": 37,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 5.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": true,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525260001.asset",
+      "localId": 8535941620977187779
+    },
+    "value": {
+      "behaviorIndexStr": "3dabded8-f665-4fe4-ac44-e8e76f270b69",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.00271606445,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.00436401367,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 700,
+      "startFrame": 104,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1544071988,
+      "frameCount": 42,
+      "maxHeight": 0.0,
+      "speed": 7.0,
+      "moveDistance": 7.5,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300041/SubSkill/ast_17198205646790001.asset",
+      "localId": 2902223357073658285
+    },
+    "value": {
+      "behaviorIndexStr": "1450726b-9958-4615-8d5c-93fd925b3f9c",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.9687652588,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.96992492676,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 81,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -787690865,
+      "frameCount": 30,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 5.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": true,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525710001.asset",
+      "localId": -3233683990428460935
+    },
+    "value": {
+      "behaviorIndexStr": "4e0e35fc-9589-418f-933f-499b990660a4",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.01484680176,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.01649475098,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1000,
+      "startFrame": 167,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1513517939,
+      "frameCount": 60,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 25.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500261/SubSkill/ast_17307077101660000.asset",
+      "localId": -950479778965971388
+    },
+    "value": {
+      "behaviorIndexStr": "cb9386e0-d1f2-461c-9676-ed026750a706",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.0918121338,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.09297180176,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 24,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -786935510,
+      "frameCount": 30,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 2.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": true,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500071/SubSkill/ast_17198184919910001.asset",
+      "localId": -1366711380973748530
+    },
+    "value": {
+      "behaviorIndexStr": "7351529c-101a-45a5-b948-5678ff5d1d00",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.08825683594,
+        "keys": [],
+        "warpMode": 109
+      },
+      "heightCurve": {
+        "Length": 131088.0894165039,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 460,
+      "startFrame": 0,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1592694998,
+      "frameCount": 28,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 7.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525040001.asset",
+      "localId": -1671724866386633099
+    },
+    "value": {
+      "behaviorIndexStr": "ab44b0db-f8c1-4d2b-847e-b23190ed5d36",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.99867248535,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.00032043457,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 200,
+      "startFrame": 156,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1633931147,
+      "frameCount": 12,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 0.800000011920929,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249526270001.asset",
+      "localId": 8642911754649560252
+    },
+    "value": {
+      "behaviorIndexStr": "4a1f7e24-69c1-43d2-aa4c-2f8abfac71b5",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.0264892578,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.02764892578,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1500,
+      "startFrame": 41,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1531997433,
+      "frameCount": 90,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 20.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525870001.asset",
+      "localId": -2314856773682832830
+    },
+    "value": {
+      "behaviorIndexStr": "1e9b2c6b-244f-452b-9c5e-17b158860771",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.02293395996,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.02409362793,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 400,
+      "startFrame": 8,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2093765234,
+      "frameCount": 24,
+      "maxHeight": 0.0,
+      "speed": 100.0,
+      "moveDistance": 50.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525410001.asset",
+      "localId": -5593074447308458669
+    },
+    "value": {
+      "behaviorIndexStr": "86a28fd4-bee3-4a7b-9e34-135b91ef3a75",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.00675964355,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.00791931152,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 300,
+      "startFrame": 61,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -145639613,
+      "frameCount": 19,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 8.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529260001.asset",
+      "localId": -381791424926819724
+    },
+    "value": {
+      "behaviorIndexStr": "1acfaecb-63a1-45c8-a2e8-9fc8b54697f1",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.05786132812,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.05950927734,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 200,
+      "startFrame": 156,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1383757575,
+      "frameCount": 12,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 0.800000011920929,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529380001.asset",
+      "localId": -4962460566482585789
+    },
+    "value": {
+      "behaviorIndexStr": "9b9281e5-8e83-4821-9291-7bb3e71e0418",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.06190490723,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.06355285645,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 700,
+      "startFrame": 104,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2115044894,
+      "frameCount": 42,
+      "maxHeight": 0.0,
+      "speed": 7.0,
+      "moveDistance": 7.5,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249528870001.asset",
+      "localId": -3614108878608037528
+    },
+    "value": {
+      "behaviorIndexStr": "3d46fca6-bf05-4461-9e3d-bb72af800239",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.04266357422,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.0438232422,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 100,
+      "startFrame": 51,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 105634260,
+      "frameCount": 1,
+      "maxHeight": 0.0,
+      "speed": -1.0,
+      "moveDistance": 99.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400062/SubSkill/ast_17198242950260000.asset",
+      "localId": -7551275673160432001
+    },
+    "value": {
+      "behaviorIndexStr": "f74efbc3-4235-4f08-9b53-e5738e5e2c72",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.97943115234,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.9805908203,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 300,
+      "startFrame": 197,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -298551730,
+      "frameCount": 19,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": -2.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529130001.asset",
+      "localId": -2170170853982233676
+    },
+    "value": {
+      "behaviorIndexStr": "19416ca7-b184-4eca-b98d-28590575c3f8",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.04977416992,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.05142211914,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1000,
+      "startFrame": 117,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -381741936,
+      "frameCount": 60,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 25.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17199186091220001.asset",
+      "localId": -3028550551817656678
+    },
+    "value": {
+      "behaviorIndexStr": "9e3f697c-43ae-4d20-9255-6e7a3237d3a3",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.07403564453,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.0751953125,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 0,
+      "startFrame": 88,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 901602989,
+      "frameCount": 10,
+      "maxHeight": 0.0,
+      "speed": 0.30000001192092896,
+      "moveDistance": 0.10000000149011612,
+      "m_angleOffset": 0.30000001192092896,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300012/SubSkill/ast_17198204145180001.asset",
+      "localId": 532432897460690809
+    },
+    "value": {
+      "behaviorIndexStr": "889a47fc-7e6b-494a-90de-2b32bcb517dc",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.94952392578,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.951171875,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 123,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 10793894,
+      "frameCount": 15,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": -1.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249529260001.asset",
+      "localId": -5458276806897497662
+    },
+    "value": {
+      "behaviorIndexStr": "7f401836-988c-4f1a-be2e-a3782810f10a",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.05381774902,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.05546569824,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 200,
+      "startFrame": 100,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1435199633,
+      "frameCount": 12,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 0.800000011920929,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300041/SubSkill/ast_17198205646660001.asset",
+      "localId": -8613685321567154599
+    },
+    "value": {
+      "behaviorIndexStr": "5aaab906-2851-4ab4-b5de-3e0d81cc49d5",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.9606781006,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.96183776855,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 300,
+      "startFrame": 62,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1768651977,
+      "frameCount": 10,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 3.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": true,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249526500001.asset",
+      "localId": -284288076859208292
+    },
+    "value": {
+      "behaviorIndexStr": "45fcbd7e-1671-41b1-ad8e-0b904c7ea714",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.03861999512,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.0397796631,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1100,
+      "startFrame": 29,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1815198250,
+      "frameCount": 67,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 20.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249524890001.asset",
+      "localId": 8443494564661560990
+    },
+    "value": {
+      "behaviorIndexStr": "42dc5e3f-30c2-4fd7-b243-13cdbe792648",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.99058532715,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.99174499512,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 300,
+      "startFrame": 61,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -6124070,
+      "frameCount": 19,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 8.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249526430001.asset",
+      "localId": -7496405476998960673
+    },
+    "value": {
+      "behaviorIndexStr": "068b907d-7920-4fee-9374-9e0e4b4f23b9",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.03457641602,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.03573608398,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 1100,
+      "startFrame": 29,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1964251820,
+      "frameCount": 67,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 20.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300011/SubSkill/ast_17198203864320001.asset",
+      "localId": 5391160359113155211
+    },
+    "value": {
+      "behaviorIndexStr": "2b600e9c-58b5-43d9-8810-afee681c482c",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.94548034668,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.9471282959,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 2,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 965919350,
+      "frameCount": 15,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": -1.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17199186091220001.asset",
+      "localId": 8140578931217403579
+    },
+    "value": {
+      "behaviorIndexStr": "d14b803c-1e84-4086-81c9-bfc8948ab8b0",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.08114624023,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.0823059082,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 0,
+      "startFrame": 49,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -423186235,
+      "frameCount": 8,
+      "maxHeight": 0.0,
+      "speed": 0.699999988079071,
+      "moveDistance": 0.20000000298023224,
+      "m_angleOffset": 0.699999988079071,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300022/SubSkill/ast_17198204734410001.asset",
+      "localId": 2594598227057792736
+    },
+    "value": {
+      "behaviorIndexStr": "94975568-f6b1-4a70-bbfd-de522d32980a",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.95712280273,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.9582824707,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 2000,
+      "startFrame": 41,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -627935929,
+      "frameCount": 60,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 10.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300021/SubSkill/ast_17198204424440000.asset",
+      "localId": 3819434185143515050
+    },
+    "value": {
+      "behaviorIndexStr": "a35b2630-b5f8-45fd-80f9-000905144ac9",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.95356750488,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.95472717285,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 2000,
+      "startFrame": 41,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -32863651,
+      "frameCount": 60,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 10.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199998/SubSkill/ast_17198306683450000.asset",
+      "localId": -5090462367514850029
+    },
+    "value": {
+      "behaviorIndexStr": "0804efc2-f2eb-4eed-8878-aff2dd4e71fe",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.0847015381,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.08586120605,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 0,
+      "startFrame": 6,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -421138311,
+      "frameCount": 14,
+      "maxHeight": 0.0,
+      "speed": 15.0,
+      "moveDistance": 7.0,
+      "m_angleOffset": 15.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525410001.asset",
+      "localId": -1835851949535541370
+    },
+    "value": {
+      "behaviorIndexStr": "3dc6b149-ca79-4529-8ecb-ee589134e379",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.01080322266,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.01196289062,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 80,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1094219576,
+      "frameCount": 30,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 10.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249524890001.asset",
+      "localId": -4849114743799310960
+    },
+    "value": {
+      "behaviorIndexStr": "14f10fa6-43a1-4189-af5a-d9958626d006",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.98654174805,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.98770141602,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 80,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1169864296,
+      "frameCount": 30,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 10.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": true,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400062/SubSkill/ast_17198242950260000.asset",
+      "localId": -2032867304519598893
+    },
+    "value": {
+      "behaviorIndexStr": "7ea1c69c-1f2a-4932-9488-f6bfec0b3687",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.9829864502,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.98414611816,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 900,
+      "startFrame": 64,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 11620912,
+      "frameCount": 54,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 8.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": true,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17199186091220001.asset",
+      "localId": 2406121808930591409
+    },
+    "value": {
+      "behaviorIndexStr": "f8fabd80-f309-4d3a-bc6b-d382d71c45c8",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.07759094238,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.07875061035,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Normal",
+      "time": 0,
+      "startFrame": 65,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1359301952,
+      "frameCount": 12,
+      "maxHeight": 0.0,
+      "speed": 0.5,
+      "moveDistance": -0.20000000298023224,
+      "m_angleOffset": 0.5,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400111/SubSkill/ast_17198249525710001.asset",
+      "localId": -3719346554287536277
+    },
+    "value": {
+      "behaviorIndexStr": "112b3617-ca2f-4dfa-a9cc-3db27dc9e792",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131088.01889038086,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131088.02053833008,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 800,
+      "startFrame": 1,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 999642013,
+      "frameCount": 48,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": -3.0,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300143/SubSkill/ast_17198210910280001.asset",
+      "localId": 9093490518846094767
+    },
+    "value": {
+      "behaviorIndexStr": "9b11f011-e6a2-4669-9c70-0806894f0f5d",
+      "elementList": [],
+      "distanceCurve": {
+        "Length": 131087.97232055664,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "heightCurve": {
+        "Length": 131087.9734802246,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "type": "Curve",
+      "time": 500,
+      "startFrame": 73,
+      "independentSkillGroup": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1837532267,
+      "frameCount": 15,
+      "maxHeight": 0.0,
+      "speed": 0.0,
+      "moveDistance": 1.5,
+      "m_angleOffset": 0.0,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "stopWhenHit": false,
+      "useIndicator": false,
+      "stopSkillWhenEnd": false,
+      "canBeAnyCollideStop": false,
+      "ignoreBarrier": false,
+      "isMainControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigTranslateBehaviorData"
+    }
+  }
+]

@@ -1,0 +1,1052 @@
+[
+  {
+    "id": 1,
+    "curve": "1",
+    "color": "0|0|255",
+    "duration": 2.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 2,
+    "curve": "2",
+    "color": "0|0|0",
+    "duration": 1.0,
+    "loop": 0,
+    "blend": 2,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 3,
+    "curve": "1",
+    "color": "196|65|70",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 1,
+    "maxStackCount": 1
+  },
+  {
+    "id": 4,
+    "curve": "1",
+    "color": "226|67|69",
+    "duration": 10.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 1,
+    "maxStackCount": 1
+  },
+  {
+    "id": 5,
+    "curve": "1",
+    "color": "177|206|219",
+    "duration": 7.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 6,
+    "curve": "1",
+    "color": "152|212|216",
+    "duration": 0.5,
+    "loop": 0,
+    "blend": 2,
+    "retrigger": 1,
+    "maxStackCount": 1
+  },
+  {
+    "id": 7,
+    "curve": "1",
+    "color": "241|94|75",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 8,
+    "curve": "1",
+    "color": "204|189|178",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 9,
+    "curve": "7",
+    "color": "255|0|0",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 10,
+    "curve": "7",
+    "color": "0|255|0",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 11,
+    "curve": "7",
+    "color": "0|0|255",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 12,
+    "curve": "7",
+    "color": "255|255|255",
+    "duration": 10.0,
+    "loop": 0,
+    "blend": 2,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 13,
+    "curve": "7",
+    "color": "255|255|255",
+    "duration": 3.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 100,
+    "curve": "100",
+    "color": "255|255|255",
+    "duration": 1.0,
+    "loop": 0,
+    "blend": 2,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 101,
+    "curve": "101",
+    "color": "255|255|255",
+    "duration": 2.5,
+    "loop": 0,
+    "blend": 2,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 200,
+    "curve": "7",
+    "color": "77|146|231",
+    "duration": 5.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 1
+  },
+  {
+    "id": 301,
+    "curve": "7",
+    "color": "59|179|255",
+    "duration": 10.0,
+    "loop": 0,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 302,
+    "curve": "7",
+    "color": "151|94|255",
+    "duration": 10.0,
+    "loop": 0,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 303,
+    "curve": "7",
+    "color": "255|182|41",
+    "duration": 10.0,
+    "loop": 0,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101003,
+    "curve": "2",
+    "color": "196|46|49",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101004,
+    "curve": "1",
+    "color": "177|206|219",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101006,
+    "curve": "999",
+    "color": "152|212|216",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101007,
+    "curve": "2",
+    "color": "241|66|54",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101008,
+    "curve": "5",
+    "color": "140|189|178",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101010,
+    "curve": "2",
+    "color": "249|187|197",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101012,
+    "curve": "1",
+    "color": "119|154|234",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101013,
+    "curve": "1",
+    "color": "75|153|153",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101014,
+    "curve": "1",
+    "color": "60|75|130",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 101015,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 102001,
+    "curve": "2",
+    "color": "79|186|235",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 103001,
+    "curve": "999",
+    "color": "253|199|186",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 103002,
+    "curve": "2",
+    "color": "230|91|70",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 104001,
+    "curve": "1",
+    "color": "163|25|28",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 107001,
+    "curve": "2",
+    "color": "161|166|124",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 107002,
+    "curve": "1",
+    "color": "70|195|181",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 107003,
+    "curve": "5",
+    "color": "105|175|211",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 108001,
+    "curve": "2",
+    "color": "216|81|67",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 108002,
+    "curve": "1",
+    "color": "240|169|174",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 108003,
+    "curve": "2",
+    "color": "238|186|213",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 108005,
+    "curve": "1",
+    "color": "199|153|140",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 109001,
+    "curve": "1",
+    "color": "66|54|107",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 109002,
+    "curve": "5",
+    "color": "84|182|210",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 111001,
+    "curve": "1",
+    "color": "70|58|90",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 112001,
+    "curve": "1",
+    "color": "50|106|182",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 112002,
+    "curve": "1",
+    "color": "168|153|137",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199001,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199002,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199003,
+    "curve": "1",
+    "color": "118|116|75",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199005,
+    "curve": "999",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199008,
+    "curve": "2",
+    "color": "124|221|196",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199011,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199012,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199098,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199099,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199198,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 199199,
+    "curve": "1",
+    "color": "0|0|0",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1010031,
+    "curve": "2",
+    "color": "226|67|69",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1010101,
+    "curve": "2",
+    "color": "236|176|192",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1040011,
+    "curve": "1",
+    "color": "222|52|46",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1070011,
+    "curve": "2",
+    "color": "142|141|227",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1070031,
+    "curve": "5",
+    "color": "193|197|224",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 1090021,
+    "curve": "5",
+    "color": "177|32|33",
+    "duration": 6.0,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101003,
+    "curve": "6",
+    "color": "196|46|49",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101004,
+    "curve": "6",
+    "color": "177|206|219",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101006,
+    "curve": "6",
+    "color": "152|212|216",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101007,
+    "curve": "6",
+    "color": "241|66|54",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101008,
+    "curve": "6",
+    "color": "140|189|178",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101010,
+    "curve": "6",
+    "color": "249|187|197",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101012,
+    "curve": "6",
+    "color": "119|154|234",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101013,
+    "curve": "6",
+    "color": "75|153|153",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101014,
+    "curve": "6",
+    "color": "60|75|130",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80101015,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80102001,
+    "curve": "6",
+    "color": "79|186|235",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80103001,
+    "curve": "6",
+    "color": "253|199|186",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80103002,
+    "curve": "6",
+    "color": "230|91|70",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80104001,
+    "curve": "6",
+    "color": "163|25|28",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80107001,
+    "curve": "6",
+    "color": "161|166|124",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80107002,
+    "curve": "6",
+    "color": "70|195|181",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80107003,
+    "curve": "6",
+    "color": "105|175|211",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80108001,
+    "curve": "6",
+    "color": "216|81|67",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80108002,
+    "curve": "6",
+    "color": "240|169|174",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80108003,
+    "curve": "6",
+    "color": "238|186|213",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80108005,
+    "curve": "6",
+    "color": "199|153|140",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80109001,
+    "curve": "6",
+    "color": "66|54|107",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80109002,
+    "curve": "6",
+    "color": "84|182|210",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80111001,
+    "curve": "6",
+    "color": "70|58|90",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80112001,
+    "curve": "6",
+    "color": "50|106|182",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80112002,
+    "curve": "6",
+    "color": "168|153|137",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199001,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199002,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199003,
+    "curve": "6",
+    "color": "118|116|75",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199005,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199008,
+    "curve": "6",
+    "color": "124|221|196",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199011,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199012,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199098,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199099,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199198,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 80199199,
+    "curve": "6",
+    "color": "0|0|0",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801010031,
+    "curve": "6",
+    "color": "226|67|69",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801010101,
+    "curve": "6",
+    "color": "236|176|192",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801040011,
+    "curve": "6",
+    "color": "222|52|46",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801070011,
+    "curve": "6",
+    "color": "142|141|227",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801070031,
+    "curve": "6",
+    "color": "193|197|224",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  },
+  {
+    "id": 801090021,
+    "curve": "6",
+    "color": "177|32|33",
+    "duration": 1.666666030883789,
+    "loop": 1,
+    "blend": 0,
+    "retrigger": 0,
+    "maxStackCount": 0
+  }
+]

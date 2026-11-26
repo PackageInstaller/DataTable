@@ -1,0 +1,28 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310056/SubSkill/ast_17834178196610000.asset",
+      "localId": -8868879530301561410
+    },
+    "value": {
+      "behaviorIndexStr": "b68d9620-5de5-4936-935f-5dbfff981e31",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "startFrame": 25,
+      "frameCount": 10,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1692352913,
+      "independentSkillGroup": 0,
+      "increaseSpeed": 50.0,
+      "delayTime": 0.20000000298023224,
+      "decreaseSpeed": 50.0,
+      "minChargeProcess": 1.0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigChargingBehaviorData"
+    }
+  }
+]

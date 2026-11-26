@@ -1,0 +1,144 @@
+
+Ÿ
+SceneSvr.protosceneCommonMsg.protoKiboDuelArena.proto
+Team.proto"]
+	PointInfo
+posx (Rposx
+posy (Rposy
+posz (Rposz
+angle (Rangle"Ä
+GetGSSvrInfoReq
+map_id (RmapId
+
+creator_id (R	creatorId
+line_id (RlineId
+now_gsId (	RnowGsId
+roleId (RroleId/
+
+point_info (2.scene.PointInfoR	pointInfo"Ü
+GetGSSvrInfoRsp
+errCode (RerrCode
+gsId (	RgsId
+zoneId (RzoneId
+map_id (RmapId
+
+creator_id (R	creatorId
+	realSvrId (	R	realSvrId/
+
+point_info	 (2.scene.PointInfoR	pointInfo"L
+
+EvalLuaReq&
+evId (2.scene.EvalLuaTypeRevId
+param1 (Rparam1"J
+
+EvalLuaRsp&
+evId (2.scene.EvalLuaTypeRevId
+param (Rparam"r
+PlayerSwitchSvrReq
+oldGs (	RoldGs
+gsId (	RgsId2
+switch_info (2.cs.SwitchSvrInfoR
+switchInfo"Y
+PlayerSetRounterReq
+gateId (	RgateId
+gsId (	RgsId
+statue (Rstatue"'
+PlayerSetRounterRsp
+err (Rerr"¶
+SSGetSwitchGsReq
+line_id (RlineId
+map_id (RmapId
+from_gs (	RfromGs
+type (Rtype
+
+dungeon_id (R	dungeonId&
+owner_player_id (RownerPlayerId0
+	map_param (2.scene.InitMapParamRmapParam
+create (Rcreate
+area_id	 (RareaId
+	area_line
+ (RareaLine"K
+InitMapMember
+pid (Rpid(
+data (2.cs.TeamV2MemberDataRdata"ß
+InitMapParam
+
+captain_id (R	captainId
+
+player_ids (R	playerIds
+npc_ids (RnpcIds
+site_id (RsiteId
+site_lv (RsiteLv
+
+dungeon_id (R	dungeonId5
+member_list (2.scene.InitMapMemberR
+memberList(
+dungeon_scene_id (RdungeonSceneId
+area_id	 (RareaId
+	area_line
+ (RareaLine
+stage_id (RstageId
+team_id (RteamIdA
+
+enter_type (2".cs.KIBO_DUEL_ARENA_PVP_ENTER_TYPER	enterType
+robot_id (RrobotId"Ã
+SSGetSwitchGsRsp
+gs_id (	RgsId
+line_id (RlineId
+map_id (RmapId
+area_id (RareaId
+	area_line (RareaLine
+err (Rerr"
+world_uid_str (	RworldUidStr"”
+SSEnterMapPreReq
+playerId (RplayerId
+map_id (RmapId
+line_id (RlineId
+	from_gate (	RfromGate
+re_line (RreLine"p
+SSEnterMapPreRsp
+playerId (RplayerId
+map_id (RmapId
+line_id (RlineId
+err (Rerr"Ù
+SSCreatePubMapReq
+line_id (RlineId
+map_id (RmapId
+	from_gate (	RfromGate
+
+dungeon_id (R	dungeonId&
+owner_player_id (RownerPlayerId0
+	map_param (2.scene.InitMapParamRmapParam"y
+SSCreatePubMapRsp
+line_id (RlineId
+map_id (RmapId
+err (Rerr"
+world_uid_str (	RworldUidStr"h
+SSCreateAreaLineReq
+area_id (RareaId
+	area_line (RareaLine
+	from_gate (	RfromGate"'
+SSCreateAreaLineRsp
+err (Rerr"|
+SSCheckChatDecorReq
+	from_gate (	RfromGate
+pid (Rpid
+	bubble_id (RbubbleId
+emoji_id (RemojiId"'
+SSCheckChatDecorRsp
+err (Rerr"E
+SSEnterMapNtf
+	player_id (RplayerId
+line_id (RlineId"D
+SSQuitMapNtf
+	player_id (RplayerId
+line_id (RlineId"I
+SSSyncTeamChatNtf
+	player_id (RplayerId
+team_id (RteamId*z
+EvalLuaType
+ELT_Scene_Init
+ELT_Scene_Quit
+ELT_Scene_Query
+ELT_Scene_Assign
+ELT_Scene_SyncOnlineB!ZGmServer/bridge/csproto;csproto

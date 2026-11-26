@@ -1,0 +1,1057 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "Core.proto";
+import "Pet.proto";
+import "ExOptions.proto";
+
+enum PlatformType {
+  PFT_PC = 0;
+  PFT_Andriod = 1;
+  PFT_IOS = 2;
+  PFT_PS5 = 3;
+  PFT_HARMONY = 4;
+  PFT_Web = 100;
+}
+
+enum EnterGameType {
+  EGT_Normal = 1;
+  EGT_Reconnect = 2;
+  EGT_Refresh = 3;
+}
+
+enum FriendChangeType {
+  FriendChangeTypeNone = 0;
+  Add2FriendList = 1;
+  Add2BlackList = 2;
+  Add2ApplyList = 4;
+  DelFromFriendList = 8;
+  DelFromBlackList = 16;
+  DelFromApplyList = 32;
+  ClearApplyList = 64;
+}
+
+enum FriendOPType {
+  FOL_None = 0;
+  FOL_Friend = 1;
+  FOL_Apply = 2;
+  FOL_Ban = 3;
+}
+
+enum FriendOPVal {
+  FOT_None = 0;
+  FOT_Add = 1;
+  FOT_Del = 2;
+  FOT_AllAgree = 3;
+  FOT_AllDel = 4;
+}
+
+enum ChatType {
+  CT_PersonType = 0;
+  CT_GroupType = 1;
+  CT_WorldType = 2;
+  CT_MapType = 3;
+}
+
+message CSHeartBeat {
+  optional cs.CommonTime client_time = 1;
+  optional cs.CommonTime server_time = 2;
+}
+
+message CSLogin {
+  optional string open_id = 1;
+  optional string token = 2;
+  optional string app_version = 3;
+  optional string device_id = 4;
+  optional string job_name = 5;
+  optional string build_pipe = 6;
+  optional uint32 zone_id = 7;
+  optional string server_token = 8;
+  optional bool reconnect = 9;
+  optional string game_id = 10;
+  optional string channel_code = 11;
+  optional string app_id = 12;
+}
+
+message SCLogin {
+  optional string open_id = 1;
+  optional uint32 pid = 2;
+  optional string server_token = 3;
+  optional uint32 guid = 4;
+  optional uint64 sign = 5;
+}
+
+message CSEnterGame {
+  optional string open_id = 1;
+  optional string token = 2;
+  optional string channel_code = 3;
+  optional string app_id = 4;
+  optional string server_token = 5;
+  optional bool reconnect = 6;
+  optional cs.SwitchSvrInfo switch_info = 7;
+  optional uint32 platform = 8;
+  optional uint32 queue_time = 9;
+  optional string device_id = 10;
+  optional string model = 11;
+  optional string os_version = 12;
+  optional string network = 13;
+  optional string mac = 14;
+  optional uint32 tour_indicator = 15;
+  optional uint32 channel_id = 16;
+  optional string app_version = 17;
+  optional string ip = 18;
+  optional string platform_str = 19;
+  optional string game_id = 20;
+  optional uint32 device_type = 21;
+  optional bool new_role = 22;
+  optional uint32 ntf_seq = 23;
+  optional string init_trace_id = 24;
+  optional string previous_trace_id = 25;
+  optional string current_trace_id = 26;
+  optional uint32 device_grade = 27;
+  optional string job_name = 28;
+  optional uint32 zone_id = 29;
+  optional uint32 os_type = 30;
+  optional string build_pipe = 31;
+  optional string sub_channel = 32;
+  optional string session_id = 33;
+  repeated uint32 created_players = 34;
+  optional string extra = 35;
+  optional string pass_id = 36;
+  optional string branch = 37;
+  optional string platform_account_id = 38;
+  optional string platform_online_id = 39;
+  optional uint32 platform_type = 40;
+  optional uint32 crypto_version = 41;
+  optional bytes client_public_key = 43;
+}
+
+message CSPlatformBlacklistSync {
+  repeated string platform_account_ids = 1;
+}
+
+message PlatformFriendInfo {
+  optional string platform_account_id = 1;
+  optional uint32 pid = 2;
+}
+
+message CSPlatformFriendQueryReq {
+  repeated string platform_account_ids = 1;
+  optional uint32 page = 2;
+  optional uint32 source = 3;
+}
+
+message CSPlatformFriendQueryRsp {
+  repeated cs.PlatformFriendInfo friends = 1;
+  optional uint32 page = 2;
+}
+
+message SCEnterGame {
+  optional cs.PlayerData data = 1;
+  optional bool reconnect = 2;
+  optional int32 time_zone = 3;
+  optional fixed32 time = 4;
+  optional fixed32 time_msec = 5;
+  optional uint32 player_id = 6;
+  optional string server_token = 7;
+  optional bytes rc4_key = 8;
+  optional uint32 ntf_seq = 9;
+  optional uint32 req_seq = 10;
+  optional uint32 line_id = 11;
+  optional string server_id = 12;
+  optional string node_id = 13;
+  optional uint32 global_zone_id = 14;
+}
+
+message SCEnterGameToken {
+  optional string server_param1 = 1;
+  optional bytes rc4_key = 2;
+  optional string server_param2 = 3;
+  optional uint32 crytype = 4;
+  optional uint32 crypto_version = 5;
+  optional bytes server_public_key = 7;
+}
+
+message SCEnterGameCallbackStart {
+  optional bool reconnect = 1;
+  optional uint32 player_id = 2;
+  optional uint32 crc_rand_index = 3;
+  optional uint64 server_time = 4;
+  optional uint64 time_offset = 5;
+}
+
+message SCEnterGameType {
+  optional uint32 enter_type = 1;
+}
+
+message CSPlayerCustomData {
+  optional bytes name = 1;
+  optional cs.WardrobeInfo wardrobe_info = 2;
+}
+
+message SCDesKeyNtf {
+  optional bytes encrptKey = 1;
+}
+
+message CSCreatePlayer {
+  optional bytes name = 1;
+  optional cs.WardrobeInfo wardrobe_info = 2;
+}
+
+message SCCreatePlayer {
+  optional cs.PlayerData data = 1;
+}
+
+message CSMoveSoulEssence {
+  optional uint64 hero_id = 1;
+  optional uint32 guid = 2;
+}
+
+message CSComposeSoulEssence {
+  optional uint32 guid = 1;
+  repeated uint32 costs = 2;
+  repeated cs.SoulEssenceAddLvCost cost_items = 3;
+}
+
+message CSRisingStarSoulEssence {
+  optional uint32 guid = 1;
+  optional uint32 item_num = 2;
+  repeated uint32 guids = 3;
+  repeated cs.SoulEssenceAddLvCost cost_items = 4;
+  optional bool use_unlock = 5;
+}
+
+message CSSetLockSoulEssence {
+  optional uint32 guid = 1;
+  optional bool lock = 2;
+  repeated uint32 guids = 3;
+}
+
+message CSRankUpSoulEssence {
+  optional uint32 guid = 1;
+}
+
+message CSMoveWeaponApp {
+  optional uint64 hero_id = 1;
+  optional uint32 app_guid = 2;
+}
+
+message CSSetLockWeaponApp {
+  optional uint32 guid = 1;
+  optional bool lock = 2;
+}
+
+message SCGetAllEquipOrnament {
+  repeated cs.Ornament ornaments = 1;
+  optional uint32 smelt_num = 2;
+}
+
+message SCUpdateOrnament {
+  repeated cs.Ornament ornaments = 1;
+  repeated uint32 guid = 2;
+  optional uint32 smelt_num = 3;
+}
+
+message CSMoveOrnament {
+  optional uint64 hero_id = 1;
+  optional uint32 ornament_guid = 2;
+}
+
+message CSOrnamentGradeUp {
+  optional uint32 target_guid = 1;
+  repeated uint32 material_guids = 2;
+}
+
+message CSOrnamentInherit {
+  optional uint32 target_quality_guid = 1;
+  optional uint32 source_quality_guid = 2;
+}
+
+message CSDecomposeSoulEssence {
+  repeated uint32 guids = 1;
+}
+
+message CSOrnamentRecommendList {
+  repeated uint32 hero_ids = 1;
+}
+
+message SCOrnamentRecommendListSync {
+  message OrnamentRecommendList {
+    optional uint32 hero_id = 1;
+    repeated cs.CSRepeatedUint32 recommend_list = 2;
+  }
+  repeated cs.SCOrnamentRecommendListSync.OrnamentRecommendList data_list = 2;
+}
+
+message CSRemoveOrnament {
+  optional uint64 hero_id = 1;
+  optional uint32 type = 2;
+  optional bool remove_all = 3;
+}
+
+message CSSetLockOrnament {
+  optional uint32 guid = 1;
+  optional bool lock = 2;
+}
+
+message CSEnhanceOrnament {
+  optional uint32 guid = 1;
+  optional uint32 op = 2;
+}
+
+message SCEnhanceOrnament {
+  optional bool suc = 1;
+}
+
+message CSQuickWear {
+  optional uint64 hero_guid = 1;
+  optional uint32 soulessence_guid = 2;
+  repeated uint32 ornament_guids = 3;
+}
+
+message CSUseItem {
+  optional uint32 itemid = 1;
+  optional uint32 num = 2;
+  repeated uint64 args = 3;
+}
+
+message SCUseItem {
+  optional uint32 ret = 1;
+}
+
+message CSBatchUseItem {
+  repeated cs.CSUseItem items = 1;
+}
+
+message CSPing {
+  optional uint32 ping = 4;
+  optional uint64 client_ts = 7;
+}
+
+message SCPing {
+  optional int32 time_zone = 1;
+  optional fixed32 time = 2;
+  optional fixed32 time_msec = 3;
+  optional uint64 client_ts = 4;
+}
+
+message SCQuestSync {
+  repeated cs.QuestGroupInfo groups = 1;
+}
+
+message SCFriendIdList {
+  optional cs.FriendAllId info = 1;
+}
+
+message FriendChangeOne {
+  optional cs.FriendId friendItem = 1;
+  optional uint32 type = 2;
+}
+
+message SCFriendIncChange {
+  repeated cs.FriendChangeOne datalist = 1;
+}
+
+message CSOpFriend {
+  optional uint32 optype = 1;
+  optional uint32 op = 2;
+  optional uint32 id = 3;
+}
+
+message CSChangeFriendRemark {
+  optional uint32 id = 1;
+  optional bytes remark = 2;
+}
+
+message CSChangeFriendRemarkRsp {
+  optional uint32 id = 1;
+  optional bytes remark = 2;
+}
+
+message CSReportOnPlayer {
+  repeated uint32 playerID = 1;
+  optional uint32 reportID = 2;
+  optional uint32 reportEntryID = 3;
+  optional string reason = 4;
+  repeated uint64 kiboGuids = 5;
+  optional string special_data = 6;
+}
+
+message SCDelChatShield {
+  optional uint32 del = 1;
+}
+
+message SCChatShieldInfo {
+  repeated uint32 infos = 1;
+}
+
+message CSChatGetIsolateList {
+}
+
+message SCChatGetIsolateList {
+  repeated uint32 isolates = 1;
+  repeated cs.ChatIsolateItem lists = 2;
+}
+
+message ChatIsolateItem {
+  optional uint32 id = 1;
+  optional string lang = 2;
+}
+
+message CSChatShieldOp {
+  optional uint32 tar_id = 1;
+  optional uint32 op = 2;
+}
+
+message SCChatShieldOp {
+  optional uint32 err = 1;
+  repeated cs.ChatShieldItem items = 2;
+}
+
+message CSChatGetShieldList {
+}
+
+message SCChatGetShieldList {
+  optional uint32 err = 1;
+  repeated cs.ChatShieldItem items = 2;
+}
+
+message ChatShieldItem {
+  optional uint32 pid = 1;
+  optional uint32 time = 2;
+}
+
+message CSAddChatShield {
+  optional uint32 id = 1;
+}
+
+message CSDelChatShield {
+  optional uint32 id = 1;
+}
+
+message SCChatListInfo {
+  repeated cs.FriendChat info = 1;
+}
+
+message SCChatMsgCnt {
+  message MsgIDCnt {
+    optional uint32 id = 1;
+    optional uint32 cnt = 2;
+  }
+  repeated cs.SCChatMsgCnt.MsgIDCnt msg_list = 1;
+}
+
+message ChatTarget {
+  optional uint64 tid = 1;
+  optional uint32 chat_type = 2;
+  optional bool shield = 3;
+}
+
+message SCChatInfoChange {
+  optional cs.ChatTarget target = 2;
+  optional cs.ChatInfo chat = 3;
+}
+
+message CSAddChat {
+  optional cs.ChatTarget target = 1;
+  optional bytes msg = 2;
+  optional uint32 type = 3;
+  optional uint32 time = 4;
+  optional bytes extra_info = 5;
+  optional uint32 bubbleId = 6;
+  optional uint32 language = 7;
+}
+
+message SCAddChatRsp {
+  optional uint32 ban_time = 1;
+}
+
+message CSDelFriendChat {
+  optional uint32 id = 1;
+}
+
+message CSQueryChatInfoReq {
+  optional uint32 id = 1;
+}
+
+message CSReadFriendChat {
+  optional uint32 id = 1;
+  optional uint32 order = 2;
+}
+
+message CSCreateFriendChat {
+  optional uint32 id = 1;
+}
+
+message SCCreateFriendChat {
+  optional uint32 upgrade = 1;
+}
+
+message CSPlayerSimpleListInfo {
+  optional uint32 type = 1;
+}
+
+message CSPlayerMiniListInfo {
+  optional uint32 type = 1;
+}
+
+message CSQueryPlayerInfo {
+  optional uint32 id = 1;
+}
+
+message SCQueryPlayerInfo {
+  optional cs.PlayerBasicInfo info = 1;
+}
+
+message CSChangeName {
+  optional bytes name = 1;
+  optional uint32 cr = 2;
+  optional uint32 check = 3;
+}
+
+message CSChangeTitle {
+  optional uint32 type = 1;
+  optional uint32 id = 2;
+}
+
+message CSChangeSign {
+  optional bytes sign = 1;
+}
+
+message ShowHeroInfo {
+  optional uint64 hero_id = 1;
+  optional uint32 pos = 2;
+}
+
+message CSChangeShowHero {
+  repeated cs.ShowHeroInfo hero = 1;
+}
+
+message ShowPetInfo {
+  optional uint64 pet_guid = 1;
+  optional uint32 pos = 2;
+}
+
+message CSChangeShowPet {
+  repeated cs.ShowPetInfo pet = 1;
+}
+
+message SCInQueue {
+  optional uint32 queue_pos = 1;
+  optional float queue_speed = 2;
+}
+
+message SCMainBuildInfo {
+  repeated cs.MainBuild infos = 1;
+}
+
+message SCBuildInfo {
+  repeated cs.BuildBase infos = 1;
+}
+
+message SCProsperityInfo {
+  repeated cs.ProsperityReward reward = 1;
+}
+
+message CSUint32 {
+  optional uint32 u32 = 1;
+}
+
+message CSRepeatedUint32 {
+  repeated uint32 u32s = 1;
+}
+
+message CSUint64 {
+  optional uint64 u64 = 1;
+}
+
+message CSRepeatedUint64 {
+  repeated uint64 u64s = 1;
+}
+
+message CSLvUpHero {
+  optional uint64 hero_id = 1;
+  repeated cs.SimpleItem items = 2;
+}
+
+message CSHeroRankReward {
+  optional uint64 hero_id = 1;
+  optional uint32 rank_id = 2;
+}
+
+message CSLvUpSkill {
+  optional uint64 hero_id = 1;
+  optional uint32 skill_id = 2;
+}
+
+message CSGuideUpdate {
+  optional uint32 id = 1;
+  optional uint32 sub_id = 2;
+}
+
+message SCGuideUpdate {
+  optional uint32 id = 1;
+  optional uint32 sub_id = 2;
+  optional bool complete = 3;
+}
+
+message SCRedPointSync {
+  optional cs.RedPointInfos infos = 1;
+}
+
+message CSRedPointSetReq {
+  optional uint32 id = 1;
+  optional uint32 sub_id = 2;
+  optional bool flag = 3;
+}
+
+message SCStorySync {
+  optional cs.StoryInfos infos = 1;
+}
+
+message CSSwitchGroup {
+  optional uint32 type = 1;
+  optional uint32 group_id = 2;
+}
+
+message CSSwitchGroupControl {
+  optional uint32 type = 1;
+  optional uint64 control = 2;
+  optional cs.Position pos = 3;
+  optional int32 angle = 4;
+  optional int32 switch_type = 5;
+}
+
+message CSChangeGroupIndex {
+  optional uint32 type = 1;
+  optional cs.Group group = 2;
+}
+
+message CSChangeGroupName {
+  optional uint32 type = 1;
+  optional uint32 group_id = 2;
+  optional bytes name = 3;
+}
+
+message CSQuickChangeGroup {
+  optional uint32 type = 1;
+  optional uint32 id = 2;
+  repeated cs.CSWearPet infos = 3;
+}
+
+message CSTrialGroupChange {
+  message trials {
+    optional int32 pos = 1;
+    optional uint32 id = 2;
+  }
+  optional bool open = 1;
+  optional bool force = 2;
+  repeated cs.CSTrialGroupChange.trials trial_heros = 3;
+  repeated cs.CSTrialGroupChange.trials trial_pets = 4;
+  optional cs.CSTrialGroupChange.trials trial_control = 5;
+  optional uint32 trial_id = 6;
+}
+
+message CSTrialDatas {
+  repeated cs.HeroItemInfo trial_heros = 1;
+  repeated cs.PetbaseInfo trial_pets = 2;
+}
+
+message SCAchievementSync {
+  repeated cs.AchievementGroup groups = 1;
+  repeated cs.Achievement achievements = 2;
+  optional uint32 last_achievement_award_point = 3;
+  repeated cs.AchievementMedal achievement_medals = 4;
+}
+
+message SCAchievementFinishNotice {
+  optional uint32 id = 1;
+}
+
+message CSClientBehaviourRecord {
+  optional uint32 key = 1;
+  repeated uint32 args = 4;
+}
+
+message CSPetGetCharKibo {
+  optional uint64 hero_guid = 1;
+  optional uint32 config_id = 2;
+}
+
+message SCCharDataSync {
+  optional uint32 hero_id = 1;
+  optional uint32 type_id = 2;
+  repeated uint32 record_id = 3;
+}
+
+message CSCharDataGet {
+  optional uint64 hero_id = 1;
+}
+
+message CharDataSingle {
+  optional uint32 type_id = 1;
+  repeated uint32 record_id = 2;
+}
+
+message SCCharDataRsp {
+  optional uint32 hero_id = 1;
+  repeated cs.CharDataSingle infos = 2;
+}
+
+message SCCharDataAll {
+  repeated cs.SCCharDataRsp heros_char_data = 1;
+}
+
+message CSGetComplexReq {
+  optional uint32 friend_pid = 1;
+}
+
+message SCGetComplexRsp {
+  optional cs.ComplexShowInfo complex_info = 1;
+}
+
+message SCFishSync {
+  repeated cs.FishHandbook handbooks = 1;
+  optional uint32 cur_rod = 2;
+  optional uint32 cur_bait = 3;
+  repeated cs.FishEventHandbook event_handbooks = 4;
+}
+
+message SCFishPondSync {
+  repeated cs.FishPond ponds = 1;
+}
+
+message CSFishSet {
+  optional uint32 bait_id = 1;
+  optional uint32 rod_id = 2;
+}
+
+message CSFishFinish {
+  optional bool success = 1;
+}
+
+message SCFishFinish {
+  optional uint32 fish_id = 1;
+  optional uint32 fish_weight = 2;
+  optional uint32 fish_status = 3;
+  optional cs.Rewards rewards = 4;
+  optional uint32 event_id = 5;
+}
+
+message CSGetActiveReward {
+  optional uint32 reward_type = 1;
+  optional bool is_all = 2;
+  optional uint32 reward_id = 3;
+}
+
+message SCActiveTaskComplete {
+  repeated cs.PlayerActiveTaskInfo task_infos = 1;
+}
+
+message CSStarGiftEquip {
+  repeated uint32 star_ids = 1;
+  optional uint64 hero_id = 2;
+}
+
+message SCStarGiftDataSync {
+  repeated cs.SimpleItem star_gifts = 1;
+  repeated uint32 del_items = 2;
+}
+
+message CSWearPet {
+  optional uint64 pet_guid = 1;
+  optional uint64 hero_guid = 2;
+}
+
+message SCUnLockSync {
+  repeated uint32 unlock_id = 1;
+}
+
+message CSActGetDetail {
+  optional uint32 act_id = 1;
+}
+
+message CSPamiMailChoose {
+  optional uint32 text_id = 1;
+  optional uint32 reply_id = 2;
+}
+
+message PamiMailLetterContent {
+  message LetterReply {
+    optional uint32 text_id = 1;
+    optional uint32 record = 2;
+    optional uint32 timestamp = 3;
+    optional uint32 reply_timestamp = 4;
+  }
+  optional uint32 mail_id = 1;
+  optional uint64 hero_id = 2;
+  repeated cs.PamiMailLetterContent.LetterReply reply = 3;
+  optional bool latest_read = 4;
+  optional uint32 timestamp = 5;
+  repeated uint32 reward = 6;
+  repeated cs.ExtraInfo args = 7;
+}
+
+message PamiMailTab {
+  optional uint32 mail_type = 1;
+  repeated cs.PamiMailLetterContent contents = 2;
+}
+
+message SCPamiMailSync {
+  repeated cs.PamiMailTab mail_tab = 1;
+}
+
+message CSExchangeItemReq {
+  optional uint32 item_id = 1;
+  optional uint32 item_type = 2;
+  optional uint32 item_num = 3;
+  repeated uint32 args = 4;
+}
+
+message SCAnnounceSync {
+  repeated cs.AnnounceNotice notics = 1;
+  repeated cs.AnnounceNoticeScrolling scrolling = 2;
+}
+
+message SCPaomaLightSync {
+  repeated cs.PaomaLightNotice notics = 1;
+}
+
+message CSChangePlayerStatus {
+  optional uint32 status = 1;
+  optional uint64 arg = 2;
+  optional bool doRecord = 3;
+}
+
+message CSCookItemCollect {
+  optional uint32 item_id = 1;
+  optional bool collect = 2;
+}
+
+message CSSetStory {
+  optional uint32 story_id = 1;
+  optional bool is_skip = 2;
+  optional uint32 story_type = 3;
+  optional uint32 param = 4;
+  optional uint32 tag = 5;
+}
+
+message CSChangePhotoGraphTempletName {
+  optional uint32 id = 1;
+  optional bytes name = 2;
+}
+
+message AllPhotoGraphTempletInfo {
+  repeated cs.PhotoGraphTempletInfo infos = 1;
+  repeated uint32 dels = 2;
+}
+
+message AllChatEmojiInfo {
+  repeated cs.ChatEmojiInfo bags = 1;
+  repeated uint32 collects = 2;
+  repeated uint32 collect_dels = 3;
+  repeated uint32 lately_collects = 4;
+}
+
+message CSGetQuestionLink {
+  optional string link = 1;
+}
+
+message AllRechargeOrderInfo {
+  repeated cs.RechargeOrderInfo orders = 1;
+}
+
+message ProtoNullRsp {
+}
+
+message AllCollectToolInfo {
+  repeated cs.CollectToolItem bags = 1;
+  repeated uint32 dels = 2;
+}
+
+message CSHeroRuneEquip {
+  optional uint64 hero_id = 1;
+  repeated uint32 slot_ids = 2;
+  repeated cs.TypeItem costItems = 3;
+  optional bool useGiftItem = 4;
+}
+
+message CSHeroRuneLevelUp {
+  optional uint64 hero_id = 1;
+}
+
+message RuneAttrChange {
+  optional uint32 attr_id = 1;
+  optional uint32 attr_val = 2;
+}
+
+message RuneSkillLevelChange {
+  optional uint32 skill_id = 1;
+  optional uint32 add_level = 2;
+}
+
+message SCHeroRuneAttrChange {
+  repeated cs.RuneAttrChange atrrs = 1;
+  repeated cs.RuneSkillLevelChange skills = 2;
+}
+
+message SCProtoGMSystemCloseSync {
+  repeated cs.GameSystemInfo syslist = 1;
+}
+
+message CSOperateSnackBag {
+  optional uint32 source_bag = 1;
+  optional uint32 target_bag = 2;
+  optional uint32 operate_type = 3;
+  optional uint32 item_id = 4;
+  optional uint32 item_num = 5;
+  optional uint32 source_slot = 6;
+  optional uint32 target_slot = 7;
+}
+
+message CSSetSnackBagNum {
+  message SnackBagNum {
+    optional uint32 bag_type = 1;
+    optional uint32 num = 2;
+  }
+  repeated cs.CSSetSnackBagNum.SnackBagNum info = 1;
+}
+
+message AllStandPlatesBagInfo {
+  repeated cs.StandPlatesBagInfo bags = 1;
+}
+
+message CSComposeRune {
+  optional uint32 item_id = 1;
+  optional uint32 num = 2;
+  optional bool equip = 3;
+  optional bool oneKey = 4;
+  repeated cs.TypeItem costItems = 5;
+  optional bool useGiftItem = 6;
+}
+
+message SCComposeRuneRsp {
+  optional cs.Rewards rewards = 1;
+  optional bool equip = 2;
+}
+
+message CSSendHeroGift {
+  optional uint32 item_id = 1;
+  optional uint32 num = 2;
+  optional uint32 heroId = 3;
+  optional uint32 item_type = 4;
+}
+
+message SCSendHeroGift {
+  optional uint32 item_id = 1;
+  optional uint32 hero_id = 2;
+  optional uint32 item_type = 3;
+  optional uint32 num = 4;
+}
+
+message CSFriendRecommend {
+}
+
+message SCFriendRecommend {
+  repeated cs.PlayerBasicInfo player_infos = 1;
+}
+
+message CSChatSyncNew {
+  repeated uint32 pids = 1;
+}
+
+message SCChatSyncNew {
+  repeated cs.FriendChat chat_infos = 1;
+}
+
+message SCChatRoomSync {
+  optional uint32 chat_type = 1;
+  optional uint64 sysId = 2;
+}
+
+message CSChatWorldJoin {
+  optional uint64 sysId = 2;
+}
+
+message SCChatWroldJoin {
+}
+
+message CSChatRoomNum {
+  optional uint32 chat_type = 1;
+}
+
+message SCChatRoomNum {
+  optional uint32 chat_type = 1;
+  optional uint32 count = 2;
+}
+
+message CSFriendShield {
+  optional uint32 friend_id = 1;
+  optional bool bShield = 2;
+}
+
+message SCFriendShield {
+  optional uint32 friend_id = 1;
+  optional bool bShield = 2;
+}
+
+message SCFriendShieldNtf {
+  optional uint32 friend_id = 1;
+  optional bool bShield = 2;
+}
+
+message CSChangeSceneShowcase {
+  optional cs.SceneShowcase data = 1;
+}
+
+message CSBytes {
+  optional bytes data = 1;
+}
+
+message SCChatBubbleInfo {
+  optional uint32 use_bubble = 1;
+  repeated uint32 unlock_bubble = 2;
+}
+
+message SCChatBackgroundInfo {
+  optional uint32 use_background = 1;
+  repeated uint32 unlock_background = 2;
+}
+
+message CSExchangeGiftCode {
+  optional string code = 1;
+}
+
+message SCExchangeGiftCode {
+  optional uint32 status_code = 1;
+}
+
+message CSUploadClientLog {
+  optional string url = 1;
+  optional int32 build_pipe = 2;
+  optional string client_version = 3;
+}
+
+message SCUploadClientLog {
+  optional uint32 ret_code = 1;
+}
+
+message CSNDayRewardReq {
+  optional uint32 reward_type = 1;
+  optional uint32 reward_param = 2;
+}
+
+message CSUpdateSkin {
+  optional uint64 hero_guid = 1;
+  optional uint32 skin_id = 2;
+}
+
+message SCHeroSkinMessageSync {
+  repeated cs.HeroSkin hero_skin_info = 1;
+}
+
+message SCHeroSkinUnlockSync {
+  optional uint32 skin_id = 1;
+}

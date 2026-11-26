@@ -1,0 +1,87 @@
+using ProtoBuf;
+
+namespace Protocal.Cs;
+
+[ProtoContract]
+public class PlayerCheck : ProtoPoolBase, IExtensible
+{
+	private IExtension __pbn__extensionData;
+
+	private uint? __pbn__playerId;
+
+	private int? __pbn__code;
+
+	[ProtoMember(1, Name = "player_id")]
+	public uint playerId
+	{
+		get
+		{
+			return __pbn__playerId.GetValueOrDefault();
+		}
+		set
+		{
+			__pbn__playerId = value;
+		}
+	}
+
+	[ProtoMember(2, Name = "code")]
+	public int code
+	{
+		get
+		{
+			return __pbn__code.GetValueOrDefault();
+		}
+		set
+		{
+			__pbn__code = value;
+		}
+	}
+
+	IExtension IExtensible.GetExtensionObject(bool createIfMissing)
+	{
+		return Extensible.GetExtensionObject(ref __pbn__extensionData, createIfMissing);
+	}
+
+	public void SetPlayerId(uint playerId)
+	{
+		if (!ProtoPoolBase.CheckDefault(playerId))
+		{
+			this.playerId = playerId;
+		}
+	}
+
+	public bool ShouldSerializePlayerId()
+	{
+		return __pbn__playerId.HasValue;
+	}
+
+	public void ResetPlayerId()
+	{
+		__pbn__playerId = null;
+	}
+
+	public void SetCode(int code)
+	{
+		if (!ProtoPoolBase.CheckDefault(code))
+		{
+			this.code = code;
+		}
+	}
+
+	public bool ShouldSerializeCode()
+	{
+		return __pbn__code.HasValue;
+	}
+
+	public void ResetCode()
+	{
+		__pbn__code = null;
+	}
+
+	public override void Reset()
+	{
+		__pbn__extensionData = null;
+		ResetPlayerId();
+		ResetCode();
+	}
+}

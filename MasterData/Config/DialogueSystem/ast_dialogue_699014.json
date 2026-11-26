@@ -1,0 +1,148 @@
+{
+    "rootNodeId": -5657544,
+    "dialogueType": "dialogue_timeline",
+    "nodes": {
+        "-5657544": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -1547796
+            ],
+            "id": -5657544,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-5657656": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "id": 699014,
+                    "cameraCover": false,
+                    "useDefault": true,
+                    "xAxis": 0,
+                    "yAxis": 0,
+                    "blendTime": 1000,
+                    "actors": [
+                        {
+                            "path": "pre_story_699014/[Assets]/girl_loc/pre_human_girl_playgirl",
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        }
+                    ],
+                    "luaScriptPath": "action.timelineAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1547772
+            ],
+            "nextNodeIdList": [
+                -1547790
+            ],
+            "id": -5657656,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-5657796": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -1547790
+            ],
+            "nextNodeIdList": [],
+            "id": -5657796,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        },
+        "-1547772": {
+            "prevNodeIdList": [
+                -1547796
+            ],
+            "nextNodeIdList": [
+                -5657656,
+                -1547824
+            ],
+            "id": -1547772,
+            "nodeType": "parallelNode",
+            "luaScriptPath": "core.node.parallelNode"
+        },
+        "-1547790": {
+            "prevNodeIdList": [
+                -5657656
+            ],
+            "nextNodeIdList": [
+                -5657796
+            ],
+            "id": -1547790,
+            "nodeType": "parallelCompleteNode",
+            "luaScriptPath": "core.node.parallelCompleteNode"
+        },
+        "-1547796": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "animationName": "fadeOut",
+                    "colorStr": "000000ff",
+                    "duration": 300,
+                    "luaScriptPath": "action.animationAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -5657544
+            ],
+            "nextNodeIdList": [
+                -1547772
+            ],
+            "id": -1547796,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1547824": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "animationName": "fadeIn",
+                    "colorStr": "000000ff",
+                    "duration": 300,
+                    "luaScriptPath": "action.animationAction",
+                    "delayTime": 100,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -1547772
+            ],
+            "nextNodeIdList": [],
+            "id": -1547824,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

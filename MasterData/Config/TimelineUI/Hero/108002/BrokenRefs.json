@@ -1,0 +1,37 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/RightWorldWeapon"
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/RightWorldWeapon"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": null
+}

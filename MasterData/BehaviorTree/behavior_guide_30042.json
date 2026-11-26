@@ -1,0 +1,329 @@
+
+{
+    "tasks" : [
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 0,
+            "className" : "sequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                1
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : null
+        },
+        {
+            "param" : {
+            },
+            "taskType" : 2,
+            "id"       : 1,
+            "className" : "guide.guideTreeSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                2
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3004201",
+                "isAutoSaveOnFinish" : "1"
+            },
+            "taskType" : 2,
+            "id"       : 2,
+            "className" : "guide.guideStepSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                3,
+                4,
+                5,
+                6
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guideStep" : "3004201"
+            },
+            "taskType" : 4,
+            "id"       : 3,
+            "className" : "guide.setGuideStepFinish",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "guidePic" : "8301",
+                "tutorialId" : "0",
+                "showTime"   : "0",
+                "pageType"   : ""
+            },
+            "taskType" : 4,
+            "id"       : 4,
+            "className" : "guide.showInfoWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "whiteList" : "pageReward",
+                "resumePopupWindow" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 5,
+            "className" : "guide.popupWindowControlAction",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1",
+                "successPolicy" : "1",
+                "successCount"  : "1",
+                "failurePolicy" : "1",
+                "failureCount"  : "1",
+                "abortPolicy"   : "1",
+                "waitTimeout"   : "0",
+                "enableLog"     : "0"
+            },
+            "taskType" : 2,
+            "id"       : 6,
+            "className" : "guide.parallelEx",
+            "abortableSiblings" : null,
+            "children"          : [
+                7,
+                16
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1",
+                "successPolicy" : "1",
+                "successCount"  : "1",
+                "failurePolicy" : "2",
+                "failureCount"  : "1",
+                "abortPolicy"   : "2",
+                "waitTimeout"   : "0",
+                "enableLog"     : "0"
+            },
+            "taskType" : 2,
+            "id"       : 7,
+            "className" : "guide.parallelEx",
+            "abortableSiblings" : null,
+            "children"          : [
+                8,
+                12
+            ],
+            "abortType"         : 1,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "notice_guide_word_30042_1",
+                "showKeys" : "MainJump",
+                "showTime" : "8",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "platformType"  : "1"
+            },
+            "taskType" : 2,
+            "id"       : 8,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                9
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1",
+                "successPolicy" : "1",
+                "successCount"  : "1",
+                "failurePolicy" : "1",
+                "failureCount"  : "1",
+                "abortPolicy"   : "2",
+                "waitTimeout"   : "0",
+                "enableLog"     : "0"
+            },
+            "taskType" : 2,
+            "id"       : 9,
+            "className" : "guide.parallelEx",
+            "abortableSiblings" : null,
+            "children"          : [
+                10,
+                11
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "3004201",
+                "showKeys" : "",
+                "showTime" : "5",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 10,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "animState" : "Enter",
+                "animName"  : "DoubleJump"
+            },
+            "taskType" : 4,
+            "id"       : 11,
+            "className" : "guide.heroAnimChangedTrigger",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "notice_guide_word_30042_1",
+                "showKeys" : "MainJump",
+                "showTime" : "8",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "platformType"  : "2"
+            },
+            "taskType" : 2,
+            "id"       : 12,
+            "className" : "guide.guidePlatformSequencer",
+            "abortableSiblings" : null,
+            "children"          : [
+                13
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "platformType" : "1",
+                "successPolicy" : "1",
+                "successCount"  : "1",
+                "failurePolicy" : "1",
+                "failureCount"  : "1",
+                "abortPolicy"   : "2",
+                "waitTimeout"   : "0",
+                "enableLog"     : "0"
+            },
+            "taskType" : 2,
+            "id"       : 13,
+            "className" : "guide.parallelEx",
+            "abortableSiblings" : null,
+            "children"          : [
+                14,
+                15
+            ],
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "pageName" : "pageMainCity",
+                "tipsKey"  : "3004201",
+                "showKeys" : "",
+                "showTime" : "5",
+                "longPressKeys" : "",
+                "longPressTime" : "0",
+                "delayTime"     : "0",
+                "validPages"    : "",
+                "skipDetect"    : "0",
+                "inputActions"  : "",
+                "isForce"       : "0",
+                "gamepadPushArea" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 14,
+            "className" : "guide.showGuideTipsCombined",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "animState" : "Enter",
+                "animName"  : "DoubleJump"
+            },
+            "taskType" : 4,
+            "id"       : 15,
+            "className" : "guide.heroAnimChangedTrigger",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        },
+        {
+            "param" : {
+                "windowName" : "pageReward",
+                "isReverse"  : "0",
+                "isQuickCheck" : "0"
+            },
+            "taskType" : 4,
+            "id"       : 16,
+            "className" : "guide.checkOpenWindow",
+            "abortableSiblings" : null,
+            "children"          : null,
+            "abortType"         : 0,
+            "treeParamsNames"   : {
+            }
+        }
+    ]
+}

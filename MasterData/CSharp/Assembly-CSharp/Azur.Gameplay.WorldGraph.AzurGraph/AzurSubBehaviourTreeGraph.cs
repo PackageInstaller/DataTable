@@ -1,0 +1,58 @@
+using System;
+using Azur.Gameplay.Core.Asset;
+using Lens.Gameplay.Modules.BigWorld.NodeCanvas.BehaviourTrees;
+using Lens.Gameplay.Modules.BigWorld.NodeCanvas.Framework;
+
+namespace Azur.Gameplay.WorldGraph.AzurGraph;
+
+public class AzurSubBehaviourTreeGraph : AzurBaseGraph
+{
+	private AssetOperation m_Operation;
+
+	private BehaviourTree m_BehaviourTree;
+
+	private Action<Lens.Gameplay.Modules.BigWorld.NodeCanvas.Framework.Graph> m_LoadCb;
+
+	protected override void OnCreateGraph(string graphPath)
+	{
+		if (m_AsyncLoad)
+		{
+			m_Operation = AssetManager.Instance.LoadAssetAsync<BehaviourTree>(graphPath, EAssetOperationModule.World, OnGraphLoaded, m_LoadPriority);
+			return;
+		}
+		m_Operation = AssetManager.Instance.LoadAssetSync<BehaviourTree>(graphPath, EAssetOperationModule.World);
+		OnGraphLoaded(m_Operation);
+	}
+
+	private void OnGraphLoaded(AssetOperation operation)
+	{
+		m_BehaviourTree = operation.GetAsset<BehaviourTree>();
+		m_LoadCb?.Invoke(m_BehaviourTree);
+	}
+
+	public override void LoadGraphAsync(Action<Lens.Gameplay.Modules.BigWorld.NodeCanvas.Framework.Graph> callback)
+	{
+		if (m_BehaviourTree != null)
+		{
+			callback(m_BehaviourTree);
+		}
+		else
+		{
+			m_LoadCb = callback;
+		}
+	}
+
+	protected override bool OnGetGraph(out Lens.Gameplay.Modules.BigWorld.NodeCanvas.Framework.Graph graph)
+	{
+		graph = m_BehaviourTree;
+		return m_BehaviourTree != null;
+	}
+
+	protected override void OnReleaseGraph()
+	{
+		m_BehaviourTree = null;
+		m_LoadCb = null;
+		m_Operation.Dispose();
+		m_Operation = default;
+	}
+}

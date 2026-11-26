@@ -1,0 +1,93 @@
+{
+    "rootNodeId": -292892,
+    "dialogueType": "dialogue_text",
+    "nodes": {
+        "-292892": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -292990
+            ],
+            "id": -292892,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-292990": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "sceneId": "2001",
+                    "cameraStartPos": {
+                        "x": 3704.38989257813,
+                        "y": 108.0,
+                        "z": 4385.64013671875
+                    },
+                    "cameraStartEuler": {
+                        "x": 20.9500007629395,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "fov": 40.0,
+                    "luaScriptPath": "action.sceneAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -292892
+            ],
+            "nextNodeIdList": [
+                -430820
+            ],
+            "id": -292990,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-430820": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [],
+            "prevNodeIdList": [
+                -292990
+            ],
+            "nextNodeIdList": [],
+            "id": -430820,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 101001,
+            "actorDefaultAniName": "None",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 3704.89990234375,
+                "y": 104.620002746582,
+                "z": 4390.39990234375
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "诺诺",
+            "actorType": "actor3D"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false
+        }
+    }
+}

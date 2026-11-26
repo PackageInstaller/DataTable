@@ -1,0 +1,73 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Config/Battle/Element/Assets/ast_533001.asset",
+      "localId": 0
+    },
+    "value": {
+      "affectedEntityType": "NONE",
+      "affectedEntityTypeData": 0,
+      "elementIndex": "",
+      "elementName": "暴击2",
+      "describe": "暴击+2%",
+      "groupGuid": "4f4cac2dc1db95a45a45adfab411b1d9",
+      "baseIntParams": [],
+      "customVector3s": [],
+      "cancelWithTags": [],
+      "types": [],
+      "baseEffectParams": [],
+      "functionParams": [],
+      "formulaParams": {
+        "formulaParamValues": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "function_2": 0,
+        "function_1": 1
+      },
+      "ArenaControlType": "None",
+      "combineType": "Inverse",
+      "clearType": 0,
+      "inheritType": "None",
+      "elementType": "ArenaControlElement",
+      "executeTargetType": "Rider",
+      "kiBoApplyType": "ApplyForToBattle",
+      "mutuallyExclusiveId": 0,
+      "stateType": 0,
+      "combineNumber": 0,
+      "elementConfigId": 533001,
+      "Duration": 0,
+      "areaType": 2,
+      "maxCount": 0,
+      "autoGenerateTags": false,
+      "isLasting": false,
+      "snapshot": false,
+      "exitBattleClear": false,
+      "__type": "ConfigTArenaControlElementParams"
+    }
+  }
+]

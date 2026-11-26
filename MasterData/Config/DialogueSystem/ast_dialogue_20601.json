@@ -1,0 +1,1135 @@
+{
+    "rootNodeId": -2759534,
+    "dialogueType": "dialogue_text",
+    "nodes": {
+        "-2759534": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -2760598
+            ],
+            "id": -2759534,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-2759536": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "阿拿、呱呱，我们去后山采喵须草吧！",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "奈奈茶",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "诺诺",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "fov": 40.0,
+                    "luaScriptPath": "action.cameraSettingAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "isActive": false,
+                    "actors": [
+                        {
+                            "actorRemark": "盼盼",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DActiveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760598
+            ],
+            "nextNodeIdList": [
+                -2759606
+            ],
+            "id": -2759536,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759606": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "喵须草？那不是药品的材料吗，你要拿来做什么？",
+                        "speakerName": "奈奈茶"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759536
+            ],
+            "nextNodeIdList": [
+                -2759676
+            ],
+            "id": -2759606,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759676": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "我有一个新的料理点子！",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "cameraPos": {
+                        "x": 4715.58984375,
+                        "y": 32.6100006103516,
+                        "z": 4558.330078125
+                    },
+                    "cameraEuler": {
+                        "x": 0.119999997317791,
+                        "y": 134.639999389648,
+                        "z": 358.399993896484
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 1000,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759606
+            ],
+            "nextNodeIdList": [
+                -2759746
+            ],
+            "id": -2759676,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759746": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "你们想想，平时吃药的时候，药很苦，很难吃。",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "startPos": {
+                        "x": 4715.25,
+                        "y": 31.8400001525879,
+                        "z": 4557.66015625
+                    },
+                    "startEuler": {
+                        "x": 0.0,
+                        "y": 69.870002746582,
+                        "z": 0.0
+                    },
+                    "targetPos": {
+                        "x": 4715.25,
+                        "y": 31.8400001525879,
+                        "z": 4557.66015625
+                    },
+                    "targetEuler": {
+                        "x": 0.0,
+                        "y": 68.4199981689453,
+                        "z": 0.0
+                    },
+                    "endRotateTime": 0,
+                    "actorName": "",
+                    "moveAniName": "None",
+                    "moveEndAniName": "None",
+                    "ignoreNavMesh": true,
+                    "speed": 0.0,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DMoveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Talk",
+                    "isLoop": false,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759676
+            ],
+            "nextNodeIdList": [
+                -2759816
+            ],
+            "id": -2759746,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759816": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "如果把药做成甜品，不就可以更容易地吃下去了？",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759746
+            ],
+            "nextNodeIdList": [
+                -2759886
+            ],
+            "id": -2759816,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759886": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "你做的甜品？算了吧，我还有更重要的事情要做……",
+                        "speakerName": "奈奈茶"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "cameraPos": {
+                        "x": 4716.4501953125,
+                        "y": 32.6300010681152,
+                        "z": 4558.490234375
+                    },
+                    "cameraEuler": {
+                        "x": 1.60000002384186,
+                        "y": 225.100006103516,
+                        "z": 0.129999995231628
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Talk",
+                    "isLoop": false,
+                    "blendTime": 1000,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759816
+            ],
+            "nextNodeIdList": [
+                -2759956
+            ],
+            "id": -2759886,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2759956": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "喵须草？",
+                        "speakerName": "盼盼"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "cameraPos": {
+                        "x": 4715.85986328125,
+                        "y": 32.5800018310547,
+                        "z": 4556.97021484375
+                    },
+                    "cameraEuler": {
+                        "x": 359.019989013672,
+                        "y": 348.040008544922,
+                        "z": 1.26999998092651
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "startPos": {
+                        "x": 4715.85986328125,
+                        "y": 32.5800018310547,
+                        "z": 4556.97021484375
+                    },
+                    "startEuler": {
+                        "x": 359.019989013672,
+                        "y": 348.040008544922,
+                        "z": 1.26999998092651
+                    },
+                    "targetPos": {
+                        "x": 4715.830078125,
+                        "y": 32.5800018310547,
+                        "z": 4557.08984375
+                    },
+                    "targetEuler": {
+                        "x": 359.019989013672,
+                        "y": 348.040008544922,
+                        "z": 1.26999998092651
+                    },
+                    "durationTime": 500,
+                    "tweenStyle": 1,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "盼盼",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "盼盼",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "盼盼",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "isActive": true,
+                    "actors": [
+                        {
+                            "actorRemark": "盼盼",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DActiveAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorAniName": "Idle",
+                    "isLoop": true,
+                    "blendTime": 300,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DAniAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759886
+            ],
+            "nextNodeIdList": [
+                -2760026
+            ],
+            "id": -2759956,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760026": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "反应太慢了吧。",
+                        "speakerName": "奈奈茶"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759956
+            ],
+            "nextNodeIdList": [
+                -2760096
+            ],
+            "id": -2760026,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760096": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "呱呱，跟我一起去吧！",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "奈奈茶",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "诺诺",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760026
+            ],
+            "nextNodeIdList": [
+                -2760166
+            ],
+            "id": -2760096,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760166": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "不行，呱呱要给我帮忙！",
+                        "speakerName": "奈奈茶"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "cameraPos": {
+                        "x": 4715.72021484375,
+                        "y": 32.5699996948242,
+                        "z": 4558.2001953125
+                    },
+                    "cameraEuler": {
+                        "x": 351.739990234375,
+                        "y": 212.399993896484,
+                        "z": 359.220001220703
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DStopLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760096
+            ],
+            "nextNodeIdList": [
+                -2760236
+            ],
+            "id": -2760166,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760236": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "什么忙？",
+                        "speakerName": "盼盼"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "cameraPos": {
+                        "x": 4714.7900390625,
+                        "y": 32.560001373291,
+                        "z": 4558.93994140625
+                    },
+                    "cameraEuler": {
+                        "x": 352.200012207031,
+                        "y": 133.720001220703,
+                        "z": 359.910003662109
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760166
+            ],
+            "nextNodeIdList": [
+                -5965026
+            ],
+            "id": -2760236,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760306": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "真是个木头脑袋……不是要去做弹弓吗，说好了一起的！",
+                        "speakerName": "奈奈茶"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                },
+                {
+                    "actorName": "",
+                    "actorType": "",
+                    "targetName": "盼盼",
+                    "targetType": "actor3D",
+                    "actors": [
+                        {
+                            "actorRemark": "奈奈茶",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DHumanLookAtAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -5965026
+            ],
+            "nextNodeIdList": [
+                -2760376
+            ],
+            "id": -2760306,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760376": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "啊，我想起来了。",
+                        "speakerName": "盼盼"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760306
+            ],
+            "nextNodeIdList": [
+                -2760446
+            ],
+            "id": -2760376,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760446": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "蜜豆，你还是自己去吧。",
+                        "speakerName": "盼盼"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760376
+            ],
+            "nextNodeIdList": [
+                -2760516
+            ],
+            "id": -2760446,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760516": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "textShowType": 0,
+                    "dialogueContent": {
+                        "isReadTextId": false,
+                        "textId": 0,
+                        "content": "我一个人怎么去啊……",
+                        "speakerName": "诺诺"
+                    },
+                    "speakActor": "None",
+                    "leaveActor": "None",
+                    "showTachie": true,
+                    "showTime": 2000,
+                    "luaScriptPath": "action.dialogueAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2760446
+            ],
+            "nextNodeIdList": [
+                -5965038
+            ],
+            "id": -2760516,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-2760598": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "sceneId": "900",
+                    "cameraStartPos": {
+                        "x": 4715.25,
+                        "y": 32.5800018310547,
+                        "z": 4558.919921875
+                    },
+                    "cameraStartEuler": {
+                        "x": 355.339996337891,
+                        "y": 157.070007324219,
+                        "z": 0.370000004768372
+                    },
+                    "fov": 45.0,
+                    "luaScriptPath": "action.sceneAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -2759534
+            ],
+            "nextNodeIdList": [
+                -2759536
+            ],
+            "id": -2760598,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-4272974": {
+            "haveNextDialogue": false,
+            "stopTag": 0,
+            "prevNodeIdList": [
+                -5961406
+            ],
+            "nextNodeIdList": [],
+            "id": -4272974,
+            "nodeType": "stopNode",
+            "luaScriptPath": "core.node.stopNode"
+        },
+        "-5668792": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "startPos": {
+                        "x": 4714.7900390625,
+                        "y": 32.560001373291,
+                        "z": 4558.93994140625
+                    },
+                    "startEuler": {
+                        "x": 352.200012207031,
+                        "y": 133.720001220703,
+                        "z": 359.910003662109
+                    },
+                    "targetPos": {
+                        "x": 4714.58984375,
+                        "y": 32.5800018310547,
+                        "z": 4558.52978515625
+                    },
+                    "targetEuler": {
+                        "x": 352.339996337891,
+                        "y": 122.089996337891,
+                        "z": 1.48000001907349
+                    },
+                    "durationTime": 10000,
+                    "tweenStyle": 1,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                },
+                {
+                    "startPos": {
+                        "x": 4714.58984375,
+                        "y": 32.5800018310547,
+                        "z": 4558.52978515625
+                    },
+                    "startEuler": {
+                        "x": 352.339996337891,
+                        "y": 122.089996337891,
+                        "z": 1.48000001907349
+                    },
+                    "targetPos": {
+                        "x": 4714.3701171875,
+                        "y": 32.5900001525879,
+                        "z": 4557.7099609375
+                    },
+                    "targetEuler": {
+                        "x": 354.239990234375,
+                        "y": 78.5699996948242,
+                        "z": 1.5
+                    },
+                    "durationTime": 10000,
+                    "tweenStyle": 1,
+                    "luaScriptPath": "action.cameraMoveAction",
+                    "delayTime": 10000,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -5965026
+            ],
+            "nextNodeIdList": [],
+            "id": -5668792,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-5961406": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "cameraPos": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "cameraEuler": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "luaScriptPath": "action.cameraPosEulerAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -5965038
+            ],
+            "nextNodeIdList": [
+                -4272974
+            ],
+            "id": -5961406,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-5965026": {
+            "prevNodeIdList": [
+                -2760236
+            ],
+            "nextNodeIdList": [
+                -2760306,
+                -5668792
+            ],
+            "id": -5965026,
+            "nodeType": "parallelNode",
+            "luaScriptPath": "core.node.parallelNode"
+        },
+        "-5965038": {
+            "prevNodeIdList": [
+                -2760516
+            ],
+            "nextNodeIdList": [
+                -5961406
+            ],
+            "id": -5965038,
+            "nodeType": "parallelCompleteNode",
+            "luaScriptPath": "core.node.parallelCompleteNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 101001,
+            "actorDefaultAniName": "Idle",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4716.10986328125,
+                "y": 31.8500003814697,
+                "z": 4557.81005859375
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 300.0,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "诺诺",
+            "actorType": "actor3D"
+        },
+        {
+            "actorRoleId": 101002,
+            "actorDefaultAniName": "Idle",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4715.4599609375,
+                "y": 31.8400001525879,
+                "z": 4557.35009765625
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 19.4300003051758,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "奈奈茶",
+            "actorType": "actor3D"
+        },
+        {
+            "actorRoleId": 101004,
+            "actorDefaultAniName": "Idle",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 4715.490234375,
+                "y": 31.8500003814697,
+                "z": 4558.56982421875
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 166.039993286133,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "盼盼",
+            "actorType": "actor3D"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true,
+            "dialogAutoTurn": false
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

@@ -1,0 +1,21 @@
+using Lens.Gameplay.Modules.BigWorld.CanvasCore.Design;
+using Lens.Gameplay.Modules.BigWorld.FlowCanvas;
+
+namespace Azur.Gameplay.Graph.Blueprint.NestCoop;
+
+[Name("巢穴结束", 0)]
+[Category("世界/巢穴")]
+[Description("巢穴结束(导出给服务器用的节点)")]
+public class NestCoopFinish : WorldFlowNode
+{
+	private FlowInput m_FlowInput;
+
+	protected override void RegisterPorts()
+	{
+		m_FlowInput = AddFlowInput("In", OnFlowInput);
+	}
+
+	private void OnFlowInput(Flow f)
+	{
+	}
+}

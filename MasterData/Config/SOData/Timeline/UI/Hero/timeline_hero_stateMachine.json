@@ -1,0 +1,132 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "position": [
+        221.0,
+        38.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Detail",
+      "loopClipName": "UIDetail",
+      "guid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "position": [
+        334.0,
+        247.00001525878906
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Equip",
+      "loopClipName": "UIEquip",
+      "guid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "position": [
+        59.999977111816406,
+        372.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Skill",
+      "loopClipName": "UISkill",
+      "guid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "position": [
+        666.0,
+        368.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Select",
+      "loopClipName": "UISelect_Loop",
+      "guid": "73d5c695-db77-4d4f-b155-a2b30d340048",
+      "position": [
+        516.0,
+        20.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Mvp",
+      "loopClipName": "UIMvp",
+      "guid": "8d09794b-d348-4c88-bba9-12d20fd39df8",
+      "position": [
+        693.0,
+        118.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "nonMvp",
+      "loopClipName": "UInonMvp",
+      "guid": "0fea5ed0-dcd3-4919-8f7a-484aff715813",
+      "position": [
+        876.0,
+        117.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "name": "UIDetail_Start"
+    },
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "73d5c695-db77-4d4f-b155-a2b30d340048",
+      "name": "UISelect_Start"
+    },
+    {
+      "fromStateGuid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "toStateGuid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "name": "UIDToE"
+    },
+    {
+      "fromStateGuid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "toStateGuid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "name": "UIDToS"
+    },
+    {
+      "fromStateGuid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "toStateGuid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "name": "UIEToD"
+    },
+    {
+      "fromStateGuid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "toStateGuid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "name": "UIEToS"
+    },
+    {
+      "fromStateGuid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "toStateGuid": "ca6b7d33-4c8e-43b9-b647-1ec3c9abb408",
+      "name": "UISToD"
+    },
+    {
+      "fromStateGuid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "toStateGuid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "name": "UISToE"
+    },
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "45a6ddc3-8870-4b1d-bd34-7c85ba5bba64",
+      "name": "UIDToS"
+    },
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "e764ef51-1526-4695-8005-09cbb4f2d1ca",
+      "name": "UIDToE"
+    },
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "8d09794b-d348-4c88-bba9-12d20fd39df8",
+      "name": "UIMvp_Start"
+    }
+  ]
+}

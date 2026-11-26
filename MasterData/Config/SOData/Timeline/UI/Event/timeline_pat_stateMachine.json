@@ -1,0 +1,137 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "position": [
+        -406.0,
+        268.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "idle",
+      "loopClipName": "uiidle",
+      "guid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "position": [
+        -128.0,
+        270.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "personal1",
+      "loopClipName": "uipersonal1",
+      "guid": "9328aad0-598a-4971-9783-b51f97726755",
+      "position": [
+        -126.0,
+        421.0
+      ],
+      "autoNextStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2"
+    },
+    {
+      "stateName": "personal2",
+      "loopClipName": "uipersonal2",
+      "guid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "position": [
+        -125.0,
+        548.0
+      ],
+      "autoNextStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2"
+    },
+    {
+      "stateName": "caressloop",
+      "loopClipName": "uiculcaressloop",
+      "guid": "4987ef89-1ffa-4557-ab82-f40fe8cdd24a",
+      "position": [
+        181.54544067382812,
+        135.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "caress",
+      "loopClipName": "uiculcaress",
+      "guid": "beb365f7-07a5-426f-8a1e-a151394eac06",
+      "position": [
+        446.0909118652344,
+        268.1363525390625
+      ],
+      "autoNextStateGuid": "4987ef89-1ffa-4557-ab82-f40fe8cdd24a"
+    },
+    {
+      "stateName": "caressstart",
+      "loopClipName": "uiculcaressstartloop",
+      "guid": "8a16e6a1-631a-477d-8f18-af1da6480bd5",
+      "position": [
+        174.72726440429688,
+        398.022705078125
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "d6d92b06-d3f4-4ca9-a498-228a68752131",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "uiidle"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "4987ef89-1ffa-4557-ab82-f40fe8cdd24a",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "uiculcaressend"
+    },
+    {
+      "fromStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "toStateGuid": "8a16e6a1-631a-477d-8f18-af1da6480bd5",
+      "name": "uiculcaressstart"
+    },
+    {
+      "fromStateGuid": "8a16e6a1-631a-477d-8f18-af1da6480bd5",
+      "toStateGuid": "beb365f7-07a5-426f-8a1e-a151394eac06",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "beb365f7-07a5-426f-8a1e-a151394eac06",
+      "toStateGuid": "4987ef89-1ffa-4557-ab82-f40fe8cdd24a",
+      "name": ""
+    },
+    {
+      "fromStateGuid": "beb365f7-07a5-426f-8a1e-a151394eac06",
+      "toStateGuid": "07f48363-07ec-4f75-b206-b4c028e295d2",
+      "name": "uiculcaressend"
+    },
+    {
+      "fromStateGuid": "9328aad0-598a-4971-9783-b51f97726755",
+      "toStateGuid": "8a16e6a1-631a-477d-8f18-af1da6480bd5",
+      "name": "uiculcaressstart"
+    },
+    {
+      "fromStateGuid": "cf5eef53-fd55-4931-ae8d-37bbc34357c7",
+      "toStateGuid": "8a16e6a1-631a-477d-8f18-af1da6480bd5",
+      "name": "uiculcaressstart"
+    }
+  ]
+}

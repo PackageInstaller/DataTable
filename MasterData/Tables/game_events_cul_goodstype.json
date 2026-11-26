@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "name": "4294967552",
+    "systemId": 60002,
+    "clienttype": 1,
+    "limitbyday": 0,
+    "limitbyall": 0,
+    "limitbydaytips": "4294968832",
+    "limitbyalltips": "4294969088",
+    "limitshoptips": "4294969344"
+  },
+  {
+    "id": 2,
+    "name": "狩猎凭证",
+    "systemId": 60002,
+    "clienttype": 4,
+    "limitbyday": 0,
+    "limitbyall": 1,
+    "limitbydaytips": "8589936128",
+    "limitbyalltips": "先完成当前狩猎凭证的狩猎吧",
+    "limitshoptips": "8589936640",
+    "name_id": "8589934848",
+    "limitbyalltips_id": "8589936384"
+  },
+  {
+    "id": 3,
+    "name": "菜肴",
+    "systemId": 60002,
+    "clienttype": 1,
+    "limitbyday": 1,
+    "limitbyall": 0,
+    "limitbydaytips": "已达到每日菜肴购买上限",
+    "limitbyalltips": "12884903680",
+    "limitshoptips": "每日菜肴限购{0}/{1}次",
+    "name_id": "12884902144",
+    "limitbydaytips_id": "12884903424",
+    "limitshoptips_id": "12884903936"
+  },
+  {
+    "id": 4,
+    "name": "甜品",
+    "systemId": 60002,
+    "clienttype": 1,
+    "limitbyday": 1,
+    "limitbyall": 0,
+    "limitbydaytips": "已达到每日甜品购买上限",
+    "limitbyalltips": "17179870976",
+    "limitshoptips": "每日甜品限购{0}/{1}次",
+    "name_id": "17179869440",
+    "limitbydaytips_id": "17179870720",
+    "limitshoptips_id": "17179871232"
+  },
+  {
+    "id": 5,
+    "name": "21474836736",
+    "systemId": 60002,
+    "clienttype": 3,
+    "limitbyday": 0,
+    "limitbyall": 0,
+    "limitbydaytips": "21474838016",
+    "limitbyalltips": "21474838272",
+    "limitshoptips": "21474838528"
+  },
+  {
+    "id": 6,
+    "name": "药水",
+    "systemId": 60002,
+    "clienttype": 1,
+    "limitbyday": 0,
+    "limitbyall": 0,
+    "limitbydaytips": "25769805312",
+    "limitbyalltips": "25769805568",
+    "limitshoptips": "25769805824",
+    "name_id": "25769804032"
+  },
+  {
+    "id": 7,
+    "name": "30064771328",
+    "systemId": 60002,
+    "clienttype": 2,
+    "limitbyday": 0,
+    "limitbyall": 0,
+    "limitbydaytips": "30064772608",
+    "limitbyalltips": "30064772864",
+    "limitshoptips": "30064773120"
+  },
+  {
+    "id": 8,
+    "name": "34359738624",
+    "systemId": 60002,
+    "clienttype": 2,
+    "limitbyday": 0,
+    "limitbyall": 0,
+    "limitbydaytips": "34359739904",
+    "limitbyalltips": "34359740160",
+    "limitshoptips": "34359740416"
+  }
+]

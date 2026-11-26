@@ -1,0 +1,36 @@
+namespace Gameplay.Modules.BigWorld.Core.Enum;
+
+public enum EAttributeType
+{
+	IsGrounded,
+	IsEvadeBack,
+	SpeedRate,
+	MoveDirX,
+	MoveDirZ,
+	FlyVerticalDir,
+	ForbiddenGroupMask,
+	Swim,
+	WaterDepth,
+	WaterLevel,
+	FlyWaterCheck,
+	CurrentMoveType,
+	WeakState,
+	LastVelocitySpeed,
+	LocomotionX,
+	LocomotionZ,
+	IsEvadeKeyPressOverTime,
+	MonsterIKTarget,
+	MonsterIKPoint,
+	StealthCounter,
+	PetBackgroundState,
+	OnWalk,
+	RemoteEvadeFastRun,
+	SlopAngle,
+	PopperParty,
+	AnimStateName,
+	CollectWeaponId,
+	CollectTargetId,
+	CollectType,
+	CollectComplete,
+	CollectTargetGuid
+}

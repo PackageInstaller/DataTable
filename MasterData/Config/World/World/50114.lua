@@ -1,0 +1,15 @@
+return {
+id=50114, 
+ playModule="Rogue", 
+ isBigWorld=false, 
+ meshCombine=1, 
+ artScene="unity_dungeonforest_02_night_art", 
+ navMesh="NavMesh/ast_navmesh_unity_dungeonforest_02_night_art.asset", 
+ camera={screenY=0.45, screenX=0.5, cameraDistance=6, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=0, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-70, maxValue=70}, horizontal={value=0, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ borthPos={{position={x=911.323, y=58.41, z=630.717}, rotation={x=0, y=274.007, z=0}}}, 
+ rogueEncounter={{position={x=877.34, y=51.461, z=625.27}, rotation={x=0, y=326.155, z=0}}, {position={x=869.614, y=47.548, z=649.483}, rotation={x=0, y=215.58, z=0}}, {position={x=834.17, y=48.251, z=624.09}, rotation={x=0, y=20.07, z=0}}, {position={x=801.949, y=46.998, z=640.786}, rotation={x=0, y=90, z=0}}, {position={x=813.25, y=47.256, z=670.6}, rotation={x=0, y=126.696, z=0}}, {position={x=842.845, y=46.529, z=664.6}, rotation={x=0, y=230.332, z=0}}}, 
+ rogueBattleEncounter={{position={x=864.116, y=48.141, z=635.873}, rotation={x=0, y=60.886, z=0}}, {position={x=817.376, y=46.952, z=645.732}, rotation={x=0, y=105.907, z=0}}}, 
+ rogueEnemyArea={{position={x=864.289, y=48.153, z=635.887}, rotation={x=0, y=60.55, z=0}}, {position={x=817.298, y=46.952, z=645.76}, rotation={x=0, y=112.778, z=0}}}, 
+ rogueTransfer={{position={x=829.603, y=43.065, z=697.819}, rotation={x=0, y=174, z=0}}, {position={x=833.986, y=41.917, z=698.181}, rotation={x=0, y=174, z=0}}}, 
+ blockSize={x=50, y=0, z=0}, 
+ additionPrefab={}}

@@ -1,0 +1,42 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "None",
+      "loopClipName": "UInonMvp",
+      "guid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "position": [
+        223.0,
+        19.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Mvp",
+      "loopClipName": "UIMvp",
+      "guid": "8d09794b-d348-4c88-bba9-12d20fd39df8",
+      "position": [
+        167.0,
+        134.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "nonMvp",
+      "loopClipName": "UInonMvp",
+      "guid": "0fea5ed0-dcd3-4919-8f7a-484aff715813",
+      "position": [
+        358.0,
+        131.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "343534a6-6da0-4a86-98bd-5d04c0d716ab",
+      "toStateGuid": "8d09794b-d348-4c88-bba9-12d20fd39df8",
+      "name": "UIMvp_Start"
+    }
+  ]
+}

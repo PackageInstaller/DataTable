@@ -1,0 +1,968 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+import "WorldMap.proto";
+import "Activity.proto";
+import "SceneSvr.proto";
+
+enum CampaignStatusType {
+  CST_NONE = 0;
+  CST_QUIT = 1;
+  CST_START = 2;
+  CST_WIN = 3;
+  CST_LOSE = 4;
+  CST_FINISH_QUIT = 5;
+  CST_LOSE_QUIT = 6;
+  CST_PAUSE_QUIT = 7;
+}
+
+enum ActType {
+  EAT_NONE = 0;
+  EAT_LOSE = 1;
+  EAT_WIN = 2;
+  EAT_QUIT = 3;
+}
+
+enum CampaignSceneStatusType {
+  CSST_NORMAL = 0;
+  CSST_FINISH = 1;
+}
+
+enum CampaignChooseType {
+  CCT_WORLD = 1;
+  CCT_CHOOSE = 2;
+}
+
+enum TeamApplySrc {
+  TAS_NONE = 0;
+  TAS_Invite = 1;
+  TAS_Chat = 2;
+  TAS_Team_Platform = 3;
+}
+
+enum StaminaBoxSystemType {
+  SBST_CAMPAIGN = 1;
+  SBST_BATTLE_CAMPAIGN = 2;
+  SBST_WORLD_ENEMY = 3;
+  SBST_MULTI_CAMPAIGN = 4;
+}
+
+enum StaminaBoxCountType {
+  SBCT_INFINITE = 1;
+  SBCT_DAILY = 2;
+  SBCT_WEEKLY = 3;
+}
+
+enum BaseMaterialDungeonGroupId {
+  HeroExpDungeon = 11;
+  SoulEssenceExpDungeon = 12;
+  PetExpDungeon = 13;
+  GoldDungeon = 20;
+}
+
+enum EntrustType {
+  ET_NONE = 0;
+  ET_Dungeon = 1;
+  ET_TEACHING = 3;
+  ET_Kibo = 5;
+}
+
+enum MultiCampaignStatus {
+  MCST_NONE = 0;
+  MCST_QUIT = 1;
+  MCST_READY = 2;
+  MCST_START = 3;
+  MCST_WIN = 4;
+  MCST_LOSE = 5;
+  MCST_FINISH_QUIT = 6;
+}
+
+enum MultiCampaignPlayerStatusType {
+  MCPS_INIT = 0;
+  MCPS_READY = 1;
+  MCPS_QUIT = 2;
+  MCPS_MANUAL_QUIT = 3;
+}
+
+enum CampaignExpandType {
+  CET_ROGUE_BOX = 1;
+}
+
+enum CMemOnlineStatus {
+  CMOS_ONLINE = 0;
+  CMOS_OFFLINE = 1;
+}
+
+enum MatchTeamOptionType {
+  CREATE_TEAM = 1;
+  LEAVE_TEAM = 2;
+  KICKOUT_TEAM = 3;
+  INVITE_TEAM = 4;
+  CANCEL_INVITE_TEAM = 5;
+  ACCEPT_INVITE = 6;
+  REJECT_INVITE = 7;
+  START_MATCH = 8;
+  STOP_MATCH = 9;
+  READY_MATCH = 10;
+  UNREADY_MATCH = 11;
+  DESTROY_TEAM = 12;
+  SYNC_DATA = 13;
+  TRANS_PROTO = 14;
+  CHANGE_CAPTAIN = 15;
+}
+
+enum MatchTeamDataSyncReason {
+  MTDSR_NONE = 0;
+  MTDSR_LOGIN = 1;
+}
+
+enum PlayerStoryStopOp {
+  END = 1;
+  SKIP = 2;
+}
+
+enum MatchStatusSyncReason {
+  MSSR_NONE = 0;
+  MSSR_OVERTIME = 1;
+}
+
+enum TeamDismissReason {
+  TDR_NONE = 0;
+  TDR_OVERTIME = 1;
+}
+
+enum RepeatEventTaskStatus {
+  RepeatEventTask_Running = 0;
+  RepeatEventTask_Done = 1;
+  RepeatEventTask_End = 2;
+}
+
+enum RepeatEventLevelMode {
+  Normal = 1;
+  Hard = 2;
+}
+
+message CampaignSceneData {
+  optional uint32 scene_id = 1;
+  optional cs.CampaignSceneStatusType scene_status = 2;
+  repeated uint32 win_values = 3;
+  optional uint32 cur_step = 4;
+  repeated cs.WorldObj objs = 5;
+}
+
+message CampaignInfo {
+  optional uint32 start_time = 1;
+  repeated uint32 star_values = 2;
+  optional cs.CampaignStatusType status = 3;
+  optional uint32 star = 4;
+  repeated uint32 win_values = 5;
+  repeated uint32 lose_values = 6;
+  optional uint32 cur_scene_id = 7;
+  optional uint32 end_time = 8;
+  optional uint32 dungeon_id = 9;
+  optional uint32 dungeon_instance_id = 10;
+  repeated cs.CampaignSceneData scene_datas = 11;
+  optional uint32 real_start_time = 12;
+  optional uint32 score = 13;
+  optional uint64 total_elapse_time = 14;
+  optional uint64 cache_real_start_time = 15;
+  optional uint32 waves = 16;
+}
+
+message SequenceU32 {
+  optional uint32 index = 1;
+  optional uint32 value = 2;
+}
+
+message CompaignStar {
+  optional uint32 index = 1;
+  repeated cs.SequenceU32 value = 2;
+}
+
+message InstanceInfo {
+  optional uint32 ins_id = 1;
+  optional uint32 ins_star = 2;
+  optional uint64 success_time = 3;
+  optional uint64 score = 4;
+  optional bool auto_afk_unlocked = 5;
+  optional bool first_reward = 6;
+}
+
+message StaminaBox {
+  optional uint32 box_id = 1;
+  optional uint32 up_count = 2;
+  optional uint32 up_time = 3;
+  optional uint32 finish_time = 4;
+  optional uint32 box_count = 5;
+  optional uint32 box_count_time = 7;
+  optional uint32 total_pause_time = 8;
+  optional uint32 map_id = 9;
+  optional uint32 stage_type = 10;
+  optional uint32 stage_id = 11;
+}
+
+message SCInstanceInfoSync {
+  repeated cs.InstanceInfo infos = 1;
+}
+
+message SCStaminaBoxSync {
+  repeated cs.StaminaBox boxes = 1;
+}
+
+message CSEnterDungeonScene {
+  optional uint32 scene_id = 1;
+  optional uint32 creator_id = 2;
+  optional int32 point_id = 3;
+}
+
+message CSStaminaBoxGet {
+  optional uint32 box_id = 1;
+  optional uint32 times = 2;
+}
+
+message SCStaminaReward {
+  optional cs.Rewards reward = 1;
+  optional cs.Rewards extra_reward = 2;
+}
+
+message CSStaminaBoxGiveUp {
+  optional uint32 box_id = 1;
+}
+
+message MultiCampaignInfo {
+  optional uint32 dungeon_id = 1;
+  optional cs.MultiCampaignStatus status = 2;
+  optional uint64 start_time = 3;
+  optional uint64 end_time = 4;
+  optional uint32 star = 6;
+  optional uint32 score = 7;
+  optional uint32 dungeon_scene_id = 8;
+  optional uint32 enable_end_time = 9;
+  optional uint32 map_id = 10;
+  optional uint32 line_id = 11;
+  optional uint64 timeline_time = 12;
+  optional uint32 dungeon_player_num = 13;
+  optional uint32 stage_id = 14;
+  optional uint64 clearance_time = 15;
+  optional uint32 reward_claimed_num = 16;
+}
+
+message MultiCampaignFinishInfo {
+  optional uint32 reward_claimed_num = 1;
+}
+
+message MultiCampaignStatusInfo {
+  optional cs.MultiCampaignStatus status = 1;
+  optional uint64 start_time = 2;
+  optional uint64 end_time = 3;
+}
+
+message MultiCampaignBaseInfo {
+  repeated scene.InitMapMember player_list = 1;
+  repeated cs.MultiCampaignPlayerTeamOption team_option_list = 2;
+  repeated cs.TeamMemberAttr player_attr_list = 3;
+  optional uint32 dungeon_id = 4;
+  optional uint32 dungeon_scene_id = 5;
+  repeated cs.MultiCampaignPlayerStatus player_status_list = 6;
+}
+
+message MultiCampaignPlayerStatus {
+  optional uint32 player_id = 1;
+  optional cs.MultiCampaignPlayerStatusType status = 2;
+}
+
+message CSSetMultiCampaignTeamOption {
+  optional bool stay = 1;
+}
+
+message MultiCampaignPlayerTeamOption {
+  optional uint32 player_id = 1;
+  optional bool stay = 2;
+}
+
+message CSMultiCampaignStart {
+  optional uint32 dungeon_id = 1;
+  optional uint32 scene_type = 2;
+  optional uint32 dungeon_site = 3;
+  optional uint32 stage_id = 4;
+}
+
+message SCMultiCampaignStartFailed {
+  optional cs.CSMultiCampaignStart req = 1;
+}
+
+message SCMultiCampaignInfoSync {
+  repeated cs.MultiCampaignInfo camp = 1;
+}
+
+message MatchTeamHeroData {
+  optional uint32 hero_id = 1;
+  optional uint32 pet_id = 2;
+  optional uint32 pet_special_type = 3;
+  optional uint32 color = 4;
+  optional uint32 hero_skin_id = 5;
+  optional uint32 colorful = 6;
+}
+
+message TeamMemberAttr {
+  optional uint32 player_id = 1;
+  optional uint32 hp = 2;
+  optional uint32 max_hp = 3;
+  optional uint32 sp = 4;
+  optional uint32 max_sp = 5;
+  optional uint32 hero_id = 6;
+  optional uint32 alive_state = 7;
+}
+
+message TeamAttrSync {
+  repeated cs.TeamMemberAttr attr = 1;
+}
+
+message TeamMemberPetDuel {
+  optional uint32 id = 1;
+  optional uint32 level = 2;
+  optional uint32 speccial = 3;
+}
+
+message TeamMemberPetDuelGroup {
+  optional uint32 hero_id = 1;
+  repeated cs.TeamMemberPetDuel pet_infos = 2;
+  repeated cs.UnitSkillInfo skills = 3;
+}
+
+message MatchTeamMemberData {
+  optional uint32 pid = 1;
+  optional string name = 3;
+  optional uint32 lv = 4;
+  optional uint32 control_hero = 5;
+  repeated cs.MatchTeamHeroData heros = 6;
+  optional uint32 ui_status = 7;
+  optional uint64 ts = 8;
+  optional cs.TeamMemberAttr attr = 9;
+  optional uint32 ping = 10;
+  optional cs.TeamMemberPetDuelGroup pet_group = 11;
+  optional uint32 scene_type = 12;
+  optional cs.WardrobeInfo wardrobe = 13;
+  optional cs.ClothesInfo clothes = 14;
+}
+
+message MatchTeamLimitData {
+  optional uint32 src = 1;
+  optional uint32 lv = 2;
+}
+
+message MatchTeamData {
+  optional uint32 team_id = 1;
+  optional uint32 dungeon_id = 2;
+  optional uint32 captain = 3;
+  repeated cs.MatchTeamMemberData members = 4;
+  optional uint32 match_start_time = 5;
+  repeated uint32 ready_players = 6;
+  optional uint64 dungeon_end_time = 7;
+  optional uint32 scene_type = 8;
+  optional cs.MatchTeamLimitData limit = 9;
+  repeated uint32 online_players = 10;
+  optional uint32 site_id = 11;
+}
+
+message CSSyncMatchTeamData {
+  optional cs.MatchTeamData team = 1;
+  optional uint32 reason = 2;
+}
+
+message InviteData {
+  optional uint32 pid = 1;
+  optional uint64 team_id = 2;
+  optional uint32 dungeon_id = 3;
+  optional string name = 4;
+  optional uint32 scene_type = 5;
+  optional bool cancel = 6;
+}
+
+message CSSyncInviteData {
+  optional cs.InviteData invite = 1;
+}
+
+message CSCreateMatchTeam {
+  optional uint32 dungeon_id = 1;
+  optional uint32 scene_type = 2;
+  optional uint32 dungeon_site = 3;
+  optional bool random = 4;
+  optional bool cancel = 5;
+}
+
+message CSInviteJoin {
+  optional uint32 pid = 1;
+  optional uint32 position = 2;
+  optional bool is_quit = 3;
+  optional uint32 dungeon_id = 4;
+}
+
+message CSReplyInviteJoin {
+  optional bool is_accept = 1;
+  optional uint64 invite_id = 2;
+  optional uint32 dungeon_id = 3;
+}
+
+message CSRejectInviteJoin {
+  optional uint32 pid = 1;
+  optional string name = 2;
+}
+
+message CSKickOutMatchTeam {
+  optional uint32 pid = 1;
+}
+
+message CSMatchedReady {
+  optional bool is_ready = 1;
+}
+
+message MatchedTeamMemberData {
+  optional uint32 pid = 1;
+  optional bool ready = 2;
+}
+
+message CSSyncMatchedReady {
+  repeated cs.MatchedTeamMemberData members = 1;
+  optional uint32 matched_time = 2;
+}
+
+message SvrMatchTeamReq {
+  optional uint32 option_id = 1;
+  optional uint32 pid = 2;
+  optional cs.InviteData invite = 3;
+  optional uint32 time = 4;
+  optional bool ready = 5;
+  repeated cs.MatchTeamMemberData member_data = 6;
+  optional cs.CSSyncMatchTeamData team_data = 7;
+  optional uint32 transfer_msg_id = 8;
+  optional string transfer_data = 9;
+}
+
+message SvrMatchTeamRsp {
+  optional uint32 errcode = 1;
+}
+
+message SvrStartMatchReq {
+  optional cs.MatchTeamData team = 1;
+}
+
+message SvrStopMatchReq {
+  optional uint32 dungeon_id = 1;
+  optional uint32 team_id = 2;
+}
+
+message SvrWorldMapReq {
+  optional uint32 creator_id = 1;
+  optional uint32 dungeon_id = 2;
+}
+
+message SvrWorldMapRsp {
+  optional uint32 errcode = 1;
+}
+
+message TeachingStart {
+  optional uint32 id = 1;
+  optional uint32 activity_id = 2;
+}
+
+message ChangeDungeonStatus {
+  optional uint32 result = 1;
+  repeated uint32 obj_ids = 2;
+}
+
+message EntrustInfo {
+  optional uint32 entrust_id = 1;
+  optional uint32 entrust_star = 2;
+  optional uint64 success_time = 3;
+  optional uint32 group_id = 4;
+  optional uint32 difficulty_id = 5;
+  optional uint32 entrust_start_bit = 6;
+}
+
+message EntrustKiboInfo {
+  optional uint32 kibo_dule_id = 1;
+  optional uint32 entrust_star = 2;
+  optional uint64 success_time = 3;
+}
+
+message EntrustStarReward {
+  optional uint32 reward_id = 1;
+  optional uint32 reward_time = 2;
+}
+
+message CSEnterEntrust {
+  optional uint32 entrust_id = 1;
+}
+
+message CSEntrustStarReward {
+  optional uint32 reward_id = 1;
+  repeated uint32 reward_id_list = 2;
+}
+
+message SCEntrustInfoSync {
+  repeated cs.EntrustInfo data = 1;
+}
+
+message SCEntrustKiboInfoSync {
+  repeated cs.EntrustKiboInfo data = 1;
+}
+
+message SCEntrustStarRewardSync {
+  repeated cs.EntrustStarReward data = 1;
+}
+
+message OverStarReward {
+  optional uint32 star = 1;
+  optional cs.Rewards rewards = 2;
+}
+
+message OverStarRewardSync {
+  repeated cs.OverStarReward data = 1;
+}
+
+message CampaignChallengeTagsNtf {
+  message CTagInfo {
+    optional int32 tag_type = 1;
+    optional int64 tag_progress = 2;
+  }
+  repeated cs.CampaignChallengeTagsNtf.CTagInfo tags_list = 1;
+}
+
+message CSRogueLikePlayableTimerStartReq {
+}
+
+message SCRogueLikePlayableTimerStartRsp {
+  optional int32 err_code = 1;
+}
+
+message ReplyMatchedReady {
+  optional uint32 player_id = 1;
+  optional bool ready = 2;
+}
+
+message ChangeMatchTeamTargetRsp {
+  optional uint32 player_id = 1;
+  optional uint32 error_code = 2;
+}
+
+message MatchTeamUIStatus {
+  optional uint32 player_id = 1;
+  optional uint32 status = 2;
+}
+
+message MatchTeamLike {
+  optional uint32 from = 1;
+  optional uint32 to = 2;
+}
+
+message LeaveTeamSync {
+  optional uint32 player_id = 1;
+  optional uint32 new_captain = 2;
+  optional uint32 reason = 3;
+}
+
+message ChangeDungeonSync {
+  optional uint32 dungeon_id = 1;
+  optional bool ask = 2;
+  optional uint32 player_id = 3;
+  optional bool random = 4;
+  optional bool cancel = 5;
+}
+
+message ReplyChangeDungeonSync {
+  optional uint32 player_id = 1;
+  optional bool accept = 2;
+}
+
+message ReplyChangeDungeon {
+  optional uint32 dungeon_id = 1;
+  optional bool accept = 2;
+}
+
+message PlayerDmgInfo {
+  optional uint32 player_id = 1;
+  optional uint64 sum_dmg = 2;
+  optional uint64 boss_dmg = 3;
+}
+
+message SCPlayerDmgInfoSync {
+  repeated cs.PlayerDmgInfo info = 1;
+}
+
+message PlayerDetailedStatsInfo {
+  optional uint32 player_id = 1;
+  optional string player_name = 2;
+  optional uint64 player_level = 3;
+  repeated cs.HeroDetailedStatsInfo heros = 4;
+}
+
+message SCPlayerDetailedStatsSync {
+  repeated cs.PlayerDetailedStatsInfo info = 1;
+  optional uint32 mvp_player_id = 2;
+}
+
+message CSPlayerLikeList {
+  repeated uint32 like_player_ids = 1;
+}
+
+message SCPlayerLikeList {
+  optional uint32 player_id = 1;
+  repeated uint32 like_player_ids = 2;
+  optional cs.WorldMapSceneType map_type = 3;
+  optional uint32 line_id = 4;
+}
+
+message HeroDetailedStatsInfo {
+  optional cs.EntityDetailedStatsInfo hero_info = 1;
+  optional cs.EntityDetailedStatsInfo kibo_info = 2;
+}
+
+message EntityDetailedStatsInfo {
+  optional uint64 guid = 1;
+  optional uint32 config_id = 2;
+  optional uint32 level = 3;
+  optional uint64 dmg = 4;
+  optional uint64 heal = 5;
+  optional uint64 take_dmg = 6;
+  optional uint64 boss_dmg = 7;
+  optional uint64 boss_heal = 8;
+  optional uint64 boss_take_dmg = 9;
+  optional bytes pet_name = 10;
+}
+
+message TeamPlayerSettlementItemInfo {
+  optional uint32 player_id = 1;
+  optional uint32 score = 2;
+  optional uint32 team_score = 3;
+  optional cs.Rewards pass_rewards = 4;
+  optional cs.Rewards captain_rewards = 5;
+  optional cs.Rewards mvp_rewards = 6;
+  optional cs.Rewards ext_rewards = 7;
+  optional uint32 cur_currency = 11;
+}
+
+message SCTeamPlayerSettlementInfo {
+  repeated cs.TeamPlayerSettlementItemInfo info = 1;
+  optional uint32 mvp_player_id = 2;
+  optional uint64 pass_time = 3;
+  optional uint32 scene_type = 4;
+}
+
+message SCMultiCampaignRewardClaimedNtf {
+  optional uint32 player_id = 1;
+}
+
+message MultiCampaignTransfer {
+  optional uint32 npc_id = 1;
+  optional bool confirm = 2;
+}
+
+message MultiCampaignTransferConfirm {
+  optional bool confirm = 1;
+  optional uint32 npc_id = 2;
+  repeated uint32 player_id = 3;
+}
+
+message SCPlayerStoryStart {
+  optional uint32 story_id = 1;
+  optional uint32 start_time = 2;
+  optional uint32 target_id = 3;
+}
+
+message CSPlayerStoryStop {
+  optional uint32 story_id = 1;
+  optional uint32 op = 2;
+}
+
+message SCPlayerStoryStop {
+  optional uint32 story_id = 1;
+  repeated uint32 stop_ops = 2;
+}
+
+message MatchStatusSync {
+  optional uint32 status = 1;
+  optional uint32 dungeon_id = 2;
+  optional uint32 ts = 3;
+  optional int64 ts_ms = 6;
+  optional uint32 reason = 4;
+  repeated bytes data = 5;
+}
+
+message InviteSuccessDataSync {
+  optional uint32 dungeon_id = 1;
+  repeated bytes data = 2;
+}
+
+message CSPlayerLoad {
+  optional uint32 pid = 1;
+}
+
+message ApplyEnterTeamNtf {
+  optional uint32 player_id = 2;
+  optional string name = 3;
+  optional uint32 level = 4;
+  optional uint32 prefix_title = 5;
+  optional uint32 suffix_title = 6;
+  optional uint32 icon = 7;
+}
+
+message MultiCampaignDelayKickOut {
+  optional uint32 ts = 1;
+  optional uint32 delay = 2;
+}
+
+message TimelinePlayReq {
+  optional bool start = 1;
+  optional string timeline_id = 2;
+}
+
+message TimelinePlayNtf {
+  optional bool start = 1;
+  optional uint32 timeline_id = 2;
+  optional uint32 playerId = 3;
+  optional uint32 ts = 4;
+}
+
+message TeamDismissNtf {
+  optional cs.TeamDismissReason reason = 1;
+}
+
+message S2CTeamUrgeSync {
+  optional uint32 player_id = 1;
+  optional uint64 urge_end_cd = 2;
+}
+
+message C2SPlatformGetTeamList {
+  optional uint32 scene_type = 1;
+  repeated uint32 filter_list = 2;
+  repeated uint32 friends = 3;
+  repeated uint32 ban = 4;
+}
+
+message S2CPlatformTeamList {
+  optional uint32 scene_type = 1;
+  repeated cs.MatchTeamData teams = 2;
+}
+
+message PlatformTeamCount {
+  optional uint32 dungeon_id = 1;
+  optional uint32 team_num = 2;
+}
+
+message S2CPlatformTeamCountSync {
+  optional uint32 scene_type = 1;
+  repeated cs.PlatformTeamCount teams = 2;
+}
+
+message S2CPlatformApplyHubNtf {
+  optional uint32 scene_type = 1;
+  optional uint64 fail_team_id = 2;
+}
+
+message CSTeamSettingLimit {
+  optional uint32 src = 1;
+  optional uint32 lv = 2;
+}
+
+message CSTeamApplyEnter {
+  optional uint64 team_id = 1;
+  optional uint32 src = 2;
+}
+
+message S2CTeamLoadingNtf {
+  optional uint32 scene_type = 1;
+  optional uint64 team_id = 2;
+}
+
+message S2CTeamMemOnlineNtf {
+  optional uint32 scene_type = 1;
+  optional uint32 player_id = 2;
+  optional cs.CMemOnlineStatus status = 3;
+}
+
+message PlayerUIStatusData {
+  optional uint32 player_id = 1;
+  optional uint32 status = 2;
+}
+
+message CampaignExtraInfo {
+  optional uint32 activity_id = 1;
+  optional uint32 id = 2;
+  optional uint32 level = 3;
+  optional uint32 stage = 4;
+  optional uint32 archive_id = 5;
+}
+
+message SCProtoCampaignExtraInfo {
+  optional uint32 dungeon_id = 1;
+  optional uint32 dungeon_instance_id = 2;
+  optional cs.CampaignExtraInfo extra_info = 3;
+}
+
+message CSEnterCultTrial {
+  optional uint32 activity_id = 1;
+  optional uint32 trial_id = 2;
+  optional uint32 archive_id = 3;
+}
+
+message CSCultTrialSwitchStep {
+  optional uint32 activity_id = 1;
+  optional uint32 trial_id = 2;
+}
+
+message CultTrialArchive {
+  optional uint32 archive_id = 1;
+  optional cs.GrowUpSkillTreeData skill_tree_data = 2;
+  repeated cs.GrowUpTrainAttr growup_train_attr = 3;
+  optional uint64 final_score = 4;
+  optional uint32 starting_id = 5;
+  optional uint64 archive_time = 6;
+  repeated cs.GrowUpTrainAssistCharData assist_chars = 7;
+  optional uint32 ending_id = 8;
+  optional string guid = 9;
+}
+
+message EndlessCultTrial {
+  optional uint32 activity_id = 1;
+  optional uint32 history_trail_stage = 2;
+  repeated cs.CultTrialArchive archive = 3;
+  optional uint64 endless_max_score = 4;
+  optional uint32 endless_max_wave = 5;
+  optional uint32 rank_permyriad_max = 6;
+  repeated cs.GrowUpTrailData trails = 7;
+}
+
+message RankInfo {
+  optional uint32 rank = 1;
+  optional uint32 card = 2;
+}
+
+message SyncArchiveGrowupData {
+  repeated cs.EndlessCultTrial data = 1;
+  repeated uint32 del_activitys = 2;
+}
+
+message CSArchiveGrowupData {
+  optional uint32 activity_id = 1;
+  optional uint32 starting_id = 2;
+  optional uint32 archive_id = 3;
+}
+
+message EndlessCultTrialWaves {
+  optional uint32 dungeon_id = 1;
+  optional uint32 waves = 2;
+  optional uint32 obj_id = 3;
+}
+
+message CampaignPingSync {
+  repeated cs.CampaignPlayerPing pings = 1;
+}
+
+message CampaignPlayerPing {
+  optional uint32 player_id = 1;
+  optional uint32 ping = 2;
+}
+
+message RepeatEventInitData {
+  optional uint32 event_id = 1;
+  optional uint32 chapter_id = 2;
+  optional uint32 level_id = 3;
+  optional uint32 dungeon_id = 4;
+  optional uint32 map_id = 5;
+  optional uint32 mode = 6;
+}
+
+message RepeatEventLevelFinishedModeSavedData {
+  optional uint32 mode = 1;
+  optional uint32 star_count = 2;
+  optional uint32 pass_time = 3;
+  optional uint32 bonus_reward_daily_count = 4;
+  optional uint32 bonus_reward_fetch_time = 5;
+  optional bool free_stamina_used = 6 [default = false];
+  optional uint32 win_count = 7;
+  optional uint32 chest_count = 8;
+}
+
+message RepeatEventLevelFinishedPublicData {
+  optional uint32 date = 1;
+  optional uint32 daily_count = 2;
+  optional bool frist_pass_reward_fetched = 3;
+}
+
+message RepeatEventTaskData {
+  optional uint32 total_cost_stamina = 1;
+}
+
+message RepeatEventLevelFinishedData {
+  optional uint32 level_id = 1;
+  repeated cs.RepeatEventLevelFinishedModeSavedData mode_save_data = 2;
+  optional cs.RepeatEventLevelFinishedPublicData public_data = 4;
+  optional uint32 event_id = 5;
+  optional uint32 time_id = 6;
+}
+
+message RepeatEventDetailTaskData {
+  optional uint32 id = 1;
+  optional uint32 value = 2;
+  optional uint32 config_value = 3;
+}
+
+message RepeatEventTaskFinishedData {
+  optional uint32 event_id = 1;
+  repeated uint32 finished_task_id = 2;
+  optional cs.RepeatEventTaskData task_data = 3;
+  repeated uint32 done_task_id = 4;
+  repeated cs.RepeatEventDetailTaskData detail_data = 5;
+}
+
+message RepeatEventExtraRewardData {
+  optional uint32 event_id = 1;
+  optional uint32 daily_count = 2;
+  optional uint32 last_time = 3;
+}
+
+message RepeatEventTaskFinishedDataClient {
+  optional uint32 event_id = 1;
+  optional uint32 task_id = 2;
+  optional uint32 value = 3;
+  optional uint32 status = 4;
+}
+
+message RepeatEventData {
+  repeated cs.RepeatEventLevelFinishedData finished_level_data = 1;
+}
+
+message SCRepeatEventSync {
+  repeated cs.RepeatEventLevelFinishedData finished_level_data = 1;
+  optional cs.RepeatEventExtraRewardData extra_reward_data = 2;
+}
+
+message SCRepeatEventTaskSync {
+  repeated cs.RepeatEventTaskFinishedDataClient finished_task_data = 1;
+}
+
+message SCRepeatEventLevelModify {
+  optional cs.RepeatEventLevelFinishedData level_data = 1;
+  optional cs.RepeatEventExtraRewardData extra_reward_data = 2;
+}
+
+message RepeatEventFirstPassReward {
+  optional uint32 event_id = 1;
+  optional uint32 level_id = 2;
+  optional cs.Rewards rewards = 3;
+}
+
+message CSRepeatEventEnterLevelReq {
+  optional uint32 activity = 1;
+  optional uint32 chapter = 2;
+  optional uint32 level = 3;
+  optional uint32 mode = 4;
+}
+
+message DungeonRecorder {
+  optional uint32 dungeon_id = 1;
+}

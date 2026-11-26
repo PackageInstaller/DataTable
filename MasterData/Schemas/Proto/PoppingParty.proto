@@ -1,0 +1,126 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+import "CommonMsg.proto";
+import "Battle.proto";
+
+enum PoppingPartyState {
+  PPCS_NONE = 0;
+  PPCS_READY1 = 1;
+  PPCS_READY2 = 2;
+  PPCS_QUIT_TIMEOUT = 3;
+  PPCS_PRE_START = 4;
+  PPCS_START = 5;
+  PPCS_END = 6;
+}
+
+enum PoppingPartyPlayerState {
+  CCPS_NONE = 0;
+  CCPS_LOAD = 1;
+  CCPS_READY = 2;
+  CCPS_QUIT = 3;
+}
+
+enum PoppingPartyPlayerPlayState {
+  PPPPS_INVALID = 0;
+  PPPPS_PLAY = 1;
+  PPPPS_QUIT = 2;
+  PPPPS_END = 3;
+  PPPPS_WIN = 4;
+}
+
+message PoppingPartyOutsideData {
+  optional bool full = 1;
+  optional uint64 hero_id = 2;
+}
+
+message PoppingPartyCampaignInfo {
+  optional uint32 dungeon_id = 1;
+  optional uint32 map_id = 2;
+  optional uint32 line_id = 3;
+  optional cs.PoppingPartyStateInfo state_info = 4;
+  repeated cs.PoppingPartyPlayerStateInfo player_state_list = 5;
+  optional cs.PoppingPartyBompInfo bomp_info = 6;
+  repeated cs.PoppingPartySkill skill_list = 7;
+  repeated cs.PoppingPartyPlayerInfo player_info_list = 8;
+  optional cs.CampaignHero campaign_hero = 9;
+  repeated cs.PoppingPartyPlayerPlayStateInfo play_state_list = 10;
+  optional int64 create_time = 11;
+}
+
+message PoppingPartyPlayerInfo {
+  optional uint32 player_id = 3;
+  optional string player_name = 1;
+  optional uint32 control_hero = 2;
+}
+
+message CampaignHero {
+  optional uint32 player_id = 1;
+  optional cs.HeroItemInfo hero_item = 2;
+  optional cs.HeroAttrInfo hero_attr = 3;
+  optional cs.MoveInfo move = 4;
+}
+
+message PoppingPartyStateInfo {
+  optional cs.PoppingPartyState state = 1;
+  optional uint32 state_start_time = 2;
+  optional uint32 state_end_time = 3;
+}
+
+message PoppingPartyPlayerStateInfo {
+  optional uint32 player_id = 1;
+  optional cs.PoppingPartyPlayerState state = 2;
+}
+
+message PoppingPartyBompInfo {
+  optional uint32 player_id = 1;
+  optional int64 cooldown = 2;
+  optional int64 end_time = 3;
+  optional int64 pause_time = 4;
+}
+
+message PoppingPartyTransferBompReq {
+  optional uint32 player_id = 1;
+}
+
+message PoppingPartyChangeHeroReq {
+  optional uint64 hero_id = 1;
+}
+
+message PoppingPartySkill {
+  optional uint32 player_id = 1;
+  optional uint32 skill_id = 2;
+  optional uint64 cool_down = 4;
+  optional uint32 times = 5;
+}
+
+message PoppingPartyPlayerPlayStateSync {
+  repeated cs.PoppingPartyPlayerPlayStateInfo update_list = 1;
+}
+
+message PoppingPartyPlayerPlayStateInfo {
+  optional uint32 player_id = 1;
+  optional cs.PoppingPartyPlayerPlayState state = 2;
+  optional uint32 play_time = 3;
+}
+
+message PoppingPartySettlementSync {
+  repeated cs.PoppingPartyPlayerPlayStateInfo player_list = 1;
+  optional uint32 score = 2;
+  optional bool score_limit = 5;
+  optional uint32 coin = 3;
+  optional bool coin_limit = 6;
+  optional cs.PoppingPartyState state = 4;
+  optional cs.Rewards reward = 7;
+}
+
+message PoppingPartyMatchSync {
+  optional int64 match_time = 1;
+  optional int32 reason = 2;
+}
+
+message PoppingPartyTakeCardReq {
+  optional uint32 config_id = 1;
+}

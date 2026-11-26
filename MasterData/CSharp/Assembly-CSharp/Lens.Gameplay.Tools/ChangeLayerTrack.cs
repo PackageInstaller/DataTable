@@ -1,0 +1,11 @@
+using UnityEngine;
+using UnityEngine.Timeline;
+
+namespace Lens.Gameplay.Tools;
+
+[TrackClipType(typeof(ChangeLayerClip))]
+[TrackBindingType(typeof(GameObject))]
+[TrackClipDuration(0.5)]
+public class ChangeLayerTrack : TrackAsset
+{
+}

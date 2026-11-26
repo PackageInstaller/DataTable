@@ -1,0 +1,15 @@
+return {
+id=202, 
+ playModule="Meeting", 
+ isBigWorld=true, 
+ bgm="BGM/bgm_main-shanghui.acb", 
+ meshCombine=1, 
+ artScene="unity_xuanjiroom_art", 
+ navMesh="NavMesh/ast_navmesh_unity_xuanjiroom_art.asset", 
+ borthPos={{position={x=4008.42, y=19.421, z=3964.35}, rotation={x=0, y=270, z=0}}}, 
+ borthRandomPos={{position={x=3989.586, y=19.421, z=3950.328}, rotation={x=0, y=0, z=0}}, {position={x=3967.708, y=19.054, z=3968.822}, rotation={x=0, y=0, z=0}}, {position={x=3948.576, y=19.421, z=3969.537}, rotation={x=0, y=0, z=0}}, {position={x=3931.731, y=19, z=3966.508}, rotation={x=0, y=0, z=0}}}, 
+ standPos={{position={x=3956.943, y=18.577, z=3957.415}, rotation={x=0, y=0, z=0}}, {position={x=3967.312, y=19.054, z=3967.324}, rotation={x=0, y=0, z=0}}, {position={x=3973.191, y=19.054, z=3961.397}, rotation={x=0, y=0, z=0}}, {position={x=3990.504, y=19.421, z=3978.26}, rotation={x=0, y=0, z=0}}, {position={x=3994.599, y=19.421, z=3988.282}, rotation={x=0, y=0, z=0}}, {position={x=3954.807, y=19.421, z=3986.748}, rotation={x=0, y=0, z=0}}, {position={x=3932.13, y=19, z=3964.384}, rotation={x=0, y=0, z=0}}}, 
+ camera={screenY=0.5, screenX=0.5, cameraDistance=2, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=15, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-50, maxValue=90}, horizontal={value=180, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ map={offset={x=3965, y=3966}, zRot=90, mapSize={x=200, y=200}, imgSize={x=2000, y=2000}, miniMap="UI/Texture/MiniMap/tex_miniMap_xuanjiroom.png", bigMap="UI/Texture/MiniMap/tex_miniMap_xuanjiroom.png"}, 
+ blockSize={x=50, y=2, z=2}, 
+ additionPrefab={}}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "提升星识等级",
+    "condition": "",
+    "icon": "UI/Texture/JourneyGuide/tex_journey_guide_miantab_icon01.png",
+    "order": 1,
+    "name_id": "4294967552"
+  },
+  {
+    "id": 2,
+    "name": "提升角色能力",
+    "condition": "12045#106009#10",
+    "icon": "UI/Texture/JourneyGuide/tex_journey_guide_miantab_icon02.png",
+    "order": 2,
+    "name_id": "8589934848"
+  },
+  {
+    "id": 3,
+    "name": "星结奇波",
+    "condition": "2007#106001",
+    "icon": "UI/Texture/JourneyGuide/tex_journey_guide_miantab_icon03.png",
+    "order": 3,
+    "name_id": "12884902144"
+  },
+  {
+    "id": 4,
+    "name": "建设家园",
+    "condition": "12045#106010#155",
+    "icon": "UI/Texture/JourneyGuide/tex_journey_guide_miantab_icon04.png",
+    "order": 4,
+    "name_id": "17179869440"
+  },
+  {
+    "id": 5,
+    "name": "提升奇波能力",
+    "condition": "12045#106002#56",
+    "icon": "UI/Texture/JourneyGuide/tex_journey_guide_miantab_icon05.png",
+    "order": 5,
+    "name_id": "21474836736"
+  }
+]

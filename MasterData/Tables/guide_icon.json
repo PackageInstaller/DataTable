@@ -1,0 +1,1456 @@
+[
+  {
+    "id": 1,
+    "keycode": "Backspace",
+    "disName": "BS",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "4294967808"
+  },
+  {
+    "id": 2,
+    "keycode": "Delete",
+    "disName": "Del",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "8589935104"
+  },
+  {
+    "id": 3,
+    "keycode": "Tab",
+    "disName": "Tab",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "12884902400"
+  },
+  {
+    "id": 4,
+    "keycode": "Clear",
+    "disName": "Clear",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "17179869696"
+  },
+  {
+    "id": 5,
+    "keycode": "Return",
+    "disName": "RTN",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "21474836992"
+  },
+  {
+    "id": 6,
+    "keycode": "Pause",
+    "disName": "Pause",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "25769804288"
+  },
+  {
+    "id": 7,
+    "keycode": "Escape",
+    "disName": "ESC",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "30064771584"
+  },
+  {
+    "id": 8,
+    "keycode": "Space",
+    "disName": "Space",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "34359738880"
+  },
+  {
+    "id": 9,
+    "keycode": "Keypad0",
+    "disName": "小键盘0",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "38654706176"
+  },
+  {
+    "id": 10,
+    "keycode": "Keypad1",
+    "disName": "小键盘1",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "42949673472"
+  },
+  {
+    "id": 11,
+    "keycode": "Keypad2",
+    "disName": "小键盘2",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "47244640768"
+  },
+  {
+    "id": 12,
+    "keycode": "Keypad3",
+    "disName": "小键盘3",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "51539608064"
+  },
+  {
+    "id": 13,
+    "keycode": "Keypad4",
+    "disName": "小键盘4",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "55834575360"
+  },
+  {
+    "id": 14,
+    "keycode": "Keypad5",
+    "disName": "小键盘5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "60129542656"
+  },
+  {
+    "id": 15,
+    "keycode": "Keypad6",
+    "disName": "小键盘6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "64424509952"
+  },
+  {
+    "id": 16,
+    "keycode": "Keypad7",
+    "disName": "小键盘7",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "68719477248"
+  },
+  {
+    "id": 17,
+    "keycode": "Keypad8",
+    "disName": "小键盘8",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "73014444544"
+  },
+  {
+    "id": 18,
+    "keycode": "Keypad9",
+    "disName": "小键盘9",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "77309411840"
+  },
+  {
+    "id": 19,
+    "keycode": "KeypadPeriod",
+    "disName": "小键盘.",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "81604379136"
+  },
+  {
+    "id": 20,
+    "keycode": "KeypadDivide",
+    "disName": "小键盘/",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "85899346432"
+  },
+  {
+    "id": 21,
+    "keycode": "KeypadMultiply",
+    "disName": "小键盘*",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "90194313728"
+  },
+  {
+    "id": 22,
+    "keycode": "KeypadMinus",
+    "disName": "小键盘-",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "94489281024"
+  },
+  {
+    "id": 23,
+    "keycode": "KeypadPlus",
+    "disName": "小键盘+",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "98784248320"
+  },
+  {
+    "id": 24,
+    "keycode": "KeypadEnter",
+    "disName": "小键盘Enter",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "103079215616"
+  },
+  {
+    "id": 25,
+    "keycode": "KeypadEquals",
+    "disName": "小键盘=",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "107374182912"
+  },
+  {
+    "id": 26,
+    "keycode": "Up",
+    "disName": "↑",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "111669150208"
+  },
+  {
+    "id": 27,
+    "keycode": "Down",
+    "disName": "↓",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "115964117504"
+  },
+  {
+    "id": 28,
+    "keycode": "Right",
+    "disName": "→",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "120259084800"
+  },
+  {
+    "id": 29,
+    "keycode": "Left",
+    "disName": "←",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "124554052096"
+  },
+  {
+    "id": 30,
+    "keycode": "Insert",
+    "disName": "INS",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "128849019392"
+  },
+  {
+    "id": 31,
+    "keycode": "Home",
+    "disName": "Home",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "133143986688"
+  },
+  {
+    "id": 32,
+    "keycode": "End",
+    "disName": "End",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "137438953984"
+  },
+  {
+    "id": 33,
+    "keycode": "PageUp",
+    "disName": "PgUp",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "141733921280"
+  },
+  {
+    "id": 34,
+    "keycode": "PageDown",
+    "disName": "PgDn",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "146028888576"
+  },
+  {
+    "id": 35,
+    "keycode": "F1",
+    "disName": "F1",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "150323855872"
+  },
+  {
+    "id": 36,
+    "keycode": "F2",
+    "disName": "F2",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "154618823168"
+  },
+  {
+    "id": 37,
+    "keycode": "F3",
+    "disName": "F3",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "158913790464"
+  },
+  {
+    "id": 38,
+    "keycode": "F4",
+    "disName": "F4",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "163208757760"
+  },
+  {
+    "id": 39,
+    "keycode": "F5",
+    "disName": "F5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "167503725056"
+  },
+  {
+    "id": 40,
+    "keycode": "F6",
+    "disName": "F6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "171798692352"
+  },
+  {
+    "id": 41,
+    "keycode": "F7",
+    "disName": "F7",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "176093659648"
+  },
+  {
+    "id": 42,
+    "keycode": "F8",
+    "disName": "F8",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "180388626944"
+  },
+  {
+    "id": 43,
+    "keycode": "F9",
+    "disName": "F9",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "184683594240"
+  },
+  {
+    "id": 44,
+    "keycode": "F10",
+    "disName": "F10",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "188978561536"
+  },
+  {
+    "id": 45,
+    "keycode": "F11",
+    "disName": "F11",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "193273528832"
+  },
+  {
+    "id": 46,
+    "keycode": "F12",
+    "disName": "F12",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "197568496128"
+  },
+  {
+    "id": 47,
+    "keycode": "Alpha0",
+    "disName": "0",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "201863463424"
+  },
+  {
+    "id": 48,
+    "keycode": "Alpha1",
+    "disName": "1",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "206158430720"
+  },
+  {
+    "id": 49,
+    "keycode": "Alpha2",
+    "disName": "2",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "210453398016"
+  },
+  {
+    "id": 50,
+    "keycode": "Alpha3",
+    "disName": "3",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "214748365312"
+  },
+  {
+    "id": 51,
+    "keycode": "Alpha4",
+    "disName": "4",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "219043332608"
+  },
+  {
+    "id": 52,
+    "keycode": "Alpha5",
+    "disName": "5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "223338299904"
+  },
+  {
+    "id": 53,
+    "keycode": "Alpha6",
+    "disName": "6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "227633267200"
+  },
+  {
+    "id": 54,
+    "keycode": "Alpha7",
+    "disName": "7",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "231928234496"
+  },
+  {
+    "id": 55,
+    "keycode": "Alpha8",
+    "disName": "8",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "236223201792"
+  },
+  {
+    "id": 56,
+    "keycode": "Alpha9",
+    "disName": "9",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "240518169088"
+  },
+  {
+    "id": 57,
+    "keycode": "Exclaim",
+    "disName": "！",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "244813136384"
+  },
+  {
+    "id": 58,
+    "keycode": "DoubleQuote",
+    "disName": "\"\"",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "249108103680"
+  },
+  {
+    "id": 59,
+    "keycode": "Hash",
+    "disName": "#",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "253403070976"
+  },
+  {
+    "id": 60,
+    "keycode": "Dollar",
+    "disName": "$",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "257698038272"
+  },
+  {
+    "id": 61,
+    "keycode": "Percent",
+    "disName": "%",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "261993005568"
+  },
+  {
+    "id": 62,
+    "keycode": "Ampersand",
+    "disName": "&",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "266287972864"
+  },
+  {
+    "id": 63,
+    "keycode": "Quote",
+    "disName": ".",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "270582940160"
+  },
+  {
+    "id": 64,
+    "keycode": "LeftParen",
+    "disName": "(",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "274877907456"
+  },
+  {
+    "id": 65,
+    "keycode": "RightParen",
+    "disName": ")",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "279172874752"
+  },
+  {
+    "id": 66,
+    "keycode": "Asterisk",
+    "disName": "*",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "283467842048"
+  },
+  {
+    "id": 67,
+    "keycode": "Plus",
+    "disName": "+",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "287762809344"
+  },
+  {
+    "id": 68,
+    "keycode": "Comma",
+    "disName": ",",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "292057776640"
+  },
+  {
+    "id": 69,
+    "keycode": "Minus",
+    "disName": "-",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "296352743936"
+  },
+  {
+    "id": 70,
+    "keycode": "Period",
+    "disName": ".",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "300647711232"
+  },
+  {
+    "id": 71,
+    "keycode": "Slash",
+    "disName": "/",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "304942678528"
+  },
+  {
+    "id": 72,
+    "keycode": "Colon",
+    "disName": ":",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "309237645824"
+  },
+  {
+    "id": 73,
+    "keycode": "Semicolon",
+    "disName": ";",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "313532613120"
+  },
+  {
+    "id": 74,
+    "keycode": "Less",
+    "disName": "<",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "317827580416"
+  },
+  {
+    "id": 75,
+    "keycode": "Equals",
+    "disName": "=",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "322122547712"
+  },
+  {
+    "id": 76,
+    "keycode": "Greater",
+    "disName": ">",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "326417515008"
+  },
+  {
+    "id": 77,
+    "keycode": "Question",
+    "disName": "?",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "330712482304"
+  },
+  {
+    "id": 78,
+    "keycode": "At",
+    "disName": "@",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "335007449600"
+  },
+  {
+    "id": 79,
+    "keycode": "LeftBracket",
+    "disName": "[",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "339302416896"
+  },
+  {
+    "id": 80,
+    "keycode": "Backslash",
+    "disName": "\\",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "343597384192"
+  },
+  {
+    "id": 81,
+    "keycode": "RightBracket",
+    "disName": "]",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "347892351488"
+  },
+  {
+    "id": 82,
+    "keycode": "Caret",
+    "disName": "^",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "352187318784"
+  },
+  {
+    "id": 83,
+    "keycode": "Underscore",
+    "disName": "_",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "356482286080"
+  },
+  {
+    "id": 84,
+    "keycode": "BackQuote",
+    "disName": "`",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "360777253376"
+  },
+  {
+    "id": 85,
+    "keycode": "A",
+    "disName": "A",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "365072220672"
+  },
+  {
+    "id": 86,
+    "keycode": "B",
+    "disName": "B",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "369367187968"
+  },
+  {
+    "id": 87,
+    "keycode": "C",
+    "disName": "C",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "373662155264"
+  },
+  {
+    "id": 88,
+    "keycode": "D",
+    "disName": "D",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "377957122560"
+  },
+  {
+    "id": 89,
+    "keycode": "E",
+    "disName": "E",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "382252089856"
+  },
+  {
+    "id": 90,
+    "keycode": "F",
+    "disName": "F",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "386547057152"
+  },
+  {
+    "id": 91,
+    "keycode": "G",
+    "disName": "G",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "390842024448"
+  },
+  {
+    "id": 92,
+    "keycode": "H",
+    "disName": "H",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "395136991744"
+  },
+  {
+    "id": 93,
+    "keycode": "I",
+    "disName": "I",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "399431959040"
+  },
+  {
+    "id": 94,
+    "keycode": "J",
+    "disName": "J",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "403726926336"
+  },
+  {
+    "id": 95,
+    "keycode": "K",
+    "disName": "K",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "408021893632"
+  },
+  {
+    "id": 96,
+    "keycode": "L",
+    "disName": "L",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "412316860928"
+  },
+  {
+    "id": 97,
+    "keycode": "M",
+    "disName": "M",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "416611828224"
+  },
+  {
+    "id": 98,
+    "keycode": "N",
+    "disName": "N",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "420906795520"
+  },
+  {
+    "id": 99,
+    "keycode": "O",
+    "disName": "O",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "425201762816"
+  },
+  {
+    "id": 100,
+    "keycode": "P",
+    "disName": "P",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "429496730112"
+  },
+  {
+    "id": 101,
+    "keycode": "Q",
+    "disName": "Q",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "433791697408"
+  },
+  {
+    "id": 102,
+    "keycode": "R",
+    "disName": "R",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "438086664704"
+  },
+  {
+    "id": 103,
+    "keycode": "S",
+    "disName": "S",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "442381632000"
+  },
+  {
+    "id": 104,
+    "keycode": "T",
+    "disName": "T",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "446676599296"
+  },
+  {
+    "id": 105,
+    "keycode": "U",
+    "disName": "U",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "450971566592"
+  },
+  {
+    "id": 106,
+    "keycode": "V",
+    "disName": "V",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "455266533888"
+  },
+  {
+    "id": 107,
+    "keycode": "W",
+    "disName": "W",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "459561501184"
+  },
+  {
+    "id": 108,
+    "keycode": "X",
+    "disName": "X",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "463856468480"
+  },
+  {
+    "id": 109,
+    "keycode": "Y",
+    "disName": "Y",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "468151435776"
+  },
+  {
+    "id": 110,
+    "keycode": "Z",
+    "disName": "Z",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "472446403072"
+  },
+  {
+    "id": 111,
+    "keycode": "LeftCurlyBracket",
+    "disName": "{",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "476741370368"
+  },
+  {
+    "id": 112,
+    "keycode": "Pipe",
+    "disName": "|",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "481036337664"
+  },
+  {
+    "id": 113,
+    "keycode": "RightCurlyBracket",
+    "disName": "}",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "485331304960"
+  },
+  {
+    "id": 114,
+    "keycode": "Tilde",
+    "disName": "~",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "489626272256"
+  },
+  {
+    "id": 115,
+    "keycode": "Numlock",
+    "disName": "NLK",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "493921239552"
+  },
+  {
+    "id": 116,
+    "keycode": "CapsLock",
+    "disName": "Caps",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "498216206848"
+  },
+  {
+    "id": 117,
+    "keycode": "ScrollLock",
+    "disName": "SLK",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "502511174144"
+  },
+  {
+    "id": 118,
+    "keycode": "RightShift",
+    "disName": "Shift",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "506806141440"
+  },
+  {
+    "id": 119,
+    "keycode": "LeftShift",
+    "disName": "Shift",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "511101108736"
+  },
+  {
+    "id": 120,
+    "keycode": "RightControl",
+    "disName": "Ctrl",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "515396076032"
+  },
+  {
+    "id": 121,
+    "keycode": "LeftControl",
+    "disName": "Ctrl",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "519691043328"
+  },
+  {
+    "id": 122,
+    "keycode": "RightAlt",
+    "disName": "R-Alt",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "523986010624"
+  },
+  {
+    "id": 123,
+    "keycode": "LeftAlt",
+    "disName": "Alt",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "528280977920"
+  },
+  {
+    "id": 124,
+    "keycode": "LeftMeta",
+    "disName": "L-Meta",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "532575945216"
+  },
+  {
+    "id": 125,
+    "keycode": "LeftCommand",
+    "disName": "L-Command",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "536870912512"
+  },
+  {
+    "id": 126,
+    "keycode": "LeftApple",
+    "disName": "L-Apple",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "541165879808"
+  },
+  {
+    "id": 127,
+    "keycode": "LeftWindows",
+    "disName": "L-WIN",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "545460847104"
+  },
+  {
+    "id": 128,
+    "keycode": "RightMeta",
+    "disName": "R-Meta",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "549755814400"
+  },
+  {
+    "id": 129,
+    "keycode": "RightCommand",
+    "disName": "R-Command",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "554050781696"
+  },
+  {
+    "id": 130,
+    "keycode": "RightApple",
+    "disName": "R-Apple",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "558345748992"
+  },
+  {
+    "id": 131,
+    "keycode": "RightWindows",
+    "disName": "R-WIN",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "562640716288"
+  },
+  {
+    "id": 132,
+    "keycode": "AltGr",
+    "disName": "AltGr",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "566935683584"
+  },
+  {
+    "id": 133,
+    "keycode": "Help",
+    "disName": "Help",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "571230650880"
+  },
+  {
+    "id": 134,
+    "keycode": "Print",
+    "disName": "Print",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "575525618176"
+  },
+  {
+    "id": 135,
+    "keycode": "SysReq",
+    "disName": "SysReq",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "579820585472"
+  },
+  {
+    "id": 136,
+    "keycode": "Break",
+    "disName": "Break",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "584115552768"
+  },
+  {
+    "id": 137,
+    "keycode": "Menu",
+    "disName": "Menu",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "588410520064"
+  },
+  {
+    "id": 138,
+    "keycode": "Mouse0",
+    "disName": "LMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms1.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms3.png",
+    "disName_id": "592705487360"
+  },
+  {
+    "id": 139,
+    "keycode": "Mouse1",
+    "disName": "RMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms4.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms5.png",
+    "disName_id": "597000454656"
+  },
+  {
+    "id": 140,
+    "keycode": "Mouse2",
+    "disName": "MMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms2.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms2.png",
+    "disName_id": "601295421952"
+  },
+  {
+    "id": 141,
+    "keycode": "Forward",
+    "disName": "Forward",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms9.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms9.png",
+    "disName_id": "605590389248"
+  },
+  {
+    "id": 142,
+    "keycode": "Back",
+    "disName": "Back",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms10.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms10.png",
+    "disName_id": "609885356544"
+  },
+  {
+    "id": 143,
+    "keycode": "Mouse5",
+    "disName": "Mouse5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "614180323840"
+  },
+  {
+    "id": 144,
+    "keycode": "Mouse6",
+    "disName": "Mouse6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "618475291136"
+  },
+  {
+    "id": 145,
+    "keycode": "LMB",
+    "disName": "LMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms1.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms3.png",
+    "disName_id": "622770258432"
+  },
+  {
+    "id": 146,
+    "keycode": "RMB",
+    "disName": "RMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms4.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms5.png",
+    "disName_id": "627065225728"
+  },
+  {
+    "id": 147,
+    "keycode": "Shift",
+    "disName": "Shift",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "631360193024"
+  },
+  {
+    "id": 148,
+    "keycode": "PressorPressTab",
+    "disName": "Tab",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "635655160320"
+  },
+  {
+    "id": 149,
+    "keycode": "MMB",
+    "disName": "MMB",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms2.png",
+    "holdIcon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms2.png",
+    "disName_id": "639950127616"
+  },
+  {
+    "id": 150,
+    "keycode": "TapQ",
+    "disName": "Q",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "644245094912"
+  },
+  {
+    "id": 151,
+    "keycode": "HoldQ",
+    "disName": "Q",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "648540062208"
+  },
+  {
+    "id": 152,
+    "keycode": "MutexR",
+    "disName": "R",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "652835029504"
+  },
+  {
+    "id": 153,
+    "keycode": "MutexG",
+    "disName": "G",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "657129996800"
+  },
+  {
+    "id": 154,
+    "keycode": "MutexTab",
+    "disName": "Tab",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "661424964096"
+  },
+  {
+    "id": 155,
+    "keycode": "Holdoraction.interactionsT",
+    "disName": "T",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "665719931392"
+  },
+  {
+    "id": 156,
+    "keycode": "Ctrl",
+    "disName": "Ctrl",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "670014898688"
+  },
+  {
+    "id": 157,
+    "keycode": "Esc",
+    "disName": "Esc",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "674309865984"
+  },
+  {
+    "id": 158,
+    "keycode": "0",
+    "disName": "0",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "678604833280"
+  },
+  {
+    "id": 159,
+    "keycode": "1",
+    "disName": "1",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "682899800576"
+  },
+  {
+    "id": 160,
+    "keycode": "2",
+    "disName": "2",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "687194767872"
+  },
+  {
+    "id": 161,
+    "keycode": "3",
+    "disName": "3",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "691489735168"
+  },
+  {
+    "id": 162,
+    "keycode": "4",
+    "disName": "4",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "695784702464"
+  },
+  {
+    "id": 163,
+    "keycode": "5",
+    "disName": "5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "700079669760"
+  },
+  {
+    "id": 164,
+    "keycode": "6",
+    "disName": "6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "704374637056"
+  },
+  {
+    "id": 165,
+    "keycode": "7",
+    "disName": "7",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "708669604352"
+  },
+  {
+    "id": 166,
+    "keycode": "8",
+    "disName": "8",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "712964571648"
+  },
+  {
+    "id": 167,
+    "keycode": "9",
+    "disName": "9",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "717259538944"
+  },
+  {
+    "id": 168,
+    "keycode": "Num0",
+    "disName": "0",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "721554506240"
+  },
+  {
+    "id": 169,
+    "keycode": "Num1",
+    "disName": "1",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "725849473536"
+  },
+  {
+    "id": 170,
+    "keycode": "Num2",
+    "disName": "2",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "730144440832"
+  },
+  {
+    "id": 171,
+    "keycode": "Num3",
+    "disName": "3",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "734439408128"
+  },
+  {
+    "id": 172,
+    "keycode": "Num4",
+    "disName": "4",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "738734375424"
+  },
+  {
+    "id": 173,
+    "keycode": "Num5",
+    "disName": "5",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "743029342720"
+  },
+  {
+    "id": 174,
+    "keycode": "Num6",
+    "disName": "6",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "747324310016"
+  },
+  {
+    "id": 175,
+    "keycode": "Num7",
+    "disName": "7",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "751619277312"
+  },
+  {
+    "id": 176,
+    "keycode": "Num8",
+    "disName": "8",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "755914244608"
+  },
+  {
+    "id": 177,
+    "keycode": "Num9",
+    "disName": "9",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "760209211904"
+  },
+  {
+    "id": 178,
+    "keycode": "Alt",
+    "disName": "Alt",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "764504179200"
+  },
+  {
+    "id": 179,
+    "keycode": "Control",
+    "disName": "Ctrl",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "768799146496"
+  },
+  {
+    "id": 180,
+    "keycode": "RightCtrl",
+    "disName": "Ctrl",
+    "icon": "",
+    "holdIcon": "",
+    "disName_id": "773094113792"
+  },
+  {
+    "id": 181,
+    "keycode": "Scroll",
+    "disName": "777389081088",
+    "icon": "UI/Icon/GuideIcon/tex_guide_fight_icon_ms8.png",
+    "holdIcon": ""
+  },
+  {
+    "id": 182,
+    "keycode": "Touch#0/Delta",
+    "disName": "781684048384",
+    "icon": "",
+    "holdIcon": ""
+  }
+]

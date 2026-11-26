@@ -1,0 +1,39 @@
+syntax = "proto2";
+
+package cs;
+
+enum EscBgTabType {
+  EscBgTabType_Invalid = 0;
+  EscBgTabType_Default = 1;
+  EscBgTabType_Role = 2;
+  EscBgTabType_Plot = 3;
+  EscBgTabType_Max = 4;
+}
+
+enum EscBgPlayType {
+  EscBgPlayType_Invalid = 0;
+  EscBgPlayType_Cycle = 1;
+  EscBgPlayType_Random = 2;
+  EscBgPlayType_Max = 3;
+}
+
+message EscBackgroundSlotInfo {
+  optional uint32 slot_id = 1;
+  optional uint32 background_id = 2;
+}
+
+message CSSaveEscBackground {
+  optional cs.EscBgTabType tab_type = 1;
+  optional cs.EscBgPlayType play_type = 2;
+  repeated cs.EscBackgroundSlotInfo slots = 3;
+}
+
+message EscBackgrounInfo {
+  optional cs.EscBgTabType tab_type = 1;
+  optional cs.EscBgPlayType play_type = 2;
+  repeated cs.EscBackgroundSlotInfo slots = 3;
+}
+
+message EscBackgroundUnlockInfo {
+  repeated uint32 unlock_bgs = 1;
+}

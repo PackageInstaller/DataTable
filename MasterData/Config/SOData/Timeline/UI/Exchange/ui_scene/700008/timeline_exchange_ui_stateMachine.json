@@ -1,0 +1,67 @@
+{
+  "type": "TimelineStateMachineAssetSOData",
+  "states": [
+    {
+      "stateName": "Front",
+      "loopClipName": "uiidle_f",
+      "guid": "944030de-2d3a-4721-8c45-d759b5049bb4",
+      "position": [
+        60.999969482421875,
+        82.30769348144531
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "Back",
+      "loopClipName": "uiidle_b",
+      "guid": "6ddc7dd2-f7bd-4184-ad65-778e721594bd",
+      "position": [
+        346.923095703125,
+        78.46154022216797
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "None",
+      "loopClipName": "",
+      "guid": "eca3a004-1f83-499a-ae80-22d8663907f9",
+      "position": [
+        374.0,
+        260.0
+      ],
+      "autoNextStateGuid": ""
+    },
+    {
+      "stateName": "FinishOrder",
+      "loopClipName": "uifinish",
+      "guid": "3721d404-4f2e-44b2-9e71-f70c8bf75bfe",
+      "position": [
+        66.0,
+        323.0
+      ],
+      "autoNextStateGuid": ""
+    }
+  ],
+  "transitions": [
+    {
+      "fromStateGuid": "944030de-2d3a-4721-8c45-d759b5049bb4",
+      "toStateGuid": "6ddc7dd2-f7bd-4184-ad65-778e721594bd",
+      "name": "uiftob"
+    },
+    {
+      "fromStateGuid": "6ddc7dd2-f7bd-4184-ad65-778e721594bd",
+      "toStateGuid": "944030de-2d3a-4721-8c45-d759b5049bb4",
+      "name": "uibtof"
+    },
+    {
+      "fromStateGuid": "eca3a004-1f83-499a-ae80-22d8663907f9",
+      "toStateGuid": "944030de-2d3a-4721-8c45-d759b5049bb4",
+      "name": "uiistart"
+    },
+    {
+      "fromStateGuid": "eca3a004-1f83-499a-ae80-22d8663907f9",
+      "toStateGuid": "6ddc7dd2-f7bd-4184-ad65-778e721594bd",
+      "name": "uiftob"
+    }
+  ]
+}

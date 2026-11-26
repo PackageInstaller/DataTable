@@ -1,0 +1,35 @@
+[
+  {
+    "id": 100001,
+    "name": "雷暴",
+    "position": "109|2603|0",
+    "worldId": 100,
+    "openCondi": "2004#1",
+    "closeCondi": "12045#106022#10",
+    "effect": "UI/UIEffect/Map/Fx_Ui_BigMap_MagicShadowEffect_01.prefab",
+    "miniEffect": "UI/UIEffect/Map/Fx_Ui_MiniMap_MagicShadowEffect_01.prefab",
+    "name_id": "429501024567552"
+  },
+  {
+    "id": 100002,
+    "name": "常青迷雾",
+    "position": "-2259|324|0",
+    "worldId": 100,
+    "openCondi": "2004#1",
+    "closeCondi": "12045#106015#63",
+    "effect": "UI/UIEffect/Map/Fx_Ui_BigMap_SmokeEffect_01.prefab",
+    "miniEffect": "UI/UIEffect/Map/Fx_Ui_MiniMap_SmokeEffect_01.prefab",
+    "name_id": "429505319534848"
+  },
+  {
+    "id": 100003,
+    "name": "气旋",
+    "position": "1975|53|0",
+    "worldId": 101,
+    "openCondi": "2004#1",
+    "closeCondi": "2004#999",
+    "effect": "UI/UIEffect/Map/Fx_Ui_BigMap_StormEffect_01.prefab",
+    "miniEffect": "UI/UIEffect/Map/Fx_Ui_MiniMap_StormEffect_01.prefab",
+    "name_id": "429509614502144"
+  }
+]

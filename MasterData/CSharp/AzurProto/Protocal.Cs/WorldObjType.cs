@@ -1,0 +1,84 @@
+using ProtoBuf;
+
+namespace Protocal.Cs;
+
+[ProtoContract]
+public enum WorldObjType
+{
+	[ProtoEnum(Name = "WOT_NONE")]
+	WotNone = 0,
+	[ProtoEnum(Name = "WOT_NPC")]
+	WotNpc = 1,
+	[ProtoEnum(Name = "WOT_ENEMY")]
+	WotEnemy = 2,
+	[ProtoEnum(Name = "WOT_ITEM")]
+	WotItem = 3,
+	[ProtoEnum(Name = "WOT_ENVIRONMENT")]
+	WotEnvironment = 4,
+	[ProtoEnum(Name = "WOT_DESTROY")]
+	WotDestroy = 12,
+	[ProtoEnum(Name = "WOT_PUZZLE_ITEM")]
+	WotPuzzleItem = 13,
+	[ProtoEnum(Name = "WOT_PUZZLE_OBJECT")]
+	WotPuzzleObject = 18,
+	[ProtoEnum(Name = "WOT_Elevator")]
+	WOTElevator = 19,
+	[ProtoEnum(Name = "WOT_TELEPORT_SMALL")]
+	WotTeleportSmall = 21,
+	[ProtoEnum(Name = "WOT_TELEPORT_BIG")]
+	WotTeleportBig = 22,
+	[ProtoEnum(Name = "WOT_TELEPORT_EDGE")]
+	WotTeleportEdge = 23,
+	[ProtoEnum(Name = "WOT_TREASURE_CHEST")]
+	WotTreasureChest = 30,
+	[ProtoEnum(Name = "WOT_PET_EGG")]
+	WotPetEgg = 31,
+	[ProtoEnum(Name = "WOT_OCULUS")]
+	WotOculus = 37,
+	[ProtoEnum(Name = "WOT_MONSTER")]
+	WotMonster = 50,
+	[ProtoEnum(Name = "WOT_RANDOM_MONSTER")]
+	WotRandomMonster = 51,
+	[ProtoEnum(Name = "WOT_CHEST_MONSTER")]
+	WotChestMonster = 52,
+	[ProtoEnum(Name = "WOT_AFFIX_BOSS")]
+	WotAffixBoss = 53,
+	[ProtoEnum(Name = "WOT_INVISIBLE_WALL")]
+	WotInvisibleWall = 71,
+	[ProtoEnum(Name = "WOT_TRIGGER")]
+	WotTrigger = 73,
+	[ProtoEnum(Name = "WOT_PUZZLE")]
+	WotPuzzle = 101,
+	[ProtoEnum(Name = "WOT_PUZZLE_PROPERTY")]
+	WotPuzzleProperty = 161,
+	[ProtoEnum(Name = "WOT_PUZZLE_SKILL")]
+	WotPuzzleSkill = 162,
+	[ProtoEnum(Name = "WOT_PUZZLE_WUMI")]
+	WotPuzzleWumi = 163,
+	[ProtoEnum(Name = "WOT_HOME_ITEM")]
+	WotHomeItem = 201,
+	[ProtoEnum(Name = "WOT_BATTLE_CAMPAIGN")]
+	WotBattleCampaign = 301,
+	[ProtoEnum(Name = "WOT_WORLD_COLLET_BUILD")]
+	WotWorldColletBuild = 302,
+	[ProtoEnum(Name = "WOT_DUNGEON_TELEPORT")]
+	WotDungeonTeleport = 303,
+	[ProtoEnum(Name = "WOT_DUNGEON_REWARD")]
+	WotDungeonReward = 304,
+	[ProtoEnum(Name = "WOT_DUNGEON_DROP_AREA")]
+	WotDungeonDropArea = 305,
+	[ProtoEnum(Name = "WOT_DUNGEON_ACTIVE")]
+	WotDungeonActive = 306,
+	[ProtoEnum(Name = "WOT_RANDOM_TASK_AREA")]
+	WotRandomTaskArea = 307,
+	[ProtoEnum(Name = "WOT_WEEK_BOSS")]
+	WotWeekBoss = 308,
+	[ProtoEnum(Name = "WOT_FISH")]
+	WotFish = 309,
+	[ProtoEnum(Name = "WOT_KIBO_AREA")]
+	WotKiboArea = 500,
+	[ProtoEnum(Name = "WOT_ACTIVE_DOOR")]
+	WotActiveDoor = 600,
+	[ProtoEnum(Name = "WOT_REBORN_DOOR")]
+	WotRebornDoor = 601
+}

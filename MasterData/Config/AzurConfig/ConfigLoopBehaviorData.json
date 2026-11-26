@@ -1,0 +1,2427 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310776/SubSkill/ast_17749257717590000.asset",
+      "localId": 4578653462866262963
+    },
+    "value": {
+      "behaviorIndexStr": "3de68722-1c3d-42f6-be6f-a17075cb993c",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 181,
+      "loopParam": 60,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1692719491,
+      "startFrame": 181,
+      "frameCount": 486,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199005/SubSkill/ast_17755532068280000.asset",
+      "localId": -6679092389223139718
+    },
+    "value": {
+      "behaviorIndexStr": "c1113ce4-7bdf-48ab-9cc6-71badcb086a8",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 82,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1206132843,
+      "startFrame": 82,
+      "frameCount": 95,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/103002/SubSkill/ast_17387498865230000.asset",
+      "localId": 625549414111962455
+    },
+    "value": {
+      "behaviorIndexStr": "9cf9f766-9f5d-4c92-b382-73d4973d2b62",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1881294646,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17569024544980000.asset",
+      "localId": -1572169174777932441
+    },
+    "value": {
+      "behaviorIndexStr": "05ca8a5e-07e9-4961-a91c-b53986801395",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -310291880,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17615493589390000.asset",
+      "localId": 3422326520921604281
+    },
+    "value": {
+      "behaviorIndexStr": "7dbf0bb3-f6cc-42cb-b710-d3eb33e1e3ad",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 60,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -346839560,
+      "startFrame": 60,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108001/SubSkill/ast_17867766970480000.asset",
+      "localId": -8693518950518873342
+    },
+    "value": {
+      "behaviorIndexStr": "6ef4d55a-aaac-4be5-bca3-b977697d5b9c",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 31,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1683149277,
+      "startFrame": 31,
+      "frameCount": 140,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17702932342210000.asset",
+      "localId": -9029696510797615914
+    },
+    "value": {
+      "behaviorIndexStr": "79289b3c-3f99-4d0c-8d36-16f1ea7b374a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 555,
+      "loopParam": 9999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 711627830,
+      "startFrame": 555,
+      "frameCount": 600,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101004/SubSkill/ast_17488612144360000.asset",
+      "localId": -9136836153707859075
+    },
+    "value": {
+      "behaviorIndexStr": "fa558f0e-865e-40f7-ba52-60a240d68f29",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1151847429,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300071/SubSkill/ast_17363325390000000.asset",
+      "localId": -1738674957174609672
+    },
+    "value": {
+      "behaviorIndexStr": "9345d54f-0ece-495e-be38-24555b4098c8",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 100,
+      "loopParam": 9,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -802205687,
+      "startFrame": 100,
+      "frameCount": 200,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199001/SubSkill/ast_17200661104260001.asset",
+      "localId": 5737834581757980969
+    },
+    "value": {
+      "behaviorIndexStr": "785006ea-a5a1-4573-b80f-5910c4d16c49",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 809031330,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310056/SubSkill/ast_17834178196610000.asset",
+      "localId": 631034651504047876
+    },
+    "value": {
+      "behaviorIndexStr": "b5b64f2a-c6ad-4aff-b082-d9f8fc0f5a67",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 25,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1852086482,
+      "startFrame": 25,
+      "frameCount": 9,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107002/SubSkill/ast_17351080710150000.asset",
+      "localId": 6303632316511380319
+    },
+    "value": {
+      "behaviorIndexStr": "cb063dab-6326-4b59-86c3-033d39e0e437",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1022017172,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107003/SubSkill/ast_17870557862510000.asset",
+      "localId": -4556453618008878179
+    },
+    "value": {
+      "behaviorIndexStr": "4469ed46-5d0a-4a89-9e30-6654080f1e3d",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 41,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1606582117,
+      "startFrame": 41,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199002/SubSkill/ast_17867909804610000.asset",
+      "localId": 5678420529805294859
+    },
+    "value": {
+      "behaviorIndexStr": "ce85427d-00cf-4294-80c9-45a0f96412b2",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 31,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 914179442,
+      "startFrame": 31,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108005/SubSkill/ast_17485136233470000.asset",
+      "localId": 4556412845876830437
+    },
+    "value": {
+      "behaviorIndexStr": "092da33a-ea96-4b8c-a131-c424b86d348c",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1974609306,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101014/SubSkill/ast_17865238121910000.asset",
+      "localId": 681770971971466287
+    },
+    "value": {
+      "behaviorIndexStr": "c3a58b24-3fba-4828-af20-46cafd9ab728",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 35,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -165161452,
+      "startFrame": 35,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17615493657040000.asset",
+      "localId": 2694456329723532878
+    },
+    "value": {
+      "behaviorIndexStr": "fd2aa04f-74ba-4236-9041-374943c7a115",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 60,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 841481995,
+      "startFrame": 60,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17864391990640000.asset",
+      "localId": 561809359947512710
+    },
+    "value": {
+      "behaviorIndexStr": "cd3dce94-65d2-4725-b55a-85239df5ed9a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 40,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1472187352,
+      "startFrame": 40,
+      "frameCount": 119,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101004/SubSkill/ast_17490192658500000.asset",
+      "localId": -1373186108719368457
+    },
+    "value": {
+      "behaviorIndexStr": "748f9476-2e42-4ab1-8637-3724bbdc12b0",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -137359848,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109002/SubSkill/ast_17871114429060000.asset",
+      "localId": 4183626007335629883
+    },
+    "value": {
+      "behaviorIndexStr": "bd765125-8661-4c90-b18c-bce8770240a1",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 70,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1877341647,
+      "startFrame": 70,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480159/SubSkill/ast_17781369657320000.asset",
+      "localId": 785912961581271306
+    },
+    "value": {
+      "behaviorIndexStr": "904d50e4-c400-45c5-8fb1-d6641dfbc102",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 8,
+      "loopParam": 100,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1898041679,
+      "startFrame": 8,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109001/SubSkill/ast_17216510469120000.asset",
+      "localId": -2065425172328397222
+    },
+    "value": {
+      "behaviorIndexStr": "ea6c13a9-cd35-4824-a8bd-96e234adbca1",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -476826044,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109002/SubSkill/ast_17218910108360000.asset",
+      "localId": -1407211414106275402
+    },
+    "value": {
+      "behaviorIndexStr": "4b59987d-35b7-4bed-a900-15e79f43874a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 89,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1814797858,
+      "startFrame": 89,
+      "frameCount": 32,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101013/SubSkill/ast_17466056115460000.asset",
+      "localId": 6447448995683798489
+    },
+    "value": {
+      "behaviorIndexStr": "78c2fa5b-3cc9-4f84-8465-1223362b874c",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1924680480,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17562095745930000.asset",
+      "localId": -2388191362075090104
+    },
+    "value": {
+      "behaviorIndexStr": "41c432ef-891b-4481-aa60-ee16df30dadd",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 60,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2089261836,
+      "startFrame": 60,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500096/SubSkill/ast_17739769138280000.asset",
+      "localId": 5991789006576147022
+    },
+    "value": {
+      "behaviorIndexStr": "7c7ca05a-2ffa-4c92-89dc-bb31ef1c446e",
+      "elementList": [],
+      "loopType": "Yoyo",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 113,
+      "loopParam": 6000,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 685596952,
+      "startFrame": 113,
+      "frameCount": 12,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107003/SubSkill/ast_17199194480560000.asset",
+      "localId": -7635628714822436927
+    },
+    "value": {
+      "behaviorIndexStr": "88ada7cf-bbec-4d4c-ac8d-e916e6510e7e",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1046753176,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480147/SubSkill/ast_17633516015880000.asset",
+      "localId": -7068301776896696389
+    },
+    "value": {
+      "behaviorIndexStr": "fe07ed0c-5e41-44a0-9762-f9bdd2c9ead2",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 400,
+      "loopParam": 14,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1208916315,
+      "startFrame": 400,
+      "frameCount": 300,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/111001/SubSkill/ast_17865019601050000.asset",
+      "localId": -5641564557297500081
+    },
+    "value": {
+      "behaviorIndexStr": "6b217c6d-b668-4c4d-8d02-60792049e8be",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 52,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1831218699,
+      "startFrame": 52,
+      "frameCount": 78,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107002/SubSkill/ast_17867020116920000.asset",
+      "localId": -5449072206675375330
+    },
+    "value": {
+      "behaviorIndexStr": "56facfc2-0d82-42b3-9ec4-b38e32b467e4",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 47,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -602932291,
+      "startFrame": 47,
+      "frameCount": 117,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/102001/SubSkill/ast_17199183581520001.asset",
+      "localId": -100941747844852199
+    },
+    "value": {
+      "behaviorIndexStr": "ca426502-1773-42c1-8c11-a96e25ea8619",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1712289118,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17870497103570000.asset",
+      "localId": 5711911392621328520
+    },
+    "value": {
+      "behaviorIndexStr": "1022c8b2-43d9-43ef-855f-24c0afc730c1",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 38,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1592355263,
+      "startFrame": 38,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500039/SubSkill/ast_17789411165130000.asset",
+      "localId": -1846240810012153093
+    },
+    "value": {
+      "behaviorIndexStr": "08f27d0d-4ba6-4033-ae5f-53df848538ac",
+      "elementList": [],
+      "loopType": "Yoyo",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 113,
+      "loopParam": 6000,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1828196177,
+      "startFrame": 113,
+      "frameCount": 12,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109002/SubSkill/ast_17450512016630000.asset",
+      "localId": 780365506784622448
+    },
+    "value": {
+      "behaviorIndexStr": "8ec8fa74-f10b-4264-8441-739dc8a85692",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 89,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -363625627,
+      "startFrame": 89,
+      "frameCount": 32,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/102001/SubSkill/ast_17866753941750000.asset",
+      "localId": -3703983253319342023
+    },
+    "value": {
+      "behaviorIndexStr": "0a25ee2c-8f91-48c9-904c-c10c0a63a462",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 35,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1962919859,
+      "startFrame": 35,
+      "frameCount": 89,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101006/SubSkill/ast_17199175715160001.asset",
+      "localId": 7117905012951339998
+    },
+    "value": {
+      "behaviorIndexStr": "495e1bd9-a291-412a-81e7-e8e0ed43b372",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1690250205,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101008/SubSkill/ast_17615493525400000.asset",
+      "localId": -2477686869891376083
+    },
+    "value": {
+      "behaviorIndexStr": "10f63a3f-a9f8-4849-92b5-0e22ee5932e2",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 60,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 340506890,
+      "startFrame": 60,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101004/SubSkill/ast_17488613808610000.asset",
+      "localId": 3635090528644002058
+    },
+    "value": {
+      "behaviorIndexStr": "ad911c27-902b-4c14-adbf-6c03024c256a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -462525325,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/112001/SubSkill/ast_17420074058440000.asset",
+      "localId": 1072391357556916918
+    },
+    "value": {
+      "behaviorIndexStr": "1e9d1ab4-9e51-4d15-9940-4c3190e9e499",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1935996372,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480177/SubSkill/ast_17813372992220000.asset",
+      "localId": 7841438681225626163
+    },
+    "value": {
+      "behaviorIndexStr": "17f7c814-b53f-411d-963c-0dfb99225569",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 85,
+      "loopParam": 99,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1814448741,
+      "startFrame": 85,
+      "frameCount": 400,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480159/SubSkill/ast_17782362534440000.asset",
+      "localId": -1766289311898905406
+    },
+    "value": {
+      "behaviorIndexStr": "6c49a3b8-6611-4076-ae61-122f04ffed0b",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 7,
+      "loopParam": 100,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -570559266,
+      "startFrame": 7,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/111001/SubSkill/ast_17199180312010001.asset",
+      "localId": -4593143199212925434
+    },
+    "value": {
+      "behaviorIndexStr": "9177b481-cc4d-4186-81dc-40f1d5533b64",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 733618997,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108002/SubSkill/ast_17864401635680000.asset",
+      "localId": -4973026579775898107
+    },
+    "value": {
+      "behaviorIndexStr": "9c555a67-8798-4529-8e00-fbd161b172ce",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 49,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -680861464,
+      "startFrame": 49,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101003/SubSkill/ast_17866237732210000.asset",
+      "localId": 3448738327304079455
+    },
+    "value": {
+      "behaviorIndexStr": "ceb81c8f-9b59-4b80-b69f-33f0c4729672",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 35,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 125809922,
+      "startFrame": 35,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500096/SubSkill/ast_17765179968080000.asset",
+      "localId": -5338999390549634324
+    },
+    "value": {
+      "behaviorIndexStr": "3988524b-c05d-4249-a615-88fb222acf91",
+      "elementList": [],
+      "loopType": "Yoyo",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 113,
+      "loopParam": 6000,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1239281343,
+      "startFrame": 113,
+      "frameCount": 16,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101007/SubSkill/ast_17865199938370000.asset",
+      "localId": -4482796225725957351
+    },
+    "value": {
+      "behaviorIndexStr": "039931f2-a884-4590-adb4-fb4ddbc5efa3",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 96,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1961578068,
+      "startFrame": 96,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/112001/SubSkill/ast_17420074094280000.asset",
+      "localId": -4499801388167095232
+    },
+    "value": {
+      "behaviorIndexStr": "4706d152-dec6-4163-8b38-b7eeee89584e",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -673523070,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101014/SubSkill/ast_17590455444960000.asset",
+      "localId": -762122487924656796
+    },
+    "value": {
+      "behaviorIndexStr": "4c0c6f05-9313-4831-af77-d345e5c0b540",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1117755860,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101010/SubSkill/ast_17351310351640000.asset",
+      "localId": 7929319664859056543
+    },
+    "value": {
+      "behaviorIndexStr": "9d75296f-aeea-4aaa-9bba-a533f1576444",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2128617506,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199005/SubSkill/ast_17727781856340000.asset",
+      "localId": -7288440232926467574
+    },
+    "value": {
+      "behaviorIndexStr": "5ddfc092-65f5-4452-81db-870f13248482",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 185,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1044684526,
+      "startFrame": 185,
+      "frameCount": 95,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108003/SubSkill/ast_17780371473840000.asset",
+      "localId": 1906530979640157679
+    },
+    "value": {
+      "behaviorIndexStr": "c0293016-cf81-4538-956e-9a9d84cf193b",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 88,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 764083466,
+      "startFrame": 88,
+      "frameCount": 120,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108005/SubSkill/ast_17458300014190000.asset",
+      "localId": 3589056331353751924
+    },
+    "value": {
+      "behaviorIndexStr": "37aa9ed5-8e9e-4455-a5a7-7953c696efd0",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 50,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1881196011,
+      "startFrame": 50,
+      "frameCount": 88,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101003/SubSkill/ast_17199120235430001.asset",
+      "localId": 5536486072232622477
+    },
+    "value": {
+      "behaviorIndexStr": "69ffe237-2704-4451-bf64-93813fa70c70",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 235664387,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107001/SubSkill/ast_17866747641900000.asset",
+      "localId": 5931370319407826722
+    },
+    "value": {
+      "behaviorIndexStr": "e5162b6c-58a9-4542-a46e-aba4546c461f",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 44,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 120103453,
+      "startFrame": 44,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101004/SubSkill/ast_17525750123210000.asset",
+      "localId": -2396825660847768883
+    },
+    "value": {
+      "behaviorIndexStr": "08f457ac-2583-47f3-8942-2bec53273f5b",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 75,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1271383580,
+      "startFrame": 75,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199998/SubSkill/ast_17198306683060000.asset",
+      "localId": 3145049757110002776
+    },
+    "value": {
+      "behaviorIndexStr": "78f1bf2f-9021-4846-b0dd-0d9bfe8da293",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1629259253,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199003/SubSkill/ast_17198304345390001.asset",
+      "localId": -301380586038933292
+    },
+    "value": {
+      "behaviorIndexStr": "a85ba7a7-79d0-41b2-9033-99d96ba002e5",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 117,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -705555902,
+      "startFrame": 117,
+      "frameCount": 95,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109002/SubSkill/ast_17216368572210000.asset",
+      "localId": -8116749149761314246
+    },
+    "value": {
+      "behaviorIndexStr": "d9a2f8c6-440f-418a-b809-f9b6507fc349",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1457574036,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/104001/SubSkill/ast_17199186091790001.asset",
+      "localId": 892242789733990628
+    },
+    "value": {
+      "behaviorIndexStr": "8c26f1c3-4dee-4e54-8aa1-5777f16ef4f9",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -342959038,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108001/SubSkill/ast_17199127758040003.asset",
+      "localId": 6499249286739857404
+    },
+    "value": {
+      "behaviorIndexStr": "59eb17c8-a70d-432c-833e-eee7d6a301e7",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 166995558,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/112002/SubSkill/ast_17863656332180000.asset",
+      "localId": -8229288178198165370
+    },
+    "value": {
+      "behaviorIndexStr": "a846e655-b78f-4eed-964a-ac726f460c68",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 40,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -457463463,
+      "startFrame": 40,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199003/SubSkill/ast_17871256556710000.asset",
+      "localId": -2161184953641472378
+    },
+    "value": {
+      "behaviorIndexStr": "ec1d217d-782c-40e1-a457-f61f2285b3f0",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 41,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1552945635,
+      "startFrame": 41,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107002/SubSkill/ast_17332998661370000.asset",
+      "localId": 1637287714332100511
+    },
+    "value": {
+      "behaviorIndexStr": "3af85eec-db1d-427f-aa31-ef2b1418c16c",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1076010486,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/112002/SubSkill/ast_17448945832670000.asset",
+      "localId": 7804022835398716944
+    },
+    "value": {
+      "behaviorIndexStr": "79ced79d-f094-46a8-9c50-b1132b62c89b",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -830362626,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199998/SubSkill/ast_17198306682780001.asset",
+      "localId": -5529055013054147933
+    },
+    "value": {
+      "behaviorIndexStr": "85c5cb33-f331-43a6-b5f3-feb8c58eae51",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1724883983,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199011/SubSkill/ast_17795066804270000.asset",
+      "localId": 7001036858905559165
+    },
+    "value": {
+      "behaviorIndexStr": "3d13b702-e7f6-4f72-8d46-fa704c8780d7",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 729014858,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/112001/SubSkill/ast_17865265551190000.asset",
+      "localId": -8395035847853736903
+    },
+    "value": {
+      "behaviorIndexStr": "2575cc68-fe7f-4b40-8b27-214c5f6930a4",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 38,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2121526038,
+      "startFrame": 38,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/103001/SubSkill/ast_17409875730480000.asset",
+      "localId": 6937485215302499172
+    },
+    "value": {
+      "behaviorIndexStr": "50a926c9-710e-4f54-9e34-8eb2fcdfe63b",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 38068524,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400064/SubSkill/ast_17798686970400000.asset",
+      "localId": 5939515227165943240
+    },
+    "value": {
+      "behaviorIndexStr": "9cadf830-7883-42b2-8e34-fd4e41d80275",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 493,
+      "loopParam": 9999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1137882874,
+      "startFrame": 493,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/600001/SubSkill/ast_17258717466860001.asset",
+      "localId": 4738980114614137042
+    },
+    "value": {
+      "behaviorIndexStr": "9d9b83d1-a838-4986-b083-98d04e4a0f67",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 10,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -934239212,
+      "startFrame": 10,
+      "frameCount": 60,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/107001/SubSkill/ast_17224931167070000.asset",
+      "localId": -3444440775028602908
+    },
+    "value": {
+      "behaviorIndexStr": "9eb50ed5-c604-45b1-b186-455814dfbf0f",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -866534798,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101012/SubSkill/ast_17686169027470000.asset",
+      "localId": 8378895720131463929
+    },
+    "value": {
+      "behaviorIndexStr": "509830e7-33d8-4f49-b92c-30a1c7481c3d",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 372109744,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101010/SubSkill/ast_17865231289890000.asset",
+      "localId": -6207108849583660826
+    },
+    "value": {
+      "behaviorIndexStr": "fe2425a1-be87-48d1-808a-0f6a420a4315",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 51,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 274714731,
+      "startFrame": 51,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591316793580000.asset",
+      "localId": -7769407809805743380
+    },
+    "value": {
+      "behaviorIndexStr": "71f615af-2565-44f3-ad7a-1ac96dcd7bd7",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 606,
+      "loopParam": 26,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 978920212,
+      "startFrame": 606,
+      "frameCount": 60,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Item/480151/SubSkill/ast_17637996948360000.asset",
+      "localId": -225190975647417264
+    },
+    "value": {
+      "behaviorIndexStr": "3c8c508f-4b4a-4ccc-9dde-77ecf79138e2",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 90,
+      "loopParam": 4,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1595101445,
+      "startFrame": 90,
+      "frameCount": 180,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108005/SubSkill/ast_17864302131150000.asset",
+      "localId": -4496536409785232829
+    },
+    "value": {
+      "behaviorIndexStr": "1a1f6b52-0506-4e5c-94b5-8c41f1df29b8",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 50,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1580662034,
+      "startFrame": 50,
+      "frameCount": 99,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199001/SubSkill/ast_17867612973830000.asset",
+      "localId": 3784410204316902597
+    },
+    "value": {
+      "behaviorIndexStr": "08ba780a-da6d-48d1-b8a1-03fca5bfd8bc",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 31,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 578791704,
+      "startFrame": 31,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17664814550850000.asset",
+      "localId": 184592088109126736
+    },
+    "value": {
+      "behaviorIndexStr": "4c0cb257-3c8c-430f-8000-1c16984ac0f5",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 274,
+      "loopParam": 2,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -405617675,
+      "startFrame": 274,
+      "frameCount": 108,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400064/SubSkill/ast_17537928289740000.asset",
+      "localId": 339940311070347995
+    },
+    "value": {
+      "behaviorIndexStr": "7a1cba9d-7837-4d0b-8bd0-75b0920c98c0",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 275,
+      "loopParam": 3,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -354181593,
+      "startFrame": 275,
+      "frameCount": 330,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/102001/SubSkill/ast_17199183581590000.asset",
+      "localId": 8548330617455351820
+    },
+    "value": {
+      "behaviorIndexStr": "063f71b7-0dda-4df1-a4df-9c32ae00e6f7",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 710694536,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108003/SubSkill/ast_17866932161900000.asset",
+      "localId": 5352643188063478085
+    },
+    "value": {
+      "behaviorIndexStr": "4188afe6-4c08-4fe2-aadc-bae48d94f57a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 31,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -691842934,
+      "startFrame": 31,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199003/SubSkill/ast_17198304350050001.asset",
+      "localId": 4168109393156857464
+    },
+    "value": {
+      "behaviorIndexStr": "b412e342-7303-4e35-aef1-ca6c8bf544ef",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1395335561,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199002/SubSkill/ast_17200659804120003.asset",
+      "localId": 2124565333436839310
+    },
+    "value": {
+      "behaviorIndexStr": "81dc21a7-98ee-4627-965a-3307ad5438fb",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1104643830,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400064/SubSkill/ast_17798686970400000.asset",
+      "localId": -2202200176138023629
+    },
+    "value": {
+      "behaviorIndexStr": "32f37f75-e870-4615-a3ed-329fc513aa7a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 287,
+      "loopParam": 13,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1772408684,
+      "startFrame": 287,
+      "frameCount": 64,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400064/SubSkill/ast_17537853392510000.asset",
+      "localId": -1876005029240710113
+    },
+    "value": {
+      "behaviorIndexStr": "e31ce534-6334-4d6b-8524-145218067e4a",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 369,
+      "loopParam": 9999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1501268134,
+      "startFrame": 369,
+      "frameCount": 240,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101007/SubSkill/ast_17199179082820001.asset",
+      "localId": 1330848729987019575
+    },
+    "value": {
+      "behaviorIndexStr": "66e41525-8692-4da9-a883-5809d0669676",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1989665201,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199012/SubSkill/ast_17770128399070000.asset",
+      "localId": -7454726673430764560
+    },
+    "value": {
+      "behaviorIndexStr": "793ec06a-e277-4454-81c6-ed8570bdf796",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -499126119,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109002/SubSkill/ast_17198286803610001.asset",
+      "localId": -5853698641992490036
+    },
+    "value": {
+      "behaviorIndexStr": "8f90442c-c7a6-436b-8db6-2993bad84c90",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 501071220,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108003/SubSkill/ast_17199129038390002.asset",
+      "localId": -712070112238426170
+    },
+    "value": {
+      "behaviorIndexStr": "c28e40a6-7300-4d88-91c6-70298c869430",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 348214861,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/103002/SubSkill/ast_17865025453330000.asset",
+      "localId": 3830280750001439180
+    },
+    "value": {
+      "behaviorIndexStr": "ad8bf7c6-9423-49b4-a18b-7ce1ef974d78",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 55,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2041623264,
+      "startFrame": 55,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199005/SubSkill/ast_17756167822660000.asset",
+      "localId": 5320644367569549587
+    },
+    "value": {
+      "behaviorIndexStr": "6c17c509-f60d-420c-8a69-ee9d99244927",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -611366148,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500096/SubSkill/ast_17766793724050000.asset",
+      "localId": -6646154774959962417
+    },
+    "value": {
+      "behaviorIndexStr": "3d774d66-20b5-4767-93e0-6f1f29a466d1",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 100,
+      "loopParam": 9,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -40163893,
+      "startFrame": 100,
+      "frameCount": 200,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/103002/SubSkill/ast_17470216957840000.asset",
+      "localId": 5059577010965514153
+    },
+    "value": {
+      "behaviorIndexStr": "79a30b89-50da-4746-ad15-604b3dd3bb79",
+      "elementList": [],
+      "loopType": "Incremental",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 0,
+      "loopParam": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 171820877,
+      "startFrame": 0,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/101004/SubSkill/ast_17198256298760001.asset",
+      "localId": 5772544287150751686
+    },
+    "value": {
+      "behaviorIndexStr": "6c4c7a35-f42e-4f54-af3e-44c8614158b8",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 135,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 99700127,
+      "startFrame": 135,
+      "frameCount": 59,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199008/SubSkill/ast_17563535440630000.asset",
+      "localId": 778778591944080203
+    },
+    "value": {
+      "behaviorIndexStr": "3a3c32c2-5f14-492d-86be-091ee1a159cc",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 31,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2107444629,
+      "startFrame": 31,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/109001/SubSkill/ast_17854069529770000.asset",
+      "localId": -5445204246543315742
+    },
+    "value": {
+      "behaviorIndexStr": "9a1030ba-0c3f-46c2-86a1-0d2471de96ed",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 34,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 708145829,
+      "startFrame": 34,
+      "frameCount": 118,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/108003/SubSkill/ast_17199129034970001.asset",
+      "localId": 6418290989231223237
+    },
+    "value": {
+      "behaviorIndexStr": "8dd8a7d0-0581-4478-af57-0217206922a5",
+      "elementList": [],
+      "loopType": "Restart",
+      "targetExecutionEnvironment": "AllClient",
+      "goToFrame": 88,
+      "loopParam": 999,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -606995979,
+      "startFrame": 88,
+      "frameCount": 120,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigLoopBehaviorData"
+    }
+  }
+]

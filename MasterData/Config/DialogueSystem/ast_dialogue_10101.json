@@ -1,0 +1,85 @@
+{
+    "rootNodeId": -3823174,
+    "dialogueType": "dialogue_timeline",
+    "nodes": {
+        "-3817506": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "id": 10101,
+                    "cameraCover": true,
+                    "useDefault": false,
+                    "xAxis": 180,
+                    "yAxis": 0,
+                    "blendTime": 2000,
+                    "actors": [
+                        {
+                            "path": "pre_prologue_sc01/assets/位移/位移希夫利亚/pre_human_girl_symphoria (1)",
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        },
+                        {
+                            "path": "pre_prologue_sc01/assets/希夫利亚/pre_human_girl_symphoria (1)",
+                            "actorRemark": "玩家",
+                            "actorType": "actor3DPlayer"
+                        }
+                    ],
+                    "luaScriptPath": "action.timelineAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -3823174
+            ],
+            "nextNodeIdList": [],
+            "id": -3817506,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-3823174": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -3817506
+            ],
+            "id": -3823174,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 200144,
+            "actorSubType": "enemy",
+            "actorRemark": "沙雕",
+            "actorType": "actor3DBattle"
+        },
+        {
+            "actorRemark": "玩家",
+            "actorType": "actor3DPlayer"
+        },
+        {
+            "actorNpcId": 1003,
+            "isSpecialNPC": false,
+            "specialActorNpcType": 0,
+            "actorRemark": "艾比_1003",
+            "actorType": "actor3DNpc"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false,
+            "canControl": false
+        }
+    }
+}

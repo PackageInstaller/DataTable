@@ -1,0 +1,26 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310056/SubSkill/ast_17536981176530000.asset",
+      "localId": -3119178775146025865
+    },
+    "value": {
+      "behaviorIndexStr": "25f91cbd-2aee-4c6c-a77f-dd50c06d6078",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -432707565,
+      "startFrame": 90,
+      "frameCount": 150,
+      "independentSkillGroup": 0,
+      "hitForce": 5.0,
+      "hitUpwardForce": 6.0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigCollisionForceBehaviorData"
+    }
+  }
+]

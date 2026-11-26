@@ -1,0 +1,132 @@
+{
+    "rootNodeId": -1497196,
+    "dialogueType": "dialogue_text",
+    "nodes": {
+        "-1497196": {
+            "prevNodeIdList": [],
+            "nextNodeIdList": [
+                -1497222
+            ],
+            "id": -1497196,
+            "nodeType": "startNode",
+            "luaScriptPath": "core.node.startNode"
+        },
+        "-1497222": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "sceneId": "2001",
+                    "cameraStartPos": {
+                        "x": 3730.89990234375,
+                        "y": 121.900001525879,
+                        "z": 4353.7998046875
+                    },
+                    "cameraStartEuler": {
+                        "x": 41.6199989318848,
+                        "y": 287.570007324219,
+                        "z": 0.0
+                    },
+                    "fov": 60.0,
+                    "luaScriptPath": "action.sceneAction",
+                    "delayTime": 0,
+                    "canSkip": true
+                }
+            ],
+            "prevNodeIdList": [
+                -1497196
+            ],
+            "nextNodeIdList": [
+                -1635666
+            ],
+            "id": -1497222,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        },
+        "-1635666": {
+            "delayTime": 0,
+            "clickEventEnabled": true,
+            "actions": [
+                {
+                    "startPos": {
+                        "x": 3716.69995117188,
+                        "y": 105.440002441406,
+                        "z": 4356.75
+                    },
+                    "startEuler": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "targetPos": {
+                        "x": 3716.69995117188,
+                        "y": 104.690002441406,
+                        "z": 4372.16015625
+                    },
+                    "targetEuler": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "endRotateTime": 0,
+                    "actorName": "",
+                    "moveAniName": "FastRun",
+                    "moveEndAniName": "None",
+                    "ignoreNavMesh": false,
+                    "speed": 2.5,
+                    "actorType": "",
+                    "actors": [
+                        {
+                            "actorRemark": "西芙莉雅",
+                            "actorType": "actor3D"
+                        }
+                    ],
+                    "luaScriptPath": "action.actor3DMoveAction",
+                    "delayTime": 0,
+                    "canSkip": false
+                }
+            ],
+            "prevNodeIdList": [
+                -1497222
+            ],
+            "nextNodeIdList": [],
+            "id": -1635666,
+            "nodeType": "actionNode",
+            "luaScriptPath": "core.node.actionNode"
+        }
+    },
+    "actors": [
+        {
+            "actorRoleId": 104005,
+            "actorDefaultAniName": "None",
+            "actorDefaultFaceAniName": "None",
+            "actorStartPos": {
+                "x": 3716.69995117188,
+                "y": 105.440002441406,
+                "z": 4356.75
+            },
+            "actorStartEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isActive": true,
+            "actorRemark": "西芙莉雅",
+            "actorType": "actor3D"
+        }
+    ],
+    "variableInfos": [],
+    "variableMessageInfos": [],
+    "globalSettings": {
+        "DialogueSetting": {
+            "needClickNext": true,
+            "dialogueDelayEndTime": 0,
+            "dialogWriter3D": false,
+            "enableCameraDefaultMove": true
+        },
+        "GeneralSetting": {
+            "allowSkipAll": true,
+            "showBlackMask": false
+        }
+    }
+}

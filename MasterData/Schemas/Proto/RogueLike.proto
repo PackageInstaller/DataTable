@@ -1,0 +1,475 @@
+syntax = "proto2";
+
+package cs;
+
+import "ExOptions.proto";
+import "CommonMsg.proto";
+import "Pet.proto";
+import "CSCore.proto";
+import "DungeonCore.proto";
+import "google/protobuf/field_mask.proto";
+
+enum RogueGraphNodeType {
+  RGNT_NORMAL = 0;
+  RGNT_BEGIN = 1;
+  RGNT_END = 2;
+}
+
+enum RogueNodeType {
+  RGT_SHOP = 0;
+  RGT_BATTLE = 1;
+  RGT_RELEX = 2;
+  RGT_CONDITION = 3;
+  RGT_RANDOM = 4;
+  RGT_NODEGROUP = 5;
+  RGT_COUNT = 6;
+}
+
+enum RogueDungeonState {
+  RDS_NONE = 0;
+  RDS_BEFORE = 1;
+  RDS_CHOSENB = 2;
+  RDS_AFTER = 3;
+  RDS_CHOSENA = 4;
+}
+
+enum RogueSelectionType {
+  RST_NORMAL = 0;
+  RST_SHOP = 1;
+  RST_CARP = 2;
+}
+
+enum RogueRewardType {
+  RogueReward_Dragon = 1;
+  RogueReward_Gather = 2;
+  RogueReward_Score_Normal = 3;
+}
+
+enum ENUM_ROGUELIKE_EVENT_STATUS_TYPE {
+  eROGUELIKE_ES_TYPE_NONE = 0;
+  eROGUELIKE_ES_TYPE_RUNNING = 1;
+  eROGUELIKE_ES_TYPE_SUCCESS = 2;
+}
+
+enum ENUM_ROGUELIKE_EVENT_EFFECT_TYPE {
+  eROGLK_EFCT_NONE = 0;
+  eROGLK_EFCT_ROUND_ITEM_NUM = 1;
+  eROGLK_EFCT_ROUND_DRAGON_ACTIVE = 2;
+  eROGLK_EFCT_SHOP_DISCOUNT = 3;
+  eROGLK_EFCT_ADD_ENEMY_BUFF = 4;
+  eROGLK_EFCT_ADD_MY_BUFF = 5;
+  eROGLK_EFCT_CURRENCY_UP_PR = 6;
+  eROGLK_EFCT_BEGIN_NODE_CURRENCY_GIVE = 7;
+  eROGLK_EFCT_SKILL_COIN_UP_PR = 8;
+  eROGLK_EFCT_HP_FREE = 9;
+  eROGLK_EFCT_SELECTION_REFRESH = 10;
+  eROGLK_EFCT_NODE_EXTRA_CURRENCY = 11;
+  eROGLK_EFCT_DRAGON_EXTRA_SELECTION = 12;
+  eROGLK_EFCT_QUALITY_CARP_PROB_INC = 13;
+  eROGLK_EFCT_SHOP_EXTRA_COUNT = 14;
+  eROGLK_EFCT_SHOP_DRAGON_UNLOCK = 15;
+  eROGLK_EFCT_DRAGON_OBTAIN_CARP = 16;
+  eROGLK_EFCT_MAX = 20;
+}
+
+enum ENUM_ROGUELIKE_REWARD_SELECT_FLAG {
+  eROGLK_RSF_NORMAL = 0;
+  eROGLK_RSF_SELECT = 1;
+  eROGLK_RSF_REFRESH = 10;
+}
+
+enum ENUM_ROGUELIKE_EVENT_TYPE {
+  eROGLK_ET_IDLE = -1;
+  eROGLK_ET_NONE = 0;
+  eROGLK_ET_ENTER_BATTLE = 1;
+  eROGLK_ET_RAND_EVENT = 2;
+  eROGLK_ET_RAND_WEIGHT_EVENT = 3;
+  eROGLK_ET_ROUND_ITEM_NUM = 4;
+  eROGLK_ET_ROUND_DRAGON_ACTIVE = 5;
+  eROGLK_ET_HAVE_CARP_CURRENCY_NUM = 6;
+  eROGLK_ET_RAND_UNACTIVE_DRAGON_GIVE_CARP = 7;
+  eROGLK_ET_RAND_GIVE_DRAGON = 8;
+  eROGLK_ET_RAND_GIVE_DRAGON_SELECT = 9;
+  eROGLK_ET_RAND_LOSE_DARGON = 10;
+  eROGLK_ET_RAND_LOSE_DARGON_SELECT = 11;
+  eROGLK_ET_RAND_GIVE_QUALITY_CARP = 12;
+  eROGLK_ET_RAND_GIVE_QUALITY_CARP_SELECT = 13;
+  eROGLK_ET_RAND_LOSE_QUALITY_CARP = 14;
+  eROGLK_ET_RAND_LOSE_QUALITY_CARP_SELECCT = 15;
+  eROGLK_ET_UNACTIVE_DRAGON_RAND_GIVE_CARP = 16;
+  eROGLK_ET_GIVE_CURRENCY = 17;
+  eROGLK_ET_LOSE_CURRENCY = 18;
+  eROGLK_ET_SHOP_DISCOUNT = 19;
+  eROGLK_ET_ADD_BUFF_TOME = 20;
+  eROGLK_ET_ADD_BUFF_TOENEMY = 21;
+  eROGLK_ET_RAND_GIVE_TYPE_CARP = 22;
+  eROGLK_ET_RAND_GIVE_TYPE_CARP_SELECT = 23;
+  eROGLK_ET_RAND_LOSE_TYPE_CARP = 24;
+  eROGLK_ET_RAND_LOSE_TYPE_CARP_SELECCT = 25;
+  eROGLK_ET_RAND_GIVE_CARP_BY_QLT_WT = 26;
+  eROGLK_ET_RAND_GIVE_CARP_BY_QLT_WT_SELECT = 27;
+  eROGLK_ET_RAND_LOSE_CARP_BY_QLT_WT = 28;
+  eROGLK_ET_RAND_LOSE_CARP_BY_QLT_WT_SELECT = 29;
+  eROGLK_ET_NODE_CURRENCY_UP_BY_PR = 101;
+  eROGLK_ET_BEIGN_NODE_GIVE_CURRENCY = 102;
+  eROGLK_ET_NODE_SKILL_COIN_UP_BY_PR = 103;
+  eROGLK_ET_CHILL_NODE_HP_FREE = 104;
+  eROGLK_ET_SELECTION_REFRESH = 105;
+  eROGLK_ET_SPECIFIC_NODE_FINISH_CURRENCY = 106;
+  eROGLK_ET_DRAGON_ACT_EXTRA_SELECTION = 107;
+  eROGLK_ET_QUALITY_CARP_DROP_INC_BY_PY = 108;
+  eROGLK_ET_CARP_SHOP_EXTRA_COUNT = 109;
+  eROGLK_ET_DRAGON_OBTAIN_SPECIFIC_CARP = 110;
+  eROGLK_ET_UNLOCK_DRAGON_SHOP = 111;
+  eROGLK_ET_MAX = 112;
+}
+
+message RefreshInfo {
+  optional uint32 id = 1;
+  optional uint32 times = 2;
+}
+
+message RefreshData {
+  optional cs.RogueSelectionType type = 1;
+  repeated cs.RefreshInfo infos = 2;
+}
+
+message NodeData {
+  optional uint32 node_uid = 1;
+  optional uint32 node_id = 2;
+  optional uint32 dungeon_id = 3;
+  repeated uint32 pre_nodes = 4;
+  repeated uint32 next_nodes = 5;
+  optional uint32 state = 6;
+  optional cs.RogueDungeonState dungeon_state = 7;
+  optional uint32 floor_duration = 8;
+  optional uint32 bi_sign = 9;
+  optional uint32 route_id = 10;
+  optional uint32 node_key = 11;
+  optional uint32 runtime_level = 12;
+  repeated cs.RefreshData refresh_data = 13;
+}
+
+message GraphData {
+  optional uint32 rogue_id = 1;
+  optional uint32 graph_id = 2;
+  optional uint32 curr_uid = 3;
+  optional uint32 begin_uid = 4;
+  optional uint32 end_uid = 5;
+  repeated cs.NodeData node_datas = 6;
+  optional uint32 level = 7;
+  optional uint32 rogue_uid = 8;
+  optional uint32 play_id = 9;
+}
+
+message RogueLikeDragonInfo {
+  optional uint32 dragon_id = 1;
+  optional bool is_active = 2;
+  optional uint32 active_level = 3;
+}
+
+message RogueLikeCurrency {
+  optional uint32 currency_id = 1;
+  optional uint32 currency_num = 2;
+}
+
+message CarpDragonRewardCell {
+  optional uint32 id = 1;
+  optional uint32 type = 2;
+}
+
+message RogueLikeSelectRewardCache {
+  repeated cs.CarpDragonRewardCell add_rewards = 1;
+  repeated cs.CarpDragonRewardCell remove_rewards = 2;
+  optional bool is_event_running = 3;
+  optional uint32 event_effect_id = 4;
+}
+
+message RogueLikeCarpDragonData {
+  repeated uint32 carp_ids = 1;
+  repeated cs.RogueLikeDragonInfo dragons = 2;
+  repeated cs.RogueLikeCurrency currencys = 3;
+  optional cs.RogueLikeSelectRewardCache select_cache = 4;
+}
+
+message SCRogueLikeCarpDragonSync {
+  optional cs.RogueLikeCarpDragonData carp_dragon_data = 1;
+}
+
+message SCRogueLikeCarpDragonReward {
+  repeated cs.CarpDragonRewardCell rewards = 1;
+  optional int32 select_flag = 2;
+}
+
+message CSRogueLikeCarpDragonRwdSelectReq {
+  optional uint32 id = 1;
+  optional uint32 type = 2;
+}
+
+message SCRogueLikeCarpDragonRwdSelectRsp {
+  optional uint32 id = 1;
+  optional uint32 type = 2;
+  optional int32 err_code = 3;
+  optional bool is_event_running = 4;
+  optional bool is_remove = 5;
+}
+
+message RogueLikeEventEfctInfo {
+  optional uint32 effect_type = 1;
+  repeated int32 effect_params = 2;
+  optional int32 pros_param = 3;
+}
+
+message RogueLikeEventEffects {
+  repeated cs.RogueLikeEventEfctInfo effect_list = 1;
+}
+
+message RogueLikeEvent {
+  optional uint32 cur_gatherid = 1;
+  optional uint32 cur_event_id = 2;
+  optional uint32 cur_event_efct_idx = 3;
+  repeated uint32 cur_finished_eventefctid_list = 4;
+  optional uint32 cur_emergencies_gather_id = 5;
+  repeated uint32 finished_gatherids = 9;
+  optional cs.RogueLikeEventEffects effects = 10;
+  optional float discount = 11;
+}
+
+message SCRogueLikeEventSync {
+  optional cs.RogueLikeEvent event_data = 1;
+}
+
+message CSRogueLikeEventSelectReq {
+  optional uint32 gather_id = 1;
+  optional uint32 event_id = 2;
+}
+
+message SCRogueLikeEventSelectRsp {
+  repeated cs.CarpDragonRewardCell add_rewards = 1;
+  repeated cs.CarpDragonRewardCell remove_rewards = 2;
+  optional int32 select_flag = 3;
+  repeated cs.RogueLikeCurrency add_currencys = 4;
+  repeated cs.RogueLikeCurrency remove_currencys = 5;
+  optional uint32 effect_case_type = 6;
+  optional uint32 effect_case_id = 7;
+  optional uint32 event_status = 8;
+  optional uint32 next_content_id = 9;
+}
+
+message CSRogueLikeEventTriggerNextReq {
+  optional uint32 event_id = 1;
+}
+
+message SCRogueGraphInfoSync {
+  optional cs.GraphData graph_data = 1;
+}
+
+message SCRogueGraphInfoUpdate {
+  required cs.GraphData graph_data = 1;
+}
+
+message CSRogueLikeRecoverHero {
+  optional uint64 hero_guid = 1;
+}
+
+message SCRogueGraphExtraInfoSync {
+  optional uint32 rogue_id = 1;
+  optional uint32 graph_id = 2;
+  optional uint32 max_difficulty_static = 3;
+  repeated uint32 rogue_ids = 4;
+  optional uint32 state = 5;
+  repeated uint32 skills = 6;
+  optional uint32 max_difficulty_rotate = 7;
+  optional uint32 turn_id = 8;
+  optional uint32 end_time = 9;
+}
+
+message SCRogueLikeHeroInfoSync {
+  repeated cs.HeroItemInfo heros = 2;
+  repeated cs.PetbaseInfo pets = 3;
+}
+
+message CSRogueLikeCreateRogue {
+  optional uint32 rogue_id = 1;
+  optional uint64 control = 2;
+  repeated cs.CSWearPet heros = 3;
+  optional bool force = 4;
+}
+
+message CSRogueTeam {
+  optional uint64 control = 1;
+  repeated cs.CSWearPet members = 2;
+}
+
+message CSRogueLikeEnterRoom {
+  optional uint32 node_uid = 1;
+}
+
+message CSRogueLikeCreateGroup {
+  repeated uint64 hero_uids = 1;
+}
+
+message CSRogueLikeShopInfo {
+  optional uint32 npc_id = 1;
+  optional uint32 npc_guid = 2;
+}
+
+message SCRogueLikeShopInfo {
+  repeated uint32 carp_ids = 1;
+  repeated uint32 buy_carps = 2;
+  optional uint32 npc_id = 3;
+  optional uint32 npc_guid = 4;
+}
+
+message CSRogueLikeBuy {
+  repeated uint32 carp_ids = 1;
+}
+
+message SCRogueLikeBuy {
+  repeated uint32 carp_ids = 1;
+}
+
+message SCRogueLikeDungeonEndSync {
+  optional uint32 type = 1;
+  optional uint32 succ = 2;
+  optional uint32 integral = 3;
+  optional cs.Rewards rewards = 4;
+  repeated uint32 carps = 5;
+  repeated uint32 dragons = 6;
+}
+
+message RogueLikeBox {
+  optional uint32 box_id = 1;
+  optional uint32 box_lv = 2;
+  optional uint32 event_id = 3;
+}
+
+message SCRogueLikeBoxSync {
+  repeated cs.RogueLikeBox boxes = 1;
+}
+
+message RogueStatusResultInfo {
+  optional uint32 event_id = 1;
+  optional cs.RogueDungeonState event_type = 2;
+  repeated uint32 choose_ids = 3;
+}
+
+message RogueStatusResultData {
+  repeated cs.RogueStatusResultInfo events = 1;
+}
+
+message RogueEventResultInfo {
+  optional uint32 gather_id = 1;
+  repeated uint32 event_ids = 2;
+}
+
+message RogueEventRoomInfo {
+  optional uint32 node_uid = 1;
+  optional uint32 dungeon_id = 2;
+  repeated cs.RogueEventResultInfo events = 3;
+}
+
+message RogueEventRoomData {
+  repeated cs.RogueEventRoomInfo rooms = 1;
+}
+
+message RogueCarpData {
+  optional uint32 item_id = 1;
+}
+
+message RogueDragonData {
+  optional uint32 item_id = 1;
+  optional uint32 item_level = 2;
+}
+
+message RogueItemSync {
+  repeated cs.RogueDragonData dragon_data = 1;
+}
+
+message RogueGatherSync {
+  repeated uint32 gather_id = 1;
+}
+
+message RogueRewardRecordSync {
+  repeated uint32 reward_id = 1;
+}
+
+message CSRogueLikeRewardReq {
+  optional uint32 reward_type = 1;
+}
+
+message CSRogueLikeRewardSingleReq {
+  optional uint32 reward_id = 1;
+}
+
+message RogueLikeScore {
+  optional uint32 score_type = 1;
+  optional uint32 score_value = 2;
+}
+
+message RogueLikeScoreSync {
+  repeated cs.RogueLikeScore score = 1;
+}
+
+message RogueLikeScoreRewardRefreshNtf {
+  optional uint32 time_type = 1;
+  optional uint32 score_type = 2;
+  optional uint64 time_stamp = 3;
+  optional bool is_new = 4;
+}
+
+message RogueRefreshhSelection {
+  optional uint32 type = 1;
+  optional uint32 npc_id = 2;
+  optional uint32 npc_guid = 3;
+}
+
+message RogueRealTimeCarpWeightUnit {
+  optional uint32 carp_type = 1;
+  optional uint32 carp_weight = 2;
+}
+
+message RogueRealTimeCarpWeight {
+  repeated cs.RogueRealTimeCarpWeightUnit detail = 1;
+}
+
+message RogueCommonRewardRedpoint {
+  repeated uint32 points = 1;
+}
+
+message RogueDungeonResumeData {
+  optional uint32 mode = 1;
+  optional string internal_key = 2;
+}
+
+message DungeonSummaryData {
+  optional uint32 id = 1;
+  optional uint32 current_difficulty = 2;
+}
+
+message DungeonLogicData {
+  optional cs.SCRogueLikeEventSync event_sync = 1;
+  optional cs.SCRogueLikeEventSelectRsp event_select = 2;
+  optional cs.GraphData graph_data = 3;
+}
+
+message DungeonStorageData {
+  optional uint32 mode = 1;
+  optional string internal_key = 2;
+  optional cs.DungeonSummaryData dungeon_summary = 3;
+  optional cs.DungeonLogicData dungeon_logic = 4;
+}
+
+message RogueDungeonStorageSingleDataSync {
+  optional uint32 mode = 1;
+  optional string internal_key = 2;
+  optional cs.DungeonSummaryData summary_data = 3;
+}
+
+message RogueDungeonStorageDataSync {
+  repeated cs.RogueDungeonStorageSingleDataSync dungeon_summary = 1;
+}
+
+message DungeonStorageDataWrapper {
+  repeated cs.DungeonStorageData data = 1;
+}

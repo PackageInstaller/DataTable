@@ -1,0 +1,18 @@
+return {
+id=201, 
+ playModule="MainCity", 
+ isBigWorld=true, 
+ bgm="Play_Music_City_XUANJI", 
+ amb="Play_SFX_World_AMB_Pad_City_XUANJI", 
+ meshCombine=1, 
+ artScene="unity_xuanjicity_art", 
+ navMesh="NavMesh/ast_navmesh_unity_xuanjicity_art.asset", 
+ enableAStarPathfind=false, 
+ map={offset={x=4163.5, y=4229}, zRot=180, mapSize={x=400, y=400}, imgSize={x=1024, y=1024}, miniMap="UI/Texture/MiniMap/tex_miniMap_201000.png", bigMap="UI/Texture/MiniMap/tex_miniMap_201000.png"}, 
+ camera={screenY=0.5, screenX=0.5, cameraDistance=3, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=15, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-70, maxValue=90}, horizontal={value=180, maxSpeed=300, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ borthPos={{position={x=4207.18, y=0.167, z=4201.13}, rotation={x=0, y=0, z=0}}}, 
+ transferPos={{position={x=4157.675, y=9.662, z=4199.814}, rotation={x=0, y=90, z=0}}}, 
+ borthRandomPos={{position={x=4225.642, y=2.463, z=4188.943}, rotation={x=0, y=7.178, z=0}}, {position={x=4213.729, y=0.973, z=4194.651}, rotation={x=0, y=0, z=0}}, {position={x=4242.63, y=0.106, z=4207.29}, rotation={x=0, y=204.139, z=0}}, {position={x=4204.154, y=3.876, z=4225.72}, rotation={x=0, y=92.898, z=0}}}, 
+ standPos={{position={x=4224.75, y=2.439, z=4188.63}, rotation={x=0, y=16.684, z=0}}, {position={x=4194.99, y=0.736, z=4189.98}, rotation={x=0, y=0, z=0}}, {position={x=4248.35, y=0.108, z=4202.98}, rotation={x=0, y=0, z=0}}, {position={x=4203.28, y=3.876, z=4225.36}, rotation={x=0, y=92.898, z=0}}, {position={x=4193.05, y=0.107, z=4198.23}, rotation={x=0, y=0, z=0}}, {position={x=4231.82, y=0.106, z=4195.1}, rotation={x=0, y=0, z=0}}, {position={x=4182.46, y=0.106, z=4196.24}, rotation={x=0, y=180, z=0}}, {position={x=4193.846, y=0.11, z=4205.215}, rotation={x=0, y=0, z=0}}, {position={x=4215.29, y=0.106, z=4207.66}, rotation={x=0, y=0, z=0}}}, 
+ blockSize={x=50, y=0, z=0}, 
+ additionPrefab={}}

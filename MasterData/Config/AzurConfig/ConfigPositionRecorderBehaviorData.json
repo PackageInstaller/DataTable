@@ -1,0 +1,2594 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17872963451070000.asset",
+      "localId": 4317149073807294519
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "SpawnPoint",
+      "behaviorIndexStr": "c43f06c6-caf6-4a68-a068-d1953331fb7c",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SpawnLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 134934238,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/300032/SubSkill/ast_17198205079780001.asset",
+      "localId": -8449027908499422469
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -15.0,
+        3.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "SourcePos",
+      "behaviorIndexStr": "e995b518-4d04-4fae-a1ec-58c3942c9a2a",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1478464530,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310910/SubSkill/ast_17867134589360000.asset",
+      "localId": -7085629010130523142
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "05bad6dd-1fc5-4575-941c-68919c7a1b94",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SkillTargetPosition",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1863372659,
+      "startFrame": 95,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500871/SubSkill/ast_17861943885070000.asset",
+      "localId": -5899032659956981341
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        14.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "T",
+      "behaviorIndexStr": "b5ce2936-9565-4db8-9531-a643f3383b78",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1793196218,
+      "startFrame": 9,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -1374221914389272507
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "b14aa001-bdae-495d-9529-f2beb8fbdb3a",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1112454876,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -1143154023152803773
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "d709bc50-46bd-4000-b8dc-e323bc518298",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -791437894,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591281298460000.asset",
+      "localId": -366152046067968383
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -9.0,
+        0.0,
+        4.5
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "CofinPos03",
+      "behaviorIndexStr": "71be9a2d-d70d-443e-a6d0-0412a1da6293",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1855208369,
+      "startFrame": 86,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500871/SubSkill/ast_17881634459440000.asset",
+      "localId": 7535610411976141985
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        3.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "dc12f110-cf42-455e-b70b-ccf7ec9295ef",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 994683504,
+      "startFrame": 283,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -382699487871657050
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.027000427246094,
+        -20.048999786376953
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "M",
+      "behaviorIndexStr": "d269de7a-6c66-4ce8-9180-b2919bd93368",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1198163343,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": 2694791282387156939
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.027000427246094,
+        -19.048999786376953
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "p",
+      "behaviorIndexStr": "76cde9bf-43ae-46a5-b950-7b7b602d1b06",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1300581338,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": 3882288548211124540
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "X",
+      "behaviorIndexStr": "d0d916b8-3644-4154-80b8-f2ce9212d028",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 281201023,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17869707466630000.asset",
+      "localId": -948432049073200148
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "10d6cb21-5676-40dd-a716-258e70f6dd74",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -2109161080,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500871/SubSkill/ast_17861943885070000.asset",
+      "localId": 5253523173372590226
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        3.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "34e97f4d-8ad6-492b-bc58-6e8129753f45",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1033362325,
+      "startFrame": 283,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591301722670000.asset",
+      "localId": 386291512682538379
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "JumPos_01",
+      "behaviorIndexStr": "d1ff6b5a-4722-4d2a-bd9b-0563524aa78f",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1100889376,
+      "startFrame": 55,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -6817850602275297642
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "Z",
+      "behaviorIndexStr": "dedab8eb-ced6-473f-81d1-b70f8ef56df8",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 716045446,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -6906945320378429930
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "66ca57d6-7e5f-43f3-87da-a1b2f8b64e6d",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -2114634584,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -746323874081464877
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -0.4000000059604645,
+        17.65999984741211,
+        -20.1200008392334
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "J",
+      "behaviorIndexStr": "3a2d164d-a684-4886-a75f-0d3345e381be",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -115699270,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": 5840190485657257590
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        16.010000228881836,
+        -19.809999465942383
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "N",
+      "behaviorIndexStr": "dbb61f6f-89c5-479c-b105-ba5407100071",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -396843413,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17869707466630000.asset",
+      "localId": -3874434360830998462
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "88045bfc-9484-46c1-88df-91932c4472a0",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1208159360,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -1287340669747735681
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "X",
+      "behaviorIndexStr": "eaaff5f3-ae43-494f-a8e5-ef748843c5dc",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1792982692,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17859100915810000.asset",
+      "localId": -3100043336631541233
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "5f352383-746f-441a-af50-db550a983efb",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 2052477984,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310910/SubSkill/ast_17867134589360000.asset",
+      "localId": 8193346860709647588
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "b4f9bc97-9a7b-465c-abb4-70e23ed7407c",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SkillTargetPosition",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1374419669,
+      "startFrame": 161,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -8921100136873969120
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.027000427246094,
+        -19.048999786376953
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "p",
+      "behaviorIndexStr": "11404434-492e-4eff-8fcc-180e2e2c1e0b",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1532217174,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -7540203282383099564
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        1.5,
+        0.0,
+        25.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "c",
+      "behaviorIndexStr": "0f2c3604-89b4-4384-bd4a-c9633b45b275",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1597202234,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400072/SubSkill/ast_17648456631170000.asset",
+      "localId": 8293064633988230737
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "SpawnPoint",
+      "behaviorIndexStr": "0faf0a42-c8af-4285-a22a-5942e934c5ce",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SpawnLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1323276652,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310921/SubSkill/ast_17840850656250000.asset",
+      "localId": 5976085321194366011
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        10.0,
+        3.0,
+        10.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "0",
+      "behaviorIndexStr": "df21fe52-2103-4cc5-b102-e03a3cbff564",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1963143601,
+      "startFrame": 0,
+      "frameCount": 200,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -242981706169686528
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        1.5,
+        0.0,
+        25.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "c",
+      "behaviorIndexStr": "75339919-b850-424b-b1dd-9b8f44b18193",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 902212743,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": 5699529321490329957
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.029998779296875,
+        -14.489999771118164
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "p",
+      "behaviorIndexStr": "c264780e-3653-4b61-9f0c-6f4c13593cb7",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1319997311,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17859100915810000.asset",
+      "localId": 3228898782861753104
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "75584ca1-a89f-4354-8904-0d38fcf458ef",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1936568181,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": -6678214838651291948
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.029998779296875,
+        -19.489999771118164
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "M",
+      "behaviorIndexStr": "bbd223bc-5369-4ccb-a29e-bd8d8797f77b",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1498847397,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310910/SubSkill/ast_17867134589360000.asset",
+      "localId": 181451601410607517
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "C",
+      "behaviorIndexStr": "830a7e38-9114-4150-bfb3-e13af03639e0",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SkillTargetPosition",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 500482809,
+      "startFrame": 227,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400070/SubSkill/ast_17524974287890000.asset",
+      "localId": -1372676546424965782
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "5ddafb06-70cd-4e23-b050-6324e1198c88",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -493080823,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17869707466630000.asset",
+      "localId": -5115850311462687057
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "4662c509-690c-43e4-87b3-37fa94640e51",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -918689336,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -5196191807505094834
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -0.4000000059604645,
+        17.65999984741211,
+        -21.610000610351562
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "J",
+      "behaviorIndexStr": "4870356d-5a01-4bb7-8e94-5e1402292f58",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1982182206,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17869707466630000.asset",
+      "localId": -1057953832951731831
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "dac8b966-c369-49cb-be16-8c4310c78955",
+      "blackBoardName": "A",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1096932204,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500871/SubSkill/ast_17881634459440000.asset",
+      "localId": -79446011631314928
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "T",
+      "behaviorIndexStr": "847df439-1ff7-44ac-8998-80388b1563f3",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SkillLockTarget",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 514881030,
+      "startFrame": 9,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": -3343631661501306235
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "X",
+      "behaviorIndexStr": "4ded87a2-9c6f-425b-b7dc-ac5339c9cdc5",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 378603505,
+      "startFrame": 2,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17859100915810000.asset",
+      "localId": 6987285679290051734
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "8b21eeff-7e87-4552-9543-80a21b51289d",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1682322080,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310910/SubSkill/ast_17867818159460000.asset",
+      "localId": -5351671322508391752
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "d2619691-ca13-4134-89e8-a3d1fbd60d80",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "SkillLockTarget",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1720730201,
+      "startFrame": 15,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -7433527034832493228
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "a82c4fc8-9b31-4fba-9230-e2701dc581fc",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -477963722,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": 7325507329734359428
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "Z",
+      "behaviorIndexStr": "6e5b677c-b472-4816-aa8b-0f5c8a62fd8d",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1557281476,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17880818040580000.asset",
+      "localId": -4786329144614072590
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        16.010000228881836,
+        -21.809999465942383
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "N",
+      "behaviorIndexStr": "7f9b7448-9605-43d9-a93b-ad625869eb8c",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -672361157,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": 7039946114756381728
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -0.4000000059604645,
+        17.65999984741211,
+        -22.1200008392334
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "N",
+      "behaviorIndexStr": "10140ac3-f69a-497f-b27d-7c9942b29b8a",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -58870840,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400065/SubSkill/ast_17320698429530000.asset",
+      "localId": 2929862639277598315
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "87b9ffa9-e840-4049-9208-2d45141ecb61",
+      "blackBoardName": "Task",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BlackBoardPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1197791785,
+      "startFrame": 154,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17900706323730000.asset",
+      "localId": -1846688458276262704
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "Z",
+      "behaviorIndexStr": "905a744d-82e1-4059-9324-0da1f13d7c69",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "BattleFieldBornLocation",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -1698528241,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400070/SubSkill/ast_17897107634070000.asset",
+      "localId": -8415574119063516563
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "A",
+      "behaviorIndexStr": "42453b63-7695-4b39-b683-dd413d9f7dd0",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -559791901,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591301722670000.asset",
+      "localId": -8851609332533964283
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -10.0,
+        0.0,
+        -12.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "JumPos_02",
+      "behaviorIndexStr": "8775b1a7-7bf4-43e7-af74-859f25bd0506",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -68022948,
+      "startFrame": 66,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591281298460000.asset",
+      "localId": -996445474528197374
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        9.0,
+        0.0,
+        4.5
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "CofinPos02",
+      "behaviorIndexStr": "bae072d8-1c22-45c6-bf2a-bbb3b42a453e",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1141834729,
+      "startFrame": 86,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400070/SubSkill/ast_17898095764680000.asset",
+      "localId": 1008853055453821342
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        -7.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "B",
+      "behaviorIndexStr": "ea263678-67c9-40ee-bcdb-7a64675f856b",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 2039640497,
+      "startFrame": 0,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": 5405443798929078703
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        47.027000427246094,
+        -20.048999786376953
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "M",
+      "behaviorIndexStr": "52ca0036-6828-48eb-9cca-9fb7d8e649ce",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -221484895,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310910/SubSkill/ast_17867134589360000.asset",
+      "localId": 3050732605241352216
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.699999988079071,
+        0.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "D",
+      "behaviorIndexStr": "ea65e7c8-ac8d-4227-898f-6fda3bbf64b7",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "SkillTargetPosition",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -2011615453,
+      "startFrame": 293,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591301722670000.asset",
+      "localId": -7721301619834602087
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        10.0,
+        0.0,
+        -12.0
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "JumPos_03",
+      "behaviorIndexStr": "bd376ceb-16b0-4d70-b0a3-558707e89978",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 1507561586,
+      "startFrame": 72,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591281298460000.asset",
+      "localId": -3350274786031671708
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        0.0,
+        0.0,
+        2.5
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "CofinPos01",
+      "behaviorIndexStr": "1ea8fbbc-58a9-4b14-a718-0d5832d5810e",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Self",
+      "targetType": "Self",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": -893731788,
+      "startFrame": 86,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400075/SubSkill/ast_17881486613510000.asset",
+      "localId": -4996910937270543662
+    },
+    "value": {
+      "worldPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "posOffset": [
+        -0.4000000059604645,
+        17.65999984741211,
+        -22.1200008392334
+      ],
+      "chosenPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RecordMap": "N",
+      "behaviorIndexStr": "6f565e22-a7e2-4c03-a2b6-dde861437689",
+      "blackBoardName": "",
+      "elementList": [],
+      "orientationType": "Target",
+      "targetType": "MonsterGroupConfigPos",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "independentSkillGroup": 0,
+      "behaviorIndex": 893752924,
+      "startFrame": 1,
+      "frameCount": 1,
+      "followItemId": 0,
+      "timelineGroupIndex": 0,
+      "independentUse": false,
+      "hasTarget": false,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "runOnRemote": false,
+      "__type": "ConfigPositionRecorderBehaviorData"
+    }
+  }
+]

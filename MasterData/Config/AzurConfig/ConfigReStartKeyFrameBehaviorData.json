@@ -1,0 +1,46 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400086/SubSkill/ast_17591286907280000.asset",
+      "localId": -3259809179199916804
+    },
+    "value": {
+      "behaviorIndexStr": "6167b31c-677b-49f4-b274-5c9045594da6",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 729958930,
+      "startFrame": 450,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigReStartKeyFrameBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/400011/SubSkill/ast_17198355707160001.asset",
+      "localId": 295586823175073883
+    },
+    "value": {
+      "behaviorIndexStr": "572ad2b5-88eb-45d7-b947-f731822c0d2d",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1956708241,
+      "startFrame": 830,
+      "frameCount": 1,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigReStartKeyFrameBehaviorData"
+    }
+  }
+]

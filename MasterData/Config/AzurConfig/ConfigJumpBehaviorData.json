@@ -1,0 +1,29 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Hero/199999/SubSkill/ast_17198309028220000.asset",
+      "localId": 6029116971997010981
+    },
+    "value": {
+      "behaviorIndexStr": "07a18923-228d-4ae8-9339-dc2644cca2f8",
+      "elementList": [],
+      "targetExecutionEnvironment": "AllClient",
+      "frameCount": 1,
+      "startFrame": 0,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -392940883,
+      "independentSkillGroup": 0,
+      "initVelocity": 13.0,
+      "overrideGravity": 30.0,
+      "coefficient": 35.0,
+      "canRotate": true,
+      "isMainControlBehavior": false,
+      "canMove": true,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigJumpBehaviorData"
+    }
+  }
+]

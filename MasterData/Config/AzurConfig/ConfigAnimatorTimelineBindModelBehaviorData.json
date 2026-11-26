@@ -1,0 +1,2394 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_101029/ast_Personal2_timeline.asset",
+      "localId": -4959269352086150582
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 65,
+      "frameCount": 291,
+      "delayEffectFrame": 0,
+      "weaponId": 128002,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_End_timeline.asset",
+      "localId": -7245332279413755901
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 61,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_End_timeline.asset",
+      "localId": 461834396876749501
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 61,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700074/ast_story_shooting_start_timeline.asset",
+      "localId": 1630111705365063662
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 101,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700074/ast_story_eat_stand_loop_timeline.asset",
+      "localId": 7522469611878779893
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 171,
+      "delayEffectFrame": 0,
+      "weaponId": 700005,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700068/ast_story_shooting_start_timeline.asset",
+      "localId": -3123134342514202830
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 101,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_Start_timeline.asset",
+      "localId": -3763035111489690715
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_101003(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 116,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_103002/ast_Personal3_timeline.asset",
+      "localId": 8646766387965320205
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 36,
+      "frameCount": 619,
+      "delayEffectFrame": 0,
+      "weaponId": 130001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_06_104001_p1_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -9181380743362871243
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_109002_p1/ast_Personal3_timeline.asset",
+      "localId": 7974558991958834641
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 76,
+      "frameCount": 336,
+      "delayEffectFrame": 0,
+      "weaponId": 106016,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003_uipreview/ast_UIStoreSPLoop1_timeline.asset",
+      "localId": 8855701511954831468
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 188,
+      "delayEffectFrame": 0,
+      "weaponId": 700010,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Interact4_timeline.asset",
+      "localId": 1996629394292289941
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 500,
+      "delayEffectFrame": 0,
+      "weaponId": 700012,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_111001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -5808839765720148208
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 57,
+      "frameCount": 180,
+      "delayEffectFrame": 0,
+      "weaponId": 122001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Interact1_timeline.asset",
+      "localId": 3024582126993932910
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 121,
+      "childMotionMask": -1,
+      "startFrame": 121,
+      "frameCount": 215,
+      "delayEffectFrame": 0,
+      "weaponId": 700011,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_06_104001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 6108084922029153441
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_06_101006/ast_Personal2_timeline.asset",
+      "localId": -1765665311485305579
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 600,
+      "delayEffectFrame": 0,
+      "weaponId": 121001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_112001/ast_Personal2_timeline.asset",
+      "localId": 3042074264739235172
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_07_112001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 228,
+      "delayEffectFrame": 0,
+      "weaponId": 131001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_06_101006/ast_Personal1_timeline.asset",
+      "localId": -4613784861610995385
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 56,
+      "frameCount": 199,
+      "delayEffectFrame": 0,
+      "weaponId": 121001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003_uipreview/ast_UIStoreSPLoop1_timeline.asset",
+      "localId": -7098788558588752865
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 188,
+      "delayEffectFrame": 0,
+      "weaponId": 700010,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_108005/ast_Personal1_timeline.asset",
+      "localId": -2486542668633684202
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 100,
+      "frameCount": 390,
+      "delayEffectFrame": 0,
+      "weaponId": 133001,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_Loop_timeline.asset",
+      "localId": -4691336926456759715
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 60,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_Start_timeline.asset",
+      "localId": -8225459575931047487
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_101003(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 116,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700074/ast_story_eat_stand_start_timeline.asset",
+      "localId": -8829606626497448763
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 20,
+      "frameCount": 51,
+      "delayEffectFrame": 0,
+      "weaponId": 700005,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_112002/ast_Personal2_timeline.asset",
+      "localId": -6247146989824210678
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 67,
+      "frameCount": 325,
+      "delayEffectFrame": 0,
+      "weaponId": 138001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_111001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 1954731362419301551
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 57,
+      "frameCount": 180,
+      "delayEffectFrame": 0,
+      "weaponId": 122001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_103002/ast_Personal3_timeline.asset",
+      "localId": 2748973191146973060
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 36,
+      "frameCount": 619,
+      "delayEffectFrame": 0,
+      "weaponId": 130001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_112001/ast_Personal2_timeline.asset",
+      "localId": 3172682375690908217
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_07_112001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 228,
+      "delayEffectFrame": 0,
+      "weaponId": 131001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_06_104001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -4366325613011890633
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700068/ast_story_shooting_end_timeline.asset",
+      "localId": -3687239483990110054
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 101,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_108001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 4560940906451989340
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 330,
+      "delayEffectFrame": 0,
+      "weaponId": 106014,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003/ast_Personal2_timeline.asset",
+      "localId": -2390443233109454983
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 234,
+      "delayEffectFrame": 0,
+      "weaponId": 116001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_199008/ast_Personal2_timeline.asset",
+      "localId": 8023483035576558252
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 335,
+      "delayEffectFrame": 0,
+      "weaponId": 135001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_Loop_timeline.asset",
+      "localId": 3644314594975844607
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 60,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_111001/ast_Personal3_timeline.asset",
+      "localId": -5615218056718759058
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 132,
+      "frameCount": 304,
+      "delayEffectFrame": 0,
+      "weaponId": 122001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_101029/ast_Personal2_timeline.asset",
+      "localId": 5439693960426667032
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 65,
+      "frameCount": 291,
+      "delayEffectFrame": 0,
+      "weaponId": 128002,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_Loop_timeline.asset",
+      "localId": 7833808099145051650
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 60,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_102001/ast_Personal3_timeline.asset",
+      "localId": -7486284009554103565
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 49,
+      "frameCount": 301,
+      "delayEffectFrame": 0,
+      "weaponId": 123001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_109002_p1/ast_Personal3_timeline.asset",
+      "localId": 4808166966748895140
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 76,
+      "frameCount": 336,
+      "delayEffectFrame": 0,
+      "weaponId": 106016,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_107002/ast_Personal2_timeline.asset",
+      "localId": 4077873293502266613
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_05_107002(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 60,
+      "frameCount": 446,
+      "delayEffectFrame": 0,
+      "weaponId": 111001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_01_199003/ast_Personal2_timeline.asset",
+      "localId": -707129246628937150
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 504,
+      "delayEffectFrame": 0,
+      "weaponId": 106001,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_15_199002/ast_Personal2_timeline.asset",
+      "localId": 5269781275637049640
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_15_199002(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 43,
+      "frameCount": 170,
+      "delayEffectFrame": 0,
+      "weaponId": 101001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": true,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003_uipreview/ast_UIStoreSPLoop1_timeline.asset",
+      "localId": -7878844292591265144
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 14,
+      "childMotionMask": -1,
+      "startFrame": 14,
+      "frameCount": 244,
+      "delayEffectFrame": 0,
+      "weaponId": 700011,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_108005/ast_Personal1_timeline.asset",
+      "localId": -3113631177303498549
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 100,
+      "frameCount": 390,
+      "delayEffectFrame": 0,
+      "weaponId": 133001,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_06_104001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -4388009657529786503
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_101010/ast_Personal2_timeline.asset",
+      "localId": 3439305040126140682
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 65,
+      "frameCount": 291,
+      "delayEffectFrame": 0,
+      "weaponId": 128001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_01_199003/ast_Personal2_timeline.asset",
+      "localId": -8059512935212757106
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 504,
+      "delayEffectFrame": 0,
+      "weaponId": 106001,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003/ast_Personal2_timeline.asset",
+      "localId": 3686628418507905057
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 234,
+      "delayEffectFrame": 0,
+      "weaponId": 116001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_103002/ast_Personal1_timeline.asset",
+      "localId": 3037711421842291111
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 267,
+      "delayEffectFrame": 0,
+      "weaponId": 130001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_06_199001/ast_Personal2_timeline.asset",
+      "localId": 5834383745185877037
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_06_199001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 33,
+      "frameCount": 224,
+      "delayEffectFrame": 0,
+      "weaponId": 101001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": true,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_107001/ast_Personal2_timeline.asset",
+      "localId": 4491482097599546459
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_107001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 612,
+      "delayEffectFrame": 0,
+      "weaponId": 107001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_103002_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -3564514861211492012
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 152,
+      "frameCount": 136,
+      "delayEffectFrame": 0,
+      "weaponId": 137001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_15_199002/ast_Personal2_timeline.asset",
+      "localId": -5932655028066261049
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_15_199002(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 43,
+      "frameCount": 170,
+      "delayEffectFrame": 0,
+      "weaponId": 101001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": true,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_103002_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -1689814972834633325
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 152,
+      "frameCount": 136,
+      "delayEffectFrame": 0,
+      "weaponId": 137001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_06_104001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -5509866400880172993
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_102001/ast_Personal1_timeline.asset",
+      "localId": -510807577898767545
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_102001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 528,
+      "delayEffectFrame": 0,
+      "weaponId": 123001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Interact4_timeline.asset",
+      "localId": -8402324766222597209
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 500,
+      "delayEffectFrame": 0,
+      "weaponId": 700012,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_Start_timeline.asset",
+      "localId": 8127839525103039428
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_101003(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 116,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_107001/ast_Personal2_timeline.asset",
+      "localId": -3332079844835795431
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_107001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 612,
+      "delayEffectFrame": 0,
+      "weaponId": 107001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_103001/ast_Personal1_timeline.asset",
+      "localId": -4613620211979605290
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 455,
+      "delayEffectFrame": 0,
+      "weaponId": 129001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_101004/ast_Personal1_timeline.asset",
+      "localId": 2296262220219480296
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 32,
+      "frameCount": 422,
+      "delayEffectFrame": 0,
+      "weaponId": 115001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_199008/ast_Personal2_timeline.asset",
+      "localId": 893535755408494388
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 335,
+      "delayEffectFrame": 0,
+      "weaponId": 135001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003/ast_Story_Glide_Start_timeline.asset",
+      "localId": -7692419142001985348
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_101003(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 55,
+      "childMotionMask": -1,
+      "startFrame": 55,
+      "frameCount": 116,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_14_700003/ast_story_forge_stand_timeline.asset",
+      "localId": 7653301138382699896
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 871,
+      "delayEffectFrame": 0,
+      "weaponId": 700001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_Loop_timeline.asset",
+      "localId": 8159441460929584016
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 60,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Interact1_timeline.asset",
+      "localId": 3525896099129125104
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 121,
+      "childMotionMask": -1,
+      "startFrame": 121,
+      "frameCount": 215,
+      "delayEffectFrame": 0,
+      "weaponId": 700011,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_109001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -6014240759309205816
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 208,
+      "delayEffectFrame": 0,
+      "weaponId": 113004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_109002/ast_Personal3_timeline.asset",
+      "localId": -8632889540814914831
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 76,
+      "frameCount": 336,
+      "delayEffectFrame": 0,
+      "weaponId": 106015,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Idle_timeline.asset",
+      "localId": -3607810514480280218
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 100,
+      "delayEffectFrame": 0,
+      "weaponId": 700010,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_05_107002/ast_Personal2_timeline.asset",
+      "localId": -9116686915277418003
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_05_107002(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 60,
+      "frameCount": 446,
+      "delayEffectFrame": 0,
+      "weaponId": 111001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_111001/ast_Personal3_timeline.asset",
+      "localId": 215520954325415255
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 132,
+      "frameCount": 304,
+      "delayEffectFrame": 0,
+      "weaponId": 122001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_107004/ast_Cage_Idle_timeline.asset",
+      "localId": 7571707837888949970
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 100,
+      "delayEffectFrame": 0,
+      "weaponId": 700010,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": true,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_102001/ast_Personal3_timeline.asset",
+      "localId": 1671470959264614153
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 49,
+      "frameCount": 301,
+      "delayEffectFrame": 0,
+      "weaponId": 123001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700074/ast_story_shooting_loop_timeline.asset",
+      "localId": 1670819883092331761
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 81,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_05_112002/ast_Personal2_timeline.asset",
+      "localId": -6033087539438443446
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 67,
+      "frameCount": 325,
+      "delayEffectFrame": 0,
+      "weaponId": 138001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700074/ast_story_shooting_end_timeline.asset",
+      "localId": -830387919539875851
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 101,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_109001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 2596747108638215825
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 208,
+      "delayEffectFrame": 0,
+      "weaponId": 113004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_06_199001/ast_Personal2_timeline.asset",
+      "localId": 6335483634464186604
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_06_199001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 33,
+      "frameCount": 224,
+      "delayEffectFrame": 0,
+      "weaponId": 101001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": true,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_108001_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 2766158560848875316
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 330,
+      "delayEffectFrame": 0,
+      "weaponId": 106014,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_102001/ast_Personal1_timeline.asset",
+      "localId": -7719942719980277795
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "pre_1_04_102001(Clone)",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 528,
+      "delayEffectFrame": 0,
+      "weaponId": 123001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_109002/ast_Personal3_timeline.asset",
+      "localId": 7001162605084018821
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 76,
+      "frameCount": 336,
+      "delayEffectFrame": 0,
+      "weaponId": 106015,
+      "canStartWeight": 0.800000011920929,
+      "canStopWeight": 1.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_End_timeline.asset",
+      "localId": -671245095349271502
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 61,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700068/ast_story_eat_stand_start_timeline.asset",
+      "localId": -3385397850206026390
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 20,
+      "frameCount": 51,
+      "delayEffectFrame": 0,
+      "weaponId": 700005,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003_npc/ast_Story_Glide_End_timeline.asset",
+      "localId": 3038100383072044348
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 61,
+      "delayEffectFrame": 0,
+      "weaponId": 700017,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_14_700003/ast_story_forge_stand_timeline.asset",
+      "localId": 4392861521869393110
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 871,
+      "delayEffectFrame": 0,
+      "weaponId": 700001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_04_101003_uipreview/ast_UIStoreSPLoop1_timeline.asset",
+      "localId": 1668015338300172911
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 14,
+      "childMotionMask": -1,
+      "startFrame": 14,
+      "frameCount": 244,
+      "delayEffectFrame": 0,
+      "weaponId": 700011,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_101010/ast_Personal2_timeline.asset",
+      "localId": 6914358714158274506
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 65,
+      "frameCount": 291,
+      "delayEffectFrame": 0,
+      "weaponId": 128001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_07_103002_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 5883870177690956794
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 3,
+      "frameCount": 287,
+      "delayEffectFrame": 0,
+      "weaponId": 700012,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/ResourcesAssets/Character/AnimatorTimeLine/ast_1_06_104001_p1_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": -4198783508256823031
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 2,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 13,
+      "frameCount": 252,
+      "delayEffectFrame": 0,
+      "weaponId": 103004,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700068/ast_story_eat_stand_loop_timeline.asset",
+      "localId": -5210856576004564112
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 171,
+      "delayEffectFrame": 0,
+      "weaponId": 700005,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_12_700068/ast_story_shooting_loop_timeline.asset",
+      "localId": 8183683702549440572
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "",
+      "targetPath": "",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 0,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 81,
+      "delayEffectFrame": 0,
+      "weaponId": 700006,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": false,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_103002_uipreview/ast_FormationAdmission_timeline.asset",
+      "localId": 7330972261524270594
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "LeftHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/LeftShoulder/LeftArm/LeftForeArm/LeftHand/LeftHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 3,
+      "frameCount": 287,
+      "delayEffectFrame": 0,
+      "weaponId": 700012,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/AnimatorTimeLine/ast_1_07_103002/ast_Personal1_timeline.asset",
+      "localId": -5356865789583918507
+    },
+    "value": {
+      "behaviorType": "AnimatorTimelineBindModelBehavior",
+      "bindTarget": "RightHandWeapon",
+      "targetPath": "Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon",
+      "effectConditions": [],
+      "effectBlendType": "StateName",
+      "weaponIndex": 1,
+      "animationStartFrame": 0,
+      "childMotionMask": -1,
+      "startFrame": 0,
+      "frameCount": 267,
+      "delayEffectFrame": 0,
+      "weaponId": 130001,
+      "canStartWeight": 0.0,
+      "canStopWeight": 0.0,
+      "useHeroWeaponSkin": false,
+      "isLoop": false,
+      "manualBindModel": true,
+      "__type": "ConfigAnimatorTimelineBindModelBehaviorData"
+    }
+  }
+]

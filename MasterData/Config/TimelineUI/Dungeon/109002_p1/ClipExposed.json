@@ -1,0 +1,30 @@
+[
+    {
+        "timelineName": "timeline_UIMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_109002_p1@camera_UIDetail",
+        "nodePath": "[assets]/cam_G/pre_109002_p1@camera_UIDetail",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "02",
+        "clipName": "trail (1)",
+        "nodePath": "[vfx]/trail (1)",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track",
+        "clipName": "pre_109002_p1@camera_UIEToD",
+        "nodePath": "[assets]/cam_G/pre_109002_p1@camera_UIEToD",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_109002_p1@camera_UISkill",
+        "nodePath": "[assets]/cam_G/pre_109002_p1@camera_UISkill",
+        "fieldName": "sourceGameObject"
+    }
+]

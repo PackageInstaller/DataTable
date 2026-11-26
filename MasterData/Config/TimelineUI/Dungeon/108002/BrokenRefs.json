@@ -1,0 +1,33 @@
+{
+    "smrRefs": null,
+    "followTargetRefs": [
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+        },
+        {
+            "componentPath": "[assets]/weapon_battle_10800201/weapon_battle_10800201_R",
+            "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002/Global/Hips/LowerBack/Spine/Spine1/RightShoulder/RightArm/RightForeArm/RightHand/RightHandWeapon"
+        },
+        {
+            "componentPath": "[effect]/follow_owl3",
+            "targetPath": "[assets]/rot/owl/pre_2_81_500205/Global/Hips"
+        },
+        {
+            "componentPath": "[effect]/follow_rab3",
+            "targetPath": "[assets]/rot/rabbit/pre_2_81_500275/Global/Hips"
+        }
+    ],
+    "shadowSetterRefs": [
+        {
+            "componentPath": "[assets]/Projected Culler",
+            "entries": [
+                {
+                    "index": 0,
+                    "targetPath": "[assets]/pre_1_03_108002/pre_1_03_108002"
+                }
+            ]
+        }
+    ],
+    "followTargetListRefs": null
+}

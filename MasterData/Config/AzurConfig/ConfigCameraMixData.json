@@ -1,0 +1,59 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500007/SubSkill/ast_17198165741690001.asset",
+      "localId": 4184551414442596144
+    },
+    "value": {
+      "camera": "Program/Camera/pre_groupVirtualCamera.prefab",
+      "behaviorIndexStr": "e60fd763-9287-4002-bf13-8d4950bcbfcf",
+      "elementList": [],
+      "lookAtTarget": [
+        {
+          "FocusNode": "Global",
+          "targetType": "EOwner",
+          "Weight": 1.0,
+          "Radius": 1.0
+        },
+        {
+          "FocusNode": "Global",
+          "targetType": "ESelf",
+          "Weight": 1.0,
+          "Radius": 1.0
+        }
+      ],
+      "exitCurves": {
+        "Length": 131082.73126220703,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "enterCurves": {
+        "Length": 131082.732421875,
+        "keys": [],
+        "warpMode": "Default"
+      },
+      "targetExecutionEnvironment": "AllClient",
+      "enterTime": 300,
+      "remainTime": 0,
+      "frameCount": 30,
+      "startFrame": 0,
+      "weight": 12,
+      "behaviorIndex": 911992055,
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "exitTime": 300,
+      "independentSkillGroup": 0,
+      "needExitTime": true,
+      "needExitCurves": true,
+      "needEnterTime": true,
+      "needEnterCurves": true,
+      "needWeight": true,
+      "isMainControlBehavior": false,
+      "needRemainTime": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": false,
+      "__type": "ConfigCameraMixData"
+    }
+  }
+]

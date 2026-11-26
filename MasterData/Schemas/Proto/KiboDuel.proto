@@ -1,0 +1,359 @@
+syntax = "proto2";
+
+package cs;
+
+import "CommonMsg.proto";
+import "ExOptions.proto";
+import "Pet.proto";
+import "Battle.proto";
+
+enum KiboDuelType {
+  KDuelTypeNpc = 1;
+  KDuelTypeLevels = 2;
+}
+
+enum KiboDuelStatus {
+  KDS_NORMAL = 0;
+  KDS_QUIT = 1;
+  KDS_START = 2;
+  KDS_AGOING = 3;
+  KDS_END = 4;
+}
+
+enum KiboDuelPVPStatus {
+  KIBO_DUEL_STATUS_NONE = 0;
+  KIBO_DUEL_STATUS_QUIT = 1;
+  KIBO_DUEL_STATUS_READY = 2;
+  KIBO_DUEL_STATUS_PRE_START = 3;
+  KIBO_DUEL_STATUS_REAL_START = 4;
+  KIBO_DUEL_STATUS_FIN = 5;
+  KIBO_DUEL_STATUS_OVERTIME = 8;
+  KIBO_DUEL_STATUS_OVERTIME_EXPIRED = 9;
+}
+
+enum KiboDuelFinType {
+  KIBO_DUEL_FIN_INVALID = 0;
+  KIBO_DUEL_FIN_CAMP1_WIN = 1;
+  KIBO_DUEL_FIN_CAMP2_WIN = 2;
+  KIBO_DUEL_FIN_DRAW = 3;
+}
+
+enum KiboDuelPVPFinReason {
+  KIBO_DUEL_FIN_REASON_INVALID = 0;
+  KIBO_DUEL_FIN_REASON_DESTROY_CLAM = 1;
+  KIBO_DUEL_FIN_REASON_TIMEOUT = 2;
+  KIBO_DUEL_FIN_REASON_PLAYER_QUIT = 3;
+}
+
+enum MiniGameMode {
+  MINI_GAME_MODE_FAIR = 0;
+  MINI_GAME_MODE_INIT = 1;
+}
+
+enum MiniGameModeOp {
+  MINI_GAME_MODE_OP_ASK = 0;
+  MINI_GAME_MODE_OP_FAIL = 1;
+  MINI_GAME_MODE_OP_SUCC = 2;
+}
+
+message PetDuelInfo {
+  optional uint32 use_slot = 1;
+  repeated cs.PetDuelGroupInfo groups = 2;
+}
+
+message PetDuelGroupInfo {
+  optional uint32 slot = 1;
+  repeated cs.TrialPet pet_guids = 2;
+  optional uint64 hero = 3;
+  repeated cs.UnitSkillInfo hero_skills = 4;
+  optional uint32 duel_id = 5;
+  optional uint32 index = 6;
+}
+
+message PetDuelAreaInfo {
+  optional uint32 id = 1;
+  optional uint32 exp = 2;
+  optional uint32 lvl = 3;
+  repeated uint32 got_lvl_reward = 4;
+}
+
+message PlayerKiboDuelBase {
+  optional uint32 use_slot = 1;
+  repeated cs.PetDuelGroupInfo groups = 2;
+  repeated cs.PetDuelRecordInfo records = 3;
+  optional cs.MoveInfo last_position = 4;
+  repeated cs.PetDuelAreaInfo area_infos = 5;
+  repeated uint32 unlock_skills = 6;
+  optional uint32 last_slot = 7;
+  repeated uint32 locked_kibo_duel = 8;
+}
+
+message KiboDuelTrainerInfo {
+  optional uint32 trainerId = 1;
+  optional string name = 2;
+  optional uint32 level = 3;
+}
+
+message KiboDuelFightingInfo {
+  optional uint32 id = 1;
+  optional uint32 start_time = 2;
+  repeated uint32 challenge_values = 3;
+  optional uint32 status = 4;
+  optional uint32 star = 5;
+  optional uint32 end_time = 6;
+  optional uint32 activity_id = 7;
+  optional uint32 kibo_duel_uid = 8;
+}
+
+message PetDuelRecordInfo {
+  optional uint32 id = 1;
+  optional uint32 star = 2;
+  optional uint64 success_time = 3;
+}
+
+message KiboDuleOpRecord {
+  optional uint64 uuid = 1;
+  optional uint32 conf_id = 2;
+  optional uint64 ts = 3;
+}
+
+message KiboDuelDamagRecord {
+  optional uint64 uuid = 1;
+  optional uint64 owner_id = 2;
+  optional uint32 damage = 3;
+  optional uint32 take_damage = 4;
+  optional uint32 heal = 5;
+  optional uint32 kill = 6;
+  optional uint32 destroy_tower = 7;
+  optional uint32 destroy_clam = 8;
+  optional uint32 conf_id = 9;
+  optional uint32 camp = 10;
+}
+
+message KiboDuelPlayerSkillCastRecord {
+  optional uint32 skill_id = 1;
+  optional uint64 ts = 2;
+}
+
+message KiboDuelCostChangeRecord {
+  optional uint32 value = 1;
+  optional uint64 ts = 2;
+}
+
+message KiboDuelStat {
+  repeated cs.KiboDuelPlayerSkillCastRecord play_skill_record = 4;
+  repeated cs.KiboDuelCostChangeRecord cost_change_record = 5;
+}
+
+message KiboDuelStats {
+  repeated cs.KiboDuelDamagRecord damage_record = 1;
+}
+
+message KiboDuelKillEvent {
+  message Detail {
+    optional uint64 uuid = 4;
+    optional uint32 conf_id = 1;
+    optional uint32 camp = 2;
+    optional uint32 fo_type = 3;
+    optional uint32 level = 5;
+  }
+  optional cs.KiboDuelKillEvent.Detail from = 1;
+  optional cs.KiboDuelKillEvent.Detail to = 2;
+}
+
+message CSKiboDuelFinish {
+  optional uint32 status = 1;
+  optional uint32 time = 2;
+  optional cs.KiboDuelStat stat = 3;
+  optional cs.KiboDuelStat ai_stat = 4;
+}
+
+message CSKiboDuelQuit {
+  optional uint32 time = 1;
+  optional cs.KiboDuelStat stat = 2;
+  optional cs.KiboDuelStat ai_stat = 3;
+}
+
+message KiboDuelPetAttrInfo {
+  optional cs.TrialPet pet_guid = 1;
+  optional cs.FightAttr attrs = 2;
+  repeated cs.HeroAttrModuleInfo skills = 3;
+  repeated uint32 gene_list = 8;
+  optional uint32 special = 4;
+  optional uint32 pet_conf_id = 5;
+  optional uint32 pet_lv = 6;
+  optional uint32 pet_color = 7;
+  optional uint32 colorful = 9;
+}
+
+message KiboDuelHeroAttrInfo {
+  optional uint64 hero_guid = 1;
+  optional cs.FightAttr attrs = 2;
+  repeated cs.UnitSkillInfo skills = 3;
+  optional uint32 hero_conf_id = 4;
+  optional uint32 hero_lv = 5;
+  optional uint32 hero_star = 6;
+  optional uint32 hero_grade = 7;
+}
+
+message KiboDuelAllPetAttrInfo {
+  repeated cs.KiboDuelPetAttrInfo infos = 1;
+  optional cs.KiboDuelHeroAttrInfo hero_info = 2;
+}
+
+message RobotSummonData {
+  optional uint32 conf_id = 1;
+  optional uint32 level = 2;
+}
+
+message CSKiboSummonReq {
+  optional uint64 pet_guid = 1;
+  optional cs.Position pos = 2;
+  optional int32 angle = 3;
+  optional uint64 source_pet_guid = 4;
+  optional cs.RobotSummonData robot_data = 5;
+  optional uint64 del_guid = 6;
+}
+
+message CSKiboSummonSyncInfo {
+  optional cs.KiboEntityInfo kibo = 1;
+}
+
+message KiboDuelActInfo {
+  optional uint32 activity_id = 1;
+  optional uint32 kibo_duel_uid = 2;
+}
+
+message KiboDuelExtraInfo {
+  optional cs.KiboDuelActInfo activity_info = 1;
+}
+
+message CSKiboDuelGetAreaReward {
+  optional uint32 area = 1;
+  optional uint32 lvl = 2;
+}
+
+message CSKiboDuelBTTreeRunning {
+  repeated uint64 guids = 1 [packed = true];
+}
+
+message KiboGuid {
+  optional uint64 kibo_guid = 1;
+  optional uint64 source_pet_guid = 2;
+}
+
+message KiboDuelPVPPlayerInfo {
+  optional uint32 player_id = 1;
+  optional uint32 player_camp = 2;
+  optional uint32 dungeon_id = 3;
+  optional cs.KiboDuelAllPetAttrInfo attr = 4;
+  optional cs.KiboGuid kibo_guid = 5;
+  optional string name = 6;
+  optional uint32 rank = 7;
+  optional bool is_robot = 8;
+  optional uint32 robot_id = 9;
+}
+
+message SCKiboDuelPVPAllInfo {
+  repeated cs.KiboDuelPVPPlayerInfo player_info = 1;
+}
+
+message CSChangeKiboDuelGroupInfo {
+  optional uint32 type = 1;
+  optional cs.PetDuelGroupInfo group = 4;
+}
+
+message CSSetKiboDuelCurGroup {
+  optional uint32 type = 1;
+  optional uint32 cur_group = 2;
+}
+
+message PetDuelGroupShowInfo {
+  message PetInfo {
+    optional uint32 conf_id = 1;
+    optional uint32 catch_item = 2;
+    optional bool trial = 3;
+  }
+  optional uint32 hero_id = 1;
+  repeated cs.PetDuelGroupShowInfo.PetInfo pets = 2;
+}
+
+message SCKiboDuelGroup {
+  optional uint32 player_id = 1;
+  optional cs.PetDuelGroupShowInfo group = 2;
+}
+
+message KiboDuelPVPFightInfo {
+  optional cs.KiboDuelPVPStatus status = 1;
+  optional cs.KiboDuelFinType fin_type = 2;
+  optional cs.KiboDuelPVPFinReason result = 3;
+  optional uint64 start_time = 4;
+  optional uint64 end_time = 5;
+  optional uint64 state_start_time = 6;
+  optional uint64 state_end_time = 7;
+}
+
+message SCEntityMove {
+  optional uint64 uuid = 1;
+  optional cs.Position target = 2;
+  optional float precision = 3;
+  optional float angular_velocity = 4;
+  optional float dir_change_slerp_time = 5;
+  optional uint64 target_uuid = 6;
+}
+
+message SCKiboMove {
+  optional uint64 uuid = 1;
+  optional cs.Position target = 2;
+  optional float precision = 3;
+  optional uint32 move_action_type = 4;
+  optional float angular_velocity = 5;
+  optional float dir_change_slerp_time = 6;
+  optional uint64 target_uuid = 7;
+}
+
+message PetDuelPetInfo {
+  optional uint32 id = 1;
+  optional uint32 lv = 2;
+  optional uint32 catch_item = 3;
+}
+
+message PetDuelGroupNormalInfo {
+  repeated cs.PetDuelPetInfo pets = 1;
+  optional uint32 hero = 2;
+  optional uint32 hero_skin_id = 3;
+  optional uint32 spawner_id = 4;
+}
+
+message KiboDuelPlayerInfo {
+  optional uint32 player_id = 1;
+  optional cs.PetDuelGroupNormalInfo data = 2;
+}
+
+message KiboDuelPlaySummonAction {
+  optional uint64 uuid = 1;
+}
+
+message MiniGameChangeMode {
+  optional cs.MiniGameMode mode = 1;
+  optional bool agree = 2;
+}
+
+message MiniGameChangeModeNtf {
+  optional uint32 player_id = 1;
+  optional cs.MiniGameMode mode = 2;
+  optional cs.MiniGameModeOp op = 3;
+}
+
+message KiboInfo {
+  optional int32 id = 1;
+  optional int32 level = 2;
+  optional float cost = 3;
+  optional int32 index = 4;
+  optional uint64 cardUid = 5;
+}
+
+message CSKiboCastUltraSkill {
+  optional uint64 guid = 1;
+  optional bool cast_ultra_skill = 2;
+}

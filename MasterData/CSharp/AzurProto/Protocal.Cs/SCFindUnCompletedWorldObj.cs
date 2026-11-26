@@ -1,0 +1,53 @@
+using ProtoBuf;
+
+namespace Protocal.Cs;
+
+[ProtoContract]
+public class SCFindUnCompletedWorldObj : ProtoPoolBase, IExtensible
+{
+	private IExtension __pbn__extensionData;
+
+	private uint? __pbn__objId;
+
+	[ProtoMember(1, Name = "obj_id")]
+	public uint objId
+	{
+		get
+		{
+			return __pbn__objId.GetValueOrDefault();
+		}
+		set
+		{
+			__pbn__objId = value;
+		}
+	}
+
+	IExtension IExtensible.GetExtensionObject(bool createIfMissing)
+	{
+		return Extensible.GetExtensionObject(ref __pbn__extensionData, createIfMissing);
+	}
+
+	public void SetObjId(uint objId)
+	{
+		if (!ProtoPoolBase.CheckDefault(objId))
+		{
+			this.objId = objId;
+		}
+	}
+
+	public bool ShouldSerializeObjId()
+	{
+		return __pbn__objId.HasValue;
+	}
+
+	public void ResetObjId()
+	{
+		__pbn__objId = null;
+	}
+
+	public override void Reset()
+	{
+		__pbn__extensionData = null;
+		ResetObjId();
+	}
+}

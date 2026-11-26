@@ -1,0 +1,992 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "worldSpawnerId": 104002,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500037|500005|500156|500576|500173|500057|500164",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "worldSpawnerId": 70004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101007.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500132|500156|500138|500040|500037|500058|500057",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "worldSpawnerId": 70003,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500020|500023|500207|500114|500079|500147|500046|500258",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "worldSpawnerId": 104026,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101014.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500097|500066|500368|500120|500186|500123|500092|500304",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "worldSpawnerId": 104017,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_102001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500097|500066|500368|500573|500186|500126|500092|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "worldSpawnerId": 104020,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_103002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500064|500093|500051|500120|500365|500132|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "worldSpawnerId": 70194,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500138|500156|500173|500057|500164|500083|500368|500037",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "worldSpawnerId": 70199,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500023|500046|500057|500164|500147|500207|500819",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "worldSpawnerId": 70201,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500120|500126|500064|500020|500079|500114|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "worldSpawnerId": 104004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500023|500046|500057|500079|500114|500020|500207",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 11,
+    "level": 1,
+    "worldSpawnerId": 103004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500040|500057|500135|500020|500079|500114|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 12,
+    "level": 1,
+    "worldSpawnerId": 70196,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500186|500002|500051|500066|500040|500132|500057",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 13,
+    "level": 1,
+    "worldSpawnerId": 104022,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108005.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500020|500126|500120|500064|500114|500079|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 14,
+    "level": 1,
+    "worldSpawnerId": 104014,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500138|500156|500173|500057|500037|500368|500083|500164",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 15,
+    "level": 1,
+    "worldSpawnerId": 104015,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500005|500244|500037|500156|500138|500057|500164",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 16,
+    "level": 1,
+    "worldSpawnerId": 70195,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_111001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500051|500020|500046|500114|500079|500207|500040|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 17,
+    "level": 1,
+    "worldSpawnerId": 104021,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500023|500046|500114|500079|500207|500057|500020",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 18,
+    "level": 1,
+    "worldSpawnerId": 105007,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500097|500066|500368|500573|500186|500126|500092|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 19,
+    "level": 1,
+    "worldSpawnerId": 104001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990011.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500023|500046|500057|500164|500147|500207|500819",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 20,
+    "level": 1,
+    "worldSpawnerId": 112001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990012.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500064|500093|500051|500120|500365|500132|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 21,
+    "level": 1,
+    "worldSpawnerId": 70000,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500040|500132|500051|500057|500164|500173|500819",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 22,
+    "level": 1,
+    "worldSpawnerId": 104024,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500138|500079|500072|500083|500040|500114|500156|500037",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 23,
+    "level": 2,
+    "worldSpawnerId": 104002,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500138|500164|500173|500156|500819|500037|500005|500058",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 24,
+    "level": 2,
+    "worldSpawnerId": 70004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101007.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500213|500164|500173|500220|500819|500095|500179|500354",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 25,
+    "level": 2,
+    "worldSpawnerId": 70003,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500064|500368|500573|500304|500126|500120|500043",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 26,
+    "level": 2,
+    "worldSpawnerId": 104018,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101010.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500040|500114|500051|500005|500037|500156|500020",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 27,
+    "level": 2,
+    "worldSpawnerId": 104026,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101014.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500040|500132|500057|500133|500058|500005|500037",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 28,
+    "level": 2,
+    "worldSpawnerId": 104017,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_102001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500079|500114|500020|500051|500040|500132|500057",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 29,
+    "level": 2,
+    "worldSpawnerId": 104006,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_104001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500133|500261|500003|500051|500066|500576|500040|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 30,
+    "level": 2,
+    "worldSpawnerId": 70194,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500097|500110|500003|500304|500064|500043|500066|500092",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 31,
+    "level": 2,
+    "worldSpawnerId": 70199,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500021|500093|500051|500114|500079|500043|500040",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 32,
+    "level": 2,
+    "worldSpawnerId": 70201,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500138|500005|500244|500037|500083|500040|500114|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 33,
+    "level": 2,
+    "worldSpawnerId": 104004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500083|500079|500114|500093|500138|500021|500058|500156",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 34,
+    "level": 2,
+    "worldSpawnerId": 103004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500044|500065|500093|500573|500123|500092|500126",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 35,
+    "level": 2,
+    "worldSpawnerId": 70196,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500067|500003|500098|500041|500305|500132|500187",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 36,
+    "level": 2,
+    "worldSpawnerId": 104022,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108005.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500052|500006|500157|500084|500041|500038|500132|500025",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 37,
+    "level": 2,
+    "worldSpawnerId": 104014,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500714|500069|500174|500025|500576|500255|500115|500021",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 38,
+    "level": 2,
+    "worldSpawnerId": 70195,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_111001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500714|500080|500115|500041|500084|500420|500255|500469",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 39,
+    "level": 2,
+    "worldSpawnerId": 104021,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500174|500069|500576|500025|500420|500517|500148",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 40,
+    "level": 2,
+    "worldSpawnerId": 105007,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500213|500574|500557|500180|500815|500355|500602|500096",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 41,
+    "level": 2,
+    "worldSpawnerId": 104001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990011.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500055|500366|500134|500044|500093|500117|500470",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 42,
+    "level": 2,
+    "worldSpawnerId": 112001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990012.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500038|500006|500157|500576|500174|500025|500165",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 43,
+    "level": 2,
+    "worldSpawnerId": 70000,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500132|500157|500139|500041|500038|500058|500025",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 44,
+    "level": 2,
+    "worldSpawnerId": 104024,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500067|500369|500120|500187|500124|500001|500305",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 45,
+    "level": 3,
+    "worldSpawnerId": 104002,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500187|500003|500052|500067|500041|500132|500025",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 46,
+    "level": 3,
+    "worldSpawnerId": 70004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101007.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500067|500369|500574|500187|500127|500001|500044",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 47,
+    "level": 3,
+    "worldSpawnerId": 70003,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500080|500115|500021|500035|500111|500003|500187",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 48,
+    "level": 3,
+    "worldSpawnerId": 104018,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101010.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500024|500047|500025|500080|500115|500021|500208",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 49,
+    "level": 3,
+    "worldSpawnerId": 104026,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101014.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500139|500157|500174|500025|500165|500084|500369|500038",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 50,
+    "level": 3,
+    "worldSpawnerId": 104017,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_102001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500041|500025|500137|500021|500080|500115|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 51,
+    "level": 3,
+    "worldSpawnerId": 104020,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_103002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500576|500174|500025|500820|500084|500156|500006|500038",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 52,
+    "level": 3,
+    "worldSpawnerId": 104006,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_104001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500067|500369|500574|500187|500127|500001|500044",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 53,
+    "level": 3,
+    "worldSpawnerId": 70194,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500024|500047|500025|500165|500148|500208|500820",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 54,
+    "level": 3,
+    "worldSpawnerId": 70199,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500006|500038|500134|500041|500115|500132|500025",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 55,
+    "level": 3,
+    "worldSpawnerId": 104004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500024|500006|500245|500038|500157|500139|500058",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 56,
+    "level": 3,
+    "worldSpawnerId": 103004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500052|500021|500115|500080|500041|500137|500082|500132",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 57,
+    "level": 3,
+    "worldSpawnerId": 70196,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500139|500006|500058|500084|500041|500038|500134|500157",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 58,
+    "level": 3,
+    "worldSpawnerId": 104022,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108005.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500080|500115|500093|500021|500127|500065|500120",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 59,
+    "level": 3,
+    "worldSpawnerId": 104015,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500139|500818|500245|500215|500714|500080|500021|500115",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 60,
+    "level": 3,
+    "worldSpawnerId": 70195,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_111001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500469|500467|500599|500084|500813|500818|500157",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 61,
+    "level": 3,
+    "worldSpawnerId": 104021,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500714|500055|500369|500305|500021|500606|500255|500115",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 62,
+    "level": 3,
+    "worldSpawnerId": 105007,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500714|500080|500115|500255|500139|500058|500813|500157",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 63,
+    "level": 3,
+    "worldSpawnerId": 104001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990011.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500025|500069|500174|500714|500248|500255|500115|500021",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 64,
+    "level": 3,
+    "worldSpawnerId": 112001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990012.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500813|500007|500215|500370|500082|500174|500025",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 65,
+    "level": 3,
+    "worldSpawnerId": 70000,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500084|500041|500420|500600|500714|500080|500115|500255",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 66,
+    "level": 3,
+    "worldSpawnerId": 104024,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500714|500080|500115|500255|500369|500044|500305|500353",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 67,
+    "level": 4,
+    "worldSpawnerId": 104002,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500052|500067|500399|500098|500111|500003|500470|500816",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 68,
+    "level": 4,
+    "worldSpawnerId": 70004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101007.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500213|500574|500558|500220|500025|500420|500813|500096",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 69,
+    "level": 4,
+    "worldSpawnerId": 70003,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500056|500367|500035|500045|500537|500313|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 70,
+    "level": 4,
+    "worldSpawnerId": 104018,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101010.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500259|500047|500098|500111|500003|500067|500148",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 71,
+    "level": 4,
+    "worldSpawnerId": 104017,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_102001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500262|500003|500111|500206|500093|500313|500117",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 72,
+    "level": 4,
+    "worldSpawnerId": 104020,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_103002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500068|500399|500187|500120|500370|500065|500001",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 73,
+    "level": 4,
+    "worldSpawnerId": 104006,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_104001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500055|500370|500001|500068|500399|500125|500187",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 74,
+    "level": 4,
+    "worldSpawnerId": 70194,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500068|500399|500120|500187|500606|500065|500045",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 75,
+    "level": 4,
+    "worldSpawnerId": 70199,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500055|500606|500371|500001|500367|500045|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 76,
+    "level": 4,
+    "worldSpawnerId": 70201,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500517|500420|500148|500065|500370|500306|500001",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 77,
+    "level": 4,
+    "worldSpawnerId": 104004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500575|500558|500181|500816|500355|500220|500096",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 78,
+    "level": 4,
+    "worldSpawnerId": 103004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500313|500367|500140|500611|500093|500818|500814",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 79,
+    "level": 4,
+    "worldSpawnerId": 70196,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500715|500256|500093|500116|500206|500313|500367|500022",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 80,
+    "level": 4,
+    "worldSpawnerId": 104022,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108005.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500259|500047|500082|500174|500070|500025|500209",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 81,
+    "level": 4,
+    "worldSpawnerId": 104014,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500085|500814|500007|500216|500370|500082|500175|500231",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 82,
+    "level": 4,
+    "worldSpawnerId": 104015,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500056|500606|500371|500001|500367|500185|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 83,
+    "level": 4,
+    "worldSpawnerId": 70195,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_111001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500715|500070|500175|500231|500082|500256|500116|500022",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 84,
+    "level": 4,
+    "worldSpawnerId": 105007,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500715|500081|500116|500042|500085|500421|500256|500470",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 85,
+    "level": 4,
+    "worldSpawnerId": 104001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990011.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500175|500070|500082|500231|500421|500518|500149",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 86,
+    "level": 4,
+    "worldSpawnerId": 112001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990012.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500213|500360|500558|500220|500231|500421|500814|500096",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 87,
+    "level": 4,
+    "worldSpawnerId": 70000,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500206|500056|500367|500035|500185|500537|500313|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 88,
+    "level": 4,
+    "worldSpawnerId": 104024,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500082|500296|500231|500175|500370|500120|500128|500065",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 89,
+    "level": 5,
+    "worldSpawnerId": 70004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101007.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500574|500055|500125|500606|500715|500080|500255|500369",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 90,
+    "level": 5,
+    "worldSpawnerId": 70003,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101008.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500260|500048|500715|500256|500209|500518|500022",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 91,
+    "level": 5,
+    "worldSpawnerId": 104018,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101010.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500053|500042|500421|500213|500816|500558|500355|500601",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 92,
+    "level": 5,
+    "worldSpawnerId": 104026,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_101014.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500085|500058|500814|500213|500575|500558|500216|500816",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 93,
+    "level": 5,
+    "worldSpawnerId": 104017,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_102001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500140|500058|500814|500158|500715|500081|500116|500256",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 94,
+    "level": 5,
+    "worldSpawnerId": 104020,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_103002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500715|500256|500421|500035|500518|500048|500022|500116",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 95,
+    "level": 5,
+    "worldSpawnerId": 104006,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_104001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500053|500469|500421|500042|500085|500814|500818|500158",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 96,
+    "level": 5,
+    "worldSpawnerId": 70194,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500085|500818|500007|500246|500216|500137|500601|500470",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 97,
+    "level": 5,
+    "worldSpawnerId": 70199,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500518|500048|500715|500081|500116|500421|500022",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 98,
+    "level": 5,
+    "worldSpawnerId": 70201,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_107003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500056|500370|500001|500068|500399|500128|500187",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 99,
+    "level": 5,
+    "worldSpawnerId": 104004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500134|500469|500468|500601|500085|500814|500818|500158",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 100,
+    "level": 5,
+    "worldSpawnerId": 103004,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500263|500004|500026|500206|500093|500313|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 101,
+    "level": 5,
+    "worldSpawnerId": 70196,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500085|500042|500421|500601|500715|500081|500116|500256",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 102,
+    "level": 5,
+    "worldSpawnerId": 104022,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_108005.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500715|500081|500116|500256|500370|500185|500306|500065",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 103,
+    "level": 5,
+    "worldSpawnerId": 104014,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500053|500068|500399|500098|500026|500004|500470|500816",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 104,
+    "level": 5,
+    "worldSpawnerId": 104015,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_109002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500262|500003|500294|500206|500309|500366|500118",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 105,
+    "level": 5,
+    "worldSpawnerId": 70195,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_111001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500082|500175|500231|500213|500575|500558|500220",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 106,
+    "level": 5,
+    "worldSpawnerId": 104021,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112001.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500260|500048|500082|500175|500070|500231|500209",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 107,
+    "level": 5,
+    "worldSpawnerId": 105007,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_112002.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500140|500611|500818|500814|500134|500470|500421|500601",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 108,
+    "level": 5,
+    "worldSpawnerId": 104001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990011.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500098|500068|500399|500120|500187|500606|500065|500185",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 109,
+    "level": 5,
+    "worldSpawnerId": 112001,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_1990012.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500085|500611|500421|500766|500367|500093|500814|500216",
+    "unitpropertyId": 500836
+  },
+  {
+    "id": 110,
+    "level": 5,
+    "worldSpawnerId": 70000,
+    "npcIcon": "UI/Icon/KiboDuelAvatar/tex_icon_kiboduel_avatar_right_199003.png",
+    "npcSummonAction": "Skill5",
+    "enemy": "500035|500260|500048|500206|500518|500537|500755|500118",
+    "unitpropertyId": 500836
+  }
+]

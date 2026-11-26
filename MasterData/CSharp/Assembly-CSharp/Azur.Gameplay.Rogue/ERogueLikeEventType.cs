@@ -1,0 +1,69 @@
+using System.ComponentModel;
+
+namespace Azur.Gameplay.Rogue;
+
+public enum ERogueLikeEventType
+{
+	[Description("无事发生")]
+	NoneEvent = -1,
+	[Description("")]
+	None,
+	[Description("进入战斗")]
+	EnterBattle,
+	[Description("随机触发事件")]
+	RandEvent,
+	[Description("根据权重随机触发事件")]
+	RandWeightEvent,
+	[Description("经过*关卡后,如果货币数量大于/小于,则触发事件")]
+	RoundItemNum,
+	[Description("经过*关卡后,根据圣器激活状态,则触发事件")]
+	RoundDragonActive,
+	[Description("玩家身上每有n个圣物&货币,则触发1次事件")]
+	HaveCarpCurrencyNum,
+	[Description("随机一个未激活的圣器,发放它所需要的圣物")]
+	DragonGiveCarp,
+	[Description("获得圣器")]
+	RandGiveDragon,
+	[Description("获得圣器(多选一)")]
+	RandGiveDragonSelect,
+	[Description("失去圣器")]
+	RandLoseDragon,
+	[Description("失去圣器(多选一)")]
+	RandLoseDragonSelect,
+	[Description("获得**品质的圣物")]
+	RandGiveQualityCarp,
+	[Description("获得**品质的圣物(多选一)")]
+	GiveQualityCarpSelect,
+	[Description("失去**品质的圣物")]
+	RandLoseQualityCarp,
+	[Description("失去**品质的圣物(多选一)")]
+	RandLoseQualityCarpSelect,
+	[Description("获得**品质的圣物,圣物类型必须是未激活圣器所需")]
+	UnActiveDragonRandGiveCarp,
+	[Description("获得货币ID、货币数量")]
+	GiveCurrency,
+	[Description("失去货币ID、货币数量")]
+	LoseCurrency,
+	[Description("商店1折,11折")]
+	ShopDiscount,
+	[Description("给我方添加buff")]
+	AddBuffTome,
+	[Description("给敌方添加buff")]
+	AddBuffToEnemy,
+	[Description("获得限定类型的圣物")]
+	RandGiveTypeCarp,
+	[Description("获得限定类型的圣物(多选一)")]
+	RandGiveTypeCarpSelect,
+	[Description("失去限定类型的圣物")]
+	RandLoseTypeCarp,
+	[Description("失去限定类型的圣物(多选一)")]
+	RandLoseTypeCarpSelect,
+	[Description("从指定权重品质集合的圣物中随机获得X个")]
+	RandGiveCarpByQltWt,
+	[Description("从指定权重品质集合的圣物中随机获得X个(多选一)")]
+	RandGiveCarpByQltWtSelect,
+	[Description("从指定权重品质集合的圣物中随机失去X个")]
+	RandLoseCarpByQltWt,
+	[Description("从指定权重品质集合的圣物中随机选X个(多选一失去)")]
+	RandLoseCarpByQltWtSelect
+}

@@ -1,0 +1,50 @@
+{
+  "AssetInfosSOData": {
+    "pattern": "Visible/Brg/Data/assetInfos.asset",
+    "fields": [
+      "VString[] meshes",
+      "VString[] mats",
+      "VString[] hlods",
+      "Vector3Int[] hlodIdxes",
+      "VString[] prefabs"
+    ]
+  },
+  "CustomAniIndexerSOData": {
+    "pattern": "Character/ast_aniIndexer.asset",
+    "fields": [
+      "int32 baseAniCount",
+      "int32 aniCount",
+      "int32 faceAniCount",
+      "int32 capacity",
+      "NewAniItem[6*VString] items"
+    ]
+  },
+  "PartIndexerSOData": {
+    "pattern": "Character/ast_partIndexer.asset",
+    "fields": [
+      "int32 partItemCount",
+      "int32 baseBoneItemCount",
+      "BlitPartAssetItem[12B]",
+      "BlitBodyBoneAssetItem[8B]"
+    ]
+  },
+  "TimelineStateMachineAssetSOData": {
+    "pattern": "*_stateMachine.asset",
+    "fields": [
+      "List<StateNodeSOData?> states",
+      "List<StateTransitionSOData?> transitions"
+    ]
+  },
+  "ColliderConfigData2SOData": {
+    "pattern": "*_collider_config.asset",
+    "fields": [
+      "int32 version",
+      "byte[] _data (95B ColliderInfo2Runtime[])",
+      "int32[] lodMeshes",
+      "int32[] colliderLodStart",
+      "int32[] colliderLodCount",
+      "VString[] meshNames",
+      "VString[] soundNames"
+    ]
+  }
+}

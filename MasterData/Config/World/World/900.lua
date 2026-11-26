@@ -1,0 +1,16 @@
+return {
+id=900, 
+ playModule="Meeting", 
+ isBigWorld=true, 
+ bgm="Play_Music_City_Charlulu", 
+ amb="Play_SFX_World_AMB_Pad_City_Charlulu", 
+ meshCombine=1, 
+ artScene="unity_charluluvillage_art", 
+ navMesh="NavMesh/ast_navmesh_unity_charluluvillage_art.asset", 
+ enableAStarPathfind=true, 
+ map={offset={x=4643, y=4615.8}, zRot=180, mapSize={x=350, y=350}, imgSize={x=8000, y=8000}, miniMap="UI/Texture/MiniMap/tex_miniMap_900000.png", bigMap="UI/Texture/MiniMap/tex_miniMap_900000.png"}, 
+ camera={screenY=0.5, screenX=0.5, cameraDistance=6, trackedObjectOffset={x=0, y=1.3, z=0}, vertical={value=5, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-50, maxValue=90}, horizontal={value=180, maxSpeed=200, accelTime=0.1, decelTime=0.1, minValue=-180, maxValue=180}}, 
+ borthPos={{position={x=4634.16, y=15.286, z=4678.56}, rotation={x=0, y=180, z=0}}, {position={x=4634.15, y=31.282, z=4539.13}, rotation={x=0, y=0, z=0}}}, 
+ borthRandomPos={{position={x=4582.865, y=20.043, z=4634.349}, rotation={x=0, y=0, z=0}}, {position={x=4655.072, y=17.941, z=4635.5}, rotation={x=0, y=0, z=0}}, {position={x=4660.046, y=19.462, z=4599.462}, rotation={x=0, y=0, z=0}}, {position={x=4633.425, y=28.379, z=4551.452}, rotation={x=0, y=0, z=0}}, {position={x=4667.72, y=23.881, z=4561.468}, rotation={x=0, y=0, z=0}}, {position={x=4609.39, y=22.839, z=4670.62}, rotation={x=0, y=0, z=0}}}, 
+ blockSize={x=50, y=0, z=0}, 
+ additionPrefab={{name="pre_battleNode", path="Program/World/Scene/pre_battleNode.prefab"}}}

@@ -1,0 +1,54 @@
+syntax = "proto2";
+
+package cs;
+
+enum GMMaskType {
+  GMMaskType_NoCD = 0;
+  GMMaskType_NoDmg = 1;
+  GMMaskType_DebugInfo = 2;
+  GMMaskType_Wudi = 3;
+  GMMaskType_Dali = 4;
+  GMMaskType_NoSPCost = 5;
+  GMMaskType_Xueren = 6;
+}
+
+message GMCommand {
+  optional bytes command = 1;
+  repeated bytes args = 2;
+}
+
+message GMCommands {
+  repeated cs.GMCommand cmds = 1;
+}
+
+message GMCommandSync {
+  optional bytes result = 1;
+  optional cs.GMInvisibleMailResult invisible_mail = 2;
+}
+
+message GMInvisibleMailArgument {
+  optional uint32 attribute_id = 1;
+  optional uint64 number_value = 2;
+  optional bytes string_value = 3;
+}
+
+message GMInvisibleMailEntry {
+  optional uint64 mail_id = 1;
+  optional bytes title = 2;
+  optional uint32 template_id = 3;
+  repeated cs.GMInvisibleMailArgument arguments = 4;
+  optional uint64 latest_receivable_at = 5;
+  optional bytes reward_list = 6;
+}
+
+message GMInvisibleMailResult {
+  optional bool reset = 1;
+  repeated cs.GMInvisibleMailEntry entries = 2;
+  optional bool complete = 3;
+  optional bytes error = 4;
+}
+
+message ServerDebugInfo {
+  optional uint64 time = 1;
+  optional string info = 2;
+}

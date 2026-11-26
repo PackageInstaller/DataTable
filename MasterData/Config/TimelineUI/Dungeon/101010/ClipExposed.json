@@ -1,0 +1,51 @@
+[
+    {
+        "timelineName": "timeline_UIMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_101010@camera_UIDetail",
+        "nodePath": "[assets]/cam_G/pre_101010@camera_UIDetail",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "AttachEffectTrack_9",
+        "clipName": "pre_cam1_weapon",
+        "nodePath": "[effect]/pre_cam1_weapon",
+        "fieldName": "attachInfos.0.effect"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "Control Track",
+        "clipName": "pre_101010@camera_UIDetail_Start",
+        "nodePath": "[assets]/cam_G/pre_101010@camera_UIDetail_Start",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "pre_cam1_star",
+        "clipName": "pre_cam1_star",
+        "nodePath": "[effect]/pre_cam1_star",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UIMvp_Start",
+        "trackName": "pre_cam1_trail_01",
+        "clipName": "pre_cam1_trail_01",
+        "nodePath": "[effect]/pre_cam1_trail_01",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track",
+        "clipName": "pre_101010@camera_UISkill",
+        "nodePath": "[assets]/cam_G/pre_101010@camera_UISkill",
+        "fieldName": "sourceGameObject"
+    },
+    {
+        "timelineName": "timeline_UINonMvp",
+        "trackName": "Control Track (1)",
+        "clipName": "mianyi_1",
+        "nodePath": "[assets]/pre_2_81_500074/mianyi_1",
+        "fieldName": "sourceGameObject"
+    }
+]

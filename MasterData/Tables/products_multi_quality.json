@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1001,
+    "name": "金麦面包",
+    "calculateNeedMaterial": "48#6",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9100101|2#9100102|3#9100103|4#9100104|5#9100105",
+    "name_id": "4299262263552"
+  },
+  {
+    "id": 1002,
+    "name": "玉米煎饼",
+    "calculateNeedMaterial": "1#6|3#6",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9100201|2#9100202|3#9100203|4#9100204|5#9100205",
+    "name_id": "4303557230848"
+  },
+  {
+    "id": 1003,
+    "name": "惊奇爆谷",
+    "calculateNeedMaterial": "3#6",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9100301|2#9100302|3#9100303|4#9100304|5#9100305",
+    "name_id": "4307852198144"
+  },
+  {
+    "id": 1004,
+    "name": "禽肉卷饼",
+    "calculateNeedMaterial": "3#4",
+    "uncalculateNeedMaterial": "15#1",
+    "productId": "1#9100401|2#9100402|3#9100403|4#9100404|5#9100405",
+    "name_id": "4312147165440"
+  },
+  {
+    "id": 1005,
+    "name": "大块头炭烤肉",
+    "calculateNeedMaterial": "8#2",
+    "uncalculateNeedMaterial": "13#2",
+    "productId": "1#9100501|2#9100502|3#9100503|4#9100504|5#9100505",
+    "name_id": "4316442132736"
+  },
+  {
+    "id": 1006,
+    "name": "卷卷蛋饼",
+    "calculateNeedMaterial": "48#6",
+    "uncalculateNeedMaterial": "53#1|4#1",
+    "productId": "1#9100601|2#9100602|3#9100603|4#9100604|5#9100605",
+    "name_id": "4320737100032"
+  },
+  {
+    "id": 1007,
+    "name": "奶香薯泥",
+    "calculateNeedMaterial": "49#4",
+    "uncalculateNeedMaterial": "5#2",
+    "productId": "1#9100701|2#9100702|3#9100703|4#9100704|5#9100705",
+    "name_id": "4325032067328"
+  },
+  {
+    "id": 1008,
+    "name": "红茄汁",
+    "calculateNeedMaterial": "51#2|50#2",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9100801|2#9100802|3#9100803|4#9100804|5#9100805",
+    "name_id": "4329327034624"
+  },
+  {
+    "id": 1009,
+    "name": "茄红肉丸",
+    "calculateNeedMaterial": "51#2|2#4",
+    "uncalculateNeedMaterial": "53#2|13#5",
+    "productId": "1#9100901|2#9100902|3#9100903|4#9100904|5#9100905",
+    "name_id": "4333622001920"
+  },
+  {
+    "id": 1010,
+    "name": "暖洋洋炖菜",
+    "calculateNeedMaterial": "52#2|51#4|50#2|2#2",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9101001|2#9101002|3#9101003|4#9101004|5#9101005",
+    "name_id": "4337916969216"
+  },
+  {
+    "id": 1011,
+    "name": "红烩肉排",
+    "calculateNeedMaterial": "51#2",
+    "uncalculateNeedMaterial": "13#2",
+    "productId": "1#9101101|2#9101102|3#9101103|4#9101104|5#9101105",
+    "name_id": "4342211936512"
+  },
+  {
+    "id": 1012,
+    "name": "新月炖肉",
+    "calculateNeedMaterial": "49#4",
+    "uncalculateNeedMaterial": "13#2",
+    "productId": "1#9101201|2#9101202|3#9101203|4#9101204|5#9101205",
+    "name_id": "4346506903808"
+  },
+  {
+    "id": 1013,
+    "name": "狼牙月薯",
+    "calculateNeedMaterial": "50#2|8#4",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9101301|2#9101302|3#9101303|4#9101304|5#9101305",
+    "name_id": "4350801871104"
+  },
+  {
+    "id": 1014,
+    "name": "夏露露风味烤串",
+    "calculateNeedMaterial": "50#2",
+    "uncalculateNeedMaterial": "43#1|13#2",
+    "productId": "1#9101401|2#9101402|3#9101403|4#9101404|5#9101405",
+    "name_id": "4355096838400"
+  },
+  {
+    "id": 1015,
+    "name": "甘味酱菜",
+    "calculateNeedMaterial": "7#6",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9101501|2#9101502|3#9101503|4#9101504|5#9101505",
+    "name_id": "4359391805696"
+  },
+  {
+    "id": 1016,
+    "name": "浓郁茄汁烩面",
+    "calculateNeedMaterial": "51#2|48#6",
+    "uncalculateNeedMaterial": "56#1|5#1",
+    "productId": "1#9101601|2#9101602|3#9101603|4#9101604|5#9101605",
+    "name_id": "4363686772992"
+  },
+  {
+    "id": 1017,
+    "name": "红萝排骨汤",
+    "calculateNeedMaterial": "7#4",
+    "uncalculateNeedMaterial": "5#1|13#2",
+    "productId": "1#9101701|2#9101702|3#9101703|4#9101704|5#9101705",
+    "name_id": "4367981740288"
+  },
+  {
+    "id": 1018,
+    "name": "金麦腿扒千层",
+    "calculateNeedMaterial": "61#4|48#6|49#4",
+    "uncalculateNeedMaterial": "13#1",
+    "productId": "1#9101801|2#9101802|3#9101803|4#9101804|5#9101805",
+    "name_id": "4372276707584"
+  },
+  {
+    "id": 1019,
+    "name": "蛋烧满味",
+    "calculateNeedMaterial": "48#2|10#6",
+    "uncalculateNeedMaterial": "4#2|56#1",
+    "productId": "1#9101901|2#9101902|3#9101903|4#9101904|5#9101905",
+    "name_id": "4376571674880"
+  },
+  {
+    "id": 1020,
+    "name": "清爽沙拉",
+    "calculateNeedMaterial": "2#6",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9102401|2#9102402|3#9102403|4#9102404|5#9102405",
+    "name_id": "4380866642176"
+  },
+  {
+    "id": 1021,
+    "name": "风拂麦田",
+    "calculateNeedMaterial": "2#4|52#6",
+    "uncalculateNeedMaterial": "13#2",
+    "productId": "1#9102501|2#9102502|3#9102503|4#9102504|5#9102505",
+    "name_id": "4385161609472"
+  },
+  {
+    "id": 1022,
+    "name": "丰获恩典",
+    "calculateNeedMaterial": "51#2|2#4|48#4",
+    "uncalculateNeedMaterial": "15#2",
+    "productId": "1#9102601|2#9102602|3#9102603|4#9102604|5#9102605",
+    "name_id": "4389456576768"
+  },
+  {
+    "id": 1023,
+    "name": "南瓜杰克蛋糕",
+    "calculateNeedMaterial": "48#2|52#2|6#2",
+    "uncalculateNeedMaterial": "4#1",
+    "productId": "1#9102701|2#9102702|3#9102703|4#9102704|5#9102705",
+    "name_id": "4393751544064"
+  },
+  {
+    "id": 1024,
+    "name": "浮浮云朵糖",
+    "calculateNeedMaterial": "12#2",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9102801|2#9102802|3#9102803|4#9102804|5#9102805",
+    "name_id": "4398046511360"
+  },
+  {
+    "id": 1025,
+    "name": "秋日田园派",
+    "calculateNeedMaterial": "6#2|48#6",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9102901|2#9102902|3#9102903|4#9102904|5#9102905",
+    "name_id": "4402341478656"
+  },
+  {
+    "id": 1026,
+    "name": "圆滚滚南瓜包",
+    "calculateNeedMaterial": "6#2|52#4",
+    "uncalculateNeedMaterial": "5#1|13#2",
+    "productId": "1#9103001|2#9103002|3#9103003|4#9103004|5#9103005",
+    "name_id": "4406636445952"
+  },
+  {
+    "id": 1027,
+    "name": "双色派派糖",
+    "calculateNeedMaterial": "6#2|12#2|60#2",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9103101|2#9103102|3#9103103|4#9103104|5#9103105",
+    "name_id": "4410931413248"
+  },
+  {
+    "id": 1028,
+    "name": "金麦面粉",
+    "calculateNeedMaterial": "1#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400101|2#400102|3#400103|4#400104|5#400105",
+    "name_id": "4415226380544"
+  },
+  {
+    "id": 1029,
+    "name": "新月薯泥",
+    "calculateNeedMaterial": "8#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400201|2#400202|3#400203|4#400204|5#400205",
+    "name_id": "4419521347840"
+  },
+  {
+    "id": 1030,
+    "name": "狼椒粉",
+    "calculateNeedMaterial": "9#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400301|2#400302|3#400303|4#400304|5#400305",
+    "name_id": "4423816315136"
+  },
+  {
+    "id": 1031,
+    "name": "红茄酱",
+    "calculateNeedMaterial": "10#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400401|2#400402|3#400403|4#400404|5#400405",
+    "name_id": "4428111282432"
+  },
+  {
+    "id": 1032,
+    "name": "玉米粉",
+    "calculateNeedMaterial": "3#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400501|2#400502|3#400503|4#400504|5#400505",
+    "name_id": "4432406249728"
+  },
+  {
+    "id": 1033,
+    "name": "派派粉",
+    "calculateNeedMaterial": "60#3",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#400601|2#400602|3#400603|4#400604|5#400605",
+    "name_id": "4436701217024"
+  },
+  {
+    "id": 1034,
+    "name": "友爱团子",
+    "calculateNeedMaterial": "1#4",
+    "uncalculateNeedMaterial": "5#1",
+    "productId": "1#9103201|2#9103202|3#9103203|4#9103204|5#9103205",
+    "name_id": "4440996184320"
+  },
+  {
+    "id": 1035,
+    "name": "幸运甜糕",
+    "calculateNeedMaterial": "52#6|2#2",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9103301|2#9103302|3#9103303|4#9103304|5#9103305",
+    "name_id": "4445291151616"
+  },
+  {
+    "id": 1036,
+    "name": "璐璐卡爱心药膳(改)",
+    "calculateNeedMaterial": "",
+    "uncalculateNeedMaterial": "58#3|59#3",
+    "productId": "0#9102101",
+    "name_id": "4449586118912"
+  },
+  {
+    "id": 1037,
+    "name": "璐璐卡营养餐",
+    "calculateNeedMaterial": "7#2",
+    "uncalculateNeedMaterial": "13#1|47#3",
+    "productId": "1#9102201|2#9102202|3#9102203|4#9102204|5#9102205",
+    "name_id": "4453881086208"
+  },
+  {
+    "id": 1038,
+    "name": "星临者素肉丸",
+    "calculateNeedMaterial": "8#1|10#1|9#1",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9102301|2#9102302|3#9102303|4#9102304|5#9102305",
+    "name_id": "4458176053504"
+  },
+  {
+    "id": 1039,
+    "name": "红茄蜜",
+    "calculateNeedMaterial": "10#2",
+    "uncalculateNeedMaterial": "43#1",
+    "productId": "1#9103401|2#9103402|3#9103403|4#9103404|5#9103405",
+    "name_id": "4462471020800"
+  },
+  {
+    "id": 1040,
+    "name": "金红蜜语",
+    "calculateNeedMaterial": "",
+    "uncalculateNeedMaterial": "47#10|54#1|43#1",
+    "productId": "0#9103501",
+    "name_id": "4466765988096"
+  },
+  {
+    "id": 1041,
+    "name": "汁汁炖肉",
+    "calculateNeedMaterial": "50#2",
+    "uncalculateNeedMaterial": "13#2|56#1",
+    "productId": "1#9103601|2#9103602|3#9103603|4#9103604|5#9103605",
+    "name_id": "4471060955392"
+  },
+  {
+    "id": 1042,
+    "name": "飞燕舒芙蕾",
+    "calculateNeedMaterial": "",
+    "uncalculateNeedMaterial": "56#2|4#2|5#1",
+    "productId": "0#9103701",
+    "name_id": "4475355922688"
+  },
+  {
+    "id": 1043,
+    "name": "派派酥",
+    "calculateNeedMaterial": "60#6|48#6",
+    "uncalculateNeedMaterial": "44#1",
+    "productId": "1#9103801|2#9103802|3#9103803|4#9103804|5#9103805",
+    "name_id": "4479650889984"
+  },
+  {
+    "id": 1044,
+    "name": "珍珠薯泥",
+    "calculateNeedMaterial": "52#6|49#6",
+    "uncalculateNeedMaterial": "5#1",
+    "productId": "1#9103901|2#9103902|3#9103903|4#9103904|5#9103905",
+    "name_id": "4483945857280"
+  },
+  {
+    "id": 1045,
+    "name": "跑得快",
+    "calculateNeedMaterial": "50#2",
+    "uncalculateNeedMaterial": "15#2|43#1",
+    "productId": "1#9104001|2#9104002|3#9104003|4#9104004|5#9104005",
+    "name_id": "4488240824576"
+  },
+  {
+    "id": 1046,
+    "name": "蜜汁新月薯",
+    "calculateNeedMaterial": "8#4",
+    "uncalculateNeedMaterial": "43#1",
+    "productId": "1#9104101|2#9104102|3#9104103|4#9104104|5#9104105",
+    "name_id": "4492535791872"
+  },
+  {
+    "id": 1047,
+    "name": "三花露",
+    "calculateNeedMaterial": "",
+    "uncalculateNeedMaterial": "54#3|55#3|56#3|43#3",
+    "productId": "0#9104201",
+    "name_id": "4496830759168"
+  },
+  {
+    "id": 1048,
+    "name": "火辣辣辣红果",
+    "calculateNeedMaterial": "9#2|50#2",
+    "uncalculateNeedMaterial": "47#2|43#1",
+    "productId": "1#9104301|2#9104302|3#9104303|4#9104304|5#9104305",
+    "name_id": "4501125726464"
+  },
+  {
+    "id": 1049,
+    "name": "谷仓满溢",
+    "calculateNeedMaterial": "1#4|3#4|8#4|6#2",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9104401|2#9104402|3#9104403|4#9104404|5#9104405",
+    "name_id": "4505420693760"
+  },
+  {
+    "id": 1050,
+    "name": "滋滋盐焗肉",
+    "calculateNeedMaterial": "",
+    "uncalculateNeedMaterial": "53#1|13#10",
+    "productId": "0#9104501",
+    "name_id": "4509715661056"
+  },
+  {
+    "id": 1051,
+    "name": "小份波波饼",
+    "calculateNeedMaterial": "1#4",
+    "uncalculateNeedMaterial": "",
+    "productId": "1#9102001|2#9102002|3#9102003|4#9102004|5#9102005",
+    "name_id": "4514010628352"
+  },
+  {
+    "id": 1054,
+    "name": "隔夜金麦",
+    "calculateNeedMaterial": "1#4|61#1",
+    "uncalculateNeedMaterial": "5#2",
+    "productId": "1#9104601|2#9104602|3#9104603|4#9104604|5#9104605",
+    "name_id": "4526895530240"
+  },
+  {
+    "id": 1055,
+    "name": "红茄烘蛋",
+    "calculateNeedMaterial": "51#1|61#1",
+    "uncalculateNeedMaterial": "53#1|4#1",
+    "productId": "1#9104901|2#9104902|3#9104903|4#9104904|5#9104905",
+    "name_id": "4531190497536"
+  },
+  {
+    "id": 1062,
+    "name": "蜂蜜松饼",
+    "calculateNeedMaterial": "48#5",
+    "uncalculateNeedMaterial": "43#2|4#2|5#1",
+    "productId": "1#9105601|2#9105602|3#9105603|4#9105604|5#9105605",
+    "name_id": "4561255268608"
+  },
+  {
+    "id": 1063,
+    "name": "金麦奶早餐",
+    "calculateNeedMaterial": "1#2|49#1",
+    "uncalculateNeedMaterial": "44#2|5#2",
+    "productId": "1#9105701|2#9105702|3#9105703|4#9105704|5#9105705",
+    "name_id": "4565550235904"
+  }
+]

@@ -1,0 +1,1946 @@
+[
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500053/SubSkill/ast_17745093595480000.asset",
+      "localId": -3336532809194508856
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "bc2136b4-9c1b-436a-aba9-6c2c0ab9fc41",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 183230225,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310036/SubSkill/ast_17241477373650000.asset",
+      "localId": 7600677364572647984
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "0060494c-1d9d-472d-9e01-a564bf806f9d",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -904211157,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331440472800000.asset",
+      "localId": -8655888696973063624
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "457b5cdf-c463-48b6-bbb7-24bbb9d23a99",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -907971044,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310367/SubSkill/ast_17605858488860000.asset",
+      "localId": 2211297866594688154
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "209caf8d-75f5-421a-9daa-10dd3647b311",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1678841235,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17773574399160000.asset",
+      "localId": 8337300083744741325
+    },
+    "value": {
+      "stateName": "RideJumpLand",
+      "behaviorIndexStr": "b0cf34a8-0ae6-49e7-9111-4d4c2f982d42",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2099036052,
+      "startFrame": 106,
+      "frameCount": 11,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17757360570080000.asset",
+      "localId": 4989261221121438008
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2a011c9f-5f07-494e-bcb5-ed5193ee8bb0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 466743382,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310320/SubSkill/ast_17631916604970000.asset",
+      "localId": -1762362948586003481
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2690ef18-a44f-426e-9c47-855235300319",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -267379564,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331324889060000.asset",
+      "localId": -7579332714253398329
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "fedc80f6-22d4-412c-9c18-0c704b051b56",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -388800862,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310038/SubSkill/ast_17679464042390000.asset",
+      "localId": -1509610494097620392
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "b804c52d-d5a5-45ac-aa86-71a38d07c135",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -178681395,
+      "startFrame": 0,
+      "frameCount": 110,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17773574399160000.asset",
+      "localId": -608459685208728445
+    },
+    "value": {
+      "stateName": "RideJump",
+      "behaviorIndexStr": "0785baf7-4d20-4619-83e7-0c01f096ad85",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -690169702,
+      "startFrame": 0,
+      "frameCount": 92,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331440499480000.asset",
+      "localId": 5138845920549052819
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2d0e7324-ea53-4bd9-9d48-5048f95a48ad",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 204714376,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434180000.asset",
+      "localId": 1878131953644574772
+    },
+    "value": {
+      "stateName": "RideJump",
+      "behaviorIndexStr": "1b42c400-6f6f-4a27-aceb-8a0379e5cd0b",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 552177572,
+      "startFrame": 0,
+      "frameCount": 92,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310042/SubSkill/ast_17779870074280000.asset",
+      "localId": -5643136453628394836
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "a41ec20a-05bc-4d0d-ae00-3dbf008283ba",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1219526096,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310095/SubSkill/ast_17240518529690001.asset",
+      "localId": -4546118895634532797
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "abd82b97-c23a-4069-bcd4-52c0a23d8d7d",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1077774987,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331324968670000.asset",
+      "localId": -232707433119570786
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "4b5abe9c-1a1e-4b6b-86ae-1ccc05c849ae",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1416050054,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857068620000.asset",
+      "localId": 4299418344492079735
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "b2307ec0-96b5-48ba-9a99-33d1ebd2e4b0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 995724378,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310089/SubSkill/ast_17713821028700000.asset",
+      "localId": 6783999773910815502
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "eca89edd-92f5-4772-8ba4-b692a549b27b",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2140801815,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434450001.asset",
+      "localId": -3228610744151535601
+    },
+    "value": {
+      "stateName": "RideJumpLand",
+      "behaviorIndexStr": "00c0099c-2c99-4de3-a115-7ac08aa04457",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1633061940,
+      "startFrame": 78,
+      "frameCount": 105,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500601/SubSkill/ast_17766815840470000.asset",
+      "localId": -3670029623314942810
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "8c207fc3-4a5a-4a69-a225-4c688edca4aa",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1993689413,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17757360578560000.asset",
+      "localId": -406715806906982357
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "cb287c4f-9319-47c3-85ab-a55a36017cd6",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1358192742,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331327387360000.asset",
+      "localId": 6910029955961809582
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "f2dff736-0f43-4b6c-9cec-80d9e2dece66",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1554304161,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331324940580000.asset",
+      "localId": 7901980021100228588
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "989c065b-fb93-4a60-8dab-7cbb91bd96f2",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1711967131,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17327790684190000.asset",
+      "localId": -4752494155318413444
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "d68951d0-4338-449c-9634-593570f01df8",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -257448943,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434180000.asset",
+      "localId": -3429157666855273618
+    },
+    "value": {
+      "stateName": "RideJumpLand",
+      "behaviorIndexStr": "471f9c32-834d-4ab1-8943-3d3d85caed01",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 972519155,
+      "startFrame": 92,
+      "frameCount": 39,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310135/SubSkill/ast_17241231880300000.asset",
+      "localId": 5198439439976989451
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "c204a769-e6f0-470a-8216-51f6dcd8eb76",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 872826083,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857057700000.asset",
+      "localId": -7568089316998484681
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "4bb50c43-bf2d-45e1-9dce-8c4f0dddf7a6",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 322249794,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17773469248710000.asset",
+      "localId": 5033712713937988839
+    },
+    "value": {
+      "stateName": "RideJumpLand",
+      "behaviorIndexStr": "d4211b40-8bc5-4d3f-a7ed-3aeaa04e3129",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 353935857,
+      "startFrame": 92,
+      "frameCount": 23,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320024/SubSkill/ast_17845408210260000.asset",
+      "localId": 6215333634416338360
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "22e212d7-0428-4977-9b05-67ce9f41eb0e",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -941467307,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310042/SubSkill/ast_17779870085640000.asset",
+      "localId": 4686570445740322624
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "59e856bc-9665-4782-a19d-03c86f199c58",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -515821956,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857079770000.asset",
+      "localId": -6554425496085797258
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "5f80e0a8-33ac-45ea-80d9-19cfec2e4204",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -704937253,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320026/SubSkill/ast_17846005479970000.asset",
+      "localId": 1234874059535020212
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "94ba7aca-afb6-4b3b-a5f4-a5f926a61848",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -125424859,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17757360595580000.asset",
+      "localId": -1001863608845048492
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "746f47d1-db2a-46c0-b6ee-f5478582a091",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -276863389,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331324865090000.asset",
+      "localId": -8438507620254037953
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "738974d6-3410-4536-a6a0-306227557220",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1921438143,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331438569140000.asset",
+      "localId": 3279525924689790602
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "426c18d8-d57a-485b-9c2a-c52f7e87aa26",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -97550840,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331327323770000.asset",
+      "localId": 3235548624743572079
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "994eef5f-4693-4075-91ef-af4a812df7a2",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -979406349,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310321/SubSkill/ast_17637788131640000.asset",
+      "localId": -7253686268379064586
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "53eb96d8-6ba5-4628-88d0-f54223d8e282",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -355969305,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310538/SubSkill/ast_17733108750600000.asset",
+      "localId": 8382272798459153738
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "a95f0c54-e2b2-4a7e-ae26-3e6381958e91",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2106979320,
+      "startFrame": 0,
+      "frameCount": 110,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310052/SubSkill/ast_17406507998760000.asset",
+      "localId": 5430898002749233782
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "64bbddfe-2eef-4b09-b9df-a34d011c84c5",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -267525520,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310044/SubSkill/ast_17785807597380000.asset",
+      "localId": 5193456250707888991
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "50651160-7e75-42a7-b420-6f432b91cec4",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1538667304,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857090670000.asset",
+      "localId": -2523801654222408328
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "a28f0a01-bf6a-444f-8621-1ee96101f4dd",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -521948879,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331327357540000.asset",
+      "localId": 3219799856243706753
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "564b1c37-5793-41e5-8ec6-b2bb18217500",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 181204918,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857047570000.asset",
+      "localId": -1910491542812737179
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "a5cc7f5e-363d-4adf-b6ac-587f55e09a33",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 851016507,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565435460001.asset",
+      "localId": 7266923392269504361
+    },
+    "value": {
+      "stateName": "RideSprint",
+      "behaviorIndexStr": "a2464d29-b689-4f12-84f5-7724b8be6af4",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 511636107,
+      "startFrame": 0,
+      "frameCount": 209,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320017/SubSkill/ast_17785042437700000.asset",
+      "localId": 7057418297291330027
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "1cf11abd-357f-45d6-9488-ea282f3ddfb1",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -885225034,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752857036360000.asset",
+      "localId": 6118972885837416482
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "6a196313-bc6b-4cf4-b3a2-ae6b9cf171e0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -925353766,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331438593290000.asset",
+      "localId": -7050155458893727237
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "329f22f8-dbd8-4cf9-b474-47fd99690318",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1637633685,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434450001.asset",
+      "localId": 7644761033641739184
+    },
+    "value": {
+      "stateName": "RideJump",
+      "behaviorIndexStr": "0327d264-b48a-4721-af04-ee6b09993110",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -415812216,
+      "startFrame": 183,
+      "frameCount": 54,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320029/SubSkill/ast_17846022602600000.asset",
+      "localId": -8456507804720909405
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "5b01f27f-7c31-4ef7-9bca-196749e064d0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 877768247,
+      "startFrame": 0,
+      "frameCount": 110,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310367/SubSkill/ast_17605327879920000.asset",
+      "localId": 6630614826916069122
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "c2d64cb5-b691-4c86-90dc-4a7b343633b1",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1064185471,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17773469248710000.asset",
+      "localId": -8614261615794563279
+    },
+    "value": {
+      "stateName": "RideJump",
+      "behaviorIndexStr": "d80bbe88-af5d-4ff9-8619-dcfefcfb32d7",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 774846571,
+      "startFrame": 0,
+      "frameCount": 92,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310367/SubSkill/ast_17832564683700000.asset",
+      "localId": 324798807058072009
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "a7b23ecb-762a-4bbb-82bd-1b720b7e509d",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 717627571,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320017/SubSkill/ast_17785042413300000.asset",
+      "localId": 5206631219551687573
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "f3508f15-9979-46be-b47f-47a509b76a54",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1246796109,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331438676370000.asset",
+      "localId": 7165844971476896051
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "752fbb6b-949f-496c-8cc1-053682f38884",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -83204408,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331324911660000.asset",
+      "localId": 9032250170807740404
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "ce97f48c-70e5-435b-9b2c-afb097e49fb0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 97521463,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310366/SubSkill/ast_17605225294690000.asset",
+      "localId": 8044062281215200497
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "6ccf7930-fd9d-4f82-a39f-deb3d7c85784",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1446446943,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310538/SubSkill/ast_17600120997920000.asset",
+      "localId": 5941139135366202559
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "747be8c1-971c-43c3-9cc4-3d81e972d252",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1167885357,
+      "startFrame": 0,
+      "frameCount": 110,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331440606680000.asset",
+      "localId": -3561254770806162866
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "ed807cd7-39f6-42f3-bcd0-54376f223bad",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2110652787,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331327430650000.asset",
+      "localId": 1793296394109009864
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "048c6268-5cc6-4eb0-8d1f-0dbfd50c5e2d",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1945352400,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310537/SubSkill/ast_17595483557120000.asset",
+      "localId": -1393707622315072623
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "4ac3d1d6-7a14-4b04-a1ea-c2009ba1089e",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -865820199,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17757360586880000.asset",
+      "localId": -2399183319304409276
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "f79ed6aa-b528-401e-b694-e98f09d2dedc",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1014172440,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500601/SubSkill/ast_17701218486230000.asset",
+      "localId": 4982043675331233099
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "27b9f2d8-6e57-439f-a464-02df5b0fd77c",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 233873982,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310285/SubSkill/ast_17480711213850000.asset",
+      "localId": 1348823905704406516
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "9b81d966-91b5-46d8-bced-2ebc91f13565",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1853737040,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17327790521280000.asset",
+      "localId": -4072501692135622769
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "6c3af575-eee3-4614-a895-ee21e434b4e4",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1027598390,
+      "startFrame": 0,
+      "frameCount": 115,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434450001.asset",
+      "localId": 572664112487087880
+    },
+    "value": {
+      "stateName": "RideJump",
+      "behaviorIndexStr": "65a8c955-aaf4-4f59-9899-e7edce948239",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 2036371049,
+      "startFrame": 0,
+      "frameCount": 78,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310136/SubSkill/ast_17241399668940001.asset",
+      "localId": 6543395244575984978
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "4f6c7eda-65c1-48a9-a5b7-fcae93d2ee06",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 153277867,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Pet/500026/SubSkill/ast_17202565434450001.asset",
+      "localId": 1457041565191081978
+    },
+    "value": {
+      "stateName": "RideJumpLand",
+      "behaviorIndexStr": "21695b0e-c865-4547-bde2-c09b8227b96a",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1856495580,
+      "startFrame": 237,
+      "frameCount": 45,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310367/SubSkill/ast_17605293748940000.asset",
+      "localId": 7718687361010685882
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "ed854a41-5cee-4a3a-99a8-10604d5a19be",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -1856201802,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331438617880000.asset",
+      "localId": -1263835328958390980
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "55b94f14-7983-4e52-81e7-57ace8d7f564",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -2102914093,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331440525030000.asset",
+      "localId": 3862415436814538941
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "ab330ee6-9059-45eb-a4d0-591f598c436b",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -757565962,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/320017/SubSkill/ast_17785042377010000.asset",
+      "localId": 1128919397767120868
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "e3a0d227-c965-4b05-a4ab-f14da5fe2eb1",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 683619228,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310535/SubSkill/ast_17596560946080000.asset",
+      "localId": -3279594481694640310
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "d7e860a4-a79e-43c9-b5d1-572969bc08b5",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 565909666,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17327912253930000.asset",
+      "localId": -7387456253147046357
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "6daea363-471a-4c70-83b7-6e3be74c61f0",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 755426162,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17757360608480000.asset",
+      "localId": -8084864093199177088
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "67f4d345-7ee3-4fe6-a448-69a5c7a6d77a",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -906242844,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310536/SubSkill/ast_17596565755450000.asset",
+      "localId": 5802927838251218086
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2c67ad55-4151-409b-82be-dc01fa74a69c",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1638724697,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331438639440000.asset",
+      "localId": 7610804617957514367
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "7431b725-9cd4-46de-8559-b78bb816ddb3",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 426122262,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310042/SubSkill/ast_17477268185940000.asset",
+      "localId": -4251319948175038195
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "299c407e-d4a8-49ed-95b4-1fd3dafc9d32",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 319932788,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331327408720000.asset",
+      "localId": 7712382100584085706
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "7c545a85-cbfc-4ac0-b790-d71f9b195a4e",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 946858730,
+      "startFrame": 0,
+      "frameCount": 100,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17327912199450000.asset",
+      "localId": 3460471915927781869
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "eb2f5e42-f692-4752-bb72-4013b9f886d2",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": -471005674,
+      "startFrame": 0,
+      "frameCount": 145,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17752861069690000.asset",
+      "localId": -2407440522932780262
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "eee60089-9557-4839-b983-4cafeb0f54a4",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1190526755,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/SkillPool/Pet/SubSkill/ast_17331440443970000.asset",
+      "localId": -1365106922777280286
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2839fce2-227b-4de0-860b-5e2e90dfd635",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 778399452,
+      "startFrame": 0,
+      "frameCount": 125,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  },
+  {
+    "key": {
+      "assetPath": "Assets/Program/Battle/Character/Config/Enemy/310538/SubSkill/ast_17601773392220000.asset",
+      "localId": 8138838583177200073
+    },
+    "value": {
+      "stateName": "Sprint_G",
+      "behaviorIndexStr": "2ff85ea9-b13d-4d54-9da0-98e06828999f",
+      "elementList": [],
+      "changeTargetType": "Rider",
+      "targetExecutionEnvironment": "AllClient",
+      "behaviorGroupId": 0,
+      "timelineGroupIndex": 0,
+      "behaviorIndex": 1416066250,
+      "startFrame": 0,
+      "frameCount": 110,
+      "independentSkillGroup": 0,
+      "isMainControlBehavior": false,
+      "isFormationControlBehavior": false,
+      "independentUse": false,
+      "runOnRemote": true,
+      "__type": "ConfigChangeTargetAnimationStateBehaviorData"
+    }
+  }
+]

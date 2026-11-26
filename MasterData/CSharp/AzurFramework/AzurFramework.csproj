@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AzurFramework</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurFrameworkRuntime">
+      <HintPath>../../../dll/AzurFrameworkRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Azur.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Azur.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>../../../dll/Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>../../../dll/UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="LitJson">
+      <HintPath>../../../dll/LitJson.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="BurstAOT">
+      <HintPath>../../../dll/BurstAOT.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurCore">
+      <HintPath>../../../dll/AzurCore.dll</HintPath>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>../../../dll/Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Azur.Core.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Azur.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="TaggedAlloc">
+      <HintPath>../../../dll/TaggedAlloc.dll</HintPath>
+    </Reference>
+    <Reference Include="AzurPrecompile">
+      <HintPath>../../../dll/AzurPrecompile.dll</HintPath>
+    </Reference>
+    <Reference Include="ZString">
+      <HintPath>../../../dll/ZString.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../dll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
