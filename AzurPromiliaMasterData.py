@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）MasterData 提取与反编译模块。
-
-功能：
-1. 从 raw_nostreaming_package 批量提取 Lua 脚本，异或 0x40 解密并剥离签名
-2. 调用系统 unluac --rawstring 批量反编译出 Lua 业务源码至 MasterData/Lua/
-3. 从 raw_base_package 提取基础配置表 (azurconfig, sodata, vstring) 至 MasterData/Config/
-4. 解密 OriginalMetaVersions/*.mv.bytes，若含程序集则调用 ilspycmd 反编译至 MasterData/CSharp/
-"""
 from __future__ import annotations
 
 import os
@@ -27,6 +16,17 @@ from AzurPromiliaDecrypt import decrypt_codephil_vm, decrypt_lua_raw, xor_stream
 
 console = Console()
 
+_MMAP_BASE = 4120
+_LRGB_MAGIC = b'LRGB1001'
+_FIELD_SIZES: Dict = {
+    'int':4,'int32':4,'Int32':4,'uint':4,'uint32':4,'UInt32':4,
+    'bool':4,'Bool':4,'string':4,
+    'float':4,'Float':4,'single':4,'Single':4,
+    'long':8,'int64':8,'Int64':8,'ulong':8,'uint64':8,'UInt64':8,
+    'double':8,'Double':8,
+    'short':2,'Int16':2,'ushort':2,'UInt16':2,
+    'byte':1,'Byte':1,'sbyte':1,'SByte':1,
+}
 
 def download_bundle_bytes(
     url: str,
@@ -37,9 +37,6 @@ def download_bundle_bytes(
     workers: int = 8,
     timeout: int = 30,
 ) -> Optional[bytes]:
-    """
-    下载单个 Bundle 切片：大于 8 MB 时自动切换多线程 Range 分片并发下载并重试，避免大文件单连接读超时。
-    """
     if file_size > 8 * 1024 * 1024:
         ranges = [
             (file_offset + i, file_offset + min(i + chunk_size, file_size) - 1)
@@ -80,7 +77,6 @@ def download_bundle_bytes(
 
 
 def clean_lua_relative_path(bundle_name: str) -> str:
-    """将 bundle 原始名或 OBT Unity 路径还原为 MasterData/Lua 下的整洁相对路径。"""
     s = bundle_name.replace('\\', '/').lstrip('/')
     sl = s.lower()
     if '/' in s:
@@ -128,15 +124,9 @@ def clean_lua_relative_path(bundle_name: str) -> str:
     return s
 
 def decompile_lua_worker(task: Tuple[bytes, Path]) -> Tuple[bool, str]:
-    """
-    单个 Lua 反编译 Worker：
-    输入 (lua_bytecode, target_lua_file)
-    直接调用系统 unluac --rawstring 并写入 target_lua_file
-    """
     bytecode, target_file = task
     try:
         target_file.parent.mkdir(parents=True, exist_ok=True)
-        # 如果不是标准 Lua 字节码（例如 pb.bytes 协议文件），直接写二进制
         if not bytecode.startswith(b'\x1bLua'):
             with open(target_file, 'wb') as f:
                 f.write(bytecode)
@@ -147,7 +137,6 @@ def decompile_lua_worker(task: Tuple[bytes, Path]) -> Tuple[bool, str]:
             tmp_path = tf.name
 
         try:
-            # 必须设置 text=False，避免包含特殊编码字符时 Python 在读取 stdout 时触发 UnicodeDecodeError
             res = subprocess.run(
                 ['unluac', '--rawstring', tmp_path],
                 stdout=subprocess.PIPE,
@@ -185,7 +174,6 @@ def extract_and_decompile_lua(
     limit: int = 0,
     force: bool = False,
 ) -> None:
-    """批量下载/截取 Lua bundle，解密并调用 unluac 反编译（支持本地缓存跳过）。"""
     output_dir.mkdir(parents=True, exist_ok=True)
     targets = lua_bundles[:limit] if limit > 0 else lua_bundles
 
@@ -254,7 +242,6 @@ def parse_and_export_azurconfig(
     out_json_path: Path,
     vs: Optional['VStringReader'] = None,
 ) -> List[Dict]:
-    """解析 AzurConfig 内存解密数据体中的全部配置表索引（并通过 VString 还原 C# 类型名）导出 JSON。"""
     import struct, json
     if len(dec_body) < 24:
         return []
@@ -294,7 +281,6 @@ def parse_and_export_sodata(
     out_json_path: Path,
     vs: Optional['VStringReader'] = None,
 ) -> List[Dict]:
-    """解析 SOData (sodata.bytes) 内存解密数据体中的全部 ScriptableObject 索引并导出 JSON。"""
     import struct, json
     if len(dec_body) < 4:
         return []
@@ -327,34 +313,10 @@ def parse_and_export_sodata(
     return entries
 
 
-# ==============================================================
-# VString 解析器（IDA 逆向确认，支持文件路径或纯内存 bytes）
-# ==============================================================
-
-# MMap 容器头大小（加密key header = 4字节ver + 4字节enc_key_len + 4112字节key = 4120字节）
-_MMAP_BASE = 4120
-# LRGB 表格魔数
-_LRGB_MAGIC = b'LRGB1001'
-# 字段类型 -> 字节宽度
-_FIELD_SIZES: Dict = {
-    'int':4,'int32':4,'Int32':4,'uint':4,'uint32':4,'UInt32':4,
-    'bool':4,'Bool':4,'string':4,
-    'float':4,'Float':4,'single':4,'Single':4,
-    'long':8,'int64':8,'Int64':8,'ulong':8,'uint64':8,'UInt64':8,
-    'double':8,'Double':8,
-    'short':2,'Int16':2,'ushort':2,'UInt16':2,
-    'byte':1,'Byte':1,'sbyte':1,'SByte':1,
-}
-
 import mmap as _mmap
 
 
 class VStringReader:
-    """
-    VStringWR.Read(key) 的 Python 等价实现（支持直接传入解密后的内存 bytes 或文件路径）。
-    基于 IDA 逆向 VStringPool/VStringWR/LittleEndianStream 确认：
-      解密数据体偏移 = stream_pos - _MMAP_BASE
-    """
     def __init__(self, source: Path | bytes | bytearray | memoryview):
         import struct as _s
         self._f = None
@@ -365,16 +327,13 @@ class VStringReader:
             self._f = open(source, 'rb')
             self._mm = _mmap.mmap(self._f.fileno(), 0, access=_mmap.ACCESS_READ)
             self._is_mmap = True
-        # 读 hashWR 头（2 个 int32）
         hash_tb, hash_sp = _s.unpack_from('<2i', self._mm, 0)
-        # SeekBegin(stream, hash_tb + hash_sp) -> dec 偏移
         vs_dec = (hash_tb + hash_sp) - _MMAP_BASE
         _, _, vs_osp, _, vs_sc = _s.unpack_from('<5i', self._mm, vs_dec)
-        self._osp   = vs_osp  # offsetStartPosition（stream 绝对值）
+        self._osp   = vs_osp  # offsetStartPosition
         self._count = vs_sc   # stringsCount
 
     def read(self, key: int) -> str:
-        """读取 vkey 对应的 UTF-8 字符串，无效 key (0 / -1 / 越界) 返回空串。"""
         if key <= 0 or key >= self._count:
             return ''
         import struct as _s
@@ -406,7 +365,6 @@ class VStringReader:
 
 
 def _parse_lrgb_field_list(dec_body: bytes, offset: int, length: int) -> List[str]:
-    """解析 LRGB 元数据区字段列表（格式: 0x16 + 1字节长度 + UTF-8 字节串）。"""
     names: List[str] = []
     end = offset + length
     pos = offset
@@ -429,27 +387,17 @@ def _parse_lrgb_field_list(dec_body: bytes, offset: int, length: int) -> List[st
 def _parse_single_lrgb_table(
     dec_body: bytes, real_pos: int, vs: VStringReader
 ) -> Dict:
-    """
-    解析单张 LRGB 格式表。
-    real_pos: dec_body 中实际起始偏移（= spos - 4116）。
-    返回: {'col', 'row', 'fields', 'rows': [row_dict, ...]}
-    """
     import struct as _s, math
     pos = real_pos
 
-    # 8 字节魔数
     if dec_body[pos: pos + 8] != _LRGB_MAGIC:
         return {'error': f'bad_magic@{real_pos}: {dec_body[pos:pos+8].hex()}'}
     block_size = _s.unpack_from('<I', dec_body, pos - 4)[0] if pos >= 4 else 0
     pos += 8
 
-    # 6 个大端 int32 + 1 个小端 int32（data_len）
     col, row, fp_len, fc_len, ft_len, fn_len = _s.unpack_from('>6i', dec_body, pos)
     pos += 24
-    # data_len 小端
-    pos += 4  # 跳过 data_len
-
-    # 元数据区顺序：fingerprint -> comment -> type -> name
+    pos += 4
     pos += fp_len + fc_len
     type_start = pos; pos += ft_len
     name_start = pos; pos += fn_len
@@ -457,16 +405,14 @@ def _parse_single_lrgb_table(
     fnames = _parse_lrgb_field_list(dec_body, name_start, fn_len)
     ftypes = _parse_lrgb_field_list(dec_body, type_start, ft_len)
 
-    # 数据区
     if pos + 8 > len(dec_body):
         return {'error': 'truncated_data'}
     row_width     = _s.unpack_from('<i', dec_body, pos)[0]; pos += 4
     key_bytes_len = _s.unpack_from('<i', dec_body, pos)[0]; pos += 4
-    # 首列主键宽度决定 key 索引步进（64 位主键如多语言表 id 为 8 字节，32 位主键为 4 字节）
     first_base    = ftypes[0].rstrip('[]? ').strip() if ftypes else 'int'
     key_width     = _FIELD_SIZES.get(first_base, 4)
     actual_rows   = key_bytes_len // key_width
-    pos += key_bytes_len   # 跳过 key 索引区
+    pos += key_bytes_len
     matrix_start  = pos
 
     if block_size > 0 and matrix_start + actual_rows * row_width != real_pos + block_size:
@@ -529,17 +475,12 @@ def parse_and_export_all_tables(
     vstring_source: Path | bytes | VStringReader,
     out_dir: Path,
 ) -> Dict[str, int]:
-    """
-    完整反序列化 table_data 中全部核心业务表与多语言表，
-    自动将字符串类型的多语言键关联还原为明文中文（严禁替换源数值列），导出为明文 JSON。
-    """
     import struct as _s, json
     from contextlib import nullcontext
 
     if len(dec_body) < 4:
         return {'core': 0}
 
-    # 1. 解析核心业务表索引
     table_count = _s.unpack_from('<I', dec_body, 0)[0]
     offset = 4
     core_tables: List[Tuple[str, int]] = []
@@ -551,8 +492,6 @@ def parse_and_export_all_tables(
         if offset + 4 > len(dec_body): break
         spos = _s.unpack_from('<I', dec_body, offset)[0]; offset += 4
         core_tables.append((name, spos - 4116))
-
-    # 2. 解析多语言分区索引
     lang_tables: Dict[str, List[Tuple[str, int]]] = {}
     if offset + 4 <= len(dec_body):
         lang_sections_count = _s.unpack_from('<I', dec_body, offset)[0]; offset += 4
@@ -581,7 +520,6 @@ def parse_and_export_all_tables(
 
     vs_ctx = nullcontext(vstring_source) if isinstance(vstring_source, VStringReader) else VStringReader(vstring_source)
     with vs_ctx as vs:
-        # 3. 优先解析并导出 chs 多语言表，并构建多语言字典缓存
         chs_cache: Dict[str, Dict[int, str]] = {}
         if 'chs' in lang_tables:
             chs_dir = out_dir / "chs"
@@ -601,7 +539,6 @@ def parse_and_export_all_tables(
                 except Exception as e:
                     console.print(f"chs.{tn} 失败: {e}")
 
-        # 4. 动态导出其余所有语言分区 (jp, en, kr, cht 等)
         for lname, ltables in lang_tables.items():
             if lname == 'chs':
                 continue
@@ -617,7 +554,6 @@ def parse_and_export_all_tables(
                 except Exception:
                     pass
 
-        # 5. 反序列化全部核心业务表，仅对字符串类型的本地化键进行中文还原（不覆盖源数值列）
         for tn, rpos in core_tables:
             try:
                 res = _parse_single_lrgb_table(dec_body, rpos, vs)
@@ -639,7 +575,6 @@ def parse_and_export_all_tables(
             except Exception as e:
                 console.print(f"{tn} 失败: {e}")
 
-    # 6. 生成全量表汇总目录
     summary = {
         'total_tables': sum(counts.values()),
         'core_tables_count': counts['core'],
@@ -654,7 +589,6 @@ def parse_and_export_all_tables(
 
 
 def parse_and_export_table_data(dec_body: bytes, out_json_path: Path) -> List[Dict]:
-    """解析游戏总管数据表 table_data.bytes 中的全部业务数据表并导出索引字典（兼容旧调用）。"""
     import struct, json
     if len(dec_body) < 4:
         return []
@@ -692,7 +626,6 @@ _PROTO_MAP: Optional[Dict[int, Tuple[str, str]]] = None
 _PROTO_INCLUDES: Optional[Dict[int, str]] = None
 
 def get_proto_metadata() -> Tuple[Dict[int, Tuple[str, str]], Dict[int, str]]:
-    """从 cs/il2cpp.cs 懒加载提取 Protobuf-net 字段映射与继承包含关系。"""
     global _PROTO_MAP, _PROTO_INCLUDES
     if _PROTO_MAP is not None and _PROTO_INCLUDES is not None:
         return _PROTO_MAP, _PROTO_INCLUDES
@@ -729,7 +662,6 @@ def get_proto_metadata() -> Tuple[Dict[int, Tuple[str, str]], Dict[int, str]]:
     return _PROTO_MAP, _PROTO_INCLUDES
 
 def parse_protobuf_task(data: bytes, pm: Dict[int, Tuple[str, str]], pi: Dict[int, str], offset: int = 0, end: Optional[int] = None) -> Dict:
-    """递归反序列化 protobuf-net 编码的 Task 决策流数据为 Python 字典。"""
     import struct
     if end is None:
         end = len(data)
@@ -791,7 +723,6 @@ def parse_protobuf_task(data: bytes, pm: Dict[int, Tuple[str, str]], pi: Dict[in
             sub_data = data[curr : curr + length]
             curr += length
 
-            # 尝试作为嵌套 protobuf 消息
             is_sub = False
             if len(sub_data) > 0:
                 try:
@@ -831,18 +762,12 @@ def extract_streaming_configs(
     max_workers: int = 16,
     vs: Optional[VStringReader] = None,
 ) -> None:
-    """
-    从 raw_streaming_package 纯内存解密并反序列化（不残留原始二进制）：
-    1. 游戏总管数据表 table_data.bytes -> 全部业务表与多语言表 JSON
-    2. 任务系统 AST 决策流配置表 -> JSON（indent=2）
-    """
     import json
     output_dir.mkdir(parents=True, exist_ok=True)
     task_dir = output_dir / "Task"
     task_dir.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
 
-    # 1. 内存下载、解密并反序列化总管数据表 table_data
     td_bundle = next((b for b in streaming_bundles if 'table_data' in b.bundle_name.lower()), None)
     if td_bundle:
         json_path = output_dir / "table_data_index.json"
@@ -877,7 +802,6 @@ def extract_streaming_configs(
             except Exception as e:
                 console.print(f"table_data 失败: {e}")
 
-    # 2. 提取任务决策流表并直接反序列化为 JSON（兼容公测 Config/Task/ast_* 与 CBT3 task_ast_*）
     task_bundles = [
         b for b in streaming_bundles
         if 'task_ast' in b.bundle_name.lower() or '/config/task/' in b.bundle_name.lower()
@@ -898,7 +822,6 @@ def extract_streaming_configs(
                 fname = fname[4:]
             if is_lua:
                 out_name = fname if fname.endswith('.lua') else fname + '.lua'
-                # 清理此前误解析为 .lua.json 的残留
                 old_bad = task_dir / (fname + '.json')
                 if old_bad.is_file():
                     old_bad.unlink(missing_ok=True)
@@ -956,7 +879,7 @@ def extract_streaming_configs(
                     ok_cnt += 1
         console.print(f"Task 完成: {ok_cnt}/{len(needed_tasks)}")
 
-    # 3. 提取 Program/GM/*.bytes 资产清单文本
+
     gm_prefix = 'assets/resourcesassets/program/gm/'
     gm_dir = output_dir / "GM"
     needed_gm: List[Tuple[BundleInfo, Path]] = []
@@ -1006,7 +929,6 @@ def extract_behavior_trees(
     force: bool = False,
     max_workers: int = 16,
 ) -> None:
-    """提取世界行为树 JSON 配置文件（公测 XOR 0x40 自动解密，支持本地缓存跳过）。"""
     bt_bundles = [
         b for b in nostreaming_bundles
         if 'behaviortree' in b.bundle_name.lower()
@@ -1048,7 +970,6 @@ def extract_behavior_trees(
         raw = download_bundle_bytes(url, b.file_offset, b.file_size, timeout=20)
         if not raw:
             return False
-        # 公测行为树 JSON 启用了 FileStreamDecryption (XOR 0x40)
         if b.is_encrypted or (raw and raw.lstrip()[:1] not in (b'{', b'[')):
             dec = xor_stream_decrypt(raw, 0x40)
             if dec.lstrip()[:1] in (b'{', b'['):
@@ -1065,7 +986,6 @@ def extract_behavior_trees(
 
 
 def load_vstring_in_memory(vs_bundle: BundleInfo, cdn_base: str) -> Optional[VStringReader]:
-    """下载并解密 vstring.bytes，返回 VStringReader（不落盘原始二进制）。"""
     from AzurPromiliaDecrypt import decrypt_mmap_buffer
     url = f"{cdn_base}/{vs_bundle.pack_res_name}"
     console.print(f"加载 VString ({vs_bundle.file_size / (1024*1024):.1f} MB)")
@@ -1085,7 +1005,6 @@ def extract_configs(
     force: bool = False,
     vs: Optional[VStringReader] = None,
 ) -> None:
-    """解密并全量反序列化 AzurConfig (120 张类型表) 与 sodata (193 项 SOData)，输出 JSON，不残留原始二进制。"""
     output_dir.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
     from AzurPromiliaDecrypt import decrypt_mmap_buffer
@@ -1150,7 +1069,6 @@ def extract_default_json_configs(
     force: bool = False,
     max_workers: int = 16,
 ) -> None:
-    """从 default_package 抽取剧情对话/语音标记/UI 时间轴 JSON TextAsset（不残留 .bundle）。"""
     import UnityPy
     from AzurPromiliaDecrypt import install_unitycn
 
@@ -1238,7 +1156,6 @@ def extract_meta_versions(
     force: bool = False,
     base_bundles: Optional[List[BundleInfo]] = None,
 ) -> None:
-    """提取并解密 HybridCLR 元数据版本文件，仅保存解密后的 *.mv（不留原始文件、不带 dec）。"""
     output_dir.mkdir(parents=True, exist_ok=True)
     from AzurPromiliaDecrypt import decrypt_meta_version
 
@@ -1297,7 +1214,6 @@ def extract_hotfix_dlls(
     output_dir: Path,
     force: bool = False,
 ) -> None:
-    """下载并解密 raw_base_package 中的 CDPH 热更 DLL，重构为标准 .NET PE32 DLL。"""
     from AzurPromiliaDecrypt import decrypt_cdph_dll
 
     dll_bundles = [
@@ -1346,7 +1262,6 @@ def decompile_csharp_dlls(
     force: bool = False,
     ref_dir: Optional[Path] = None,
 ) -> None:
-    """若存在已解密的热更 DLL，使用 ilspycmd 批量反编译为 C# 项目（ref_dir 仅作为 -r 依赖引用目录，不作为反编译目标）。"""
     if not hotfix_dll_dir.exists():
         return
     dlls = sorted(hotfix_dll_dir.glob("*.dll"))

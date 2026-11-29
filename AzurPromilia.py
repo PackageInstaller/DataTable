@@ -1,15 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）资源还原与数据提取主入口（公测 OBT 版）。
-
-子命令：
-  catalog    - 查看公测 Package 清单信息
-  masterdata - 一键提取全部配置表、脚本、行为树、热更 C# 与 Schema 至 MasterData/
-  assets     - 下载/热更并解密 Unity 资产至 Assets/
-  decrypt    - 对本地已下载的 Bundle / 元数据 / CDPH 文件就地解密
-  all        - 默认完整流程（masterdata + assets）
-"""
 from __future__ import annotations
 
 import argparse
@@ -43,7 +31,6 @@ ASSETS_DIR = ROOT / "Assets"
 MASTER_DIR = ROOT / "MasterData"
 MANIFEST_DIR = ROOT / "manifests"
 
-# 公测 CDN 配置（支持 windows / android）
 DEFAULT_PLATFORM = "windows"
 DEFAULT_VERSION = "3217420"
 CDN_BASE_TEMPLATE = "https://prod-patch-all-p3-cn.manjuu.com/project-3/chs/{platform}"
@@ -85,7 +72,6 @@ def ensure_manifests(
     packages: Optional[List[str]] = None,
     resolve_paths: bool = True,
 ) -> Tuple[Dict[str, Catalog.ManifestInfo], Optional[MasterData.VStringReader]]:
-    """拉取并解析公测 Package 清单；若清单省略名称池，在内存中加载 VString 还原真实路径（不留二进制）。"""
     platform = getattr(args, "platform", DEFAULT_PLATFORM) or DEFAULT_PLATFORM
     version = getattr(args, "version", DEFAULT_VERSION) or DEFAULT_VERSION
     force_refresh = getattr(args, "refresh", False)
@@ -135,7 +121,6 @@ def ensure_manifests(
 
 
 def cmd_catalog(args: argparse.Namespace) -> None:
-    """打印公测清单摘要信息。"""
     manifests, _ = ensure_manifests(args, resolve_paths=False)
     platform = getattr(args, "platform", DEFAULT_PLATFORM)
     table = Table(title=f"{GAME_TITLE} ({platform})")
@@ -159,7 +144,6 @@ def cmd_catalog(args: argparse.Namespace) -> None:
 
 
 def cmd_masterdata(args: argparse.Namespace) -> None:
-    """一键解密并反序列化全量数据表、深度配置、任务、GM、剧情/UI/世界配置、行为树、Lua、热更 C# 与 Schema。"""
     cdn_base = get_cdn_base(args)
     manifests, vs_reader = ensure_manifests(
         args,
@@ -169,13 +153,11 @@ def cmd_masterdata(args: argparse.Namespace) -> None:
     limit = getattr(args, "limit", 0)
     jobs = getattr(args, "jobs", DEFAULT_JOBS)
 
-    # 1. 基础 MMap 与音频索引 (AzurConfig / SOData / SoundbanksInfo)
     base_info = manifests.get("raw_base_package")
     if base_info:
         out_cfg = MASTER_DIR / "Config"
         MasterData.extract_configs(base_info.bundles, cdn_base, out_cfg, force=force, vs=vs_reader)
 
-    # 2. 总管业务表 table_data、任务系统 AST/Lua 与 GM 资产清单 (raw_streaming_package)
     streaming_info = manifests.get("raw_streaming_package")
     if streaming_info:
         out_cfg = MASTER_DIR / "Config"
@@ -189,7 +171,6 @@ def cmd_masterdata(args: argparse.Namespace) -> None:
             vs=vs_reader,
         )
 
-    # 3. Lua 业务脚本、PB 协议与世界行为树 (raw_nostreaming_package)
     nostream_info = manifests.get("raw_nostreaming_package")
     if nostream_info:
         out_lua = MASTER_DIR / "Lua"
@@ -220,7 +201,6 @@ def cmd_masterdata(args: argparse.Namespace) -> None:
             max_workers=jobs,
         )
 
-    # 4. 剧情对话 / 语音标记 / UI 时间轴 / 世界战斗 Lua (default_package)
     default_info = manifests.get("default_package")
     if default_info:
         MasterData.extract_default_json_configs(
@@ -232,7 +212,6 @@ def cmd_masterdata(args: argparse.Namespace) -> None:
             max_workers=jobs,
         )
 
-    # 5. HybridCLR 元数据版本文件 (*.mv) 与 CDPH 热更 DLL
     out_mv = MASTER_DIR / "MetaVersions"
     MasterData.extract_meta_versions(
         cdn_base,
@@ -248,11 +227,9 @@ def cmd_masterdata(args: argparse.Namespace) -> None:
             force=force,
         )
 
-    # 6. 反编译热更 DLL（dll/ 仅作为 -r 引用目录，避免误反编译依赖 DLL）
     out_csharp = MASTER_DIR / "CSharp"
     MasterData.decompile_csharp_dlls(MASTER_DIR / "HotfixDlls", out_csharp, force=force, ref_dir=ROOT / "dll")
 
-    # 7. 导出离线 Schema (.proto / ProtoContract / AzurConfig / SOData)
     Schema.export_all_schemas(ROOT, MASTER_DIR / "Schemas")
 
 
@@ -274,7 +251,7 @@ def is_bundle_complete(out_path: Path, b: Catalog.BundleInfo) -> bool:
             if idx + 4 <= len(head):
                 flags = int.from_bytes(head[idx : idx + 4], 'big')
                 if flags & 0x700 != 0:
-                    return False  # 仍包含 0x100 / 0x200 / 0x400 加密位，需解密
+                    return False  # 0x100 / 0x200 / 0x400
             return True
         return True
     except Exception:
@@ -282,7 +259,6 @@ def is_bundle_complete(out_path: Path, b: Catalog.BundleInfo) -> bool:
 
 
 def _decrypt_worker_job(args_tuple: Tuple[str, str, bool]) -> str:
-    """子进程执行单个 Bundle 的 UnityPy 加载并重构打包。"""
     tmp_path_str, out_path_str, no_decrypt = args_tuple
     tmp_p = Path(tmp_path_str)
     out_p = Path(out_path_str)
@@ -305,10 +281,6 @@ def _decrypt_worker_job(args_tuple: Tuple[str, str, bool]) -> str:
 
 
 def cmd_assets(args: argparse.Namespace) -> None:
-    """
-    资产热更与全量下载：
-    双轨道生产者-消费者架构，具备智能本地已有文件校验与增量热更能力。
-    """
     cdn_base = get_cdn_base(args)
     target_pkg = getattr(args, "package", None) or "default_package"
     manifests, _ = ensure_manifests(args, packages=["raw_base_package", target_pkg])
@@ -422,7 +394,6 @@ def cmd_assets(args: argparse.Namespace) -> None:
 
 
 def cmd_decrypt(args: argparse.Namespace) -> None:
-    """本地已有文件的解密子命令。"""
     target_path = Path(args.path)
     if not target_path.exists():
         console.print(f"路径不存在: {target_path}")
@@ -453,7 +424,6 @@ def cmd_decrypt(args: argparse.Namespace) -> None:
 
 
 def cmd_all(args: argparse.Namespace) -> None:
-    """默认执行完整流程：先提取 MasterData，再下载资产。"""
     cmd_masterdata(args)
     cmd_assets(args)
 

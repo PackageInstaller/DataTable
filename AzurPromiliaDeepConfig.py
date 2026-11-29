@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）深度配置反序列化模块：
-1. SOData (sodata.bytes)：全量 5 类 ISOData（193 项资产，100% 字节精确还原）
-   - AssetInfosSOData (93 场景 BRG 渲染资产索引)
-   - ColliderConfigData2SOData (88 场景碰撞体配置)
-   - CustomAniIndexerSOData (角色动画索引表)
-   - PartIndexerSOData (角色换装部件与骨骼索引表)
-   - TimelineStateMachineAssetSOData (10 份时间轴状态机)
-2. AzurConfig (AzurConfig.bytes)：基于 cs/il2cpp.cs 自动提取 234 个 IAzurConfig 结构体布局，
-   全量反序列化 120 张强类型运行时配置表（ConfigDictionary<UObjectId, ConfigObject>）。
-"""
 from __future__ import annotations
 
 import json
@@ -26,10 +13,6 @@ _MMAP_BASE = 4120
 def _clean_float(v: float) -> Optional[float]:
     return v if math.isfinite(v) else None
 
-
-# ==============================================================================
-# 一、 SOData 全量 5 类反序列化器（193 / 193 精确还原）
-# ==============================================================================
 
 def _parse_asset_infos_so(blob: bytes, vs) -> Dict[str, Any]:
     p = 0
@@ -184,7 +167,6 @@ def _parse_collider_config_so(blob: bytes, vs) -> Dict[str, Any]:
     mesh_names = read_vstr_arr()
     sound_names = read_vstr_arr()
 
-    # 解析 _data 内部布局（见 ColliderConfigData2SOData.RebuildOffsetsFromData）
     block_size = struct.unpack_from('<i', data, 0)[0]
     max_box, max_sphere, max_capsule, max_extra = struct.unpack_from('<4i', data, 4)
     exist_cnt = struct.unpack_from('<i', data, 20)[0]
@@ -270,7 +252,6 @@ def export_all_sodata(
     out_dir: Path,
     index_json_path: Path,
 ) -> int:
-    """全量反序列化 sodata.bytes 中的 193 项 ScriptableObject 资产至 JSON。"""
     if len(dec_body) < 4:
         return 0
     count = struct.unpack_from('<I', dec_body, 0)[0]
@@ -318,10 +299,6 @@ def export_all_sodata(
     return exported
 
 
-# ==============================================================================
-# 二、 AzurConfig 全量 120 张强类型配置表反序列化器（Schema 自动提取自 cs/il2cpp.cs）
-# ==============================================================================
-
 _AZUR_SCHEMAS: Optional[Tuple[Dict[str, List[Tuple[str, str]]], Dict[str, Dict[int, str]], Dict[str, str]]] = None
 
 _ENUM_BASE_FMTS: Dict[str, Tuple[int, str]] = {
@@ -348,7 +325,6 @@ _SCALAR_SIZES: Dict[str, int] = {
 
 
 def load_azurconfig_schemas(cs_path: Path) -> Tuple[Dict[str, List[Tuple[str, str]]], Dict[str, Dict[int, str]], Dict[str, str]]:
-    """从 cs/il2cpp.cs 提取全部 IAzurConfig 结构体字段列表、枚举值映射及枚举底层类型。"""
     global _AZUR_SCHEMAS
     if _AZUR_SCHEMAS is not None:
         return _AZUR_SCHEMAS
@@ -405,8 +381,6 @@ def load_azurconfig_schemas(cs_path: Path) -> Tuple[Dict[str, List[Tuple[str, st
 
 
 class AzurConfigReader:
-    """通用 AzurConfig.bytes 二进制指针图反序列化器。"""
-
     def __init__(self, dec_body: bytes, vs, cs_path: Path):
         self.data = dec_body
         self.vs = vs
@@ -425,7 +399,6 @@ class AzurConfigReader:
         return s
 
     def _detect_uobjectid_stride(self) -> int:
-        """探测 UObjectId 在 ConfigArray 中的序列化步长（12 或 16 字节）。"""
         if len(self.data) < 24:
             return 12
         _, _, _, arr_ptr = struct.unpack_from('<IQQI', self.data, 0)
@@ -462,7 +435,7 @@ class AzurConfigReader:
         if ftype.startswith('ConfigArray<') or ftype.startswith('ConfigDictionary<'):
             return 4
         if short in self.structs:
-            return 4  # 嵌套 IAzurConfig 以 4 字节流指针存储
+            return 4
         if short in self.enums:
             base_t = self.enum_bases.get(short, 'int')
             return _ENUM_BASE_FMTS.get(base_t, (4, '<i'))[0]
@@ -634,7 +607,6 @@ def export_all_azurconfig(
     index_json_path: Path,
     cs_path: Path,
 ) -> Tuple[int, int]:
-    """全量反序列化 AzurConfig.bytes 中的 120 张强类型配置表至 JSON。"""
     if len(dec_body) < 24:
         return 0, 0
     ver, _, _, array_ptr = struct.unpack_from('<IQQI', dec_body, 0)
@@ -683,12 +655,8 @@ def export_all_azurconfig(
     return len(tables_meta), total_records
 
 
-# ==============================================================================
-# 三、 Wwise SoundbanksInfo.bytes 反序列化器（SoundBankRuntimeUtil.ReadFromFile）
-# ==============================================================================
 
 def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[str, int]:
-    """将 Wwise SoundbanksInfo.bytes 反序列化为结构化 JSON（含事件/音频包/语音映射）。"""
     p = 0
     n_len = len(raw_bytes)
 
@@ -704,7 +672,6 @@ def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[st
         p += cnt * 4
         return out
 
-    # 1. Events (EventInfoRuntime, 49B each)
     ev_cnt = ri()
     events = []
     for _ in range(ev_cnt):
@@ -725,7 +692,6 @@ def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[st
             'isExternalWem': bool(is_ext),
         })
 
-    # 2. SwitchGroups / 3. StateGroups (GroupInfoRuntime, 16B)
     def read_groups() -> List[Dict[str, Any]]:
         nonlocal p
         cnt = ri()
@@ -738,7 +704,6 @@ def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[st
     switch_groups = read_groups()
     state_groups = read_groups()
 
-    # 4. SwitchNames / 5. RTPCInfos / 6. AuxBusInfos (8B each)
     def read_id_name() -> List[Dict[str, Any]]:
         nonlocal p
         cnt = ri()
@@ -752,28 +717,24 @@ def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[st
     rtpcs = read_id_name()
     aux_buses = read_id_name()
 
-    # 7. LangInfos (12B)
     lang_cnt = ri()
     lang_infos = []
     for _ in range(lang_cnt):
         lang, st, ct = struct.unpack_from('<3i', raw_bytes, p); p += 12
         lang_infos.append({'language': lang, 'start': st, 'count': ct})
 
-    # 8. Bank2Pcks (12B)
     b2p_cnt = ri()
     bank2pcks = []
     for _ in range(b2p_cnt):
         bvk, st, ct = struct.unpack_from('<3i', raw_bytes, p); p += 12
         bank2pcks.append({'bankName': vs.read(bvk), 'start': st, 'count': ct})
 
-    # 9. LangExternalWemInfos (12B)
     le_cnt = ri()
     lang_ext_wems = []
     for _ in range(le_cnt):
         lang, st, ct = struct.unpack_from('<3i', raw_bytes, p); p += 12
         lang_ext_wems.append({'language': lang, 'start': st, 'count': ct})
 
-    # 10. ExternalWem2Pcks (24B)
     w2p_cnt = ri()
     wem2pcks = []
     for _ in range(w2p_cnt):
@@ -787,7 +748,6 @@ def export_soundbanks_info(raw_bytes: bytes, vs, out_json_path: Path) -> Dict[st
             'length': _clean_float(length),
         })
 
-    # 11-13. VString arrays
     ext_wem_pck_paths = read_vstr_arr() if p < n_len else []
     package_names = read_vstr_arr() if p < n_len else []
     excluded_events = read_vstr_arr() if p < n_len else []

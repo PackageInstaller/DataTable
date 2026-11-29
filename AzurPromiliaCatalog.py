@@ -1,13 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）魔改 YooAsset 清单解析模块（公测 OBT + CBT3 兼容）。
-
-包含：
-1. 逆向还原的 Base64StringPool 38 字符基数变换算法（将 Hash128Key 转为云端 .r 容器名）
-2. YooAsset 紧凑二进制格式（PackageAssetCompact, PackageBundleCompact, PackagePackRes）解析
-3. 透明支持 Gzip 压缩清单（公测 00_ 清单）与末尾名称池省略模式（通过 VString 还原真实 Unity 资产路径）
-"""
 from __future__ import annotations
 
 import gzip
@@ -16,7 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, List, Optional, Protocol, Tuple
 
-# Base64StringPool 字符映射表（由 libil2cpp.so 逆向还原，大小为 38）
+# Base64StringPool
 BASE64_TO_CHARS = [
     ' ', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9',
     'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm',
@@ -29,7 +19,6 @@ class _VStringLike(Protocol):
 
 
 def _build_ulong(u: int) -> str:
-    """将 uint64 数字转换为 Base64StringPool 编码字符串。"""
     if u == 0:
         return ''
     chars = []
@@ -43,14 +32,10 @@ def _build_ulong(u: int) -> str:
 
 
 def hash128_to_string(u0: int, u1: int) -> str:
-    """将 Hash128Key (u64_0, u64_1) 转换为字符串（对应 .r 容器文件名）。"""
     return _build_ulong(u0) + _build_ulong(u1)
 
 
 def normalize_bundle_path(bundle_name: str, is_unity_path: bool = False) -> str:
-    """
-    将 YooAsset 打包的 bundle 名称或 VString 还原的 Unity 资产路径转为清晰的相对输出路径。
-    """
     s = bundle_name.replace('\\', '/').lstrip('/')
     known_exts = (
         '.bundle', '.bytes', '.json', '.usm', '.pck', '.bin', '.lua', '.ab', '.prefab',
@@ -92,7 +77,7 @@ class BundleInfo:
     is_encrypted: bool  # PackageBundleCompact.Encrypted == 1
     tags: int
     pack_res_id: int
-    asset_vkey: int = 0  # 公测 OBT: 关联主资产的 VString 键
+    asset_vkey: int = 0  # VString
 
 
 @dataclass
@@ -110,7 +95,6 @@ class ManifestInfo:
     pack_res_sizes: Dict[int, int] = field(default_factory=dict)
 
     def resolve_vstring_paths(self, vs: _VStringLike) -> int:
-        """使用 VStringReader 将所有含 asset_vkey 的 Bundle 还原为真实 Unity 资产路径。"""
         resolved = 0
         for b in self.bundles:
             if b.asset_vkey > 0:
@@ -122,7 +106,6 @@ class ManifestInfo:
         return resolved
 
     def find_vstring_bundle(self) -> Optional[BundleInfo]:
-        """在 raw_base_package 清单中定位 vstring.bytes 对应的 Bundle（VString key == 1）。"""
         for b in self.bundles:
             if b.asset_vkey == 1 or 'vstring' in b.bundle_name.lower():
                 return b
@@ -130,8 +113,6 @@ class ManifestInfo:
 
 
 class YooManifestParser:
-    """魔改 YooAsset 清单解析器（支持公测 Gzip + 无名称池格式与 CBT3 格式）。"""
-
     @staticmethod
     def _read_str(data: bytes, offset: int) -> Tuple[str, int]:
         str_len = struct.unpack_from('<H', data, offset)[0]

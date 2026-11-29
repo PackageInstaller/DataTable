@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）全量 Schema 提取模块。
-
-导出内容（默认输出至 MasterData/Schemas/）：
-1. Proto/          - 从 *.pb.bytes (FileDescriptorSet) 无损还原全部 .proto 源文件 + proto_index.json
-2. ProtocalCs/     - 从 cs/il2cpp.cs 提取全部 [ProtoContract] / [ProtoMember] / [ProtoInclude] 协议与任务 AST Schema
-3. AzurConfig/     - 从 cs/il2cpp.cs 提取全部 233 个 IAzurConfig 结构体字段偏移与枚举定义
-4. SOData/         - 导出全部 5 类 ISOData 二进制结构 Schema
-"""
 from __future__ import annotations
 
 import json
@@ -154,7 +143,6 @@ def _render_file_descriptor(fd: descriptor_pb2.FileDescriptorProto) -> str:
 
 
 def export_proto_schemas(pb_dir: Path, out_dir: Path) -> Tuple[int, int, int]:
-    """从 MasterData/Lua/src/proto/*.pb.bytes 还原全部 .proto 源文件与汇总索引。"""
     if not pb_dir.is_dir():
         return 0, 0, 0
     pb_files = sorted(pb_dir.glob('*.pb.bytes'))
@@ -206,7 +194,6 @@ def export_proto_schemas(pb_dir: Path, out_dir: Path) -> Tuple[int, int, int]:
 
 
 def export_protocontract_schemas(cs_path: Path, out_dir: Path) -> int:
-    """从 cs/il2cpp.cs 提取全部 [ProtoContract] 类的字段标签与 [ProtoInclude] 继承分支。"""
     if not cs_path.is_file():
         return 0
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -276,7 +263,6 @@ def export_protocontract_schemas(cs_path: Path, out_dir: Path) -> int:
 
 
 def export_table_schemas(dec_body: bytes, out_dir: Path) -> int:
-    """从解密后的 table_data 提取全部 2,621 张 LRGB1001 表的字段 Schema JSON。"""
     if len(dec_body) < 4:
         return 0
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -367,7 +353,6 @@ def export_table_schemas(dec_body: bytes, out_dir: Path) -> int:
 
 
 def export_azurconfig_and_sodata_schemas(cs_path: Path, out_dir: Path) -> Tuple[int, int]:
-    """从 cs/il2cpp.cs 导出全部 234 个 IAzurConfig 结构体布局、枚举表与 5 类 ISOData Schema。"""
     structs, enums, enum_bases = load_azurconfig_schemas(cs_path)
 
     def _field_size(ftype: str) -> int:
@@ -448,22 +433,18 @@ def export_azurconfig_and_sodata_schemas(cs_path: Path, out_dir: Path) -> Tuple[
 
 
 def export_all_schemas(root_dir: Path, out_dir: Path) -> None:
-    """导出全部离线 Schema：Proto(.proto) + ProtocalCs + AzurConfig/SOData。"""
     out_dir.mkdir(parents=True, exist_ok=True)
     cs_path = root_dir / 'cs' / 'il2cpp.cs'
     pb_dir = root_dir / 'MasterData' / 'Lua' / 'src' / 'proto'
 
-    # 1. 还原 .proto 源文件
     f_cnt, m_cnt, e_cnt = export_proto_schemas(pb_dir, out_dir / 'Proto')
     if f_cnt:
         console.print(f"Proto 完成: {f_cnt} 文件 / {m_cnt} message / {e_cnt} enum")
 
-    # 2. 提取 C# [ProtoContract] 协议与任务 AST Schema
     c_cnt = export_protocontract_schemas(cs_path, out_dir / 'ProtocalCs')
     if c_cnt:
         console.print(f"ProtoContract 完成: {c_cnt}")
 
-    # 3. 提取 AzurConfig & SOData 结构体 Schema
     s_cnt, en_cnt = export_azurconfig_and_sodata_schemas(cs_path, out_dir)
     if s_cnt:
         console.print(f"AzurConfig/SOData Schema 完成: {s_cnt} struct / {en_cnt} enum")

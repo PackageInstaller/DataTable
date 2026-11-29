@@ -1,13 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-《蓝色星原：旅谣》（Azur Promilia）解密模块。
-
-集成：
-1. UnityCN / 团结引擎 AssetBundle 解密器（TuanjieArchiveDecryptor，密钥：#$manjuuunity*!@）
-2. Lua 脚本解密（FileStreamDecryption XOR 0x40 + 128B RSA 签名剥除）
-3. CodePhil VM 解密器（支持 global-metadata.dat 与 *.mv.bytes）
-"""
 from __future__ import annotations
 
 import base64
@@ -22,10 +12,9 @@ import UnityPy
 from Crypto.Cipher import AES
 from UnityPy.helpers import ArchiveStorageManager
 
-# 蓝色星原 UnityCN 定制密钥 (Hex: 7A346C32336268352333356826333231)
 UNITYCN_KEY = bytes.fromhex("7A346C32336268352333356826333231")
-
-# CodePhil VM 常量
+MMAP_AES_KEY = base64.b64decode('xiJ5T2OGDzxuGBMuLwiJKv8jWuiREFlcHx4wksgc8pc=')
+MMAP_AES_IV = base64.b64decode('l3RWKhiYyfcbSjoK8p7f6w==')
 CP_MAGIC = 0x1357FEDA
 CP_CODEPHIL = b'CODEPHIL'
 CP_BLOCK_SIZE = 0x40
@@ -41,7 +30,6 @@ def _decrypt_key_aes(key: bytes, data: bytes, keybytes: bytes) -> bytes:
     return bytes(x ^ y for x, y in zip(data, enc))
 
 class TuanjieArchiveDecryptor:
-    """团结引擎 UnityCN：加密头后多 8 字节 padding，不验证解密签名头直接解密。"""
     substitute: bytes = bytes(0x10)
 
     def __init__(self, reader):
@@ -51,7 +39,7 @@ class TuanjieArchiveDecryptor:
         reader.Position += 8  # 团结引擎 8 字节 padding
 
         keybytes = ArchiveStorageManager.DECRYPT_KEY or UNITYCN_KEY
-        # 不验证解密后的头 (例如 sig != UNITY3D_SIGNATURE)，直接解密 S-box
+        # 直接解密 S-box
         data = _decrypt_key_aes(self.key, self.data, keybytes)
         nibbles = [n for b in data for n in (b >> 4, b & 0xF)]
         index = [0] * 0x10
@@ -106,7 +94,6 @@ class TuanjieArchiveDecryptor:
         return offset
 
 def install_unitycn(key: Optional[bytes] = None) -> bytes:
-    """将团结引擎解密器与版本回退注入 UnityPy。"""
     active_key = key or UNITYCN_KEY
     warnings.filterwarnings("ignore", category=UserWarning, module="UnityPy")
     UnityPy.config.FALLBACK_UNITY_VERSION = "2022.3.62f3"
@@ -116,7 +103,6 @@ def install_unitycn(key: Optional[bytes] = None) -> bytes:
     return active_key
 
 def is_bundle_encrypted(path: Path) -> bool:
-    """检查 Bundle 是否被 UnityCN / 团结引擎加密（若已重构为标准 UnityFS 则返回 False）。"""
     if not path.is_file() or path.stat().st_size < 32:
         return False
     with path.open("rb") as f:
@@ -125,16 +111,11 @@ def is_bundle_encrypted(path: Path) -> bool:
         return False
     with path.open("rb") as f:
         f.seek(12)
-        # 读取 flags 字段 (在 UnityFS 头部中第 20~36 字节之间)
+        # 读flags
         header_data = f.read(64)
-    # 若包含 0x200 或 0x400 或 0x100 等加密位，且含有非零加密向量，则判定为加密
     return b"#$" in header_data or b"UnityFS" in header_data
 
 def decrypt_unitycn_file(src: Path, dst: Path) -> str:
-    """
-    使用 UnityPy 加载并重构保存为干净的标准 UnityFS Bundle（参考 Morimens 方案）。
-    彻底解决块压缩与文件损坏问题。
-    """
     if not src.is_file():
         return "not_found"
 
@@ -158,7 +139,6 @@ def decrypt_unitycn_file(src: Path, dst: Path) -> str:
         tmp.replace(dst)
         return "unitycn"
     except Exception as e:
-        # 解密失败保留原样
         if src != dst:
             dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst)
@@ -166,34 +146,21 @@ def decrypt_unitycn_file(src: Path, dst: Path) -> str:
 
 
 def xor_stream_decrypt(data: bytes, key: int = 0x40) -> bytes:
-    """FileStreamDecryption / BundleStream 逐字节异或解密（KEY = 0x40）。"""
     return bytes(b ^ key for b in data)
 
 
 def decrypt_lua_raw(data: bytes) -> bytes:
-    """
-    对 Lua RawBundle 进行解密：
-    1. FileStreamDecryption：全文件逐字节异或 0x40
-    2. SignatureLoader：剥离前 128 字节 RSA-SHA1 签名头
-    3. 返回官方标准的 Lua 5.3 字节码 (带 \x1bLuaS 魔数)
-    """
-    # 逐字节异或 0x40
     dec = xor_stream_decrypt(data, 0x40)
-    # 检查是否包含 RSA 签名头（Lua 5.3 位于偏移 128）
     if len(dec) >= 132 and dec[128:132] == b'\x1bLua':
         return dec[128:]
     elif dec.startswith(b'\x1bLua'):
         return dec
-    # 如果找不到标准头，尝试查找 \x1bLua
     pos = dec.find(b'\x1bLua')
     if pos != -1:
         return dec[pos:]
     return dec
 
 def decrypt_codephil_vm(data: bytes) -> bytes:
-    """
-    解密公测 OBT CodePhil 256-op VM 加密的 global-metadata.dat 或 *.mv.bytes（与 CDPH 共用 sub_AC66F84 引擎）。
-    """
     if len(data) < 0x148:
         return data
     magic, body_size = struct.unpack_from('<II', data, 0)
@@ -213,30 +180,19 @@ def decrypt_codephil_vm(data: bytes) -> bytes:
         return bytes(body[8:])
     return bytes(body)
 
-# ==============================================================================
-# 4. MMap 数据表解密器（AzurConfig / SoData / VString）
-# ==============================================================================
-# 从 il2cpp 元数据提取的 MMap AES Key 与 IV
-MMAP_AES_KEY = base64.b64decode('xiJ5T2OGDzxuGBMuLwiJKv8jWuiREFlcHx4wksgc8pc=')
-MMAP_AES_IV = base64.b64decode('l3RWKhiYyfcbSjoK8p7f6w==')
+
 
 def decrypt_mmap_keys(enc_keys_blob: bytes) -> bytes:
-    """使用 AES-256-CBC 解密 4112 字节密文，获得 4096 字节异或表。"""
     from Crypto.Util.Padding import unpad
     cipher = AES.new(MMAP_AES_KEY, AES.MODE_CBC, MMAP_AES_IV)
     return unpad(cipher.decrypt(enc_keys_blob), 16)
 
 def decrypt_mmap_buffer(data: bytes) -> Tuple[int, bytes]:
-    """
-    解密 MMap 序列化二进制数据（如 AzurConfig.bytes, SoData.bytes, VString.bytes）。
-    返回: (version, decrypted_body)
-    若非加密数据则直接返回原数据。
-    """
     if len(data) < 8:
         return 0, data
     ver = int.from_bytes(data[:4], 'little')
     enc_key_len = int.from_bytes(data[4:8], 'little')
-    # 蓝色星原 MMap 容器头规范: ver == 1 且 enc_key_len == 4112
+    # ver == 1 且 enc_key_len == 4112
     if ver != 1 or enc_key_len != 4112 or len(data) < 8 + enc_key_len:
         return 0, data
 
@@ -250,7 +206,6 @@ def decrypt_mmap_buffer(data: bytes) -> Tuple[int, bytes]:
     out = bytearray(body_len)
     offset = 0
 
-    # 4KB 边界对齐的高速整数异或流
     while offset < body_len:
         pos = header_len + offset
         in_block_offset = pos & 0xFFF
@@ -268,9 +223,6 @@ def decrypt_mmap_buffer(data: bytes) -> Tuple[int, bytes]:
     return 5, bytes(out)
 
 def decrypt_meta_version(data: bytes) -> bytes:
-    """
-    解密 HybridCLR 元数据版本文件（*.mv.bytes）。
-    """
     if data.startswith(b'CPMV'):
         cpmv_ver = struct.unpack_from('<I', data, 4)[0]
         inner = data[8:]
@@ -282,10 +234,8 @@ def decrypt_meta_version(data: bytes) -> bytes:
     return data
 
 
-# ==============================================================================
-# 5. HybridCLR 商业版 CDPH 热更 DLL 解密与 PE32 重构（OBT 256-op CodePhil VM）
-# ==============================================================================
-# kind: 0=xor, 1=sub, 2=ror, 3=swap, 4=dec (逆向自 libil2cpp.so sub_AC66F84)
+
+# kind: 0=xor, 1=sub, 2=ror, 3=swap, 4=dec
 CDPH_OP_SPECS = (
     (2,3470727520,163,2), (0,577163939,218,53), (0,1624142554,53,36), (2,214642229,36,-1),
     (2,1554655268,87,6), (2,2503849559,190,1), (4,3353450430,137,2546144296), (2,1544179593,40,3),
@@ -355,7 +305,6 @@ CDPH_OP_SPECS = (
 
 
 def _compile_cdph_prog(op_seq: bytes, key256: bytes):
-    """预编译 CDPH VM 指令序列，消除内层循环查表开销。"""
     compiled = []
     for op in op_seq:
         kind, a1, k, a3 = CDPH_OP_SPECS[op]
@@ -375,7 +324,6 @@ def _compile_cdph_prog(op_seq: bytes, key256: bytes):
 
 
 def _exec_cdph_block(compiled, buf: bytearray, start: int, n: int) -> None:
-    """原地执行预编译的 CDPH VM 指令块。"""
     if n <= 0 or not compiled:
         return
     for kind, a1, p2, p3 in compiled:
@@ -402,7 +350,6 @@ def _exec_cdph_block(compiled, buf: bytearray, start: int, n: int) -> None:
 
 
 def _exec_cdph_chunks(compiled, buf: bytearray, start: int, length: int, chunk_size: int) -> None:
-    """按 chunk_size 分块原地解密缓冲区区间。"""
     end = start + length
     pos = start
     while pos < end:
@@ -412,7 +359,6 @@ def _exec_cdph_chunks(compiled, buf: bytearray, start: int, length: int, chunk_s
 
 
 def _read_compressed_uint(buf: bytearray, pos: int) -> Tuple[int, int]:
-    """读取 ECMA-335 压缩无符号整数。"""
     b0 = buf[pos]
     if (b0 & 0x80) == 0:
         return b0, 1
@@ -422,10 +368,6 @@ def _read_compressed_uint(buf: bytearray, pos: int) -> Tuple[int, int]:
 
 
 def decrypt_cdph_dll(raw: bytes) -> bytes:
-    """
-    解密 HybridCLR 商业版 CDPH 加密热更程序集 (*.dll.bytes)，
-    还原 #Strings / #Blob / #US / #~ / TypeDef / IL 方法体，并封装为标准 .NET PE32 DLL。
-    """
     if len(raw) < 0x130 or raw[:4] != b'CDPH':
         return raw
 
@@ -438,7 +380,6 @@ def decrypt_cdph_dll(raw: bytes) -> bytes:
         progs.append(raw[off : off + plen])
         off = (off + plen + 3) & ~3
 
-    # 验证 16 字节魔数 ("Hello, HybridCLR")
     magic16 = bytearray(raw[off : off + 16])
     _exec_cdph_block(_compile_cdph_prog(bytes(range(255, -1, -1)), key256), magic16, 0, 16)
     if bytes(magic16) != b'Hello, HybridCLR':
@@ -451,7 +392,6 @@ def decrypt_cdph_dll(raw: bytes) -> bytes:
     if min(va for _, _, va, _ in secs) < 0x248:
         raise ValueError("CDPH 节起始 RVA 小于 PE/CLI 头保留区")
 
-    # 构造 RVA == file_offset 的扁平虚像缓冲区
     max_end = max(va + max(raw_sz, vsz) for _, raw_sz, va, vsz in secs)
     img_size = (max_end + 0x1FF) & ~0x1FF
     img = bytearray(img_size)
@@ -474,13 +414,11 @@ def decrypt_cdph_dll(raw: bytes) -> bytes:
 
     c_progs = [_compile_cdph_prog(p, key256) for p in progs]
 
-    # 1. 解密元数据流 (#Strings / #Blob / #US / #~)
     for sname, pidx in (('#Strings', 1), ('#Blob', 2), ('#US', 3), ('#~', 5)):
         if sname in streams and c_progs[pidx]:
             so, ss = streams[sname]
             _exec_cdph_chunks(c_progs[pidx], img, so, ss, 256)
 
-    # 2. 逐条解密 #US 用户字符串载荷
     if '#US' in streams and c_progs[4]:
         us_off, us_sz = streams['#US']
         p = 1
@@ -491,7 +429,6 @@ def decrypt_cdph_dll(raw: bytes) -> bytes:
                 _exec_cdph_chunks(c_progs[4], img, us_off + p, slen, 16)
             p += slen
 
-    # 3. 逐行解密 TypeDef (表 0x02) 与去重解密 MethodDef (表 0x06) IL 方法体
     if '#~' in streams:
         t_off, _ = streams['#~']
         heap_sizes = img[t_off + 6]
@@ -546,7 +483,6 @@ def decrypt_cdph_dll(raw: bytes) -> bytes:
                         _exec_cdph_chunks(c_progs[7], img, rva + hdr_sz, il_sz, 16)
             cur += cnt * rsz
 
-    # 4. 写入标准 PE32 + IMAGE_COR20_HEADER (节对齐/文件对齐均为 0x200)
     img[0:2] = b'MZ'
     struct.pack_into('<I', img, 0x3C, 0x40)
     img[0x40:0x44] = b'PE\x00\x00'
