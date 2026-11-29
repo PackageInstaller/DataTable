@@ -3,6 +3,11 @@ from __future__ import annotations
 import struct
 from pathlib import Path
 
+try:
+    import numpy as np
+except ImportError:  # pragma: no cover
+    np = None  # type: ignore[assignment]
+
 import ShinoviNexusConfig as C
 
 
@@ -301,47 +306,84 @@ def decrypt_acb_bytes(
     return bytes(buf), total_decrypted
 
 
-# ---------------------------------------------------------------------------
-# USM (CRID) 视频流解密
-# ---------------------------------------------------------------------------
+
 def _build_usm_video_masks(keycode: int) -> tuple[bytes, bytes]:
     """根据 64 位 CriWare 密钥生成 USM @SFV 32 字节视频掩码 (vmask1, vmask2)。"""
-    key1 = keycode & 0xFFFFFFFF
-    key2 = (keycode >> 32) & 0xFFFFFFFF
+    ck = keycode.to_bytes(8, "little")
     t = bytearray(32)
-    t[0] = key1 & 0xFF
-    t[1] = (key1 >> 8) & 0xFF
-    t[2] = (key1 >> 16) & 0xFF
-    t[3] = ((key1 >> 24) - 0x34) & 0xFF
-    t[4] = (key2 + 0xF9) & 0xFF
-    t[5] = ((key2 >> 8) ^ 0x13) & 0xFF
-    t[6] = ((key2 >> 16) + 0x61) & 0xFF
-    t[7] = (t[0] ^ 0xFF) & 0xFF
-    t[8] = (t[1] + t[2]) & 0xFF
-    t[9] = (t[1] - t[7]) & 0xFF
-    t[10] = (t[2] ^ 0xFF) & 0xFF
-    t[11] = (t[1] ^ 0xFF) & 0xFF
-    t[12] = (t[11] + t[9]) & 0xFF
-    t[13] = (t[8] - t[3]) & 0xFF
-    t[14] = (t[13] ^ 0xFF) & 0xFF
-    t[15] = (t[10] - t[11]) & 0xFF
-    t[16] = (t[8] - t[15]) & 0xFF
-    t[17] = (t[16] ^ t[7]) & 0xFF
-    t[18] = (t[15] ^ 0xFF) & 0xFF
-    t[19] = (t[3] ^ 0x10) & 0xFF
-    t[20] = (t[4] - 0x32) & 0xFF
-    t[21] = (t[5] + 0xED) & 0xFF
-    t[22] = (t[6] ^ 0xF3) & 0xFF
-    t[23] = (t[19] - t[15]) & 0xFF
-    t[24] = (t[21] + t[7]) & 0xFF
-    t[25] = (0x21 - t[19]) & 0xFF
-    t[26] = (t[20] ^ t[25]) & 0xFF
-    t[27] = (t[22] + t[23]) & 0xFF
-    t[28] = (t[23] + 0x44) & 0xFF
-    t[29] = (t[3] + t[4]) & 0xFF
-    t[30] = (t[5] - t[22]) & 0xFF
-    t[31] = (t[29] ^ t[13]) & 0xFF
+    t[0x00] = ck[0]
+    t[0x01] = ck[1]
+    t[0x02] = ck[2]
+    t[0x03] = (ck[3] - 0x34) & 0xFF
+    t[0x04] = (ck[4] + 0xF9) & 0xFF
+    t[0x05] = ck[5] ^ 0x13
+    t[0x06] = (ck[6] + 0x61) & 0xFF
+    t[0x07] = t[0x00] ^ 0xFF
+    t[0x08] = (t[0x01] + t[0x02]) & 0xFF
+    t[0x09] = (t[0x01] - t[0x07]) & 0xFF
+    t[0x0A] = t[0x02] ^ 0xFF
+    t[0x0B] = t[0x01] ^ 0xFF
+    t[0x0C] = (t[0x0B] + t[0x09]) & 0xFF
+    t[0x0D] = (t[0x08] - t[0x03]) & 0xFF
+    t[0x0E] = t[0x0D] ^ 0xFF
+    t[0x0F] = (t[0x0A] - t[0x0B]) & 0xFF
+    t[0x10] = (t[0x08] - t[0x0F]) & 0xFF
+    t[0x11] = t[0x10] ^ t[0x07]
+    t[0x12] = t[0x0F] ^ 0xFF
+    t[0x13] = t[0x03] ^ 0x10
+    t[0x14] = (t[0x04] - 0x32) & 0xFF
+    t[0x15] = (t[0x05] + 0xED) & 0xFF
+    t[0x16] = t[0x06] ^ 0xF3
+    t[0x17] = (t[0x13] - t[0x0F]) & 0xFF
+    t[0x18] = (t[0x15] + t[0x07]) & 0xFF
+    t[0x19] = (0x21 - t[0x13]) & 0xFF
+    t[0x1A] = t[0x14] ^ t[0x17]
+    t[0x1B] = (t[0x16] + t[0x16]) & 0xFF
+    t[0x1C] = (t[0x17] + 0x44) & 0xFF
+    t[0x1D] = (t[0x03] + t[0x04]) & 0xFF
+    t[0x1E] = (t[0x05] - t[0x16]) & 0xFF
+    t[0x1F] = t[0x1D] ^ t[0x13]
     return bytes(t), bytes(x ^ 0xFF for x in t)
+
+
+def _decrypt_usm_sfv_payload_inplace(
+    buf: bytearray,
+    base: int,
+    size: int,
+    vmask1: bytes,
+    vmask2: bytes,
+    np_m1: object = None,
+    np_m2: object = None,
+) -> None:
+    """就地解密 @SFV 数据负载 buf[base : base + size]（size >= 0x200），优先使用 numpy 向量化。"""
+    if np is not None and np_m1 is not None and np_m2 is not None:
+        arr = np.frombuffer(buf, dtype=np.uint8, count=size, offset=base)
+        tail = arr[0x100:]
+        n_full = len(tail) // 32
+        rem = len(tail) % 32
+        if n_full > 0:
+            rows = tail[: n_full * 32].reshape(n_full, 32)
+            np.bitwise_xor.accumulate(rows, axis=0, out=rows)
+            rows[0::2] ^= np_m2
+            if rem > 0:
+                tail[n_full * 32 :] ^= rows[-1, :rem] ^ np_m2[:rem]
+        arr[:0x100].reshape(8, 32)[:] ^= np_m1 ^ np.bitwise_xor.accumulate(
+            arr[0x100:0x200].reshape(8, 32), axis=0
+        )
+        return
+
+    m1 = bytearray(vmask1)
+    m2 = bytearray(vmask2)
+    for j in range(0x100, size):
+        idx = base + j
+        k_idx = j & 0x1F
+        v = buf[idx] ^ m2[k_idx]
+        buf[idx] = v
+        m2[k_idx] = v ^ vmask2[k_idx]
+    for j in range(0x100):
+        k_idx = j & 0x1F
+        m1[k_idx] ^= buf[base + 0x100 + j]
+        buf[base + j] ^= m1[k_idx]
 
 
 def _is_usm_sfv_plaintext(payload: bytes | bytearray) -> bool:
@@ -392,6 +434,8 @@ def decrypt_usm_file(
 
     tmp_path = target.with_name(target.name + ".dec.tmp")
     target.parent.mkdir(parents=True, exist_ok=True)
+    np_m1 = np.frombuffer(vmask1, dtype=np.uint8) if np is not None else None
+    np_m2 = np.frombuffer(vmask2, dtype=np.uint8) if np is not None else None
     dec_chunks = 0
 
     with open(src_path, "rb") as fin, open(tmp_path, "wb") as fout:
@@ -417,21 +461,15 @@ def decrypt_usm_file(
                 payload_len = payload_end - data_off
                 if dtype == 0 and payload_len >= 0x240:
                     out_body = bytearray(body)
-                    p = out_body
-                    base = data_off + 0x40
-                    size = payload_len - 0x40
-                    m1 = bytearray(vmask1)
-                    m2 = bytearray(vmask2)
-                    for j in range(0x100, size):
-                        idx = base + j
-                        k_idx = j & 0x1F
-                        v = p[idx] ^ m2[k_idx]
-                        p[idx] = v
-                        m2[k_idx] = v ^ m1[k_idx]
-                    for j in range(0x100):
-                        k_idx = j & 0x1F
-                        m1[k_idx] ^= p[base + 0x100 + j]
-                        p[base + j] ^= m1[k_idx]
+                    _decrypt_usm_sfv_payload_inplace(
+                        out_body,
+                        base=data_off + 0x40,
+                        size=payload_len - 0x40,
+                        vmask1=vmask1,
+                        vmask2=vmask2,
+                        np_m1=np_m1,
+                        np_m2=np_m2,
+                    )
                     fout.write(hdr)
                     fout.write(out_body)
                     dec_chunks += 1
