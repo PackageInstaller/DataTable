@@ -375,6 +375,194 @@ def export_localization_sheets(
     return stats
 
 
+_UNITY_BOILERPLATE_KEYS = {
+    "m_GameObject",
+    "m_Enabled",
+    "m_Script",
+    "m_EditorHideFlags",
+    "m_EditorClassIdentifier",
+}
+
+
+def _clean_typetree(tree: dict[str, Any]) -> dict[str, Any]:
+    """剔除 Unity MonoBehaviour 内部样板字段，保留有效数据字段。"""
+    return {k: v for k, v in tree.items() if k not in _UNITY_BOILERPLATE_KEYS}
+
+
+def export_extra_game_data(
+    parsed_catalog: Catalog.ParsedCatalog,
+    entries: list[Api.DownloadEntry],
+    cdn_base: str,
+    assets_android_dir: Path = C.ASSETS_ANDROID_DIR,
+    apk_path: Path | None = None,
+    jobs: int = C.DEFAULT_JOBS,
+    force: bool = False,
+    console: Console | None = None,
+) -> dict[str, Any]:
+    """提取 AssetBundle 内的逻辑数据表到 MasterData/：
+    - BattleAI/        (Neon.BattleAIData)
+    - Interaction/     (Neon.Reaction.Data.ScriptableObjects.InteractionTableSO)
+    - ScriptableTables/(Neon.CharaCardDataTable / Neon.UI.ItemDetailTableAsset)
+    - MapLayout/       (BG_BPLD_* 战斗地图点位布局 TextAsset)
+    """
+    con = console or Console()
+    entry_map = {e.name: e for e in entries if not e.is_master}
+
+    for d in (
+        C.MASTER_BATTLE_AI_DIR,
+        C.MASTER_INTERACTION_DIR,
+        C.MASTER_SCRIPTABLE_DIR,
+        C.MASTER_MAP_LAYOUT_DIR,
+    ):
+        d.mkdir(parents=True, exist_ok=True)
+
+    # 聚合每个 bundle 需要提取哪些类别，避免重复读取同一 bundle
+    bundle_tasks: dict[str, dict[str, set[str]]] = {}
+    category_maps = [
+        ("battle_ai", parsed_catalog.battle_ai_bundles),
+        ("interaction", parsed_catalog.interaction_bundles),
+        ("scriptable", parsed_catalog.scriptable_table_bundles),
+        ("map_layout", parsed_catalog.map_layout_bundles),
+    ]
+    for cat_key, mapping in category_maps:
+        for asset_name, bname in mapping.items():
+            if bname not in entry_map:
+                continue
+            bundle_tasks.setdefault(bname, {}).setdefault(cat_key, set()).add(asset_name)
+
+    items = sorted(bundle_tasks.items())
+    stats: dict[str, Any] = {
+        "bundles": len(items),
+        "battle_ai": 0,
+        "interaction": 0,
+        "scriptable": 0,
+        "map_layout": 0,
+        "skipped": 0,
+        "failed": 0,
+        "failures": [],
+    }
+    if not items:
+        return stats
+
+    with Progress(
+        SpinnerColumn(),
+        TextColumn("[progress.description]{task.description}"),
+        BarColumn(),
+        MofNCompleteColumn(),
+        TimeElapsedColumn(),
+        TimeRemainingColumn(compact=True),
+        console=con,
+    ) as progress:
+        task_id = progress.add_task("导出扩展逻辑数据表", total=len(items))
+
+        def _worker(
+            bundle_name: str, cats: dict[str, set[str]]
+        ) -> tuple[dict[str, int], int, list[str]]:
+            counts = {"battle_ai": 0, "interaction": 0, "scriptable": 0, "map_layout": 0}
+            skipped = 0
+            errs: list[str] = []
+
+            # 若非 force 且预期输出文件都已存在，直接跳过
+            out_dir_map = {
+                "battle_ai": C.MASTER_BATTLE_AI_DIR,
+                "interaction": C.MASTER_INTERACTION_DIR,
+                "scriptable": C.MASTER_SCRIPTABLE_DIR,
+                "map_layout": C.MASTER_MAP_LAYOUT_DIR,
+            }
+            if not force:
+                all_exist = True
+                total_expected = 0
+                for ckey, names in cats.items():
+                    total_expected += len(names)
+                    for nm in names:
+                        if not (out_dir_map[ckey] / f"{nm}.json").exists():
+                            all_exist = False
+                            break
+                    if not all_exist:
+                        break
+                if all_exist and total_expected > 0:
+                    return (counts, total_expected, [])
+
+            try:
+                bundle_bytes = _ensure_bundle_bytes(
+                    bundle_name, entry_map, cdn_base, assets_android_dir, apk_path=apk_path
+                )
+                if bundle_bytes is None:
+                    return (counts, 0, [f"{bundle_name}: 缺失资源包"])
+
+                env = UnityPy.load(bundle_bytes)
+                for obj in env.objects:
+                    if obj.type.name == "TextAsset" and "map_layout" in cats:
+                        data = obj.read()
+                        name = str(data.m_Name or "").strip()
+                        if not name.startswith("BG_BPLD_"):
+                            continue
+                        json_path = C.MASTER_MAP_LAYOUT_DIR / f"{name}.json"
+                        if not force and json_path.exists():
+                            skipped += 1
+                            continue
+                        raw = (
+                            data.m_Script.encode("utf-8", "surrogateescape")
+                            if isinstance(data.m_Script, str)
+                            else bytes(data.m_Script)
+                        )
+                        try:
+                            parsed_obj = Crypto.sanitize_json_obj(Crypto.decode_msgpack_bytes(raw))
+                        except Exception:  # noqa: BLE001
+                            parsed_obj = {"raw_text": raw.decode("utf-8", errors="replace")}
+                        C.write_json(json_path, parsed_obj)
+                        counts["map_layout"] += 1
+
+                    elif obj.type.name == "MonoBehaviour":
+                        try:
+                            tree = obj.read_typetree()
+                        except Exception:  # noqa: BLE001
+                            continue
+                        name = str(tree.get("m_Name", "")).strip()
+                        if not name:
+                            continue
+
+                        target_cat: str | None = None
+                        if "battle_ai" in cats and "battleAIDataItems" in tree:
+                            target_cat = "battle_ai"
+                        elif (
+                            "interaction" in cats
+                            and "characterSheetName" in tree
+                            and "rows" in tree
+                        ):
+                            target_cat = "interaction"
+                        elif "scriptable" in cats and (
+                            "rarityDatas" in tree or "dataList" in tree
+                        ):
+                            target_cat = "scriptable"
+
+                        if target_cat is None:
+                            continue
+                        json_path = out_dir_map[target_cat] / f"{name}.json"
+                        if not force and json_path.exists():
+                            skipped += 1
+                            continue
+                        C.write_json(json_path, Crypto.sanitize_json_obj(_clean_typetree(tree)))
+                        counts[target_cat] += 1
+            except Exception as exc:  # noqa: BLE001
+                errs.append(f"{bundle_name}: {exc}")
+
+            return (counts, skipped, errs)
+
+        with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
+            futures = [pool.submit(_worker, bname, cats) for bname, cats in items]
+            for fut in as_completed(futures):
+                counts, s, errs = fut.result()
+                for k, v in counts.items():
+                    stats[k] += v
+                stats["skipped"] += s
+                stats["failed"] += len(errs)
+                stats["failures"].extend(errs)
+                progress.advance(task_id, 1)
+
+    return stats
+
+
 def export_important_configs(
     bootstrap: Api.ServerBootstrapInfo | None,
     entries: list[Api.DownloadEntry],

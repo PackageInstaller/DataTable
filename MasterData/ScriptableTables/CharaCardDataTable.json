@@ -1,0 +1,1719 @@
+{
+  "m_Name": "CharaCardDataTable",
+  "rarityDatas": [
+    {
+      "NameId": -319008685,
+      "IconData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      },
+      "FrameData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      }
+    },
+    {
+      "NameId": -449421323,
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 1184631383573659298
+      },
+      "FrameData": {
+        "m_FileID": 4,
+        "m_PathID": 6261511039580558877
+      }
+    },
+    {
+      "NameId": -378109116,
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 5462374925109815409
+      },
+      "FrameData": {
+        "m_FileID": 4,
+        "m_PathID": -7907733178675554782
+      }
+    },
+    {
+      "NameId": -1248503573,
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -2355309675883738541
+      },
+      "FrameData": {
+        "m_FileID": 4,
+        "m_PathID": 1627982234366262297
+      }
+    }
+  ],
+  "styleDatas": [
+    {
+      "IconData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 2857669195076471514
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 4885859614206501636
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -9210836593863618749
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 3333302063381545189
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -1973825654189976515
+      }
+    }
+  ],
+  "forceDatas": [
+    {
+      "IconData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 219821293362714632
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -946973281119517447
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -8028318895560754280
+      }
+    }
+  ],
+  "roleDatas": [
+    {
+      "IconData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -7760413159426719548
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": -5549620728248553813
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -455021572771623855
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": -8052698418269590213
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 925773388619114225
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": 3531299286667065665
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 3902791523963585527
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": 9136683362801335301
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -8729962787268914582
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": -571719966245482724
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 3968339332906307646
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": 4842329981731349777
+      },
+      "HateParam": 100
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 7343612591677207873
+      },
+      "PrefabData": {
+        "m_FileID": 0,
+        "m_PathID": 3769782375064641991
+      },
+      "HateParam": 100
+    }
+  ],
+  "weaponTypeDatas": [
+    {
+      "IconData": {
+        "m_FileID": 4,
+        "m_PathID": -1625446004956498227
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -7270878792887129404
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": -119608416996068212
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 1524122435029630151
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 313355071592166362
+      }
+    },
+    {
+      "IconData": {
+        "m_FileID": 3,
+        "m_PathID": 7758384159896880964
+      }
+    }
+  ],
+  "CharaListFilterGroupDataList": [
+    {
+      "Key": "FilterRarity",
+      "Value": {
+        "GroupTitleName": "レアリティ",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "R",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "SR",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "SSR",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterStyle",
+      "Value": {
+        "GroupTitleName": "スタイル",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "陰",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "陽",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "閃",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "絢",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "繚",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterForceGroup",
+      "Value": {
+        "GroupTitleName": "勢力",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "善",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "悪",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "無",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "FilterAttribute",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterWeaponType",
+      "Value": {
+        "GroupTitleName": "武器タイプ",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "斬",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "突",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "打",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "投",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "特",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterIntimacy",
+      "Value": {
+        "GroupTitleName": "好感度",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "1",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "2～",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "Max",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterRole",
+      "Value": {
+        "GroupTitleName": "役割",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "物理アタッカー",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍術アタッカー",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "物理タンク",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍術タンク",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "バッファー",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "デバッファー",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "回復",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "特殊",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterBelongOrganization",
+      "Value": {
+        "GroupTitleName": "所属",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 0,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 3941915771924879276
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "所属",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterCharacterType",
+      "Value": {
+        "GroupTitleName": "種類",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "シノビ",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 1,
+          "OpenSceneName": "CharaTypeGroupFilterWindowScene",
+          "OpenWindowTitle": "シノビフィルタ"
+        },
+        "SwitchContainsState": 0,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 1320753505195176023
+        },
+        "ButtonPrefab": {
+          "m_FileID": 5,
+          "m_PathID": -4476983223255265086
+        },
+        "GroupItemGroupParamList": [],
+        "GroupItemParamList": [],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterActiveSkill",
+      "Value": {
+        "GroupTitleName": "忍法フィルタ",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 1,
+          "OpenSceneName": "SkillTypeGroupFilterWindowScene",
+          "OpenWindowTitle": "忍法フィルタ"
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 1320753505195176023
+        },
+        "ButtonPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 3941915771924879276
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "攻撃",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "有利効果(ステータス)",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "不利効果(ステータス)",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "状態異常",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "即時回復",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "単体攻撃",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "全体攻撃",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "物攻アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "物防アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "忍攻アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "忍防アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "速度アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "会心アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "敵視アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "物攻ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "物防ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "忍攻ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "忍防ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "速度ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 3,
+            "ItemId": 0,
+            "ItemName": "凍結",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 4,
+            "ItemId": 0,
+            "ItemName": "体力回復",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 4,
+            "ItemId": 0,
+            "ItemName": "バースト増加",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterSpecialSkill",
+      "Value": {
+        "GroupTitleName": "秘伝忍法フィルタ",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 1,
+          "OpenSceneName": "SkillTypeGroupFilterWindowScene",
+          "OpenWindowTitle": "秘伝忍法フィルタ"
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 1320753505195176023
+        },
+        "ButtonPrefab": {
+          "m_FileID": 5,
+          "m_PathID": 3941915771924879276
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "攻撃",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "有利効果(ステータス)",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "不利効果(ステータス)",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "状態異常",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupName": "即時回復",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "単体攻撃",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "全体攻撃",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "物攻アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "物防アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "忍攻アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "忍防アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "速度アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "会心アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 1,
+            "ItemId": 0,
+            "ItemName": "敵視アップ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "物攻ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "物防ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "忍攻ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "忍防ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 2,
+            "ItemId": 0,
+            "ItemName": "速度ダウン",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 3,
+            "ItemId": 0,
+            "ItemName": "凍結",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 4,
+            "ItemId": 0,
+            "ItemName": "体力回復",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 4,
+            "ItemId": 0,
+            "ItemName": "バースト増加",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "FilterSkill",
+        "HideOptionGroup": 0
+      }
+    },
+    {
+      "Key": "FilterGainCard",
+      "Value": {
+        "GroupTitleName": "獲得",
+        "SelectType": 2,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [
+          {
+            "ItemGroupName": "",
+            "ItemGroupRowPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "獲得済み",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "未獲得",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 1
+      }
+    }
+  ],
+  "CharaListSortGroupDataList": [
+    {
+      "Key": "Sort",
+      "Value": {
+        "GroupTitleName": "項目",
+        "SelectType": 1,
+        "OpenGroupMenuItemParam": {
+          "ItemGroupIndex": 0,
+          "ItemId": 0,
+          "ItemName": "",
+          "IconAddress": "",
+          "ButtonPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "OpenCategoryListWindow": 0,
+          "OpenSceneName": "",
+          "OpenWindowTitle": ""
+        },
+        "SwitchContainsState": 1,
+        "GroupHeaderList": [],
+        "GroupFooterList": [],
+        "GroupRowPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ItemGroupPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "ButtonPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "GroupItemGroupParamList": [],
+        "GroupItemParamList": [
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "スタイル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "レベル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "レアリティ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "武器",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "役割",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "限界突破",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "通常スキルレベル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍法1レベル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍法2レベル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "秘伝忍法レベル",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "秘伝忍法書",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "HP",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "SP",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "物理攻撃力",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "物理防御力",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍術攻撃力",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "忍術防御力",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "素早さ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "会心",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "入手順",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "シノビ",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "所属",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "ItemGroupIndex": 0,
+            "ItemId": 0,
+            "ItemName": "総合力",
+            "IconAddress": "",
+            "ButtonPrefab": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ],
+        "SharingRootGroupName": "",
+        "HideOptionGroup": 0
+      }
+    }
+  ]
+}

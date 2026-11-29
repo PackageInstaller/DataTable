@@ -212,6 +212,30 @@ def cmd_status(args: argparse.Namespace) -> int:
     table.add_row("本地 MasterData/Tables", f"{local_tables} 张 JSON 表")
     table.add_row("本地 MasterData/Stories", f"{local_stories} 篇剧情 JSON")
     table.add_row("本地 MasterData/Localization", f"{local_loc} 张文本 JSON")
+    local_ai = (
+        sum(1 for p in C.MASTER_BATTLE_AI_DIR.glob("*.json"))
+        if C.MASTER_BATTLE_AI_DIR.exists()
+        else 0
+    )
+    local_inter = (
+        sum(1 for p in C.MASTER_INTERACTION_DIR.glob("*.json"))
+        if C.MASTER_INTERACTION_DIR.exists()
+        else 0
+    )
+    local_so = (
+        sum(1 for p in C.MASTER_SCRIPTABLE_DIR.glob("*.json"))
+        if C.MASTER_SCRIPTABLE_DIR.exists()
+        else 0
+    )
+    local_map = (
+        sum(1 for p in C.MASTER_MAP_LAYOUT_DIR.glob("*.json"))
+        if C.MASTER_MAP_LAYOUT_DIR.exists()
+        else 0
+    )
+    table.add_row(
+        "本地 MasterData 扩展表",
+        f"BattleAI {local_ai} / Interaction {local_inter} / Scriptable {local_so} / MapLayout {local_map}",
+    )
     console.print(table)
     return 0
 
@@ -381,6 +405,35 @@ def cmd_masterdata(args: argparse.Namespace) -> int:
             f"跳过 {loc_stats['skipped']}  失败 {loc_stats['failed']} → {C.MASTER_LOCALIZATION_DIR}"
         )
 
+    extra_stats: dict[str, Any] = {
+        "battle_ai": 0,
+        "interaction": 0,
+        "scriptable": 0,
+        "map_layout": 0,
+        "skipped": 0,
+        "failed": 0,
+        "failures": [],
+    }
+    if parsed_catalog:
+        extra_stats = MasterData.export_extra_game_data(
+            parsed_catalog=parsed_catalog,
+            entries=entries,
+            cdn_base=bootstrap.cdn_base,
+            assets_android_dir=assets_plat_dir,
+            apk_path=apk_path,
+            jobs=jobs,
+            force=force,
+            console=console,
+        )
+        console.print(
+            f"[green]✓ 扩展逻辑数据表完成:[/green] "
+            f"BattleAI {extra_stats['battle_ai']}  "
+            f"Interaction {extra_stats['interaction']}  "
+            f"Scriptable {extra_stats['scriptable']}  "
+            f"MapLayout {extra_stats['map_layout']}  "
+            f"跳过 {extra_stats['skipped']}  失败 {extra_stats['failed']} → {C.MASTER_DIR}"
+        )
+
     cfg_written = MasterData.export_important_configs(
         bootstrap=bootstrap,
         entries=entries,
@@ -393,9 +446,19 @@ def cmd_masterdata(args: argparse.Namespace) -> int:
         f"[green]✓ 重要配置已写入:[/green] {', '.join(cfg_written.keys())} → {C.MASTER_CONFIG_DIR}"
     )
 
-    total_fail = table_stats["failed"] + story_stats["failed"] + loc_stats["failed"]
+    total_fail = (
+        table_stats["failed"]
+        + story_stats["failed"]
+        + loc_stats["failed"]
+        + extra_stats["failed"]
+    )
     if total_fail > 0:
-        for msg in (table_stats["failures"] + story_stats["failures"] + loc_stats["failures"])[:10]:
+        for msg in (
+            table_stats["failures"]
+            + story_stats["failures"]
+            + loc_stats["failures"]
+            + extra_stats["failures"]
+        )[:10]:
             console.print(f"  [red]✗ {escape(msg)}[/red]")
     return 0 if total_fail == 0 else 1
 

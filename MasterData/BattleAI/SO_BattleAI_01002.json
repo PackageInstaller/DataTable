@@ -1,0 +1,140 @@
+{
+  "m_Name": "SO_BattleAI_01002",
+  "battleAIDataItems": [
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            4,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 1
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            3,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 0
+          },
+          "weight": 50
+        },
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 1
+          },
+          "weight": 50
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            2,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 0
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 1,
+            "index": 0
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "battleAICommandItems": [
+    {
+      "conditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "finishConditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "commandType": 12,
+      "executeTiming": 0,
+      "executeCount": 1,
+      "executeParameter": 0,
+      "targetType": 0
+    }
+  ]
+}

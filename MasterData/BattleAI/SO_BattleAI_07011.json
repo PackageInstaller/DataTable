@@ -1,0 +1,223 @@
+{
+  "m_Name": "SO_BattleAI_07011",
+  "battleAIDataItems": [
+    {
+      "conditions": [
+        {
+          "condition": 1,
+          "parameters": [
+            1,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 1,
+            "index": 0
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 27,
+          "parameters": [
+            3,
+            1
+          ]
+        },
+        {
+          "condition": 26,
+          "parameters": [
+            0,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 0
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 4,
+          "parameters": [
+            3,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 1,
+            "index": 1
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            3,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 2,
+            "index": 1
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            2,
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 1,
+            "index": 1
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    },
+    {
+      "conditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "skillUseWeights": [
+        {
+          "skillIdentifier": {
+            "skillType": 1,
+            "index": 0
+          },
+          "weight": 100
+        }
+      ],
+      "targetWeights": [
+        {
+          "targetType": 0,
+          "weight": 100
+        }
+      ]
+    }
+  ],
+  "battleAICommandItems": [
+    {
+      "conditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "finishConditions": [
+        {
+          "condition": 0,
+          "parameters": [
+            0
+          ]
+        }
+      ],
+      "commandType": 12,
+      "executeTiming": 0,
+      "executeCount": 1,
+      "executeParameter": 0,
+      "targetType": 0
+    },
+    {
+      "conditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            3,
+            0
+          ]
+        },
+        {
+          "condition": 28,
+          "parameters": [
+            0,
+            0
+          ]
+        }
+      ],
+      "finishConditions": [
+        {
+          "condition": 3,
+          "parameters": [
+            2
+          ]
+        }
+      ],
+      "commandType": 15,
+      "executeTiming": 1,
+      "executeCount": 999,
+      "executeParameter": 0,
+      "targetType": 0
+    }
+  ]
+}
