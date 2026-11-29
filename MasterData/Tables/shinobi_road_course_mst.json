@@ -1,0 +1,26 @@
+{
+  "0": {
+    "id": 11,
+    "shinobi_road_stage_mst_id": 1,
+    "level": 1,
+    "prerequisite_course_mst_id": 0,
+    "image_id": 11,
+    "rv": "0"
+  },
+  "1": {
+    "id": 12,
+    "shinobi_road_stage_mst_id": 1,
+    "level": 2,
+    "prerequisite_course_mst_id": 11,
+    "image_id": 12,
+    "rv": "0"
+  },
+  "2": {
+    "id": 13,
+    "shinobi_road_stage_mst_id": 1,
+    "level": 3,
+    "prerequisite_course_mst_id": 12,
+    "image_id": 13,
+    "rv": "0"
+  }
+}

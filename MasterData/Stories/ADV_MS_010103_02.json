@@ -1,0 +1,416 @@
+{
+  "story_id": "ADV_MS_010103_02",
+  "text_asset_name": "Text_ADV_MS_010103_02",
+  "cue_sheet_name": "Voice_ADV_MS_010103_02",
+  "dialogue_count": 45,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010103_02_01",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "学食、思ってたよりも今どきな感じ。<br>どんなメニューがあるんだろ。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_02",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ラ、ラモルちゃん……何食べる？　いらない？<br>じゃあ、わたしの飲み物だけ買うね。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_03",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "どこか席、空いてるかな……あれ？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_04",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーらはどこに行ったのかな。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_05",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_06",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "つ、疲れた……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_07",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ラ、ラモルちゃんも疲れちゃったよね……はぁ……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_08",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "慣れないうちは、いろいろ疲れるかもね。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_09",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……！？<br>なぜ隣に座る……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_10",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "だって、一緒に来たんだし。ほかに座る理由ある？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_11",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーらが飲んでるのは……お水？<br>ジュースじゃないんだ？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_12",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "はぁ……。<br>……か、硬い水が、なかった。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_13",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "硬い……水？　あっ、硬水ってこと？<br>飲んだことないかも。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_14",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクは炭酸ジュース。昔から好きなの。<br>一口飲む？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_15",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ち、近い！　もっと離れろ……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_16",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "それにしても選抜試験、人が多かったね。<br>忍って思ってたより、たくさんいるんだって思った。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_17",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "最後はボクとひーらだけが残ったから<br>１対１で戦うのかと思っちゃった。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_18",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "は、話を聞け……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_19",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "でも、選抜メンバーの先輩たち<br>いい人そうだったよね。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_20",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "月光さんと閃光さんは<br>しっかりしてて頼れる先輩って感じかも。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_21",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクも先輩たちみたいに、もっと強くなりたいな。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_22",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……か、髪長先輩が出してた、あの人形……<br>さ、触ってみたい……ぐふふ。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_23",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ラ、ラモルちゃんも気になるよね……？",
+      "soundId": "VOICE_ADV_MS_010103_02_012_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_24",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "月光さんが気になるんだ？<br>なんかキレイなお姉さんって感じだったよね。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_25",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "リーダーの久遠さんは、すごく優しそうな感じ。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_26",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "いきなりハグされたときは、ドキドキしたけど……。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_27",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "じゃあ、もう１回してあげましょう♪",
+      "soundId": "VOICE_ADV_MS_010103_02_015_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_28",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "わっ！？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_29",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ふぇっ……！？",
+      "soundId": "VOICE_ADV_MS_010103_02_012_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_30",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "ふふ、冗談だよっ。<br>もう校内見学は終わったの？",
+      "soundId": "VOICE_ADV_MS_010103_02_015_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_31",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "いえ、これから一緒に回ろうと思ってただけで……。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_32",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "っていうか、なんでボクたちが校内回ってたの<br>知ってるんですか？",
+      "soundId": "VOICE_ADV_MS_010103_02_011_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_33",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "二人が気になって、ずっとあとをつけてたの♪<br>ごめんねっ♪",
+      "soundId": "VOICE_ADV_MS_010103_02_015_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_34",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "き、気づかなかった……。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_35",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "月閃は広いもんね〜。私も入学したての頃<br>何度も迷ったもん。",
+      "soundId": "VOICE_ADV_MS_010103_02_015_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_36",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そうだ、ここはいろいろ面白い施設あるし<br>案内してあげよっか。",
+      "soundId": "VOICE_ADV_MS_010103_02_015_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_37",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "いいんですか？　もう放課後ですけど……。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_38",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "いいのいいの。優しそうなリーダー、なんでしょ？",
+      "soundId": "VOICE_ADV_MS_010103_02_015_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_39",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "やったね、ひーら。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_40",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……わ、わたしは、帰る……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_41",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "あ、そうだ！　比良坂ちゃん、好きなんでしょ？",
+      "soundId": "VOICE_ADV_MS_010103_02_015_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_42",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……？　水……これ、硬いやつ……。",
+      "soundId": "VOICE_ADV_MS_010103_02_012_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_43",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "じゃあ、それを飲みながら<br>校内見学の続きをしよっか。",
+      "soundId": "VOICE_ADV_MS_010103_02_015_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_44",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ありがとうございます。",
+      "soundId": "VOICE_ADV_MS_010103_02_011_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_02_45",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "い……いつの間に用意……したの？",
+      "soundId": "VOICE_ADV_MS_010103_02_012_013",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "1f1a6cb7b1af93344adf073df0cd2f12.bundle"
+}

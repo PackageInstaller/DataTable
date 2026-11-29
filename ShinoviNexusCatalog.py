@@ -96,12 +96,14 @@ def parse_catalog_bytes(catalog_bytes: bytes, quiet: bool = True) -> ParsedCatal
                     if dep_file:
                         adv_story_bundles[key_str] = dep_file
 
-            # 识别 UI/本地化 TextAsset 表（排除 BG_BPLD_* 地图点位数据）
+            # 识别远端 CDN 上的 UI/本地化 TextAsset 表（排除 BG_BPLD_* 与客户端本体内置 RuntimePath 包）
             if rt_name == "UnityEngine.TextAsset" and primary_key:
                 if not primary_key.startswith("BG_BPLD_") and deps:
+                    dep_iid = str(getattr(deps[0], "internal_id", "") or "")
+                    if "RuntimePath" in dep_iid:
+                        continue
                     dep_file = _extract_bundle_filename(
-                        getattr(deps[0], "primary_key", "")
-                        or getattr(deps[0], "internal_id", "")
+                        getattr(deps[0], "primary_key", "") or dep_iid
                     )
                     if dep_file:
                         text_sheet_bundles[primary_key] = dep_file

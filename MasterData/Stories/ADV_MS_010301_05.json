@@ -1,0 +1,452 @@
+{
+  "story_id": "ADV_MS_010301_05",
+  "text_asset_name": "Text_ADV_MS_010301_05",
+  "cue_sheet_name": "Voice_ADV_MS_010301_05",
+  "dialogue_count": 49,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010301_05_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "もう朝かあ、今日もしっかり寝不足だよ～。<br>紅ちゃんはどう？",
+      "soundId": "VOICE_ADV_MS_010301_05_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "爽快だ。<br>嘉神が見張りに立ってくれた間に十分休めた。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_03",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "クソっ！　あんのザコ共が！<br>毎晩寝込みを襲いやがって、しつけーんだよ！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_04",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さん、私も見張りに立ちますから<br>少しは休んでください。",
+      "soundId": "VOICE_ADV_MS_010301_05_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_05",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "おはよう。全員揃ったな……くしゅんっ！　<br>……失礼。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "本日の修行は湖で行う。<br>全員水着に着替え次第、現地に集合しろ。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "良かった。せっかく新調した水着だ。<br>一度しか着ないのはもったいないからな。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_08",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "またハードな修行させられるんでしょ？<br>水着がボロボロにならないといいな〜。",
+      "soundId": "VOICE_ADV_MS_010301_05_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_09",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_10",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "雅緋先生のメモを読み上げる。なるほど……<br>「対岸まで泳ぎ切れ」とのことだ。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_11",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（ふぇぇ……また無茶なことが書いてあるよぉ……）",
+      "soundId": "VOICE_ADV_MS_010301_05_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_12",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ただ泳げばいいって訳じゃないだろう？<br>何か続きが書いてあるのか？",
+      "soundId": "VOICE_ADV_MS_010301_05_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_13",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "察しがいいな。両脚に重しを付けろということだ。<br>もちろん、泳ぎ切るまで重しを外すのは禁止、とある。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "もしかして……この鉄の輪っか！？　おっも！",
+      "soundId": "VOICE_ADV_MS_010301_05_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_15",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "マトモに寝させねぇのに、ずいぶん無茶させんなぁ。<br>スパルタ過ぎんだろ。",
+      "soundId": "VOICE_ADV_MS_010301_05_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_16",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "雅緋先生も意地が悪い……。<br>これはさすがに無理がありますね。",
+      "soundId": "VOICE_ADV_MS_010301_05_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_17",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "無茶か無理かは、やってみなければ分からない。<br>四の五の言わずに重しを付けろ。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（わ、私も出来る自信なんてないんだけど……）",
+      "soundId": "VOICE_ADV_MS_010301_05_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_19",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "よし、全員準備できたな？<br>ゴールは正面向こう岸だ。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_20",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "分かった。必ず泳ぎ切ってみせる。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_21",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん！　この重し、思ってた以上にヤバいよ〜。",
+      "soundId": "VOICE_ADV_MS_010301_05_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_22",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "水が冷てぇ……チンタラしてたら風邪引いちまう！<br>とっとと合図しろ、響！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_23",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "では行くぞ、始めっ！",
+      "soundId": "VOICE_ADV_MS_010301_05_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "呼吸を乱さず集中すれば<br>これぐらいの重しはなんとかなる。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_25",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あぁっ！？　オレより先に行こうなんて<br>生意気じゃねぇか。沈めてやるぜ！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_26",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "胡桃、これは順位を競う修行ではない。<br>邪魔をするな。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_27",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "二人ともやめなって！<br>マジで泳ぎに集中しないと溺れちゃうって！",
+      "soundId": "VOICE_ADV_MS_010301_05_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_28",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さん、ここは体力温存を優先しましょう。",
+      "soundId": "VOICE_ADV_MS_010301_05_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_29",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "はぁ、はぁ……クソ……。",
+      "soundId": "VOICE_ADV_MS_010301_05_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "勝負なら、いつでも受けてやる。<br>とにかくゴールまで泳ぎ切ろう。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_31",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ……。",
+      "soundId": "VOICE_ADV_MS_010301_05_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_32",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "お前たち、今はとにかく泳ぎに集中するんだ！",
+      "soundId": "VOICE_ADV_MS_010301_05_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_33",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（話すだけで消耗するから、しゃべらせないでよぉ！）",
+      "soundId": "VOICE_ADV_MS_010301_05_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_34",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "分かった分かった……。<br>でも、１着でゴールするのはオレだ！！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "（全然……全然分かってないじゃん！！）",
+      "soundId": "VOICE_ADV_MS_010301_05_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_36",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_37",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "はぁ……はぁ……もうすぐ向こう岸に……。",
+      "soundId": "VOICE_ADV_MS_010301_05_003_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_38",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神、大丈夫か？　もう少しでゴールだ。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_39",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁ、はぁ……やった！！　終わったーーー！！！",
+      "soundId": "VOICE_ADV_MS_010301_05_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_40",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ぜぇ……ぜぇ……この勝負、オレが１着だッ！！<br>どうだ紅姫！！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_41",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、私よりも数メートル分早かった。さすがだな。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_42",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "！？　紅ちゃんがこももん先輩を認めた……。<br>こうやってメンバーの絆が生まれる感じ？",
+      "soundId": "VOICE_ADV_MS_010301_05_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_43",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "リーダー！　全部丸く収まったところで<br>ちょっと休憩取りませんか？",
+      "soundId": "VOICE_ADV_MS_010301_05_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_44",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "待て。「対岸に着いたら見るように」と<br>補足が記されている。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_45",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "………………。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_46",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "どうした？　早く読み上げてくれ。",
+      "soundId": "VOICE_ADV_MS_010301_05_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_47",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なんか固まっちゃってますけど、大丈夫ですか？",
+      "soundId": "VOICE_ADV_MS_010301_05_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_48",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "「元の場所まで泳いで帰れ」「これを３セット繰り返せ」<br>……だそうだ。",
+      "soundId": "VOICE_ADV_MS_010301_05_005_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_05_49",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "マジかよ……ぬか喜びしたじゃねぇか、クソが！！",
+      "soundId": "VOICE_ADV_MS_010301_05_004_009",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "979b09883cd712d197b18221c307c53d.bundle"
+}

@@ -1,0 +1,398 @@
+{
+  "story_id": "ADV_MS_010101_04",
+  "text_asset_name": "Text_ADV_MS_010101_04",
+  "cue_sheet_name": "Voice_ADV_MS_010101_04",
+  "dialogue_count": 43,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010101_04_01",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もうこんな時間か。<br>修行していると時間が早く感じるな。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_02",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "私はもう身体ヘトヘトだし、お腹ペコペコ……。<br>正直しんどい……。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_03",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "なら、学食に寄らないか？<br>お前の好きな甘いものもあるかもしれないぞ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_04",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "お、いいね～！　いつもお弁当だから<br>学食に行くいい機会かも♪",
+      "soundId": "VOICE_ADV_MS_010101_04_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "（昆虫食とか兵糧丸ばっか……<br>なんてことはさすがにないよね？）",
+      "soundId": "VOICE_ADV_MS_010101_04_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "何食べよっかな〜。紅ちゃんは考えてるの？",
+      "soundId": "VOICE_ADV_MS_010101_04_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ふふっ、実はもう決めてあるんだ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_08",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_09",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "学食には蕎麦があると聞いてな。<br>通りがかったときも、蕎麦粉の香りがしたんだ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_10",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あー、紅ちゃんはお蕎麦大好きだもんね。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "どんな蕎麦が出てくるのか、ずっと気になってたんだ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_12",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "十割なのか八割なのか。<br>もしかしたら手打ちかもしれない。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_13",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "さすがガチ勢だね。<br>いつになく前のめりだもん。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_14",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神はどうする？　冷やしか、それとも温かいのか？",
+      "soundId": "VOICE_ADV_MS_010101_04_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ウソッ！？　まさかの蕎麦縛り？<br>やった！　生姜焼き定食があるじゃ～ん♪",
+      "soundId": "VOICE_ADV_MS_010101_04_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_16",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "っていうか、オムライスにカレーにパスタもあるんだ。<br>どれにしようか迷うな～。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "私は盛り蕎麦にする。先に注文してもいいか？",
+      "soundId": "VOICE_ADV_MS_010101_04_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_18",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "いいよ～……って学食の奥<br>人がいっぱいいるんだけど。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "揉め事ではなさそうだな。<br>とりあえず私は食券を……。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_20",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ねえねえ。気になるから、ちょっと覗いてみようよ。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_21",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_22",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "すごい人だかり。セールでもやってるの？",
+      "soundId": "VOICE_ADV_MS_010101_04_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "売っているのは兵糧丸みたいだな。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_24",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それって忍の非常食でしょ？<br>美味しくないって聞くけど……。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_25",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "興味がある。少し見てきてもいいか？",
+      "soundId": "VOICE_ADV_MS_010101_04_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うん、その間に注文考えとく～。<br>襲われないように気をつけてね。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_27",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……これは驚いたな。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "トマト味にチョコレート味、完全に予想外だ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……！？",
+      "soundId": "VOICE_ADV_MS_010101_04_001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_31",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_32",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あっ、紅ちゃんおかえり～。どんな感じだった？",
+      "soundId": "VOICE_ADV_MS_010101_04_002_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、いろんな味の兵糧丸があって面白かった。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_34",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "例えば、トロピカル風味なんてものもあったな。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なにそれ、味が全然イメージできないんだけど。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_36",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "で、紅ちゃんはなにか買ったの？",
+      "soundId": "VOICE_ADV_MS_010101_04_002_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_37",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "それが思わぬ収穫があったんだ。見てくれ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_38",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "やけに地味な色だけど、何味なの？",
+      "soundId": "VOICE_ADV_MS_010101_04_002_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_39",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "蕎麦粉を使った兵糧丸だ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_40",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あー…………。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_41",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "地味なせいか不人気商品だと聞いた。<br>こんなにいい香りなのに。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_42",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "そ、そうなんだ……。",
+      "soundId": "VOICE_ADV_MS_010101_04_002_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_04_43",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "予定どおり今日は盛り蕎麦にして<br>これはいつかの楽しみに取っておこう……ふふ。",
+      "soundId": "VOICE_ADV_MS_010101_04_001_020",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "bb206cc923b76bd2df31e33ab4645ce5.bundle"
+}

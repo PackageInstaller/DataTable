@@ -1,0 +1,542 @@
+{
+  "story_id": "ADV_MS_010000_02",
+  "text_asset_name": "Text_ADV_MS_010000_02",
+  "cue_sheet_name": "Voice_ADV_MS_010000_02",
+  "dialogue_count": 59,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010000_02_01",
+      "name": "上級生Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "クソッ！　覚えてろよ！",
+      "soundId": "VOICE_ADV_MS_010000_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "覚えるほどの実力を身に着けてから言うんだな。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ふぅ……全員退いたみたいだね。<br>紅ちゃん、ケガはない？",
+      "soundId": "VOICE_ADV_MS_010000_02_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_04",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "問題ない。いつもの修行のほうが<br>厳しいくらいだ。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あはは。そうかもしれないねー。",
+      "soundId": "VOICE_ADV_MS_010000_02_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_06",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_07",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ん？　どうかした？",
+      "soundId": "VOICE_ADV_MS_010000_02_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "どこからか視線を感じたような……<br>気のせいか。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_09",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あーっ！　もうこんな時間！<br>急ごう、紅ちゃん！　入学式始まっちゃうよ！",
+      "soundId": "VOICE_ADV_MS_010000_02_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "わかった、行こう。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_11",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "入学初日から遅刻とかぜったい無理……！",
+      "soundId": "VOICE_ADV_MS_010000_02_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_12",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_13",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "紅姫、嘉神……噂どおりの強さだな。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_14",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ああ？　アイツらが強いんじゃねー。<br>差し向けた連中がザコすぎんだよ。",
+      "soundId": "VOICE_ADV_MS_010000_02_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_15",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さんなら半分の時間で倒せています。<br>しかも一人で。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_16",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オイ、響ィ！　だから、最初にオレを<br>出せって言ったじゃねぇか！",
+      "soundId": "VOICE_ADV_MS_010000_02_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_17",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あんな雑魚どもじゃ<br>まともに実力なんか測れねぇんだよ！",
+      "soundId": "VOICE_ADV_MS_010000_02_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "まだ不満なのか、胡桃。<br>彼女たちを選抜メンバーに定めたことを。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_19",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "たりめーだろ！　あんな実力で入学前から<br>選抜メンバーに内定するなんざありえねぇ！",
+      "soundId": "VOICE_ADV_MS_010000_02_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_20",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "同感です。先ほどの戦いは洗練からは程遠い。<br>あれはもはや、ノイズ混じりの雑音です。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_21",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "しかし、試験は突破した。<br>決定事項として、従ってもらうぞ。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_22",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ……。",
+      "soundId": "VOICE_ADV_MS_010000_02_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_23",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "凪、入学式が終わったあと<br>あの二人を天守閣へ案内してやってくれ。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_24",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "わかりました。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_25",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁぁぁ……なんとか無事に入学式終わったぁ。",
+      "soundId": "VOICE_ADV_MS_010000_02_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_27",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それにしても、どうして私たち<br>いきなり襲撃されたんだろ？　蛇女の治安悪すぎ。",
+      "soundId": "VOICE_ADV_MS_010000_02_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……理由を知ってそうな人間ならそこにいる。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_29",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "はじめまして。<br>紅姫さんと嘉神さんですね？",
+      "soundId": "VOICE_ADV_MS_010000_02_003_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_30",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "選抜メンバーに選ばれたあなたたちを<br>天守閣に案内します。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_31",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "選抜メンバー……マジで？",
+      "soundId": "VOICE_ADV_MS_010000_02_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……今朝、私たちを襲ったのは<br>お前たちの差し金か？",
+      "soundId": "VOICE_ADV_MS_010000_02_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_33",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "はい。軽いテストのようなものです。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_34",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "で、そのテストに合格して、私たちは<br>選抜メンバーとやらに選ばれたってわけですか？",
+      "soundId": "VOICE_ADV_MS_010000_02_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_35",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "詳しい説明は天守閣でします。<br>ついてきてください。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_36",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_37",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_38",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "へぇ～……蛇女の天守閣の中って<br>こんなんなってたんだー。",
+      "soundId": "VOICE_ADV_MS_010000_02_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_39",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ようこそ、選抜メンバーの忍部屋へ。<br>私は選抜メンバーのリーダー、響だ。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_40",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "あっちにいるのが胡桃と凪だ。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_41",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "紅姫、嘉神。両名には本日付で<br>蛇女の選抜メンバーに加わってもらう。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_42",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "説明、してもらおうか。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_43",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "選抜メンバーとは、忍が在籍する各校における<br>５名のトップエリート、いわば各校の顔だ。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_44",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "おまえたちは蛇女の代表として鍛錬を重ね<br>本校の名を汚さぬよう精進してもらいたい。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_45",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オレはまだ認めてねぇけどな。<br>本当に務まんのかよ？",
+      "soundId": "VOICE_ADV_MS_010000_02_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_46",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "胡桃、控えろ。<br>言ったはずだぞ、これは決定事項だと。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_47",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "決定事項……私たちに<br>断る権利はない……と？",
+      "soundId": "VOICE_ADV_MS_010000_02_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_48",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あ？　一年ごときが権利とか口にすんじゃねぇ。<br>どーせコネかなんかで選抜にネジ込まれたんだろ。",
+      "soundId": "VOICE_ADV_MS_010000_02_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_49",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "とっとと辞退してお家へ帰ったほうがいいんじゃねぇか。<br>コネ姫ぇ。",
+      "soundId": "VOICE_ADV_MS_010000_02_004_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_50",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "……先輩？<br>その言葉は、ライン越えてません？",
+      "soundId": "VOICE_ADV_MS_010000_02_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_51",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "……嘉神さん、でしたか？<br>姉さんに意見なんて、覚悟はできてますか？",
+      "soundId": "VOICE_ADV_MS_010000_02_003_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_52",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "その浅はかさ、万死に値しますよ。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_53",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "いいかげんにしろ、おまえたち！<br>入学式早々、選抜メンバー同士で争うな！",
+      "soundId": "VOICE_ADV_MS_010000_02_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_54",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "……チッ。<br>ハイハイ、ワカリマシタヨ。",
+      "soundId": "VOICE_ADV_MS_010000_02_004_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_55",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010000_02_003_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_56",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はーい、すみませんでしたー。",
+      "soundId": "VOICE_ADV_MS_010000_02_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_57",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……。",
+      "soundId": "VOICE_ADV_MS_010000_02_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_58",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "フッ……。",
+      "soundId": "VOICE_ADV_MS_010000_02_005_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_02_59",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（ふぇぇ、いきなりギスギスして怖いよぉ……<br>みんな、もっと仲良くしてぇぇ……）",
+      "soundId": "VOICE_ADV_MS_010000_02_005_013",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "77bb26a2b6197990db3397ac9f14d210.bundle"
+}

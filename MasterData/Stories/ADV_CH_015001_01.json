@@ -1,0 +1,417 @@
+{
+  "story_id": "ADV_CH_015001_01",
+  "text_asset_name": "Text_ADV_CH_015001_01",
+  "cue_sheet_name": "Voice_ADV_CH_015001_01",
+  "dialogue_count": 29,
+  "choice_count": 16,
+  "dialogues": [
+    {
+      "label": "ADV_CH_015001_01_01",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "……ふむふむ。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_02",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "なるほど〜……。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_03",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "これは……使えそうかなぁ？",
+      "soundId": "VOICE_ADV_CH_015001_01_015_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_04",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "何を読んでいるの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_05",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "お疲れさま！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_06",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "先生、いつの間にいたんですか？",
+      "soundId": "VOICE_ADV_CH_015001_01_015_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_07",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "うん、お疲れさま……えっ、先生っ！？",
+      "soundId": "VOICE_ADV_CH_015001_01_015_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_08",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "見ての通り、読書ですよ♪",
+      "soundId": "VOICE_ADV_CH_015001_01_015_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_09",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "みんなの指導に役立ちそうだなって。<br>ついつい夢中で読んじゃいました。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_10",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "読書家なんだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_11",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "いえ、元々はそうでもなかったんですけど……。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_12",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "みんなのスキルアップに繋がるなら<br>なんでもしてあげたいな～って。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_13",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そう思うと、いつの間にか読書が好きになってました♪",
+      "soundId": "VOICE_ADV_CH_015001_01_015_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_14",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "先生も良かったら読みますか？<br>たくさんありますよ♪",
+      "soundId": "VOICE_ADV_CH_015001_01_015_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_15",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "すごい量の本だ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_16",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "この量はさすがに読めないな",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_17",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そうですね、今日はいっぱい読んじゃいました♪",
+      "soundId": "VOICE_ADV_CH_015001_01_015_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_18",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "ふふっ、先生忙しそうですもんね。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_19",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "おかげで、いろいろヒントは見つけましたよ。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_20",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "この本は罠の仕掛けに使えそうかも～……とか。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_21",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "先人の知恵って、すごいですよね〜。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_22",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "……ところで、先生は忍として普段<br>どんなことを心がけていますか？",
+      "soundId": "VOICE_ADV_CH_015001_01_015_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_23",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "常に平常心でいること",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_24",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "何があっても負けない心",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_25",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "たしかに、大事ですよね……。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_26",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "なるほど、タフネスですか〜。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_27",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "うーん、まだまだ読み込みが足りないなっ。",
+      "soundId": "VOICE_ADV_CH_015001_01_015_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_28",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "私、もうちょっと読んでから帰りますね！",
+      "soundId": "VOICE_ADV_CH_015001_01_015_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_01_29",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "先生もお疲れさまでした♪",
+      "soundId": "VOICE_ADV_CH_015001_01_015_022",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 9.633333333333333,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "何を読んでいるの？",
+      "label2": "",
+      "message2": "お疲れさま！"
+    },
+    {
+      "index": 1,
+      "time": 12.9,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 17.633333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 25.766666666666666,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "読書家なんだね",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 34.433333492279054,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "すごい量の本だ",
+      "label2": "",
+      "message2": "この量はさすがに読めないな"
+    },
+    {
+      "index": 1,
+      "time": 37.90000007947286,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 40.433333508173625,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 42.9,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "すごい量の本だ",
+      "label2": "",
+      "message2": "この量はさすがに読めないな"
+    },
+    {
+      "index": 5,
+      "time": 46.8,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 51.1,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 54.4333336353302,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "常に平常心でいること",
+      "label2": "",
+      "message2": "何があっても負けない心"
+    },
+    {
+      "index": 1,
+      "time": 56.70000041325887,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 58.96666719118754,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 69.33333333333333,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "常に平常心でいること",
+      "label2": "",
+      "message2": "何があっても負けない心"
+    },
+    {
+      "index": 8,
+      "time": 72.43333333333334,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 75.76666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "96ecfc3a8089b214549493e3545909a5.bundle"
+}

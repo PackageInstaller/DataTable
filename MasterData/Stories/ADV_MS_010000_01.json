@@ -1,0 +1,344 @@
+{
+  "story_id": "ADV_MS_010000_01",
+  "text_asset_name": "Text_ADV_MS_010000_01",
+  "cue_sheet_name": "Voice_ADV_MS_010000_01",
+  "dialogue_count": 37,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010000_01_06",
+      "name": "？？？",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "隙あり！　お命頂戴！",
+      "soundId": "VOICE_ADV_MS_010000_01_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……遅い。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_08",
+      "name": "？？？",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "なっ！？　き、消えた！？",
+      "soundId": "VOICE_ADV_MS_010000_01_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_09",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "どこを見ている。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_10",
+      "name": "？？？",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "は、早い！　早過ぎて目で追えな……<br>きゃあああっ！",
+      "soundId": "VOICE_ADV_MS_010000_01_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "弱い。……この程度で、私の命を奪えるとでも？",
+      "soundId": "VOICE_ADV_MS_010000_01_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_12",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、大丈夫！？<br>……って、余計な心配だったね。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "問題ない。忍結界を張るまでもないな。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "いやいや、そもそも忍結界は張っちゃダメだから！",
+      "soundId": "VOICE_ADV_MS_010000_01_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "忍同士が本気で戦ったって忍協会にバレたら<br>めっちゃ怒られるよ！",
+      "soundId": "VOICE_ADV_MS_010000_01_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "わかってる。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_17",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それにしても……入学式もまだなのに<br>家を出てから何回襲われたっけ？",
+      "soundId": "VOICE_ADV_MS_010000_01_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_18",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "この人たち、たぶん蛇女だよね……。<br>もう５０人くらい倒してない？",
+      "soundId": "VOICE_ADV_MS_010000_01_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "正確には４９人だ。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_20",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "……どうせならあと一人、倒しておきたいとか<br>思わなくていいからね。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_21",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ていうか、もう入学式が始まっちゃうじゃん！<br>急ごう、紅ちゃん！　……って、蛇女どっちだっけ？",
+      "soundId": "VOICE_ADV_MS_010000_01_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "たしか方角は……<br>こっちだ。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_23",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ちょっ、紅ちゃん？　なんでハンディな地図見てんの……<br>この前スマホ買ってもらったよね？",
+      "soundId": "VOICE_ADV_MS_010000_01_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_24",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それでマップ見たら良いじゃん。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_25",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……？<br>スマホは電話ではないのか？",
+      "soundId": "VOICE_ADV_MS_010000_01_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "も～紅ちゃんってば～。<br>今どきのスマホは色んなことができるんだぞっ。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_27",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうなのか……あとで使い方を教えてくれ。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_28",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "しょうがないなぁ♪",
+      "soundId": "VOICE_ADV_MS_010000_01_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "しかし、蛇女は忍の学校だからな。<br>どちらにしろ、地図では確認はできないが……。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_30",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "たしかにそれはそうだね。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_31",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……嘉神。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_32",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うん、わかってる。……囲まれてるね。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_33",
+      "name": "上級生Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "紅姫と嘉神だな？",
+      "soundId": "VOICE_ADV_MS_010000_01_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_34",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うわ、今度は団体さんだ……。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_35",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "２０人か。一人あたり１０人だな。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_36",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "コンビニにグミ買いにいこーくらいに<br>気楽に言うね……。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_37",
+      "name": "上級生Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "これは忍結界の外での手合わせ。<br>忍禁戒には抵触しない。",
+      "soundId": "VOICE_ADV_MS_010000_01_999_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_38",
+      "name": "上級生Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "もっとも……不慮の事故が起これば入学式には<br>出席できないかもしれないがな。",
+      "soundId": "VOICE_ADV_MS_010000_01_999_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_39",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁ……全力で倒せばギリ間に合うかな？<br>いける？　紅ちゃん。",
+      "soundId": "VOICE_ADV_MS_010000_01_002_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_40",
+      "name": "上級生Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "この数を相手に勝つ気か！？　かかれッ！",
+      "soundId": "VOICE_ADV_MS_010000_01_999_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_41",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "この程度の実力が何人揃っても無駄だ……。 忍……転身！",
+      "soundId": "VOICE_ADV_MS_010000_01_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_01_42",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "紅姫、悪の矜持を舞い貫く。",
+      "soundId": "VOICE_ADV_MS_010000_01_001_014",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "805ca168a19d0044c3b6d2f62d23997e.bundle"
+}

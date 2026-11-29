@@ -1,0 +1,318 @@
+{
+  "story_id": "ADV_CH_013001_01",
+  "text_asset_name": "Text_ADV_CH_013001_01",
+  "cue_sheet_name": "Voice_ADV_CH_013001_01",
+  "dialogue_count": 27,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_CH_013001_01_01",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "う〜ん、体力作りは大事だけど<br>屋外で走り込みさせるだけだとね……。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_02",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "でも、木人相手に打ち込みばかりさせたところで<br>退屈しちゃう気がするし。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_03",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "どうしようかしら……。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_04",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "考え事？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_05",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "きゃあっ！　せ、先生！？",
+      "soundId": "VOICE_ADV_CH_013001_01_013_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_06",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "いつから見てたんですか？<br>趣味が悪いですよ……。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_07",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "一人でブツブツ言っていたところから",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_08",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "うう、変なところを見られちゃいましたね……。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_09",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "今、メンバーの修行をどうしようか悩んでいまして。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_10",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "今度みんなで合宿しようって話が出たじゃないですか？",
+      "soundId": "VOICE_ADV_CH_013001_01_013_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_11",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "せっかくだから修行のメニューを充実させたいな、と。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_12",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "月光は真面目だね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_13",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "砂浜や山で走り込みとかは？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_14",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "もう、茶化さないでください！",
+      "soundId": "VOICE_ADV_CH_013001_01_013_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_15",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "う〜ん、それもいいのですが……",
+      "soundId": "VOICE_ADV_CH_013001_01_013_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_16",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "久遠先輩に相談するつもりだったんですけど<br>忍協会の用事があるみたいで。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_17",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "閃光に相談しても、「手合わせだ！」って<br>話を聞いてくれないし。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_18",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "それで一人で考える羽目になっちゃって……。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_19",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "も〜っ！",
+      "soundId": "VOICE_ADV_CH_013001_01_013_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_20",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いったん落ち着こう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_21",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ふふっ、ちょっと愚痴ってみただけです。<br>あれこれ悩むのも意外と楽しいんですよ♪",
+      "soundId": "VOICE_ADV_CH_013001_01_013_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_22",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "どうすればもっと一年生を伸ばせるか……<br>そこをずっと考えているんです。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_23",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "立派な先輩だ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_24",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "あら、ありがとうございます。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_25",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "せっかくだから先生も一緒に修行のこと<br>考えてくださいよっ。",
+      "soundId": "VOICE_ADV_CH_013001_01_013_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_26",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "え〜、なんですか、その嫌そうな顔！",
+      "soundId": "VOICE_ADV_CH_013001_01_013_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_013001_01_27",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "逃がしませんからねっ♪",
+      "soundId": "VOICE_ADV_CH_013001_01_013_021",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 17.966666666666665,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "考え事？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 25.1,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "一人でブツブツ言っていたところから",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 41.86666666666667,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "月光は真面目だね",
+      "label2": "",
+      "message2": "砂浜や山で走り込みとかは？"
+    },
+    {
+      "index": 3,
+      "time": 44.6,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 48.43333333333336,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 64.53333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "いったん落ち着こう",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 78.03333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "立派な先輩だ",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "965b04f990baa8ad2cd2fa7dc6bdb5b7.bundle"
+}

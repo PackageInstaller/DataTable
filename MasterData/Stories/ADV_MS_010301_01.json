@@ -1,0 +1,417 @@
+{
+  "story_id": "ADV_MS_010301_01",
+  "text_asset_name": "Text_ADV_MS_010301_01",
+  "cue_sheet_name": "Voice_ADV_MS_010301_01",
+  "dialogue_count": 41,
+  "choice_count": 4,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010301_01_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁ……山奥の合宿先まで走って行くなんて<br>さすがにしんどすぎるって～……。",
+      "soundId": "VOICE_ADV_MS_010301_01_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "蛇女を出てからずいぶん経ったが<br>それらしき場所は見えてこないな。",
+      "soundId": "VOICE_ADV_MS_010301_01_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_03",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "はっ、これくらいでへばってたら<br>着く頃にはぶっ倒れんぞ？",
+      "soundId": "VOICE_ADV_MS_010301_01_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_04",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "途中で倒れても、そのまま置いていきますから。",
+      "soundId": "VOICE_ADV_MS_010301_01_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えぇ～、こんなところで置いてけぼりにされたら<br>迷子になっちゃうよ〜！！",
+      "soundId": "VOICE_ADV_MS_010301_01_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "その心配はないぞ。<br>まもなく目的地だ。",
+      "soundId": "VOICE_ADV_MS_010301_01_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_07",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（うう、クマとかイノシシに会わなくてよかったぁ……）",
+      "soundId": "VOICE_ADV_MS_010301_01_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_09",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（合宿先と聞いていたが、ただの山の中だな……）",
+      "soundId": "VOICE_ADV_MS_010301_01_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_10",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "メンバーは全員揃っているな？<br>合宿はこちらの山中で行う。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_11",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "期間は５日間。目的は……<br>最終日まで生き残ること。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_12",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "私は別件で学校へ戻るが<br>こちらの先生に見届け人をお願いしている。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_13",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "それでは先生、手筈通りに頼む。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_14",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "私物はすべて回収する",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えーっ！？　スマホも持ってっちゃうの！？",
+      "soundId": "VOICE_ADV_MS_010301_01_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_16",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "当たり前だ、嘉神。<br>遊びに来たんじゃないんだぞ。",
+      "soundId": "VOICE_ADV_MS_010301_01_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_17",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "先生、メッセ来てたら教えてくださいね……。",
+      "soundId": "VOICE_ADV_MS_010301_01_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_18",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それは無理",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_18_1",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "雅緋に視線を送る",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_19",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "合宿中、外部との連絡は一切絶ってもらう。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_19_1",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "許可できない。電源は切っておく。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_20",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "よかったな、嘉神。合宿に集中できるぞ。",
+      "soundId": "VOICE_ADV_MS_010301_01_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_21",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こんな形でデジタルデトックスしたくなかったよ～！",
+      "soundId": "VOICE_ADV_MS_010301_01_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_23",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あっ！　キレイな湖がある！",
+      "soundId": "VOICE_ADV_MS_010301_01_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ずいぶん大きいな……向こうには滝も見える。",
+      "soundId": "VOICE_ADV_MS_010301_01_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_25",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "水着も持参しろって言ってたのは、こういうこと？<br>休憩で水浴びしちゃったりして。",
+      "soundId": "VOICE_ADV_MS_010301_01_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_26",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "休憩ではなく、修行に使うのだろう。<br>5日間だ、遊んでいる暇はないと思うぞ？",
+      "soundId": "VOICE_ADV_MS_010301_01_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_27",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "はっ、緊張感のねえヤツらだ。<br>あとで吠え面かくんじゃねぇぞ？",
+      "soundId": "VOICE_ADV_MS_010301_01_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "胡桃はここでどんな修行をするのか、知っているのか？",
+      "soundId": "VOICE_ADV_MS_010301_01_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_29",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "んなの、オレが知るわけねーだろ？",
+      "soundId": "VOICE_ADV_MS_010301_01_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_30",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "私たちも初めて来る場所です。",
+      "soundId": "VOICE_ADV_MS_010301_01_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_31",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……………。",
+      "soundId": "VOICE_ADV_MS_010301_01_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_32",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こももん先輩たちも、何も聞かされてないみたいだね。<br>ホテルもロッジもないけど、どこに寝泊まりするんだろ？",
+      "soundId": "VOICE_ADV_MS_010301_01_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "それも含めて、すべてが修行なのだろう。<br>なかなかどうして楽しくなってきたな。",
+      "soundId": "VOICE_ADV_MS_010301_01_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_34",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全員集合しろ。<br>これより雅緋先生から修行についての説明がある。",
+      "soundId": "VOICE_ADV_MS_010301_01_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_36",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "合宿中に行う修行や各種指示は<br>このメモにすべて記載してある。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_37",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "響は都度内容を確認し、修行を実施すること。<br>ほかのメンバーは響からの指示を必ず守れ。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_38",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "……とはいえ、合宿の目的は最終日まで生き残ること。<br>それがすべてだ、いいな？",
+      "soundId": "VOICE_ADV_MS_010301_01_021_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_39",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "101",
+      "message": "手段は問わない、必ず生き残れ。<br>説明は以上だ。",
+      "soundId": "VOICE_ADV_MS_010301_01_021_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_40",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えっ？　それだけなの！？<br>もっとこう……楽しい合宿にしようとかないの？",
+      "soundId": "VOICE_ADV_MS_010301_01_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_41",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "最終日まで生き残れ、か。シンプルでいいルールだ。",
+      "soundId": "VOICE_ADV_MS_010301_01_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010301_01_42",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "いいんだ、それで！？",
+      "soundId": "VOICE_ADV_MS_010301_01_002_010",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 63.466666666666654,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "私物はすべて回収する",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 74.9666666666666,
+      "choiceNumber": 1,
+      "label1": "ADV_MS_010301_01_18",
+      "message1": "それは無理",
+      "label2": "ADV_MS_010301_01_18_1",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 79.39999999999989,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 82.39999999999989,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "361471485a5dacca3a0dd473936f8d31.bundle"
+}

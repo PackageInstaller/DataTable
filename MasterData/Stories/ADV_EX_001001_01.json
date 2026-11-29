@@ -1,0 +1,633 @@
+{
+  "story_id": "ADV_EX_001001_01",
+  "text_asset_name": "Text_ADV_EX_001001_01",
+  "cue_sheet_name": "Voice_ADV_EX_001001_01",
+  "dialogue_count": 62,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_EX_001001_01_01",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "現代日本。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_001",
+      "novelReturn": "1"
+    },
+    {
+      "label": "ADV_EX_001001_01_02",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "高度経済成長を経て、近代化が進み<br>先進国となった今……。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_002",
+      "novelReturn": "2"
+    },
+    {
+      "label": "ADV_EX_001001_01_03",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "忍も過去のものとして語られる存在だ。<br>しかし、それは確実に存在している。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_003",
+      "novelReturn": "3"
+    },
+    {
+      "label": "ADV_EX_001001_01_04",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "国家に所属し、国と民のために尽くす「善忍」。<br>企業や個人に雇われ違法な行為を犯す「悪忍」。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_004",
+      "novelReturn": "4"
+    },
+    {
+      "label": "ADV_EX_001001_01_05",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "善と悪、すなわち光と影。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_005",
+      "novelReturn": "5"
+    },
+    {
+      "label": "ADV_EX_001001_01_06",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "「善忍」と「悪忍」は長年いがみあい……。<br>互いに寄り添う存在なれども交わることはない。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_006",
+      "novelReturn": "6"
+    },
+    {
+      "label": "ADV_EX_001001_01_07",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "――はずだった。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_007",
+      "novelReturn": "7"
+    },
+    {
+      "label": "ADV_EX_001001_01_08",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "これより始まる物語は、善と悪が争うことを禁じる<br>「忍禁戒」が制定された後の物語。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_008",
+      "novelReturn": "8"
+    },
+    {
+      "label": "ADV_EX_001001_01_09",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "光と影、その交わりの先に少女たちは何を見るのか。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_009",
+      "novelReturn": "9"
+    },
+    {
+      "label": "ADV_EX_001001_01_10",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "何を願い、何を決断するのか。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_010",
+      "novelReturn": "10"
+    },
+    {
+      "label": "ADV_EX_001001_01_11",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それはまだ誰にもわからない。",
+      "soundId": "VOICE_ADV_EX_001001_01_999_011",
+      "novelReturn": "11"
+    },
+    {
+      "label": "ADV_EX_001001_01_12",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_13",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ここか……美術館のようだけども？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_14",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今日は閉館日のはずなのに開いてる……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_15",
+      "name": "場面転換",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ーーーーーーーーーーーーーーーーーーー",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_16",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ようこそ、忍協会へ。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_17",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "{player}さんですね？<br>お待ちしておりました。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_18",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "はじめまして",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_19",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "本日はわざわざお越しいただきありがとうございます。<br>そして、長期忍務お疲れ様でした。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_20",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "{player}さんには<br>今回、忍協会のご説明と新しい忍務の依頼、",
+      "soundId": "VOICE_ADV_EX_001001_01_025_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_21",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "そして、その資格があるか、テストをするように<br>忍協会会長から承っております。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_22",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "まずは「忍協会」とは何か？<br>についてご説明させていただきますね。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_23",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍には国家に所属して、国や国民に貢献する「善忍」。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_24",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "国家に属さず雇い主の利益のために違法行為に<br>手を染めることも厭わない「悪忍」。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_25",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "の、二種類が存在することはご存知ですね？",
+      "soundId": "VOICE_ADV_EX_001001_01_025_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_26",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "これまで善忍と悪忍はお互い<br>相容れず争い合ってきました。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_27",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ですが、忍同士が争って血が流れると、「<line-height=100%>妖魔<space=-2em><voffset=1em><size=40%><mspace=1.67em>ようま</mspace></size></voffset>」と<br>呼ばれる人に害を為す化物が出現してしまいます。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_28",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "<line-height=100%>妖魔<space=-2em><voffset=1em><size=40%><mspace=1.67em>ようま</mspace></size></voffset>が出現してしまうと周囲への被害は甚大になります。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_29",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "そのため、近年は争い合うのはもう止めようと、善忍と<br>悪忍を管理するため設立されたのが忍協会になります。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_30",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "あっ、申し遅れました。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_31",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "私は忍協会の受付及び、SHKのアナウンサーを務めて<br>おります「黒子（くろこ）」と申します。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_32",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "SHK……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_33",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍放送協会（SHINOVI HŌSŌ KYŌKAI）の略称です。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_34",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍向けの情報を数多くお届けしているので、<br>よろしければチェックしてみてくださいね♪",
+      "soundId": "VOICE_ADV_EX_001001_01_025_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_35",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "それでは新しい忍務について……の前に。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_36",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "{player}さんには「忍禁戒（しのびきんかい）」<br>という条例についても、ご説明しますね。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_37",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍禁戒というのは端的に言いますと、忍同士で争っては<br>ならないという条例になります。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_38",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "基本的に禁戒を破ってもお咎めが<br>あるわけではありません。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_39",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ですが、忍の殺害や妖魔を出現させてしまった場合は<br>それなりのペナルティがありますのでご注意ください。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_40",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "色々と疑問などはあるとは思いますが、詳しいことは<br>これから支給する「スマキ」の中に資料があるので",
+      "soundId": "VOICE_ADV_EX_001001_01_025_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_41",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "そちらをご覧頂ければと思います。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_42",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "スマキとは？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_43",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "スマート巻物の略称になります。<br>忍協会に登録されている忍に支給しているアイテムです。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_44",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍務の確認から受注、忍に関する資料や催し物についての<br>情報の閲覧などなど、すべてスマキでできるんですよ♪",
+      "soundId": "VOICE_ADV_EX_001001_01_025_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_45",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ぜひ使ってみてくださいね。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_027",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_46",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "それでは改めて、今回の忍務について説明しますね。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_028",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_47",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "今回、{player}さんには<br>こちらに記載してある各学校の顧問として",
+      "soundId": "VOICE_ADV_EX_001001_01_025_029",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_48",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍学生を見ていただきたいのです。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_030",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_49",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "先生として後進の育成やアドバイスはもちろんのこと、<br>忍禁戒を守れているか、という監視もお願いできればと。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_031",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_50",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "この忍務受けていただけますでしょうか？",
+      "soundId": "VOICE_ADV_EX_001001_01_025_032",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_51",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "頑張ります。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_52",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ありがとうございます！<br>ではさっそくテストに移りたいと思います。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_033",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_53",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "トレーニングルームに案内いたしますので、<br>移動しましょう。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_034",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_54",
+      "name": "場面転換",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ーーーーーーーーーーーーーーーーーーー",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_55",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "こちらがトレーニングルームになります。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_035",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_56",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ここでは実在する妖魔や傀儡、そして忍をホログラムで<br>再現して戦うことができるんです。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_036",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_57",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "先生にはこちらが用意した妖魔を相手に<br>生徒に指示をして戦ってもらいます。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_037",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_58",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ホログラムだからといって手を抜くと痛い目をみますので<br>注意してくださいね？",
+      "soundId": "VOICE_ADV_EX_001001_01_025_038",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_59",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "生徒がいないのだけど……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_60",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "今回は{player}さんが<br>指導する生徒のホログラムも用意しました。",
+      "soundId": "VOICE_ADV_EX_001001_01_025_039",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_61",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "とはいえ、初めてのことですから<br>私もサポートするので安心してください♪",
+      "soundId": "VOICE_ADV_EX_001001_01_025_040",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_01_62",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "準備はよろしいですか？<br>それではテストを開始します！",
+      "soundId": "VOICE_ADV_EX_001001_01_025_041",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 69.19999999966669,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "ここか…美術館のようだけども？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 69.86666666666666,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "今日は閉館日のはずなのに開いてる……",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 77.76666666666667,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "はじめまして",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 158.36666666666667,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "SHK……？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 211.2666666666667,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "スマキとは？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 263.03333333333325,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "頑張ります",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 296.5999999999995,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "生徒がいないのだけど……",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "f5644e7bdedcbcdc4c37aab66d10d2b9.bundle"
+}

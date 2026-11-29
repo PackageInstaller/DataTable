@@ -1,0 +1,309 @@
+{
+  "story_id": "ADV_CH_005001_01",
+  "text_asset_name": "Text_ADV_CH_005001_01",
+  "cue_sheet_name": "Voice_ADV_CH_005001_01",
+  "dialogue_count": 27,
+  "choice_count": 6,
+  "dialogues": [
+    {
+      "label": "ADV_CH_005001_01_02",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_03",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（新入生の二人が選抜メンバーになって<br>それなりに経つけど……）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_04",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（胡桃ちゃんと凪ちゃんとは<br>まだギクシャクしてるなぁ）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_05",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "はぁ……。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（私、ちゃんとみんなをまとめていけるかな……）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_07",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "お疲れさま！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_08",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "せ、先生っ！？",
+      "soundId": "VOICE_ADV_CH_005001_01_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_09",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（び、びび、びっくりしたぁぁぁぁ～～～！）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_10",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（今のため息、聞かれてなかったよね……）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_11",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……コホン。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_12",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "お疲れさまです。<br>何かご用でしょうか？",
+      "soundId": "VOICE_ADV_CH_005001_01_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_13",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "こんな時間まで残るなんてリーダーも大変だな",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_14",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "いえ、リーダーとして当然のことです。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_15",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（よかった、聞かれてなかったみたい……）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_16",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "今後の修行について考え事をしていました。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_17",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "どうすればメンバーのポテンシャルを<br>より発揮させられるのかな、と。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_18",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "立派な心がけだ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_19",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "責任感が強いんだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_20",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……ありがとうございます。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_21",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "恐れ入ります……。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_22",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ですが、選抜のリーダーとしては当然のことです。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_23",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "先生にはいろいろとご心配をおかけしますが<br>明日以降、より厳しい修行を行うつもりです。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_24",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "もっと肩の力を抜いたら？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_25",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "えっ？",
+      "soundId": "VOICE_ADV_CH_005001_01_005_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_26",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（な、何？　それってどういう意味？？？）",
+      "soundId": "VOICE_ADV_CH_005001_01_005_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_27",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_01_28",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "お声がけ、ありがとうございます。<br>引き続き、ご指導よろしくお願いします。",
+      "soundId": "VOICE_ADV_CH_005001_01_005_022",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 21.200000000000014,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_01_07",
+      "message1": "お疲れさま！　と元気に声を掛ける",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 35.733333333333356,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_01_13",
+      "message1": "こんな時間まで残るなんてリーダーも大変だな、と労う",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 50.40000007947288,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_005001_01_18",
+      "message1": "立派な心がけだ、と褒める",
+      "label2": "ADV_CH_005001_01_19",
+      "message2": "責任感が強いんだな、とうなずく"
+    },
+    {
+      "index": 3,
+      "time": 52.1666667779287,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 53.7,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 64.90000022252397,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_01_24",
+      "message1": "もっと肩の力を抜いたら？　とアドバイスする",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "152312e4b9510f92f493ec1af53fe796.bundle"
+}

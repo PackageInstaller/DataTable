@@ -1,0 +1,390 @@
+{
+  "story_id": "ADV_CH_015001_02",
+  "text_asset_name": "Text_ADV_CH_015001_02",
+  "cue_sheet_name": "Voice_ADV_CH_015001_02",
+  "dialogue_count": 31,
+  "choice_count": 11,
+  "dialogues": [
+    {
+      "label": "ADV_CH_015001_02_01",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "……ほうほう。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_02",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "えっ？　そんなことになってるんだ〜。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_03",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "なるほどなるほど……<br>あとは実際に触ってみたほうが分かりそうね～。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_04",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今日も読書？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_05",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "何か問題でもあるの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_06",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "先生！　はい、今日も読書タイムです♪",
+      "soundId": "VOICE_ADV_CH_015001_02_015_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_07",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "あっ、先生。そういうわけではないんですが……。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_08",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "ずっと忍についての本を読んでいたんですけど<br>ちょっと目先を変えてみようと思って。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_09",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "軍事とか狙撃の本を集めてみましたっ♪",
+      "soundId": "VOICE_ADV_CH_015001_02_015_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_10",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "銃の構造とか撃ち方のイロハのことは<br>本に書いてあるんですけど……。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_11",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "実際のコツとかをアドバイスするのは<br>やっぱり難しそうなんですよね〜。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_12",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "自分に分かることなら教えようか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_13",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "こればっかりは経験を積むしかない",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_14",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "いいんですか？<br>よろしくお願いしますっ。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_15",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そうですよね〜、困ったな。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_16",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そういえば、先生は煌ちゃんの狙撃は<br>見たことありますか？",
+      "soundId": "VOICE_ADV_CH_015001_02_015_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_17",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "すごいんですよ？<br>絶対に狙いは外さない！　みたいな。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_18",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "あの集中力の高さにはビックリさせられますよ。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_19",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "期待の大型新人現る、ですね！",
+      "soundId": "VOICE_ADV_CH_015001_02_015_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_20",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それで煌のために読書してたの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_21",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "えへへ、これでも私は選抜のリーダーなので♪",
+      "soundId": "VOICE_ADV_CH_015001_02_015_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_22",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "月光ちゃんと閃光ちゃんも後輩が出来て<br>それぞれ目標ができたようですし。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_23",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "私なりに、みんなの力になりたいと思って。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_24",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "でも、協会の呼び出しがあったりと<br>リーダーって想像以上に大変ですね。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_25",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "しんどいときは相談して",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_26",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "愚痴とかあれば聞くから",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_27",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "お気遣い、ありがとうございます。<br>何かあったら相談させてもらいますっ。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_28",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "はい、ありがとうございます♪<br>いっぱい頼らせてもらいますね〜。",
+      "soundId": "VOICE_ADV_CH_015001_02_015_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_29",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "そろそろ私は帰ります。<br>先生も気をつけてくださいね～♪",
+      "soundId": "VOICE_ADV_CH_015001_02_015_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_30",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "狙撃はリラックスできる姿勢がベスト",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_015001_02_31",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "……！　さすが先生ですね！<br>アドバイスありがとうございます♪",
+      "soundId": "VOICE_ADV_CH_015001_02_015_023",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 14.2,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "今日も読書？",
+      "label2": "",
+      "message2": "何か問題でもあるの？"
+    },
+    {
+      "index": 1,
+      "time": 18.333333333333332,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 23.633333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 45.53333333333333,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "自分に分かることなら教えようか？",
+      "label2": "",
+      "message2": "こればっかりは経験を積むしかなさそうだね"
+    },
+    {
+      "index": 4,
+      "time": 48.93333333333333,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 52.833333333333336,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 71.43333333333334,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "それで煌のために読書してたの？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 93.16666666666667,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "しんどいときは相談して",
+      "label2": "",
+      "message2": "愚痴とかあれば聞くから"
+    },
+    {
+      "index": 8,
+      "time": 98.8,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 104.23333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 10,
+      "time": 109.3,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "狙撃はリラックスできる姿勢がベスト",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "4345512c340649962040274a90fbdc59.bundle"
+}

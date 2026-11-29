@@ -1,0 +1,183 @@
+{
+  "story_id": "ADV_TEST_BSDAY_kuroko",
+  "text_asset_name": "Text_ADV_TEST_BSDAY_kuroko",
+  "cue_sheet_name": "Voice_ADV_EX_001002_01",
+  "dialogue_count": 17,
+  "choice_count": 2,
+  "dialogues": [
+    {
+      "label": "ADV_CH_012002_01_01",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "きゅ、急に呼び出して……何の用だ……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_02",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "は……？　こ、これに着替えろ……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_03",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "え……た、たしかに今日はわたしの誕生日……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_04",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "お、お祝い！？　よ、よよよ、陽のイベントをわたしに……！？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_05",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……。け、ケーキも……ある？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_06",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "じゃあ……行く。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_07",
+      "name": "場面転換",
+      "charaID": "",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_08",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ……せ、先生……。え、えと……ありがと。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001002_01_02",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "みなさん、こんにちは。こんばんは。<br>今日は何の日？誕生日！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001002_01_03",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "今日の誕生日は………",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001002_01_04",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "ババン！比良坂さんです。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001002_01_05",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "それでは現場に繋ぎましょう♪<br>比良坂さ～ん？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001002_01_13",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_01",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "今日は私の誕生日……。<br>だから、「プレイヤー名」さんと一緒に……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_02",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "走りに行く？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_03",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "うん……一緒に、風を感じたい。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012002_01_04",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "でも、今日は少し……ゆっくり走れたらいいな。<br>いつもと同じペースでも、嬉しいけど……。",
+      "soundId": "",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 20.03333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "うん",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 20.633333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "うん",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "8f092f588cf2cf38b10d92c54a115828.bundle"
+}

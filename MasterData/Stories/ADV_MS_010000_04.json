@@ -1,0 +1,524 @@
+{
+  "story_id": "ADV_MS_010000_04",
+  "text_asset_name": "Text_ADV_MS_010000_04",
+  "cue_sheet_name": "Voice_ADV_MS_010000_04",
+  "dialogue_count": 57,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010000_04_01",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（今日も妖魔討伐や護衛などの忍務だけ……か）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（忍協会には、暗殺や破壊工作などの悪忍が<br>生業としてきた忍務がまったくと言っていいほどない……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_03",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（忍同士が戦い、血を流すことによって妖魔――<br>古来より人間に仇なす存在、を生み出してしまう）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_04",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（妖魔はいわば膿のようなものだ。<br>それを防ぐために忍禁戒が制定されたが……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_05",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "忍協会は知っているな。<br>全国の忍たちを取りまとめる組織だ。",
+      "soundId": "VOICE_ADV_MS_010000_04_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_07",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ここから一番近いのは横浜にある本部だ。<br>そこで忍務を受注して、功績を積み上げる。",
+      "soundId": "VOICE_ADV_MS_010000_04_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_08",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "忍務は学校に直接依頼がくることもあるが<br>基本的には協会で受けることが多くなるだろう。",
+      "soundId": "VOICE_ADV_MS_010000_04_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_09",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "たくさんの忍務をこなせば<br>胡桃や凪の評価も変わるはずだ。",
+      "soundId": "VOICE_ADV_MS_010000_04_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_10",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_11",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "え？　紅ちゃん、一人で忍協会に行くの？",
+      "soundId": "VOICE_ADV_MS_010000_04_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_12",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "あぁ、忍務を見ておきたい。それに地図アプリの<br>使い方も教えてもらったから、大丈夫だ。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_13",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ふ～ん……<br>まぁ、紅ちゃんがそう言うなら先に帰ってるね。",
+      "soundId": "VOICE_ADV_MS_010000_04_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あ、そういえば先輩たちって<br>ここ１週間、姿見せてないけど……。",
+      "soundId": "VOICE_ADV_MS_010000_04_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "私たちが選抜メンバーに入ったことが<br>そんなに気に食わないのかな。",
+      "soundId": "VOICE_ADV_MS_010000_04_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……気にするな。<br>私たちは自分たちがなすべきことをやればいい。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_17",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_18",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（忍協会ができてすぐ、忍禁戒が制定された。<br>以来、善忍と悪忍が争うのは御法度になった）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（争うことで妖魔が出現すれば甚大な被害が出てしまう。<br>ゆえに争わないに越したことはない……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_20",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（しかし、それは表向きの話だ。<br>実際のところ妖魔が根絶されたわけではない）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（悪忍御用達の忍務がほぼ無いにも関わらずだ。<br>本当にこのままでいいのだろうか……？）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（悪忍が悪忍らしくないことをすることで<br>現状に不満を持つ忍も多いはず……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（胡桃がイライラしているのもそのせいだろう……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（私は……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_25",
+      "name": "？？？",
+      "charaID": "101006",
+      "icon": "0",
+      "message": "あれっ？　ない、ないないない！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_26",
+      "name": "？？？",
+      "charaID": "101006",
+      "icon": "0",
+      "message": "おっかしいな……パスカード<br>確かにスカートのポケットに入れたのに……。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_27",
+      "name": "？？？",
+      "charaID": "101006",
+      "icon": "0",
+      "message": "さっき、横断歩道でおばあちゃんを<br>背負ったときに落としちゃったのかなぁ。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（なにか……困ってるみたいだ）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_29",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "こんなときに限ってお財布も忘れちゃってるし<br>ううーっ！　絵に描いたような危機的状況ーっ！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "あの……違ったらすまない。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_31",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もしかして、電車賃がなくて困っているのか……？",
+      "soundId": "VOICE_ADV_MS_010000_04_001_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_32",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えっ！？　どうしてわかったの！？<br>っていうか声に出てた？",
+      "soundId": "VOICE_ADV_MS_010000_04_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もしよければ……私が用立てようか？",
+      "soundId": "VOICE_ADV_MS_010000_04_001_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_34",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ええっ！　ダメだってそんなっ、見ず知らずの人から！<br>まあ、たしかに困ってることは困ってるんだけど……。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_35",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "じゃあ、こうしよう。<br>電車賃を貸すから、いつか返してくれ。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_36",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、それならお言葉に甘えてもいいかな……？<br>必ず返すね、ありがとう！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_37",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えーっと、名前と連絡先を聞いてもいい？<br>ＳＮＳとかやってたらプロフ交換とかでも！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_38",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私は祈！<br>あなたの名前は？",
+      "soundId": "VOICE_ADV_MS_010000_04_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_39",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……紅姫。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_40",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "綺麗な名前！<br>紅姫ちゃんだね！　絶対に忘れないから！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_41",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えっと、私の連絡先は……<br>はいこれ、クイックコード。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_42",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "くいっくこーど……？",
+      "soundId": "VOICE_ADV_MS_010000_04_001_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_43",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あ、あれっ？　スマホは持ってない？",
+      "soundId": "VOICE_ADV_MS_010000_04_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_44",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "スマホはある。４月から持ちはじめた。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_45",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ、じゃあ、ちょっと借りていいかな。<br>カメラ起動してクイックコード読んで……",
+      "soundId": "VOICE_ADV_MS_010000_04_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_46",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はい、これでＯＫ。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_47",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "紅姫ちゃんのクイックコードも読んでいい？",
+      "soundId": "VOICE_ADV_MS_010000_04_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_48",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（そういえば嘉神も同じことをしていたな……）<br>良ければ私にやり方を教えてくれないか？",
+      "soundId": "VOICE_ADV_MS_010000_04_001_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_49",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "もちろん！　これをこうして……<br>そこをタップすれば、私につながるよ。",
+      "soundId": "VOICE_ADV_MS_010000_04_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_50",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "なるほど……。　あ、ありがとう……。",
+      "soundId": "VOICE_ADV_MS_010000_04_001_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_51",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（嘉神以外の人を初めて登録した……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_52",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そんな特別なことをやったわけじゃないから大丈夫♪",
+      "soundId": "VOICE_ADV_MS_010000_04_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_53",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ！　もう電車が来ちゃう……！<br>紅姫ちゃん、本当にありがとう！　あとで連絡するね！",
+      "soundId": "VOICE_ADV_MS_010000_04_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_54",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（すごい勢いで駆け出していった……）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_55",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（騒がしいヤツだったが……悪い感じではなさそうだな）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_56",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "はっ……！",
+      "soundId": "VOICE_ADV_MS_010000_04_001_027",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_04_57",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（……私も遅刻確定……だな）",
+      "soundId": "VOICE_ADV_MS_010000_04_001_028",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "edf2a4f4b608cb6b40663ab91db83c8a.bundle"
+}

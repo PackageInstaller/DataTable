@@ -9,11 +9,11 @@ from rich.console import Console
 from rich.markup import escape
 from rich.table import Table
 
-import ShinoviNexusXApi as Api
-import ShinoviNexusXAssets as Assets
-import ShinoviNexusXCatalog as Catalog
-import ShinoviNexusXConfig as C
-import ShinoviNexusXMasterData as MasterData
+import ShinoviNexusApi as Api
+import ShinoviNexusAssets as Assets
+import ShinoviNexusCatalog as Catalog
+import ShinoviNexusConfig as C
+import ShinoviNexusMasterData as MasterData
 
 GAME_TITLE = C.GAME_TITLE
 console = Console()
@@ -463,7 +463,7 @@ def build_parser() -> argparse.ArgumentParser:
     shared.add_argument("--limit", type=int, default=0, help="限制处理条目数（0 为不限制，用于调试）")
 
     parser = argparse.ArgumentParser(
-        prog="ShinoviNexusX.py",
+        prog="ShinoviNexus.py",
         description=f"《{GAME_TITLE}》热更资产整合还原与数据表导出工具",
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )

@@ -1,0 +1,389 @@
+{
+  "story_id": "ADV_MS_010102_05",
+  "text_asset_name": "Text_ADV_MS_010102_05",
+  "cue_sheet_name": "Voice_ADV_MS_010102_05",
+  "dialogue_count": 42,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010102_05_01",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "放課後の訓練に来ましたー！",
+      "soundId": "VOICE_ADV_MS_010102_05_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_02",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あれ？　今日は誰もいないなあ。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_03",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "もしかして、私が一番乗り？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_04",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "……それがいるんだなぁ、これが。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_05",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "う、うわっ！　刃霧さん！？<br>いきなり出てこないでくださいよぉ！",
+      "soundId": "VOICE_ADV_MS_010102_05_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_06",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "静かにしろ、新人１号。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_07",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えっ、私１号なんですか？<br>じゃあ橙華さんが２号？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_08",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "よく聞け、アタシはこれから身を隠さなきゃならん。<br>そういう修行だ。だからアタシの居場所は誰にも言うな。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_09",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えっ……えっ？<br>あっ！　消えてる！？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_10",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "あっ、祈さん。ちょうど良かったです。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_11",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "サラさん、こ、こんにちは。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_12",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "こちらで刃霧さんを見ませんでしたか？<br>どこにもいなくて困っているんです。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_13",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "え？　えーっと、その……。<br>み、見てないです……。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_14",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "そうですか……。<br>もうっ……どこに行ったのかしら……。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "どうして刃霧さんを探しているんですか？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_16",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "選抜メンバーのリーダーは理事長に<br>活動状況を報告する義務があるんです。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_17",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "ですが、刃霧さんは毎回サボって<br>逃げ続けてるんですよ。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_18",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "な、なるほど…………。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_19",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "ですので、もし刃霧さんを見かけたら<br>すぐに教えてくださいね。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_20",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "まったくもう……今日という今日は許しませんからね！",
+      "soundId": "VOICE_ADV_MS_010102_05_008_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_21",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_22",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ふぅ、どうやら行ったみたいだな。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_23",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "サラさんに本当のことを話さなくて<br>悪いことしたかも……。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_24",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あ、あの……これで本当に良かったんですか？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_25",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "問題ない。選抜メンバーは<br>リーダーの言うことが絶対だからな。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ぜ、絶対ですか……。あっ、そういえば刃霧さんも<br>刀を使ってますよね？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_27",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私の武器も刀なので、今度稽古をつけて欲しいです！",
+      "soundId": "VOICE_ADV_MS_010102_05_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_28",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "刀の稽古ねぇ……。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_29",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "教えてやりたいのは山々だが、アタシは刀を振ると<br>寿命が縮む呪いがかけられてるんだ……。",
+      "soundId": "VOICE_ADV_MS_010102_05_010_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_30",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ええっ！？　それって、素振りしただけでも<br>死んじゃうってことですか！？",
+      "soundId": "VOICE_ADV_MS_010102_05_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_31",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "そうだ。今も呪いがアタシの身を蝕んで……ぐっ！",
+      "soundId": "VOICE_ADV_MS_010102_05_010_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_32",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、そんな恐ろしい呪いが……。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_33",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "あっ！！　見つけましたよ刃霧さん！！！",
+      "soundId": "VOICE_ADV_MS_010102_05_008_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_34",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "げぇっ！　戻ってきやがったのか！？",
+      "soundId": "VOICE_ADV_MS_010102_05_010_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_35",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "人の顔を見て、「げぇっ」だなんて<br>お行儀が悪いですよ！",
+      "soundId": "VOICE_ADV_MS_010102_05_008_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_36",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "さあ、今日こそは理事長室に行ってもらいます！<br>観念してくださいね。",
+      "soundId": "VOICE_ADV_MS_010102_05_008_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_37",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "それと、祈さんはまだ新入生なんですから<br>適当なことを吹き込まないでください！",
+      "soundId": "VOICE_ADV_MS_010102_05_008_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_38",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ま、待てっ！　そんなに服を引っ張るな！<br>まずは話し合おう！",
+      "soundId": "VOICE_ADV_MS_010102_05_010_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_39",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "その手はもう食いませんっ！",
+      "soundId": "VOICE_ADV_MS_010102_05_008_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_40",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ぐっ！　なんつー馬鹿力！<br>おい、新人１号！　助けてくれ！　リーダーの頼みだぞ！",
+      "soundId": "VOICE_ADV_MS_010102_05_010_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_41",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……ごめんなさい、刃霧さん。<br>ここはサラさんの言うことを聞いたほうが……。",
+      "soundId": "VOICE_ADV_MS_010102_05_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_05_42",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "くそーっ！　<br>次は逃げ切ってやるからなっ！",
+      "soundId": "VOICE_ADV_MS_010102_05_010_012",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "42ecb7ac867cc4dbcbba23ff382fae37.bundle"
+}

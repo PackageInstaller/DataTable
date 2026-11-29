@@ -1,0 +1,309 @@
+{
+  "story_id": "ADV_CH_001001_01",
+  "text_asset_name": "Text_ADV_CH_001001_01",
+  "cue_sheet_name": "Voice_ADV_CH_001001_01",
+  "dialogue_count": 26,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_CH_001001_01_01",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（嘉神が寝坊するとは、珍しいな）",
+      "soundId": "VOICE_ADV_CH_001001_01_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_03",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（昨日の修行が余程堪えたのだろうか？）",
+      "soundId": "VOICE_ADV_CH_001001_01_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_04",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "おはよう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_05",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ポンっと肩を叩く",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_06",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "おはよう、先生。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "む、誰かと思えば先生か。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "今日も一日、よろしく頼む。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_09",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "学校生活の調子はどう？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "おかげさまで楽しくやっている。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "選抜メンバーの修行は<br>どれも歯応えのあるものばかりだ。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_12",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "厳しいところもあるが、腕を磨くにはちょうどいい。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "それに……先輩たちも面白い人たちばかりだしな。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_14",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "意見がぶつかることもあるが、助けられることも多い。<br>きっと目を掛けてくれているんだと思う。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_15",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "この先の修行も楽しみで仕方ないといったところだ。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "む……もう教室に向かったほうがいいな。<br>ホームルームに遅れてしまう。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "では、また授業で会おう。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_18_0",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "スマホが落ちている……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_18",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "拾ったスマホを渡す",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、すまない。不注意だった。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_20",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "壊れては……いないようだな。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_21",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "個人情報の塊だから失くさないように",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "個人情報？　名前や誕生日のことか？",
+      "soundId": "VOICE_ADV_CH_001001_01_001_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "知られたところで困ることもないし<br>それほど大事とは思えないが……。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ともかく、先生の忠告は理解した。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_001001_01_25",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "これからは気を付けるとしよう。では。",
+      "soundId": "VOICE_ADV_CH_001001_01_001_020",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 8.699999968210856,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_001001_01_04",
+      "message1": "おはよう",
+      "label2": "ADV_CH_001001_01_05",
+      "message2": "ポンっと肩を叩く"
+    },
+    {
+      "index": 1,
+      "time": 10.133333349227904,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 12.900000055630999,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 15.066666754086809,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_001001_01_09",
+      "message1": "学校生活の調子はどうだ？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 51.2333333333333,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_001001_01_18_0",
+      "message1": "落ちてるスマホを見つけた旨の文章",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 54.6,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_001001_01_18",
+      "message1": "落ちたスマホを拾って渡す",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 59.89999999999996,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_001001_01_21",
+      "message1": "個人情報の塊だからなくさないように",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "ea43acdecb45f17d159d71d11c920b92.bundle"
+}

@@ -1,0 +1,417 @@
+{
+  "story_id": "ADV_MS_010401_05",
+  "text_asset_name": "Text_ADV_MS_010401_05",
+  "cue_sheet_name": "Voice_ADV_MS_010401_05",
+  "dialogue_count": 41,
+  "choice_count": 4,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010401_05_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、まだかな……。",
+      "soundId": "VOICE_ADV_MS_010401_05_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_02",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "迂闊でした……。<br>私が側にいれば……。",
+      "soundId": "VOICE_ADV_MS_010401_05_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なーぎー先輩のせいじゃないですよ？",
+      "soundId": "VOICE_ADV_MS_010401_05_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_04",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "いいえ、私の責任です。<br>やはり姉さんを探しに行きます。",
+      "soundId": "VOICE_ADV_MS_010401_05_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_05",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "信じて待てと言ったはずだ。<br>これは命令だ！",
+      "soundId": "VOICE_ADV_MS_010401_05_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ちょっと待ってください！　あれって……！",
+      "soundId": "VOICE_ADV_MS_010401_05_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_07",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……戻ってきたか。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "心配をかけてすまない。遅くなってしまった。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_09",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん！　良かった〜心配したよ～！",
+      "soundId": "VOICE_ADV_MS_010401_05_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_10",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さんも無事で良かった……。<br>その足……怪我を？",
+      "soundId": "VOICE_ADV_MS_010401_05_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_11",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "たいしたことねぇ、軽く挫いただけだ。",
+      "soundId": "VOICE_ADV_MS_010401_05_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_12",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "けっこう酷いな……見せてみろ。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_13",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ！　だからたいしたこと……いってぇ！<br>雑に触ってんじゃねぇぞ！",
+      "soundId": "VOICE_ADV_MS_010401_05_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_14",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "どうやら折れてはいないようだな。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、何があったの？",
+      "soundId": "VOICE_ADV_MS_010401_05_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "襲撃を受けたとき、崖から落ちたんだ。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "崖を登れず迂回したせいで、時間がかかってしまった。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_18",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "崖……それで姉さんが怪我を……。",
+      "soundId": "VOICE_ADV_MS_010401_05_003_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_19",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "こんなの怪我のうちに入らねぇよ。",
+      "soundId": "VOICE_ADV_MS_010401_05_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_20",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "見せてください。腕も顔も傷だらけじゃないですか？",
+      "soundId": "VOICE_ADV_MS_010401_05_003_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_21",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "うるせぇな！　ほっとけってんだよ！",
+      "soundId": "VOICE_ADV_MS_010401_05_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_22",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010401_05_003_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_23",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "喧嘩でもして、大怪我したんじゃないかって心配してたよ～。",
+      "soundId": "VOICE_ADV_MS_010401_05_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ふふっ、喧嘩はしていない。<br>胡桃が力を貸してくれたから戻ってこられたんだ。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_25",
+      "name": "{player}",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "………………。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_26",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "先生、いらしたんですか。<br>ご心配をおかけしましたが、全員揃いました。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_27",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "安堵のため息をつく",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_28",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "無事で良かった",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "心配をかけたが、私は大丈夫だ。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "先生にも心配をかけてしまった。すまない。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_31",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "おい……紅姫。",
+      "soundId": "VOICE_ADV_MS_010401_05_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "どうかしたのか？",
+      "soundId": "VOICE_ADV_MS_010401_05_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_33",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "……いつか借りは返してやるよ。",
+      "soundId": "VOICE_ADV_MS_010401_05_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_34",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ふふっ、また今度一緒に食べよう。",
+      "soundId": "VOICE_ADV_MS_010401_05_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_35",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "はっ！　二度と食わねぇよ、あんなの。",
+      "soundId": "VOICE_ADV_MS_010401_05_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_36",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "…………。<br>ねね、なーぎー先輩？",
+      "soundId": "VOICE_ADV_MS_010401_05_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_37",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あの二人、なんか仲良くなってません？",
+      "soundId": "VOICE_ADV_MS_010401_05_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_38",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "そ、そんなはずは……。",
+      "soundId": "VOICE_ADV_MS_010401_05_003_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_39",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "今夜は私たち3人で見張りに立とう。<br>胡桃と紅姫はゆっくり休むといい。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_40",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "この合宿、全員でやり遂げるんだ。",
+      "soundId": "VOICE_ADV_MS_010401_05_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_05_41",
+      "name": "？？？",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010401_05_902_001",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 87.69999999999993,
+      "choiceNumber": 0,
+      "label1": "ADV_MS_010401_05_25",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 94.39999999999992,
+      "choiceNumber": 1,
+      "label1": "ADV_MS_010401_05_27",
+      "message1": "選択肢1",
+      "label2": "ADV_MS_010401_05_28",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 97.09999999999994,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 100.43333333333325,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "caec4476a20dd036821c87a31933e89d.bundle"
+}

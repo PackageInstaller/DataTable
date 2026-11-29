@@ -1,0 +1,470 @@
+{
+  "story_id": "ADV_MS_TESTTENSHOU25",
+  "text_asset_name": "Text_ADV_MS_TESTTENSHOU25",
+  "cue_sheet_name": "Voice_ADV_MS_010202_05",
+  "dialogue_count": 51,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010202_05_01",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "この教室も……問題なさそうね。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_02",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "あとは屋上を確認して帰りましょうか。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_03",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（風紀や治安を守るのも選抜メンバーの責務。<br>少なくとも私はそう思ってる）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_04",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_05",
+      "name": "謎の声",
+      "charaID": "0",
+      "icon": "0",
+      "message": "はぁぁっ！　やぁぁぁっ！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_06",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（屋上から？　忍生徒かしら……）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_07",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（もしかしたら侵入者の可能性も……）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_08",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はぁ、はぁっ……もう一回！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_09",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（祈さん？　さっき帰ったはずでは……）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_10",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（私はまだスタートラインにも立てていない！）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_11",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（早くみんなに追いつきたい。<br>だから、頑張らなきゃ！）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_12",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_13",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "祈さん、下校時間は過ぎてるわよ。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_14",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ、橙華さん！？　まだ帰っていなかったんですね。",
+      "soundId": "VOICE_ADV_MS_010202_05_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_15",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "これから帰るところよ。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_16",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "あなた、サラさんに休みなさいって言われたでしょ？",
+      "soundId": "VOICE_ADV_MS_010202_05_007_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_17",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "その……甘いもの食べたり、友達のこと考えてたら<br>元気が出たので、もう少しだけ頑張ろうかと。",
+      "soundId": "VOICE_ADV_MS_010202_05_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_18",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "忍結界の展開には想像力……<br>そして精神力が大事だって言われたのは覚えてる？",
+      "soundId": "VOICE_ADV_MS_010202_05_007_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_19",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "は、はいっ！　覚えてます！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_20",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "もう一度集中してみなさい。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_21",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "わかりました……！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_22",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "想像して。あなたの大事な人……<br>例えばお友達とかが、忍務や戦いに巻き込まれたら？",
+      "soundId": "VOICE_ADV_MS_010202_05_007_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_23",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（友達……紅姫ちゃんが……巻き込まれる……）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_24",
+      "name": "紅姫（回想）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "────",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_25",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "大事な人が傷ついて、あなたは平気でいられるの？<br>大事な人が守れなくて、あなたは平静でいられるの？",
+      "soundId": "VOICE_ADV_MS_010202_05_007_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（イヤだ、そんなのはイヤだ……絶対に！）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_27",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（……！？　空気が変わった……）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_28",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（私が……守るんだ！　守ってみせるっ！）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_29",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（！？　一瞬だけど、結界が発動した！）",
+      "soundId": "VOICE_ADV_MS_010202_05_007_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_30",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はっ！　橙華さんっ！<br>今、何か出てましたか！？",
+      "soundId": "VOICE_ADV_MS_010202_05_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_31",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "ええ、今度はちゃんとね。<br>その想いの強さが大切なの。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_32",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "今の感覚を忘れないで。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_33",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私にも出来た……ありがとうございます！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_34",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_35",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "では祈さん、始めましょうか。<br>本日は先生にも同席していただきます。",
+      "soundId": "VOICE_ADV_MS_010202_05_008_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_36",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "無言で見守る",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_37",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ううっ、緊張する……。けど、頑張ります！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_38",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "いきますっ！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_39",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はいっ！見ててください！！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_40",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（イメージするんだ……私が守りたいもの……）",
+      "soundId": "VOICE_ADV_MS_010202_05_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_41",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はぁぁぁっ！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_42",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "……！　この短期間で……お見事です！",
+      "soundId": "VOICE_ADV_MS_010202_05_008_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_43",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ふーん。やるじゃん。",
+      "soundId": "VOICE_ADV_MS_010202_05_009_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_44",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "やった！　うまく出来た！<br>橙華さんのアドバイスのおかげです！",
+      "soundId": "VOICE_ADV_MS_010202_05_006_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_45",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "それぐらいのことで喜ばないで。<br>本格的な修行はここからよ。",
+      "soundId": "VOICE_ADV_MS_010202_05_007_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_46",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "え〜そんな〜！？",
+      "soundId": "VOICE_ADV_MS_010202_05_006_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_47",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "まあまあ。とにかく貴重な一歩ですよ、祈さん。<br>この調子で課題をひとつずつ乗り越えていきましょう。",
+      "soundId": "VOICE_ADV_MS_010202_05_008_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_48",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "えー、盛り上がってるところ悪いけどさぁ。<br>ここで理事長様からのありがた～いお知らせだ。",
+      "soundId": "VOICE_ADV_MS_010202_05_010_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_49",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "久々に顔を見せたと思ったら<br>お通夜みたいな顔してるな。",
+      "soundId": "VOICE_ADV_MS_010202_05_009_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_50",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "理事長から？　どんなお知らせでしょう。",
+      "soundId": "VOICE_ADV_MS_010202_05_008_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_05_51",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "選抜メンバーで特別な合宿をやるんだってよ。<br>ああ……何もかもお終いだ……。",
+      "soundId": "VOICE_ADV_MS_010202_05_010_002",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "da18bf914e23e5ae9f9c5b5dc4d675dd.bundle"
+}

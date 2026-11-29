@@ -1,0 +1,434 @@
+{
+  "story_id": "ADV_MS_010000_03",
+  "text_asset_name": "Text_ADV_MS_010000_03",
+  "cue_sheet_name": "Voice_ADV_MS_010000_03",
+  "dialogue_count": 47,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010000_03_05",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "遅いよ。動きが丸見え。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_06",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "逃さない……そこ……！",
+      "soundId": "VOICE_ADV_MS_010000_03_011_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_07",
+      "name": "新入生Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ど、どうしてこっちの動きが読まれて……<br>きゃぁぁぁぁっ！",
+      "soundId": "VOICE_ADV_MS_010000_03_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_08",
+      "name": "新入生Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "あ、あのビニール傘女は強過ぎる！<br>先にあっちの暗そうなヤツを挟み撃ちよ！",
+      "soundId": "VOICE_ADV_MS_010000_03_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_09",
+      "name": "新入生Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "わかったわ！　キエェェェッ！",
+      "soundId": "VOICE_ADV_MS_010000_03_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_10",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ラ、ラモルちゃん、お願い……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_11",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "身の程知らずめ……<br>呪ってやる……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_12",
+      "name": "新入生Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "な、なにコレ！？　アイツが持ってる玉から黒いモヤが……<br>身体にまとわりついて……く、くるし……い……。",
+      "soundId": "VOICE_ADV_MS_010000_03_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_13",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ふふ……ラモルちゃん、ご機嫌だね……<br>け、けどやりすぎはダメ……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_14",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "えっと、あらかた片付いたかな。<br>残るはあなただけだね。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_15",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "（……なんか、変わった子が残ったなぁ）",
+      "soundId": "VOICE_ADV_MS_010000_03_011_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_16",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "…………。<br>ラモルちゃん、アレで最後だよ……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_17",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ねぇ、あなたの名前聞いてもいい？　ボクは煌。<br>煌めくって漢字で煌。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_18",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "比良坂……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_19",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "じゃあ、ひーらって呼ばせてもらおうかな。<br>ひーら、最後の一勝負だね。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_20",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "な、慣れ慣れしく呼ぶな……<br>ラモルちゃん、すぐに終わらせよ……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_21",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "行くよ。<br>狙いは外さないから。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_22",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "し、死ね、死ね、しねしねしねシネシネシネシネシネ……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_23",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "そこまでだ！　双方引け！",
+      "soundId": "VOICE_ADV_MS_010000_03_014_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_24",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "うそ……！？　射撃を……トンファーで弾いた……？",
+      "soundId": "VOICE_ADV_MS_010000_03_011_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_25",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "二人とも、落ち着いて。<br>選抜試験はこれで終了とします。",
+      "soundId": "VOICE_ADV_MS_010000_03_013_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_26",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "も、もう、終わり……？",
+      "soundId": "VOICE_ADV_MS_010000_03_012_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_27",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はい、終わりです♪<br>選抜試験、お疲れ様でした。",
+      "soundId": "VOICE_ADV_MS_010000_03_013_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_28",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "私は二年の閃光。選抜メンバーの一人だ。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_29",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "同じく二年生の月光です。私も選抜メンバーよ。",
+      "soundId": "VOICE_ADV_MS_010000_03_013_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_30",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ええっと、試験を止めたってことは……。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_31",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "煌、比良坂。両名は選抜試験に合格。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_32",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "あなたたちを月閃女学館の<br>新年度選抜メンバーとして迎えるわ。",
+      "soundId": "VOICE_ADV_MS_010000_03_013_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_33",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_34",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "月閃選抜メンバーの忍部屋にようこそ〜！<br>大歓迎しちゃう！",
+      "soundId": "VOICE_ADV_MS_010000_03_015_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_35",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ふぎゅっ！？　なんでハグ！？",
+      "soundId": "VOICE_ADV_MS_010000_03_011_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_36",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "はぇぇ……ななな……なに……こわい……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_37",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "あっ、ごめんなさい！　新入生が加わったから<br>うれしくて、ついね！",
+      "soundId": "VOICE_ADV_MS_010000_03_015_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_38",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "私は久遠！　三年生で、選抜メンバーのリーダーよ。<br>困ったことがあったら、いつでも頼って欲しいな♪",
+      "soundId": "VOICE_ADV_MS_010000_03_015_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_39",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "なんでも気軽に相談してねっ。",
+      "soundId": "VOICE_ADV_MS_010000_03_015_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_40",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "久遠先輩、甘やかすのはほどほどに……。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_41",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "そうですよ。これから月閃の選抜メンバーとして<br>過酷な修行の日々が待っているんですから。",
+      "soundId": "VOICE_ADV_MS_010000_03_013_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_42",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "つ、つらいのヤダ……無理……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_43",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "過酷な修行……いいね。<br>望むところだよ。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_44",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "や、やる気を出すな……。",
+      "soundId": "VOICE_ADV_MS_010000_03_012_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_45",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクはカグラになりたいからね。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_46",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "そのためなら、どんな試練だって<br>乗り越えてみせる。",
+      "soundId": "VOICE_ADV_MS_010000_03_011_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_47",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "カグラを目指す……か。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_48",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ふふっ、私たちも追い抜かれないようにしないとね♪",
+      "soundId": "VOICE_ADV_MS_010000_03_013_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_49",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ああ。もちろんだ。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_50",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "あのときのようなことは……二度と繰り返させない。",
+      "soundId": "VOICE_ADV_MS_010000_03_014_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010000_03_51",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "今年の月閃選抜メンバーはこの５人！<br>じゃあ早速だけど、歓迎会しましょうね～。",
+      "soundId": "VOICE_ADV_MS_010000_03_015_005",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "f4509a9f69d77f9758e0c0f82b606b71.bundle"
+}

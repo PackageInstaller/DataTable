@@ -1,0 +1,51 @@
+{
+  "game_title": "シノビネクサス / Shinovi Nexus X",
+  "package": "jp.hpgames.Nexus",
+  "app_id": "20228",
+  "platform": "pc",
+  "platform_dir": "StandaloneWindows64",
+  "server_api_base": "https://shinovi-nexus-game.marv-games.jp/api",
+  "default_cdn_base": "https://shinovi-nexus-cdn.marv-games.jp/production",
+  "criware_decrypter": {
+    "key_dec": "92812542673174388",
+    "key_hex": "0x0149BC840CBC3F74",
+    "enable_atom_decryption": true,
+    "enable_mana_decryption": true
+  },
+  "pak_cipher": {
+    "algorithm": "AES-128-CBC + PKCS7 + trailing 32-byte HMAC-SHA256(plaintext)",
+    "aes_key": "sq4S6&(V4j27NKZt",
+    "aes_iv": "caJ#xk!Ts%!vx6SF",
+    "hmac_key": "sczK%)Xz#+vQR9vqT3rG9y!d&yu&gs!7"
+  },
+  "live_bootstrap": {
+    "app_version": "1.0.2",
+    "resource_version": "0-01M8GJDG60RK8MJXH8812JKAZX",
+    "api_domain": "https://shinovi-nexus-game.marv-games.jp",
+    "cdn_base": "https://shinovi-nexus-cdn.marv-games.jp/production",
+    "webview_domain": "https://webassets-shinovi-nexus.marv.jp/web/",
+    "contact_url": "https://contact.marv.jp/index.html?title_code=70228",
+    "microservice_endpoint": "https://prd-prd-hamster.prd.marv-services.jp",
+    "server_time": "2026-11-29 14:04:35",
+    "raw_connection": {
+      "rid": "",
+      "t": "2026-11-29 14:04:34",
+      "av": "0.0.0",
+      "rv": "0-01M8GJDG60RK8MJXH8812JKAZX",
+      "c": 0,
+      "ad": "https://shinovi-nexus-game.marv-games.jp",
+      "rdd": "https://shinovi-nexus-cdn.marv-games.jp/production",
+      "wd": "https://webassets-shinovi-nexus.marv.jp/web/",
+      "cu": "https://contact.marv.jp/index.html?title_code=70228",
+      "msd": "https://prd-prd-hamster.prd.marv-services.jp"
+    },
+    "raw_version": {
+      "rid": "",
+      "t": "2026-11-29 14:04:35",
+      "av": "1.0.2",
+      "rv": "0-01M8GJDG60RK8MJXH8812JKAZX",
+      "c": 0,
+      "term": 1
+    }
+  }
+}

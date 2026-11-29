@@ -1,0 +1,443 @@
+{
+  "story_id": "ADV_MS_010202_03",
+  "text_asset_name": "Text_ADV_MS_010202_03",
+  "cue_sheet_name": "Voice_ADV_MS_010202_03",
+  "dialogue_count": 48,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010202_03_01",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "今日の訓練は忍にとっての<br>基本中の基本を学びましょう。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_02",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "「忍結界」を張る訓練を行います。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_03",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "忍結界！？　……ってなんでしたっけ？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_04",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "確か斑鳩さんも「忍結界はいずれ習得しなければなりません」<br>とか言ってたような……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_05",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "その通りね。忍結界を張れないようでは<br>忍とは言えないわ。",
+      "soundId": "VOICE_ADV_MS_010202_03_007_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_06",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "仕方ない。祈は最近まで一般人だったからね。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_07",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "とはいえ、これは口で説明するよりも<br>実際に見せたほうが早いかな。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_08",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "それもそうですね。<br>祈さん、橙華さん、屋上に行きましょうか。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_09",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_10",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "忍結界がどのようなものか、<br>これから私が手本を見せますね。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_11",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はい！　お願いします！",
+      "soundId": "VOICE_ADV_MS_010202_03_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_12",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "では、いきます。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_13",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……！？　サラさんの周囲の空気が<br>変わったような……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_14",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "祈さん、少し私に近寄ってもらえますか。<br>中には入らないよう気を付けてください。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "は、はい。この辺でいいですか？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_16",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "そのあたりで大丈夫です。では……<br>今から爆発を起こす術を使います。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_17",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えっ？　こ、こんな近くで！？<br>危ないですよね！？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_18",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "とりあえず見ていてください。はぁぁぁっ！！",
+      "soundId": "VOICE_ADV_MS_010202_03_008_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_19",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "きゃっ！？　あれ？　痛……くない？<br>爆風も……ない？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_20",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "なんだか見えない壁にさえぎられたような……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_21",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "それが忍結界の効果だよ。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_22",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "忍結界は忍が戦うとき<br>周りに被害が出ないように張ります。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_23",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "結界の中で戦えば外に影響もないし<br>認知もされない。だから存分に戦えるってわけ。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_24",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "ただし現在は、忍協会が定めた約定により<br>結界を使用した忍同士の戦闘は禁じられています。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_25",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "「忍禁戒」でしたよね？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_26",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "はい。ですが、忍結界を張れなければ<br>忍務に就くこともできません。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_27",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "忍務ではなにが起こるか分かりません。<br>予想できない事態に巻き込まれることもあるでしょう。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_28",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "と、同時に一般人に知られたり<br>害が及ぶのは御法度だからね。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_29",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "そういう意味でも忍結界を使いこなさないとダメ。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_30",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "な、なるほど……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_31",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "では、さっそくですが橙華さんも<br>忍結界を発動してみてください。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_32",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "わかりました。<br>はぁっ……！",
+      "soundId": "VOICE_ADV_MS_010202_03_007_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_33",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "結界の展開もスムーズ……お見事です。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_34",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "ありがとうございます。",
+      "soundId": "VOICE_ADV_MS_010202_03_007_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_35",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "次は祈さんです。初めてですから<br>上手く出来なくても構いません。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_36",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "集中して、イメージしてみてください。<br>周囲に自分の気を一気に解放するイメージです。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_37",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "や、やってみます！",
+      "soundId": "VOICE_ADV_MS_010202_03_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_38",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "イメージ……気を集中させて……<br>ジャーンと展開するような……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_39",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "想像力と、それを支える精神力。<br>大事なのは、そのふたつです。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_40",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "うう……忍結界……ふぬぅぅぅ！<br>くぅぅぅぅ！",
+      "soundId": "VOICE_ADV_MS_010202_03_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_41",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "………………。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_42",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はぁっ、はぁっ！　窒息するかと思った……！<br>何か出てました！？",
+      "soundId": "VOICE_ADV_MS_010202_03_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_43",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "橙華の溜息だけだな。",
+      "soundId": "VOICE_ADV_MS_010202_03_009_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_44",
+      "name": "サラ",
+      "charaID": "101008",
+      "icon": "102",
+      "message": "いきなりは難しいですよね。<br>引き続き訓練しましょう。",
+      "soundId": "VOICE_ADV_MS_010202_03_008_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_45",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "は、はいっ……がんばります……。",
+      "soundId": "VOICE_ADV_MS_010202_03_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_46",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（忍の素養がある者なら<br>会得にそこまでかからない）",
+      "soundId": "VOICE_ADV_MS_010202_03_007_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_47",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（しかし祈さんは、まだ展開の感覚すら<br>掴めていない）",
+      "soundId": "VOICE_ADV_MS_010202_03_007_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010202_03_48",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（この子の何を感じて……<br>斑鳩さんは忍にスカウトしたのかしら……）",
+      "soundId": "VOICE_ADV_MS_010202_03_007_006",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "7e710202915c3c9e69e2a92887c551e4.bundle"
+}

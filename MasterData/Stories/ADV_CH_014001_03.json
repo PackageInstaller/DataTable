@@ -1,0 +1,426 @@
+{
+  "story_id": "ADV_CH_014001_03",
+  "text_asset_name": "Text_ADV_CH_014001_03",
+  "cue_sheet_name": "Voice_ADV_CH_014001_03",
+  "dialogue_count": 36,
+  "choice_count": 10,
+  "dialogues": [
+    {
+      "label": "ADV_CH_014001_03_01",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ふふふ……！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_02",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "完成だ！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_03",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ずいぶんご機嫌だね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_04",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "もしかしてアレができたの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_05",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "おお、先生！　つい嬉しさが溢れてしまったみたいだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_06",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "そうなんだ先生、ちょっと聞いてくれ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_07",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "完成したんだ。長き苦労を超えて、ついに……。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_08",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "新しい必殺技が！！！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_09",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "もはや記念日と言ってもいいだろう。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_10",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ふふ……どんな技なのか気になるだろ？",
+      "soundId": "VOICE_ADV_CH_014001_03_014_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_11",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "気になる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_12",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "知ってしまうのが怖いかも……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_13",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "もちろんだ。是非見ていってくれ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_14",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "おいおい、そんなこと言いつつも……。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_15",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……と言っても、人に見せるのは初めてだからな。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_16",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ぜひ忌憚のない意見を聞かせてほしい。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_17",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……まずは相手と距離を取る。<br>ミドルレンジを意識するのがコツだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_18",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "私の武器はトンファーと素手だろう？<br>相手もこの距離なら油断する、というわけだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_19",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ここで一気にダッシュで近づく！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_20",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "相手もこの程度のことは、想定しているだろう。<br>トンファーやパンチを警戒してガードを固めるはずだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_21",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "その瞬間、身体を一気に沈み込ませる！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_22",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ガードで視界が狭まった相手にしてみれば<br>私が消えたように見えるはずだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_23",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "すかさずトンファーで足元を刈り取るッ！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_24",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "バランスを崩したところに、拳をみぞおちに決めて……。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_25",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "さらに頭を狙った肘打ち…………でフィニッシュだ！",
+      "soundId": "VOICE_ADV_CH_014001_03_014_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_26",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "喰らったらすごいダメージになりそう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_27",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ありがとう。練習してきた甲斐があった。<br>身体を沈み込ませるタイミングがポイントなんだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_28",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "何より……この必殺技の気に入っているところは<br>名前なんだ。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_29",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "<line-height=100%>魔技・天刃這狼<space=-7em><voffset=1em><size=40%><mspace=1.35em>ドゥンケルハイト・ヴォルフ</mspace></size></voffset>……。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_30",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "我ながら良いネーミングだと思ってるのだが<br>どうだろう？",
+      "soundId": "VOICE_ADV_CH_014001_03_014_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_31",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "カ、カッコいい名前だね……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_32",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今、何て言ったの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_33",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ふふ、是非とも実戦に取り入れてみたいものだな。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_34",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ん？　もしかして聞き逃したか？<br>もう一度言おう。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_027",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_35",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "<line-height=100%>戦場で輝く…… <br>魔技・天刃這狼<space=-7em><voffset=1em><size=40%><mspace=1.35em>ドゥンケルハイト・ヴォルフ</mspace></size></voffset>。",
+      "soundId": "VOICE_ADV_CH_014001_03_014_028",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_03_36",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……なんだ？　その顔は？",
+      "soundId": "VOICE_ADV_CH_014001_03_014_029",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 4.533333365122477,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_03_03",
+      "message1": "ずいぶんご機嫌だね",
+      "label2": "ADV_CH_014001_03_04",
+      "message2": "もしかしてアレができたの？"
+    },
+    {
+      "index": 1,
+      "time": 8.766666603088378,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 11.833333333333332,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 24.966666785875955,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_03_11",
+      "message1": "気になる",
+      "label2": "ADV_CH_014001_03_12",
+      "message2": "知ってしまうのが怖いかも……"
+    },
+    {
+      "index": 4,
+      "time": 27.40000007152557,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 30.366666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 78.39999957084655,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_014001_03_26",
+      "message1": "喰らったらすごいダメージになりそうだ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 96.56666666666666,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_03_31",
+      "message1": "カ、カッコいい名前だね……",
+      "label2": "ADV_CH_014001_03_32",
+      "message2": "今、何て言ったの？"
+    },
+    {
+      "index": 8,
+      "time": 100.86666666666666,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 106.03333333333332,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "d029e563ed41c43f6273cec6147a2563.bundle"
+}

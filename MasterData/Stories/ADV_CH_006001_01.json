@@ -1,0 +1,390 @@
+{
+  "story_id": "ADV_CH_006001_01",
+  "text_asset_name": "Text_ADV_CH_006001_01",
+  "cue_sheet_name": "Voice_ADV_CH_006001_01",
+  "dialogue_count": 31,
+  "choice_count": 11,
+  "dialogues": [
+    {
+      "label": "ADV_CH_006001_01_01",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "フンフン、フフ〜ン……♪",
+      "soundId": "VOICE_ADV_CH_006001_01_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_02",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "――わっ！？　っとと！",
+      "soundId": "VOICE_ADV_CH_006001_01_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_03",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ごっ、ごめんなさい！　大丈夫ですかっ！？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_04",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私が前を見てなかったみたいで……って、あれ？<br>先生！",
+      "soundId": "VOICE_ADV_CH_006001_01_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_05",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あの、怪我とかしませんでしたか？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_06",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "大丈夫だよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_07",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "気をつけないと",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_08",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、そうですか。良かったぁ〜。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_09",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "す、すみません。つい急いじゃって。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_10",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "いつの間にか早足になってたみたいです。<br>気を付けないとダメですね、あはは……。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_11",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "何があったの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_12",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "いえ、カフェに行こうとしただけですよ。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_13",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ドーナツがすっごく美味しいお店で……あっ！<br>せっかくだから一緒に行きませんか？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_14",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "誰かと食べたほうが<br>もっと美味しいと思うんです！",
+      "soundId": "VOICE_ADV_CH_006001_01_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ふふっ、そうと決まれば急ぎましょう！<br>ドーナツは待ってくれませんから♪",
+      "soundId": "VOICE_ADV_CH_006001_01_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_16",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "──",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_17",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "むぐ…………。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_18",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……ん〜、やっぱ美味しい！",
+      "soundId": "VOICE_ADV_CH_006001_01_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_19",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ほらほら、先生も食べてください。<br>こうクリームを乗せて……ねっ、どうですか？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_20",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "夢中になって食べる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_21",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "落ち着いて食べる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_22",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "おおっ、すごい食べっぷり。<br>気に入ってくれましたか？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_23",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "大事そうに味わってますね……。<br>美味しいなら良かったです！",
+      "soundId": "VOICE_ADV_CH_006001_01_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_24",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ぱくっ……もぐもぐ……。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_25",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（先生とだってもちろん楽しいけど<br>紅姫ちゃんだったら……）",
+      "soundId": "VOICE_ADV_CH_006001_01_006_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "むぐむぐっ……！<br>（そうだっ……！）",
+      "soundId": "VOICE_ADV_CH_006001_01_006_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_27",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "角度を変えて……よっ……映えるように……<br>あれっ……？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_28",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "どうしたの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_29",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ、すみません。<br>友達に写真を送ろうと思って……。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_30",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "だけど、なんでだろう……。<br>全然美味しそうに写らないんです。",
+      "soundId": "VOICE_ADV_CH_006001_01_006_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_01_31",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "うーん……？",
+      "soundId": "VOICE_ADV_CH_006001_01_006_024",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 21.5000000635783,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_006001_01_06",
+      "message1": "大丈夫だよ、と答える",
+      "label2": "ADV_CH_006001_01_07",
+      "message2": "気をつけないと、と注意する"
+    },
+    {
+      "index": 1,
+      "time": 25.16666649182638,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 28.799999825159713,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 35.099999825159685,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_01_11",
+      "message1": "何があったの？　と尋ねる",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 67.83333333333331,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_006001_01_20",
+      "message1": "夢中になって食べる",
+      "label2": "ADV_CH_006001_01_21",
+      "message2": "落ち着いて食べる"
+    },
+    {
+      "index": 4,
+      "time": 70.03333331743875,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_006001_01_20",
+      "message1": "夢中になって食べる",
+      "label2": "ADV_CH_006001_01_21",
+      "message2": "落ち着いて食べる"
+    },
+    {
+      "index": 1,
+      "time": 71.86666666666662,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 74.43333331743875,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 76.36666666666662,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 79.06666665077208,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 98.66666599512098,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_01_28",
+      "message1": "どうしたの？　と聞く",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "a650be5b78a7b9bf2b86ffe6900d805b.bundle"
+}

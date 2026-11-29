@@ -1,0 +1,372 @@
+{
+  "story_id": "ADV_CH_009001_02",
+  "text_asset_name": "Text_ADV_CH_009001_02",
+  "cue_sheet_name": "Voice_ADV_CH_009001_02",
+  "dialogue_count": 31,
+  "choice_count": 9,
+  "dialogues": [
+    {
+      "label": "ADV_CH_009001_02_01",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "カラースプレーのこと、気になる？",
+      "soundId": "VOICE_ADV_CH_009001_02_009_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_02",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "今日はたまたま持ってたけど<br>そんなに珍しいものじゃないよ。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_03",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "何、その顔……？",
+      "soundId": "VOICE_ADV_CH_009001_02_009_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_04",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "壁に落書きしたりしないか心配だ、と伝える",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_05",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "あぁ、そういうことか。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_06",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ウニャゥゥ……。",
+      "soundId": "VOICE_ADV_CH_009001_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_07",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "なんだ、お前も気になるのか？",
+      "soundId": "VOICE_ADV_CH_009001_02_009_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_08",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "忍教室に置いてある大きなボード。<br>あるでしょ、ほら。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_09",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "あれにスプレーアートを描こうと思って。<br>それで持って来たんだよ。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_10",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "こんなにたくさん使うものなんだ？　と驚く",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_11",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "忍教室がにぎやかになるな、と喜ぶ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_12",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "まぁ、絵柄やサイズにもよるけどね。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_13",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "いや別に……やりたいようにしてるだけだって。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_14",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "あのボードに描くとなると<br>どうしてもこれぐらい、いるんだよね。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_15",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "それで持ってきたんだけど……<br>うーん、どうしようかな。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_16",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "気が変わったの？　と尋ねる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_17",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "他に気になることでも？　と聞く",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_18",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "こいつと会っちゃったからさ。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_19",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "いや、そういうわけじゃないんだけど……。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_20",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ニャゥゥ……ウニャゥゥ……。",
+      "soundId": "VOICE_ADV_CH_009001_02_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_21",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "そっか、まだ遊び足りないか……。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_22",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "うん、予定変更だ。<br>今日はこのまま、こいつと遊ぶことにするよ。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_23",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ただの荷物になっちゃったね、と言う",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_24",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "別にいいよ。<br>気が向いたときに描けばいいし。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_25",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "でも、お前とはいつでも遊べるわけじゃないもんな？",
+      "soundId": "VOICE_ADV_CH_009001_02_009_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_26",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ウニャ〜、ニャゥゥ。",
+      "soundId": "VOICE_ADV_CH_009001_02_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_27",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ははっ、お前も嬉しいか。よしよし。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_28",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それも楽しそうだな、とうなずく",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_29",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "そういうこと。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_30",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ウニャゥゥ〜。",
+      "soundId": "VOICE_ADV_CH_009001_02_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_02_31",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "もっと遊びたいって？　いいぞ。",
+      "soundId": "VOICE_ADV_CH_009001_02_009_020",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 10.566666936874398,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "壁に落書きしたりしないか心配だ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 26.46666666666669,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "こんなにたくさん使うものなのか",
+      "label2": "",
+      "message2": "忍教室がにぎやかになるね"
+    },
+    {
+      "index": 2,
+      "time": 29.63333333333337,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 34.00000000000015,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 45.46666688919085,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "気が変わったの？",
+      "label2": "",
+      "message2": "ほかに気になることでも？"
+    },
+    {
+      "index": 1,
+      "time": 47.9,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 51.13333299954724,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 62.39999966621403,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "ただの荷物になっちゃったね",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 76.73333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "それも楽しそうだな",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "2ceec7eb04616a1df40ba31f6396599d.bundle"
+}

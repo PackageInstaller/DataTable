@@ -1,0 +1,470 @@
+{
+  "story_id": "ADV_MS_010401_02",
+  "text_asset_name": "Text_ADV_MS_010401_02",
+  "cue_sheet_name": "Voice_ADV_MS_010401_02",
+  "dialogue_count": 51,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010401_02_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ん〜〜〜、見張りのおかげで安心感があるなー。",
+      "soundId": "VOICE_ADV_MS_010401_02_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "今日は良く眠れたようだな。<br>襲撃されたときもグッスリだったぞ。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えっ？　マジ！？　襲撃あったんだ！？",
+      "soundId": "VOICE_ADV_MS_010401_02_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_04",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、先輩たちが片付けてくれた。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_05",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "邪魔なハエどもを払っただけだ。<br>オマエらを助けたわけじゃねぇ。",
+      "soundId": "VOICE_ADV_MS_010401_02_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_06",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010401_02_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_07",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全員休めたようだな。<br>今日の修行を始めよう。",
+      "soundId": "VOICE_ADV_MS_010401_02_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_08",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_09",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "……かなり遠くまで来ましたね。",
+      "soundId": "VOICE_ADV_MS_010401_02_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_10",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "こんな山のてっぺんまで来て<br>どんな修行をすんだよ？",
+      "soundId": "VOICE_ADV_MS_010401_02_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_11",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ここから麓まで戻る……それだけだ。",
+      "soundId": "VOICE_ADV_MS_010401_02_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_12",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "麓まで戻る……か〜ら〜の〜？",
+      "soundId": "VOICE_ADV_MS_010401_02_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、敵や罠、何かしらの妨害があるだろうな。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_14",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "修行は昨日決めたペアで行いますか？",
+      "soundId": "VOICE_ADV_MS_010401_02_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_15",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ああ、最初は5人でスタートを切るが<br>何かあったときはペアで行動しろ。",
+      "soundId": "VOICE_ADV_MS_010401_02_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_16",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ、面倒くせぇなぁ。",
+      "soundId": "VOICE_ADV_MS_010401_02_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "心配するな。足手まといになるつもりはない。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "そうだ。仲良くしろとは言わないが、協力はしろ。",
+      "soundId": "VOICE_ADV_MS_010401_02_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_19",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（本当は仲良くしてほしいなぁ……）",
+      "soundId": "VOICE_ADV_MS_010401_02_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_20",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "私たちは仲良くしましょうね、なーぎー先輩！",
+      "soundId": "VOICE_ADV_MS_010401_02_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_21",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "お断りします。あくまで協力で。",
+      "soundId": "VOICE_ADV_MS_010401_02_003_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_22",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "では、行くぞっ！",
+      "soundId": "VOICE_ADV_MS_010401_02_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_23",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "山頂に登るのに昼近くまで掛かった。<br>急がないと日が暮れてしまいそうだ。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_25",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "んなこと分かってって……コイツは人の気配か？<br>いるぞ、気をつけろ！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_26",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "私が先行する。お前たちはペアで行動しろ！",
+      "soundId": "VOICE_ADV_MS_010401_02_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_27",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "突出したな！　覚悟しろっ！　はぁっ！",
+      "soundId": "VOICE_ADV_MS_010401_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_28",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "甘い！　その程度で止められると思うな！",
+      "soundId": "VOICE_ADV_MS_010401_02_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_29",
+      "name": "生徒Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ほかのヤツらも一斉に掛かれ！",
+      "soundId": "VOICE_ADV_MS_010401_02_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_30",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なーぎー先輩！　左から攻撃が来てますよー！",
+      "soundId": "VOICE_ADV_MS_010401_02_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_31",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "分かっています。そちらも右からきてますよ。",
+      "soundId": "VOICE_ADV_MS_010401_02_003_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_32",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "次から次へとザコ共が湧いてきやがるぜ！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "楽しいじゃないか。<br>泳ぐより、こういう修行がしたかったんだ。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_34",
+      "name": "生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "うりゃーーっ！　受け止めてみろ！",
+      "soundId": "VOICE_ADV_MS_010401_02_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_35",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "隙だらけだ。峰打ちにしておいてやったぞ。",
+      "soundId": "VOICE_ADV_MS_010401_02_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_36",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "紅姫！　余計な手出しすんじゃねぇ！<br>今の敵はオレ狙いだろうが！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_37",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……？<br>協力するんじゃないのか？",
+      "soundId": "VOICE_ADV_MS_010401_02_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_38",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オマエに割って入られるとリズムが狂って<br>オレのスピードが落ちるだろう！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_39",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "喧嘩してる場合？　悪いけど、おっさきー！",
+      "soundId": "VOICE_ADV_MS_010401_02_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_40",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "先に行きますからね、姉さん。",
+      "soundId": "VOICE_ADV_MS_010401_02_003_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_41",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_42",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ったく、遅れちまっただろうが！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_43",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "気にするな。ここから追いつけば……",
+      "soundId": "VOICE_ADV_MS_010401_02_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_44",
+      "name": "生徒Ｂ・生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "隙ありだ！<br>食らえ！",
+      "soundId": "VOICE_ADV_MS_010401_02_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_45",
+      "name": "生徒Ｂ・生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "隙ありだ！<br>食らえ！",
+      "soundId": "VOICE_ADV_MS_010401_02_999_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_46",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "しまった、左右から！？",
+      "soundId": "VOICE_ADV_MS_010401_02_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_47",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "……！　何やってんだバカ！",
+      "soundId": "VOICE_ADV_MS_010401_02_004_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_48",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "待て！　こっちには崖が……！",
+      "soundId": "VOICE_ADV_MS_010401_02_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_49",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "……なっ！？　<br>足場が崩れて……",
+      "soundId": "VOICE_ADV_MS_010401_02_004_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_50",
+      "name": "紅姫・胡桃",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "きゃあああああ！！<br>うわあああああっ！？",
+      "soundId": "VOICE_ADV_MS_010401_02_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010401_02_51",
+      "name": "紅姫・胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "きゃあああああ！！<br>うわあああああっ！？",
+      "soundId": "VOICE_ADV_MS_010401_02_004_011",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "e83bed6a759bf94acdf0ad6f7105f77f.bundle"
+}

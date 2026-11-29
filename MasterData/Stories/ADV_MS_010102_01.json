@@ -1,0 +1,417 @@
+{
+  "story_id": "ADV_MS_010102_01",
+  "text_asset_name": "Text_ADV_MS_010102_01",
+  "cue_sheet_name": "Voice_ADV_MS_010102_01",
+  "dialogue_count": 38,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010102_01_01",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "輝立天翔学院。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_001",
+      "novelReturn": "1"
+    },
+    {
+      "label": "ADV_MS_010102_01_02",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "世界有数の企業グループ鳳凰財閥により<br>３年前に創設された新たな忍の学校である。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_002",
+      "novelReturn": "2"
+    },
+    {
+      "label": "ADV_MS_010102_01_03",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "本来なら相容れない存在である<br>善忍と悪忍が共に学ぶ、自由な環境と校風。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_003",
+      "novelReturn": "3"
+    },
+    {
+      "label": "ADV_MS_010102_01_04",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "忍の世界に投じられたこの一石は<br>どのような波紋を起こすのだろうか。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_004",
+      "novelReturn": "4"
+    },
+    {
+      "label": "ADV_MS_010102_01_05",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "やばい、やばいやばいっ、やばいよぉぉ！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_06",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "このままじゃ完全に遅刻だよー！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_07",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "うう、気合い入れて早起きしたのに……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_08",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "素振りに夢中で家を出るのが遅れちゃった！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_09",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "昨日も遅刻したのに、また今日もとか……！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_10",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "どうしよう、せっかく天翔学院に入れてもらえたのに<br>また遅刻だなんて……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_11",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ソコーフリョーで退学させられちゃうかも！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_12",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "なんとかしなきゃ、なんとかしなきゃ……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_13",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はっ、そうだ！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_14",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "このまま走っても絶対に間に合わない……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（それなら……住宅街の屋根から<br>屋根を飛んでいけば……！）",
+      "soundId": "VOICE_ADV_MS_010102_01_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_16",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "住宅街のみなさん……ごめんなさいっ！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_17",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "道の真ん中で屈伸している女の子を見つける",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_18",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "よーし、いくぞー……せいっ！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_19",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ジャンプした女の子が落としたパスケースを拾う",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_20",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_21",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はぁ、はぁっ！　なん……とか……間に合った！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_22",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……誰にも見られてなかったよね？",
+      "soundId": "VOICE_ADV_MS_010102_01_006_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_23",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "普通の生徒に私が忍だってバレたら<br>大問題になっちゃうし……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_24",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "女の子に声をかける",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_25",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ひゃわ！？　だ、誰ですか！？",
+      "soundId": "VOICE_ADV_MS_010102_01_006_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "も、もしかして、今の……聞いてました？",
+      "soundId": "VOICE_ADV_MS_010102_01_006_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_27",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "聞いていたよ",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_28",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "い、いや、違うんです。今のは、そのっ！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_29",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今日はいい天気だね～",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_30",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、そうですよね！　うんっ、すっごくいい天気です！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_31",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ！　それ……私のパスケースですか？<br>拾ってくれたんですか？　ありがとうございます！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_32",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "屋根に飛び乗ったときに落としたって……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_33",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "もしかして見られてたってことですか！？<br>屋根の上をショートカットしたところ……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_027",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_34",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "え？　忍協会から派遣された……？",
+      "soundId": "VOICE_ADV_MS_010102_01_006_028",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_35",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "理事長からの要請で、選抜チームの<br>補佐をするって……。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_029",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_36",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "じゃあ、先生ってことですか？",
+      "soundId": "VOICE_ADV_MS_010102_01_006_030",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_37",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "よかった～。忍ってバレちゃったのかと思いました。",
+      "soundId": "VOICE_ADV_MS_010102_01_006_031",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_01_38",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "はじめまして！　私、祈と言います！<br>これからよろしくお願いしますね！",
+      "soundId": "VOICE_ADV_MS_010102_01_006_032",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 75.33333442211139,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "道の真ん中で屈伸している女の子を見つける ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 80.46666691303245,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "ジャンプした女の子が落としたパスケースを拾う ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 97.33333333333329,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "女の子に声をかける ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 104.76666666666662,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "聞いていたよ",
+      "label2": "",
+      "message2": "今日はいい天気だ"
+    },
+    {
+      "index": 4,
+      "time": 107.66666795412706,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 108.03333406448363,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 112.80000128746039,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "46500c49ea836518832502479087d935.bundle"
+}

@@ -1,0 +1,507 @@
+{
+  "story_id": "ADV_EX_002001_01",
+  "text_asset_name": "Text_ADV_EX_002001_01",
+  "cue_sheet_name": "Voice_ADV_EX_002001_01",
+  "dialogue_count": 51,
+  "choice_count": 4,
+  "dialogues": [
+    {
+      "label": "ADV_EX_002001_01_01",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はぁ〜気持ちいい風♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_02",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "夜の砂浜で星を見るのって最高だわ〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_03",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ほら、水持ってきたぞ。<br>涼しいとはいえ、水分補給はしっかりな。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_04",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "静かね……そして平和ね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_05",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "こういう瞬間に、ふと思い出すの。<br>なんでもない日常が尊いんだなって。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_06",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……そうだな。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_07",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "覚えてる？　閃光。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_08",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "……それで、私たちからの提案なんだけど<br>今度、みんなでバーベキュー合宿をしたいな〜って。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_09",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "毎日、修行ばかりでも疲れるだろう？<br>たまには息抜きも必要だと感じてな。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_10",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "もちろん、久遠先輩にも了承をもらってます♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_11",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "うんうん、こういう遊びの合宿って<br>今までなかったし、よいアイデアだな〜って！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_12",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "良いと思います。ずっと修行続きでしたし。<br>みんなとのんびり過ごせる貴重な機会ですね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_13",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ラ、ラモルちゃん……きょ、今日も……<br>ナイスな黒さだね……ふふ……ふふふ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_14",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "それで、道中は先生が送ってくれるそうなので<br>いろいろ買って、いっぱい食べましょう！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_15",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "肉だけじゃダメだぞ。野菜もたくさん買って<br>栄養バランスをしっかり摂るんだ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_16",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "いや、むしろ野菜メインのほうがいいか……。<br>肉も脂質の少ない鶏肉メインにすべきか……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_17",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "息抜きの合宿なんですよね？<br>その辺りは気にしすぎないほうが……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_18",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "すまない、考えすぎたな。たまには羽目を外して<br>楽しむとするか！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_19",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ、ええと……わ、わたしは、ふ、不参加でぇ……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_20",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ダメ、ちゃんと迎えに行くからね？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_21",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_22",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "着いたぁ〜〜〜！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_23",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "うーん、いつ来てもここは気持ちいいね〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_24",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "う、うぅ……車酔い、し、した……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_25",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーら、合宿所で休ませてもらう？<br>連れてってあげようか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_26",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "こう天気がよくて、いつもと違う場所だと<br>なんだか……修行がしたくなるな……！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_27",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はいはい、気持ちは分かるけど<br>今日は修行抜きだからね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_28",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それにしても買い込んだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_29",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いい天気でよかった",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_30",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "お肉もお魚もお野菜も、これだけあれば<br>みんなお腹いっぱいになれるかなって！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_31",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "雨なら雨で、みんなと過ごすメニューも<br>ちゃんと考えていたんですよ。大富豪とか♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_32",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "うーん、やはりもっとタンパク質を<br>増やしたほうがよかったか……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_33",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "バーベキュー用の炭は……これかな？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_34",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ、ああ……い、いい手触り……。<br>か、かた……硬さ……す、素晴らしい……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_35",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "これを、う、うまく成形すれば……<br>くく……い、いい物が、で、できそう……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_36",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "なんだなんだ、突然復活したぞ。<br>しかも頬擦りして……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_37",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あ～……ほらもう炭で顔が真っ黒になってるじゃん。<br>石みたいな材質だからって興奮しすぎだよ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_38",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "比良坂ちゃ〜ん、それは燃料として使うから<br>持っていっちゃダメだからね〜？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_39",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "バーベキューは明日のお昼の予定なので<br>みんな好きに過ごしてくださいね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_40",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "今回は本当にオフだ。私たちで準備しておくから<br>久遠先輩もたまには羽を伸ばしてくれ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_41",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "うん、ありがとう♪<br>何から何まで任せっぱなしで申し訳ないなぁ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_42",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "気にするな、普段の恩返しをさせてくれ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_43",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "出来た後輩をもって、私は嬉しいよぉ〜〜〜♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_44",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ひ、光が……ま、まぶしい……。<br>ラ、ラモルちゃんの陰に……隠れよう……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_45",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ラモルちゃんは大事な存在じゃないの……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_46",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ん〜〜〜、風も気持ちいいし<br>ひと泳ぎしようかしら。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_47",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "いいな。私も泳ごうか。<br>あの島までタイムアタックだ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_48",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はいはい、すぐに修行に結びつけるんだから。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_49",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "じゃあ、帰る日に迎えに来るよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_50",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ああ、ありがとう、助かる。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_01_51",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "じゃあみんな、ゆっくり過ごしましょう〜！",
+      "soundId": "",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 111.5,
+      "choiceNumber": 1,
+      "label1": "ADV_EX_002001_01_28",
+      "message1": "それにしても買い込んだね",
+      "label2": "ADV_EX_002001_01_29",
+      "message2": "いい天気でよかった"
+    },
+    {
+      "index": 1,
+      "time": 117.19999993642172,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 123.2000000635783,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 199.43333377838147,
+      "choiceNumber": 0,
+      "label1": "ADV_EX_002001_01_49",
+      "message1": "じゃあ、帰る日に迎えに来るよ",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "54758af8bfc361adb108a5e27082bc1a.bundle"
+}

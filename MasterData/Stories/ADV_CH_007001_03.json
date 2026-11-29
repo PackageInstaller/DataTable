@@ -1,0 +1,408 @@
+{
+  "story_id": "ADV_CH_007001_03",
+  "text_asset_name": "Text_ADV_CH_007001_03",
+  "cue_sheet_name": "Voice_ADV_CH_007001_03",
+  "dialogue_count": 32,
+  "choice_count": 12,
+  "dialogues": [
+    {
+      "label": "ADV_CH_007001_03_02",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "はっ！　たぁっ！",
+      "soundId": "VOICE_ADV_CH_007001_03_007_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_03",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "……くっ！<br>（落ち着いて、傀儡の動きを見て……）",
+      "soundId": "VOICE_ADV_CH_007001_03_007_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_04",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "はぁぁっ！　桜華連斬！！",
+      "soundId": "VOICE_ADV_CH_007001_03_007_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_05",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "ぜぇっ、ぜぇっ……！",
+      "soundId": "VOICE_ADV_CH_007001_03_007_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_06",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今日は傀儡相手の修行か",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_07",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "はぁ、はぁ……お、おはようございます。<br>より実戦に近い修行がしたかったので……。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_08",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "ふぅ……。<br>息も落ち着いたし、まだ何戦かできそうね。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_09",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "精が出るね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_10",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "無理は禁物だよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_11",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "はい、メニューを見直してみたんです。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_12",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "大丈夫です、まだ動けます。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_13",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "昨日、先生とお話ししてて気が付いたんです。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_14",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "今の修行に満足してはいけない。<br>もっと精進すべきだと。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_15",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "朝からハードすぎるんじゃないか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_16",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今までのままで十分だと思う",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_17",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "そうでしょうか？<br>私としてはまだまだだと……",
+      "soundId": "VOICE_ADV_CH_007001_03_007_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_18",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "先輩たちとの差を埋めるには<br>まるで足りないと思います。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_19",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "ここからもっと追い込んでいくつもりです。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_20",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "お話はもうよろしいでしょうか？<br>修行を続けたいので。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_21",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "良かったらカフェに行かないか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_22",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "カフェ……ですか？　どうぞごゆっくり……。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_23",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_24",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "……ん？",
+      "soundId": "VOICE_ADV_CH_007001_03_007_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_25",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "えっ？　もしかして一緒に行くということですか！？",
+      "soundId": "VOICE_ADV_CH_007001_03_007_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_26",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そう言ったつもりだけど",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_27",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今の間はなんだったの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_28",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "い、いえ、その、ちょっと混乱して……。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_29",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "だって、いきなりそんなこと言われても<br>理解が追いつかないというか……。",
+      "soundId": "VOICE_ADV_CH_007001_03_007_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_30",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "えっ？　あの、本当に行くんですか？<br>先生と？　カフェに？",
+      "soundId": "VOICE_ADV_CH_007001_03_007_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_31",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "（なぜ？　どういうこと……？）",
+      "soundId": "VOICE_ADV_CH_007001_03_007_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_32",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "修行には気分転換も必要だ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_007001_03_33",
+      "name": "橙華",
+      "charaID": "101007",
+      "icon": "102",
+      "message": "な、なるほど……？<br>そういうもの……ですか……？",
+      "soundId": "VOICE_ADV_CH_007001_03_007_023",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 14.366666277249623,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_007001_03_06",
+      "message1": "今日は傀儡相手の修行か",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 28.699999705950468,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_007001_03_09",
+      "message1": "精が出るな",
+      "label2": "ADV_CH_007001_03_10",
+      "message2": "無理は禁物だ"
+    },
+    {
+      "index": 2,
+      "time": 31.999999610583004,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 34.266666309038825,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 43.96666627724967,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_007001_03_15",
+      "message1": "朝からハードすぎるんじゃないか？",
+      "label2": "ADV_CH_007001_03_16",
+      "message2": "今までのままで十分だ"
+    },
+    {
+      "index": 1,
+      "time": 48.533332943916335,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 52.73333294391633,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 59.56666627724967,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_007001_03_21",
+      "message1": "ちょっとカフェに行かないか？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 70.16666627724975,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_007001_03_26",
+      "message1": "そう言ったつもりだけど",
+      "label2": "ADV_CH_007001_03_27",
+      "message2": "今の間はなんだったの？"
+    },
+    {
+      "index": 2,
+      "time": 74.46666627724967,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 80.36666627724968,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 90.49999961058298,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_007001_03_32",
+      "message1": "修行には気分転換も必要だ",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "200ddbe239b21ef91dc7168992b49a5a.bundle"
+}

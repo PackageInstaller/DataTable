@@ -1,0 +1,371 @@
+{
+  "story_id": "ADV_MS_010101_02",
+  "text_asset_name": "Text_ADV_MS_010101_02",
+  "cue_sheet_name": "Voice_ADV_MS_010101_02",
+  "dialogue_count": 40,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010101_02_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁ……購買部に武器とか罠しかないって<br>どんだけストイックな学校なのよ。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ストイック……忍らしくて、身が引き締まるな。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃんって基本何でも受け入れちゃうよね〜。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_04",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "へ〜、ここが訓練所だって！",
+      "soundId": "VOICE_ADV_MS_010101_02_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おお〜、入口もすごい人だかりだねー。<br>誰か戦ってるのかな？",
+      "soundId": "VOICE_ADV_MS_010101_02_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_07",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ちょっとすみませんね……通りますよっと……。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_08",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ……もっと本気出してかかってこいよ！",
+      "soundId": "VOICE_ADV_MS_010101_02_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_09",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さんがそう言うのなら……。<br>……はっ！",
+      "soundId": "VOICE_ADV_MS_010101_02_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "胡桃と凪……姉妹で手合わせか。<br>私たちも見学させてもらおう。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_11",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おっけー。<br>先輩、失礼しま～す。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_12",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あ？　馴れ馴れしく声かけてくんじゃねぇ。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "見ているだけだ。私たちのことは気にせず続けてくれ。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_14",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "だから、声かけてくんなって言ったろ。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "え〜？　なんだか感じ悪いなあ。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_16",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "隙あり！！",
+      "soundId": "VOICE_ADV_MS_010101_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "購買部にいた先輩たちか。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_18",
+      "name": "生徒Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "止められた……！？",
+      "soundId": "VOICE_ADV_MS_010101_02_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_19",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "いやいや、殺気出しすぎでしょ……<br>紅ちゃんが気づかないわけないじゃん？",
+      "soundId": "VOICE_ADV_MS_010101_02_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_20",
+      "name": "生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "新入生のくせにほんとに生意気だな！<br>みんな、一斉に掛かるぞっ！",
+      "soundId": "VOICE_ADV_MS_010101_02_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "参ったな、見学どころじゃない。<br>嘉神、行けるか？",
+      "soundId": "VOICE_ADV_MS_010101_02_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_22",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おっけ～。紅ちゃんがそのつもりなら付き合うよ〜。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_23",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "おっ？　新入生どもがザコの相手してるぜ？",
+      "soundId": "VOICE_ADV_MS_010101_02_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_24",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "まとめて追い払いますか？",
+      "soundId": "VOICE_ADV_MS_010101_02_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_25",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "勝手にやらせとけ。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_26",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_27",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "クソっ、覚えてろよ……。",
+      "soundId": "VOICE_ADV_MS_010101_02_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "３人がかりでもこの程度なら負ける気がしないな。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_29",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "絡まれたせいで、こももん先輩たちの手合わせ<br>ちゃんと見れなかったね。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_30",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "おーい、オマエら！　そっちのいざこざは終わったのか？",
+      "soundId": "VOICE_ADV_MS_010101_02_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_31",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "手合わせしてたところ、騒がせてすまなかった。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_32",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "はっ！　ザコどもに手間取ってんじゃねえよ。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_33",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "同じ選抜メンバーなんだから<br>助けてくれたってよさそうなのに～。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_34",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ああん？　なに仲間ヅラしてんだ？<br>いちいちイラつかせるんじゃねえよ。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "（やっぱ当たりキツいな～）",
+      "soundId": "VOICE_ADV_MS_010101_02_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_36",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "散らかった武器や道具はオマエらで片しとけよ？<br>行くぞ、凪。",
+      "soundId": "VOICE_ADV_MS_010101_02_004_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_37",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "はい、姉さん。",
+      "soundId": "VOICE_ADV_MS_010101_02_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_38",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "行っちゃった……。",
+      "soundId": "VOICE_ADV_MS_010101_02_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_39",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "おかげで広々と使えるな。<br>せっかくだし、手合わせしていこうか。",
+      "soundId": "VOICE_ADV_MS_010101_02_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_02_40",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えーっ、まだやるの？<br>さっき戦ったばっかりじゃん！？",
+      "soundId": "VOICE_ADV_MS_010101_02_002_014",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "d9c46ef96c01bad16d1618dd687e9520.bundle"
+}

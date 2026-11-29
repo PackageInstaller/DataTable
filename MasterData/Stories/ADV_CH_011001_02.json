@@ -1,0 +1,579 @@
+{
+  "story_id": "ADV_CH_011001_02",
+  "text_asset_name": "Text_ADV_CH_011001_02",
+  "cue_sheet_name": "Voice_ADV_CH_011001_02",
+  "dialogue_count": 35,
+  "choice_count": 28,
+  "dialogues": [
+    {
+      "label": "ADV_CH_011001_02_01",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ん、やっぱりうちの学食って美味しい……。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_02",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "もぐもぐ……。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_03",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "元気？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_04",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "美味しそうだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_05",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "先生、こんにちは。<br>いつも通りです。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_06",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "うん、美味しい……って、先生？",
+      "soundId": "VOICE_ADV_CH_011001_02_011_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_07",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "これからお昼ですか？",
+      "soundId": "VOICE_ADV_CH_011001_02_011_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_08",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ハンバーグ定食、いいですよね。<br>ボクはデミソース派です。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_09",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "あれからどう？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_10",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あれからって……？",
+      "soundId": "VOICE_ADV_CH_011001_02_011_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_11",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あぁ、この前のことですか？<br>妖魔のことで怒った……。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_12",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そうだよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_13",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "殺気が漏れてたよ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_14",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "気にかけてくれてありがとうございます。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_15",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ふふっ、さすがにそこまでキレてないですよ。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_16",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "でも、せっかくのご飯だし<br>今はいいじゃないですか。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_17",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ハンバーグ冷める前に食べてください。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_18",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "隣の椅子に座る",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_19",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "対面の椅子に座る",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_20",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ち、近い……。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_21",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクのことは気にせず食べてくださいね。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_22",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あっ、先生は和風派なんですか？",
+      "soundId": "VOICE_ADV_CH_011001_02_011_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_23",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "付け合わせのポテト、ソースを染み込ませて食べるの<br>いいですよね。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_24",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "明日はボクもハンバーグにしようかな。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_25",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今食べてるのも美味しそうだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_26",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それは唐揚げ定食？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_27",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "油淋鶏も、すごく美味しいですよ。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_28",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "惜しいですね、油淋鶏です。<br>似てるけど、タレが違うのかな。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_29",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "良かったら、一口交換します？",
+      "soundId": "VOICE_ADV_CH_011001_02_011_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_30",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "じゃあ油淋鶏、ひとつあげますね。<br>ネギダレとの相性がサイコーですよ。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_31",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "じゃあ先生のハンバーグも……。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_32",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "んっ、こっちも美味しい。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_33",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_34",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ごちそうさまでした。",
+      "soundId": "VOICE_ADV_CH_011001_02_011_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_02_35",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ごちそうさまでした",
+      "soundId": "",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 8.900000103314717,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_011001_02_03",
+      "message1": "元気？",
+      "label2": "ADV_CH_011001_02_04",
+      "message2": "美味しそうだね"
+    },
+    {
+      "index": 0,
+      "time": 8.900000103314717,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "元気？",
+      "label2": "",
+      "message2": "美味しそうだね"
+    },
+    {
+      "index": 1,
+      "time": 12.466666666666667,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 12.466666666666667,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 16.3,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 16.3,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 23.133333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "あれからどう？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 23.133333333333333,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_02_09",
+      "message1": "あれからどう？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 29.933333333333334,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_011001_02_12",
+      "message1": "そうだよ",
+      "label2": "ADV_CH_011001_02_13",
+      "message2": "殺気が漏れてたよ？"
+    },
+    {
+      "index": 4,
+      "time": 29.933333333333334,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "そうだよ",
+      "label2": "",
+      "message2": "殺気ダダ漏れだったよ？"
+    },
+    {
+      "index": 5,
+      "time": 32.333333333333336,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 32.333333333333336,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 36.233333333333334,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 36.266666666666666,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 43.166666666666664,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "隣の椅子に座る",
+      "label2": "",
+      "message2": "対面の椅子に座る"
+    },
+    {
+      "index": 7,
+      "time": 43.23333333333333,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_011001_02_18",
+      "message1": "隣の椅子に座る",
+      "label2": "ADV_CH_011001_02_19",
+      "message2": "対面の椅子に座る"
+    },
+    {
+      "index": 8,
+      "time": 44.8,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 8,
+      "time": 44.86666666666666,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 47.53333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 47.599999999999994,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 10,
+      "time": 57.8,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "今食べてるのも美味しそうだね",
+      "label2": "",
+      "message2": "それは唐揚げ定食？"
+    },
+    {
+      "index": 10,
+      "time": 57.86666666666666,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_011001_02_25",
+      "message1": "今食べてるのも美味しそうだね",
+      "label2": "ADV_CH_011001_02_26",
+      "message2": "それは唐揚げ定食？"
+    },
+    {
+      "index": 11,
+      "time": 60.6,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 11,
+      "time": 60.666666666666664,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 12,
+      "time": 66.66666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 12,
+      "time": 66.73333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 13,
+      "time": 82.6,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "ごちそうさまでした",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 13,
+      "time": 83.76666666666665,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_02_35",
+      "message1": "ごちそうさまでした、と手を合わせる",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "30c498d796537b41375eaedb1a2041c4.bundle"
+}

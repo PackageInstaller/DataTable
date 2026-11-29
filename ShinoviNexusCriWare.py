@@ -3,7 +3,7 @@ from __future__ import annotations
 import struct
 from pathlib import Path
 
-import ShinoviNexusXConfig as C
+import ShinoviNexusConfig as C
 
 
 _CRC16_TABLE: tuple[int, ...] = tuple(

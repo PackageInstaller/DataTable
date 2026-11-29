@@ -1,0 +1,309 @@
+{
+  "story_id": "ADV_CH_010001_02",
+  "text_asset_name": "Text_ADV_CH_010001_02",
+  "cue_sheet_name": "Voice_ADV_CH_010001_02",
+  "dialogue_count": 25,
+  "choice_count": 8,
+  "dialogues": [
+    {
+      "label": "ADV_CH_010001_02_02",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "……んー……ふわぁ〜……っと。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_03",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "やっぱ、放課後は昼寝に限るな。うん。<br>……で、せんせーは何してんの。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_04",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "おはよう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_05",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "起きるのを待ってたんだよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_06",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "おはよーさん。おかげさまで快眠だぜ～。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_07",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ふ〜ん、そうなんだ。<br>そいつはお待たせしちゃったねぇ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_08",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "今のアタシは、目覚めスッキリで機嫌が良いから<br>用があるなら聞くぜ～、んん？",
+      "soundId": "VOICE_ADV_CH_010001_02_010_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_09",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "どうしてサラに追いかけられてたんだ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_10",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "あ〜、うん。あれか。<br>まぁ……何かと注意されるんだよ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_11",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "修行をサボるなーだとか<br>門限はちゃんと守れーだとか。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_12",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "いや、修行はともかく門限って。<br>そこを怒るのは寮長の仕事でしょうよー。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_13",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "というわけで、口うるさかったから逃げただけ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_14",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "せんせーだって、アタシの立場だったら<br>そうすると思うぜ～。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_15",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "リーダーとしてその態度はちょっと……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_16",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "サラは親身になっているだけだよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_17",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "……アタシは最初からやりたくねーし<br>やらねーって言ってんだけどねぇ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_18",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "え〜っ、そうなん？　別にいいのになぁ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_19",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "だいたい、これがアタシの生き方なんだよ。<br>それを無理やり変えろと言われましても。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_20",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "サラは小言を言って改めさせたい。<br>アタシは聞きたくないから逃げる。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_21",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "それぞれ、やりたいようにやればいいじゃん。<br>多様性がなんたら……って言うだろ？",
+      "soundId": "VOICE_ADV_CH_010001_02_010_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_22",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "多様性と無法は違うよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_23",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "それは見解の相違ってやつだねぇ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_24",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ま、アタシはこれでいいと思ってるんだ。<br>ただそれだけのことだよ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_25",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "ふぁ……てことで、もう少し惰眠を貪るから<br>サラには告げ口しないでくれよ。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_010001_02_26",
+      "name": "刃霧",
+      "charaID": "101010",
+      "icon": "102",
+      "message": "そんじゃ、おやすみ〜。",
+      "soundId": "VOICE_ADV_CH_010001_02_010_019",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 16.199999904632573,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_010001_02_04",
+      "message1": "おはよう",
+      "label2": "ADV_CH_010001_02_05",
+      "message2": "起きるのを待っていた"
+    },
+    {
+      "index": 1,
+      "time": 20.39999979337057,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 25.766666396458945,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 32.59999957084656,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_010001_02_09",
+      "message1": "どうしてサラに追っかけられてたの？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 59.599999928474446,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_010001_02_15",
+      "message1": "リーダーとしてその態度はどうか",
+      "label2": "ADV_CH_010001_02_16",
+      "message2": "サラは親身になっているだけだ"
+    },
+    {
+      "index": 5,
+      "time": 65.8333332061768,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 70.29999976158143,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 88.63333333333338,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_010001_02_22",
+      "message1": "多様性と無法は違う",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "40f1b5ab9aefbfea10c0458417eb5949.bundle"
+}

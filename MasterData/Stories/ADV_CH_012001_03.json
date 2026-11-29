@@ -1,0 +1,408 @@
+{
+  "story_id": "ADV_CH_012001_03",
+  "text_asset_name": "Text_ADV_CH_012001_03",
+  "cue_sheet_name": "Voice_ADV_CH_012001_03",
+  "dialogue_count": 31,
+  "choice_count": 13,
+  "dialogues": [
+    {
+      "label": "ADV_CH_012001_03_01",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "………………。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_02",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ない。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_03",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ、あんまり石が……ないね、ここ。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_04",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……じゃ、砂利っぽい小石ばっかり……<br>こ、転がってる……気がする。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_05",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そうだね、小石ばかりだね……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_06",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あひゃっ！？　だ、だだだだ誰だ？？？",
+      "soundId": "VOICE_ADV_CH_012001_03_012_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_07",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……あ、せ、先生……。<br>ど、ども……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_08",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "今さら気付いたの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_09",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "こっちが驚いたよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_10",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "…………？",
+      "soundId": "VOICE_ADV_CH_012001_03_012_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_11",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "は、はぁ……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_12",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ラ、ラモルちゃんと話してたから……<br>ま、周りとかどうでもいい……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_13",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "いつからいたんだ……気づかなかった……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_14",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_15",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……………………。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_16",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "え……何か、用？",
+      "soundId": "VOICE_ADV_CH_012001_03_012_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_17",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "校庭の端っこや中庭で何しているの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_18",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ラ、ライフワーク。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_19",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……き、綺麗な石を……探してる。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_20",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "拾ったら……ラモルちゃんと……<br>一緒に愛でる……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_21",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……それで、すごくいいのあったら<br>……持って帰る。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_22",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "名前、つけたり……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_23",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そんなに石が好きなんだ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_24",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "石以外は集めないの？　と聞く",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_25",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ま、まぁ……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_26",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……興味……ない……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_27",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あっ、ラ、ラモルちゃん、これどうかな？<br>……匂い、嗅いでみようか……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_28",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "暗くならないうちに帰るようにね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_29",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_30",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……あ、あそこならいいの、ありそう……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_012001_03_31",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ふふふ……。",
+      "soundId": "VOICE_ADV_CH_012001_03_012_024",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 19.366666666666667,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_012001_03_05",
+      "message1": "そうだね、小石ばかりだね……",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 27.8,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_012001_03_08",
+      "message1": "今さら気付いたの？",
+      "label2": "ADV_CH_012001_03_09",
+      "message2": "こっちが驚いたよ"
+    },
+    {
+      "index": 2,
+      "time": 28.933333333333334,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 30.933333333333334,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 45.233333333333334,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "そんなに石が好きなんだ？",
+      "label2": "",
+      "message2": "石以外は集めないの？"
+    },
+    {
+      "index": 1,
+      "time": 46.73333334128062,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 48.53333330154419,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 49.6,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_012001_03_17",
+      "message1": "校庭の端っこや中庭で何しているの？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 53.933333524068196,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "暗くならないうちに帰るようにね",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 66.43333333333334,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_012001_03_23",
+      "message1": "そんなに石が好きなんだ？",
+      "label2": "ADV_CH_012001_03_24",
+      "message2": "石以外は集めないの？"
+    },
+    {
+      "index": 6,
+      "time": 68.16666666666667,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 69.8,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 8,
+      "time": 76.63333333333334,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_012001_03_28",
+      "message1": "暗くならないうちに帰るようにね",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "8006b58f51af939ff151c5813555cd05.bundle"
+}

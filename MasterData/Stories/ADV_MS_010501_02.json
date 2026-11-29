@@ -1,0 +1,326 @@
+{
+  "story_id": "ADV_MS_010501_02",
+  "text_asset_name": "Text_ADV_MS_010501_02",
+  "cue_sheet_name": "Voice_ADV_MS_010501_02",
+  "dialogue_count": 35,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010501_02_01",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "じゃあ、やるとすっかぁ。<br>狙い目はやっぱ一年どもか。",
+      "soundId": "VOICE_ADV_MS_010501_02_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_02",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さん、ここにいたんですね。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_03",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あ？　なんの用だ。<br>今は敵同士だぞ。",
+      "soundId": "VOICE_ADV_MS_010501_02_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_04",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "二人で協力して巻物を集めましょう。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_05",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あー、前はそうしたっけな……。",
+      "soundId": "VOICE_ADV_MS_010501_02_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_06",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010501_02_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_07",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "今回は一人でいい。<br>オマエもオレから奪ってみせろよ。",
+      "soundId": "VOICE_ADV_MS_010501_02_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_08",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "ですが……。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_09",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "二度言わせんな。とっとと行け。<br>次に会うときはオレも本気で行くぜ？",
+      "soundId": "VOICE_ADV_MS_010501_02_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_10",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "……わかりました。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_11",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "VOICE_ADV_MS_010501_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_12",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "見つけたぞ。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_13",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "……まさか、追いつかれるとは思いませんでした。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_14",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "これでも鬼事には自信があるんだ。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_15",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "そうですか。ですが、鬼ごっこだけでは巻物は渡せませんよ。",
+      "soundId": "VOICE_ADV_MS_010501_02_003_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もちろん分かっている。<br>ここからは実戦で巻物を取らせてもらう。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_17",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "返り討ちにしてあげます。……ふっ！",
+      "soundId": "VOICE_ADV_MS_010501_02_003_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_18",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……ッ！？",
+      "soundId": "VOICE_ADV_MS_010501_02_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（この不安定な足場で、あの馬鹿でかい<br>楽器を軽々と振り回すとは……！）",
+      "soundId": "VOICE_ADV_MS_010501_02_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_20",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "今のを躱すとはなかなか生意気ですね。<br>ですが、次はありませんよ……！",
+      "soundId": "VOICE_ADV_MS_010501_02_003_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ぐぅっ……！",
+      "soundId": "VOICE_ADV_MS_010501_02_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（なんて重い一撃だ……！　訓練場で何度か見たが、<br>実際に受け止めてみると想像以上だ！）",
+      "soundId": "VOICE_ADV_MS_010501_02_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……しかし！<br>私も負けるわけにはいかない。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_24",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "！？　早い……一体どこに……",
+      "soundId": "VOICE_ADV_MS_010501_02_003_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_25",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ここだ。はぁっ！！",
+      "soundId": "VOICE_ADV_MS_010501_02_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_26",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "くっ……！<br>本当に……生意気……ッ！",
+      "soundId": "VOICE_ADV_MS_010501_02_003_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_27",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ぐっ……！",
+      "soundId": "VOICE_ADV_MS_010501_02_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_28",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "どうやらここまでのようですね。<br>それでは巻物を……ッ！？",
+      "soundId": "VOICE_ADV_MS_010501_02_003_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……すまないな、凪。巻物は頂いた。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_30",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "まさかさっきの一撃の際に……",
+      "soundId": "VOICE_ADV_MS_010501_02_003_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_31",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうだ。長く戦えば私のほうが不利になるからな。<br>だから一か八かの賭けだった。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もし失敗していたら、悔しいが巻物は諦めていた。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そういうわけで私は行かせてもらう。<br>真剣勝負はまたの機会にお願いしよう。",
+      "soundId": "VOICE_ADV_MS_010501_02_001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_34",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "ま、待ちなさい！",
+      "soundId": "VOICE_ADV_MS_010501_02_003_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_02_35",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "許せない……！　姉さん以外に遅れをとるなんて……<br>巻物は絶対に返してもらいます……！",
+      "soundId": "VOICE_ADV_MS_010501_02_003_014",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "039845c6024ab9684124bd7279b5fb74.bundle"
+}

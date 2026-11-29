@@ -1,0 +1,129 @@
+{
+  "story_id": "ADV_EX_001001_02",
+  "text_asset_name": "Text_ADV_EX_001001_02",
+  "cue_sheet_name": "Voice_ADV_EX_001001_02",
+  "dialogue_count": 11,
+  "choice_count": 2,
+  "dialogues": [
+    {
+      "label": "ADV_EX_001001_02_01",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "{player}さん、<br>お疲れ様でした。",
+      "soundId": "VOICE_ADV_EX_001001_02_025_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_02",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "さすが、噂に違わぬ手腕ですね！",
+      "soundId": "VOICE_ADV_EX_001001_02_025_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_03",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "的確な指示による鮮やかな勝利……<br>実際に見て眼福いたしました♪",
+      "soundId": "VOICE_ADV_EX_001001_02_025_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_04",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "テストの結果は？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_05",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "結果は……もちろん合格です！",
+      "soundId": "VOICE_ADV_EX_001001_02_025_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_06",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "忍協会会長には私の方から報告しておきます。",
+      "soundId": "VOICE_ADV_EX_001001_02_025_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_07",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "あ、それと忍協会には他にも色々な設備がありますので、<br>良ければ自由に散策してみてください。",
+      "soundId": "VOICE_ADV_EX_001001_02_025_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_08",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "私もSHKからたくさん情報をお届けするので、<br>楽しみにしてくださいね♪",
+      "soundId": "VOICE_ADV_EX_001001_02_025_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_09",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "本日はお疲れだと思いますので、<br>ゆっくり休んでください。",
+      "soundId": "VOICE_ADV_EX_001001_02_025_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_10",
+      "name": "黒子",
+      "charaID": "101025",
+      "icon": "105",
+      "message": "それでは改めて、これからよろしくお願いいたします。<br>{player}先生。",
+      "soundId": "VOICE_ADV_EX_001001_02_025_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_001001_02_11",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "こちらこそ、よろしくお願いします。",
+      "soundId": "",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 13.633333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "テストの結果は？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 45.03333333333333,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "こちらこそ、よろしくお願いします。",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "d3103b12a2232ab85ff431bbe553b215.bundle"
+}

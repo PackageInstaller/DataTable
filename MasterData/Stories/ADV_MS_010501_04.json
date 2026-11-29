@@ -1,0 +1,362 @@
+{
+  "story_id": "ADV_MS_010501_04",
+  "text_asset_name": "Text_ADV_MS_010501_04",
+  "cue_sheet_name": "Voice_ADV_MS_010501_04",
+  "dialogue_count": 39,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010501_04_01",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "とりあえず紅姫は撒けたな……そろそろ出てこいよ？",
+      "soundId": "VOICE_ADV_MS_010501_04_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_02",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_03",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オレを狙ってくるなんて、おかげで探す手間が省けたぜ。",
+      "soundId": "VOICE_ADV_MS_010501_04_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_04",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "紅姫を撒いたということは……<br>巻物を奪ったということだな？",
+      "soundId": "VOICE_ADV_MS_010501_04_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_05",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "さあな？　つーか、オマエも巻物持ってんだろ？<br>悪りぃが全部もらうぜ。",
+      "soundId": "VOICE_ADV_MS_010501_04_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "それはこちらのセリフだ。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_07",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "は！　その自信、いつまで持つか楽しみだぜ。",
+      "soundId": "VOICE_ADV_MS_010501_04_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_08",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "滝修行でやられた借りもまとめて返してやるよ！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_09",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "いいだろう、勝負だ！",
+      "soundId": "VOICE_ADV_MS_010501_04_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_10",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_11",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オラァ！　反撃するヒマなんてやらねぇぞ！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_12",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "相変わらず、スピードもパワーも圧倒的だな。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_13",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ははっ！　スピードに乗ればさらに威力が増すぜ？",
+      "soundId": "VOICE_ADV_MS_010501_04_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_14",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "くっ……！",
+      "soundId": "VOICE_ADV_MS_010501_04_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_15",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "こんなもんじゃ終わらねぇぞ！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_16",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "うぅ……っ！",
+      "soundId": "VOICE_ADV_MS_010501_04_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_17",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オラオラ！　反撃できるもんならしてみろよ！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "はぁ……はぁ……。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_19",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "そろそろ終わりにすっか。おい、さっさと巻物を出せよ。",
+      "soundId": "VOICE_ADV_MS_010501_04_004_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_20",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "………………。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_21",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "出さねぇならもっと痛い目に……",
+      "soundId": "VOICE_ADV_MS_010501_04_004_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_22",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……隙あり。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_23",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "なっ！？　テメェ、オレの懐に！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_24",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ふん、昨日の怪我がまだ響いているな？<br>いつもの半分の力も出せていない。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_25",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全力の胡桃が相手なら私でも敵わないだろう。<br>だがハンデがあっても、これは勝負だ。",
+      "soundId": "VOICE_ADV_MS_010501_04_005_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_26",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "巻物はいただいて……ッ！？",
+      "soundId": "VOICE_ADV_MS_010501_04_005_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_27",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "油断してんじゃねぇよ……まだまだここからだろ……！",
+      "soundId": "VOICE_ADV_MS_010501_04_004_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_28",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_29",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はー、こももん先輩と響先輩、すごっ。",
+      "soundId": "VOICE_ADV_MS_010501_04_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "三年生同士の戦い、見応えがあったな。",
+      "soundId": "VOICE_ADV_MS_010501_04_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_31",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こももん先輩、怪我してるのに強いね〜。",
+      "soundId": "VOICE_ADV_MS_010501_04_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "響も一瞬の隙を見逃さなかった。<br>さすがリーダーということだけある。",
+      "soundId": "VOICE_ADV_MS_010501_04_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_33",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "でも、こももん先輩、巻物盗られそうになってるね。",
+      "soundId": "VOICE_ADV_MS_010501_04_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_34",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ていうか、雑談してるけど紅ちゃんも巻物持ってるよね？<br>今ここで勝負する？",
+      "soundId": "VOICE_ADV_MS_010501_04_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_35",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神、もしかして取られたのか？　それなら……",
+      "soundId": "VOICE_ADV_MS_010501_04_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_36",
+      "name": "？？？",
+      "charaID": "101902",
+      "icon": "0",
+      "message": "なになに〜？　楽しそうジャンよぉ！",
+      "soundId": "VOICE_ADV_MS_010501_04_902_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_37",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "は？　えっ！？　誰？　犬の……仮面？",
+      "soundId": "VOICE_ADV_MS_010501_04_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_38",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（何者だ……？　気配をまったく感じなかった……）",
+      "soundId": "VOICE_ADV_MS_010501_04_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_04_39",
+      "name": "？？？",
+      "charaID": "101902",
+      "icon": "0",
+      "message": "誰って……颯爽登場あたしジャン！！",
+      "soundId": "VOICE_ADV_MS_010501_04_902_002",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "7e2537baf78984f2f79390abbfe02433.bundle"
+}

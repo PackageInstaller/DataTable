@@ -1,0 +1,579 @@
+{
+  "story_id": "ADV_MS_010103_01",
+  "text_asset_name": "Text_ADV_MS_010103_01",
+  "cue_sheet_name": "Voice_ADV_MS_010103_01",
+  "dialogue_count": 51,
+  "choice_count": 12,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010103_01_01",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "死塾月閃女学館──",
+      "soundId": "VOICE_ADV_MS_010103_01_011_001",
+      "novelReturn": "1"
+    },
+    {
+      "label": "ADV_MS_010103_01_02",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "創立から４５０年の歴史を誇る由緒ある忍学校。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_002",
+      "novelReturn": "2"
+    },
+    {
+      "label": "ADV_MS_010103_01_03",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "高等部、中等部含めて生徒数は４００人おり<br>教員、生徒含め全員が忍という学び舎。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_003",
+      "novelReturn": "3"
+    },
+    {
+      "label": "ADV_MS_010103_01_04",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "その歴史にふさわしい学力と才能がなければ<br>入学すら許されない善忍のエリート校でもある。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_004",
+      "novelReturn": "4"
+    },
+    {
+      "label": "ADV_MS_010103_01_05",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それゆえ、本学館の選抜メンバーとなれば<br>忍としての将来は約束されたと言っても過言ではない。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_005",
+      "novelReturn": "5"
+    },
+    {
+      "label": "ADV_MS_010103_01_06",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "古い校舎なのに、どこもピカピカ。<br>やっぱり月閃ってすごいね。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_07",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "帰る前にもうちょっとウロウロしてみようかな……。<br>あれ？　あの子って確か……。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_08",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ねえ、ひーら。何してるの？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_09",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……あ、明日は曇りだって……ラモルちゃん。<br>き、気分が……どんよりするね……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_10",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "その持ってる石？　ラモルちゃんっていうんだ？<br>選抜試験でも持ってたよね？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_11",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ、雨だと……外に出るのが億劫だね……。<br>ラ、ラモルちゃんもそうでしょ？",
+      "soundId": "VOICE_ADV_MS_010103_01_012_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_12",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "もしかして聞こえてない？<br>あのー、こんにちはー。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_13",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "そうだね、し、湿気は苦手……。<br>帰ったらピカピカに磨いてあげるから……ふふ……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_14",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーら？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_15",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ふわぁあっ！　だ、誰だ……！？",
+      "soundId": "VOICE_ADV_MS_010103_01_012_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_16",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あ、ようやく気づいてくれた。<br>煌だよ。同じ一年生の選抜メンバー。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_17",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "そう……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_18",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "今から帰るの？　ボクはもう少し校内を<br>見てみようかなって思ってるんだけど。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_19",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ラ、ラモルちゃん……静かなところに行こっか。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_20",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "せっかくだし、時間あるなら一緒に散歩しない？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_21",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "大きなロビーもあるし、綺麗な桜もあって<br>さすが名門って感じだよね。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_22",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーらはなにか面白いもの見つけた？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_23",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_24",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "見て、窓の外から見えるあの大きな建物。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_25",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……ラモルちゃん、い、石拾いに行きたくない？",
+      "soundId": "VOICE_ADV_MS_010103_01_012_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_26",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "面白そうな建物がたくさんあるよね。<br>あっちはなんだろう？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_27",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "うぅ……ここにはあんまり<br>い、石を拾える場所がないかも……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_28",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "あのドームみたいなのは、どんな施設なのかな？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_29",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "う、うん……そうだね……。<br>人がいない場所行こ……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_30",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "仲良くなりたいから、とりあえずお茶しよ？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_31",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "う、うるさいぞ……<br>なんなんだ、そのメンタルは……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_32",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "は、話しかけるな……行こ、ラモルちゃ……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_33",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ムギュッ！！！",
+      "soundId": "VOICE_ADV_MS_010103_01_012_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_34",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "曲がり角、走ると危ないよ。<br>あれ……先生！？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_35",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ぶつかったことを謝罪する",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_36",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "ふにゅ～……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_37",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "大丈夫だったか尋ねる",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_38",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……は……鼻がジンジンする。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_39",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "こんにちは。校内の見回りですか？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_40",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクたちはこれからお茶するところなんです。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_41",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "た、「たち」をつけるな……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_42",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "お茶するなら学食がいいよ、と薦める",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_43",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "この時間はお茶できるんですか？<br>教えてくれてありがとうございます。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_44",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "学食はもう行ってみた？　と尋ねる",
+      "soundId": "0",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_45",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "そう言えばまだ行ってないかも。<br>ちょうどよかったです。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_46",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "じゃあ決まりだね。行こ、ひーら。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_47",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "わわ、わ、引っ張るな……。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_48",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "お茶したあとは、いろいろ見学して回ろう。<br>ひーらはどこに行きたい？",
+      "soundId": "VOICE_ADV_MS_010103_01_011_027",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_49",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "……い、今すぐ保健室のベッドで横になりたい。",
+      "soundId": "VOICE_ADV_MS_010103_01_012_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_50",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "じゃあ先生、また明日。",
+      "soundId": "VOICE_ADV_MS_010103_01_011_028",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010103_01_51",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "う、腕を引っ張るな！　かた、か、肩が抜けるッ……！！",
+      "soundId": "VOICE_ADV_MS_010103_01_012_019",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 135.1,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "ぶつかったことを謝罪する ",
+      "label2": "",
+      "message2": "大丈夫だったか尋ねる "
+    },
+    {
+      "index": 1,
+      "time": 136.56666666666666,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 141.96666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 149.5,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "お茶するなら学食がいいよ、と薦める ",
+      "label2": "",
+      "message2": "学食はもう行ってみた？　と尋ねる "
+    },
+    {
+      "index": 1,
+      "time": 157.86666573683422,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 168.53333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 172.86666666666667,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "ぶつかったことを謝罪する ",
+      "label2": "",
+      "message2": "大丈夫だったか尋ねる "
+    },
+    {
+      "index": 1,
+      "time": 175.59999999999994,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 179.13333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 188.16666666666666,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "お茶するなら学食がいいよ、と薦める ",
+      "label2": "",
+      "message2": "学食はもう行ってみた？　と尋ねる "
+    },
+    {
+      "index": 1,
+      "time": 192.86666666666667,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 197.2666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "ba7b059b30e17e2a91ab6c6bd8fcfe42.bundle"
+}

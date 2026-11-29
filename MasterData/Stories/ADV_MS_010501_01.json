@@ -1,0 +1,381 @@
+{
+  "story_id": "ADV_MS_010501_01",
+  "text_asset_name": "Text_ADV_MS_010501_01",
+  "cue_sheet_name": "Voice_ADV_MS_010501_01",
+  "dialogue_count": 40,
+  "choice_count": 1,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010501_01_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、おはよう～。<br>昨日はよく眠れた？",
+      "soundId": "VOICE_ADV_MS_010501_01_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_02",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、おかげさまでな。身体もだいぶ回復した。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こっちはもういろいろ限界だよ〜。<br>早くスマホ返してほしいなぁ。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_04",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "一年どもはあいかわらず呑気だな。",
+      "soundId": "VOICE_ADV_MS_010501_01_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_05",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "……おはようございます。",
+      "soundId": "VOICE_ADV_MS_010501_01_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_06",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "胡桃、怪我の具合はどうだ？",
+      "soundId": "VOICE_ADV_MS_010501_01_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_07",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オマエに心配されるほどヤワじゃねえよ。",
+      "soundId": "VOICE_ADV_MS_010501_01_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうか、それなら良かった。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_09",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ、調子が狂うぜ……。",
+      "soundId": "VOICE_ADV_MS_010501_01_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_10",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全員揃ったな。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_11",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "今日で合宿は終了だ。<br>それでは雅緋先生のメモを読み上げる。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_12",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "「各自にひとつずつ巻物を渡す。<br>それを持って学校まで戻れ」",
+      "soundId": "VOICE_ADV_MS_010501_01_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_13",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "「これは競争だ。学校に戻った時点で<br>巻物を一番多く持っていた者を勝利者とする」",
+      "soundId": "VOICE_ADV_MS_010501_01_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "競争？　ただ帰るだけじゃないんだ。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_15",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "なるほど、面白いルールだ。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_16",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "奪い合うって、メンバー同士で、ってことですよね？",
+      "soundId": "VOICE_ADV_MS_010501_01_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_17",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "……続きを読み上げる。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "「もし巻物を５本集めて持ち帰った者がいれば<br>特別な褒美を与える。以上」",
+      "soundId": "VOICE_ADV_MS_010501_01_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_19",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "……雅緋センセイらしい、エグいルールだな。",
+      "soundId": "VOICE_ADV_MS_010501_01_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_20",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えーっ！？　特別なご褒美だって。<br>紅ちゃん、なんだと思う？",
+      "soundId": "VOICE_ADV_MS_010501_01_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "私には見当もつかないな。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_22",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "だよね〜。ヒントでもあれば、やる気出るのに〜。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_23",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "念のため補足しておくが……。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_24",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "巻物を奪うときは武器や罠を使っても構わない。<br>ただし、忍結界は絶対に張るな。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_25",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "分かったな？",
+      "soundId": "VOICE_ADV_MS_010501_01_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_26",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神、もちろん手加減はなしだ。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_27",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おっけー、お互い恨みっこなしってことで！",
+      "soundId": "VOICE_ADV_MS_010501_01_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_28",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全員支度が済み次第、スタートする。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_29",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "姉さん、荷物をまとめますね。",
+      "soundId": "VOICE_ADV_MS_010501_01_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_30",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "今年も変わらずコレをやんのか。",
+      "soundId": "VOICE_ADV_MS_010501_01_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_31",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "先輩たちはやったことあるんだ？<br>そうなると私たちはチョイ不利だよね……。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "構わない。そのほうが燃えてくるじゃないか。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_33",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "相変わらずの逆境好きだね〜。<br>私は早く帰れれば何でもいいんだけど。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_34",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "合宿の成果を確かめるいい機会だ。<br>頑張ろうじゃないか。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "う～ん……じゃあ、ご褒美目当てに頑張ろっかな。",
+      "soundId": "VOICE_ADV_MS_010501_01_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_36",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "では、先生から巻物を受け取れ。<br>まずは紅姫。",
+      "soundId": "VOICE_ADV_MS_010501_01_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_37",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "巻物を渡してうなずく",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_38",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010501_01_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_39",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010501_01_40",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "全員巻物を持ったな？<br>それでは行くぞ！",
+      "soundId": "VOICE_ADV_MS_010501_01_005_012",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 143.13333333333333,
+      "choiceNumber": 0,
+      "label1": "ADV_MS_010501_01_37",
+      "message1": "巻物を渡して頷く",
+      "label2": "",
+      "message2": ""
+    }
+  ],
+  "bundle": "a29c1d3a0f3113003840a2b52fe3fee8.bundle"
+}

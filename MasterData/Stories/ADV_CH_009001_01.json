@@ -1,0 +1,363 @@
+{
+  "story_id": "ADV_CH_009001_01",
+  "text_asset_name": "Text_ADV_CH_009001_01",
+  "cue_sheet_name": "Voice_ADV_CH_009001_01",
+  "dialogue_count": 30,
+  "choice_count": 9,
+  "dialogues": [
+    {
+      "label": "ADV_CH_009001_01_02",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "よしよし……ほら、慌てるなって。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_03",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ははっ、わかったから。<br>ちょっと待てって。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_04",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "どうぞ……うわっ！？<br>まったくお前は食い意地が張ってるんだから。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_05",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ニャウ、ウニャ〜オ。",
+      "soundId": "VOICE_ADV_CH_009001_01_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_06",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "なんだよ、怒ったのか？<br>悪かったよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_07",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "いいから、食べることに集中しな。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_08",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いい食べっぷりだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_09",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "うん、よく遊びに来るんだよ、この子。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_10",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "で、こうやってエサをねだるんだ。<br>可愛い顔して、したたかだよね。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_11",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "……それで先生は何しに来たの？",
+      "soundId": "VOICE_ADV_CH_009001_01_009_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_12",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "藍染を見つけたから遊びに来た",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_13",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "一緒にエサをもらおうと思って……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_14",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ふーん、そうなんだ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_15",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "本気？　先生、猫じゃないじゃん。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_16",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ニャウニャウ……ニャゥゥ。",
+      "soundId": "VOICE_ADV_CH_009001_01_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_17",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ん……なんだ、もう食べちゃったのか。<br>よしよし。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_18",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ま、こいつも逃げないみたいだし<br>好きにすればいいよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_19",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "猫が好きなの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_20",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "すっかり懐いているね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_21",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "うん。まぁ、嫌いではないよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_22",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "んー、そうなのかな。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_23",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "昔からさ、どういうわけか動物に好かれるんだよね。<br>この子もまぁ、そんな感じで。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_24",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "隣に置かれた大きなバッグを気にする",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_25",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "あー、これ？<br>別にたいしたもんじゃないよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_26",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ウニャ、ニャフゥゥ……。",
+      "soundId": "VOICE_ADV_CH_009001_01_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_27",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "うん、よしよし。<br>ほら、これを持って来たんだよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_28",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "それは……カラースプレー？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_29",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "そ。ただそれだけだよ。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_30",
+      "name": "黒猫",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ニャウニャウ、ニャフゥゥ……。",
+      "soundId": "VOICE_ADV_CH_009001_01_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_009001_01_31",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ははっ。甘えん坊だな、お前は。",
+      "soundId": "VOICE_ADV_CH_009001_01_009_019",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 26.700000000000014,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_009001_01_08",
+      "message1": "いい食べっぷりだね",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 38.53333403269453,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_009001_01_12",
+      "message1": "藍染を見つけて遊びに来た",
+      "label2": "ADV_CH_009001_01_13",
+      "message2": "一緒にエサをもらおうと思って……"
+    },
+    {
+      "index": 2,
+      "time": 40.53333403269451,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 44.166667461395285,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 0,
+      "time": 58.26666714350384,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_009001_01_19",
+      "message1": "猫が好きなの？",
+      "label2": "ADV_CH_009001_01_20",
+      "message2": "すっかり懐いているね"
+    },
+    {
+      "index": 1,
+      "time": 61.466667143503834,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 64.30000047683717,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 71.86666714350378,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_009001_01_24",
+      "message1": "隣に置かれた大きなバッグを気にする",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 82.73333333333336,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_009001_01_28",
+      "message1": "それはカラースプレー？",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "a1757081fb400a8eac991c5dfd2d2ea8.bundle"
+}

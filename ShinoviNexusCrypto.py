@@ -13,7 +13,7 @@ import msgpack
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import unpad
 
-import ShinoviNexusXConfig as C
+import ShinoviNexusConfig as C
 
 
 def _b64url_decode(data: str) -> bytes:

@@ -1,0 +1,425 @@
+{
+  "story_id": "ADV_MS_010102_04",
+  "text_asset_name": "Text_ADV_MS_010102_04",
+  "cue_sheet_name": "Voice_ADV_MS_010102_04",
+  "dialogue_count": 46,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010102_04_01",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ナイフ……よし。<br>ほかも大丈夫かな。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_02",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "点検は十分だね。<br>……せっかくだし久々に磨くのもありか。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_03",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "放課後の訓練に来ましたー！",
+      "soundId": "VOICE_ADV_MS_010102_04_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_04",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……って、あれ？　今日は藍染さんだけですか？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_05",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "そーだね。みんな用事があるんじゃない？",
+      "soundId": "VOICE_ADV_MS_010102_04_009_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_06",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "用事かぁ……。そういえば藍染さんは<br>昨日どこに行ってたんですか？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_07",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "あー、忍務が入ったから出かけてた。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_08",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "忍務って……忍のお仕事ですよね！？<br>どんなお仕事だったんですか？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_09",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ふつーの忍務だよ。<br>どっちかといえば善忍っぽいやつだったかな。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_10",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "どちらかというと……？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_11",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "忍って種類があるんですか？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_12",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "うん？　その様子だと……知らないのか。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_13",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "（まぁ、ゆくゆく知ることにはなるけど<br>一応説明しとくかぁ）",
+      "soundId": "VOICE_ADV_MS_010102_04_009_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_14",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "忍には”善忍”と”悪忍”っていう種類があるんだよ。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "善い忍と悪い忍がいるってことですか？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_16",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ざっくり言うとそういうことかな。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_17",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "”善忍”っていうのは、国に所属している忍だね。<br>だいたい要人警護とか国を守る仕事をやってる。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_18",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "いわゆる国家公務員的なものに近いかな。<br>サラや橙華は善忍だよ。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_19",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "祈は理事長の推薦なら、善忍ってことになるね。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_20",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私は善忍だったんですね！　初めて知りました！<br>じゃあ、刃霧さんは？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_21",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "アイツは家系的になんとも言えないなぁ……<br>たぶん善忍寄りだとは思う。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_22",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "まぁ、天翔自体は善忍も悪忍も入学できるから<br>今の私たちの所属は「どちらでもない」、になるんだけど。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_23",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "で、”悪忍”は、国に所属せずに依頼をこなす忍だね。<br>暗殺とかテロみたいなのが主だけど、それ以外もやる。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_24",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あ、暗殺！？　命を奪ったりするんですか！？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_25",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "善忍でも人を殺すことはあるよ？<br>ちなみに私は悪忍の家系の生まれ。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "えぇ！？　つまり藍染さんは悪いこともしちゃう<br>忍なんですね……！？",
+      "soundId": "VOICE_ADV_MS_010102_04_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_27",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "まぁまぁ、落ち着けって。<br>悪忍だから悪党とは限らないし。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_28",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "少なくとも私は、人の命を奪う忍務は受けないよ。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_29",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、そうなんですね……。",
+      "soundId": "VOICE_ADV_MS_010102_04_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_30",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "ま、同じ忍でも善忍と悪忍では<br>見てる方向も住んでる世界も違う。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_31",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "水と油みたいなものだねー。<br>相容れぬ存在ってヤツ？",
+      "soundId": "VOICE_ADV_MS_010102_04_009_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_32",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "でも、ここには善忍も悪忍もいる。<br>水と油が一緒になってる。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_33",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "天翔はマジで珍しい。<br>ていうか、ほかにはないと思うよ。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_34",
+      "name": "黒猫",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ニャウ、ニャゥゥ……。",
+      "soundId": "VOICE_ADV_MS_010102_04_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_35",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "あっ、黒猫ちゃんだ！<br>この子、屋上でよく見ますよね。",
+      "soundId": "VOICE_ADV_MS_010102_04_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_36",
+      "name": "黒猫",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ウニャ……ニャ～オ。",
+      "soundId": "VOICE_ADV_MS_010102_04_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_37",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "……また遊びにきたのか？　よしよし。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_38",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "なんだかすごく藍染さんに懐いてますね……！",
+      "soundId": "VOICE_ADV_MS_010102_04_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_39",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "なぜか分かんないけど、昔から動物に好かれるんだよね。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_024",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_40",
+      "name": "黒猫",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ニャウニャウ、ニャフゥゥ……。",
+      "soundId": "VOICE_ADV_MS_010102_04_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_41",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ふふっ、撫でられて嬉しそうにしてますね！",
+      "soundId": "VOICE_ADV_MS_010102_04_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_42",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "……動物に好かれる人に悪い人なんていないって<br>私は思います。",
+      "soundId": "VOICE_ADV_MS_010102_04_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_43",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "だから藍染さんもいい人です、絶対！<br>きっと……たぶん……。",
+      "soundId": "VOICE_ADV_MS_010102_04_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_44",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "……ははっ、何だよそれ。<br>ま、そう思うんだったら、それでいーや。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_025",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_45",
+      "name": "藍染",
+      "charaID": "101009",
+      "icon": "102",
+      "message": "変わったヤツだな、お前は。けど、修行のときは<br>手は抜いてやんないから、そのつもりで。",
+      "soundId": "VOICE_ADV_MS_010102_04_009_026",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010102_04_46",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そんなぁ～！",
+      "soundId": "VOICE_ADV_MS_010102_04_006_017",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "771a302e18825ce76c4c4977e8b87f45.bundle"
+}

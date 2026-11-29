@@ -1,0 +1,67 @@
+{
+  "0": {
+    "id": 1,
+    "type": 1,
+    "start_at": "2025-11-29 0:00:00",
+    "end_at": "2100-12-31 23:59:59",
+    "image_id": 10001,
+    "priority": 9000,
+    "quest_banner_image_id": 0,
+    "quest_banner_priority": 0,
+    "link_id": 3,
+    "open_period": 259200,
+    "rv": "0"
+  },
+  "1": {
+    "id": 2,
+    "type": 1,
+    "start_at": "2025-11-29 0:00:00",
+    "end_at": "2026-12-31 13:59:59",
+    "image_id": 10002,
+    "priority": 6000,
+    "quest_banner_image_id": 0,
+    "quest_banner_priority": 0,
+    "link_id": 4,
+    "open_period": 0,
+    "rv": "0"
+  },
+  "2": {
+    "id": 3,
+    "type": 8,
+    "start_at": "2025-11-29 0:00:00",
+    "end_at": "2026-12-17 13:59:59",
+    "image_id": 10003,
+    "priority": 2000,
+    "quest_banner_image_id": 10003,
+    "quest_banner_priority": 7000,
+    "link_id": 50001,
+    "open_period": 0,
+    "rv": "0"
+  },
+  "3": {
+    "id": 4,
+    "type": 2,
+    "start_at": "2025-11-29 0:00:00",
+    "end_at": "2026-12-31 13:59:59",
+    "image_id": 10004,
+    "priority": 5010,
+    "quest_banner_image_id": 0,
+    "quest_banner_priority": 0,
+    "link_id": 0,
+    "open_period": 0,
+    "rv": "0"
+  },
+  "4": {
+    "id": 5,
+    "type": 2,
+    "start_at": "2025-11-29 0:00:00",
+    "end_at": "2026-12-31 13:59:59",
+    "image_id": 10005,
+    "priority": 5000,
+    "quest_banner_image_id": 0,
+    "quest_banner_priority": 0,
+    "link_id": 0,
+    "open_period": 0,
+    "rv": "0"
+  }
+}

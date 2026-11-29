@@ -1,0 +1,417 @@
+{
+  "story_id": "ADV_MS_010101_01",
+  "text_asset_name": "Text_ADV_MS_010101_01",
+  "cue_sheet_name": "Voice_ADV_MS_010101_01",
+  "dialogue_count": 41,
+  "choice_count": 4,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010101_01_01",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "秘立蛇女子学園。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_001",
+      "novelReturn": "1"
+    },
+    {
+      "label": "ADV_MS_010101_01_02",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "生徒数、約１万人を超える悪忍の学校。<br>「悪は善より寛大」を謳い……。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_002",
+      "novelReturn": "2"
+    },
+    {
+      "label": "ADV_MS_010101_01_03",
+      "name": "",
+      "charaID": "0",
+      "icon": "0",
+      "message": "生徒同士の争いすらも研鑽として認める<br>極めて過酷な実力主義の学び舎である。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_003",
+      "novelReturn": "3"
+    },
+    {
+      "label": "ADV_MS_010101_01_04",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はあ〜、疲れた〜！！<br>今日も一日きつかったねー、紅ちゃん。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_05",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "いつもの訓練とたいして変わらないと思うが？",
+      "soundId": "VOICE_ADV_MS_010101_01_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "共感を求めた私が悪かったわ……<br>あー、なんか甘いものでリフレッシュしたい！",
+      "soundId": "VOICE_ADV_MS_010101_01_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうだな。せっかくだから購買部でも覗いてみよう。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_08",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "中学のときは購買なんてなかったもんね。<br>ええと、あそこみたいだよ！",
+      "soundId": "VOICE_ADV_MS_010101_01_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_09",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "購買部……ずいぶんと賑わってるな。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_11",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ふざけるな！　この武器は私が先にとったんだ！",
+      "soundId": "VOICE_ADV_MS_010101_01_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_12",
+      "name": "生徒Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "そのマキビシ、全部ください！",
+      "soundId": "VOICE_ADV_MS_010101_01_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_13",
+      "name": "生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "くそっ！　新しい罠は入荷してないのか！？",
+      "soundId": "VOICE_ADV_MS_010101_01_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なんだか物騒なやりとりしか聞こえてこないんだけど？",
+      "soundId": "VOICE_ADV_MS_010101_01_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_15",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうか？　活気があって楽しそうじゃないか。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_16",
+      "name": "生徒Ｄ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "……おい、あれ、例の一年生じゃないか？<br>新しく入った選抜メンバーの……。",
+      "soundId": "VOICE_ADV_MS_010101_01_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_17",
+      "name": "生徒Ｅ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "新入生が購買部で買い物とは<br>何様のつもりなんだぁ？",
+      "soundId": "VOICE_ADV_MS_010101_01_999_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_18",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "先輩、ここで買い物して何か問題でもあるのか？",
+      "soundId": "VOICE_ADV_MS_010101_01_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_19",
+      "name": "生徒Ｅ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "なんだぁそのナメた態度は！？<br>先輩が身の程を教えてやるよ！",
+      "soundId": "VOICE_ADV_MS_010101_01_999_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_20",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "二人の間に割って入る",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_21",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "まあまあとなだめる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "先生か。ちょうど上級生と交流していたところだ。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "私は何も気にしてないが……。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_24",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "よかった～。ちょっと冷や冷やしちゃったよ。<br>面倒なことにならなくて良かった。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_25",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "紅姫と嘉神に挨拶して去る",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それじゃ購買部、ゆっくり見てみよーよ。<br>先生のおかげで店も空いたし。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_27",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "鉤縄やマキビシ、煙玉……鎖かたびらもあるのか。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_28",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ほんとだ～。っていうか、甘いものとかないのかな……。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_29",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "クソ……選抜メンバーだからって<br>贔屓されやがってよぉ……。",
+      "soundId": "VOICE_ADV_MS_010101_01_999_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_30",
+      "name": "生徒Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "あの二人、次に見かけたら<br>ギタギタにしてやる……。",
+      "soundId": "VOICE_ADV_MS_010101_01_999_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_31",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うわ〜、めっちゃこっち睨んでるー。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "選抜メンバーだからな。<br>注目されるのは当たり前のことだ。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_33",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "だよね～。あ、店員さん、すみませーん！",
+      "soundId": "VOICE_ADV_MS_010101_01_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_34",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "甘いものとかってありますか～？<br>クレープとかグミ、饅頭とかあったらくださーい！",
+      "soundId": "VOICE_ADV_MS_010101_01_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えっ！？　お菓子はいっさい売ってない？",
+      "soundId": "VOICE_ADV_MS_010101_01_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_36",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "食べものが欲しいなら食堂に？<br>な、なるほどね〜。",
+      "soundId": "VOICE_ADV_MS_010101_01_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_37",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "この瓶は？　これも違うのか？",
+      "soundId": "VOICE_ADV_MS_010101_01_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_38",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん！　それは自決用の毒だよ！",
+      "soundId": "VOICE_ADV_MS_010101_01_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_39",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "だったら今はいらないな。<br>今日は刀の砥石を買っていこう。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_40",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "む？　オンライン決済……。<br>困ったな、使い方を知らないんだ。",
+      "soundId": "VOICE_ADV_MS_010101_01_001_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_01_41",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "この学校、そういうところは今っぽいの！？",
+      "soundId": "VOICE_ADV_MS_010101_01_002_014",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 92.93333333333334,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "二人の間に割って入る",
+      "label2": "",
+      "message2": "まあまあとなだめる"
+    },
+    {
+      "index": 1,
+      "time": 97.4,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 99.73333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 106.73333333333335,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "紅姫と嘉神に挨拶して去る",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "85b005f5f38b3879f04645fe6686bc03.bundle"
+}

@@ -1,0 +1,444 @@
+{
+  "story_id": "ADV_CH_014001_02",
+  "text_asset_name": "Text_ADV_CH_014001_02",
+  "cue_sheet_name": "Voice_ADV_CH_014001_02",
+  "dialogue_count": 28,
+  "choice_count": 20,
+  "dialogues": [
+    {
+      "label": "ADV_CH_014001_02_01",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "せぇい！！！",
+      "soundId": "VOICE_ADV_CH_014001_02_014_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_02",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "はぁ……はぁ……。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_03",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "せい！　はっ！　ここ……だ！",
+      "soundId": "VOICE_ADV_CH_014001_02_014_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_04",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……ふぅ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_05",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "調子はどう？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_06",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "毎日精が出るね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_07",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "良くもなければ悪くもないな。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_08",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "日々研鑽を怠るわけにはいかないからな。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_09",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "むっ、もうこんな時間か。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_10",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "新しい必殺技を開発していたんだ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_11",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "夢中であれこれ研究していたら<br>あっという間に時間が経ってしまった。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_12",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "必殺技……なんだかすごそう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_13",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ああ、完成すればきっとすごいことになるぞ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_14",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "頭の中のイメージどおりに動く……<br>そこまではできているんだ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_15",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ただ、ひとつ大きな問題が残ってる。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_16",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "大きな問題とは？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_17",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "まさか自分もダメージを喰らう……とか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_18",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ああ、シンプルな話だ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_19",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "さすがにそれは致命的すぎるだろ……。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_20",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "それは……実際に試す相手がいない、ということだ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_21",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "いくら木人相手に試してみたところで<br>イメトレと変わらないからな。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_22",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "本当に通用するのか、確信が持てないんだ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_23",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "あいにく選抜メンバーは全員忙しくてな。<br>誰か試させてくれるといいんだが……。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_24",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "自分で良ければ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_25",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "本当か！？　それは助かる。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_26",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "じゃあ、今から少し手合わせしてもらっても良いか？",
+      "soundId": "VOICE_ADV_CH_014001_02_014_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_27",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "おぼろげながら、完成系が見えてきたんだ。",
+      "soundId": "VOICE_ADV_CH_014001_02_014_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_02_28",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "じゃあ、いくぞ！",
+      "soundId": "VOICE_ADV_CH_014001_02_014_022",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 9.300000075499216,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_02_05",
+      "message1": "調子はどう？",
+      "label2": "ADV_CH_014001_02_06",
+      "message2": "毎日精が出るね"
+    },
+    {
+      "index": 0,
+      "time": 9.899999904632589,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "調子はどう？",
+      "label2": "",
+      "message2": "毎日精が出るね"
+    },
+    {
+      "index": 1,
+      "time": 12.066666853427886,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 12.66666657129925,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 15.10000028212865,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 15.699999904632593,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 24.800000218550363,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_014001_02_12",
+      "message1": "必殺技……なんだかすごそう",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 25.39999990463259,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "必殺技……なんだかすごそう",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 37.23333350419998,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_02_16",
+      "message1": "大きな問題とは？",
+      "label2": "ADV_CH_014001_02_17",
+      "message2": "まさか自分もダメージを喰らう……とか？"
+    },
+    {
+      "index": 4,
+      "time": 37.833333237965945,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "大きな問題とは？",
+      "label2": "",
+      "message2": "まさか自分もダメージを喰らう……とか？"
+    },
+    {
+      "index": 0,
+      "time": 39.233333333333334,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "大きな問題とは？",
+      "label2": "",
+      "message2": "まさか自分もダメージを喰らう……とか？"
+    },
+    {
+      "index": 5,
+      "time": 39.933333440621695,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 40.53333323796595,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 41.93333333333333,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 43.13333337704341,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 43.73333323796595,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 45.13333333333333,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 63.09999996423721,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_014001_02_24",
+      "message1": "自分で良ければ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 7,
+      "time": 63.69999990463266,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "自分で良ければ",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 65.10000000000002,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "自分で良ければ",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "c6871143912e57f70e0d264f8743af0b.bundle"
+}

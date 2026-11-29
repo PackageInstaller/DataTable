@@ -1,0 +1,327 @@
+{
+  "story_id": "ADV_CH_011001_01",
+  "text_asset_name": "Text_ADV_CH_011001_01",
+  "cue_sheet_name": "Voice_ADV_CH_011001_01",
+  "dialogue_count": 28,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_CH_011001_01_01",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "そういうの、軽々しく口にしないで。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_02",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "なんなの？　そんな気に障った？",
+      "soundId": "VOICE_ADV_CH_011001_01_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_03",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "それ以上、しゃべると……。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_04",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "煌を止める",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_05",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "！？",
+      "soundId": "VOICE_ADV_CH_011001_01_011_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_06",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "先生！　この子、ちょっと怖いんですけどー？",
+      "soundId": "VOICE_ADV_CH_011001_01_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_07",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "二人が言い争っていた理由を聞く",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_08",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ええと……授業ダルいから、妖魔が出て<br>授業中止にならないかなーって。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_09",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "そんな感じで愚痴ってたら、いきなり絡まれて。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_10",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "ただの冗談じゃん？　マジ、ダルいんだけど。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_11",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "妖魔がどれだけ危険か……ちゃんと考えたこと、ある？",
+      "soundId": "VOICE_ADV_CH_011001_01_011_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_12",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "本当に出てきたら、どうなるか分かって言ったの？",
+      "soundId": "VOICE_ADV_CH_011001_01_011_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_13",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "もし自分の大切な人が傷つけられたら<br>どうするつもり？",
+      "soundId": "VOICE_ADV_CH_011001_01_011_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_14",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "だ〜か〜ら〜、冗談って言ってるじゃん！！",
+      "soundId": "VOICE_ADV_CH_011001_01_999_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_15",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "冗談でもダメなことくらい、分からないの？",
+      "soundId": "VOICE_ADV_CH_011001_01_011_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_16",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いったん落ち着こう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_17",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "興奮しすぎだよ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_18",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクは落ち着いています。<br>でも、どうしても許せなくて。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_19",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "……すみません、つい。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_20",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "まぁ、あたしも軽はずみだったかも。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_21",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "妖魔がいかに危険かを改めて説明する",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_22",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "……分かりました。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_23",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "じゃ、帰るね。<br>先生もお疲れ様ですー。",
+      "soundId": "VOICE_ADV_CH_011001_01_999_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_24",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "……ふぅ。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_25",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "いろいろすみません。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_26",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "大丈夫？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_27",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "はい、問題ありません。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_011001_01_28",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ボクも帰ります。<br>先生、さよなら。",
+      "soundId": "VOICE_ADV_CH_011001_01_011_013",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 10.0,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_01_04",
+      "message1": "煌を止める",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 14.8,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_01_07",
+      "message1": "二人が言い争っていた理由を聞く",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 45.9,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_011001_01_16",
+      "message1": "いったん落ち着こう",
+      "label2": "ADV_CH_011001_01_17",
+      "message2": "興奮しすぎだよ"
+    },
+    {
+      "index": 3,
+      "time": 50.26666666666667,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 54.26666666666667,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 58.0,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_01_21",
+      "message1": "妖魔がいかに危険かを改めて説明する",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 76.33333333333333,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_011001_01_26",
+      "message1": "大丈夫？",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "f619e81dd0437b73e82db482bb144fe2.bundle"
+}

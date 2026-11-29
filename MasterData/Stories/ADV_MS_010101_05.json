@@ -1,0 +1,362 @@
+{
+  "story_id": "ADV_MS_010101_05",
+  "text_asset_name": "Text_ADV_MS_010101_05",
+  "cue_sheet_name": "Voice_ADV_MS_010101_05",
+  "dialogue_count": 39,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010101_05_01",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "もう放課後か……嘉神、そろそろ帰ろうか。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_02",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おっけ～、今日も一日が長かったな〜。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_03",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そうか？　私はあっという間に感じたが。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_04",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "だってさー、学校なのに油断も隙もないじゃん。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "食事中はまだしも、お手洗いで襲われたときは<br>さすがにドン引きしたし。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "一日中下剋上されてたら<br>ストレスで肌荒れしちゃうよー。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "緊張感が続くのはいいことじゃないか。<br>それだけ実戦にも役立つ。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "下剋上もそうだ。<br>一戦一戦を必ず物にしていこう。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_09",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "出た！　大人しそうな顔して武闘派なところ。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_10",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "まあ、私も負けるつもりはないけどさ〜。<br>ずっと気を張るのは、さすがに疲れるよー。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そう言うな。歴代の選抜メンバーも<br>こんな生活を続けてきたのだろう。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_12",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "日常茶飯事だって言ってたもんね。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_13",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁ〜、キラキラの高校生活とは全然違うなあ……。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_14",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "いや、私たちは日々強くなっているだろう？",
+      "soundId": "VOICE_ADV_MS_010101_05_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_15",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "強くなれば心身も輝く。<br>嘉神風に言えば……キラキラできるはずだ。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_16",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それって返り血でキラキラするってこと？<br>え〜、もっと気楽にいきたいのに！",
+      "soundId": "VOICE_ADV_MS_010101_05_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "私はもっと厳しくてもいいんだけどな。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_18",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "そうだった……。紅ちゃんは壁が高ければ高いほど<br>やる気を出すタイプだったわ。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_19",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_20",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………嘉神。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_21",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うん、わかってる。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_22",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "よぉ、一年ども。",
+      "soundId": "VOICE_ADV_MS_010101_05_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_23",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こももん先輩、何か用ですか？<br>これから帰るところなんですけど。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_24",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あ？　誰がこももん先輩だよ。<br>勝手に可愛いあだ名付けんな。",
+      "soundId": "VOICE_ADV_MS_010101_05_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_25",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "だって先輩、可愛いじゃないですかー。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_26",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神の言う通り、私から見ても先輩は愛らしいぞ？",
+      "soundId": "VOICE_ADV_MS_010101_05_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_27",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "ああん！？　オマエら、オレを舐めてんのか？",
+      "soundId": "VOICE_ADV_MS_010101_05_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_28",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "もしかして先輩、照れちゃってます？",
+      "soundId": "VOICE_ADV_MS_010101_05_002_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_29",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ……とりあえずオマエら、ちょっとツラ貸せ。",
+      "soundId": "VOICE_ADV_MS_010101_05_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "なるほど、指導してくれるというわけか。<br>心遣い、感謝する。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_31",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "別に気遣ってるワケじゃねえよ！<br>黙ってついて来い！",
+      "soundId": "VOICE_ADV_MS_010101_05_004_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_32",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "付き合ってくれ嘉神。<br>楽しいことが待っている気がする。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_33",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_34",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "わざわざこんな人気のないところに<br>連れてこなくても……。",
+      "soundId": "VOICE_ADV_MS_010101_05_002_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_35",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "喜べ。期待の新入生選抜サマに<br>このオレが稽古を付けてやる。",
+      "soundId": "VOICE_ADV_MS_010101_05_004_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_36",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "望むところだ。やったな、嘉神。",
+      "soundId": "VOICE_ADV_MS_010101_05_001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_37",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "稽古？　こももん先輩はこっちを<br>ボコる気でいるんじゃないの？",
+      "soundId": "VOICE_ADV_MS_010101_05_002_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_38",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "オレはまだ、オマエらを選抜に認めたわけじゃねぇ。",
+      "soundId": "VOICE_ADV_MS_010101_05_004_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010101_05_39",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "特に紅姫……その澄ましたツラが気にくわねぇからな！",
+      "soundId": "VOICE_ADV_MS_010101_05_004_008",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "ecf4d096356563ffb6db60c3117781a7.bundle"
+}

@@ -1,0 +1,372 @@
+{
+  "story_id": "ADV_CH_014001_01",
+  "text_asset_name": "Text_ADV_CH_014001_01",
+  "cue_sheet_name": "Voice_ADV_CH_014001_01",
+  "dialogue_count": 30,
+  "choice_count": 10,
+  "dialogues": [
+    {
+      "label": "ADV_CH_014001_01_01",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "はっ！",
+      "soundId": "VOICE_ADV_CH_014001_01_014_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_02",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……たっ！",
+      "soundId": "VOICE_ADV_CH_014001_01_014_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_03",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ここで右足から入って……はぁぁ！",
+      "soundId": "VOICE_ADV_CH_014001_01_014_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_04",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……ふう。今の連撃は使えそうだな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_05",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "精が出るね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_06",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "お疲れさま",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_07",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "先生、いたのか。<br>ちょっと自主練をな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_08",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ありがとう……っと、先生か。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_09",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "新しい連撃を思いついて、木人相手に試してたんだ。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_10",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "本当は対人がいいんだが<br>みんな忙しいみたいでな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_11",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "なかなかいい連撃だと思うんだが<br>所詮は木人が相手だ。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_12",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "実戦で役立つかは未知数だな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_13",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "なるほど",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_14",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "具体的にどんな技なの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_15",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "実際には、ここでこうやって……。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_16",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "例えば、こんなふうに攻撃してから……。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_17",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "この裏拳のあとが難しくてな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_18",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "そうだ先生、もうちょっとこっちに。<br>うん、その位置でいいかな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_19",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "はっ！　たっ！　せいっ！",
+      "soundId": "VOICE_ADV_CH_014001_01_014_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_20",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "……どうだろう？",
+      "soundId": "VOICE_ADV_CH_014001_01_014_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_21",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いい連撃だ",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_22",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "木人代わりにされた……",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_23",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "そうか、先生がそう言ってくれるのなら<br>もう少し研究してみよう。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_24",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "はは、すまない。<br>つい試してみたくなってな。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_25",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "今、新しい必殺技を考えているんだ。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_26",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "良かったら見てもらってもいいか？",
+      "soundId": "VOICE_ADV_CH_014001_01_014_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_27",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ん？　あぁ、職員室に行く途中だったのか。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_28",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "修行も大事だが無理はしないように",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_29",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "気にかけてくれて、ありがとう。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_014001_01_30",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "もう少しだけやったら帰ることにするよ。<br>さて、この技はと……。",
+      "soundId": "VOICE_ADV_CH_014001_01_014_023",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 11.933333347241097,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_01_05",
+      "message1": "精が出るね",
+      "label2": "ADV_CH_014001_01_06",
+      "message2": "お疲れさま"
+    },
+    {
+      "index": 1,
+      "time": 15.7000001251698,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 19.133333410819432,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 34.73333320419001,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_01_13",
+      "message1": "なるほど",
+      "label2": "ADV_CH_014001_01_14",
+      "message2": "具体的にどんな技なの？"
+    },
+    {
+      "index": 4,
+      "time": 37.766666666666666,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 41.533333555857396,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 55.2999999682109,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_014001_01_21",
+      "message1": "いい連撃だ",
+      "label2": "ADV_CH_014001_01_22",
+      "message2": "木人代わりにされた……"
+    },
+    {
+      "index": 7,
+      "time": 60.56666650772098,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 8,
+      "time": 65.29999974568702,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 9,
+      "time": 74.7333330313366,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_014001_01_28",
+      "message1": "修行も大事だが無理はしないように",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "1aae3efdbf0c3fe9862a79a58af1554f.bundle"
+}

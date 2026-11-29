@@ -1,0 +1,52 @@
+{
+  "0": {
+    "id": 400101,
+    "demon_box_stage_mst_id": 4001,
+    "name": "壱の匣",
+    "type": 0,
+    "unlock_cond_box_mst_id": 0,
+    "unlock_cond_quest_clear_count": 0,
+    "box_no": 3,
+    "rv": "0"
+  },
+  "1": {
+    "id": 400102,
+    "demon_box_stage_mst_id": 4001,
+    "name": "弐の匣",
+    "type": 0,
+    "unlock_cond_box_mst_id": 400101,
+    "unlock_cond_quest_clear_count": 2,
+    "box_no": 4,
+    "rv": "0"
+  },
+  "2": {
+    "id": 400103,
+    "demon_box_stage_mst_id": 4001,
+    "name": "参の匣",
+    "type": 0,
+    "unlock_cond_box_mst_id": 400102,
+    "unlock_cond_quest_clear_count": 2,
+    "box_no": 2,
+    "rv": "0"
+  },
+  "3": {
+    "id": 400104,
+    "demon_box_stage_mst_id": 4001,
+    "name": "肆の匣",
+    "type": 0,
+    "unlock_cond_box_mst_id": 400103,
+    "unlock_cond_quest_clear_count": 2,
+    "box_no": 5,
+    "rv": "0"
+  },
+  "4": {
+    "id": 400199,
+    "demon_box_stage_mst_id": 4001,
+    "name": "最後の匣",
+    "type": 1,
+    "unlock_cond_box_mst_id": 400104,
+    "unlock_cond_quest_clear_count": 2,
+    "box_no": 1,
+    "rv": "0"
+  }
+}

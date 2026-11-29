@@ -1,0 +1,327 @@
+{
+  "story_id": "ADV_TEST_001_03",
+  "text_asset_name": "Text_ADV_TEST_001_03",
+  "cue_sheet_name": "Voice_ADV_TEST_001_03",
+  "dialogue_count": 30,
+  "choice_count": 5,
+  "dialogues": [
+    {
+      "label": "ADV_XX_01_01_01",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "コーチ！　朝の練習メニュー終わりましたよ！<br>予定より早く終わっちゃいました。",
+      "soundId": "ADV_PRIVATE_01001_01001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_02",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "もっと練習メニューを増やそうかな……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "どんとこいですよ！　だって、憧れの<br>ＫＩＲＩＳＨＩＭＡで練習できるんですもん。",
+      "soundId": "ADV_PRIVATE_01001_01001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_04",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "それに、競技用のマシンにいくらでも乗れるんですよ！<br>もう毎日が楽しくってしょうがないです！",
+      "soundId": "ADV_PRIVATE_01001_01001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_05",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "マシンに乗れるんだったら、どんなきつい練習でも<br>楽しくできちゃいそうな気がしちゃいますね。",
+      "soundId": "ADV_PRIVATE_01001_01001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_06",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "というわけで、もうちょっとマシンに乗りたいです！",
+      "soundId": "ADV_PRIVATE_01001_01001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_07",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "このあとは、メンテナンスだよ……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_08",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "そんなぁ……でも、しょうがないですね！<br>メンテナンスもマシンにとって大事です！",
+      "soundId": "ADV_PRIVATE_01001_01001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_09",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "あそこにいるのは……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "あっ！　コーチ！　すみません……お願いしたいことがあったのを<br>忘れちゃってて……。",
+      "soundId": "ADV_PRIVATE_01001_01001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "わたしにコーチのことをもっと教えてほしいんです！",
+      "soundId": "ADV_PRIVATE_01001_01001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_12",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いいけど、どうして？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "実は、みちるセンパイの部屋にあった漫画に<br>仲間のことを深く知れば、絆が生まれる。",
+      "soundId": "ADV_PRIVATE_01001_01001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_14",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "絆が生まれればもっと強くなれるって……。",
+      "soundId": "ADV_PRIVATE_01001_01001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_15",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "それを見て、感動しちゃって……じゃなかった！",
+      "soundId": "ADV_PRIVATE_01001_01001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_16",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "とにかく！　コーチのことを教えてほしいんです！",
+      "soundId": "ADV_PRIVATE_01001_01001_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_17",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "えっと……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_18",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "あっ、そうですね。相手に何かを尋ねるときは<br>まず自分からですよね！",
+      "soundId": "ADV_PRIVATE_01001_01001_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_19",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "じゃあ、先にわたしのことを教えますから<br>そのあとで、コーチのこと教えてくださいね。",
+      "soundId": "ADV_PRIVATE_01001_01001_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_20",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いいよ。絆を深めて強くなろう。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "\"ありがとうございます。\tたくさん、わたしのことを知ってください！\"",
+      "soundId": "ADV_PRIVATE_01001_01001_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_22",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "はい！　じゃあ、改めて咲宮入華です。<br>出身はワダツミの内地です。",
+      "soundId": "ADV_PRIVATE_01001_01001_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_23",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "\"次は、家族構成とかかな？　　\t<br>えっと、お父さんとお母さんに、２歳下の妹がいます。\"",
+      "soundId": "ADV_PRIVATE_01001_01001_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_24",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "\"でも、最近、なんだか思春期みたいで\t少し冷めてるというか、<br>わたしよりも大人びてて。\"",
+      "soundId": "ADV_PRIVATE_01001_01001_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_25",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "とにかくわたしと違って、しっかりしてるというか<br>わたしよりよっぽど女の子らしい子ですね！",
+      "soundId": "ADV_PRIVATE_01001_01001_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_26",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "\"両親はちょっと心配性なのか\t毎日電話してきます……。\"",
+      "soundId": "ADV_PRIVATE_01001_01001_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_27",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "好きなことはマシンに乗ることと食べること！<br>それに……マシンに乗ることです！",
+      "soundId": "ADV_PRIVATE_01001_01001_021",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "大事なことなので２回言いました！",
+      "soundId": "ADV_PRIVATE_01001_01001_022",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "\"さあ、次はコーチの番です！\t<br>別に思いつかなかったわけじゃないんですよ？\"",
+      "soundId": "ADV_PRIVATE_01001_01001_023",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_XX_01_01_30",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "コーチの家族とか趣味とか、好きな物とか<br>いろいろ教えてくださいね。",
+      "soundId": "ADV_PRIVATE_01001_01001_024",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 7.799999777475993,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "もっと練習メニューを増やそうかな……。",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 30.966667127609252,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "このあとは、メンテナンスだよ……。",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 48.43333383401235,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "いいけど、どうして？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 64.36666711966197,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "えっと……。",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 75.63333365917207,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "いいよ。絆を深めて強くなろう。",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "8f033ffb716e585e9e3bfebfd72fd778.bundle"
+}

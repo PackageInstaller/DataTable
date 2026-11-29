@@ -1,0 +1,443 @@
+{
+  "story_id": "ADV_SC_HEBIJO_6_2",
+  "text_asset_name": "Text_ADV_SC_HEBIJO_6_2",
+  "cue_sheet_name": "Voice_ADV_MS_010601_05",
+  "dialogue_count": 48,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010601_05_01",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ただいま戻りました……。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_02",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "ずいぶん遅かったな。<br>だが、全員帰ってきたことは評価しよう。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_03",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "0",
+      "message": "すり傷に打ち身だらけ、本当にボロボロだ……。",
+      "soundId": "VOICE_ADV_MS_010601_05_022_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_04",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "巻物の数は……私と胡桃が２本、紅姫が１本<br>嘉神と凪は無しです。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_05",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ただ、途中でアクシデントがありまして<br>私の判断で争奪戦を中断しました。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_06",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "中断……どういうことだ？",
+      "soundId": "VOICE_ADV_MS_010601_05_021_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_07",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "0",
+      "message": "響は報告を続けて。<br>ボクは順番に診ていくから。",
+      "soundId": "VOICE_ADV_MS_010601_05_022_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_08",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "いいよ、こんなもん怪我のうちに入らねぇし。",
+      "soundId": "VOICE_ADV_MS_010601_05_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_09",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "0",
+      "message": "強がりはいいから、ちゃんと診せるんだ。",
+      "soundId": "VOICE_ADV_MS_010601_05_022_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_10",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "５人が無事でよかった",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_11",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010601_05_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_12",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_13",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "犬の仮面を被った襲撃者……。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_14",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "はい、紅姫と嘉神が襲われていたところに<br>私と胡桃、凪が合流。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_15",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "敵は一人でしたが<br>5人掛かりでも捕らえられませんでした。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_16",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "てっきり雅緋センセイがオレたちを<br>試そうとしてんのかと思ったけどよぉ。",
+      "soundId": "VOICE_ADV_MS_010601_05_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_17",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "あの野郎、大剣振り回して<br>オレたちを殺す気でいやがった。",
+      "soundId": "VOICE_ADV_MS_010601_05_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_18",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "それと……どういうわけか<br>紅姫さんに執着しているようでした。",
+      "soundId": "VOICE_ADV_MS_010601_05_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_19",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃんになんか言ってたよね〜。<br>「レアもの発見」とかどーとか？",
+      "soundId": "VOICE_ADV_MS_010601_05_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_20",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "レアもの……。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_21",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……私と目が合った時、そう言っていた。",
+      "soundId": "VOICE_ADV_MS_010601_05_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_22",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "なるほど。最初に断っておくが襲撃者は<br>私でもなければ、私や先生の手の者でもない。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_23",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "そして、お前たち全員と互角に戦えることから<br>その人物が忍であることは間違いないだろう。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_24",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "我が校の合宿中に起きた事件だ。<br>忍協会には私から報告しておく……以上だ。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_25",
+      "name": "選択肢",
+      "charaID": "0",
+      "icon": "0",
+      "message": "預かっていた私物をメンバーに返す",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "やったー、久しぶりのスマホ！",
+      "soundId": "VOICE_ADV_MS_010601_05_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_27",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（通知……これは祈のメッセージか）",
+      "soundId": "VOICE_ADV_MS_010601_05_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_28",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（パンケーキの写真か……元気そうで良かった）",
+      "soundId": "VOICE_ADV_MS_010601_05_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_29",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ふふっ……嘉神、スリリングな合宿だったな。",
+      "soundId": "VOICE_ADV_MS_010601_05_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_30",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "殺されかけといてスリリング！？　<br>紅ちゃん、情緒バグってない？",
+      "soundId": "VOICE_ADV_MS_010601_05_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_31",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "……さて、これをもって合宿は終了だが<br>最後に大切な話がある。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_32",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "この合宿の目的は、「最後まで生き残ること」……<br>そう伝えたはずだ。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_33",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "だが、私にはもうひとつ狙いがあった。<br>メンバーが互いに協力し合うことだ。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_34",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "いがみ合っていたお前たちも<br>この合宿を通じて、それを理解できたかと思う。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_35",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "よって、近く開催される最強の忍チームを決める大会……<br>シノビマスターズへ参加してもらう。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_36",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "大会開催まで引き続き、修行に励め。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_37",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "シノビマスターズ……ってことは<br>これからガンガン戦えんのか！　やったぜ！",
+      "soundId": "VOICE_ADV_MS_010601_05_004_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_38",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "思う存分、姉さんの力を見せられますね。",
+      "soundId": "VOICE_ADV_MS_010601_05_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_39",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、忍の大会だって！　絶対そういうの好きでしょ？",
+      "soundId": "VOICE_ADV_MS_010601_05_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_40",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ああ、ワクワクしてくるな。",
+      "soundId": "VOICE_ADV_MS_010601_05_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_41",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "（……もしあの襲撃者が同じ忍なら、出場するのだろうか？）",
+      "soundId": "VOICE_ADV_MS_010601_05_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_42",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "では、大会まで引き続き、学校で合同訓練を行う。<br>ひとまず今日は各々しっかりと休め。",
+      "soundId": "VOICE_ADV_MS_010601_05_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_43",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（はぁ……勝手に争奪戦を中断したけど<br>怒られずに済んで良かったぁ……）",
+      "soundId": "VOICE_ADV_MS_010601_05_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_44",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "では、解散！",
+      "soundId": "VOICE_ADV_MS_010601_05_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_45",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010601_05_021_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_46",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "0",
+      "message": "雅緋、どうかした？",
+      "soundId": "VOICE_ADV_MS_010601_05_022_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_47",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "……いや、何でもない。<br>（……犬の仮面……犬、か……）",
+      "soundId": "VOICE_ADV_MS_010601_05_021_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010601_05_48",
+      "name": "雅緋",
+      "charaID": "101021",
+      "icon": "0",
+      "message": "（そして紅姫が持つ赤い目……やはり何かあるのか）",
+      "soundId": "VOICE_ADV_MS_010601_05_021_016",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "d56bd6a7fa8119a00a1813326aee896c.bundle"
+}

@@ -1,0 +1,4394 @@
+{
+  "0": {
+    "id": 101001100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "1": {
+    "id": 101001200001,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "2": {
+    "id": 101001200002,
+    "name": "蛇閃穿",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "3": {
+    "id": 101001300001,
+    "name": "陰の型・篠蛇",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "4": {
+    "id": 101002100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "5": {
+    "id": 101002200001,
+    "name": "根音「雀蜂」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "6": {
+    "id": 101002200002,
+    "name": "根音「鈴鳴」",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "7": {
+    "id": 101002300001,
+    "name": "和音「啄木鳥」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "8": {
+    "id": 101006100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "9": {
+    "id": 101006200001,
+    "name": "翠翔",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "10": {
+    "id": 101006200002,
+    "name": "翠閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "11": {
+    "id": 101006300001,
+    "name": "天華一閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "12": {
+    "id": 101011100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "13": {
+    "id": 101011200001,
+    "name": "テンペスタ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "14": {
+    "id": 101011200002,
+    "name": "ラーフィカ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "15": {
+    "id": 101011300001,
+    "name": "トレンツィアーレ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "16": {
+    "id": 101012100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "17": {
+    "id": 101012200001,
+    "name": "ソンブル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "18": {
+    "id": 101012200002,
+    "name": "オブスキュラ",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "19": {
+    "id": 101012300001,
+    "name": "ティレノワール",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "20": {
+    "id": 101015100001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "21": {
+    "id": 101015200001,
+    "name": "アクロキャット",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "22": {
+    "id": 101015200002,
+    "name": "キャットスクラッチ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "23": {
+    "id": 101015300001,
+    "name": "ニャルティメットスクランブル",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "24": {
+    "id": 1010010011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "25": {
+    "id": 1010010012,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "26": {
+    "id": 1010010013,
+    "name": "蛇閃穿",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "27": {
+    "id": 1010010014,
+    "name": "陽の型・散臥蛇",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "28": {
+    "id": 1010010021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "29": {
+    "id": 1010010022,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "30": {
+    "id": 1010010023,
+    "name": "蛇閃穿",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "31": {
+    "id": 1010010024,
+    "name": "陽の型・散臥蛇",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "32": {
+    "id": 1010020011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "33": {
+    "id": 1010020012,
+    "name": "根音「雀蜂」",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "34": {
+    "id": 1010020013,
+    "name": "根音「鈴鳴」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "35": {
+    "id": 1010020014,
+    "name": "和音「葉突」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "36": {
+    "id": 1010020021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "37": {
+    "id": 1010020022,
+    "name": "根音「雀蜂」",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "38": {
+    "id": 1010020023,
+    "name": "根音「鈴鳴」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "39": {
+    "id": 1010020024,
+    "name": "和音「葉突」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "40": {
+    "id": 1010030011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "41": {
+    "id": 1010030012,
+    "name": "Blau Schlag",
+    "icon": 9,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "42": {
+    "id": 1010030013,
+    "name": "Weiss Wand",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "43": {
+    "id": 1010030014,
+    "name": "Zermalmen",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "44": {
+    "id": 1010030021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "45": {
+    "id": 1010030022,
+    "name": "Blau Schlag",
+    "icon": 9,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "46": {
+    "id": 1010030023,
+    "name": "Weiss Wand",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "47": {
+    "id": 1010030024,
+    "name": "Zermalmen",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "48": {
+    "id": 1010040011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "49": {
+    "id": 1010040012,
+    "name": "砕けちまえ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "50": {
+    "id": 1010040013,
+    "name": "潰してやんよ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "51": {
+    "id": 1010040014,
+    "name": "刻んでやるよ！！！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "52": {
+    "id": 1010040021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "53": {
+    "id": 1010040022,
+    "name": "砕けちまえ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "54": {
+    "id": 1010040023,
+    "name": "潰してやんよ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "55": {
+    "id": 1010040024,
+    "name": "刻んでやるよ！！！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "56": {
+    "id": 1010050011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "57": {
+    "id": 1010050012,
+    "name": "ラピッドショット",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "58": {
+    "id": 1010050013,
+    "name": "ワインドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "59": {
+    "id": 1010050014,
+    "name": "クイックバレット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "60": {
+    "id": 1010050021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "61": {
+    "id": 1010050022,
+    "name": "ラピッドショット",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "62": {
+    "id": 1010050023,
+    "name": "ワインドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "63": {
+    "id": 1010050024,
+    "name": "クイックバレット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "64": {
+    "id": 1010060011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "65": {
+    "id": 1010060012,
+    "name": "翠翔",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "66": {
+    "id": 1010060013,
+    "name": "翠閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "67": {
+    "id": 1010060014,
+    "name": "殘凶",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "68": {
+    "id": 1010060021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "69": {
+    "id": 1010060022,
+    "name": "翠翔",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "70": {
+    "id": 1010060023,
+    "name": "翠閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "71": {
+    "id": 1010060024,
+    "name": "殘凶",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "72": {
+    "id": 1010070011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "73": {
+    "id": 1010070012,
+    "name": "火華",
+    "icon": 6,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "74": {
+    "id": 1010070013,
+    "name": "燕落",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "75": {
+    "id": 1010070014,
+    "name": "火離流・旭薙",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "76": {
+    "id": 1010070021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "77": {
+    "id": 1010070022,
+    "name": "火華",
+    "icon": 6,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "78": {
+    "id": 1010070023,
+    "name": "燕落",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "79": {
+    "id": 1010070024,
+    "name": "火離流・旭薙",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "80": {
+    "id": 1010080011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "81": {
+    "id": 1010080012,
+    "name": "桜舞",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "82": {
+    "id": 1010080013,
+    "name": "光蝶乱",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "83": {
+    "id": 1010080014,
+    "name": "華閃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "84": {
+    "id": 1010080021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "85": {
+    "id": 1010080022,
+    "name": "桜舞",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "86": {
+    "id": 1010080023,
+    "name": "光蝶乱",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "87": {
+    "id": 1010080024,
+    "name": "華閃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "88": {
+    "id": 1010090011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "89": {
+    "id": 1010090012,
+    "name": "旋風刃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "90": {
+    "id": 1010090013,
+    "name": "疾風車",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "91": {
+    "id": 1010090014,
+    "name": "斬迅・朧断",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "92": {
+    "id": 1010090021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "93": {
+    "id": 1010090022,
+    "name": "旋風刃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "94": {
+    "id": 1010090023,
+    "name": "疾風車",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "95": {
+    "id": 1010090024,
+    "name": "斬迅・朧断",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "96": {
+    "id": 1010100011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "97": {
+    "id": 1010100012,
+    "name": "お邪魔しま～す！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "98": {
+    "id": 1010100013,
+    "name": "柿爆弾！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "99": {
+    "id": 1010100014,
+    "name": "三段落ちだぜ～",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "100": {
+    "id": 1010100021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "101": {
+    "id": 1010100022,
+    "name": "お邪魔しま～す！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "102": {
+    "id": 1010100023,
+    "name": "柿爆弾！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "103": {
+    "id": 1010100024,
+    "name": "三段落ちだぜ～",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "104": {
+    "id": 1010110011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "105": {
+    "id": 1010110012,
+    "name": "テンペスタ",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "106": {
+    "id": 1010110013,
+    "name": "ラーフィカ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "107": {
+    "id": 1010110014,
+    "name": "ピオッジェッラ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "108": {
+    "id": 1010110021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "109": {
+    "id": 1010110022,
+    "name": "テンペスタ",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "110": {
+    "id": 1010110023,
+    "name": "ラーフィカ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "111": {
+    "id": 1010110024,
+    "name": "ピオッジェッラ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "112": {
+    "id": 1010120011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "113": {
+    "id": 1010120012,
+    "name": "ソンブル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "114": {
+    "id": 1010120013,
+    "name": "オブスキュラ",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "115": {
+    "id": 1010120014,
+    "name": "エリュプシヨン",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "116": {
+    "id": 1010120021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "117": {
+    "id": 1010120022,
+    "name": "ソンブル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "118": {
+    "id": 1010120023,
+    "name": "オブスキュラ",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "119": {
+    "id": 1010120024,
+    "name": "エリュプシヨン",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "120": {
+    "id": 1010130011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "121": {
+    "id": 1010130012,
+    "name": "爪闇舞",
+    "icon": 6,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "122": {
+    "id": 1010130013,
+    "name": "リフレクションバースト",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "123": {
+    "id": 1010130014,
+    "name": "サイレントクロー",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "124": {
+    "id": 1010130021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "125": {
+    "id": 1010130022,
+    "name": "爪闇舞",
+    "icon": 6,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "126": {
+    "id": 1010130023,
+    "name": "リフレクションバースト",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "127": {
+    "id": 1010130024,
+    "name": "サイレントクロー",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "128": {
+    "id": 1010140011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "129": {
+    "id": 1010140012,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "130": {
+    "id": 1010140013,
+    "name": "百烈翔",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "131": {
+    "id": 1010140014,
+    "name": "撃烈天打",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "132": {
+    "id": 1010140021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "133": {
+    "id": 1010140022,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "134": {
+    "id": 1010140023,
+    "name": "百烈翔",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "135": {
+    "id": 1010140024,
+    "name": "撃烈天打",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "136": {
+    "id": 1010150011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "137": {
+    "id": 1010150012,
+    "name": "アクロキャット",
+    "icon": 7,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "138": {
+    "id": 1010150013,
+    "name": "キャットスクラッチ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "139": {
+    "id": 1010150014,
+    "name": "キャットチェーンコンボ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "140": {
+    "id": 1010150021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "141": {
+    "id": 1010150022,
+    "name": "アクロキャット",
+    "icon": 7,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "142": {
+    "id": 1010150023,
+    "name": "キャットスクラッチ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "143": {
+    "id": 1010150024,
+    "name": "キャットチェーンコンボ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "144": {
+    "id": 2010010011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "145": {
+    "id": 2010010012,
+    "name": "蛇腹舞",
+    "icon": 10,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "146": {
+    "id": 2010010013,
+    "name": "蛇閃穿",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "147": {
+    "id": 2010010014,
+    "name": "陰の型・篠蛇",
+    "icon": 10,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "148": {
+    "id": 2010020011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "149": {
+    "id": 2010020012,
+    "name": "根音「雀蜂」",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "150": {
+    "id": 2010020013,
+    "name": "根音「鈴鳴」",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "151": {
+    "id": 2010020014,
+    "name": "和音「啄木鳥」",
+    "icon": 8,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "152": {
+    "id": 2010030011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "153": {
+    "id": 2010030012,
+    "name": "Blau Schlag",
+    "icon": 6,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "154": {
+    "id": 2010030013,
+    "name": "Weiss Wand",
+    "icon": 8,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "155": {
+    "id": 2010030014,
+    "name": "verprügeln",
+    "icon": 7,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "156": {
+    "id": 2010040011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "157": {
+    "id": 2010040012,
+    "name": "砕けちまえ！",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "158": {
+    "id": 2010040013,
+    "name": "潰してやんよ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "159": {
+    "id": 2010040014,
+    "name": "ブチ抜くぜ！！！",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "160": {
+    "id": 2010050011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "161": {
+    "id": 2010050012,
+    "name": "ラピッドショット",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "162": {
+    "id": 2010050013,
+    "name": "ワインドショット",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "163": {
+    "id": 2010050014,
+    "name": "バウンサーバレット",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "164": {
+    "id": 2010060011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "165": {
+    "id": 2010060012,
+    "name": "翠翔",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "166": {
+    "id": 2010060013,
+    "name": "翠閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "167": {
+    "id": 2010060014,
+    "name": "天華一閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "168": {
+    "id": 2010070011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "169": {
+    "id": 2010070012,
+    "name": "火華",
+    "icon": 7,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "170": {
+    "id": 2010070013,
+    "name": "燕落",
+    "icon": 7,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "171": {
+    "id": 2010070014,
+    "name": "火離流・火燕返",
+    "icon": 8,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "172": {
+    "id": 2010080011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "173": {
+    "id": 2010080012,
+    "name": "桜舞",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "174": {
+    "id": 2010080013,
+    "name": "光蝶乱",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "175": {
+    "id": 2010080014,
+    "name": "天之川",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "176": {
+    "id": 2010090011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "177": {
+    "id": 2010090012,
+    "name": "旋風刃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "178": {
+    "id": 2010090013,
+    "name": "疾風車",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "179": {
+    "id": 2010090014,
+    "name": "暗刃・双輪",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "180": {
+    "id": 2010100011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "181": {
+    "id": 2010100012,
+    "name": "お邪魔しま～す！",
+    "icon": 10,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "182": {
+    "id": 2010100013,
+    "name": "柿爆弾！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "183": {
+    "id": 2010100014,
+    "name": "いくぜホームラン！",
+    "icon": 10,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "184": {
+    "id": 2010110011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "185": {
+    "id": 2010110012,
+    "name": "テンペスタ",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "186": {
+    "id": 2010110013,
+    "name": "ラーフィカ",
+    "icon": 9,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "187": {
+    "id": 2010110014,
+    "name": "トレンツィアーレ",
+    "icon": 9,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "188": {
+    "id": 2010110021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "189": {
+    "id": 2010110022,
+    "name": "テンペスタ",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "190": {
+    "id": 2010110023,
+    "name": "ラーフィカ",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "191": {
+    "id": 2010110024,
+    "name": "トレンツィアーレ",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "192": {
+    "id": 2010120011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "193": {
+    "id": 2010120012,
+    "name": "ソンブル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "194": {
+    "id": 2010120013,
+    "name": "オブスキュラ",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "195": {
+    "id": 2010120014,
+    "name": "ティレノワール",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "196": {
+    "id": 2010130011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "197": {
+    "id": 2010130012,
+    "name": "爪闇舞",
+    "icon": 6,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "198": {
+    "id": 2010130013,
+    "name": "リフレクションバースト",
+    "icon": 9,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "199": {
+    "id": 2010130014,
+    "name": "サンライズバースト",
+    "icon": 9,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "200": {
+    "id": 2010140011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "201": {
+    "id": 2010140012,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "202": {
+    "id": 2010140013,
+    "name": "百烈翔",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "203": {
+    "id": 2010140014,
+    "name": "破邪閃巧砲",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "204": {
+    "id": 2010150011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "205": {
+    "id": 2010150012,
+    "name": "アクロキャット",
+    "icon": 6,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "206": {
+    "id": 2010150013,
+    "name": "キャットスクラッチ",
+    "icon": 6,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "207": {
+    "id": 2010150014,
+    "name": "ニャルティメットスクランブル",
+    "icon": 6,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "208": {
+    "id": 3010010011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "209": {
+    "id": 3010010012,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "210": {
+    "id": 3010010013,
+    "name": "蛇閃穿",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "211": {
+    "id": 3010010014,
+    "name": "陽の型・牙蛇天塞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "212": {
+    "id": 3010020011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "213": {
+    "id": 3010020012,
+    "name": "根音「雀蜂」",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "214": {
+    "id": 3010020013,
+    "name": "根音「鈴鳴」",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "215": {
+    "id": 3010020014,
+    "name": "和音「捻縛」",
+    "icon": 6,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "216": {
+    "id": 3010030011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "217": {
+    "id": 3010030012,
+    "name": "Blau Schlag",
+    "icon": 6,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "218": {
+    "id": 3010030013,
+    "name": "Weiss Wand",
+    "icon": 9,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "219": {
+    "id": 3010030014,
+    "name": "Windhose",
+    "icon": 9,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "220": {
+    "id": 3010040011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "221": {
+    "id": 3010040012,
+    "name": "砕けちまえ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "222": {
+    "id": 3010040013,
+    "name": "潰してやんよ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "223": {
+    "id": 3010040014,
+    "name": "爆ぜやがれ！！！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "224": {
+    "id": 3010050011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "225": {
+    "id": 3010050012,
+    "name": "ラピッドショット",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "226": {
+    "id": 3010050013,
+    "name": "ワインドショット",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "227": {
+    "id": 3010050014,
+    "name": "シューティングアサルト",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "228": {
+    "id": 3010060011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "229": {
+    "id": 3010060012,
+    "name": "翠翔",
+    "icon": 10,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "230": {
+    "id": 3010060013,
+    "name": "翠閃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "231": {
+    "id": 3010060014,
+    "name": "晴靄鷹閃",
+    "icon": 10,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "232": {
+    "id": 3010070011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "233": {
+    "id": 3010070012,
+    "name": "火華",
+    "icon": 6,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "234": {
+    "id": 3010070013,
+    "name": "燕落",
+    "icon": 6,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "235": {
+    "id": 3010070014,
+    "name": "火離流・朱獄",
+    "icon": 6,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "236": {
+    "id": 3010080011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "237": {
+    "id": 3010080012,
+    "name": "桜舞",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "238": {
+    "id": 3010080013,
+    "name": "光蝶乱",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "239": {
+    "id": 3010080014,
+    "name": "桜光の舞",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "240": {
+    "id": 3010090011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "241": {
+    "id": 3010090012,
+    "name": "旋風刃",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "242": {
+    "id": 3010090013,
+    "name": "疾風車",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "243": {
+    "id": 3010090014,
+    "name": "闇陣・鎌鼬",
+    "icon": 10,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "244": {
+    "id": 3010100011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "245": {
+    "id": 3010100012,
+    "name": "お邪魔しま～す！",
+    "icon": 9,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "246": {
+    "id": 3010100013,
+    "name": "柿爆弾！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "247": {
+    "id": 3010100014,
+    "name": "いっちょやりますか！",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "248": {
+    "id": 3010110011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "249": {
+    "id": 3010110012,
+    "name": "テンペスタ",
+    "icon": 9,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "250": {
+    "id": 3010110013,
+    "name": "ラーフィカ",
+    "icon": 8,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "251": {
+    "id": 3010110014,
+    "name": "アルヴィオーネ",
+    "icon": 7,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "252": {
+    "id": 3010120011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "253": {
+    "id": 3010120012,
+    "name": "ソンブル",
+    "icon": 10,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "254": {
+    "id": 3010120013,
+    "name": "オブスキュラ",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "255": {
+    "id": 3010120014,
+    "name": "セジュルデモル",
+    "icon": 10,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "256": {
+    "id": 3010130011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "257": {
+    "id": 3010130012,
+    "name": "爪闇舞",
+    "icon": 9,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "258": {
+    "id": 3010130013,
+    "name": "リフレクションバースト",
+    "icon": 8,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "259": {
+    "id": 3010130014,
+    "name": "審判の隻眼",
+    "icon": 7,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "260": {
+    "id": 3010140011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "261": {
+    "id": 3010140012,
+    "name": "旋滅",
+    "icon": 10,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "262": {
+    "id": 3010140013,
+    "name": "百烈翔",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "263": {
+    "id": 3010140014,
+    "name": "砕牙改・螺旋吼",
+    "icon": 10,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "264": {
+    "id": 3010150011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "265": {
+    "id": 3010150012,
+    "name": "アクロキャット",
+    "icon": 7,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "266": {
+    "id": 3010150013,
+    "name": "キャットスクラッチ",
+    "icon": 7,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "267": {
+    "id": 3010150014,
+    "name": "ワイルドキャットブレイジング",
+    "icon": 7,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 1,
+    "rv": "0"
+  },
+  "268": {
+    "id": 1901999100011,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "269": {
+    "id": 1901999200011,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "270": {
+    "id": 1901999200012,
+    "name": "十字切り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "271": {
+    "id": 1901999100021,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "272": {
+    "id": 1901999200021,
+    "name": "突進突き",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "273": {
+    "id": 1901999200022,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "274": {
+    "id": 1901999100031,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "275": {
+    "id": 1901999200031,
+    "name": "叩きつける",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "276": {
+    "id": 1901999200032,
+    "name": "岩盤割り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "277": {
+    "id": 190100100010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "278": {
+    "id": 190100100020001,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "279": {
+    "id": 190100100020002,
+    "name": "蛇腹舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "280": {
+    "id": 190100100030001,
+    "name": "陰の型・篠蛇",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "281": {
+    "id": 190100200010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "282": {
+    "id": 190100200020001,
+    "name": "根音「雀蜂」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "283": {
+    "id": 190100200020002,
+    "name": "根音「雀蜂」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "284": {
+    "id": 190100200030001,
+    "name": "和音「啄木鳥」",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "285": {
+    "id": 190100300010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "286": {
+    "id": 190100300010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "287": {
+    "id": 190100300020001,
+    "name": "Blau Schlag",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "288": {
+    "id": 190100300020002,
+    "name": "Blau Schlag",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "289": {
+    "id": 190100300020003,
+    "name": "Blau Schlag",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "290": {
+    "id": 190100300020004,
+    "name": "Blau Schlag",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "291": {
+    "id": 190100300030001,
+    "name": "verprügeln",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "292": {
+    "id": 190100300030002,
+    "name": "verprügeln",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "293": {
+    "id": 190100400010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "294": {
+    "id": 190100400020001,
+    "name": "砕けちまえ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "295": {
+    "id": 190100400020002,
+    "name": "砕けちまえ！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "296": {
+    "id": 190100400030001,
+    "name": "ブチ抜くぜ！！！",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "297": {
+    "id": 190100500010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "298": {
+    "id": 190100500010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "299": {
+    "id": 190100500020001,
+    "name": "ラピッドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "300": {
+    "id": 190100500020002,
+    "name": "ラピッドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "301": {
+    "id": 190100500020003,
+    "name": "ラピッドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "302": {
+    "id": 190100500020004,
+    "name": "ラピッドショット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "303": {
+    "id": 190100500030001,
+    "name": "バウンサーバレット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "304": {
+    "id": 190100500030002,
+    "name": "バウンサーバレット",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "305": {
+    "id": 190100700010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "306": {
+    "id": 190100700020001,
+    "name": "火華",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "307": {
+    "id": 190100700020002,
+    "name": "火華",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "308": {
+    "id": 190100700030001,
+    "name": "火離流・火燕返",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "309": {
+    "id": 190100900010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "310": {
+    "id": 190100900020001,
+    "name": "旋風刃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "311": {
+    "id": 190100900020002,
+    "name": "旋風刃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "312": {
+    "id": 190100900030001,
+    "name": "暗刃・双輪",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "313": {
+    "id": 190101100010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "314": {
+    "id": 190101100020001,
+    "name": "ラーフィカ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "315": {
+    "id": 190101100030001,
+    "name": "アルヴィオーネ",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "316": {
+    "id": 190101200010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "317": {
+    "id": 190101200020001,
+    "name": "ソンブル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "318": {
+    "id": 190101200030001,
+    "name": "セジュルデモル",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "319": {
+    "id": 190101300010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "320": {
+    "id": 190101300010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "321": {
+    "id": 190101300020001,
+    "name": "爪闇舞",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "322": {
+    "id": 190101300020002,
+    "name": "爪闇舞",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "323": {
+    "id": 190101300020003,
+    "name": "リフレクションバースト",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "324": {
+    "id": 190101300030001,
+    "name": "サンライズバースト",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "325": {
+    "id": 190101300030002,
+    "name": "審判の隻眼",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "326": {
+    "id": 190101400010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "327": {
+    "id": 190101400010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "328": {
+    "id": 190101400020001,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "329": {
+    "id": 190101400020002,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "330": {
+    "id": 190101400020003,
+    "name": "旋滅",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "331": {
+    "id": 190101400030001,
+    "name": "破邪閃巧砲",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "332": {
+    "id": 190101400030002,
+    "name": "砕牙改・螺旋吼",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "333": {
+    "id": 190101500010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "334": {
+    "id": 190101500020001,
+    "name": "キャットスクラッチ",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "335": {
+    "id": 190101500030001,
+    "name": "ワイルドキャットブレイジング",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "336": {
+    "id": 190190200010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "337": {
+    "id": 190190200010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "338": {
+    "id": 190190200020001,
+    "name": "jfjw9rupfrkj3p93r",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "339": {
+    "id": 190190200020002,
+    "name": "jfjw9rupfrkj3p93r",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "340": {
+    "id": 190190200030001,
+    "name": "eax92kwrbnga",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "341": {
+    "id": 190199901010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "342": {
+    "id": 190199901010002,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "343": {
+    "id": 190199901010003,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "344": {
+    "id": 190199901020001,
+    "name": "十字切り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "345": {
+    "id": 190199901020002,
+    "name": "十字切り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "346": {
+    "id": 190199902010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "347": {
+    "id": 190199902010002,
+    "name": "突進突き",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "348": {
+    "id": 190199902010003,
+    "name": "突進突き",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "349": {
+    "id": 190199902020001,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "350": {
+    "id": 190199902020002,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "351": {
+    "id": 190199903010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "352": {
+    "id": 190199903010002,
+    "name": "叩きつける",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "353": {
+    "id": 190199903010003,
+    "name": "叩きつける",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "354": {
+    "id": 190199903020001,
+    "name": "岩盤割り",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "355": {
+    "id": 190199903020002,
+    "name": "岩盤割り",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "356": {
+    "id": 190199904010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "357": {
+    "id": 190199904010002,
+    "name": "接射",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "358": {
+    "id": 190199904010003,
+    "name": "接射",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "359": {
+    "id": 190199904020001,
+    "name": "矢武雨",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "360": {
+    "id": 190199904020002,
+    "name": "矢武雨",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "361": {
+    "id": 190199905010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "362": {
+    "id": 190199905010002,
+    "name": "乱れ打ち",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "363": {
+    "id": 190199905010003,
+    "name": "乱れ打ち",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "364": {
+    "id": 190199905020001,
+    "name": "衝撃波",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "365": {
+    "id": 190199905020002,
+    "name": "衝撃波",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "366": {
+    "id": 190199801010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "367": {
+    "id": 190199801010002,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "368": {
+    "id": 190199801010003,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "369": {
+    "id": 190199801020001,
+    "name": "十字切り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "370": {
+    "id": 190199801020002,
+    "name": "十字切り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "371": {
+    "id": 190199802010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "372": {
+    "id": 190199802010002,
+    "name": "突進突き",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "373": {
+    "id": 190199802010003,
+    "name": "突進突き",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "374": {
+    "id": 190199802020001,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "375": {
+    "id": 190199802020002,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 2,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "376": {
+    "id": 190199803010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "377": {
+    "id": 190199803010002,
+    "name": "叩きつける",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "378": {
+    "id": 190199803010003,
+    "name": "叩きつける",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "379": {
+    "id": 190199803020001,
+    "name": "岩盤割り",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "380": {
+    "id": 190199803020002,
+    "name": "岩盤割り",
+    "icon": 1,
+    "attribute1": 3,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "381": {
+    "id": 190199804010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "382": {
+    "id": 190199804010002,
+    "name": "接射",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "383": {
+    "id": 190199804010003,
+    "name": "接射",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "384": {
+    "id": 190199804020001,
+    "name": "矢武雨",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "385": {
+    "id": 190199804020002,
+    "name": "矢武雨",
+    "icon": 1,
+    "attribute1": 4,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "386": {
+    "id": 190199805010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "387": {
+    "id": 190199805010002,
+    "name": "乱れ打ち",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "388": {
+    "id": 190199805010003,
+    "name": "乱れ打ち",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "389": {
+    "id": 190199805020001,
+    "name": "衝撃波",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "390": {
+    "id": 190199805020002,
+    "name": "衝撃波",
+    "icon": 1,
+    "attribute1": 5,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "391": {
+    "id": 600102101010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "392": {
+    "id": 600102101020001,
+    "name": "怨嗟之蒼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "393": {
+    "id": 600102101020002,
+    "name": "怨嗟之蒼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "394": {
+    "id": 600102101020003,
+    "name": "怨嗟之蒼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "395": {
+    "id": 600102101020004,
+    "name": "怨嗟之蒼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "396": {
+    "id": 600102101020005,
+    "name": "怨嗟之蒼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "397": {
+    "id": 600102101030001,
+    "name": "鏖殺之獣",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "398": {
+    "id": 600102101030002,
+    "name": "鏖殺之獣",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "399": {
+    "id": 600102601010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "400": {
+    "id": 600102601020001,
+    "name": "発凶",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "401": {
+    "id": 600102601020002,
+    "name": "発凶",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "402": {
+    "id": 600102601020003,
+    "name": "発凶",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "403": {
+    "id": 600102601020004,
+    "name": "発凶",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "404": {
+    "id": 600102601020005,
+    "name": "発凶",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "405": {
+    "id": 600102601030001,
+    "name": "拒絶",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "406": {
+    "id": 600102601030002,
+    "name": "拒絶",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "407": {
+    "id": 600102201010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "408": {
+    "id": 600102201020001,
+    "name": "電迅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "409": {
+    "id": 600102201020002,
+    "name": "電迅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "410": {
+    "id": 600102201020003,
+    "name": "電迅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "411": {
+    "id": 600102201020004,
+    "name": "電迅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "412": {
+    "id": 600102201020005,
+    "name": "電迅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "413": {
+    "id": 600102201030001,
+    "name": "雷狐",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "414": {
+    "id": 600102201030002,
+    "name": "雷狐",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "415": {
+    "id": 600102701010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "416": {
+    "id": 600102701020001,
+    "name": "払暁",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "417": {
+    "id": 600102701020002,
+    "name": "払暁",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "418": {
+    "id": 600102701020003,
+    "name": "払暁",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "419": {
+    "id": 600102701020004,
+    "name": "払暁",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "420": {
+    "id": 600102701020005,
+    "name": "払暁",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "421": {
+    "id": 600102701030001,
+    "name": "諧謔葬",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "422": {
+    "id": 600102701030002,
+    "name": "諧謔葬",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "423": {
+    "id": 600102801010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "424": {
+    "id": 600102801020001,
+    "name": "会稽五光",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "425": {
+    "id": 600102801020002,
+    "name": "会稽五光",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "426": {
+    "id": 600102801020003,
+    "name": "会稽五光",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "427": {
+    "id": 600102801020004,
+    "name": "会稽五光",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "428": {
+    "id": 600102801020005,
+    "name": "会稽五光",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "429": {
+    "id": 600102801030001,
+    "name": "乱逆円舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "430": {
+    "id": 600102801030002,
+    "name": "乱逆円舞",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "431": {
+    "id": 700100501010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "432": {
+    "id": 700100501010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "433": {
+    "id": 700100501010003,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "434": {
+    "id": 700100501020001,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "435": {
+    "id": 700100501020002,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "436": {
+    "id": 700100501050001,
+    "name": "追い風",
+    "icon": 2,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "437": {
+    "id": 700100501050002,
+    "name": "追い風",
+    "icon": 2,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "438": {
+    "id": 700100501060001,
+    "name": "向かい風",
+    "icon": 3,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "439": {
+    "id": 700100502010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "440": {
+    "id": 700100502010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "441": {
+    "id": 700100502010003,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "442": {
+    "id": 700100502020001,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "443": {
+    "id": 700100502020002,
+    "name": "薙ぎ払い",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "444": {
+    "id": 700100502050001,
+    "name": "追い風",
+    "icon": 2,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "445": {
+    "id": 700100502050002,
+    "name": "追い風",
+    "icon": 2,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "446": {
+    "id": 700100502060001,
+    "name": "向かい風",
+    "icon": 3,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "447": {
+    "id": 700100701010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "448": {
+    "id": 700100701010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "449": {
+    "id": 700100701010003,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "450": {
+    "id": 700100701020001,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "451": {
+    "id": 700100701020002,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "452": {
+    "id": 700100701020003,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "453": {
+    "id": 700100701020004,
+    "name": "回転斬り",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "454": {
+    "id": 700100901010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "455": {
+    "id": 700100901010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "456": {
+    "id": 700100901010003,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "457": {
+    "id": 700100901020001,
+    "name": "体当たり",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "458": {
+    "id": 700100901020002,
+    "name": "体当たり",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "459": {
+    "id": 700100901020003,
+    "name": "体当たり",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "460": {
+    "id": 700100901060001,
+    "name": "おどろかす",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "461": {
+    "id": 700100901060002,
+    "name": "おどろかす",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "462": {
+    "id": 700100901060003,
+    "name": "おどろかす",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "463": {
+    "id": 700100901060004,
+    "name": "おどろかす",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "464": {
+    "id": 700101001010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "465": {
+    "id": 700101001020001,
+    "name": "振り下ろし",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "466": {
+    "id": 700101001050001,
+    "name": "雄叫び",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "467": {
+    "id": 700101001060001,
+    "name": "絶叫",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "468": {
+    "id": 700101101010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "469": {
+    "id": 700101101020001,
+    "name": "振り下ろし",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "470": {
+    "id": 700101101050001,
+    "name": "雄叫び",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "471": {
+    "id": 700101101060001,
+    "name": "絶叫",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "472": {
+    "id": 700101201010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "473": {
+    "id": 700101201010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "474": {
+    "id": 700101201050001,
+    "name": "警戒",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "475": {
+    "id": 700101201060001,
+    "name": "威嚇",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "476": {
+    "id": 700101202010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "477": {
+    "id": 700101202010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "478": {
+    "id": 700101202050001,
+    "name": "警戒",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "479": {
+    "id": 700101202060001,
+    "name": "威嚇",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "480": {
+    "id": 700101203010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "481": {
+    "id": 700101203010002,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "482": {
+    "id": 700101203050001,
+    "name": "警戒",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "483": {
+    "id": 700101203060001,
+    "name": "威嚇",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "484": {
+    "id": 800100101010001,
+    "name": "通常攻撃",
+    "icon": 1,
+    "attribute1": 1,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "485": {
+    "id": 800100101020001,
+    "name": "壊滅",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 0,
+    "rv": "0"
+  },
+  "486": {
+    "id": 800100101030001,
+    "name": "壊燼",
+    "icon": 1,
+    "attribute1": 0,
+    "attribute2": 1,
+    "map_id": 9010101,
+    "rv": "0"
+  },
+  "487": {
+    "id": 800100101050001,
+    "name": "咆哮＋地割れ",
+    "icon": 5,
+    "attribute1": 0,
+    "attribute2": 0,
+    "map_id": 0,
+    "rv": "0"
+  }
+}

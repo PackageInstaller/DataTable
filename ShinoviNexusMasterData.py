@@ -17,11 +17,11 @@ from rich.progress import (
     TimeRemainingColumn,
 )
 
-import ShinoviNexusXApi as Api
-import ShinoviNexusXAssets as Assets
-import ShinoviNexusXCatalog as Catalog
-import ShinoviNexusXConfig as C
-import ShinoviNexusXCrypto as Crypto
+import ShinoviNexusApi as Api
+import ShinoviNexusAssets as Assets
+import ShinoviNexusCatalog as Catalog
+import ShinoviNexusConfig as C
+import ShinoviNexusCrypto as Crypto
 
 
 def _ensure_bundle_bytes(
@@ -289,10 +289,12 @@ def export_localization_sheets(
     out_dir.mkdir(parents=True, exist_ok=True)
     entry_map = {e.name: e for e in entries if not e.is_master}
 
-    # 按 bundle 去重，避免重复加载同一个共享 bundle
+    # 按 bundle 去重，仅处理 CDN 索引中存在的远端本地化表（跳过客户端本体内置包）
     bundle_to_sheets: dict[str, list[str]] = {}
     for sheet_name, bundle_name in parsed_catalog.text_sheet_bundles.items():
         if sheet_name.startswith("GachaDirectionMovie_"):
+            continue
+        if bundle_name not in entry_map:
             continue
         bundle_to_sheets.setdefault(bundle_name, []).append(sheet_name)
 

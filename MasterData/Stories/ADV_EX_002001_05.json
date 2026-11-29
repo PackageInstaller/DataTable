@@ -1,0 +1,552 @@
+{
+  "story_id": "ADV_EX_002001_05",
+  "text_asset_name": "Text_ADV_EX_002001_05",
+  "cue_sheet_name": "Voice_ADV_EX_002001_05",
+  "dialogue_count": 56,
+  "choice_count": 4,
+  "dialogues": [
+    {
+      "label": "ADV_EX_002001_05_01",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "んん〜〜〜、よく寝たなぁ……ふぁ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_02",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "おはよ〜煌ちゃん。<br>昨日は海で泳いで思いっきり疲れたもんね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_03",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "もうお昼近いよ〜？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_04",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ご、ごめんなさい、ボクずいぶん眠っちゃって。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_05",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "それだけリラックスできたってことかしら。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_06",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "おはよう、煌。もうバーベキューの用意が出来ているぞ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_07",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "顔を洗ったら、砂浜においでね〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_08",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "はい。あれ……？　ひーらは……？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_09",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ああ、比良坂ならとっくにビーチにいるぞ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_10",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "炭火の火起こしを頼んだんだが<br>恐ろしい才能だな、あれは！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_11",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "一瞬でブワーって火をつけてくれて<br>あっという間に準備してくれちゃった！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_12",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "へ、へぇ〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_13",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "普段から石を愛でているから<br>秘密のコツとか知ってるのかも。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_14",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "はいはいっ、みんな行きましょう〜♪<br>先生も準備してくれていますよ〜！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_15",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_16",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "んっ！　お肉、美味しい……！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_17",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "んん〜〜〜、すっごくいいお肉だね。<br>月光ちゃん、閃光ちゃん、ナイスセレクト♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_18",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はい、お肉は私が担当させてもらったので！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_19",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "うむ、うまい！　美しい海を見ながら<br>食べるバーベキューは格別だな！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_20",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "あ、あつ……ぃ……。<br>しょ、食欲……ない……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_21",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ひーらは少食だもんね？<br>じゃあ代わりに……はい、ラモルちゃん、お肉だよ〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_22",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "お、おい……や、やめろ！<br>ラ、ラモルちゃんに、へ、変なものやるな！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_23",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "あら？　閃光、口元にタレがついてるわよ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_24",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ん？　そうか、すまない。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_25",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "はい、これでＯＫ♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_26",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "ふふふ。皆、楽しそうでよかったぁ〜。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_27",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "───",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_28",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "お腹いっぱい",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_29",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "まだまだ食べ足りないな",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_30",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "先生にもご満足いただけて良かったです。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_31",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ええ？　すごいですね、さすが先生。<br>食材はもうないですよ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_32",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ふうー、満腹だな。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_33",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "も、もう……肉も野菜も、み、見たくない……。<br>おうちに、か、帰ろう、ラモルちゃん……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_34",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "腹ごなしじゃないですけど<br>なんだか、身体を動かしたい気分です。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_35",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "ほほう……なら、手合わせでもするか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_36",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "いいんですか？　もちろん、喜んで。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_37",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ダメダメ！　修行は禁止って言ったでしょ？<br>せっかくだから、みんなで楽しく遊びましょう！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_38",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "それでは久遠先輩、お願いします！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_39",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "じゃ〜〜〜ん！　これです、水鉄砲♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_40",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "胸のところに紙をつけて、互いに狙い撃つの。<br>濡れちゃった人が負けだからねっ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_41",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "私と煌ちゃん。閃光と比良坂ちゃん。<br>久遠先輩と先生、というペア戦で♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_42",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "自分も入っていいの？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_43",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "もちろん、一緒に楽しみましょう♪",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_44",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "水鉄砲とはいえ、いかに相手の動きを見極めるか。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_45",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "それを予測して撃てるかが大事だぞ。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_46",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "ふふっ、ボクは射撃が得意なんですよ？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_47",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "お、おわった……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_48",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "もちろん、これは水鉄砲でしかないけれど<br>忍務では、銃を相手にすることもあるかも知れないよね。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_49",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "なので、それを想定しつつ、楽しんでほしいな。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_50",
+      "name": "久遠",
+      "charaID": "101015",
+      "icon": "103",
+      "message": "自分のことはもちろんだけど、しっかりペア相手のこと<br>守ってあげてね？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_51",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "ええ、もちろんです。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_52",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "絶対に……守ってみせる。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_53",
+      "name": "煌",
+      "charaID": "101011",
+      "icon": "103",
+      "message": "な、なんだか先輩たちすごい気迫。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_54",
+      "name": "比良坂",
+      "charaID": "101012",
+      "icon": "103",
+      "message": "お、おい……け、結局、しゅ、修行じゃないか……。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_55",
+      "name": "閃光",
+      "charaID": "101014",
+      "icon": "103",
+      "message": "私もなまっていたところだ。<br>たくさん身体を動かすぞ、比良坂。",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_EX_002001_05_56",
+      "name": "月光",
+      "charaID": "101013",
+      "icon": "103",
+      "message": "合宿最後の思い出作り、みんなでしましょう♪",
+      "soundId": "",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 91.86666684150693,
+      "choiceNumber": 1,
+      "label1": "ADV_EX_002001_05_28",
+      "message1": "お腹いっぱい",
+      "label2": "ADV_EX_002001_05_29",
+      "message2": "まだまだ食べ足りないな"
+    },
+    {
+      "index": 1,
+      "time": 94.86666673024493,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 99.36666685740151,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 139.56666643619545,
+      "choiceNumber": 0,
+      "label1": "ADV_EX_002001_05_42",
+      "message1": "自分も入っていいの？",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "43372a1f614a8426f8010a6ed962d67c.bundle"
+}

@@ -1,0 +1,112 @@
+{
+  "0": {
+    "id": 101,
+    "gacha_purchase_mst_id": 1,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10509999,
+    "amount": 1,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "1": {
+    "id": 10101,
+    "gacha_purchase_mst_id": 101,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10500001,
+    "amount": 1,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "2": {
+    "id": 10102,
+    "gacha_purchase_mst_id": 107,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10500001,
+    "amount": 10,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "3": {
+    "id": 10201,
+    "gacha_purchase_mst_id": 102,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10500002,
+    "amount": 1,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "4": {
+    "id": 10301,
+    "gacha_purchase_mst_id": 103,
+    "payment_method": 2,
+    "payment_icon": 3,
+    "item_mst_id": 4,
+    "amount": 1500,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "5": {
+    "id": 10401,
+    "gacha_purchase_mst_id": 104,
+    "payment_method": 2,
+    "payment_icon": 5,
+    "item_mst_id": 4,
+    "amount": 50,
+    "priority": 1,
+    "daily_limit": 1,
+    "rv": "0"
+  },
+  "6": {
+    "id": 10501,
+    "gacha_purchase_mst_id": 105,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10500003,
+    "amount": 1,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "7": {
+    "id": 10502,
+    "gacha_purchase_mst_id": 105,
+    "payment_method": 3,
+    "payment_icon": 2,
+    "item_mst_id": 3,
+    "amount": 150,
+    "priority": 2,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "8": {
+    "id": 10601,
+    "gacha_purchase_mst_id": 106,
+    "payment_method": 1,
+    "payment_icon": 1,
+    "item_mst_id": 10500003,
+    "amount": 10,
+    "priority": 1,
+    "daily_limit": 0,
+    "rv": "0"
+  },
+  "9": {
+    "id": 10602,
+    "gacha_purchase_mst_id": 106,
+    "payment_method": 3,
+    "payment_icon": 2,
+    "item_mst_id": 3,
+    "amount": 1500,
+    "priority": 2,
+    "daily_limit": 0,
+    "rv": "0"
+  }
+}

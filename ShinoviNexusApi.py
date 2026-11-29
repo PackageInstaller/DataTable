@@ -8,8 +8,8 @@ from typing import Any
 
 import requests
 
-import ShinoviNexusXConfig as C
-import ShinoviNexusXCrypto as Crypto
+import ShinoviNexusConfig as C
+import ShinoviNexusCrypto as Crypto
 
 _tls = threading.local()
 

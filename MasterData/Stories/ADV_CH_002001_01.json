@@ -1,0 +1,309 @@
+{
+  "story_id": "ADV_CH_002001_01",
+  "text_asset_name": "Text_ADV_CH_002001_01",
+  "cue_sheet_name": "Voice_ADV_CH_002001_01",
+  "dialogue_count": 26,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_CH_002001_01_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それでねー、サビの盛り上がりが最高だったの。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_02",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ギターのアドリブも良くてテンション上がったよー。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_03",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "オッケー、購買寄るのね？<br>それじゃあとでー♪",
+      "soundId": "VOICE_ADV_CH_002001_01_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_04",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "おはよう、と声をかける",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_05",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "先生、おはようございます！",
+      "soundId": "VOICE_ADV_CH_002001_01_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_06",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "朝から機嫌が良さそうだね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_07",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えー、分かっちゃいます？",
+      "soundId": "VOICE_ADV_CH_002001_01_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_08",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "週末にライブ行ったんですけど<br>それがすっごく良かったんですよー。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_09",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "おかげで学校生活も捗りますよー。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_10",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "ライブは最高だよね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_11",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "実は行ったことないんだよね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_12",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "意外って言ったら失礼かもだけど<br>先生も音楽好きなんだ！？",
+      "soundId": "VOICE_ADV_CH_002001_01_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_13",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "えっ、それは人生損してるかもー。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "今推してるバンドのライブだったんですけど。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "演奏とかパフォーマンスの強さが半端なくて。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_16",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "全身で音を浴びた〜って感じでした♪",
+      "soundId": "VOICE_ADV_CH_002001_01_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_17",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ん〜、次のライブが楽しみだなー。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_18",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "バンド名聞いてもいい？　と尋ねる",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_19",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "「Ｃａｎｄｙｂｅｅ」ってガールズバンドです。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_20",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "最近、新譜を出したばかりなんですよ。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_21",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "それが良すぎて繰り返し聴いてる感じで……。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_22",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そのバンドの曲、知ってるかも……と答える",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_23",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うそっ！？　先生知ってるんですか？",
+      "soundId": "VOICE_ADV_CH_002001_01_002_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_24",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "どの曲ですか？　もしかしてアニメの主題歌のヤツ？",
+      "soundId": "VOICE_ADV_CH_002001_01_002_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_25",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "なんか意外すぎる共通点って感じですけど……。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_002001_01_26",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "先生って結構、話せる感じかも。",
+      "soundId": "VOICE_ADV_CH_002001_01_002_020",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 15.200000000000001,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "おはよう",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 17.866666777928703,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "朝から機嫌が良さそうだね",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 29.366667119661994,
+      "choiceNumber": 1,
+      "label1": "",
+      "message1": "ライブは最高だよね",
+      "label2": "",
+      "message2": "実は行ったことないんだよね"
+    },
+    {
+      "index": 3,
+      "time": 34.60000045299532,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 38.733333881696026,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 53.63333407243088,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "バンド名聞いてもいい？",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 63.53333408832545,
+      "choiceNumber": 0,
+      "label1": "",
+      "message1": "そのバンドの曲、知ってるかも……",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "0b3f230d864cef594d85bee35ce7aa5a.bundle"
+}

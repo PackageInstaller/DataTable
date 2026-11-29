@@ -1,0 +1,416 @@
+{
+  "story_id": "ADV_MS_010201_02",
+  "text_asset_name": "Text_ADV_MS_010201_02",
+  "cue_sheet_name": "Voice_ADV_MS_010201_02",
+  "dialogue_count": 45,
+  "choice_count": 0,
+  "dialogues": [
+    {
+      "label": "ADV_MS_010201_02_01",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "はぁー日替わり定食、美味しかったー。<br>しょうが焼きで大勝利！",
+      "soundId": "VOICE_ADV_MS_010201_02_002_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_02",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん、今日は珍しくお蕎麦じゃないけど<br>もしかして食べ飽きた？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_03",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "ふふっ、毎日蕎麦でも構わないが<br>それでは強い身体を作れないからな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_04",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "ほほ〜、バランスが大事ってことですなー。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_05",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "確か……午後は選抜の合同訓練だったな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_06",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "そうだよー。早めに体育館に移動しないとね。<br>遅れたら響先輩に怒られるかもだし。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_07",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_08",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "もしかして、こももん先輩とのこと<br>まだ気にしてるの？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_09",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "私が戦いたいと望んだのは本心だ。<br>忍同士、しのぎを削ってこそ強さが磨かれるからな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_10",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "でも今は、忍禁戒で禁じられている。<br>果たしてそれは正しいことなのだろうか……。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_11",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "でも、決まりを作るってことは<br>そうする理由があるからだよね？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_12",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "選抜メンバーが簡単に決まりを破るのは<br>やっぱマズいんじゃないの？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_13",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……そうだな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_14",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "でも本当のところ、私も気になってんだよね。<br>紅ちゃんの力が、どれくらい通用するか。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_15",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "こももん先輩って、どれぐらい強いんだろ？<br>リーダーの響先輩より格上だったりして！？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_16",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あっ！　噂をすれば……<br>こももん先輩たちだ。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_17",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "……今日は取り巻きが多いな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_18",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あれは取り巻きっていうより……<br>取り囲まれてるんだと思うよ？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_19",
+      "name": "（場面転換）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_20",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "んだよテメエら？　ザコがどんだけ集まっても<br>カスのカス束になるだけだぞ？",
+      "soundId": "VOICE_ADV_MS_010201_02_004_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_21",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "何か用でしょうか？<br>邪魔なのでどいてください。",
+      "soundId": "VOICE_ADV_MS_010201_02_003_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_22",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "こっちはおまえらを倒すためにさんざん修行して<br>技を磨いてきたんだ。",
+      "soundId": "VOICE_ADV_MS_010201_02_999_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_23",
+      "name": "生徒Ｂ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "一人じゃ敵わないのはわかってる……だから！<br>１００人での連携技を編み出した！",
+      "soundId": "VOICE_ADV_MS_010201_02_999_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_24",
+      "name": "生徒Ｃ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "おまえら姉妹にボコボコにされた恨み……<br>今日こそ晴らしてやる！！",
+      "soundId": "VOICE_ADV_MS_010201_02_999_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_25",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "チッ……合同訓練に遅れると響がうるせぇからな。<br>とっとと片付けるぞ。",
+      "soundId": "VOICE_ADV_MS_010201_02_004_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_26",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "はい、姉さん。",
+      "soundId": "VOICE_ADV_MS_010201_02_003_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_27",
+      "name": "（時間経過）",
+      "charaID": "0",
+      "icon": "0",
+      "message": "",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_28",
+      "name": "胡桃",
+      "charaID": "101004",
+      "icon": "101",
+      "message": "もう終わりかよ。<br>ザコが足引っ張り合ってただけじゃねぇか。",
+      "soundId": "VOICE_ADV_MS_010201_02_004_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_29",
+      "name": "凪",
+      "charaID": "101003",
+      "icon": "101",
+      "message": "行きましょう、姉さん。<br>訓練に遅れます。",
+      "soundId": "VOICE_ADV_MS_010201_02_003_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_30",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "うわぁ……一瞬で返り討ちにされちゃったよ。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_31",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "胡桃と凪の連携……<br>恐ろしく息が合ってるな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_32",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "さっきの１００人とレベルが違うよね。<br>学生バンドのベースとプロのベースぐらい違うよ！",
+      "soundId": "VOICE_ADV_MS_010201_02_002_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_33",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "嘉神……それはどれぐらいの差があるものなんだ？",
+      "soundId": "VOICE_ADV_MS_010201_02_001_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_34",
+      "name": "生徒Ａ",
+      "charaID": "101999",
+      "icon": "0",
+      "message": "うう……助けて……。",
+      "soundId": "VOICE_ADV_MS_010201_02_999_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_35",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "紅ちゃん！　この人、ひどい怪我してる。<br>どうしよう？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_36",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "放ってはおけないな。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_37",
+      "name": "？？？",
+      "charaID": "101022",
+      "icon": "0",
+      "message": "はいはい、ここはボクに任せて。<br>応急処置するから、ちょっとどいてね。",
+      "soundId": "VOICE_ADV_MS_010201_02_022_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_38",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "あなたは……えっと、どちらさま……？",
+      "soundId": "VOICE_ADV_MS_010201_02_002_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_39",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "101",
+      "message": "保健室教諭の忌夢だ。<br>キミたちは選抜の……紅姫と嘉神だったね？",
+      "soundId": "VOICE_ADV_MS_010201_02_022_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_40",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "101",
+      "message": "この子、結構な大怪我だが……<br>これは二人がやったのかい？",
+      "soundId": "VOICE_ADV_MS_010201_02_022_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_41",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "いえ、こももん先輩となーぎー先輩がやりました～。",
+      "soundId": "VOICE_ADV_MS_010201_02_002_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_42",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "101",
+      "message": "なるほど……とりあえず処置が済んだ子から<br>保健室に運んでくれ。",
+      "soundId": "VOICE_ADV_MS_010201_02_022_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_43",
+      "name": "紅姫",
+      "charaID": "101001",
+      "icon": "101",
+      "message": "わかった、嘉神も手伝ってくれ。",
+      "soundId": "VOICE_ADV_MS_010201_02_001_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_44",
+      "name": "忌夢",
+      "charaID": "101022",
+      "icon": "101",
+      "message": "合同訓練のことは心配しなくていい。<br>事情はボクから響に伝えておくよ。",
+      "soundId": "VOICE_ADV_MS_010201_02_022_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_MS_010201_02_45",
+      "name": "嘉神",
+      "charaID": "101002",
+      "icon": "101",
+      "message": "もー、こももん先輩たちめぇ～！",
+      "soundId": "VOICE_ADV_MS_010201_02_002_017",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [],
+  "bundle": "adcf8cf979a2dd41243e549c4788cef3.bundle"
+}

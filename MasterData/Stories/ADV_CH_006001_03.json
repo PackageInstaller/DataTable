@@ -1,0 +1,309 @@
+{
+  "story_id": "ADV_CH_006001_03",
+  "text_asset_name": "Text_ADV_CH_006001_03",
+  "cue_sheet_name": "Voice_ADV_CH_006001_03",
+  "dialogue_count": 26,
+  "choice_count": 7,
+  "dialogues": [
+    {
+      "label": "ADV_CH_006001_03_01",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "ふむふむ、今のスマホはそんな機能が……<br>でも、私のだとできないみたいです。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_02",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "なんとなくは知ってましたけど<br>最近のやつってやっぱりすごいですね……。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_03",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "カメラの進化は特にね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_04",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私のスマホじゃ、映える写真は無理かー。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_05",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "うーん、悔しいなぁ……。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_06",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（紅姫ちゃんに見てほしかったなぁ……）",
+      "soundId": "VOICE_ADV_CH_006001_03_006_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_07",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（新しいスマホかぁ……）",
+      "soundId": "VOICE_ADV_CH_006001_03_006_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_08",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "（ん？　だったら……）",
+      "soundId": "VOICE_ADV_CH_006001_03_006_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_09",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "先生……私、新しいスマホが欲しいです！",
+      "soundId": "VOICE_ADV_CH_006001_03_006_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_10",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "確かに買い換えどきかもね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_11",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "さすがにそれは古すぎるかもね",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_12",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "私もそう思ってたんです！",
+      "soundId": "VOICE_ADV_CH_006001_03_006_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_13",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "やっぱり！？",
+      "soundId": "VOICE_ADV_CH_006001_03_006_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_14",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "であれば話は簡単ですよっ。<br>私、スマホを買い換えます！",
+      "soundId": "VOICE_ADV_CH_006001_03_006_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_15",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "それで、えーっと……<br>今から見に行きたいんですけど……。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_16",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "いってらっしゃい",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_17",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "いえ、あの、そうじゃなくってですね……。<br>どんなのがいいか、分からないんです。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_18",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "だから、その……一緒に来てもらえませんか？",
+      "soundId": "VOICE_ADV_CH_006001_03_006_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_19",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そういうことなら任せて！",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_20",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "よかったぁ〜！　ありがとうございます。<br>一人だときっと途方に暮れてたと思います。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_21",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "さっそく行きましょう、先生！",
+      "soundId": "VOICE_ADV_CH_006001_03_006_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_22",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_23",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "そ、そんな……想定外です。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_24",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "今のスマホって、あんなお値段するんですか！？",
+      "soundId": "VOICE_ADV_CH_006001_03_006_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_25",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "性能と一緒に価格も上がったかも",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_006001_03_26",
+      "name": "祈",
+      "charaID": "101006",
+      "icon": "102",
+      "message": "うう……せっかく一緒に来てもらったんですけど、<br>今日はあきらめることにします……。",
+      "soundId": "VOICE_ADV_CH_006001_03_006_020",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 15.79999999999996,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_03_03",
+      "message1": "カメラの進化は特にね、と教える",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 35.033333539962754,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_006001_03_10",
+      "message1": "確かに買い換えどきかもね",
+      "label2": "ADV_CH_006001_03_11",
+      "message2": "さすがにそれは古すぎるかもね"
+    },
+    {
+      "index": 2,
+      "time": 37.33333353996274,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 38.433333539962746,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 4,
+      "time": 49.70000036557518,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_03_16",
+      "message1": "いってらっしゃい",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 60.93333369890851,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_03_19",
+      "message1": "そういうことなら任せて！",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 6,
+      "time": 81.36666703224193,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_006001_03_25",
+      "message1": "性能と一緒に価格も上がったかも",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "2eedfbc0a35802b6a966fd670b156eed.bundle"
+}

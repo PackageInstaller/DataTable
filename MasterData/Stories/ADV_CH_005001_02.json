@@ -1,0 +1,300 @@
+{
+  "story_id": "ADV_CH_005001_02",
+  "text_asset_name": "Text_ADV_CH_005001_02",
+  "cue_sheet_name": "Voice_ADV_CH_005001_02",
+  "dialogue_count": 26,
+  "choice_count": 6,
+  "dialogues": [
+    {
+      "label": "ADV_CH_005001_02_02",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "うーん……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_001",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_03",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "うーーーん……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_002",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_04",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "どうしたらいいのかなぁ……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_003",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_05",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "教室の外から様子をうかがう",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_06",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "どうしよう……やっぱり胡桃ちゃんに<br>「紅姫ちゃんと仲良くして」って頼もうかな。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_004",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_07",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "でも胡桃ちゃん、私の話ちゃんと聞いてくれないし……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_005",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_08",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "しつこくすると「うるせぇ」って怒鳴られそう……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_006",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_09",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "だったらいっそ紅姫ちゃんに<br>お願いするのがいいのかな。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_007",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_10",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "でも、あの子も特別態度が悪いってわけじゃないし……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_008",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_11",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "（……なるほど。メンバーの関係を気にしているのか）",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_12",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "じゃあ、嘉神ちゃんと凪ちゃんに<br>二人の仲を取り持ってもらうとか？",
+      "soundId": "VOICE_ADV_CH_005001_02_005_009",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_13",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "ダメだ……絶対うまくいかなそう。凪ちゃんなんか<br>「そんなものは必要ないです」って言いそうだし。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_010",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_14",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "でも、メンバーがギクシャクしたままじゃ<br>修行にも悪い影響が出そう……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_011",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_15",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "も～、みんな好き勝手っていうか<br>個性が強すぎるんだよ〜！",
+      "soundId": "VOICE_ADV_CH_005001_02_005_012",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_16",
+      "name": "{player}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "リーダーって大変だな",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_17",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "そうなんですっ！　って、あわわっ！？",
+      "soundId": "VOICE_ADV_CH_005001_02_005_013",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_18",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "いてて……って何！？",
+      "soundId": "VOICE_ADV_CH_005001_02_005_014",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_19",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "せ、先生……いつからそこに……。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_015",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_20",
+      "name": "{player_select1}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "そんなことより怪我はしてないか？",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_21",
+      "name": "{player_select2}",
+      "charaID": "0",
+      "icon": "0",
+      "message": "驚かせてすまなかった",
+      "soundId": "",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_22",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "大丈夫です。私としたことが……<br>大げさに驚いてしまいました。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_016",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_23",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "すっかり油断していました。<br>リーダーなのにお恥ずかしいです。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_017",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_24",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（うぅ……危なかったぁ～～～～！）",
+      "soundId": "VOICE_ADV_CH_005001_02_005_018",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_25",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "（実はいつも自信がない、なんてバレたら<br>ガッカリされちゃうところだったよぉ……）",
+      "soundId": "VOICE_ADV_CH_005001_02_005_019",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_26",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "…………。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_020",
+      "novelReturn": ""
+    },
+    {
+      "label": "ADV_CH_005001_02_27",
+      "name": "響",
+      "charaID": "101005",
+      "icon": "101",
+      "message": "この私の隙を狙うなんて、さすがは先生ですね。<br>今日のところは……こちらで失礼します。",
+      "soundId": "VOICE_ADV_CH_005001_02_005_021",
+      "novelReturn": ""
+    }
+  ],
+  "choices": [
+    {
+      "index": 0,
+      "time": 8.366666777928671,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_02_05",
+      "message1": "教室の外から様子をうかがう",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 1,
+      "time": 35.833333714803054,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_02_11",
+      "message1": "（……なるほど。メンバーの関係を気にしているのか）",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 2,
+      "time": 65.49999999999999,
+      "choiceNumber": 0,
+      "label1": "ADV_CH_005001_02_16",
+      "message1": "リーダーって大変だな、と声を掛ける",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 3,
+      "time": 80.29999999999986,
+      "choiceNumber": 1,
+      "label1": "ADV_CH_005001_02_20",
+      "message1": "そんなことより怪我はしてないか？　と尋ねる",
+      "label2": "ADV_CH_005001_02_21",
+      "message2": "驚かせてすまなかった、と謝る"
+    },
+    {
+      "index": 4,
+      "time": 86.7666666666665,
+      "choiceNumber": 3,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    },
+    {
+      "index": 5,
+      "time": 92.2,
+      "choiceNumber": 4,
+      "label1": "",
+      "message1": "選択肢1",
+      "label2": "",
+      "message2": "選択肢2"
+    }
+  ],
+  "bundle": "035c2c6826349645bd088c22b26b9124.bundle"
+}

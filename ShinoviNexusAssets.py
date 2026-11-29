@@ -19,10 +19,10 @@ from rich.progress import (
     TransferSpeedColumn,
 )
 
-import ShinoviNexusXApi as Api
-import ShinoviNexusXConfig as C
-import ShinoviNexusXCriWare as CriWare
-import ShinoviNexusXCrypto as Crypto
+import ShinoviNexusApi as Api
+import ShinoviNexusConfig as C
+import ShinoviNexusCriWare as CriWare
+import ShinoviNexusCrypto as Crypto
 
 _AUDIO_EXTS = (".acb", ".awb", ".acf")
 _VIDEO_EXTS = (".usm",)

@@ -1,0 +1,66 @@
+{
+  "0": {
+    "id": 0,
+    "type": 0,
+    "set_id": 0,
+    "sort": 0,
+    "description": "なし",
+    "rv": "0"
+  },
+  "1": {
+    "id": 1,
+    "type": 0,
+    "set_id": 1,
+    "sort": 1,
+    "description": "ストーリーを視聴する",
+    "rv": "0"
+  },
+  "2": {
+    "id": 2,
+    "type": 1,
+    "set_id": 2,
+    "sort": 1,
+    "description": "バトルに勝利する",
+    "rv": "0"
+  },
+  "3": {
+    "id": 3,
+    "type": 2,
+    "set_id": 2,
+    "sort": 2,
+    "description": "%dターン以内に勝利する",
+    "rv": "0"
+  },
+  "4": {
+    "id": 4,
+    "type": 3,
+    "set_id": 2,
+    "sort": 3,
+    "description": "戦闘不能者が0で勝利する",
+    "rv": "0"
+  },
+  "5": {
+    "id": 5,
+    "type": 1,
+    "set_id": 3,
+    "sort": 1,
+    "description": "バトルに勝利する",
+    "rv": "0"
+  },
+  "6": {
+    "id": 6,
+    "type": 2,
+    "set_id": 3,
+    "sort": 2,
+    "description": "%dターン以内に勝利する",
+    "rv": "0"
+  },
+  "7": {
+    "id": 7,
+    "type": 3,
+    "set_id": 3,
+    "sort": 3,
+    "description": "戦闘不能者が0で勝利する",
+    "rv": "0"
+  }
+}
