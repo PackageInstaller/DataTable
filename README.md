@@ -78,7 +78,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/RlyehShoujotaiX`          | RlyehShoujotaiX          | 邪神酱(误)                                            |
 | `game/SakunaHinuka`             | SakunaHinuka             | 天穗手游                                              |
 | `game/Seer`                     | Seer                     | 赛尔号                                                |
-| `game/ShinoviNexus` | ShinoviNexus |
+| `game/ShinoviNexus`             | ShinoviNexus             | シノビマスター 閃乱カグラ NEW LINK                    |
 | `game/SonOfShenyin`             | SonOfShenyin             | 神隐之子                                              |
 | `game/SoulOfDragon`             | SoulOfDragon             | 龙魂旅人                                              |
 | `game/SoulTide`                 | SoulTide                 | 灵魂潮汐                                              |
