@@ -82,7 +82,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/SonOfShenyin`             | SonOfShenyin             | 神隐之子                                              |
 | `game/SoulOfDragon`             | SoulOfDragon             | 龙魂旅人                                              |
 | `game/SoulTide`                 | SoulTide                 | 灵魂潮汐                                              |
-| `game/SoulTideEclipse` | SoulTideEclipse |
+| `game/SoulTideEclipse`          | SoulTideEclipse          | 灵魂潮汐：蚀月                                        |
 | `game/SphereSeven`              | SphereSeven              | 七星传                                                |
 | `game/StarHealer`               | StarHealer               | 弹力果冻                                              |
 | `game/StarResonance`            | StarResonance            | 我去星批                                              |
