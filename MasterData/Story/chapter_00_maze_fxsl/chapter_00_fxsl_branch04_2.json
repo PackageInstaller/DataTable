@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596122771,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "经过一系列操作，滑索建好，可以使用了。",
+          "backgroundType": 2,
+          "background": "",
+          "backgroundResId": 501001,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": false,
+  "has3D": false,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

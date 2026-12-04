@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596123845,
+      "remark": "",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "搞定！但是这种牵强附会的藏头诗真的不会被吐槽吗？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_branch/maze_fxsl_tj_branch03_3_1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596123846,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "嘛……或许正因为牵强所以更容易被发现？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_branch/maze_fxsl_tj_branch03_3",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": true
+}

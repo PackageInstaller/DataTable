@@ -1,0 +1,1720 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596129539,
+      "remark": "【严肃】",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "游乐园……果然这里也有这种东西。",
+          "backgroundType": 2,
+          "background": "",
+          "backgroundResId": 501038,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5004009,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120021,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596129540,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "“这种东西”？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596129541,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "怎么感觉她看起来有些严肃和……危险？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596129542,
+      "remark": "【歼灭模式】",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "系统加载完毕。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5005010,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596129543,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "神猫，{PlayerName}，准备战斗。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596129544,
+      "remark": "",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "等一下，你要干嘛！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "BackgroundAction": {
+          "action": 900001,
+          "deleteAfterAction": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596129545,
+      "remark": "【吃惊】",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "有什么问题吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5001004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596129546,
+      "remark": "",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "问题大了！这里是游乐园，是娱乐的地方，又不是战场。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596129547,
+      "remark": "",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "——！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596129548,
+      "remark": "【着急】",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我还以为是“游乐园病毒”。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5007005,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596129549,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "在互联网世界，这家伙还是个强敌……欸·嘿~",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596129550,
+      "remark": "",
+      "directJumpID": 13,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "最后那个带棒读的卖萌音是怎么回事啊！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596129551,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "咳咳，那么我们入园吧。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596129552,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "先带她玩什么呢？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Option": {
+          "choose": [
+            {
+              "contents": "云霄飞车。",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 15
+            },
+            {
+              "contents": "鬼屋。",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 28
+            }
+          ],
+          "stopSkip": true
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596129553,
+      "remark": "",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "一同坐上云霄飞车，零似乎对于安全锁十分好奇。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Effect": {
+          "effect": "FX_UI_Story_Transition"
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596129554,
+      "remark": "【吃惊】",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "为什么要扣上这个东西？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5001004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596129555,
+      "remark": "",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "因为要是不扣上，一会儿游玩的时候容易被甩出去。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596129556,
+      "remark": "",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "那么……要是这个东西坏了呢？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596129557,
+      "remark": "",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "诶？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 100002,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596129558,
+      "remark": "【立绘消失】",
+      "directJumpID": 21,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "还没等我反应过来，设施已经启动了。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "guid": 3394742533596129559,
+      "remark": "",
+      "directJumpID": 22,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "要知道管理员不检查，可是重大失误！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "guid": 3394742533596129560,
+      "remark": "【难过】",
+      "directJumpID": 23,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "来不及了……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5001003,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "guid": 3394742533596129561,
+      "remark": "",
+      "directJumpID": 24,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "零！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 100033,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "guid": 3394742533596129562,
+      "remark": "",
+      "directJumpID": 25,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "就在我准备采取某些措施的时候，她已经被甩出去了！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "guid": 3394742533596129563,
+      "remark": "【微笑】",
+      "directJumpID": 26,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我差点忘记自己有翅膀了，哈·哈·哈。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5001001,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "guid": 3394742533596129564,
+      "remark": "",
+      "directJumpID": 27,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "guid": 3394742533596129565,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这家伙……开这种玩笑一点也不好笑啊！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "guid": 3394742533596129566,
+      "remark": "",
+      "directJumpID": 29,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "带着零一同进入了鬼屋，不一会儿便遇到了NPC。",
+          "backgroundType": 2,
+          "background": "",
+          "backgroundResId": 501001,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Effect": {
+          "effect": "FX_UI_Story_Transition"
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "guid": 3394742533596129567,
+      "remark": "",
+      "directJumpID": 30,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我死得好惨啊……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "鬼？",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "guid": 3394742533596129568,
+      "remark": "【吃惊】",
+      "directJumpID": 31,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哇——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 5001004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 31,
+      "guid": 3394742533596129569,
+      "remark": "",
+      "directJumpID": 32,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 32,
+      "guid": 3394742533596129570,
+      "remark": "",
+      "directJumpID": 33,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "零，你这棒读反应一点也不像被吓住的样子。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 33,
+      "guid": 3394742533596129571,
+      "remark": "【吃惊】",
+      "directJumpID": 34,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哇——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 34,
+      "guid": 3394742533596129572,
+      "remark": "",
+      "directJumpID": 35,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "零？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 35,
+      "guid": 3394742533596129573,
+      "remark": "【吃惊】",
+      "directJumpID": 36,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哇——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 101201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 36,
+      "guid": 3394742533596129574,
+      "remark": "",
+      "directJumpID": 37,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "不是吧……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 37,
+      "guid": 3394742533596129575,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "她这真的是被吓宕机了吗！！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 101201,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "storyType": 0,
+  "hasService": false,
+  "has3D": false,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

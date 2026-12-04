@@ -1,0 +1,579 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596119748,
+      "remark": "T1",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "之前我们说到哪里了？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120009,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596119749,
+      "remark": "T2",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "对了，虽然没有在咖啡厅消费，但还有机会！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596119750,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你这发言很让人害怕啊……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596119751,
+      "remark": "T2_1",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "看到这间家具城了吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-2_1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Effect": {
+          "effect": "FX_UI_Story_ScreenFlicker02"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596119752,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "据我所知，它应该属于月半家旗下。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596119753,
+      "remark": "",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "月半家作为一站式购物的综合百货超市，在利托瑞斯拥有很大的影响力。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596119754,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "光是从名字，就能理解了——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596119755,
+      "remark": "",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "钱多得除了新月大陆以外还可以买下半个月亮，连月亮也有一半是自己家的！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596119756,
+      "remark": "T2_2",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "说到钱的时候，感觉你的眼睛在放光。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-2_2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596119757,
+      "remark": "T2",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "实不相瞒，我在这间家具城也有人脉。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596119758,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "要是买书柜的话，可以送马桶哦！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596119759,
+      "remark": "",
+      "directJumpID": 13,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这两者根本没有关系吧！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596119760,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "怎么样，要买一个餐桌吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596119761,
+      "remark": "",
+      "directJumpID": 15,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这前后有什么关系吗！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596119762,
+      "remark": "T3",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "抱歉，我没有买家具的需求。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-3",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596119763,
+      "remark": "",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "是、是嘛……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596119764,
+      "remark": "",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "不买看看也是可以的。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596119765,
+      "remark": "",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我赶时间……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596119766,
+      "remark": "T4",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这、这样啊。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-4",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596119767,
+      "remark": "",
+      "directJumpID": 21,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "没事，没事！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 21,
+      "guid": 3394742533596119768,
+      "remark": "",
+      "directJumpID": 22,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "多看看总有想要花钱的冲动！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 22,
+      "guid": 3394742533596119769,
+      "remark": "T5",
+      "directJumpID": 23,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我们继续观光吧！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300145,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-5",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 23,
+      "guid": 3394742533596119770,
+      "remark": "T6",
+      "directJumpID": 24,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这家伙……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Highball_branch/chapter_00_Highball_branch_01_3-6",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "RemoveSpeaker": {
+          "npc": 300145
+        }
+      }
+    },
+    {
+      "id": 24,
+      "guid": 3394742533596119771,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "算了，看看她到底还准备做些什么吧。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 0,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

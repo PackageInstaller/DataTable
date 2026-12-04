@@ -1,0 +1,1938 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596127741,
+      "remark": "",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "海博鲁的商业街正在搞促销活动。",
+          "backgroundType": 2,
+          "background": "",
+          "backgroundResId": 501026,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120009,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596127742,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "凭借手中的一张限时活动券，可以在任意商铺兑换一份特殊奖品。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596127743,
+      "remark": "【严肃】",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "机会只有一次，用掉之后就只能等下次活动。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Effect": {
+          "effect": "FX_UI_Story_ScreenFlicker02"
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001009,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596127744,
+      "remark": "",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "啧，到底应该先对哪家商铺下手呢……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596127745,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你这是准备打劫吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596127746,
+      "remark": "【着急】",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "打、打、打劫？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5007005,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596127747,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你……你在说什么，免费的事情，怎么可以用“打劫”这个词呢！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596127748,
+      "remark": "",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "话虽如此，可她刚才阴沉着脸拿着木剑的样子确实不太像好人。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596127749,
+      "remark": "",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "所以关于活动券的使用，你有什么想法吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596127750,
+      "remark": "【难过】",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "唔……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5007004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596127751,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "越是思考，就越觉得头痛……你有什么建议吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5017004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596127752,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Option": {
+          "choose": [
+            {
+              "contents": "前方街头温馨的点心铺。",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 13
+            },
+            {
+              "contents": "对角巷子里诡异的魔药店。",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 23
+            },
+            {
+              "contents": "埋进土里券生券",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 32
+            }
+          ],
+          "stopSkip": true
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5017004,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596127753,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "将活动券交给了点心铺的老板后，我们获得的特殊奖品是——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596127754,
+      "remark": "【吃惊】",
+      "directJumpID": 15,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "利托瑞斯豪华月石动力汽车九.九九折券？！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001008,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596127755,
+      "remark": "",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "为、为什么点心铺会送这种礼物啊！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596127756,
+      "remark": "",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "因为这次活动是车行赞助的哦！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 200143,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 200007,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596127757,
+      "remark": "【难过】",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5007004,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596127758,
+      "remark": "",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "先别难过了，这个豆沙面包给你。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 600030674,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596127759,
+      "remark": "【吃惊】",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "诶？送、送我的吗……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001008,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596127760,
+      "remark": "",
+      "directJumpID": 21,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "虽然是我自费买的，没有免费的惊喜感。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "guid": 3394742533596127761,
+      "remark": "【害羞】",
+      "directJumpID": 22,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "不，谢、谢谢。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001007,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "guid": 3394742533596127762,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这样，也不错……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "guid": 3394742533596127763,
+      "remark": "",
+      "directJumpID": 24,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "将活动券交给了魔药店的老板后，我们获得的特殊奖品是——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "guid": 3394742533596127764,
+      "remark": "【吃惊】",
+      "directJumpID": 25,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "感冒冲剂？！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001008,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "guid": 3394742533596127765,
+      "remark": "",
+      "directJumpID": 26,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "天气变化很大，要注意感冒哦！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 200143,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 200007,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "guid": 3394742533596127766,
+      "remark": "",
+      "directJumpID": 27,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "想不到老婆婆竟然是如此温柔的一个人。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "guid": 3394742533596127767,
+      "remark": "",
+      "directJumpID": 28,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "感冒冲剂加上秘制的草药，还能产生其他恋爱效果哦~",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "店主老婆婆",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "guid": 3394742533596127768,
+      "remark": "",
+      "directJumpID": 29,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这样你身边的这位，就会永远爱上你……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "店主老婆婆",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "guid": 3394742533596127769,
+      "remark": "【害羞】",
+      "directJumpID": 30,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 600030677,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "guid": 3394742533596127770,
+      "remark": "",
+      "directJumpID": 31,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "收回刚才的话，这店主问题很大！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 31,
+      "guid": 3394742533596127771,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "还有，为什么会咒术的她也会不好意思啊！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 32,
+      "guid": 3394742533596127772,
+      "remark": "",
+      "directJumpID": 33,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "将限时活动券埋进了土里，然后浇上水。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 33,
+      "guid": 3394742533596127773,
+      "remark": "【吃惊】",
+      "directJumpID": 34,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我说……这样真的会有用吗？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5007008,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 34,
+      "guid": 3394742533596127774,
+      "remark": "",
+      "directJumpID": 35,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这样活动券不会坏掉吧……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 35,
+      "guid": 3394742533596127775,
+      "remark": "",
+      "directJumpID": 36,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "怎么会，你看这是什么！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 36,
+      "guid": 3394742533596127776,
+      "remark": "【吃惊】",
+      "directJumpID": 37,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "两、两张活动券！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001008,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 37,
+      "guid": 3394742533596127777,
+      "remark": "",
+      "directJumpID": 38,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "难道说这么做……真的有用！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 38,
+      "guid": 3394742533596127778,
+      "remark": "",
+      "directJumpID": 39,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "怎么样，厉害吧？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 39,
+      "guid": 3394742533596127779,
+      "remark": "【微笑】",
+      "directJumpID": 40,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "太、太厉害了！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 5001002,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 40,
+      "guid": 3394742533596127780,
+      "remark": "",
+      "directJumpID": 41,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "只是……这券怎么是从你口袋里出现的……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100901,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": true,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 41,
+      "guid": 3394742533596127781,
+      "remark": "",
+      "directJumpID": 42,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这个嘛，是秘密。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 42,
+      "guid": 3394742533596127782,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我才不会说刚才那只是障眼法，和埋活动券没关系。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 100901,
+              "speakerType": 1,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "storyType": 0,
+  "hasService": false,
+  "has3D": false,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": true
+}

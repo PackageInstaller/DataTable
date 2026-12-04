@@ -1,0 +1,623 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596119212,
+      "remark": "t1",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "一定要把广告贴在这里吗？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120003,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596119213,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "如果没有说错这里面还有人吧。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596119214,
+      "remark": "t2",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "没有记错，你是这条街道上的那个什么…… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596119215,
+      "remark": "",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "找猫事务所的吧！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596119216,
+      "remark": "t3_1警探交谈",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "除了找猫外，还会接其他委托哦。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-3_1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596119217,
+      "remark": "t3_2夜露思考",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你这么晚来这里做什么？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-3_2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596119218,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "总不会是要准备加入红兜帽，过来买装备的吧？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596119219,
+      "remark": "t3_3警探伸手",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "其实，我是想在你店门口贴个小广告。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-3_3",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596119220,
+      "remark": "",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哦？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596119221,
+      "remark": "t3_4夜露交谈",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "将广告贴在我店门口？ \n你应该知道自己在说什么吧？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-3_4",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596119222,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "  要知道，我这里可是属于红兜帽的势力范围。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596119223,
+      "remark": "",
+      "directJumpID": 13,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "当然。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596119224,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "只是，你不觉得这样很酷吗？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596119225,
+      "remark": "",
+      "directJumpID": 15,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哈？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596119226,
+      "remark": "",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596119227,
+      "remark": "",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596119228,
+      "remark": "",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… …… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596119229,
+      "remark": "",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… …… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596119230,
+      "remark": "",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… …… …… …… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596119231,
+      "remark": "",
+      "directJumpID": 21,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "…… …… …… …… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 21,
+      "guid": 3394742533596119232,
+      "remark": "",
+      "directJumpID": 22,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你这家伙—— ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 22,
+      "guid": 3394742533596119233,
+      "remark": "",
+      "directJumpID": 23,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "还挺有意思的嘛~ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 23,
+      "guid": 3394742533596119234,
+      "remark": "",
+      "directJumpID": 24,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "呼…… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 24,
+      "guid": 3394742533596119235,
+      "remark": "t3_4夜露交谈",
+      "directJumpID": 25,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "贴吧，贴吧！ \n我这本来就是小店，贴了酷酷的或许生意会更好！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maincity_Eternal_branch/chapter_00_Eternal_branch_02_4-3_4",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 25,
+      "guid": 3394742533596119236,
+      "remark": "",
+      "directJumpID": 26,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哈哈哈—— ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "时尚店主·夜露 ",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 26,
+      "guid": 3394742533596119237,
+      "remark": "",
+      "directJumpID": 27,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哈哈哈—— ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 27,
+      "guid": 3394742533596119238,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "（总算渡过难关了） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 0,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

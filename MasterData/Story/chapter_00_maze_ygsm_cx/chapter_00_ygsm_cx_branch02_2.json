@@ -1,0 +1,474 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596125018,
+      "remark": "",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "舅——舅舅—— ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "???",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_cx_branch/maze_ygsm_cx_branch02_2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120003,
+          "bgmType": 0
+        },
+        "NpcAnimationIdleState": {
+          "states": [
+            {
+              "npc": 300150,
+              "idleName": "SpecialIdle"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596125019,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我的腰不小心闪着了，有谁能来帮帮我！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "???",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596125020,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这个声音……是大侄子？ \n不对，是那个研究地质的波特。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596125021,
+      "remark": "",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "警探先生？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596125022,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "是警探先生吗？ \n太好了。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596125023,
+      "remark": "",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "想不到我们这么有缘，快来帮帮我吧。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596125024,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "真是拿你没办法。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_cx_branch/maze_ygsm_cx_branch02_2_1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "NpcAnimationIdleState": {
+          "states": [
+            {
+              "npc": 300150,
+              "idleName": "SpecialIdle"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596125025,
+      "remark": "",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "抓住我的手。 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596125026,
+      "remark": "",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "等一下！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596125027,
+      "remark": "",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "在扶我起来之前，请你先帮我做一件事！ \n就在那边……那个水塘附近…… ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596125028,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我发现了传说中古代的克苏露露！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596125029,
+      "remark": "",
+      "directJumpID": 13,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "克苏……露露？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596125030,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "那是记载于古籍中的古代生物。 \n我之所以会闪着腰，就是因为看见了它！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596125031,
+      "remark": "",
+      "directJumpID": 15,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "古代生物……你确定？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596125032,
+      "remark": "",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "不会错的！ \n虽然没有看清楚，但是那种颜色—— ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596125033,
+      "remark": "",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我连标题都想好了，《震惊！荧光沙漠惊现克苏露露，利托瑞斯即将变天！》 ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596125034,
+      "remark": "",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "（结合之前的经历，总觉得这个人有些不靠谱。） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596125035,
+      "remark": "",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "它有什么特征吗？ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596125036,
+      "remark": "",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "有！ \n绿色，柔软，会缠住人脚！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596125037,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "拜托了，快去帮我找到它吧！ \n再晚可就来不及了！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "艾克波特",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

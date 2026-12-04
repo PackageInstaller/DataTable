@@ -1,0 +1,658 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596124084,
+      "remark": "t1",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "你没事吧？",
+          "backgroundType": -1,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        },
+        "Bgm": {
+          "bgm": 120021,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596124085,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色色！色色色色……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596124086,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "嗯，嗯。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596124087,
+      "remark": "",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色——色色色，色色~",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596124088,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哦~",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596124089,
+      "remark": "",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色色！色~色色！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596124090,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "我懂了！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596124091,
+      "remark": "t2",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "就是这样。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596124092,
+      "remark": "t3",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哪样？！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-3",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596124093,
+      "remark": "",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "等会，刚才那算交流吗？我只听到各种音调的色色。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596124094,
+      "remark": "",
+      "directJumpID": 12,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哈……这回连我灰色的脑细胞也没辙了，给我翻译翻译。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 12,
+      "guid": 3394742533596124095,
+      "remark": "",
+      "directJumpID": 13,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哦，就是说，她好像明白我们不会伤害她了。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "guid": 3394742533596124096,
+      "remark": "",
+      "directJumpID": 14,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "然后，她果然也是冲着“宝物”来的，而且能感应到所在地，只是通往那个方向的门上了锁。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "guid": 3394742533596124097,
+      "remark": "",
+      "directJumpID": 15,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "她刚才就是从经常在那附近举办全肉宴的魔物小头目手上偷钥匙失败了，差点被当成肉。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "guid": 3394742533596124098,
+      "remark": "",
+      "directJumpID": 16,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "眼下我们需要向导，而她需要保镖，既然利害一致，不如放下成见，互相照应——",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 16,
+      "guid": 3394742533596124099,
+      "remark": "t4",
+      "directJumpID": 17,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "对吧？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-4",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 17,
+      "guid": 3394742533596124100,
+      "remark": "",
+      "directJumpID": 18,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "guid": 3394742533596124101,
+      "remark": "t5",
+      "directJumpID": 19,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色色！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-5",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 19,
+      "guid": 3394742533596124102,
+      "remark": "钥匙图标",
+      "directJumpID": 20,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这是……钥匙？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 20,
+      "guid": 3394742533596124103,
+      "remark": "",
+      "directJumpID": 21,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "真的可以给我们吗？那谢谢你了。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 21,
+      "guid": 3394742533596124104,
+      "remark": "",
+      "directJumpID": 22,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 22,
+      "guid": 3394742533596124105,
+      "remark": "",
+      "directJumpID": 23,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "唔呣……得在脑袋变奇怪之前尽早习惯这两只的沟通方式……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 23,
+      "guid": 3394742533596124106,
+      "remark": "",
+      "directJumpID": 24,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "总之我知道了。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 24,
+      "guid": 3394742533596124107,
+      "remark": "",
+      "directJumpID": 25,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "虽然对欲望的化身懂得还什么人情抱持怀疑，不过就依你所说，暂且合作吧。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 25,
+      "guid": 3394742533596124108,
+      "remark": "",
+      "directJumpID": 26,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "相对的，要是你敢轻举妄动，我就用这根手杖……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 26,
+      "guid": 3394742533596124109,
+      "remark": "",
+      "directJumpID": 27,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "打你屁股！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 27,
+      "guid": 3394742533596124110,
+      "remark": "t6",
+      "directJumpID": 28,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色、色色……",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk09-6",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 28,
+      "guid": 3394742533596124111,
+      "remark": "",
+      "directJumpID": 29,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "这句是什么意思。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 29,
+      "guid": 3394742533596124112,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "字面意思。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.019999999552965164,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

@@ -1,0 +1,258 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596124059,
+      "remark": "t1",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk05-1",
+          "stopSkip": false,
+          "stopClickToNext": true
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596124060,
+      "remark": "",
+      "directJumpID": 3,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "色色！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 300106,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596124061,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "啊。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596124062,
+      "remark": "t2",
+      "directJumpID": 5,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Timeline": {
+          "timeline": "chapter_00/maze_fxsl_tj_trunk/maze_fxsl_tj_trunk05-2",
+          "stopSkip": false,
+          "stopClickToNext": true
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596124063,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "她刚才说了“色色”……也就是说，这是不色色就打不开的门。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": true,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 3394742533596124064,
+      "remark": "",
+      "directJumpID": 7,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "不对不对，她说的是“竟敢跟踪人家，永远的困在这里吧！”才对。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "guid": 3394742533596124065,
+      "remark": "",
+      "directJumpID": 8,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "为什么听得懂？你们难不成是远房亲戚？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": true,
+          "speakerType": 0
+        },
+        "Bgm": {
+          "bgm": 120012,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "guid": 3394742533596124066,
+      "remark": "",
+      "directJumpID": 9,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "或许是对相同事物的追求令我们心灵相通了吧……\n哈！我刚刚是不是放过了一个和波波加深关系的好机会？",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 9,
+      "guid": 3394742533596124067,
+      "remark": "",
+      "directJumpID": 10,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "没有我想象的手足无措，让人提不起劲。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": true,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 10,
+      "guid": 3394742533596124068,
+      "remark": "",
+      "directJumpID": 11,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "从刚刚开始为什么老想在我身上找乐子啊！",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100101,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        }
+      }
+    },
+    {
+      "id": 11,
+      "guid": 3394742533596124069,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "好了，看来从这一侧打不开门，想想别的法子吧。",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 100201,
+          "speaker": "",
+          "showHead": true,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": false,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.019999999552965164,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": true
+}

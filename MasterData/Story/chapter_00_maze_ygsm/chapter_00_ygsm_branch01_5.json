@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "id": 1,
+      "guid": 3394742533596124395,
+      "remark": "",
+      "directJumpID": 2,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "咔——（叁孔，我的好兄弟。） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "沙之傀儡·壹孔 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_branch/maze_ygsm_branch01_05",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Speaker": {
+          "speaker": [
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            },
+            {
+              "npc": 0,
+              "speakerType": 0,
+              "action": 0,
+              "active": false,
+              "orderPriority": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "guid": 3394742533596124396,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "咔——？（你这次找我，是需要帮忙改变墙体升降结构吗？） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "沙之傀儡·壹孔 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Option": {
+          "choose": [
+            {
+              "contents": "要切换",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 3
+            },
+            {
+              "contents": "不切换，谢谢",
+              "service": [],
+              "conditionShow": 0,
+              "conditionSelect": 0,
+              "jumpID": 5
+            }
+          ],
+          "stopSkip": true
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_branch/maze_ygsm_branch01_05_1",
+          "stopSkip": true,
+          "stopClickToNext": false
+        },
+        "Bgm": {
+          "bgm": 100001,
+          "bgmType": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "guid": 3394742533596124397,
+      "remark": "",
+      "directJumpID": 4,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "咔——！（好呢，包在我身上！） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "沙之傀儡·壹孔 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_branch/maze_ygsm_branch01_05_2",
+          "stopSkip": true,
+          "stopClickToNext": false
+        }
+      }
+    },
+    {
+      "id": 4,
+      "guid": 3394742533596124398,
+      "remark": "",
+      "directJumpID": 6,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "哦~噢噢噢——！ ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "沙之傀儡·壹孔 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_branch/maze_ygsm_branch01_05_3",
+          "stopSkip": false,
+          "stopClickToNext": false
+        },
+        "NpcAnimationIdleState": {
+          "states": [
+            {
+              "npc": 300122,
+              "idleName": "Idle"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "guid": 3394742533596124399,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 0.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "咔——！（等我空些再一起玩吧！） ",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "沙之傀儡·壹孔 ",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": []
+        }
+      }
+    },
+    {
+      "id": 6,
+      "guid": 2737911901932224512,
+      "remark": "",
+      "directJumpID": 0,
+      "autoWait": 2.0,
+      "forceNext": 14.0,
+      "customConfig": {
+        "Normal": {
+          "contents": "",
+          "backgroundType": 0,
+          "background": "",
+          "backgroundResId": 0,
+          "speakerID": 0,
+          "speaker": "",
+          "showHead": false,
+          "speakerType": 0
+        },
+        "End": {
+          "service": [
+            7498724,
+            7802030
+          ]
+        },
+        "Timeline": {
+          "timeline": "chapter_00/maze_ygsm_branch/maze_ygsm_branch01_05_4",
+          "stopSkip": false,
+          "stopClickToNext": true
+        }
+      }
+    }
+  ],
+  "storyType": 1,
+  "hasService": true,
+  "has3D": true,
+  "synopsis": "",
+  "cameraMoveTime": 0.0,
+  "endMainPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "endMainRot": 0.0,
+  "dontSwitchPhasing": false
+}

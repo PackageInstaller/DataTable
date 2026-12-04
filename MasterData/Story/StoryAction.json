@@ -1,0 +1,8377 @@
+[
+  {
+    "id": 102,
+    "remark": "隐藏红石",
+    "actionType": 10,
+    "actionTypeName": "L2DHidePart",
+    "data": {
+      "partType": 1
+    }
+  },
+  {
+    "id": 111,
+    "remark": "通讯特效部件1",
+    "actionType": 14,
+    "actionTypeName": "Effect",
+    "data": {
+      "effect": "FX_UI_Story_Telephone",
+      "bindPoint": 0,
+      "remove": false,
+      "sortingOrder": 1
+    }
+  },
+  {
+    "id": 112,
+    "remark": "通讯特效部件2",
+    "actionType": 14,
+    "actionTypeName": "Effect",
+    "data": {
+      "effect": "FX_UI_Story_Telephone_di",
+      "bindPoint": 0,
+      "remove": false,
+      "sortingOrder": -1
+    }
+  },
+  {
+    "id": 116,
+    "remark": "通讯特效部件1移除",
+    "actionType": 14,
+    "actionTypeName": "Effect",
+    "data": {
+      "effect": "FX_UI_Story_Telephone",
+      "bindPoint": 0,
+      "remove": true,
+      "sortingOrder": 2
+    }
+  },
+  {
+    "id": 117,
+    "remark": "通讯特效部件2移除",
+    "actionType": 14,
+    "actionTypeName": "Effect",
+    "data": {
+      "effect": "FX_UI_Story_Telephone_di",
+      "bindPoint": 0,
+      "remove": true,
+      "sortingOrder": 0
+    }
+  },
+  {
+    "id": 121,
+    "remark": "通讯特效",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        111,
+        112
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "remark": "通讯特效移除",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        116,
+        117
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "remark": "通讯界面出现在1号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        121,
+        100024
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "remark": "通讯界面出现在2号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        121,
+        100026
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "remark": "通讯界面出现在3号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        121,
+        100028
+      ]
+    }
+  },
+  {
+    "id": 5001,
+    "remark": "",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_fullidle",
+      "expression": "",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002,
+    "remark": "",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_fullact1",
+      "expression": "",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003,
+    "remark": "",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_fullact2",
+      "expression": "",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 100001,
+    "remark": "淡入",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 0,
+      "duration": 0.30000001192092896,
+      "alpha": 0.0,
+      "otherAlpha": 1.0
+    }
+  },
+  {
+    "id": 100002,
+    "remark": "淡出",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "alpha": 0.0,
+      "otherAlpha": 1.0
+    }
+  },
+  {
+    "id": 100003,
+    "remark": "翻转",
+    "actionType": 9,
+    "actionTypeName": "Flip",
+    "data": {
+      "flipValue": 0
+    }
+  },
+  {
+    "id": 100004,
+    "remark": "左右震动",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 0.5,
+      "range": {
+        "x": 10.0,
+        "y": 0.0
+      },
+      "speed": 30
+    }
+  },
+  {
+    "id": 100005,
+    "remark": "上下震动",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 0.5,
+      "range": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "speed": 30
+    }
+  },
+  {
+    "id": 100006,
+    "remark": "从1号位移动到当前位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 0,
+      "shifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100007,
+    "remark": "从2号位移动到当前位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 1,
+      "shifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100008,
+    "remark": "从3号位移动到当前位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 2,
+      "shifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100009,
+    "remark": "从左入镜到1号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": -100.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100010,
+    "remark": "从右入镜到1号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 100.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100011,
+    "remark": "从左入镜到2号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -100.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100012,
+    "remark": "从右入镜到2号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 100.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100013,
+    "remark": "从左入镜到3号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": -100.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100014,
+    "remark": "从右入镜到3号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 100.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100015,
+    "remark": "1号位从左出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 0,
+      "shifting": {
+        "x": -100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100016,
+    "remark": "1号位从右出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 0,
+      "shifting": {
+        "x": 100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100017,
+    "remark": "2号位从左出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 1,
+      "shifting": {
+        "x": -100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100018,
+    "remark": "2号位从右出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 1,
+      "shifting": {
+        "x": 100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100019,
+    "remark": "3号位从左出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 2,
+      "shifting": {
+        "x": -100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100020,
+    "remark": "3号位从右出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 2,
+      "shifting": {
+        "x": 100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100021,
+    "remark": "淡入到半透明",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "alpha": 0.0,
+      "otherAlpha": 0.5
+    }
+  },
+  {
+    "id": 100022,
+    "remark": "半透明固定",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "alpha": 0.5,
+      "otherAlpha": 0.5
+    }
+  },
+  {
+    "id": 100023,
+    "remark": "半透明淡出",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "alpha": 0.5,
+      "otherAlpha": 0.0
+    }
+  },
+  {
+    "id": 100024,
+    "remark": "从下入镜到1号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 0,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100025,
+    "remark": "从上入镜到1号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 0,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100026,
+    "remark": "从下入镜到2号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 1,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100027,
+    "remark": "从上入镜到2号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 1,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100028,
+    "remark": "从下入镜到3号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 2,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100029,
+    "remark": "从上入镜到3号位",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 2,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100030,
+    "remark": "1号位从下出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "point": 0,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100031,
+    "remark": "1号位从上出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "point": 0,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100032,
+    "remark": "2号位从下出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 5.0,
+      "point": 1,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100033,
+    "remark": "2号位从上出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "point": 1,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100034,
+    "remark": "3号位从下出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "point": 2,
+      "shifting": {
+        "x": 0.0,
+        "y": -50.0
+      }
+    }
+  },
+  {
+    "id": 100035,
+    "remark": "3号位从上出镜",
+    "actionType": 1,
+    "actionTypeName": "Move",
+    "data": {
+      "type": 1,
+      "duration": 1.0,
+      "point": 2,
+      "shifting": {
+        "x": 0.0,
+        "y": 50.0
+      }
+    }
+  },
+  {
+    "id": 100036,
+    "remark": "1号位上移",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100037,
+    "remark": "1号位上移位置固定",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100038,
+    "remark": "1号位上移还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100039,
+    "remark": "2号位上移",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100040,
+    "remark": "2号位上移固定",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100041,
+    "remark": "2号位上移还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100042,
+    "remark": "3号位上移",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100043,
+    "remark": "3号位上移固定",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 3.0
+      }
+    }
+  },
+  {
+    "id": 100044,
+    "remark": "3号位上移还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100045,
+    "remark": "1号位半蹲（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100046,
+    "remark": "1号位半蹲（固定）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100047,
+    "remark": "1号位半蹲还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100048,
+    "remark": "2号位半蹲（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100049,
+    "remark": "2号位半蹲（固定）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100050,
+    "remark": "2号位半蹲还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100051,
+    "remark": "3号位半蹲（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100052,
+    "remark": "3号位半蹲（固定）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 100053,
+    "remark": "3号位半蹲还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100054,
+    "remark": "放大1.4倍",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 1.399999976158142
+    }
+  },
+  {
+    "id": 100055,
+    "remark": "阿露娅立绘上移至脚部",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.5,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 15.0
+      }
+    }
+  },
+  {
+    "id": 100056,
+    "remark": "阿露娅立绘上移至脚部（固定）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 15.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 15.0
+      }
+    }
+  },
+  {
+    "id": 100057,
+    "remark": "阿露娅立绘上移至脚部（还原）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.5,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 15.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100058,
+    "remark": "无震动（队列间隔用）（一秒）",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 1.0,
+      "range": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "speed": 0
+    }
+  },
+  {
+    "id": 100059,
+    "remark": "放大1.2倍",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 1.2000000476837158
+    }
+  },
+  {
+    "id": 100060,
+    "remark": "无震动（队列间隔用）（两秒）",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 2.0,
+      "range": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "speed": 0
+    }
+  },
+  {
+    "id": 100061,
+    "remark": "翻转固定为反",
+    "actionType": 9,
+    "actionTypeName": "Flip",
+    "data": {
+      "flipValue": -1
+    }
+  },
+  {
+    "id": 100062,
+    "remark": "翻转固定为正",
+    "actionType": 9,
+    "actionTypeName": "Flip",
+    "data": {
+      "flipValue": 1
+    }
+  },
+  {
+    "id": 100063,
+    "remark": "角色立绘偏移式隐藏",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": -20.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": -20.0
+      }
+    }
+  },
+  {
+    "id": 100064,
+    "remark": "角色立绘大小恢复正常大小",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 1.0
+    }
+  },
+  {
+    "id": 100065,
+    "remark": "角色固定在1号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100066,
+    "remark": "角色固定在2号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100067,
+    "remark": "角色固定在3号位",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100068,
+    "remark": "立绘缩小到0.6倍",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 0.6000000238418579
+    }
+  },
+  {
+    "id": 100069,
+    "remark": "1号位移动到2号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100070,
+    "remark": "1号位移动到3号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100071,
+    "remark": "2号位移动到1号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100072,
+    "remark": "2号位移动到3号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100073,
+    "remark": "3号位移动到1号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100074,
+    "remark": "3号位移动到2号位（常速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100075,
+    "remark": "1号位移动到2号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.5,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100076,
+    "remark": "1号位移动到3号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100077,
+    "remark": "2号位移动到1号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.5,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100078,
+    "remark": "2号位移动到3号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.5,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 2,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100079,
+    "remark": "3号位移动到1号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100080,
+    "remark": "3号位移动到2号位（快速）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.5,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 100081,
+    "remark": "正常->靠近（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.0,
+      "end": 1.2000000476837158,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100082,
+    "remark": "正常->靠近（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.0,
+      "end": 1.2000000476837158,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 100083,
+    "remark": "正常->贴脸（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.0,
+      "end": 1.399999976158142,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100084,
+    "remark": "正常->贴脸（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.0,
+      "end": 1.399999976158142,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 100085,
+    "remark": "靠近->正常（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.2000000476837158,
+      "end": 1.0,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100086,
+    "remark": "靠近->正常（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.2000000476837158,
+      "end": 1.0,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 100087,
+    "remark": "靠近->贴脸（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.2000000476837158,
+      "end": 1.399999976158142,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100088,
+    "remark": "靠近->贴脸（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.2000000476837158,
+      "end": 1.399999976158142,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 100089,
+    "remark": "贴脸->靠近（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.399999976158142,
+      "end": 1.2000000476837158,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100090,
+    "remark": "贴脸->靠近（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.399999976158142,
+      "end": 1.2000000476837158,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 100091,
+    "remark": "贴脸->正常（常速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.399999976158142,
+      "end": 1.0,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 100092,
+    "remark": "贴脸->正常（快速）",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.399999976158142,
+      "end": 1.0,
+      "duration": 0.5
+    }
+  },
+  {
+    "id": 200001,
+    "remark": "翻转淡入",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100001
+      ]
+    }
+  },
+  {
+    "id": 200002,
+    "remark": "翻转淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100002
+      ]
+    }
+  },
+  {
+    "id": 200004,
+    "remark": "翻转左右震动",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100004
+      ]
+    }
+  },
+  {
+    "id": 200005,
+    "remark": "翻转上下震动",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100005
+      ]
+    }
+  },
+  {
+    "id": 200006,
+    "remark": "从1号位移动到当前位（翻转）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100006
+      ]
+    }
+  },
+  {
+    "id": 200007,
+    "remark": "从2号位移动到当前位（翻转）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100007
+      ]
+    }
+  },
+  {
+    "id": 200008,
+    "remark": "从3号位移动到当前位（翻转）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100008
+      ]
+    }
+  },
+  {
+    "id": 200009,
+    "remark": "翻转从左入镜到1号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100009
+      ]
+    }
+  },
+  {
+    "id": 200011,
+    "remark": "翻转从左入镜到2号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100011
+      ]
+    }
+  },
+  {
+    "id": 200013,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100013
+      ]
+    }
+  },
+  {
+    "id": 200015,
+    "remark": "翻转1号位从左出镜",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100015
+      ]
+    }
+  },
+  {
+    "id": 200020,
+    "remark": "3号位从右出镜（翻转）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100020
+      ]
+    }
+  },
+  {
+    "id": 200024,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100024
+      ]
+    }
+  },
+  {
+    "id": 200032,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100032
+      ]
+    }
+  },
+  {
+    "id": 200043,
+    "remark": "翻转3号位上移固定",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100043
+      ]
+    }
+  },
+  {
+    "id": 511102,
+    "remark": "队列用动作1表情1（2秒）",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 521102,
+    "remark": "队列用动作2表情1（2秒）",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 555102,
+    "remark": "队列用动作5表情5（2秒）",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 571102,
+    "remark": "队列用动作7表情1（2秒）",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 579102,
+    "remark": "队列用动作7表情9（2秒）",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 900000,
+    "remark": "背景还原",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        900004,
+        900005
+      ]
+    }
+  },
+  {
+    "id": 900001,
+    "remark": "背景震动快速",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 0.30000001192092896,
+      "range": {
+        "x": 5.0,
+        "y": 5.0
+      },
+      "speed": 30
+    }
+  },
+  {
+    "id": 900003,
+    "remark": "背景震动",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 1.0,
+      "range": {
+        "x": 10.0,
+        "y": 10.0
+      },
+      "speed": 30
+    }
+  },
+  {
+    "id": 900004,
+    "remark": "背景大小还原",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 1.0
+    }
+  },
+  {
+    "id": 900005,
+    "remark": "背景位移还原",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 900006,
+    "remark": "背景快速淡出",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 1,
+      "duration": 0.5,
+      "alpha": 1.0,
+      "otherAlpha": 0.0
+    }
+  },
+  {
+    "id": 900007,
+    "remark": "1.2倍背景左移（1秒）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 900008,
+    "remark": "1.2倍背景左移（瞬间）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 2.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 900009,
+    "remark": "1.2倍背景右移（1秒）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 900010,
+    "remark": "1.2倍背景右移（瞬间）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -2.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 900011,
+    "remark": "背景淡入慢速",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 0,
+      "duration": 1.5,
+      "alpha": 0.0,
+      "otherAlpha": 1.0
+    }
+  },
+  {
+    "id": 900012,
+    "remark": "背景淡出慢速",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 1,
+      "duration": 1.5,
+      "alpha": 0.0,
+      "otherAlpha": 1.0
+    }
+  },
+  {
+    "id": 900013,
+    "remark": "背景还原+淡入",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        900004,
+        900005
+      ]
+    }
+  },
+  {
+    "id": 900014,
+    "remark": "背景长时间震动",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 3.0,
+      "range": {
+        "x": 5.0,
+        "y": 10.0
+      },
+      "speed": 30
+    }
+  },
+  {
+    "id": 910000,
+    "remark": "琉焰灵迹新篇CG图片展示动画",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        1100000058,
+        100058,
+        1100000052,
+        1100000053,
+        1100000055
+      ]
+    }
+  },
+  {
+    "id": 930001,
+    "remark": "小巷脱出剧情1_镜头聚焦方向盘_放大",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 1.7999999523162842
+    }
+  },
+  {
+    "id": 930002,
+    "remark": "小巷脱出剧情1_镜头聚焦方向盘_位移",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -1.0,
+        "y": -2.0
+      }
+    }
+  },
+  {
+    "id": 930003,
+    "remark": "小巷脱出剧情1_镜头聚焦方向盘组合",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        930001,
+        930002,
+        900001
+      ]
+    }
+  },
+  {
+    "id": 930004,
+    "remark": "小巷脱出剧情1_镜头聚焦黑猫_移动",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 1.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -2.0,
+        "y": 2.0
+      }
+    }
+  },
+  {
+    "id": 930005,
+    "remark": "小巷脱出剧情1_镜头聚焦克丽丝_移动",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -1.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 1.0,
+        "y": -2.0
+      }
+    }
+  },
+  {
+    "id": 930006,
+    "remark": "小巷脱出剧情1_背景3秒淡入",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 0,
+      "duration": 3.0,
+      "alpha": 0.0,
+      "otherAlpha": 1.0
+    }
+  },
+  {
+    "id": 930007,
+    "remark": "小巷脱出剧情1_背景3秒淡出",
+    "actionType": 2,
+    "actionTypeName": "Fade",
+    "data": {
+      "type": 1,
+      "duration": 3.0,
+      "alpha": 1.0,
+      "otherAlpha": 0.0
+    }
+  },
+  {
+    "id": 2001002,
+    "remark": "翻转+淡入+淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100002,
+        100003
+      ]
+    }
+  },
+  {
+    "id": 2002006,
+    "remark": "翻转淡出+一号位到当前位置",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100002,
+        100006
+      ]
+    }
+  },
+  {
+    "id": 2004043,
+    "remark": "左右抖动+3号位上移固定",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100004,
+        100043
+      ]
+    }
+  },
+  {
+    "id": 3001002,
+    "remark": "淡入+淡出",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        100001,
+        100002
+      ]
+    }
+  },
+  {
+    "id": 3001004,
+    "remark": "淡入+左右震动",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100004
+      ]
+    }
+  },
+  {
+    "id": 3001015,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100015
+      ]
+    }
+  },
+  {
+    "id": 3001043,
+    "remark": "淡入+3号位上移固定",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100043
+      ]
+    }
+  },
+  {
+    "id": 3001054,
+    "remark": "放大淡入",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100054
+      ]
+    }
+  },
+  {
+    "id": 3001064,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100064
+      ]
+    }
+  },
+  {
+    "id": 3001068,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100068
+      ]
+    }
+  },
+  {
+    "id": 3002004,
+    "remark": "淡出+左右震动",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        100004
+      ]
+    }
+  },
+  {
+    "id": 3002009,
+    "remark": "淡出+从左入镜1号位",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        100002,
+        100009
+      ]
+    }
+  },
+  {
+    "id": 3002059,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        100059
+      ]
+    }
+  },
+  {
+    "id": 3002076,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        100076
+      ]
+    }
+  },
+  {
+    "id": 3003003,
+    "remark": "",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        100003,
+        100058,
+        100003
+      ]
+    }
+  },
+  {
+    "id": 3003017,
+    "remark": "翻转+2号位从左出镜",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100017
+      ]
+    }
+  },
+  {
+    "id": 3003018,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100018
+      ]
+    }
+  },
+  {
+    "id": 3018074,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100018,
+        100074
+      ]
+    }
+  },
+  {
+    "id": 3022023,
+    "remark": "半透明淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100022,
+        100023
+      ]
+    }
+  },
+  {
+    "id": 5000001,
+    "remark": "表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000002,
+    "remark": "表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000003,
+    "remark": "表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000004,
+    "remark": "表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000005,
+    "remark": "表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000006,
+    "remark": "表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000007,
+    "remark": "表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000008,
+    "remark": "表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000009,
+    "remark": "表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5000010,
+    "remark": "表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001001,
+    "remark": "动作1表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001002,
+    "remark": "动作1表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001003,
+    "remark": "动作1表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001004,
+    "remark": "动作1表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001005,
+    "remark": "动作1表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001006,
+    "remark": "动作1表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001007,
+    "remark": "动作1表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001008,
+    "remark": "动作1表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001009,
+    "remark": "动作1表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5001010,
+    "remark": "动作1表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002001,
+    "remark": "动作2表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002002,
+    "remark": "动作2表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002003,
+    "remark": "动作2表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002004,
+    "remark": "动作2表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002005,
+    "remark": "动作2表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002006,
+    "remark": "动作2表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002007,
+    "remark": "动作2表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002008,
+    "remark": "动作2表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002009,
+    "remark": "动作2表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5002010,
+    "remark": "动作2表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003001,
+    "remark": "动作3表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003002,
+    "remark": "动作3表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003003,
+    "remark": "动作3表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003004,
+    "remark": "动作3表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003005,
+    "remark": "动作3表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003006,
+    "remark": "动作3表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003007,
+    "remark": "动作3表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003008,
+    "remark": "动作3表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003009,
+    "remark": "动作3表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5003010,
+    "remark": "动作3表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004001,
+    "remark": "动作4表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004002,
+    "remark": "动作4表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004003,
+    "remark": "动作4表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004004,
+    "remark": "动作4表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004005,
+    "remark": "动作4表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004006,
+    "remark": "动作4表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004007,
+    "remark": "动作4表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004008,
+    "remark": "动作4表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004009,
+    "remark": "动作4表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5004010,
+    "remark": "动作4表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005001,
+    "remark": "动作5表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005002,
+    "remark": "动作5表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005003,
+    "remark": "动作5表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005004,
+    "remark": "动作5表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005005,
+    "remark": "动作5表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005006,
+    "remark": "动作5表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005007,
+    "remark": "动作5表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005008,
+    "remark": "动作5表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005009,
+    "remark": "动作5表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5005010,
+    "remark": "动作5表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006000,
+    "remark": "动作6无表情",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006001,
+    "remark": "动作6表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006002,
+    "remark": "动作6表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006003,
+    "remark": "动作6表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006004,
+    "remark": "动作6表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006005,
+    "remark": "动作6表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006006,
+    "remark": "动作6表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006007,
+    "remark": "动作6表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006008,
+    "remark": "动作6表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006009,
+    "remark": "动作6表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5006010,
+    "remark": "动作6表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact6_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007001,
+    "remark": "待机表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007002,
+    "remark": "待机表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007003,
+    "remark": "待机表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007004,
+    "remark": "待机表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007005,
+    "remark": "待机表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007006,
+    "remark": "待机表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007007,
+    "remark": "待机表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007008,
+    "remark": "待机表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007009,
+    "remark": "待机表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5007010,
+    "remark": "待机表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle_start",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011001,
+    "remark": "持续动作1表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011002,
+    "remark": "持续动作1表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011003,
+    "remark": "持续动作1表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011004,
+    "remark": "持续动作1表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011005,
+    "remark": "持续动作1表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011006,
+    "remark": "持续动作1表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011007,
+    "remark": "持续动作1表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011008,
+    "remark": "持续动作1表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011009,
+    "remark": "持续动作1表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5011010,
+    "remark": "持续动作1表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_loop",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012001,
+    "remark": "持续动作2表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012002,
+    "remark": "持续动作2表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012003,
+    "remark": "持续动作2表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012004,
+    "remark": "持续动作2表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012005,
+    "remark": "持续动作2表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012006,
+    "remark": "持续动作2表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012007,
+    "remark": "持续动作2表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012008,
+    "remark": "持续动作2表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012009,
+    "remark": "持续动作2表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5012010,
+    "remark": "持续动作2表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact2_loop",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013001,
+    "remark": "持续动作3表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013002,
+    "remark": "持续动作3表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013003,
+    "remark": "持续动作3表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013004,
+    "remark": "持续动作3表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013005,
+    "remark": "持续动作3表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013006,
+    "remark": "持续动作3表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013007,
+    "remark": "持续动作3表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013008,
+    "remark": "持续动作3表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013009,
+    "remark": "持续动作3表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5013010,
+    "remark": "持续动作3表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact3_loop",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014001,
+    "remark": "持续动作4表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014002,
+    "remark": "持续动作4表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014003,
+    "remark": "持续动作4表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014004,
+    "remark": "持续动作4表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014005,
+    "remark": "持续动作4表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014006,
+    "remark": "持续动作4表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014007,
+    "remark": "持续动作4表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014008,
+    "remark": "持续动作4表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5014009,
+    "remark": "持续动作4表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact4_loop",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015001,
+    "remark": "持续动作5表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015005,
+    "remark": "持续动作5表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015006,
+    "remark": "持续动作5表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015007,
+    "remark": "持续动作5表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015008,
+    "remark": "持续动作5表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5015009,
+    "remark": "持续动作5表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact5_loop",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017001,
+    "remark": "持续待机动作表情1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017002,
+    "remark": "持续待机动作表情2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face2",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017003,
+    "remark": "持续待机动作表情3",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017004,
+    "remark": "持续待机动作表情4",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face4",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017005,
+    "remark": "持续待机动作表情5",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017006,
+    "remark": "持续待机动作表情6",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face6",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017007,
+    "remark": "持续待机动作表情7",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face7",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017008,
+    "remark": "持续待机动作表情8",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017009,
+    "remark": "持续待机动作表情9",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face9",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5017010,
+    "remark": "持续待机动作表情10",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfidle",
+      "expression": "Live2D_face10",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5111001,
+    "remark": "警探动作1表情1差分1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_phone_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5112001,
+    "remark": "警探动作1表情1差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_start",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5112101,
+    "remark": "警探持续动作1表情1差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_loop",
+      "expression": "Live2D_face1",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5131001,
+    "remark": "警探动作1表情3差分1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_phone_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5132001,
+    "remark": "警探动作1表情3差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_start",
+      "expression": "Live2D_face3",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5151001,
+    "remark": "警探动作1表情5差分1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_phone_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5152001,
+    "remark": "警探动作1表情5差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_start",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5152101,
+    "remark": "警探持续动作1表情5差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_loop",
+      "expression": "Live2D_face5",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5181001,
+    "remark": "警探动作1表情8差分1",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_phone_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 5182001,
+    "remark": "警探动作1表情8差分2",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_start",
+      "expression": "Live2D_face8",
+      "effect": "",
+      "duration": 0.0
+    }
+  },
+  {
+    "id": 6001177,
+    "remark": "动作队列",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        511102,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 6002155,
+    "remark": "动作队列",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        521102,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 6005575,
+    "remark": "动作队列",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        555102,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 6007128,
+    "remark": "动作队列",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        571102,
+        5002008
+      ]
+    }
+  },
+  {
+    "id": 6007945,
+    "remark": "动作队列",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        579102,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000110,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5001010
+      ]
+    }
+  },
+  {
+    "id": 600000111,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 600000118,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5001008
+      ]
+    }
+  },
+  {
+    "id": 600000120,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002010
+      ]
+    }
+  },
+  {
+    "id": 600000122,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600000125,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002005
+      ]
+    }
+  },
+  {
+    "id": 600000127,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002007
+      ]
+    }
+  },
+  {
+    "id": 600000128,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002008
+      ]
+    }
+  },
+  {
+    "id": 600000129,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5002009
+      ]
+    }
+  },
+  {
+    "id": 600000145,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000146,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5004006
+      ]
+    }
+  },
+  {
+    "id": 600000147,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5004007
+      ]
+    }
+  },
+  {
+    "id": 600000155,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600000159,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5005009
+      ]
+    }
+  },
+  {
+    "id": 600000164,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5006004
+      ]
+    }
+  },
+  {
+    "id": 600000166,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5006006
+      ]
+    }
+  },
+  {
+    "id": 600000169,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5006009
+      ]
+    }
+  },
+  {
+    "id": 600000171,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000172,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000177,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 600000178,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600000179,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600000210,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5001010
+      ]
+    }
+  },
+  {
+    "id": 600000213,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5001003
+      ]
+    }
+  },
+  {
+    "id": 600000218,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5001008
+      ]
+    }
+  },
+  {
+    "id": 600000222,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600000224,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5002004
+      ]
+    }
+  },
+  {
+    "id": 600000228,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5002008
+      ]
+    }
+  },
+  {
+    "id": 600000233,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5003003
+      ]
+    }
+  },
+  {
+    "id": 600000235,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5003005
+      ]
+    }
+  },
+  {
+    "id": 600000236,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5003006
+      ]
+    }
+  },
+  {
+    "id": 600000239,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5003009
+      ]
+    }
+  },
+  {
+    "id": 600000241,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5004001
+      ]
+    }
+  },
+  {
+    "id": 600000255,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600000259,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5005009
+      ]
+    }
+  },
+  {
+    "id": 600000272,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000273,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5007003
+      ]
+    }
+  },
+  {
+    "id": 600000275,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000276,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5007006
+      ]
+    }
+  },
+  {
+    "id": 600000278,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100002,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600000311,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 600000314,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600000315,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5001005
+      ]
+    }
+  },
+  {
+    "id": 600000318,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5001008
+      ]
+    }
+  },
+  {
+    "id": 600000319,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5001009
+      ]
+    }
+  },
+  {
+    "id": 600000321,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5002001
+      ]
+    }
+  },
+  {
+    "id": 600000322,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600000323,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5002003
+      ]
+    }
+  },
+  {
+    "id": 600000329,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5002009
+      ]
+    }
+  },
+  {
+    "id": 600000333,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5003003
+      ]
+    }
+  },
+  {
+    "id": 600000334,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5003004
+      ]
+    }
+  },
+  {
+    "id": 600000341,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5004001
+      ]
+    }
+  },
+  {
+    "id": 600000342,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5004002
+      ]
+    }
+  },
+  {
+    "id": 600000345,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000346,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5004006
+      ]
+    }
+  },
+  {
+    "id": 600000348,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5004008
+      ]
+    }
+  },
+  {
+    "id": 600000353,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5005003
+      ]
+    }
+  },
+  {
+    "id": 600000355,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600000359,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5005009
+      ]
+    }
+  },
+  {
+    "id": 600000362,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5006002
+      ]
+    }
+  },
+  {
+    "id": 600000371,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000372,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000373,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007003
+      ]
+    }
+  },
+  {
+    "id": 600000374,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 600000375,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000376,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007006
+      ]
+    }
+  },
+  {
+    "id": 600000378,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600000379,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600000410,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001010
+      ]
+    }
+  },
+  {
+    "id": 600000413,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001003
+      ]
+    }
+  },
+  {
+    "id": 600000414,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600000416,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001006
+      ]
+    }
+  },
+  {
+    "id": 600000417,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001007
+      ]
+    }
+  },
+  {
+    "id": 600000418,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001008
+      ]
+    }
+  },
+  {
+    "id": 600000419,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5001009
+      ]
+    }
+  },
+  {
+    "id": 600000428,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5002008
+      ]
+    }
+  },
+  {
+    "id": 600000440,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004010
+      ]
+    }
+  },
+  {
+    "id": 600000442,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004002
+      ]
+    }
+  },
+  {
+    "id": 600000445,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000446,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004006
+      ]
+    }
+  },
+  {
+    "id": 600000447,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004007
+      ]
+    }
+  },
+  {
+    "id": 600000449,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5004009
+      ]
+    }
+  },
+  {
+    "id": 600000455,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600000456,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5005006
+      ]
+    }
+  },
+  {
+    "id": 600000458,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5005008
+      ]
+    }
+  },
+  {
+    "id": 600000459,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5005009
+      ]
+    }
+  },
+  {
+    "id": 600000471,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000472,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000474,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 600000475,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000479,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600000515,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5001005
+      ]
+    }
+  },
+  {
+    "id": 600000532,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5003002
+      ]
+    }
+  },
+  {
+    "id": 600000533,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5003003
+      ]
+    }
+  },
+  {
+    "id": 600000545,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000571,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000572,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000575,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000576,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007006
+      ]
+    }
+  },
+  {
+    "id": 600000577,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 600000579,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600000614,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600000645,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000712,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5001002
+      ]
+    }
+  },
+  {
+    "id": 600000719,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5001009
+      ]
+    }
+  },
+  {
+    "id": 600000727,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5002007
+      ]
+    }
+  },
+  {
+    "id": 600000731,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5003001
+      ]
+    }
+  },
+  {
+    "id": 600000732,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5003002
+      ]
+    }
+  },
+  {
+    "id": 600000734,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5003004
+      ]
+    }
+  },
+  {
+    "id": 600000745,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5004005
+      ]
+    }
+  },
+  {
+    "id": 600000755,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600000771,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000772,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600000773,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007003
+      ]
+    }
+  },
+  {
+    "id": 600000775,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000777,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 600000778,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600000821,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5002001
+      ]
+    }
+  },
+  {
+    "id": 600000822,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600000823,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5002003
+      ]
+    }
+  },
+  {
+    "id": 600000837,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5003007
+      ]
+    }
+  },
+  {
+    "id": 600000871,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000875,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100008,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600000911,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100009,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 600000921,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100009,
+        5002001
+      ]
+    }
+  },
+  {
+    "id": 600000971,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100009,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600000972,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100009,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600001222,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600001225,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5002005
+      ]
+    }
+  },
+  {
+    "id": 600001231,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5003001
+      ]
+    }
+  },
+  {
+    "id": 600001233,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5003003
+      ]
+    }
+  },
+  {
+    "id": 600001250,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5005010
+      ]
+    }
+  },
+  {
+    "id": 600001255,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600001422,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5002002
+      ]
+    }
+  },
+  {
+    "id": 600001437,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5003007
+      ]
+    }
+  },
+  {
+    "id": 600001441,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5004001
+      ]
+    }
+  },
+  {
+    "id": 600001455,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600001471,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600001472,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600001475,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5007005
+      ]
+    }
+  },
+  {
+    "id": 600001479,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100014,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600001571,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100015,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600001729,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100017,
+        5002009
+      ]
+    }
+  },
+  {
+    "id": 600001755,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100017,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600001774,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100017,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 600002614,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600002618,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        5001008,
+        100026
+      ]
+    }
+  },
+  {
+    "id": 600002619,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5001009
+      ]
+    }
+  },
+  {
+    "id": 600002624,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5002004
+      ]
+    }
+  },
+  {
+    "id": 600002639,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5003009
+      ]
+    }
+  },
+  {
+    "id": 600002659,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5005009
+      ]
+    }
+  },
+  {
+    "id": 600002660,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5006010
+      ]
+    }
+  },
+  {
+    "id": 600002674,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 600002677,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 600002678,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600002679,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100026,
+        5007009
+      ]
+    }
+  },
+  {
+    "id": 600003217,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100032,
+        5001007
+      ]
+    }
+  },
+  {
+    "id": 600003269,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100032,
+        5006009
+      ]
+    }
+  },
+  {
+    "id": 600004371,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100043,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600004472,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100044,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600004917,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100049,
+        5001007
+      ]
+    }
+  },
+  {
+    "id": 600005073,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100050,
+        5007003
+      ]
+    }
+  },
+  {
+    "id": 600005476,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100054,
+        5007006
+      ]
+    }
+  },
+  {
+    "id": 600005478,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100054,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600006142,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5004002
+      ]
+    }
+  },
+  {
+    "id": 600006220,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100062,
+        5002010
+      ]
+    }
+  },
+  {
+    "id": 600006432,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100064,
+        5003002
+      ]
+    }
+  },
+  {
+    "id": 600006471,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100064,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600006513,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100065,
+        5001003
+      ]
+    }
+  },
+  {
+    "id": 600006514,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100065,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600006516,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100065,
+        5001006
+      ]
+    }
+  },
+  {
+    "id": 600006623,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100066,
+        5002003
+      ]
+    }
+  },
+  {
+    "id": 600006812,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100068,
+        5001002
+      ]
+    }
+  },
+  {
+    "id": 600006871,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100068,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600008113,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100081,
+        5001003
+      ]
+    }
+  },
+  {
+    "id": 600008117,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100081,
+        5001007
+      ]
+    }
+  },
+  {
+    "id": 600008511,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100085,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 600009244,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100092,
+        5004004
+      ]
+    }
+  },
+  {
+    "id": 600010230,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100002,
+        5003010
+      ]
+    }
+  },
+  {
+    "id": 600010328,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100003,
+        5002008
+      ]
+    }
+  },
+  {
+    "id": 600014948,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100049,
+        5004008
+      ]
+    }
+  },
+  {
+    "id": 600030414,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100004,
+        5001004
+      ]
+    }
+  },
+  {
+    "id": 600030478,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100004,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600030570,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100005,
+        5007010
+      ]
+    }
+  },
+  {
+    "id": 600030617,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100006,
+        5001007
+      ]
+    }
+  },
+  {
+    "id": 600030674,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100006,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 600030677,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100006,
+        5007007
+      ]
+    }
+  },
+  {
+    "id": 600030678,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100006,
+        5007008
+      ]
+    }
+  },
+  {
+    "id": 600030771,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100007,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600030846,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100008,
+        5004006
+      ]
+    }
+  },
+  {
+    "id": 600030971,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100009,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600030972,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100009,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600031172,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100011,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 600031229,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100012,
+        5002009
+      ]
+    }
+  },
+  {
+    "id": 600031429,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100014,
+        5002009
+      ]
+    }
+  },
+  {
+    "id": 600031450,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100014,
+        5005010
+      ]
+    }
+  },
+  {
+    "id": 600031471,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100014,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 600034355,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100043,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600045915,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        100059,
+        5001005
+      ]
+    }
+  },
+  {
+    "id": 600046455,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        100064,
+        5005005
+      ]
+    }
+  },
+  {
+    "id": 600126230,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100012,
+        100062,
+        5003010
+      ]
+    }
+  },
+  {
+    "id": 700000147,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        5014007
+      ]
+    }
+  },
+  {
+    "id": 700000311,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5011001
+      ]
+    }
+  },
+  {
+    "id": 700000371,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700000372,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        5017002
+      ]
+    }
+  },
+  {
+    "id": 700000415,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5011005
+      ]
+    }
+  },
+  {
+    "id": 700000428,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5012008
+      ]
+    }
+  },
+  {
+    "id": 700000458,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5015008
+      ]
+    }
+  },
+  {
+    "id": 700000475,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5017005
+      ]
+    }
+  },
+  {
+    "id": 700000478,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100004,
+        5017008
+      ]
+    }
+  },
+  {
+    "id": 700000514,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100005,
+        5011004
+      ]
+    }
+  },
+  {
+    "id": 700000613,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5011003
+      ]
+    }
+  },
+  {
+    "id": 700000625,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5012005
+      ]
+    }
+  },
+  {
+    "id": 700000671,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700000677,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100006,
+        5017007
+      ]
+    }
+  },
+  {
+    "id": 700000711,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5011001
+      ]
+    }
+  },
+  {
+    "id": 700000712,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5011002
+      ]
+    }
+  },
+  {
+    "id": 700000718,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5011008
+      ]
+    }
+  },
+  {
+    "id": 700000719,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5011009
+      ]
+    }
+  },
+  {
+    "id": 700000722,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5012002
+      ]
+    }
+  },
+  {
+    "id": 700000727,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5012007
+      ]
+    }
+  },
+  {
+    "id": 700000732,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5013002
+      ]
+    }
+  },
+  {
+    "id": 700000734,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5013004
+      ]
+    }
+  },
+  {
+    "id": 700000735,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5013005
+      ]
+    }
+  },
+  {
+    "id": 700000739,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5013009
+      ]
+    }
+  },
+  {
+    "id": 700000745,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5014005
+      ]
+    }
+  },
+  {
+    "id": 700000759,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5015009
+      ]
+    }
+  },
+  {
+    "id": 700000771,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700000772,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017002
+      ]
+    }
+  },
+  {
+    "id": 700000773,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5007003
+      ]
+    }
+  },
+  {
+    "id": 700000774,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017004
+      ]
+    }
+  },
+  {
+    "id": 700000775,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017005
+      ]
+    }
+  },
+  {
+    "id": 700000777,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017007
+      ]
+    }
+  },
+  {
+    "id": 700000778,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100007,
+        5017008
+      ]
+    }
+  },
+  {
+    "id": 700003225,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100032,
+        5012005
+      ]
+    }
+  },
+  {
+    "id": 700004371,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100043,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700004942,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100049,
+        5014002
+      ]
+    }
+  },
+  {
+    "id": 700005943,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100059,
+        5014003
+      ]
+    }
+  },
+  {
+    "id": 700006111,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5011001
+      ]
+    }
+  },
+  {
+    "id": 700006116,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5011006
+      ]
+    }
+  },
+  {
+    "id": 700006122,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5012002
+      ]
+    }
+  },
+  {
+    "id": 700006126,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5012006
+      ]
+    }
+  },
+  {
+    "id": 700006142,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        5014002
+      ]
+    }
+  },
+  {
+    "id": 700006219,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100062,
+        5011009
+      ]
+    }
+  },
+  {
+    "id": 700006311,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100063,
+        5011001
+      ]
+    }
+  },
+  {
+    "id": 700006771,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100067,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700015972,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100059,
+        5017002
+      ]
+    }
+  },
+  {
+    "id": 700030719,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100007,
+        5011009
+      ]
+    }
+  },
+  {
+    "id": 700030771,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100007,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 700030772,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100007,
+        5017002
+      ]
+    }
+  },
+  {
+    "id": 700030821,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100008,
+        5012001
+      ]
+    }
+  },
+  {
+    "id": 700030842,
+    "remark": "",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100003,
+        100008,
+        5014002
+      ]
+    }
+  },
+  {
+    "id": 1100000001,
+    "remark": "警探看手机从右入画",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        5112001,
+        100012
+      ]
+    }
+  },
+  {
+    "id": 1100000002,
+    "remark": "警探看手机从3号位到2号位并放下手机",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        1100000003,
+        100008,
+        100058,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 1100000003,
+    "remark": "警探看手机持续1秒",
+    "actionType": 8,
+    "actionTypeName": "L2DAnimation",
+    "data": {
+      "animation": "Live2D_halfact1_compass_loop",
+      "expression": "",
+      "effect": "",
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 1100000004,
+    "remark": "波洛无红石动作11",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 1100000005,
+    "remark": "波洛无红石动作34",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5003004
+      ]
+    }
+  },
+  {
+    "id": 1100000006,
+    "remark": "波洛无红石动作41",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5004001
+      ]
+    }
+  },
+  {
+    "id": 1100000007,
+    "remark": "波洛无红石动作71",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5007001
+      ]
+    }
+  },
+  {
+    "id": 1100000008,
+    "remark": "波洛无红石动作72",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5007002
+      ]
+    }
+  },
+  {
+    "id": 1100000009,
+    "remark": "波洛无红石动作74",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5007004
+      ]
+    }
+  },
+  {
+    "id": 1100000010,
+    "remark": "波洛无红石循环动作71",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5017001
+      ]
+    }
+  },
+  {
+    "id": 1100000011,
+    "remark": "波洛无红石循环动作72",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5017002
+      ]
+    }
+  },
+  {
+    "id": 1100000012,
+    "remark": "波洛无红石循环动作11",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5011001
+      ]
+    }
+  },
+  {
+    "id": 1100000013,
+    "remark": "波洛无红石动作11+翻转",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        100003,
+        5001001
+      ]
+    }
+  },
+  {
+    "id": 1100000014,
+    "remark": "未央2号位全身动作2",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100066,
+        5003
+      ]
+    }
+  },
+  {
+    "id": 1100000015,
+    "remark": "波洛无红石循环动作11+近身1.4倍",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100054,
+        1100000012
+      ]
+    }
+  },
+  {
+    "id": 1100000016,
+    "remark": "波洛无红石动作21",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        5002001
+      ]
+    }
+  },
+  {
+    "id": 1100000017,
+    "remark": "绮绮躲到修女身后动作（临时）（可删）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 2,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000018,
+    "remark": "绮绮躲到修女身后动作固定（临时）（可删）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -2.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -2.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000019,
+    "remark": "波洛无红石动作32+从1号位挪到当前位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        100006,
+        5003002
+      ]
+    }
+  },
+  {
+    "id": 1100000020,
+    "remark": "木梅探头移动",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": -10.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": -4.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000021,
+    "remark": "木梅探头旋转",
+    "actionType": 16,
+    "actionTypeName": "RotateAnim",
+    "data": {
+      "start": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -45.0
+      },
+      "duration": 1.0,
+      "loop": 1,
+      "ease": 0
+    }
+  },
+  {
+    "id": 1100000022,
+    "remark": "木梅1号位探头",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000020,
+        1100000021
+      ]
+    }
+  },
+  {
+    "id": 1100000023,
+    "remark": "木梅探头固定组件1",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 0,
+      "startShifting": {
+        "x": -4.0,
+        "y": 0.0
+      },
+      "endPoint": 0,
+      "endShifting": {
+        "x": -4.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000024,
+    "remark": "木梅探头固定组件2",
+    "actionType": 15,
+    "actionTypeName": "Rotate",
+    "data": {
+      "angle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -45.0
+      }
+    }
+  },
+  {
+    "id": 1100000025,
+    "remark": "木梅探头固定",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000023,
+        1100000024
+      ]
+    }
+  },
+  {
+    "id": 1100000026,
+    "remark": "波洛自爆CG2图片位移01",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 5.0
+      }
+    }
+  },
+  {
+    "id": 1100000027,
+    "remark": "波洛自爆CG2图片缩放01",
+    "actionType": 4,
+    "actionTypeName": "Scale",
+    "data": {
+      "scale": 2.0
+    }
+  },
+  {
+    "id": 1100000028,
+    "remark": "波洛自爆CG2图片表现01",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000026,
+        1100000027,
+        900012
+      ]
+    }
+  },
+  {
+    "id": 1100000029,
+    "remark": "波洛自爆CG2图片位移02",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -3.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -3.0
+      }
+    }
+  },
+  {
+    "id": 1100000030,
+    "remark": "波洛自爆CG2图片表现02",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000029,
+        1100000027,
+        900011
+      ]
+    }
+  },
+  {
+    "id": 1100000031,
+    "remark": "波洛自爆CG2图片表现03",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        900000,
+        100001,
+        900001
+      ]
+    }
+  },
+  {
+    "id": 1100000032,
+    "remark": "波洛无红石动作72+固定2号位",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000008,
+        100066
+      ]
+    }
+  },
+  {
+    "id": 1100000033,
+    "remark": "波洛灵迹新篇-无红石+贴脸+48",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        102,
+        100054,
+        5004008
+      ]
+    }
+  },
+  {
+    "id": 1100000034,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近01",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.0,
+      "end": 1.2999999523162842,
+      "duration": 1.5
+    }
+  },
+  {
+    "id": 1100000035,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近02",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.5,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -3.0,
+        "y": 2.0
+      }
+    }
+  },
+  {
+    "id": 1100000036,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近03",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000034,
+        1100000035
+      ]
+    }
+  },
+  {
+    "id": 1100000037,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近04",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.2999999523162842,
+      "end": 2.0,
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 1100000038,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近05",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -3.0,
+        "y": 2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -10.0,
+        "y": 5.0
+      }
+    }
+  },
+  {
+    "id": 1100000039,
+    "remark": "波洛灵迹新篇-窗户背景右下角拉近06+淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000037,
+        1100000038,
+        100002
+      ]
+    }
+  },
+  {
+    "id": 1100000040,
+    "remark": "可通用-居中立绘展示组件01",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 5.0
+      }
+    }
+  },
+  {
+    "id": 1100000041,
+    "remark": "可通用-居中立绘展示组件02",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100054,
+        1100000040,
+        100001
+      ]
+    }
+  },
+  {
+    "id": 1100000042,
+    "remark": "可通用-居中立绘展示组件03",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 5.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000043,
+    "remark": "可通用-居中立绘展示",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        1100000041,
+        1100000042
+      ]
+    }
+  },
+  {
+    "id": 1100000044,
+    "remark": "可通用-居中立绘展示（固定）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100066,
+        100054
+      ]
+    }
+  },
+  {
+    "id": 1100000045,
+    "remark": "靠近淡入+淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100001,
+        100002,
+        100054
+      ]
+    }
+  },
+  {
+    "id": 1100000046,
+    "remark": "波洛灵迹新篇-背景上移",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -2.0
+      }
+    }
+  },
+  {
+    "id": 1100000047,
+    "remark": "波洛灵迹新篇-背景放大上移",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100083,
+        1100000046
+      ]
+    }
+  },
+  {
+    "id": 1100000048,
+    "remark": "波洛灵迹新篇-背景放大上移后回中",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 1.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000049,
+    "remark": "波洛灵迹新篇-震动+淡出",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        900014,
+        100002
+      ]
+    }
+  },
+  {
+    "id": 1100000050,
+    "remark": "波洛灵迹新篇-立绘轻微震动",
+    "actionType": 3,
+    "actionTypeName": "Shake",
+    "data": {
+      "duration": 0.5,
+      "range": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "speed": 10
+    }
+  },
+  {
+    "id": 1100000051,
+    "remark": "序章-荧光沙漠与圣女对话-队列《震动+两次翻转》",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        100004,
+        100003,
+        100058,
+        100003
+      ]
+    }
+  },
+  {
+    "id": 1100000052,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道01",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 4.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 1.0,
+        "y": 2.0
+      }
+    }
+  },
+  {
+    "id": 1100000053,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道02",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 3.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 1.0,
+        "y": 2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -4.0,
+        "y": -2.0
+      }
+    }
+  },
+  {
+    "id": 1100000054,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道03",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -4.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000055,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道-回正",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000054,
+        1100000056
+      ]
+    }
+  },
+  {
+    "id": 1100000056,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道-回正缩放",
+    "actionType": 17,
+    "actionTypeName": "ScaleAnim",
+    "data": {
+      "start": 1.399999976158142,
+      "end": 1.0,
+      "duration": 2.0
+    }
+  },
+  {
+    "id": 1100000057,
+    "remark": "琉焰灵迹新篇CG背景展示动画初始位置",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 4.0,
+        "y": -2.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 4.0,
+        "y": -2.0
+      }
+    }
+  },
+  {
+    "id": 1100000058,
+    "remark": "琉焰灵迹新篇CG背景展示动画轨道-入场",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000057,
+        100001,
+        100054
+      ]
+    }
+  },
+  {
+    "id": 1100000059,
+    "remark": "立绘从屏幕左边划过屏幕右边（可通用）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 5.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": -100.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000060,
+    "remark": "立绘从屏幕右边划过屏幕左边（可通用）",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 5.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 100.0,
+        "y": 0.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": -100.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000061,
+    "remark": "正向立绘从屏幕左边划过屏幕右边（可通用）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100062,
+        1100000059
+      ]
+    }
+  },
+  {
+    "id": 1100000062,
+    "remark": "反向立绘从屏幕左边划过屏幕右边（可通用）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        1100000059
+      ]
+    }
+  },
+  {
+    "id": 1100000063,
+    "remark": "正向立绘从屏幕右边划过屏幕左边（可通用）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100062,
+        1100000060
+      ]
+    }
+  },
+  {
+    "id": 1100000064,
+    "remark": "反向立绘从屏幕右边划过屏幕左边（可通用）",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        100061,
+        1100000060
+      ]
+    }
+  },
+  {
+    "id": 1100000065,
+    "remark": "尤理好感度剧情-立绘半身从下入镜",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 3.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -25.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -4.0
+      }
+    }
+  },
+  {
+    "id": 1100000066,
+    "remark": "尤理好感度剧情-立绘半身从下入镜+动作1表情10",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000065,
+        5001010
+      ]
+    }
+  },
+  {
+    "id": 1100000067,
+    "remark": "尤理好感度剧情02行为",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 0.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -4.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": -4.0
+      }
+    }
+  },
+  {
+    "id": 1100000068,
+    "remark": "尤理好感度剧情02行为",
+    "actionType": 7,
+    "actionTypeName": "Parallel",
+    "data": {
+      "actions": [
+        1100000067,
+        5006009
+      ]
+    }
+  },
+  {
+    "id": 1100000069,
+    "remark": "尤理好感度剧情02行为",
+    "actionType": 13,
+    "actionTypeName": "MoveFree",
+    "data": {
+      "type": 0,
+      "duration": 2.0,
+      "startPoint": 1,
+      "startShifting": {
+        "x": 0.0,
+        "y": -4.0
+      },
+      "endPoint": 1,
+      "endShifting": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    }
+  },
+  {
+    "id": 1100000070,
+    "remark": "尤理好感度剧情04行为",
+    "actionType": 6,
+    "actionTypeName": "Queue",
+    "data": {
+      "actions": [
+        100002,
+        100004,
+        100003,
+        100058,
+        100003,
+        5001009
+      ]
+    }
+  },
+  {
+    "id": 1100000071,
+    "remark": "尤理好感度剧情02立绘变宽",
+    "actionType": 18,
+    "actionTypeName": "ScaleXYAnim",
+    "data": {
+      "start": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "end": {
+        "x": 1.5,
+        "y": 1.0
+      },
+      "duration": 1.0
+    }
+  },
+  {
+    "id": 1100000072,
+    "remark": "尤理好感度剧情02立绘变宽还原",
+    "actionType": 18,
+    "actionTypeName": "ScaleXYAnim",
+    "data": {
+      "start": {
+        "x": 1.5,
+        "y": 1.0
+      },
+      "end": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "duration": 1.0
+    }
+  }
+]

@@ -21,6 +21,7 @@ from rich.table import Table
 from EclipseAsset import AssetManager
 from EclipseDll import AOT_BUNDLE, HOT_BUNDLE, decompile_assembly, decompile_directory, extract_assemblies
 from EclipseManifest import manifest_to_json
+from EclipseStory import ACTION_BUNDLE, STORY_DIR_PREFIX, StorySchema, export_stories, load_text_assets
 from EclipseTable import CfgSchema, export_tables
 
 GAME_TITLE = "灵魂潮汐：蚀月"
@@ -31,6 +32,7 @@ TABLES_DIR = MASTER_DIR / "Tables"
 DLL_DIR = MASTER_DIR / "Dll"
 HOTFIX_DIR = MASTER_DIR / "Hotfix"
 AOT_DIR = MASTER_DIR / "Aot"
+STORY_DIR = MASTER_DIR / "Story"
 MANIFEST_DIR = MASTER_DIR / "Manifest"
 REFERENCE_DIR = SCRIPT_DIR / "dll"
 TABLE_BUNDLE = "bundles/res/11_tables.ab"
@@ -126,6 +128,7 @@ def cmd_status(args: argparse.Namespace) -> int:
 
     assets_count, assets_size = dir_stats(ASSETS_DIR)
     tables_count, tables_size = dir_stats(TABLES_DIR, "*.json")
+    story_count, story_size = dir_stats(STORY_DIR, "*.json")
     hotfix_count, _ = dir_stats(HOTFIX_DIR, "*.cs")
     aot_count, _ = dir_stats(AOT_DIR, "*.cs")
 
@@ -135,6 +138,7 @@ def cmd_status(args: argparse.Namespace) -> int:
     table.add_column("大小", style="green", justify="right")
     table.add_row("Assets/", str(assets_count), f"{assets_size / 1024 ** 3:.2f} GB")
     table.add_row("MasterData/Tables/", str(tables_count), f"{tables_size / 1024 ** 2:.1f} MB")
+    table.add_row("MasterData/Story/", str(story_count), f"{story_size / 1024 ** 2:.1f} MB")
     table.add_row("MasterData/Hotfix/", f"{hotfix_count} 个 .cs", "-")
     table.add_row("MasterData/Aot/", f"{aot_count} 个 .cs", "-")
     console.print(table)
@@ -188,25 +192,28 @@ def cmd_assets(args: argparse.Namespace) -> int:
     return 0 if stats["fail"] == 0 else 1
 
 
-def prepare_schema(manager: AssetManager, res_version: str, force: bool, schema_arg: str | None) -> CfgSchema:
+def ensure_gameplay_source(manager: AssetManager, res_version: str, force: bool = False) -> Path:
+    """保证游戏逻辑程序集已解包并反编译，返回反编译输出目录。"""
+    target = HOTFIX_DIR / GAME_PLAY_ASSEMBLY
+    if not force and (target / "CfgTable").is_dir() and any((target / "CfgTable").glob("Cfg*.cs")):
+        return target
+    bundle = ensure_bundle(manager, HOT_BUNDLE, res_version, force=force)
+    extract_assemblies(bundle, DLL_DIR / "Hot", console=console)
+    if not decompile_assembly(
+        DLL_DIR / "Hot" / f"{GAME_PLAY_ASSEMBLY}.dll",
+        target,
+        reference_dir=REFERENCE_DIR,
+        force=force,
+        console=console,
+    ):
+        raise RuntimeError("游戏逻辑程序集反编译失败，无法解析配置表与剧情结构")
+    return target
+
+
+def prepare_schema(manager: AssetManager, res_version: str, schema_arg: str | None) -> CfgSchema:
     if schema_arg:
         return CfgSchema.from_directory(Path(schema_arg))
-
-    schema_dir = HOTFIX_DIR / GAME_PLAY_ASSEMBLY / "CfgTable"
-    if force or not schema_dir.is_dir() or not any(schema_dir.glob("Cfg*.cs")):
-        bundle = ensure_bundle(manager, HOT_BUNDLE, res_version, force=force)
-        extract_assemblies(bundle, DLL_DIR / "Hot", console=console)
-        target = HOTFIX_DIR / GAME_PLAY_ASSEMBLY
-        if not decompile_assembly(
-            DLL_DIR / "Hot" / f"{GAME_PLAY_ASSEMBLY}.dll",
-            target,
-            reference_dir=REFERENCE_DIR,
-            force=force,
-            console=console,
-        ):
-            raise RuntimeError("游戏逻辑程序集反编译失败，无法解析配置表结构")
-        schema_dir = target / "CfgTable"
-    return CfgSchema.from_directory(schema_dir)
+    return CfgSchema.from_directory(ensure_gameplay_source(manager, res_version) / "CfgTable")
 
 
 def cmd_tables(args: argparse.Namespace) -> int:
@@ -215,7 +222,7 @@ def cmd_tables(args: argparse.Namespace) -> int:
     manager = make_manager(args)
     res_version = remote_version(manager)
     table_path = ensure_bundle(manager, TABLE_BUNDLE, res_version, force=force)
-    schema = prepare_schema(manager, res_version, force, getattr(args, "schema", None))
+    schema = prepare_schema(manager, res_version, getattr(args, "schema", None))
 
     with Progress(
         SpinnerColumn(),
@@ -235,6 +242,55 @@ def cmd_tables(args: argparse.Namespace) -> int:
         )
     console.print(
         f"[bold green]数据表导出完成:[/bold green] 成功 {ok}  跳过 {skip}  失败 {fail} → {TABLES_DIR}"
+    )
+    return 0 if fail == 0 else 1
+
+
+def cmd_story(args: argparse.Namespace) -> int:
+    force = getattr(args, "force", False)
+    console.print(f"[bold cyan]=== 开始导出 AVG 剧情节点图到 {STORY_DIR} ===[/bold cyan]")
+    manager = make_manager(args)
+    res_version = remote_version(manager)
+    _, entries = manager.fetch_remote_manifest(res_version)
+    story_entries = [
+        item for item in entries
+        if item.path.startswith(STORY_DIR_PREFIX + "/") and item.path.endswith(".ab")
+    ]
+    if not story_entries:
+        console.print("[red]热更清单中未找到剧情资源[/red]")
+        return 1
+    console.print(f"[cyan]剧情资源包:[/cyan] {len(story_entries)} 个")
+
+    bundle_paths = [ensure_bundle(manager, item.path, res_version, force=force) for item in story_entries]
+    schema = StorySchema.from_directory(ensure_gameplay_source(manager, res_version))
+
+    with Progress(
+        SpinnerColumn(),
+        TextColumn("[progress.description]{task.description}"),
+        BarColumn(),
+        MofNCompleteColumn(),
+        TimeElapsedColumn(),
+        console=console,
+    ) as progress:
+        ok, skip, fail = export_stories(
+            bundle_paths=bundle_paths,
+            schema=schema,
+            output_dir=STORY_DIR,
+            force=force,
+            console=console,
+            progress=progress,
+        )
+
+    action_bundle = ensure_bundle(manager, ACTION_BUNDLE, res_version, force=force)
+    action_assets = load_text_assets(action_bundle)
+    action_target = STORY_DIR / "StoryAction.json"
+    if action_assets and (force or not action_target.exists()):
+        actions = schema.read_action_table(next(iter(action_assets.values())))
+        write_json(action_target, actions)
+        console.print(f"[green]剧情行为表:[/green] {len(actions)} 条 → {action_target}")
+
+    console.print(
+        f"[bold green]剧情导出完成:[/bold green] 成功 {ok}  跳过 {skip}  失败 {fail} → {STORY_DIR}"
     )
     return 0 if fail == 0 else 1
 
@@ -278,7 +334,7 @@ def cmd_dll(args: argparse.Namespace) -> int:
 
 def cmd_all(args: argparse.Namespace) -> int:
     console.print("[bold green]=== 执行全量导出流程 (assets → tables → dll) ===[/bold green]")
-    codes = [cmd_assets(args), cmd_tables(args), cmd_dll(args)]
+    codes = [cmd_assets(args), cmd_tables(args), cmd_story(args), cmd_dll(args)]
     return 0 if all(code == 0 for code in codes) else 1
 
 
@@ -289,7 +345,7 @@ def build_parser() -> argparse.ArgumentParser:
     shared.add_argument("--force", action="store_true", help="忽略本地已有文件强制重新处理")
 
     parser = argparse.ArgumentParser(
-        description=f"《{GAME_TITLE}》资源整合、数据表导出与程序集反编译工具链",
+        description=f"《{GAME_TITLE}》资源整合、数据表 / AVG 剧情导出与程序集反编译工具链",
         parents=[shared],
     )
     sub = parser.add_subparsers(dest="command")
@@ -308,6 +364,8 @@ def build_parser() -> argparse.ArgumentParser:
         help="自定义 CfgTable 反编译目录，默认使用 MasterData/Hotfix/IQIGameGamePlayAssembly/CfgTable",
     )
 
+    sub.add_parser("story", parents=[shared], help="解析 12_modulecfg/story 下的 AVG 剧情节点图为 JSON")
+
     p_dll = sub.add_parser("dll", parents=[shared], help="提取 10_dlls.ab、aotmetadata.ab 并用 ilspycmd 反编译")
     p_dll.add_argument(
         "--aot",
@@ -316,7 +374,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="AOT 程序集反编译范围: auto=仅游戏程序集, all=全部, none=跳过 (默认 auto)",
     )
 
-    p_all = sub.add_parser("all", parents=[shared], help="依次执行 assets、tables、dll")
+    p_all = sub.add_parser("all", parents=[shared], help="依次执行 assets、tables、story、dll")
     p_all.add_argument("--skip-apk", action="store_true", help="不从 APK 复用文件")
     p_all.add_argument("--skip-media", action="store_true", help="跳过 Media/ 下的音频与视频")
     p_all.add_argument("--limit", type=int, default=0, help="限制单次处理的文件数量")
@@ -339,6 +397,8 @@ def main() -> int:
         return cmd_assets(args)
     if command == "tables":
         return cmd_tables(args)
+    if command == "story":
+        return cmd_story(args)
     if command == "dll":
         return cmd_dll(args)
     if command == "all":
