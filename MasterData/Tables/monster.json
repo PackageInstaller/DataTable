@@ -1,0 +1,2221 @@
+[
+  {
+    "Id": 20103,
+    "Name": "傲慢",
+    "EntityType": 1,
+    "EntityAsset": "monster_PrideF001",
+    "UIModel": "monster_PrideF001",
+    "InfoScale": 0.699999988079071,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_PrideF001_Born",
+    "DieTL": "TL_monster_PrideF001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_PrideF001.png",
+    "ActionBarHeadPrefab": "monster_PrideF001.prefab",
+    "InActionHeadIcon": "monster_PrideF001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      20103110,
+      20103210,
+      20103220,
+      20103410,
+      20103510,
+      20103411
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_PrideF001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 20203,
+    "Name": "愤怒",
+    "EntityType": 1,
+    "EntityAsset": "monster_WrathF001",
+    "UIModel": "monster_WrathF001",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_WrathF001_Born",
+    "DieTL": "TL_monster_WrathF001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_WrathF001.png",
+    "ActionBarHeadPrefab": "monster_WrathF001.prefab",
+    "InActionHeadIcon": "monster_WrathF001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      20203110,
+      20203210,
+      20203220,
+      20203410,
+      20203510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_WrathF001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 20303,
+    "Name": "色欲",
+    "EntityType": 1,
+    "EntityAsset": "monster_LustF001",
+    "UIModel": "monster_LustF001",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_LustF001_Born",
+    "DieTL": "TL_monster_LustF001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_LustF001.png",
+    "ActionBarHeadPrefab": "monster_LustF001.prefab",
+    "InActionHeadIcon": "monster_LustF001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      20303110,
+      20303210,
+      20303220,
+      20303410,
+      20303510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_LustF001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 20304,
+    "Name": "欲壑渊魔",
+    "EntityType": 1,
+    "EntityAsset": "monster_Seyu3Boss",
+    "UIModel": "monster_Seyu3Boss",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_Seyu3Boss_Born",
+    "DieTL": "TL_monster_Seyu3Boss_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_Seyu3Boss.png",
+    "ActionBarHeadPrefab": "monster_Seyu3Boss.prefab",
+    "InActionHeadIcon": "monster_Seyu3Boss.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      20304110,
+      20304210,
+      20304220,
+      20304230,
+      20304410,
+      20304510,
+      20304411,
+      20304412
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        20304110,
+        20304210,
+        20304230,
+        20304110,
+        20304220,
+        20304410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_Seyu3Boss.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 20404,
+    "Name": "吞海食魔",
+    "EntityType": 1,
+    "EntityAsset": "monster_Baoshi3Boss",
+    "UIModel": "monster_Baoshi3Boss",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_Baoshi3Boss_Born",
+    "DieTL": "TL_monster_Baoshi3Boss_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_Baoshi3Boss.png",
+    "ActionBarHeadPrefab": "monster_Baoshi3Boss.prefab",
+    "InActionHeadIcon": "monster_Baoshi3Boss.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      20404110,
+      20404210,
+      20404220,
+      20404230,
+      20404410,
+      20404510,
+      20404520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        20404110,
+        20404210,
+        20404220,
+        20404110,
+        20404230,
+        20404410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_Baoshi3Boss.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30101,
+    "Name": "神秘魔女",
+    "EntityType": 1,
+    "EntityAsset": "monster_Mumei",
+    "UIModel": "monster_Mumei",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "",
+    "DieTL": "TL_monster_Mumei_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_Mumei.png",
+    "ActionBarHeadPrefab": "monster_Mumei.prefab",
+    "InActionHeadIcon": "monster_Mumei.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30101110,
+      30101510,
+      30101511
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_Mumei.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30102,
+    "Name": "神秘魔女",
+    "EntityType": 1,
+    "EntityAsset": "monster_Mumei",
+    "UIModel": "monster_Mumei",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "",
+    "DieTL": "TL_monster_Mumei_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_Mumei.png",
+    "ActionBarHeadPrefab": "monster_Mumei.prefab",
+    "InActionHeadIcon": "monster_Mumei.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      30101110,
+      30101210,
+      30101220,
+      30101230,
+      30101231,
+      30101410,
+      30101510,
+      30101511
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        30101110,
+        30101210,
+        30101230,
+        30101231,
+        30101220,
+        30101410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_Mumei.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30201,
+    "Name": "巨翅蜻蜓",
+    "EntityType": 1,
+    "EntityAsset": "monster_QingtingM001",
+    "UIModel": "monster_QingtingM001",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.12999999523162842
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_QingtingM001_Born",
+    "DieTL": "TL_monster_QingtingM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_QingtingM001.png",
+    "ActionBarHeadPrefab": "monster_QingtingM001.prefab",
+    "InActionHeadIcon": "monster_QingtingM001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30201110,
+      30201210,
+      30201510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_QingtingM001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100001,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30202,
+    "Name": "魔化巨蜓",
+    "EntityType": 1,
+    "EntityAsset": "monster_QingtingM002",
+    "UIModel": "monster_QingtingM002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.12999999523162842
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_QingtingM001_Born",
+    "DieTL": "TL_monster_QingtingM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_QingtingM002.png",
+    "ActionBarHeadPrefab": "monster_QingtingM002.prefab",
+    "InActionHeadIcon": "monster_QingtingM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30201110,
+      30201210,
+      30201220,
+      30201510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_QingtingM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100002,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30203,
+    "Name": "嗜血巨蜓",
+    "EntityType": 1,
+    "EntityAsset": "monster_QingtingM003",
+    "UIModel": "monster_QingtingM003",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.12999999523162842
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_QingtingM001_Born",
+    "DieTL": "TL_monster_QingtingM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_QingtingM003.png",
+    "ActionBarHeadPrefab": "monster_QingtingM003.prefab",
+    "InActionHeadIcon": "monster_QingtingM003.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30201110,
+      30201210,
+      30201220,
+      30201410,
+      30201510,
+      30201520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_QingtingM003.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110001,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30301,
+    "Name": "森林食肉草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM002",
+    "UIModel": "monster_SnapperM002",
+    "InfoScale": 0.75,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_SnapperM002.png",
+    "ActionBarHeadPrefab": "monster_SnapperM002.prefab",
+    "InActionHeadIcon": "monster_SnapperM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30301110,
+      30301210,
+      30301510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100004,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30302,
+    "Name": "森林食兽草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM001",
+    "UIModel": "monster_SnapperM001",
+    "InfoScale": 0.75,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_SnapperM001.png",
+    "ActionBarHeadPrefab": "monster_SnapperM001.prefab",
+    "InActionHeadIcon": "monster_SnapperM001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30301110,
+      30301210,
+      30301220,
+      30301510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100005,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30303,
+    "Name": "森林食人草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM003",
+    "UIModel": "monster_SnapperM003",
+    "InfoScale": 0.6499999761581421,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_SnapperM003.png",
+    "ActionBarHeadPrefab": "monster_SnapperM003.prefab",
+    "InActionHeadIcon": "monster_SnapperM003.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30301110,
+      30301210,
+      30301220,
+      30301410,
+      30301510,
+      30301520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM003.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110002,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30401,
+    "Name": "大山猪",
+    "EntityType": 1,
+    "EntityAsset": "monster_BoarM003",
+    "UIModel": "monster_BoarM003",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_BoarM001_Born",
+    "DieTL": "TL_monster_BoarM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_BoarM003.png",
+    "ActionBarHeadPrefab": "monster_BoarM003.prefab",
+    "InActionHeadIcon": "monster_BoarM003.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30401110,
+      30401210,
+      30401510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_BoarM003.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100007,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30402,
+    "Name": "狂野大山猪",
+    "EntityType": 1,
+    "EntityAsset": "monster_BoarM001",
+    "UIModel": "monster_BoarM001",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_BoarM001_Born",
+    "DieTL": "TL_monster_BoarM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_BoarM001.png",
+    "ActionBarHeadPrefab": "monster_BoarM001.prefab",
+    "InActionHeadIcon": "monster_BoarM001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30401110,
+      30401210,
+      30401220,
+      30401510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_BoarM001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100008,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30403,
+    "Name": "大山猪领主",
+    "EntityType": 1,
+    "EntityAsset": "monster_BoarM002",
+    "UIModel": "monster_BoarM002",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_BoarM001_Born",
+    "DieTL": "TL_monster_BoarM001_Die",
+    "Radius": 50,
+    "BattleHeadIcon": "m_monster_BoarM002.png",
+    "ActionBarHeadPrefab": "monster_BoarM002.prefab",
+    "InActionHeadIcon": "monster_BoarM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30401110,
+      30401210,
+      30401220,
+      30401410,
+      30401510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_BoarM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110003,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30404,
+    "Name": "断牙山猪",
+    "EntityType": 1,
+    "EntityAsset": "monster_Duanyashanzhu3M001",
+    "UIModel": "monster_Duanyashanzhu3M001",
+    "InfoScale": 1.0,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_Duanyashanzhu3M001_Born",
+    "DieTL": "TL_monster_Duanyashanzhu3M001_Die",
+    "Radius": 50,
+    "BattleHeadIcon": "m_monster_Duanyashanzhu3M001.png",
+    "ActionBarHeadPrefab": "monster_Duanyashanzhu3M001.prefab",
+    "InActionHeadIcon": "monster_Duanyashanzhu3M001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30401110,
+      30401210,
+      30401220,
+      30401410,
+      30401510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_Duanyashanzhu3M001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 30501,
+    "Name": "巨熊",
+    "EntityType": 1,
+    "EntityAsset": "monster_BearM002",
+    "UIModel": "monster_BearM002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 1.100000023841858,
+    "BornTL": "TL_monster_BearM002_Born",
+    "DieTL": "TL_monster_BearM002_Die",
+    "Radius": 60,
+    "BattleHeadIcon": "m_monster_BearM002.png",
+    "ActionBarHeadPrefab": "monster_BearM002.prefab",
+    "InActionHeadIcon": "monster_BearM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30501110,
+      30501210,
+      30501220,
+      30501410,
+      30501510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_BearM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3050301
+  },
+  {
+    "Id": 30502,
+    "Name": "暴怒巨熊",
+    "EntityType": 1,
+    "EntityAsset": "monster_BaonujuxiongM001",
+    "UIModel": "monster_BaonujuxiongM001",
+    "InfoScale": 0.4000000059604645,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_BaonujuxiongM001_Born",
+    "DieTL": "TL_monster_BaonujuxiongM001_Die",
+    "Radius": 80,
+    "BattleHeadIcon": "m_monster_BaonujuxiongM001.png",
+    "ActionBarHeadPrefab": "monster_BaonujuxiongM001.prefab",
+    "InActionHeadIcon": "monster_BaonujuxiongM001.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      30502110,
+      30502210,
+      30502220,
+      30502410,
+      30502510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        30502110,
+        30502210,
+        30502220,
+        30502110,
+        30502210,
+        30502410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_BaonujuxiongM001.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110004,
+    "BossBgm": 3050302
+  },
+  {
+    "Id": 30503,
+    "Name": "暴怒巨熊影子",
+    "EntityType": 1,
+    "EntityAsset": "monster_BaonujuxiongM002",
+    "UIModel": "monster_BaonujuxiongM002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "",
+    "DieTL": "TL_monster_BaonujuxiongM001_Die",
+    "Radius": 0,
+    "BattleHeadIcon": "m_monster_BaonujuxiongM002.png",
+    "ActionBarHeadPrefab": "monster_BaonujuxiongM002.prefab",
+    "InActionHeadIcon": "monster_BaonujuxiongM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30503520,
+      30503521
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_BaonujuxiongM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30601,
+    "Name": "红兜帽射手",
+    "EntityType": 1,
+    "EntityAsset": "monster_RedhoodF001",
+    "UIModel": "monster_RedhoodF001",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RedhoodF001_Born",
+    "DieTL": "TL_monster_RedhoodF001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_RedhoodF001.png",
+    "ActionBarHeadPrefab": "monster_RedhoodF001.prefab",
+    "InActionHeadIcon": "monster_RedhoodF001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30601110,
+      30601210
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RedhoodF001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30701,
+    "Name": "红兜帽打手",
+    "EntityType": 1,
+    "EntityAsset": "monster_RedhoodM001",
+    "UIModel": "monster_RedhoodM001",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RedhoodM001_Born",
+    "DieTL": "TL_monster_RedhoodM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_RedhoodM001.png",
+    "ActionBarHeadPrefab": "monster_RedhoodM001.prefab",
+    "InActionHeadIcon": "monster_RedhoodM001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30701110,
+      30701210,
+      30701220,
+      30701221
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RedhoodM001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30801,
+    "Name": "红兜帽护卫",
+    "EntityType": 1,
+    "EntityAsset": "monster_RedhoodM002",
+    "UIModel": "monster_RedhoodM002",
+    "InfoScale": 0.800000011920929,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RedhoodM001_Born",
+    "DieTL": "TL_monster_RedhoodM002_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_RedhoodM002.png",
+    "ActionBarHeadPrefab": "monster_RedhoodM002.prefab",
+    "InActionHeadIcon": "monster_RedhoodM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30801110,
+      30801210,
+      30801211
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RedhoodM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30901,
+    "Name": "沙漠食肉草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM004",
+    "UIModel": "monster_SnapperM004",
+    "InfoScale": 0.75,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_SnapperM004.png",
+    "ActionBarHeadPrefab": "monster_SnapperM004.prefab",
+    "InActionHeadIcon": "monster_SnapperM004.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30901110,
+      30901210,
+      30901520,
+      30901510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM004.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100010,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30902,
+    "Name": "沙漠食兽草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM005",
+    "UIModel": "monster_SnapperM005",
+    "InfoScale": 0.75,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_SnapperM005.png",
+    "ActionBarHeadPrefab": "monster_SnapperM005.prefab",
+    "InActionHeadIcon": "monster_SnapperM005.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30901110,
+      30901210,
+      30901220,
+      30901520,
+      30901510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM005.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100011,
+    "BossBgm": 0
+  },
+  {
+    "Id": 30903,
+    "Name": "沙漠食人草",
+    "EntityType": 1,
+    "EntityAsset": "monster_SnapperM006",
+    "UIModel": "monster_SnapperM006",
+    "InfoScale": 0.6499999761581421,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SnapperM001_Born",
+    "DieTL": "TL_monster_SnapperM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_SnapperM006.png",
+    "ActionBarHeadPrefab": "monster_SnapperM006.prefab",
+    "InActionHeadIcon": "monster_SnapperM006.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      30901110,
+      30901210,
+      30901220,
+      30901410,
+      30901510,
+      30901530
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_SnapperM006.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110007,
+    "BossBgm": 0
+  },
+  {
+    "Id": 31001,
+    "Name": "巨翅绒绒蛾",
+    "EntityType": 1,
+    "EntityAsset": "monster_RongrongeM001",
+    "UIModel": "monster_RongrongeM001",
+    "InfoScale": 0.5,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.20000000298023224
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RongrongeM001_Born",
+    "DieTL": "TL_monster_RongrongeM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_RongrongeM001.png",
+    "ActionBarHeadPrefab": "monster_RongrongeM001.prefab",
+    "InActionHeadIcon": "monster_RongrongeM001.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      31001110,
+      31001210,
+      31001510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RongrongeM001.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100013,
+    "BossBgm": 0
+  },
+  {
+    "Id": 31002,
+    "Name": "魔化绒绒蛾",
+    "EntityType": 1,
+    "EntityAsset": "monster_RongrongeM002",
+    "UIModel": "monster_RongrongeM002",
+    "InfoScale": 0.5,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.25
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RongrongeM001_Born",
+    "DieTL": "TL_monster_RongrongeM001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_RongrongeM002.png",
+    "ActionBarHeadPrefab": "monster_RongrongeM002.prefab",
+    "InActionHeadIcon": "monster_RongrongeM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      31001110,
+      31001210,
+      31001220,
+      31001510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RongrongeM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 100014,
+    "BossBgm": 0
+  },
+  {
+    "Id": 31003,
+    "Name": "嗜血绒绒蛾",
+    "EntityType": 1,
+    "EntityAsset": "monster_RongrongeM003",
+    "UIModel": "monster_RongrongeM003",
+    "InfoScale": 0.44999998807907104,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.15000000596046448
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_RongrongeM001_Born",
+    "DieTL": "TL_monster_RongrongeM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_RongrongeM003.png",
+    "ActionBarHeadPrefab": "monster_RongrongeM003.prefab",
+    "InActionHeadIcon": "monster_RongrongeM003.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      31001110,
+      31001210,
+      31001220,
+      31001410,
+      31001510,
+      31001411,
+      31001412
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_RongrongeM003.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110005,
+    "BossBgm": 0
+  },
+  {
+    "Id": 31103,
+    "Name": "魔化食人花",
+    "EntityType": 1,
+    "EntityAsset": "monster_ShirouhuaM001",
+    "UIModel": "monster_ShirouhuaM001",
+    "InfoScale": 0.30000001192092896,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 1.2999999523162842,
+    "BornTL": "TL_monster_ShirouhuaM001_Born",
+    "DieTL": "TL_monster_ShirouhuaM001_Die",
+    "Radius": 70,
+    "BattleHeadIcon": "m_monster_ShirouhuaM001.png",
+    "ActionBarHeadPrefab": "monster_ShirouhuaM001.prefab",
+    "InActionHeadIcon": "monster_ShirouhuaM001.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      31103110,
+      31103210,
+      31103220,
+      31103410,
+      31103510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        31103110,
+        31103210,
+        31103220,
+        31103110,
+        31103220,
+        31103410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_ShirouhuaM001.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 110006,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 50102,
+    "Name": "噬金鬼箱",
+    "EntityType": 1,
+    "EntityAsset": "monster_LiuJinMiChengM001",
+    "UIModel": "monster_LiuJinMiChengM001",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_LiuJinMiChengM001_Born",
+    "DieTL": "TL_monster_LiuJinMiChengM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_LiuJinMiChengM001.png",
+    "ActionBarHeadPrefab": "monster_LiuJinMiChengM001.prefab",
+    "InActionHeadIcon": "monster_LiuJinMiChengM001.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      50102110,
+      50102210,
+      50102220,
+      50102410,
+      50102411,
+      50102520,
+      50102510,
+      50102511
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50102110,
+        50102410,
+        50102411,
+        50102110,
+        50102220,
+        50102210
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_LiuJinMiChengM001.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 50201,
+    "Name": "噬银鬼箱",
+    "EntityType": 1,
+    "EntityAsset": "monster_LiuJinMiChengM002",
+    "UIModel": "monster_LiuJinMiChengM002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_LiuJinMiChengM001_Born",
+    "DieTL": "TL_monster_LiuJinMiChengM001_Die",
+    "Radius": 40,
+    "BattleHeadIcon": "m_monster_LiuJinMiChengM002.png",
+    "ActionBarHeadPrefab": "monster_LiuJinMiChengM002.prefab",
+    "InActionHeadIcon": "monster_LiuJinMiChengM002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      50102110,
+      50102210,
+      50102220,
+      50102510,
+      50102511
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50102110,
+        50102210,
+        50102220
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_LiuJinMiChengM002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 50303,
+    "Name": "血源魔偶",
+    "EntityType": 1,
+    "EntityAsset": "monster_XueJiaJuYuanF001",
+    "UIModel": "monster_XueJiaJuYuanF001",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_XueJiaJuYuanF001_Born",
+    "DieTL": "TL_monster_XueJiaJuYuanF001_Die",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_XueJiaJuYuanF001.png",
+    "ActionBarHeadPrefab": "monster_XueJiaJuYuanF001.prefab",
+    "InActionHeadIcon": "monster_XueJiaJuYuanF001.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      50303110,
+      50303210,
+      50303220,
+      50303410,
+      50303510,
+      50303411,
+      50303520,
+      50303530
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50303110,
+        50303410,
+        50303411,
+        50303110,
+        50303210,
+        50303220
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_XueJiaJuYuanF001.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 50401,
+    "Name": "无脸魔偶",
+    "EntityType": 1,
+    "EntityAsset": "monster_XueJiaJuYuanF002",
+    "UIModel": "monster_XueJiaJuYuanF002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_XueJiaJuYuanF002_Born",
+    "DieTL": "",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_XueJiaJuYuanF002.png",
+    "ActionBarHeadPrefab": "monster_XueJiaJuYuanF002.prefab",
+    "InActionHeadIcon": "monster_XueJiaJuYuanF002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      50401110,
+      50401210,
+      50401220,
+      50401410,
+      50401510,
+      50401520,
+      50401530,
+      50401531
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_XueJiaJuYuanF002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 50501,
+    "Name": "无脸魔偶",
+    "EntityType": 1,
+    "EntityAsset": "monster_XueJiaJuYuanF002",
+    "UIModel": "monster_XueJiaJuYuanF002",
+    "InfoScale": 0.6000000238418579,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.0
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_XueJiaJuYuanF002_Born",
+    "DieTL": "",
+    "Radius": 30,
+    "BattleHeadIcon": "m_monster_XueJiaJuYuanF002.png",
+    "ActionBarHeadPrefab": "monster_XueJiaJuYuanF002.prefab",
+    "InActionHeadIcon": "monster_XueJiaJuYuanF002.prefab",
+    "IsBoss": false,
+    "IsWarning": true,
+    "Skill": [
+      50401110,
+      50401210,
+      50401220,
+      50401410,
+      50401510,
+      50401520,
+      50401530,
+      50401531
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "m_monster_XueJiaJuYuanF002.png",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  },
+  {
+    "Id": 50603,
+    "Name": "创世巨兵",
+    "EntityType": 1,
+    "EntityAsset": "monster_WeiDuXianJing",
+    "UIModel": "monster_WeiDuXianJing",
+    "InfoScale": 0.30000001192092896,
+    "InfoPosition": [
+      0.17499999701976776,
+      -0.15000000596046448
+    ],
+    "EffectScale": 1.5,
+    "BornTL": "TL_monster_WeiDuXianJing_Born",
+    "DieTL": "TL_monster_WeiDuXianJing_Die",
+    "Radius": 90,
+    "BattleHeadIcon": "m_monster_WeiDuXianJing.png",
+    "ActionBarHeadPrefab": "monster_WeiDuXianJing.prefab",
+    "InActionHeadIcon": "monster_WeiDuXianJing.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      50603110,
+      50603210,
+      50603220,
+      50603410,
+      50603510,
+      50603520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50603110,
+        50603210,
+        50603410,
+        50603110,
+        50603220,
+        50603410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_WeiDuXianJing.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 50703,
+    "Name": "拉斯兔魔",
+    "EntityType": 1,
+    "EntityAsset": "monster_HuanZhiHuaYuanM001",
+    "UIModel": "monster_HuanZhiHuaYuanM001",
+    "InfoScale": 0.4000000059604645,
+    "InfoPosition": [
+      0.1850000023841858,
+      0.0
+    ],
+    "EffectScale": 1.399999976158142,
+    "BornTL": "TL_monster_HuanZhiHuaYuanM001_Born",
+    "DieTL": "TL_monster_HuanZhiHuaYuanM001_Die",
+    "Radius": 90,
+    "BattleHeadIcon": "m_monster_HuanZhiHuaYuanM001.png",
+    "ActionBarHeadPrefab": "monster_HuanZhiHuaYuanM001.prefab",
+    "InActionHeadIcon": "monster_HuanZhiHuaYuanM001.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      50703110,
+      50703210,
+      50703220,
+      50703410,
+      50703510,
+      50703520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50703110,
+        50703210,
+        50703410,
+        50703110,
+        50703220,
+        50703410
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_HuanZhiHuaYuanM001.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 50803,
+    "Name": "机钳蟹卫",
+    "EntityType": 1,
+    "EntityAsset": "monster_JiShenYiDu",
+    "UIModel": "monster_JiShenYiDu",
+    "InfoScale": 0.30000001192092896,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.10000000149011612
+    ],
+    "EffectScale": 1.399999976158142,
+    "BornTL": "TL_monster_JiShenYiDu_Born",
+    "DieTL": "TL_monster_JiShenYiDu_Die",
+    "Radius": 90,
+    "BattleHeadIcon": "m_monster_JiShenYiDu.png",
+    "ActionBarHeadPrefab": "monster_JiShenYiDu.prefab",
+    "InActionHeadIcon": "monster_JiShenYiDu.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      50803110,
+      50803210,
+      50803211,
+      50803220,
+      50803410,
+      50803510,
+      50803520
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        50803110,
+        50803210,
+        50803211,
+        50803220,
+        50803410,
+        50803211
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_JiShenYiDu.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 3000301
+  },
+  {
+    "Id": 60101,
+    "Name": "三面诡柱",
+    "EntityType": 1,
+    "EntityAsset": "monster_SanMianGuiZhu",
+    "UIModel": "monster_SanMianGuiZhu",
+    "InfoScale": 0.30000001192092896,
+    "InfoPosition": [
+      0.17499999701976776,
+      0.10000000149011612
+    ],
+    "EffectScale": 0.0,
+    "BornTL": "TL_monster_SanMianGuiZhu_Born",
+    "DieTL": "TL_monster_SanMianGuiZhu_Die",
+    "Radius": 300,
+    "BattleHeadIcon": "m_monster_SanMianGuiZhu.png",
+    "ActionBarHeadPrefab": "monster_SanMianGuiZhu.prefab",
+    "InActionHeadIcon": "monster_SanMianGuiZhu.prefab",
+    "IsBoss": true,
+    "IsWarning": true,
+    "Skill": [
+      60103110,
+      60103210,
+      60103220,
+      60103230,
+      60103410,
+      60103510
+    ],
+    "WeakType": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "AI": "",
+    "Diglog": "我要放技能啦",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [
+      [
+        60103110,
+        60103210,
+        60103220,
+        60103230,
+        60103410,
+        60103220
+      ]
+    ],
+    "MonsterHeadIcon": "m_monster_SanMianGuiZhu.png",
+    "HpUI": "UIN_BossHpBar",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 6010301
+  },
+  {
+    "Id": 10402301,
+    "Name": "场地效果",
+    "EntityType": 1,
+    "EntityAsset": "monster_BaonujuxiongM002",
+    "UIModel": "monster_BaonujuxiongM002",
+    "InfoScale": 0.0,
+    "InfoPosition": [],
+    "EffectScale": 0.0,
+    "BornTL": "",
+    "DieTL": "TL_monster_BaonujuxiongM001_Die",
+    "Radius": 0,
+    "BattleHeadIcon": "",
+    "ActionBarHeadPrefab": "",
+    "InActionHeadIcon": "",
+    "IsBoss": false,
+    "IsWarning": false,
+    "Skill": [
+      10402304
+    ],
+    "WeakType": [],
+    "AI": "",
+    "Diglog": "",
+    "BattleBubbleGroup": [],
+    "SideAngle": [
+      60,
+      60
+    ],
+    "BackAngle": [
+      120,
+      120
+    ],
+    "SkillCondition": [],
+    "SkillOrder": [],
+    "MonsterHeadIcon": "",
+    "HpUI": "",
+    "MonsterPrefab": "",
+    "LevelSpeDropID": 0,
+    "BossBgm": 0
+  }
+]

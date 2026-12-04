@@ -1,0 +1,68 @@
+[
+  {
+    "Id": 1,
+    "Name": "Debug窗口",
+    "Type": 1,
+    "Default": true
+  },
+  {
+    "Id": 2,
+    "Name": "GM面板",
+    "Type": 2,
+    "Default": true
+  },
+  {
+    "Id": 3,
+    "Name": "Inspector",
+    "Type": 3,
+    "Default": false
+  },
+  {
+    "Id": 4,
+    "Name": "日志全开",
+    "Type": 4,
+    "Default": false
+  },
+  {
+    "Id": 5,
+    "Name": "跳过战斗",
+    "Type": 5,
+    "Default": true
+  },
+  {
+    "Id": 6,
+    "Name": "关闭引导",
+    "Type": 6,
+    "Default": false
+  },
+  {
+    "Id": 7,
+    "Name": "关闭序章",
+    "Type": 7,
+    "Default": false
+  },
+  {
+    "Id": 8,
+    "Name": "开启主城测试按钮",
+    "Type": 8,
+    "Default": false
+  },
+  {
+    "Id": 9,
+    "Name": "开启测试包模式",
+    "Type": 9,
+    "Default": false
+  },
+  {
+    "Id": 10,
+    "Name": "地图全开",
+    "Type": 10,
+    "Default": false
+  },
+  {
+    "Id": 11,
+    "Name": "智能控温",
+    "Type": 11,
+    "Default": false
+  }
+]

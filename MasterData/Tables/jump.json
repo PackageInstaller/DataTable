@@ -1,0 +1,604 @@
+[
+  {
+    "Id": 10000,
+    "Des": "英雄列表",
+    "JumpType": 1,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10004
+  },
+  {
+    "Id": 10001,
+    "Des": "英雄总览",
+    "JumpType": 2,
+    "Params": [
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 10002,
+    "Des": "英雄蕴灵",
+    "JumpType": 2,
+    "Params": [
+      1
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10008
+  },
+  {
+    "Id": 10003,
+    "Des": "英雄升级",
+    "JumpType": 2,
+    "Params": [
+      2
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10005
+  },
+  {
+    "Id": 10004,
+    "Des": "英雄回路",
+    "JumpType": 2,
+    "Params": [
+      3
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10006
+  },
+  {
+    "Id": 10005,
+    "Des": "英雄技能",
+    "JumpType": 2,
+    "Params": [
+      4
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10008
+  },
+  {
+    "Id": 10006,
+    "Des": "英雄技能缘轨",
+    "JumpType": 2,
+    "Params": [
+      5
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10007
+  },
+  {
+    "Id": 10007,
+    "Des": "打开时间设置",
+    "JumpType": 4,
+    "Params": [
+      4
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 10008,
+    "Des": "传送至冒险工会",
+    "JumpType": 0,
+    "Params": [
+      2,
+      100305
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10020
+  },
+  {
+    "Id": 100001,
+    "Des": "灵迹列表",
+    "JumpType": 1,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 200001,
+    "Des": "英雄总览",
+    "JumpType": 2,
+    "Params": [
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 200002,
+    "Des": "英雄蕴灵",
+    "JumpType": 2,
+    "Params": [
+      1
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10008
+  },
+  {
+    "Id": 200003,
+    "Des": "英雄升级",
+    "JumpType": 2,
+    "Params": [
+      2
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10005
+  },
+  {
+    "Id": 200004,
+    "Des": "英雄回路",
+    "JumpType": 2,
+    "Params": [
+      3
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10006
+  },
+  {
+    "Id": 200005,
+    "Des": "英雄技能",
+    "JumpType": 2,
+    "Params": [
+      4
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10008
+  },
+  {
+    "Id": 200006,
+    "Des": "英雄缘轨",
+    "JumpType": 2,
+    "Params": [
+      5
+    ],
+    "ParentJump": 10001,
+    "FunctionOpen": 10007
+  },
+  {
+    "Id": 300001,
+    "Des": "绊影仓库",
+    "JumpType": 3,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10013
+  },
+  {
+    "Id": 400001,
+    "Des": "设置界面",
+    "JumpType": 4,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 500001,
+    "Des": "背包-所有页签",
+    "JumpType": 5,
+    "Params": [
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 500002,
+    "Des": "背包-任务页签",
+    "JumpType": 5,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 500003,
+    "Des": "背包-素材页签",
+    "JumpType": 5,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 500004,
+    "Des": "背包-礼包页签",
+    "JumpType": 5,
+    "Params": [
+      3
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 500005,
+    "Des": "背包-探索页签",
+    "JumpType": 5,
+    "Params": [
+      4
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 500006,
+    "Des": "背包-其他页签",
+    "JumpType": 5,
+    "Params": [
+      5
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10002
+  },
+  {
+    "Id": 600001,
+    "Des": "编队",
+    "JumpType": 6,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10010
+  },
+  {
+    "Id": 700001,
+    "Des": "打开商城-商城-可刷新礼包",
+    "JumpType": 7,
+    "Params": [
+      1010402
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10011
+  },
+  {
+    "Id": 700002,
+    "Des": "打开商城-商城-一次性礼包",
+    "JumpType": 7,
+    "Params": [
+      1010401
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10011
+  },
+  {
+    "Id": 700003,
+    "Des": "打开商城-充值",
+    "JumpType": 7,
+    "Params": [
+      1010301
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10011
+  },
+  {
+    "Id": 800001,
+    "Des": "购买每日限量商品-心念数据-零星",
+    "JumpType": 8,
+    "Params": [
+      1010402001
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10011
+  },
+  {
+    "Id": 900001,
+    "Des": "蕴灵列表",
+    "JumpType": 9,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10012
+  },
+  {
+    "Id": 1000001,
+    "Des": "绊影孵化列表",
+    "JumpType": 10,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10013
+  },
+  {
+    "Id": 1100001,
+    "Des": "任务-日常",
+    "JumpType": 11,
+    "Params": [
+      6
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10034
+  },
+  {
+    "Id": 1100002,
+    "Des": "任务-任务",
+    "JumpType": 11,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10014
+  },
+  {
+    "Id": 1200001,
+    "Des": "打开地图界面",
+    "JumpType": 12,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10019
+  },
+  {
+    "Id": 1300001,
+    "Des": "打开地图界面并选中海博鲁区",
+    "JumpType": 13,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10019
+  },
+  {
+    "Id": 1400001,
+    "Des": "好友-列表",
+    "JumpType": 14,
+    "Params": [
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10022
+  },
+  {
+    "Id": 1400002,
+    "Des": "好友-申请",
+    "JumpType": 14,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10022
+  },
+  {
+    "Id": 1400003,
+    "Des": "好友-搜索",
+    "JumpType": 14,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10022
+  },
+  {
+    "Id": 1400004,
+    "Des": "好友-黑名单",
+    "JumpType": 14,
+    "Params": [
+      3
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10022
+  },
+  {
+    "Id": 1500001,
+    "Des": "相伴",
+    "JumpType": 15,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10028
+  },
+  {
+    "Id": 1600001,
+    "Des": "探寻",
+    "JumpType": 16,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10027
+  },
+  {
+    "Id": 1600002,
+    "Des": "探寻",
+    "JumpType": 16,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10027
+  },
+  {
+    "Id": 1700000,
+    "Des": "试炼",
+    "JumpType": 17,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700001,
+    "Des": "交流币本|鎏金迷城",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1001
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700002,
+    "Des": "灵迹升级素材|维度陷阱",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1002
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700003,
+    "Des": "灵迹缘轨素材|机神遗都",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1003
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700004,
+    "Des": "灵迹技能素材|血痂剧院",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1004
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700005,
+    "Des": "装备升级素材|幻肢花园",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1005
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1700006,
+    "Des": "绊影经验素材|怪物之家",
+    "JumpType": 17,
+    "Params": [
+      1,
+      1006
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10032
+  },
+  {
+    "Id": 1800001,
+    "Des": "虚塔境界",
+    "JumpType": 17,
+    "Params": [
+      2,
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10031
+  },
+  {
+    "Id": 1900000,
+    "Des": "模拟生态",
+    "JumpType": 17,
+    "Params": [
+      3
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10033
+  },
+  {
+    "Id": 1900001,
+    "Des": "模拟生态|北方废墟森林",
+    "JumpType": 17,
+    "Params": [
+      3,
+      1001
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10033
+  },
+  {
+    "Id": 1900002,
+    "Des": "模拟生态|荧光沙漠",
+    "JumpType": 17,
+    "Params": [
+      3,
+      1002
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 10033
+  },
+  {
+    "Id": 2000001,
+    "Des": "签到",
+    "JumpType": 18,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10030
+  },
+  {
+    "Id": 2100001,
+    "Des": "邮件",
+    "JumpType": 19,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 10003
+  },
+  {
+    "Id": 2200001,
+    "Des": "音乐播放-音乐库",
+    "JumpType": 20,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2200002,
+    "Des": "音乐播放-播放列表",
+    "JumpType": 20,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2300001,
+    "Des": "设置-个人资料",
+    "JumpType": 21,
+    "Params": [
+      0
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2300002,
+    "Des": "设置-看板娘",
+    "JumpType": 21,
+    "Params": [
+      1
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2300003,
+    "Des": "设置-背景",
+    "JumpType": 21,
+    "Params": [
+      2
+    ],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2400001,
+    "Des": "兑换码界面",
+    "JumpType": 22,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  },
+  {
+    "Id": 2500001,
+    "Des": "聊天界面",
+    "JumpType": 23,
+    "Params": [],
+    "ParentJump": 0,
+    "FunctionOpen": 0
+  }
+]

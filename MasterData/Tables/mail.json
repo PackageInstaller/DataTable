@@ -1,0 +1,277 @@
+[
+  {
+    "Id": 1,
+    "MailType": 0,
+    "Title": "测试用通用邮件",
+    "Sender": "测试发件人",
+    "EffectiveDuration": 2,
+    "Reward": [
+      1,
+      100
+    ],
+    "Content": "这是通用邮件的测试默认文本。"
+  },
+  {
+    "Id": 2,
+    "MailType": 0,
+    "Title": "测试用通用邮件",
+    "Sender": "测试发件人",
+    "EffectiveDuration": 1,
+    "Reward": [],
+    "Content": "这是通用邮件的测试默认文本。"
+  },
+  {
+    "Id": 3,
+    "MailType": 0,
+    "Title": "测试用通用邮件",
+    "Sender": "测试发件人",
+    "EffectiveDuration": 0,
+    "Reward": [
+      1,
+      100,
+      2,
+      100
+    ],
+    "Content": "这是通用邮件的测试默认文本。"
+  },
+  {
+    "Id": 4,
+    "MailType": 0,
+    "Title": "测试用通用邮件",
+    "Sender": "测试发件人",
+    "EffectiveDuration": 0,
+    "Reward": [
+      101,
+      1,
+      102,
+      1,
+      1001,
+      1,
+      1002,
+      1
+    ],
+    "Content": "这是通用邮件的测试默认文本。"
+  },
+  {
+    "Id": 5,
+    "MailType": 0,
+    "Title": "100体力测试",
+    "Sender": "100体力测试",
+    "EffectiveDuration": 0,
+    "Reward": [
+      4,
+      100
+    ],
+    "Content": "100体力测试"
+  },
+  {
+    "Id": 6,
+    "MailType": 0,
+    "Title": "1000体力测试",
+    "Sender": "1000体力测试",
+    "EffectiveDuration": 0,
+    "Reward": [
+      4,
+      1000
+    ],
+    "Content": "100体力测试"
+  },
+  {
+    "Id": 7,
+    "MailType": 0,
+    "Title": "10000体力测试",
+    "Sender": "10000体力测试",
+    "EffectiveDuration": 0,
+    "Reward": [
+      4,
+      10000
+    ],
+    "Content": "10000体力测试"
+  },
+  {
+    "Id": 1001,
+    "MailType": 0,
+    "Title": "{0}",
+    "Sender": "{0}",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "{0}"
+  },
+  {
+    "Id": 10001,
+    "MailType": 0,
+    "Title": "欢迎来到利托瑞斯",
+    "Sender": "蜜丽",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "尊敬的警探先生，欢迎来到利托瑞斯。初次来到这里是否还习惯？嗯……我是谁？啊，忘记介绍了，我是住在你隔壁小吃店的蜜丽。那个……你刚搬过来的时候，我就注意到你了……啊，刚才我都说了些什么？总之没事多来姐姐这里坐坐~那个……祝你在这里能有一段愉快的记忆。"
+  },
+  {
+    "Id": 10010,
+    "MailType": 0,
+    "Title": "生日快乐",
+    "Sender": "蜜丽",
+    "EffectiveDuration": 30,
+    "Reward": [
+      4,
+      100
+    ],
+    "Content": "生日快乐！！！！！"
+  },
+  {
+    "Id": 10011,
+    "MailType": 0,
+    "Title": "迟来的生日祝福",
+    "Sender": "蜜丽",
+    "EffectiveDuration": 30,
+    "Reward": [
+      4,
+      100
+    ],
+    "Content": "祝福会迟到，但绝不会缺席！！！！！"
+  },
+  {
+    "Id": 10012,
+    "MailType": 0,
+    "Title": "额外的生日祝福",
+    "Sender": "蜜丽",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "就算已经获得过生日祝福，该来的还是会来的！！！！！"
+  },
+  {
+    "Id": 20001,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜第1名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20002,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜第2名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20003,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜第3名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20004,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜前10名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20005,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜前50名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20006,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜前100名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20007,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜前500名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20008,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜前1000名的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20009,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜A+档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20010,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜A档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20011,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜B+档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20012,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜B档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20013,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜C+档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20014,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜C档位的成绩，请接收以下排名奖励。"
+  },
+  {
+    "Id": 20015,
+    "MailType": 0,
+    "Title": "世界boss奖励",
+    "Sender": "发奖人",
+    "EffectiveDuration": 30,
+    "Reward": [],
+    "Content": "恭喜你获得世界boss排行榜D档位的成绩，请接收以下排名奖励。"
+  }
+]

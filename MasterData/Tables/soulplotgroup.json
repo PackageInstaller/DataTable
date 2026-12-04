@@ -1,0 +1,336 @@
+{
+  "SoulIdMap": {
+    "1002": [
+      10200,
+      10201
+    ],
+    "1003": [
+      10300,
+      10301,
+      10302
+    ],
+    "1004": [
+      10400,
+      10401
+    ],
+    "1005": [
+      10500,
+      10501
+    ],
+    "1006": [
+      10600,
+      10601
+    ],
+    "1009": [
+      10900,
+      10901
+    ],
+    "1010": [
+      11000,
+      11001
+    ],
+    "1011": [
+      11100,
+      11101
+    ],
+    "1012": [
+      11200,
+      11201
+    ],
+    "1013": [
+      11300,
+      11301
+    ],
+    "1017": [
+      11700
+    ]
+  },
+  "rows": [
+    {
+      "Id": 10200,
+      "Name": "《不可言说的委托》",
+      "SoulId": 1002,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10020101_00.png",
+      "UnlockDesc": "拥有波洛任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1002/100201_BG_00.png",
+      "SoulCgImage": "1002/100201_CG_00.png"
+    },
+    {
+      "Id": 10201,
+      "Name": "《我们由星星构成》",
+      "SoulId": 1002,
+      "HeroId": 100201,
+      "ItemId": 0,
+      "PreGroup": 10200,
+      "Icon": "10020101_01.png",
+      "UnlockDesc": "拥有波洛且完成《不可言说的委托》",
+      "IsHide": false,
+      "SoulBgImage": "1002/100201_BG.png",
+      "SoulCgImage": "1002/100201_CG.png"
+    },
+    {
+      "Id": 10300,
+      "Name": "敬请期待",
+      "SoulId": 1003,
+      "HeroId": 0,
+      "ItemId": 101401,
+      "PreGroup": 0,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": false,
+      "SoulBgImage": "1003/100301_BG_00.png",
+      "SoulCgImage": "1003/100301_CG_00.png"
+    },
+    {
+      "Id": 10301,
+      "Name": "敬请期待",
+      "SoulId": 1003,
+      "HeroId": 100301,
+      "ItemId": 101401,
+      "PreGroup": 10300,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": true,
+      "SoulBgImage": "1003/100301_BG.png",
+      "SoulCgImage": "1003/100301_CG.png"
+    },
+    {
+      "Id": 10302,
+      "Name": "敬请期待",
+      "SoulId": 1003,
+      "HeroId": 0,
+      "ItemId": 101401,
+      "PreGroup": 10300,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": true,
+      "SoulBgImage": "1003/100302_BG.png",
+      "SoulCgImage": "1003/100302_CG.png"
+    },
+    {
+      "Id": 10400,
+      "Name": "《世界以痛吻我》",
+      "SoulId": 1004,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10040101_00.png",
+      "UnlockDesc": "拥有尤里任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1004/100401_BG_00.png",
+      "SoulCgImage": "1004/100401_CG_00.png"
+    },
+    {
+      "Id": 10401,
+      "Name": "《随音乐奔向过去》",
+      "SoulId": 1004,
+      "HeroId": 100401,
+      "ItemId": 0,
+      "PreGroup": 10400,
+      "Icon": "10040101_01.png",
+      "UnlockDesc": "拥有尤里且完成《世界以痛吻我》",
+      "IsHide": false,
+      "SoulBgImage": "1004/100401_BG.png",
+      "SoulCgImage": "1004/100401_CG.png"
+    },
+    {
+      "Id": 10500,
+      "Name": "敬请期待",
+      "SoulId": 1005,
+      "HeroId": 0,
+      "ItemId": 101401,
+      "PreGroup": 0,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": false,
+      "SoulBgImage": "1005/100501_BG_00.png",
+      "SoulCgImage": "1005/100501_CG_00.png"
+    },
+    {
+      "Id": 10501,
+      "Name": "敬请期待",
+      "SoulId": 1005,
+      "HeroId": 100501,
+      "ItemId": 101401,
+      "PreGroup": 10500,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": true,
+      "SoulBgImage": "1005/100502_BG.png",
+      "SoulCgImage": "1005/100502_CG.png"
+    },
+    {
+      "Id": 10600,
+      "Name": "敬请期待",
+      "SoulId": 1006,
+      "HeroId": 0,
+      "ItemId": 101401,
+      "PreGroup": 0,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": false,
+      "SoulBgImage": "1006/100601_BG_00.png",
+      "SoulCgImage": "1006/100601_CG_00.png"
+    },
+    {
+      "Id": 10601,
+      "Name": "敬请期待",
+      "SoulId": 1006,
+      "HeroId": 100601,
+      "ItemId": 101401,
+      "PreGroup": 10600,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": true,
+      "SoulBgImage": "1006/100601_BG_00.png",
+      "SoulCgImage": "1006/100601_CG_00.png"
+    },
+    {
+      "Id": 10900,
+      "Name": "《阴暗的少女》",
+      "SoulId": 1009,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10090101_00.png",
+      "UnlockDesc": "拥有未央任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1009/100901_BG_00.png",
+      "SoulCgImage": "1009/100901_CG_00.png"
+    },
+    {
+      "Id": 10901,
+      "Name": "《见鬼了》",
+      "SoulId": 1009,
+      "HeroId": 100901,
+      "ItemId": 0,
+      "PreGroup": 10900,
+      "Icon": "10090101_01.png",
+      "UnlockDesc": "拥有未央且完成《阴暗的少女》",
+      "IsHide": false,
+      "SoulBgImage": "1009/100901_BG.png",
+      "SoulCgImage": "1009/100901_CG.png"
+    },
+    {
+      "Id": 11000,
+      "Name": "《全新冒险》",
+      "SoulId": 1010,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10100101_00.png",
+      "UnlockDesc": "拥有琉焰任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1010/101001_BG_00.png",
+      "SoulCgImage": "1010/101001_CG_00.png"
+    },
+    {
+      "Id": 11001,
+      "Name": "《随身携带》",
+      "SoulId": 1010,
+      "HeroId": 101001,
+      "ItemId": 0,
+      "PreGroup": 11000,
+      "Icon": "10100101_01.png",
+      "UnlockDesc": "拥有琉焰且完成《全新冒险》",
+      "IsHide": false,
+      "SoulBgImage": "1010/101001_BG.png",
+      "SoulCgImage": "1010/101001_CG.png"
+    },
+    {
+      "Id": 11100,
+      "Name": "《谢幕之后》",
+      "SoulId": 1011,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10110101_00.png",
+      "UnlockDesc": "拥有纯任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1011/101101_BG_00.png",
+      "SoulCgImage": "1011/101101_CG_00.png"
+    },
+    {
+      "Id": 11101,
+      "Name": "《新开幕式》",
+      "SoulId": 1011,
+      "HeroId": 101101,
+      "ItemId": 0,
+      "PreGroup": 11100,
+      "Icon": "10110101_01.png",
+      "UnlockDesc": "拥有纯且完成《谢幕之后》",
+      "IsHide": false,
+      "SoulBgImage": "1011/101101_BG.png",
+      "SoulCgImage": "1011/101101_CG.png"
+    },
+    {
+      "Id": 11200,
+      "Name": "《触碰我》",
+      "SoulId": 1012,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10120101_00.png",
+      "UnlockDesc": "拥有零任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1012/101201_BG_00.png",
+      "SoulCgImage": "1012/101201_CG_00.png"
+    },
+    {
+      "Id": 11201,
+      "Name": "《零的奇幻之旅》",
+      "SoulId": 1012,
+      "HeroId": 101201,
+      "ItemId": 0,
+      "PreGroup": 11200,
+      "Icon": "10120101_01.png",
+      "UnlockDesc": "拥有零且完成《触碰我》",
+      "IsHide": false,
+      "SoulBgImage": "1012/101201_BG.png",
+      "SoulCgImage": "1012/101201_CG.png"
+    },
+    {
+      "Id": 11300,
+      "Name": "《不完美的舞蹈》",
+      "SoulId": 1013,
+      "HeroId": 0,
+      "ItemId": 0,
+      "PreGroup": 0,
+      "Icon": "10130101_00.png",
+      "UnlockDesc": "拥有莉姿任意灵迹",
+      "IsHide": false,
+      "SoulBgImage": "1013/101301_BG_00.png",
+      "SoulCgImage": "1013/101301_CG_00.png"
+    },
+    {
+      "Id": 11301,
+      "Name": "《心舞》",
+      "SoulId": 1013,
+      "HeroId": 101301,
+      "ItemId": 0,
+      "PreGroup": 11300,
+      "Icon": "10130101_01.png",
+      "UnlockDesc": "拥有黎姿且完成《不完美的舞蹈》",
+      "IsHide": false,
+      "SoulBgImage": "1013/101301_BG.png",
+      "SoulCgImage": "1013/101301_CG.png"
+    },
+    {
+      "Id": 11700,
+      "Name": "敬请期待",
+      "SoulId": 1017,
+      "HeroId": 0,
+      "ItemId": 101401,
+      "PreGroup": 0,
+      "Icon": "None.png",
+      "UnlockDesc": "敬请期待",
+      "IsHide": false,
+      "SoulBgImage": "1006/100601_BG_00.png",
+      "SoulCgImage": "1006/100601_CG_00.png"
+    }
+  ]
+}

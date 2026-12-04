@@ -1,0 +1,86 @@
+{
+  "sound2Music": {
+    "101": 1001,
+    "110001": 1002,
+    "110002": 1003,
+    "110003": 1004,
+    "110004": 1005,
+    "100001": 1006,
+    "110101": 1007,
+    "110102": 1008
+  },
+  "rows": [
+    {
+      "Id": 1001,
+      "AudioID": 101,
+      "IsUnlock": true,
+      "Access": "剧情解锁",
+      "Name": "侦探事务所",
+      "Duration": 156,
+      "Icon": "img_cd1.png"
+    },
+    {
+      "Id": 1002,
+      "AudioID": 110001,
+      "IsUnlock": true,
+      "Access": "",
+      "Name": "冒失小巷1",
+      "Duration": 130,
+      "Icon": "img_cd4.png"
+    },
+    {
+      "Id": 1003,
+      "AudioID": 110002,
+      "IsUnlock": true,
+      "Access": "",
+      "Name": "冒失小巷2",
+      "Duration": 96,
+      "Icon": "img_cd4.png"
+    },
+    {
+      "Id": 1004,
+      "AudioID": 110003,
+      "IsUnlock": false,
+      "Access": "",
+      "Name": "冒失小巷3",
+      "Duration": 103,
+      "Icon": "img_cd4.png"
+    },
+    {
+      "Id": 1005,
+      "AudioID": 110004,
+      "IsUnlock": false,
+      "Access": "商城购买",
+      "Name": "冒失小巷4",
+      "Duration": 90,
+      "Icon": "img_cd4.png"
+    },
+    {
+      "Id": 1006,
+      "AudioID": 100001,
+      "IsUnlock": true,
+      "Access": "剧情解锁",
+      "Name": "海博鲁",
+      "Duration": 118,
+      "Icon": "img_cd2.png"
+    },
+    {
+      "Id": 1007,
+      "AudioID": 110101,
+      "IsUnlock": false,
+      "Access": "",
+      "Name": "北方废墟森林1",
+      "Duration": 221,
+      "Icon": "img_cd3.png"
+    },
+    {
+      "Id": 1008,
+      "AudioID": 110102,
+      "IsUnlock": false,
+      "Access": "",
+      "Name": "北方废墟森林2",
+      "Duration": 168,
+      "Icon": "img_cd3.png"
+    }
+  ]
+}

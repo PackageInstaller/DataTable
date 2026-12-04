@@ -1,0 +1,173 @@
+[
+  {
+    "Id": 1,
+    "Name": "蒲公英徽章",
+    "Desc": "代表着坚持、勇气和自由的蒲公英徽章",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_DandelionEmblem.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_DandelionEmblem.png",
+    "PluzzleAdvEvent": 0,
+    "Item": 0
+  },
+  {
+    "Id": 1001001,
+    "Name": "二楼的钥匙_红",
+    "Desc": "红色",
+    "icon": "Icon_Item/Item_Icon_MazeTask_FXSL_KeyOld.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_MazeTask_FXSL_KeyOld.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 0
+  },
+  {
+    "Id": 1001002,
+    "Name": "二楼的钥匙_黄",
+    "Desc": "黄色",
+    "icon": "Icon_Item/Item_Icon_MazeTask_FXSL_KeyOld.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_MazeTask_FXSL_KeyOld.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 0
+  },
+  {
+    "Id": 1001003,
+    "Name": "二楼的钥匙_蓝",
+    "Desc": "蓝色",
+    "icon": "Icon_Item/Item_Icon_MazeTask_FXSL_KeyNew.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_MazeTask_FXSL_KeyNew.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 0
+  },
+  {
+    "Id": 1001004,
+    "Name": "服务员的证词",
+    "Desc": "服务员指出肺痨鬼上了二楼",
+    "icon": "Icon_Item/Item_Icon_MazeTask_FXSL_Book.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_MazeTask_FXSL_Book.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 0
+  },
+  {
+    "Id": 1001005,
+    "Name": "染血的现金",
+    "Desc": "肺痨鬼交出的高利贷",
+    "icon": "Icon_Item/Icon_ItemMoney_01.png",
+    "IconBig": "Icon_ItemBig/Icon_ItemMoney_01.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 4001
+  },
+  {
+    "Id": 1001006,
+    "Name": "闪亮亮的石头",
+    "Desc": "非常漂亮的石头，闪耀着五彩的光芒。应该会有人想要吧。",
+    "icon": "Icon_Item/Icon_ItemMoney_03.png",
+    "IconBig": "Icon_ItemBig/Icon_ItemMoney_03.png",
+    "PluzzleAdvEvent": 1001,
+    "Item": 0
+  },
+  {
+    "Id": 10001001,
+    "Name": "死因调查报告",
+    "Desc": "检验对象：瓦妮拉·杜厄丽思（女，27岁）  死亡时间：推测为??本次检验前夜的22点至0点之间?。检验结果：躯体存在大面积的严重挫碎伤及组织缺损，骨折线呈辐射状分布。??体表及周围环境可见大量喷溅状及流淌状血迹，与脏器及主要大血管多处破裂特征相符。鉴定意见：死因系????遭阳台栏板砸压导致躯体毁损性损伤及致命性大出血。遗体损伤的严重程度、地面凹陷深度及栏板碎裂状态，均指向其遭受的冲击之巨大，远超该钝性物体从二楼高度自由坠落所能达到的破坏力。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue001_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue001_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001002,
+    "Name": "伸缩臂",
+    "Desc": "一把玩具伸缩抓手，似乎被判定为与案件有关。经知情者证实，这是新卢纳圣女阿露娅出于对他人安全考量，用来进行无接触握手和日常取物的工具，平时从不离身，再加上可使用重力魔法的危险体质，根本不可能被盗。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue002_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue002_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001003,
+    "Name": "现场照片",
+    "Desc": "受害者的遗体位于阳台下方，被阳台的栏板砸在身体上。受害者信息详情可以阅读死因调查报告。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue003_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue003_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001004,
+    "Name": "大块的围挡碎片",
+    "Desc": "倒扣的一块阳台压顶碎片，血迹的方向似乎不太合理——没有浸泡过“地上”的血。从断裂痕迹上来看不是自然脱落，像是被某种外力硬扯下来。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue004_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue004_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001005,
+    "Name": "现场碎石痕迹",
+    "Desc": "现场血泊中散落的大量混凝土碎片，夹杂着花岗岩，像是经受极大的冲击导致的粉碎。看缺口形状，这些碎石是二楼阳台的一部分，但从那个高度自由落体是不可能变成这种状态。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue005_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue005_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001006,
+    "Name": "法医勘察箱",
+    "Desc": "上锁的工具箱，旁边放着物证采集单，应该是鉴识人员的东西。按照塞莱斯蒂丝的说法，鉴识人员是第三方顾问。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue006_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue006_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001007,
+    "Name": "花哨的便签",
+    "Desc": "黑色的信封大小的纸张，中间画着代表怪盗Q的标志。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue007_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue007_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001008,
+    "Name": "一盒礼品卡",
+    "Desc": "翻开排水渠盖板，底下的空间竟藏着一盒未开封的礼品卡！这与本案会有什么关联吗？",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue008_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue008_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001009,
+    "Name": "事件的真相",
+    "Desc": "终于为自己洗刷了冤屈，不过圣女的目的究竟是什么呢。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue009_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue009_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001010,
+    "Name": "现场照片-阳台",
+    "Desc": "栏板落下的照片，整面的栏板似乎是被巨大的力量给扯下。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue010_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue010_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001011,
+    "Name": "新卢纳",
+    "Desc": "一个名为新卢纳团体的传闻",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue011_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue011_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  },
+  {
+    "Id": 10001012,
+    "Name": "嫌疑人信息",
+    "Desc": "重大嫌疑人：新卢纳圣女阿露娅，因其重力魔法的能力曾被称为 “重力的魔女”，她的身上缠绕着异常重力，冒然靠近她会在重力魔法下收到致命的伤害。  动机：前团长瓦妮拉在世时，还发生过在搜查中射杀无辜神职人员的例子，出于报复的动机理由。",
+    "icon": "Icon_Item/Item_Icon_PuzzleClue_Event10001_Clue012_s.png",
+    "IconBig": "Icon_ItemBig/Item_Icon_PuzzleClue_Event10001_Clue012_l.png",
+    "PluzzleAdvEvent": 10001,
+    "Item": 0
+  }
+]

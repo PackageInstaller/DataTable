@@ -1,0 +1,81 @@
+[
+  {
+    "Id": 1001,
+    "Name": "天空酒吧寻人",
+    "Room": [
+      100101,
+      100102
+    ],
+    "BeginRoom": 100101,
+    "BringInClues": [],
+    "DefaultClue": [
+      1
+    ],
+    "Reward": [
+      2,
+      5,
+      4001,
+      1
+    ],
+    "ShowClue": 1001005,
+    "BeginStory": 3002,
+    "EndStory": 0,
+    "Tips": [],
+    "TargetTips": [],
+    "AutoTrigger": []
+  },
+  {
+    "Id": 1002,
+    "Name": "浣花溪公园交差",
+    "Room": [
+      100201
+    ],
+    "BeginRoom": 100201,
+    "BringInClues": [
+      1001005
+    ],
+    "DefaultClue": [
+      1
+    ],
+    "Reward": [
+      2,
+      5
+    ],
+    "ShowClue": 0,
+    "BeginStory": 3005,
+    "EndStory": 0,
+    "Tips": [],
+    "TargetTips": [],
+    "AutoTrigger": []
+  },
+  {
+    "Id": 10001,
+    "Name": "军团长之死",
+    "Room": [
+      1000101
+    ],
+    "BeginRoom": 1000101,
+    "BringInClues": [],
+    "DefaultClue": [
+      1,
+      10001001,
+      10001012
+    ],
+    "Reward": [
+      2,
+      5
+    ],
+    "ShowClue": 10001009,
+    "BeginStory": 101001130,
+    "EndStory": 101001140,
+    "Tips": [
+      1000101,
+      1000102
+    ],
+    "TargetTips": [
+      1000101,
+      1000102
+    ],
+    "AutoTrigger": []
+  }
+]

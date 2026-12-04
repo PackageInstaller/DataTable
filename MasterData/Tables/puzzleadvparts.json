@@ -1,0 +1,760 @@
+[
+  {
+    "Id": 1001010101,
+    "Name": "混乱的桌面",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_1001010101",
+    "Desc": [
+      "各种样式的酒杯，四处横溢的酒精与泡沫，歪歪扭扭被按在杯中的烟头。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010102,
+    "Name": "酒保",
+    "Type": 2,
+    "Param": [
+      10010101
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "站在吧台旁保持着完美营业笑容的酒保。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010103,
+    "Name": "铁门",
+    "Type": 3,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_SubmitTest",
+    "Desc": [
+      "一道厚实的铁门，在门上分布着3个钥匙孔。",
+      "传来一阵低沉的金属摩擦声，通往楼上的门打开了",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 100102,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010104,
+    "Name": "测试门",
+    "Type": 4,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_DoorTest",
+    "Desc": [
+      "测试房间之间来回穿越",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 100102,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 3003,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010105,
+    "Name": "",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      1001001
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010201,
+    "Name": "未清洗的的酒杯",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_1001010201",
+    "Desc": [
+      "吧台的清洗间，还残留着啤酒泡沫与浓烈酒精气味。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010202,
+    "Name": "",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      1001002
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010301,
+    "Name": "桌脚的文件堆",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_1001010301",
+    "Desc": [
+      "靠墙的桌脚，似乎有什么东西在阴影处闪烁。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001010302,
+    "Name": "",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      1001006
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001020101,
+    "Name": "精神萎靡的人",
+    "Type": 2,
+    "Param": [
+      10010201
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "一个精神萎靡的年轻人，眼皮虽然还没闭上但仍在不停的闪烁，张嘴留着口水瘫软在沙发上。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": -1,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1001020102,
+    "Name": "测试门",
+    "Type": 4,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_DoorTest",
+    "Desc": [
+      "测试房间之间来回穿越",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 100101,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1002010101,
+    "Name": "神秘黑衣人",
+    "Type": 2,
+    "Param": [
+      10020101
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "神秘的委托人，从接受委托时便一直穿着一套覆盖全身的黑衣。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": -1,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 3004,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1002010102,
+    "Name": "桌脚的文件堆",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Event_Test/PuzzlePart_1_1_1",
+    "Desc": [
+      "靠墙的桌脚，似乎有什么东西在阴影处闪烁。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": -1,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101101,
+    "Name": "波洛",
+    "Type": 2,
+    "Param": [
+      1000101001
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "场边围观的波洛",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": -1,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 101001135,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101102,
+    "Name": "塞莱斯蒂斯",
+    "Type": 2,
+    "Param": [
+      1000101600
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "同样围观的人",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 101001136,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101103,
+    "Name": "案发现场",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Chapter00_Event01/PuzzlePart_1000101103",
+    "Desc": [
+      "案件发生位置。遗体已经被运走，剩下白线勾勒的轮廓，还有周围散步的碎石和一块稍显完整的石板。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101104,
+    "Name": "二楼的阳台",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Chapter00_Event01/PuzzlePart_1000101104",
+    "Desc": [
+      "二楼的阳台，正面的栏板断裂掉了下来。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101105,
+    "Name": "伸缩玩具手",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Chapter00_Event01/PuzzlePart_1000101105",
+    "Desc": [
+      "旁边的地面上，有一个用白线围起来的玩具手。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101106,
+    "Name": "泥泞的脚印",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Chapter00_Event01/PuzzlePart_1000101106",
+    "Desc": [
+      "一串凌乱的脚印，其主人似乎很在意排水渠的样子，透过缝隙，能看到里面有东西。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101107,
+    "Name": "现场工作台",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "Chapter00_Event01/PuzzlePart_1000101107",
+    "Desc": [
+      "似乎是调查人员来到后布置的简易工作台，放满了杂物。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101108,
+    "Name": "尸体位置",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "人形的痕迹固定线，出血量换谁都回天乏术。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001003
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001003
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101109,
+    "Name": "掉落的栏板",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "倒扣的一块阳台压顶碎片，总觉得哪里怪怪的。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001004
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001004
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 1000101116,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101110,
+    "Name": "栏板周围的碎石",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "血泊中的混凝土碎块，夹杂着花岗岩，来自二楼阳台栏板及其压顶。",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001005
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001005
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 1000101117,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101111,
+    "Name": "二楼的阳台",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001010
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001010
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101112,
+    "Name": "伸缩玩具手",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001002
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001002
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 1000101115,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101113,
+    "Name": "泥泞的脚印",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001008
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001008
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 1000101118,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101114,
+    "Name": "现场工作台",
+    "Type": 1,
+    "Param": [],
+    "Prefab": "",
+    "Desc": [
+      "",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [
+      10001006
+    ],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [
+      10001006
+    ],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 1000101119,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101115,
+    "Name": "塞莱斯蒂斯",
+    "Type": 2,
+    "Param": [
+      1000101631
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "同样围观的人",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101116,
+    "Name": "塞莱斯蒂斯",
+    "Type": 2,
+    "Param": [
+      1000101641
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "同样围观的人",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101117,
+    "Name": "波洛",
+    "Type": 2,
+    "Param": [
+      1000101031
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "场边围观的波洛",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101118,
+    "Name": "塞莱斯蒂斯",
+    "Type": 2,
+    "Param": [
+      1000101661
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "同样围观的人",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  },
+  {
+    "Id": 1000101119,
+    "Name": "塞莱斯蒂斯",
+    "Type": 2,
+    "Param": [
+      1000101651
+    ],
+    "Prefab": "CommonNode/PuzzlePart_CommonTalk",
+    "Desc": [
+      "同样围观的人",
+      "",
+      ""
+    ],
+    "FeedbackText": "",
+    "HiddenClues": [],
+    "PreParts": [],
+    "PreClue": [],
+    "NextRoom": 0,
+    "GetClue": [],
+    "DelClue": 0,
+    "Story": 0,
+    "NextParts": 0,
+    "CloseTip": false
+  }
+]

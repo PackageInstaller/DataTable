@@ -1,0 +1,27 @@
+using System.Collections.Generic;
+using IQIGame.Onigao.Framework.Serialization;
+
+namespace CfgTable;
+
+public class CfgLevelItemJudge
+{
+	public int Id { get; private set; }
+
+	public IReadOnlyList<int> ItemJudge { get; private set; }
+
+	public IReadOnlyList<int> SuccessServices { get; private set; }
+
+	private CfgLevelItemJudge(ByteBuf _buf, _TbCommonLevelItemJudge _commonData)
+	{
+		Id = _buf.ReadInt();
+		int index = _buf.ReadInt() - 1;
+		ItemJudge = _commonData._field0.get_Item(index);
+		int index2 = _buf.ReadInt() - 1;
+		SuccessServices = _commonData._field1.get_Item(index2);
+	}
+
+	internal static CfgLevelItemJudge DeserializeCfgLevelItemJudge(ByteBuf _buf, _TbCommonLevelItemJudge _commonData)
+	{
+		return new CfgLevelItemJudge(_buf, _commonData);
+	}
+}

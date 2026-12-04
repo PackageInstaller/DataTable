@@ -1,0 +1,98 @@
+[
+  {
+    "Id": 1,
+    "Name": "深度探寻",
+    "Type": 1,
+    "InsureId": 1,
+    "PoolId": 1,
+    "UpCardId": 0,
+    "Cost": [
+      101,
+      1
+    ],
+    "AdvertisingBoard": "CommonHeroPool_4",
+    "BeginTime": "",
+    "EndTime": "",
+    "GuidePoolIdCount": 10,
+    "GuidePoolId": 3,
+    "DailyCount": 99999,
+    "LotteryImage": "Soul_01",
+    "RuleDesc": "警探可使用【探寻劵】进行探寻，至多10次探寻必获得至少1个紫色品质或以上道具（内容包括灵迹和蕴灵）。\n【灵迹探寻劵】只能在【灵迹】卡池使用。",
+    "PosibilityDesc": "卡池探寻获得金色品质道具的基础概率为1%，综合概率（含保底）为2%，至多80次探寻必获得至少一个金色品质道具。\n每个卡池探寻获得紫色品质道具的基础概率为10%，综合概率（含保底）为14.5%，至多10次探寻必获得至少一个紫色品质或以上道具。\n其他道具的基础概率为89%。",
+    "ToggleTagLabel": "常驻",
+    "ToggleTagBg": "UILottery_Tag_01",
+    "InsureName": "常驻灵迹池"
+  },
+  {
+    "Id": 2,
+    "Name": "浅层探寻",
+    "Type": 2,
+    "InsureId": 2,
+    "PoolId": 2,
+    "UpCardId": 0,
+    "Cost": [
+      102,
+      1
+    ],
+    "AdvertisingBoard": "CommonHeroPool_3",
+    "BeginTime": "",
+    "EndTime": "",
+    "GuidePoolIdCount": 0,
+    "GuidePoolId": 0,
+    "DailyCount": 99999,
+    "LotteryImage": "Equip_01",
+    "RuleDesc": "警探可使用【探寻劵】进行探寻，至多10次探寻必获得至少1个紫色品质或以上道具（内容包括灵迹和蕴灵）。\n【蕴灵探寻劵】只能在【蕴灵】卡池使用。",
+    "PosibilityDesc": "卡池探寻获得金色品质道具的基础概率为1%，综合概率（含保底）为2%，至多80次探寻必获得至少一个金色品质道具。\n每个卡池探寻获得紫色品质道具的基础概率为10%，综合概率（含保底）为14.5%，至多10次探寻必获得至少一个紫色品质或以上道具。\n其他道具的基础概率为89%。",
+    "ToggleTagLabel": "常驻",
+    "ToggleTagBg": "UILottery_Tag_01",
+    "InsureName": "常驻蕴灵池"
+  },
+  {
+    "Id": 10003,
+    "Name": "不沉堡垒",
+    "Type": 1,
+    "InsureId": 1001,
+    "PoolId": 10003,
+    "UpCardId": 104017,
+    "Cost": [
+      101,
+      1
+    ],
+    "AdvertisingBoard": "CommonHeroPool_7",
+    "BeginTime": "2026/9/10 14:00",
+    "EndTime": "2027/9/10 14:00",
+    "GuidePoolIdCount": 0,
+    "GuidePoolId": 0,
+    "DailyCount": 99999,
+    "LotteryImage": "Soul_03",
+    "RuleDesc": "警探可使用【探寻劵】进行探寻，至多10次探寻必获得至少1个紫色品质或以上道具（内容包括灵迹和蕴灵）。\n【灵迹探寻劵】只能在【灵迹】卡池使用。",
+    "PosibilityDesc": "卡池探寻获得金色品质道具的基础概率为1%，综合概率（含保底）为2%，至多80次探寻必获得至少一个金色品质道具。\n每个卡池探寻获得紫色品质道具的基础概率为10%，综合概率（含保底）为14.5%，至多10次探寻必获得至少一个紫色品质或以上道具。\n其他道具的基础概率为89%。",
+    "ToggleTagLabel": "<color=#ffffff>定向</color>",
+    "ToggleTagBg": "UILottery_Tag_02",
+    "InsureName": "定向灵迹池"
+  },
+  {
+    "Id": 20003,
+    "Name": "猎魔少女",
+    "Type": 2,
+    "InsureId": 2001,
+    "PoolId": 20003,
+    "UpCardId": 204029,
+    "Cost": [
+      102,
+      1
+    ],
+    "AdvertisingBoard": "CommonHeroPool_5",
+    "BeginTime": "2026/9/10 14:00",
+    "EndTime": "2027/9/10 14:00",
+    "GuidePoolIdCount": 0,
+    "GuidePoolId": 0,
+    "DailyCount": 99999,
+    "LotteryImage": "Equip_02",
+    "RuleDesc": "警探可使用【探寻劵】进行探寻，至多10次探寻必获得至少1个紫色品质或以上道具（内容包括灵迹和蕴灵）。\n【蕴灵探寻劵】只能在【蕴灵】卡池使用。",
+    "PosibilityDesc": "卡池探寻获得金色品质道具的基础概率为1%，综合概率（含保底）为2%，至多80次探寻必获得至少一个金色品质道具。\n每个卡池探寻获得紫色品质道具的基础概率为10%，综合概率（含保底）为14.5%，至多10次探寻必获得至少一个紫色品质或以上道具。\n其他道具的基础概率为89%。",
+    "ToggleTagLabel": "<color=#ffffff>定向</color>",
+    "ToggleTagBg": "UILottery_Tag_02",
+    "InsureName": "定向蕴灵池"
+  }
+]

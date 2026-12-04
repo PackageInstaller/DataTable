@@ -1,0 +1,2714 @@
+[
+  {
+    "Id": 10010101,
+    "Name": "服务员",
+    "Desc": "欢迎来到天空酒吧，有什么可以为你服务吗？$$2002$$",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010102,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010102,
+    "Name": "服务员",
+    "Desc": "明明来的是酒吧，却不想来一杯吗。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010103,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010103,
+    "Name": "服务员",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 2,
+    "NextDescID": 0,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [
+        1001001,
+        1001002,
+        1001006
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "我是来找人的",
+      "我找到了这个",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      10010104,
+      10010109,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010104,
+    "Name": "服务员",
+    "Desc": "一个穿着邋遢、头发乱糟糟的男性吗？",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010105,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010105,
+    "Name": "服务员",
+    "Desc": "下午他过来迅速灌了三杯酒后发酒疯被其他客人架到二楼去了。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010106,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010106,
+    "Name": "服务员",
+    "Desc": "对了，有好事者还给去二楼的门上了三把锁，然后将钥匙藏在了酒吧里。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010107,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010107,
+    "Name": "服务员",
+    "Desc": "想问钥匙在哪吗，免费的咨询服务已经结束了哦。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010108,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010108,
+    "Name": "服务员",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [
+      1001004
+    ],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010109,
+    "Name": "服务员",
+    "Desc": "哎呀，你从哪里找到的这个。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010110,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010110,
+    "Name": "服务员",
+    "Desc": "今早开业后就发现丢失了，酒吧里里外外找了好几遍都没看到。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010111,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010111,
+    "Name": "服务员",
+    "Desc": "那么作为嘉奖，就把这个从吧台捡到的钥匙交给你了。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010112,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010112,
+    "Name": "服务员",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001010102",
+    "BGPositon": [],
+    "StoryNpc": 200133,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [
+      1001003
+    ],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010201,
+    "Name": "醉汉",
+    "Desc": "ZZZzzzzzz….....",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 0,
+    "StoryNpcType": 0,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010202,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010202,
+    "Name": "醉汉",
+    "Desc": "啊，头好痛，全身都好痛。该死的，这是什么掺水酒吧。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010203,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010203,
+    "Name": "醉汉",
+    "Desc": "你是谁，想干嘛？什么，还钱？",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010204,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010204,
+    "Name": "醉汉",
+    "Desc": "凭本事借的钱为什么要还！",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010205,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010205,
+    "Name": "醉汉",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 2,
+    "NextDescID": 0,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "像你这样的大人，我要修正你。",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      10010206,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010206,
+    "Name": "醉汉",
+    "Desc": "连我爸爸都没有这样打过我！别打了，好汉，这就还钱。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10010207,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10010207,
+    "Name": "醉汉",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1001020101",
+    "BGPositon": [],
+    "StoryNpc": 200113,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [
+      1001005
+    ],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10020101,
+    "Name": "黑衣人",
+    "Desc": "我们弱势群体都在这么用力的活着了，居然还有人想拖欠贷款。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1002010101",
+    "BGPositon": [],
+    "StoryNpc": 200109,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10020102,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10020102,
+    "Name": "黑衣人",
+    "Desc": "善良的好心人，你值得一份真正尊贵的回报。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1002010101",
+    "BGPositon": [],
+    "StoryNpc": 200109,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10020103,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10020103,
+    "Name": "黑衣人",
+    "Desc": "我这里有一份年回报率30%的大客户专用方案，门槛只需要一个小目标即可。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1002010101",
+    "BGPositon": [],
+    "StoryNpc": 200109,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 10020104,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10020104,
+    "Name": "黑衣人",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1002010101",
+    "BGPositon": [],
+    "StoryNpc": 200109,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 2,
+    "NextDescID": 0,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "告辞",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      10020105,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 10020105,
+    "Name": "黑衣人",
+    "Desc": "欸，你别走啊。都可以谈的，实在不行办张卡再走啊，我这个月业绩还没达成。",
+    "BG": "UIPuzzleAdv/TestEvent_01/PartsBackground/PuzzlePart_1002010101",
+    "BGPositon": [],
+    "StoryNpc": 200109,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101001,
+    "Name": "波洛",
+    "Desc": "从手法而言，应该是使用某种能力弯曲并延伸阳台前栏板的重力路径，使之如同从二十层楼高度落到被害者身上……",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101002,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101002,
+    "Name": "波洛",
+    "Desc": "而施加了境界入口那层重力结界的人，完全能做到这一点……",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101003,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101003,
+    "Name": "波洛",
+    "Desc": "总之希望你不要被多余的信息干扰。\n即便有超自然的力量介入，万物的运行依然遵循理的轨迹。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101004,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101004,
+    "Name": "波洛",
+    "Desc": "我就在这里等你完成调查。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101005,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101005,
+    "Name": "波洛",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 2,
+    "NextDescID": 0,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 1,
+    "IsShow": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [
+        10001002,
+        10001004,
+        10001005
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "还原真相",
+      "没事了",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      1000101011,
+      1000101021,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101011,
+    "Name": "波洛",
+    "Desc": "那么，开始推理。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101021,
+    "Name": "波洛",
+    "Desc": "是吗，那你加油吧。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -2,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101031,
+    "Name": "警探",
+    "Desc": "血泊中的混凝土碎块，夹杂着花岗岩，来自二楼阳台栏板及其压顶。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101032,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101032,
+    "Name": "波洛",
+    "Desc": "有超自然的味道在呢。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101033,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101033,
+    "Name": "波洛",
+    "Desc": "看缺口形状，这些碎石的确是二楼阳台的一部分，但从那个高度自由落体是不可能变成这种状态的。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101034,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101034,
+    "Name": "警探",
+    "Desc": "果然，这样就算解释成一场意外也没人信服吧。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100201,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101600,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "我已经说过了，没有什么可以提供给你的有利信息。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101601,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101601,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "就算有，也只有通往监狱的大门。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101602,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101602,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 2,
+    "NextDescID": 0,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [
+        10001006,
+        10001008
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "在意的事情",
+      "没事了",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      1000101610,
+      1000101620,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101610,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "不要在这到处走来走去。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101620,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "别想偷懒，我盯着你呢。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -2,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101631,
+    "Name": "警探",
+    "Desc": "所以刚开始才那么笃定吗。\n你又怎么知道这是她的所有物，又没刻名字……还真有！",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101632,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101632,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "经知情者证实，这是阿露娅出于对他人安全考量，用来进行无接触握手和日常取物的工具，平时从不离身，再加上那个危险的体质，根本不可能被盗。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101633,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101633,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "——为了了结教会和前团长的积怨，圣女亲自出马，用难解的方式对其处刑，却在逃离现场或遭遇反抗时落下了随身之物，你不觉得这更有说服力吗？",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101641,
+    "Name": "警探",
+    "Desc": "倒扣的一块阳台压顶碎片，总觉得哪里怪怪的。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101642,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101642,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "并没有……浸泡过“地上”的血吗……",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101643,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101643,
+    "Name": "警探",
+    "Desc": "你是不是知道什么了？",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101644,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101644,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "…………",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101645,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101645,
+    "Name": "警探",
+    "Desc": "沉默的意思是，这件证物对我有利！",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101646,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101646,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "咕……少耍些嘴皮子，拿事实来说服我。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101651,
+    "Name": "警探",
+    "Desc": "上锁的工具箱？旁边放着物证采集单，应该是鉴识人员的东西。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101652,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101652,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "这是鉴识人员的工具箱，待会我派人送回去。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101653,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101653,
+    "Name": "警探",
+    "Desc": "奇怪了，一般会落下这么重要的东西吗？",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101654,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101654,
+    "Name": "塞莱斯蒂丝",
+    "Desc": "毕竟只是第三方顾问，不在体制内做事，这种场合难免慌乱。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 200130,
+    "StoryNpcType": 1,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101661,
+    "Name": "警探",
+    "Desc": "一串凌乱的脚印，其主人似乎很在意排水渠的样子，透过缝隙，能看到里面有东西。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": 1000101662,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "Id": 1000101662,
+    "Name": "警探",
+    "Desc": "翻开排水渠盖板，底下的空间竟藏着一盒未开封的礼品卡。",
+    "BG": "UIPuzzleAdv/Event_10001/PartsBackground/Room_01_Angle_01_Talk_01",
+    "BGPositon": [],
+    "StoryNpc": 100101,
+    "StoryNpcType": 2,
+    "StoryNpcAction": 0,
+    "Type": 1,
+    "NextDescID": -1,
+    "ShowClue": 0,
+    "GetClue": [],
+    "DelClue": [],
+    "Story": 0,
+    "CloseTip": 0,
+    "IsShow": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "OptionPreClue": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "OptionText": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "OptionNextTalk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

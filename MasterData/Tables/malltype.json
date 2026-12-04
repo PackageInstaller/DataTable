@@ -1,0 +1,178 @@
+{
+  "MallFuncTypeMap": {
+    "1": {
+      "1": [
+        1010101,
+        1010102
+      ],
+      "2": [
+        1010201
+      ],
+      "3": [
+        1010301
+      ],
+      "4": [
+        1010401,
+        1010402,
+        1010403,
+        1010404,
+        1010405
+      ],
+      "5": [
+        1030202
+      ]
+    }
+  },
+  "rows": [
+    {
+      "Id": 1010101,
+      "OriginalType": 1,
+      "Type": 1,
+      "TabName": "首充",
+      "ShowType": 0,
+      "TimeLimitType": 1,
+      "TimeLimitOpen": "2024/8/26",
+      "TimeLimitEnd": "2024/8/30",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": "Res/03_Prefabs/UI/_Mall/Recommend_FirstCharge.prefab"
+    },
+    {
+      "Id": 1010102,
+      "OriginalType": 1,
+      "Type": 1,
+      "TabName": "月卡",
+      "ShowType": 0,
+      "TimeLimitType": 1,
+      "TimeLimitOpen": "2024/8/26",
+      "TimeLimitEnd": "2024/8/30",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": "Res/03_Prefabs/UI/_Mall/MonthCard_1.prefab"
+    },
+    {
+      "Id": 1010201,
+      "OriginalType": 1,
+      "Type": 2,
+      "TabName": "月卡",
+      "ShowType": 0,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": "Res/03_Prefabs/UI/_Mall/MonthCard_1.prefab"
+    },
+    {
+      "Id": 1010301,
+      "OriginalType": 1,
+      "Type": 3,
+      "TabName": "充值",
+      "ShowType": 0,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1010401,
+      "OriginalType": 1,
+      "Type": 4,
+      "TabName": "一次性礼包",
+      "ShowType": 1,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1010402,
+      "OriginalType": 1,
+      "Type": 4,
+      "TabName": "可刷新礼包",
+      "ShowType": 1,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1010403,
+      "OriginalType": 1,
+      "Type": 4,
+      "TabName": "抽卡道具",
+      "ShowType": 1,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1010404,
+      "OriginalType": 1,
+      "Type": 4,
+      "TabName": "时装",
+      "ShowType": 2,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1010405,
+      "OriginalType": 1,
+      "Type": 4,
+      "TabName": "周末补给",
+      "ShowType": 2,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    },
+    {
+      "Id": 1030202,
+      "OriginalType": 1,
+      "Type": 5,
+      "TabName": "食物buff",
+      "ShowType": 0,
+      "TimeLimitType": 0,
+      "TimeLimitOpen": "",
+      "TimeLimitEnd": "",
+      "Icon": "",
+      "Source": 0,
+      "MallLinkageMallGoods": 0,
+      "AutoBuyPanel": false,
+      "BG": ""
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "Id": 201,
+    "Remark": "",
+    "StartDialog": 20101,
+    "IsRepeat": true,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 202,
+    "Remark": "",
+    "StartDialog": 20201,
+    "IsRepeat": true,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 301,
+    "Remark": "",
+    "StartDialog": 30101,
+    "IsRepeat": false,
+    "TriggerType": 2,
+    "TriggerParam": 101001050,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 302,
+    "Remark": "",
+    "StartDialog": 30201,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1010101,
+    "Remark": "",
+    "StartDialog": 101010101,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1010201,
+    "Remark": "",
+    "StartDialog": 101020101,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1010202,
+    "Remark": "",
+    "StartDialog": 101020201,
+    "IsRepeat": false,
+    "TriggerType": 1,
+    "TriggerParam": 21010022,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1020101,
+    "Remark": "",
+    "StartDialog": 102010101,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1020102,
+    "Remark": "",
+    "StartDialog": 102010201,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1020103,
+    "Remark": "",
+    "StartDialog": 102010301,
+    "IsRepeat": false,
+    "TriggerType": 2,
+    "TriggerParam": 22010020,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  },
+  {
+    "Id": 1020201,
+    "Remark": "",
+    "StartDialog": 102020101,
+    "IsRepeat": false,
+    "TriggerType": 0,
+    "TriggerParam": 0,
+    "Condition": 0,
+    "Probability": 0,
+    "Disabled": false
+  }
+]

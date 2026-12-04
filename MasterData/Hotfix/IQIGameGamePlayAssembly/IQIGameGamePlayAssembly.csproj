@@ -1,0 +1,157 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>IQIGameGamePlayAssembly</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="IQIGameFrameAssembly">
+      <HintPath>../../../dll/IQIGameFrameAssembly.dll</HintPath>
+    </Reference>
+    <Reference Include="Behaviac">
+      <HintPath>../../../dll/Behaviac.dll</HintPath>
+    </Reference>
+    <Reference Include="LFloatMath">
+      <HintPath>../../../dll/LFloatMath.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="LeanTouch">
+      <HintPath>../../../dll/LeanTouch.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="IQIGameFrameworkExtAssembly">
+      <HintPath>../../Dll/Hot/IQIGameFrameworkExtAssembly.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="ExTimelineSignal">
+      <HintPath>../../../dll/ExTimelineSignal.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>../../../dll/UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>../../../dll/Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>../../../dll/DOTween.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>../../../dll/System.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="IQIGameRendering">
+      <HintPath>../../Dll/Hot/IQIGameRendering.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>../../../dll/Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="CriMw.CriWare.Runtime">
+      <HintPath>../../../dll/CriMw.CriWare.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>../../../dll/UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="IQIGameRendering.Extension">
+      <HintPath>../../Dll/Hot/IQIGameRendering.Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="GameAOTAssembly">
+      <HintPath>../../../dll/GameAOTAssembly.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>../../../dll/UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../dll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="ExLoopScrollRect.Runtime">
+      <HintPath>../../../dll/ExLoopScrollRect.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="NF.AI.PathFinding">
+      <HintPath>../../../dll/NF.AI.PathFinding.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>../../../dll/Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../dll/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>../../../dll/UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../../dll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="IQIGameUSDKAssembly">
+      <HintPath>../../Dll/Hot/IQIGameUSDKAssembly.dll</HintPath>
+    </Reference>
+    <Reference Include="Live2D.Cubism">
+      <HintPath>../../../dll/Live2D.Cubism.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-unity">
+      <HintPath>../../../dll/spine-unity.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-csharp">
+      <HintPath>../../../dll/spine-csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="DTT.AreaOfEffectRegions.Runtime">
+      <HintPath>../../../dll/DTT.AreaOfEffectRegions.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>../../../dll/UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>../../../dll/UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../dll/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Coffee.UIParticle">
+      <HintPath>../../../dll/Coffee.UIParticle.dll</HintPath>
+    </Reference>
+    <Reference Include="RecastUnity">
+      <HintPath>../../../dll/RecastUnity.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="HotUpdateAssembly">
+      <HintPath>../../Dll/Hot/HotUpdateAssembly.dll</HintPath>
+    </Reference>
+    <Reference Include="Bugly">
+      <HintPath>../../../dll/Bugly.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTween.Modules">
+      <HintPath>../../../dll/DOTween.Modules.dll</HintPath>
+    </Reference>
+    <Reference Include="LoopScrollRect.Runtime">
+      <HintPath>../../../dll/LoopScrollRect.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>../../../dll/UnityEngine.AssetBundleModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask.DOTween">
+      <HintPath>../../../dll/UniTask.DOTween.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

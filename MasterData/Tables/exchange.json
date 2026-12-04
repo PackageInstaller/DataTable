@@ -1,0 +1,831 @@
+[
+  {
+    "Id": 3001,
+    "Type": 3,
+    "GetItem": 4,
+    "Bulk": false,
+    "CostItems": [
+      [
+        2,
+        100
+      ],
+      [
+        2,
+        200
+      ],
+      [
+        2,
+        300
+      ],
+      [
+        2,
+        300
+      ],
+      [
+        2,
+        300
+      ]
+    ],
+    "GetItems": [
+      [
+        4,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        4,
+        100
+      ],
+      [
+        4,
+        100
+      ]
+    ],
+    "Limit": 5,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100101,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100101,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100201,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100201,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100301,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100301,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100302,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100302,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100401,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100401,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100501,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100501,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100502,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100502,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100601,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100601,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100701,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100701,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100801,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100801,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 100901,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        100901,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101001,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101001,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101101,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101101,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101201,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101201,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101301,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101301,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101401,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101401,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101501,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101501,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101601,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101601,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101701,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101701,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101801,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101801,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 101901,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        101901,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  },
+  {
+    "Id": 102001,
+    "Type": 5,
+    "GetItem": 0,
+    "Bulk": true,
+    "CostItems": [
+      [
+        102001,
+        1
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "GetItems": [
+      [
+        2,
+        100
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "Limit": 0,
+    "CritWeights": [
+      1
+    ],
+    "CritMultiples": [
+      1.0
+    ],
+    "Coefficient": 0,
+    "ResetType": 1
+  }
+]

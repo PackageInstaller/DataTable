@@ -1,0 +1,680 @@
+[
+  {
+    "Id": 1001,
+    "Remark": "",
+    "SceneName": "LevelDemoTest_0",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelDemoTest_0.navmesh",
+    "DefaultTime": -1,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 4,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelDemoTest_0/MapBackground",
+    "MapBGOffset": [
+      -782.0,
+      -876.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 0.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 1002,
+    "Remark": "",
+    "SceneName": "LevelDemoTest_1",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelDemoTest_1.navmesh",
+    "DefaultTime": -1,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110002
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 4,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelDemoTest_1/MapBackground",
+    "MapBGOffset": [
+      -300.0,
+      -220.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 4.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 1003,
+    "Remark": "",
+    "SceneName": "LevelDemoTest_Acceptance_2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelDemoTest_Acceptance_2.navmesh",
+    "DefaultTime": -1,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 4,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelDemoTest_Acceptance_2/MapBackground",
+    "MapBGOffset": [
+      -287.0,
+      -51.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10001,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_1",
+    "UseSpeAssetAtNight": true,
+    "NavMesh": "LevelChapter0_MSXX_1.navmesh",
+    "DefaultTime": -1,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 4,
+    "BlockLoad": true,
+    "BlockCountX": 2,
+    "BlockCountZ": 2,
+    "BlockOffset": [
+      25.0,
+      50.0
+    ],
+    "MapBackground": "LevelChapter0_MSXX_1/MapBackground",
+    "MapBGOffset": [
+      -35.0,
+      139.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 20.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10101,
+    "Remark": "",
+    "SceneName": "LevelChapter0_FXSL_1",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_FXSL_1.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110121
+    ],
+    "DefaultGround": 3,
+    "DefaultCamera": 1,
+    "BlockLoad": true,
+    "BlockCountX": 6,
+    "BlockCountZ": 6,
+    "BlockOffset": [
+      -164.0,
+      -4.5
+    ],
+    "MapBackground": "LevelChapter0_FXSL_1/MapBackground",
+    "MapBGOffset": [
+      -1200.0,
+      -1190.0
+    ],
+    "MapRotation": 180,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10102,
+    "Remark": "",
+    "SceneName": "LevelChapter0_FXSL_2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_FXSL_2.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110101
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 4,
+    "BlockLoad": true,
+    "BlockCountX": 7,
+    "BlockCountZ": 5,
+    "BlockOffset": [
+      51.099998474121094,
+      47.400001525878906
+    ],
+    "MapBackground": "LevelChapter0_FXSL_2/MapBackground",
+    "MapBGOffset": [
+      107.0,
+      0.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 10.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10103,
+    "Remark": "",
+    "SceneName": "LevelChapter0_FXSL_3",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_FXSL_3.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110111
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 5,
+    "BlockLoad": true,
+    "BlockCountX": 1,
+    "BlockCountZ": 1,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_FXSL_3/MapBackground",
+    "MapBGOffset": [
+      -550.0,
+      -570.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 32.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10201,
+    "Remark": "",
+    "SceneName": "LevelChapter0_YGSM_1",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_YGSM_1.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 9,
+    "DefaultCamera": 22000000,
+    "BlockLoad": true,
+    "BlockCountX": 5,
+    "BlockCountZ": 5,
+    "BlockOffset": [
+      46.599998474121094,
+      32.5
+    ],
+    "MapBackground": "LevelChapter0_YGSM_1/MapBackground",
+    "MapBGOffset": [
+      10.100000381469727,
+      -290.6000061035156
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 16.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10202,
+    "Remark": "",
+    "SceneName": "LevelChapter0_YGSM_2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_YGSM_2.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 9,
+    "DefaultCamera": 4,
+    "BlockLoad": true,
+    "BlockCountX": 6,
+    "BlockCountZ": 4,
+    "BlockOffset": [
+      26.399999618530273,
+      65.9000015258789
+    ],
+    "MapBackground": "LevelChapter0_YGSM_2/MapBackground",
+    "MapBGOffset": [
+      208.0,
+      177.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 16.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10401,
+    "Remark": "",
+    "SceneName": "LevelChapter0_JSBYL_1",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_JSBYL_1.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 2,
+    "DefaultCamera": 24100010,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_JSBYL_1/MapBackground",
+    "MapBGOffset": [
+      -95.0,
+      -368.0
+    ],
+    "MapRotation": 90,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10402,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_MSXX_2.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 2,
+    "DefaultCamera": 24200010,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_2/MapBackground",
+    "MapBGOffset": [
+      -95.0,
+      -368.0
+    ],
+    "MapRotation": 90,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 10403,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_3",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "LevelChapter0_MSXX_3.navmesh",
+    "DefaultTime": 22,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 2,
+    "DefaultCamera": 24200020,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_3/MapBackground",
+    "MapBGOffset": [
+      -95.0,
+      -368.0
+    ],
+    "MapRotation": 90,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 1,
+    "Remark": "",
+    "SceneName": "Maincity_Chrissyroom",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_Chrissyroom.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_Chrissyroom/MapBackground",
+    "MapBGOffset": [
+      -263.0,
+      -359.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 84.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 2,
+    "Remark": "",
+    "SceneName": "Maincity_Highball1",
+    "UseSpeAssetAtNight": true,
+    "NavMesh": "Maincity_Highball1.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100001,
+      100002
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 1,
+    "BlockCountZ": 1,
+    "BlockOffset": [
+      17.0,
+      45.900001525878906
+    ],
+    "MapBackground": "Maincity_Highball1/MapBackground",
+    "MapBGOffset": [
+      -49.0,
+      -73.5
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 15.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3,
+    "Remark": "",
+    "SceneName": "Maincity_Eternal1",
+    "UseSpeAssetAtNight": true,
+    "NavMesh": "Maincity_Eternal1.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100004,
+      100005
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 1,
+    "BlockCountZ": 1,
+    "BlockOffset": [
+      23.200000762939453,
+      42.099998474121094
+    ],
+    "MapBackground": "Maincity_Eternal1/MapBackground",
+    "MapBGOffset": [
+      34.400001525878906,
+      52.70000076293945
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 17.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 4,
+    "Remark": "",
+    "SceneName": "Maincity_JingtanShiwusuo",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_JingtanShiwusuo.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100004
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_JingtanShiwusuo/MapBackground",
+    "MapBGOffset": [
+      -610.0,
+      -868.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 240.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 5,
+    "Remark": "",
+    "SceneName": "Maincity_LetorrisJiaotang",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_LetorrisJiaotang.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100004
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_LetorrisJiaotang/MapBackground",
+    "MapBGOffset": [
+      -535.0,
+      -476.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 60.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 6,
+    "Remark": "",
+    "SceneName": "Maincity_MaoxianjiaGonghui",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_MaoxianjiaGonghui.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_MaoxianjiaGonghui/MapBackground",
+    "MapBGOffset": [
+      -640.0,
+      -561.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 80.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 7,
+    "Remark": "",
+    "SceneName": "Maincity_Mimijidi",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_Mimijidi.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_Mimijidi/MapBackground",
+    "MapBGOffset": [
+      -641.0,
+      -160.0
+    ],
+    "MapRotation": 0,
+    "MapDefaultScale": 80.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 8,
+    "Remark": "",
+    "SceneName": "Maincity_Highball1",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "Maincity_Highball1.navmesh",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      100001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": false,
+    "BlockCountX": 0,
+    "BlockCountZ": 0,
+    "BlockOffset": [],
+    "MapBackground": "Maincity_Highball/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 8.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000101,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_1_story",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_1/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 20.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000102,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_1_story2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_1/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 20.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000201,
+    "Remark": "",
+    "SceneName": "LevelChapter0_FXSL_2_story",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110101
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_FXSL_2/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 10.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000301,
+    "Remark": "",
+    "SceneName": "LevelChapter0_YGSM_1_story",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110201
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_YGSM_1/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 16.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000302,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_1_story2",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_1/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 20.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  },
+  {
+    "Id": 3000401,
+    "Remark": "",
+    "SceneName": "LevelChapter0_MSXX_1_story3",
+    "UseSpeAssetAtNight": false,
+    "NavMesh": "",
+    "DefaultTime": 0,
+    "DefaultRamp": 0.0,
+    "BgmAudioId": [
+      110001
+    ],
+    "DefaultGround": 1,
+    "DefaultCamera": 0,
+    "BlockLoad": true,
+    "BlockCountX": 3,
+    "BlockCountZ": 4,
+    "BlockOffset": [],
+    "MapBackground": "LevelChapter0_MSXX_1/MapBackground",
+    "MapBGOffset": [],
+    "MapRotation": 0,
+    "MapDefaultScale": 20.0,
+    "LoadingBg": "UILoadingBG_02.png"
+  }
+]

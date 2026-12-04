@@ -1,0 +1,38 @@
+using IQIGame.Onigao.Framework.Serialization;
+
+namespace IQIGame.Onigao.Logic;
+
+public class SkillEffective_CustomProperty_ConfigData : SkillCustomConfig
+{
+	public int propertyKey;
+
+	public string customKey;
+
+	public FormulaConfig value;
+
+	public int type;
+
+	public bool activeToExecuter;
+
+	public override void Serialize(ByteBuf _buf)
+	{
+		base.Serialize(_buf);
+		_buf.WriteInt(propertyKey);
+		_buf.WriteString(customKey);
+		_buf.SerializeObject(value);
+		_buf.WriteInt(type);
+		_buf.WriteBool(activeToExecuter);
+		OnSerialize(_buf);
+	}
+
+	public override void DeSerialize(ByteBuf _buf)
+	{
+		base.DeSerialize(_buf);
+		propertyKey = _buf.ReadInt();
+		customKey = _buf.ReadString();
+		value = _buf.DeSerializeObject<FormulaConfig>();
+		type = _buf.ReadInt();
+		activeToExecuter = _buf.ReadBool();
+		OnDeSerialize(_buf);
+	}
+}

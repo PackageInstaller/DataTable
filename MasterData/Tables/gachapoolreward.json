@@ -1,0 +1,272 @@
+[
+  {
+    "Id": 100101,
+    "Rare": 1,
+    "TimesNeeds": 0,
+    "Weight": 1,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100102,
+    "Rare": 2,
+    "TimesNeeds": 0,
+    "Weight": 300,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100103,
+    "Rare": 2,
+    "TimesNeeds": 0,
+    "Weight": 300,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100104,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100105,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100106,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100107,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100108,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100109,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100110,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      1,
+      1
+    ],
+    "Mark": false,
+    "RefreshReward": []
+  },
+  {
+    "Id": 100201,
+    "Rare": 1,
+    "TimesNeeds": 0,
+    "Weight": 1,
+    "Reward": [
+      2,
+      1
+    ],
+    "Mark": true,
+    "RefreshReward": [
+      100101,
+      1
+    ]
+  },
+  {
+    "Id": 100202,
+    "Rare": 2,
+    "TimesNeeds": 0,
+    "Weight": 300,
+    "Reward": [
+      2,
+      2
+    ],
+    "Mark": true,
+    "RefreshReward": [
+      100201,
+      1
+    ]
+  },
+  {
+    "Id": 100203,
+    "Rare": 2,
+    "TimesNeeds": 0,
+    "Weight": 300,
+    "Reward": [
+      2,
+      3
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100301,
+      1
+    ]
+  },
+  {
+    "Id": 100204,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      2,
+      4
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100401,
+      1
+    ]
+  },
+  {
+    "Id": 100205,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      2,
+      5
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100501,
+      1
+    ]
+  },
+  {
+    "Id": 100206,
+    "Rare": 3,
+    "TimesNeeds": 0,
+    "Weight": 1000,
+    "Reward": [
+      2,
+      6
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100601,
+      1
+    ]
+  },
+  {
+    "Id": 100207,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      2,
+      7
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100701,
+      1
+    ]
+  },
+  {
+    "Id": 100208,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      2,
+      8
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100801,
+      1
+    ]
+  },
+  {
+    "Id": 100209,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      2,
+      9
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      100901,
+      1
+    ]
+  },
+  {
+    "Id": 100210,
+    "Rare": 4,
+    "TimesNeeds": 0,
+    "Weight": 1600,
+    "Reward": [
+      2,
+      10
+    ],
+    "Mark": false,
+    "RefreshReward": [
+      101001,
+      1
+    ]
+  }
+]

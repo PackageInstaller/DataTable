@@ -1,0 +1,778 @@
+[
+  {
+    "Id": 1001,
+    "Floor": 1,
+    "Name": "第1层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      8000,
+      1106,
+      9,
+      1501,
+      46
+    ],
+    "Unlock": 1,
+    "Area": 1,
+    "Position": 1,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700001
+  },
+  {
+    "Id": 1002,
+    "Floor": 2,
+    "Name": "第2层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      9000,
+      1106,
+      11,
+      1501,
+      55
+    ],
+    "Unlock": 1,
+    "Area": 1,
+    "Position": 2,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700002
+  },
+  {
+    "Id": 1003,
+    "Floor": 3,
+    "Name": "第3层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      9000,
+      1106,
+      13,
+      1501,
+      64
+    ],
+    "Unlock": 1,
+    "Area": 1,
+    "Position": 3,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700003
+  },
+  {
+    "Id": 1004,
+    "Floor": 4,
+    "Name": "第4层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      10000,
+      1106,
+      15,
+      1501,
+      73
+    ],
+    "Unlock": 1,
+    "Area": 1,
+    "Position": 4,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700004
+  },
+  {
+    "Id": 1005,
+    "Floor": 5,
+    "Name": "第5层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      11000,
+      1106,
+      17,
+      1501,
+      83,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 1,
+    "Position": 5,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700005
+  },
+  {
+    "Id": 1006,
+    "Floor": 6,
+    "Name": "第6层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      12000,
+      1107,
+      6,
+      1501,
+      92
+    ],
+    "Unlock": 1,
+    "Area": 2,
+    "Position": 6,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700006
+  },
+  {
+    "Id": 1007,
+    "Floor": 7,
+    "Name": "第7层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      13000,
+      1107,
+      6,
+      1501,
+      101
+    ],
+    "Unlock": 1,
+    "Area": 2,
+    "Position": 7,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700007
+  },
+  {
+    "Id": 1008,
+    "Floor": 8,
+    "Name": "第8层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      14000,
+      1107,
+      7,
+      1501,
+      110
+    ],
+    "Unlock": 1,
+    "Area": 2,
+    "Position": 8,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700008
+  },
+  {
+    "Id": 1009,
+    "Floor": 9,
+    "Name": "第9层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      15000,
+      1107,
+      7,
+      1501,
+      119
+    ],
+    "Unlock": 1,
+    "Area": 2,
+    "Position": 9,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700009
+  },
+  {
+    "Id": 1010,
+    "Floor": 10,
+    "Name": "第10层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      15000,
+      1107,
+      8,
+      1501,
+      128,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 2,
+    "Position": 10,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700010
+  },
+  {
+    "Id": 1011,
+    "Floor": 11,
+    "Name": "第11层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      16000,
+      1107,
+      8,
+      1501,
+      138
+    ],
+    "Unlock": 1,
+    "Area": 3,
+    "Position": 11,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700011
+  },
+  {
+    "Id": 1012,
+    "Floor": 12,
+    "Name": "第12层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      17000,
+      1107,
+      9,
+      1501,
+      147
+    ],
+    "Unlock": 1,
+    "Area": 3,
+    "Position": 12,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700012
+  },
+  {
+    "Id": 1013,
+    "Floor": 13,
+    "Name": "第13层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      18000,
+      1107,
+      9,
+      1501,
+      156
+    ],
+    "Unlock": 1,
+    "Area": 3,
+    "Position": 13,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700013
+  },
+  {
+    "Id": 1014,
+    "Floor": 14,
+    "Name": "第14层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      19000,
+      1107,
+      10,
+      1501,
+      165
+    ],
+    "Unlock": 1,
+    "Area": 3,
+    "Position": 14,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700014
+  },
+  {
+    "Id": 1015,
+    "Floor": 15,
+    "Name": "第15层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      20000,
+      1107,
+      11,
+      1501,
+      174,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 3,
+    "Position": 15,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700015
+  },
+  {
+    "Id": 1016,
+    "Floor": 16,
+    "Name": "第16层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      21000,
+      1107,
+      11,
+      1501,
+      183
+    ],
+    "Unlock": 1,
+    "Area": 4,
+    "Position": 16,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700016
+  },
+  {
+    "Id": 1017,
+    "Floor": 17,
+    "Name": "第17层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      21000,
+      1107,
+      12,
+      1501,
+      193
+    ],
+    "Unlock": 1,
+    "Area": 4,
+    "Position": 17,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700017
+  },
+  {
+    "Id": 1018,
+    "Floor": 18,
+    "Name": "第18层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      22000,
+      1107,
+      12,
+      1501,
+      202
+    ],
+    "Unlock": 1,
+    "Area": 4,
+    "Position": 18,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700018
+  },
+  {
+    "Id": 1019,
+    "Floor": 19,
+    "Name": "第19层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      23000,
+      1107,
+      13,
+      1501,
+      211
+    ],
+    "Unlock": 1,
+    "Area": 4,
+    "Position": 19,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700019
+  },
+  {
+    "Id": 1020,
+    "Floor": 20,
+    "Name": "第20层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      24000,
+      1107,
+      13,
+      1501,
+      220,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 4,
+    "Position": 20,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700020
+  },
+  {
+    "Id": 1021,
+    "Floor": 21,
+    "Name": "第21层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      25000,
+      1108,
+      5,
+      1501,
+      229
+    ],
+    "Unlock": 1,
+    "Area": 5,
+    "Position": 21,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700021
+  },
+  {
+    "Id": 1022,
+    "Floor": 22,
+    "Name": "第22层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      26000,
+      1108,
+      5,
+      1501,
+      239
+    ],
+    "Unlock": 1,
+    "Area": 5,
+    "Position": 22,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700022
+  },
+  {
+    "Id": 1023,
+    "Floor": 23,
+    "Name": "第23层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      26000,
+      1108,
+      5,
+      1501,
+      248
+    ],
+    "Unlock": 1,
+    "Area": 5,
+    "Position": 23,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700023
+  },
+  {
+    "Id": 1024,
+    "Floor": 24,
+    "Name": "第24层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      27000,
+      1108,
+      5,
+      1501,
+      257
+    ],
+    "Unlock": 1,
+    "Area": 5,
+    "Position": 24,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700024
+  },
+  {
+    "Id": 1025,
+    "Floor": 25,
+    "Name": "第25层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      28000,
+      1108,
+      5,
+      1501,
+      266,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 5,
+    "Position": 25,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700025
+  },
+  {
+    "Id": 1026,
+    "Floor": 26,
+    "Name": "第26层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      29000,
+      1108,
+      6,
+      1501,
+      275
+    ],
+    "Unlock": 1,
+    "Area": 6,
+    "Position": 26,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700026
+  },
+  {
+    "Id": 1027,
+    "Floor": 27,
+    "Name": "第27层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      30000,
+      1108,
+      6,
+      1501,
+      284
+    ],
+    "Unlock": 1,
+    "Area": 6,
+    "Position": 27,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700027
+  },
+  {
+    "Id": 1028,
+    "Floor": 28,
+    "Name": "第28层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      31000,
+      1108,
+      6,
+      1501,
+      294
+    ],
+    "Unlock": 1,
+    "Area": 6,
+    "Position": 28,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700028
+  },
+  {
+    "Id": 1029,
+    "Floor": 29,
+    "Name": "第29层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      32000,
+      1108,
+      6,
+      1501,
+      303
+    ],
+    "Unlock": 1,
+    "Area": 6,
+    "Position": 29,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700029
+  },
+  {
+    "Id": 1030,
+    "Floor": 30,
+    "Name": "第30层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      32000,
+      1108,
+      6,
+      1501,
+      312,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 6,
+    "Position": 30,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700030
+  },
+  {
+    "Id": 1031,
+    "Floor": 31,
+    "Name": "第31层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      33000,
+      1108,
+      6,
+      1501,
+      321
+    ],
+    "Unlock": 1,
+    "Area": 7,
+    "Position": 31,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700031
+  },
+  {
+    "Id": 1032,
+    "Floor": 32,
+    "Name": "第32层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      34000,
+      1108,
+      7,
+      1501,
+      330
+    ],
+    "Unlock": 1,
+    "Area": 7,
+    "Position": 32,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700032
+  },
+  {
+    "Id": 1033,
+    "Floor": 33,
+    "Name": "第33层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      35000,
+      1108,
+      7,
+      1501,
+      339
+    ],
+    "Unlock": 1,
+    "Area": 7,
+    "Position": 33,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700033
+  },
+  {
+    "Id": 1034,
+    "Floor": 34,
+    "Name": "第34层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      36000,
+      1108,
+      7,
+      1501,
+      349
+    ],
+    "Unlock": 1,
+    "Area": 7,
+    "Position": 34,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700034
+  },
+  {
+    "Id": 1035,
+    "Floor": 35,
+    "Name": "第35层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      37000,
+      1108,
+      7,
+      1501,
+      358,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 7,
+    "Position": 35,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700035
+  },
+  {
+    "Id": 1036,
+    "Floor": 36,
+    "Name": "第36层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      38000,
+      1108,
+      7,
+      1501,
+      367
+    ],
+    "Unlock": 1,
+    "Area": 8,
+    "Position": 36,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700036
+  },
+  {
+    "Id": 1037,
+    "Floor": 37,
+    "Name": "第37层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      38000,
+      1108,
+      8,
+      1501,
+      376
+    ],
+    "Unlock": 1,
+    "Area": 8,
+    "Position": 37,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700037
+  },
+  {
+    "Id": 1038,
+    "Floor": 38,
+    "Name": "第38层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      39000,
+      1108,
+      8,
+      1501,
+      385
+    ],
+    "Unlock": 1,
+    "Area": 8,
+    "Position": 38,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700038
+  },
+  {
+    "Id": 1039,
+    "Floor": 39,
+    "Name": "第39层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      40000,
+      1108,
+      8,
+      1501,
+      394
+    ],
+    "Unlock": 1,
+    "Area": 8,
+    "Position": 39,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700039
+  },
+  {
+    "Id": 1040,
+    "Floor": 40,
+    "Name": "第40层",
+    "Tower": 1001,
+    "ClearReward": [
+      1,
+      41000,
+      1108,
+      8,
+      1501,
+      404,
+      102,
+      5
+    ],
+    "Unlock": 1,
+    "Area": 8,
+    "Position": 40,
+    "Icon": "ChallengeTower_Monster02.png",
+    "MonsterTeamGroup": 700040
+  }
+]

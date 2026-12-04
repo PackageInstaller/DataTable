@@ -1,0 +1,36 @@
+[
+  {
+    "Id": 1001,
+    "Order": 1,
+    "Monster": 60101,
+    "MonsterTeamGroup": 601001,
+    "Icon": "Icon_Challenge/Challenge_World_01.png",
+    "BackGroundImage": "Frame_WorldBoss_01",
+    "MonsterShowPrefab": "WorldBoss_1001",
+    "RecommendPower": 45000,
+    "PowerGrowthUP": 0.5,
+    "Reward": [
+      2,
+      200
+    ],
+    "RankId": 1,
+    "StartReduce": 10
+  },
+  {
+    "Id": 1002,
+    "Order": 2,
+    "Monster": 60101,
+    "MonsterTeamGroup": 601001,
+    "Icon": "Icon_Challenge/Challenge_World_01.png",
+    "BackGroundImage": "Frame_WorldBoss_01",
+    "MonsterShowPrefab": "WorldBoss_1001",
+    "RecommendPower": 45000,
+    "PowerGrowthUP": 0.5,
+    "Reward": [
+      2,
+      200
+    ],
+    "RankId": 1,
+    "StartReduce": 10
+  }
+]

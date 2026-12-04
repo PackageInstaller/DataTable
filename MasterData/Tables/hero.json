@@ -1,0 +1,1454 @@
+[
+  {
+    "Id": 100101,
+    "Name": "警探",
+    "EnglishName": "Lead_suit_SH",
+    "HeroType": 1,
+    "SoulId": 1001,
+    "TransItem": [
+      100101,
+      10
+    ],
+    "DefaultStar": 1,
+    "DefaultSkin": 10010101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 2,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101402
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      8,
+      3000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 100201,
+    "Name": "波洛",
+    "EnglishName": "Poiro_detective",
+    "HeroType": 1,
+    "SoulId": 1002,
+    "TransItem": [
+      100201,
+      10
+    ],
+    "DefaultStar": 1,
+    "DefaultSkin": 10020101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10201101,
+      10201201,
+      10201301,
+      10201401,
+      10201402
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      11,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100201.prefab"
+  },
+  {
+    "Id": 100202,
+    "Name": "嫌疑人X",
+    "EnglishName": "Poiro_x",
+    "HeroType": 1,
+    "SoulId": 1002,
+    "TransItem": [
+      100202,
+      40
+    ],
+    "DefaultStar": 3,
+    "DefaultSkin": 10020201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10202101,
+      10202201,
+      10202301,
+      10202401,
+      10202302,
+      10202303,
+      10202402
+    ],
+    "HeroElementType": 5,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      400,
+      85,
+      52,
+      12,
+      5000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100201.prefab"
+  },
+  {
+    "Id": 100301,
+    "Name": "喻明瞳",
+    "EnglishName": "YuMingTong_bee",
+    "HeroType": 1,
+    "SoulId": 1003,
+    "TransItem": [
+      100301,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10030101,
+    "Radius": 50,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10301101,
+      10301201,
+      10301301,
+      10301401
+    ],
+    "HeroElementType": 5,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100301.prefab"
+  },
+  {
+    "Id": 100302,
+    "Name": "永不落幕的黄金周",
+    "EnglishName": "YuMingTong_week",
+    "HeroType": 1,
+    "SoulId": 1003,
+    "TransItem": [
+      100302,
+      40
+    ],
+    "DefaultStar": 3,
+    "DefaultSkin": 10030201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10302101,
+      10302201,
+      10302301,
+      10302401
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      12,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100302.prefab"
+  },
+  {
+    "Id": 100401,
+    "Name": "尤理",
+    "EnglishName": "Yuri_band",
+    "HeroType": 1,
+    "SoulId": 1004,
+    "TransItem": [
+      100401,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10040101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10401101,
+      10401201,
+      10401301,
+      10401401,
+      10401402,
+      10401403
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      400,
+      85,
+      52,
+      10,
+      5000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100401.prefab"
+  },
+  {
+    "Id": 100402,
+    "Name": "尤理2系未定名",
+    "EnglishName": "Yuri_miko",
+    "HeroType": 1,
+    "SoulId": 1004,
+    "TransItem": [
+      100401,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10040201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10402101,
+      10402201,
+      10402301,
+      10402401,
+      10402302,
+      10402303
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      11,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100901.prefab"
+  },
+  {
+    "Id": 100501,
+    "Name": "千里好",
+    "EnglishName": "Harubaru_beast",
+    "HeroType": 1,
+    "SoulId": 1005,
+    "TransItem": [
+      100501,
+      10
+    ],
+    "DefaultStar": 1,
+    "DefaultSkin": 10050101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10501101,
+      10501201,
+      10501301,
+      10501401
+    ],
+    "HeroElementType": 3,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      12,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100501.prefab"
+  },
+  {
+    "Id": 100502,
+    "Name": "洪涟武装",
+    "EnglishName": "Harubaru_fighter",
+    "HeroType": 3,
+    "SoulId": 1005,
+    "TransItem": [
+      100502,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10050201,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      400,
+      85,
+      52,
+      11,
+      5000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 100601,
+    "Name": "冬雪赤音",
+    "EnglishName": "FuyutsukiAkane_miko",
+    "HeroType": 1,
+    "SoulId": 1006,
+    "TransItem": [
+      100601,
+      40
+    ],
+    "DefaultStar": 3,
+    "DefaultSkin": 10060101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 2,
+    "DefaultSkill": [
+      10601101,
+      10601201,
+      10601301,
+      10601401,
+      10601402,
+      10601502
+    ],
+    "HeroElementType": 3,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      8,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100601.prefab"
+  },
+  {
+    "Id": 100701,
+    "Name": "夜子",
+    "EnglishName": "Night_homeless",
+    "HeroType": 3,
+    "SoulId": 1007,
+    "TransItem": [
+      100701,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10070101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 5,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 100801,
+    "Name": "阿留",
+    "EnglishName": "Aliu_gu",
+    "HeroType": 3,
+    "SoulId": 1008,
+    "TransItem": [
+      100801,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10080101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      12,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 100901,
+    "Name": "未央",
+    "EnglishName": "WeiYang_bird",
+    "HeroType": 1,
+    "SoulId": 1009,
+    "TransItem": [
+      100901,
+      10
+    ],
+    "DefaultStar": 1,
+    "DefaultSkin": 10090101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10901101,
+      10901201,
+      10901301,
+      10901401
+    ],
+    "HeroElementType": 5,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      11,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100901.prefab"
+  },
+  {
+    "Id": 100902,
+    "Name": "未央2系未定名",
+    "EnglishName": "WeiYang_fire",
+    "HeroType": 1,
+    "SoulId": 1009,
+    "TransItem": [
+      100901,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10090201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      10902101,
+      10902201,
+      10902301,
+      10902401,
+      10902502
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      12,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101101.prefab"
+  },
+  {
+    "Id": 101001,
+    "Name": "琉焰",
+    "EnglishName": "Spark_fire",
+    "HeroType": 1,
+    "SoulId": 1010,
+    "TransItem": [
+      101001,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10100101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 2,
+    "DefaultSkill": [
+      11001101,
+      11001201,
+      11001301,
+      11001401,
+      11001502
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      8,
+      3000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101001.prefab"
+  },
+  {
+    "Id": 101101,
+    "Name": "纯",
+    "EnglishName": "ShiinaJun_dream",
+    "HeroType": 1,
+    "SoulId": 1011,
+    "TransItem": [
+      101101,
+      10
+    ],
+    "DefaultStar": 1,
+    "DefaultSkin": 10110101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      11101101,
+      11101201,
+      11101301,
+      11101401
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101101.prefab"
+  },
+  {
+    "Id": 101102,
+    "Name": "纯2系未定名",
+    "EnglishName": "ShiinaJun_school",
+    "HeroType": 3,
+    "SoulId": 1011,
+    "TransItem": [
+      101101,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10110201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      11101101,
+      11101201,
+      11101301,
+      11101401
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      8,
+      3000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101101.prefab"
+  },
+  {
+    "Id": 101201,
+    "Name": "零",
+    "EnglishName": "Zero_shield",
+    "HeroType": 1,
+    "SoulId": 1012,
+    "TransItem": [
+      101201,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10120101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      11201101,
+      11201201,
+      11201301,
+      11201401
+    ],
+    "HeroElementType": 4,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      400,
+      85,
+      52,
+      10,
+      5000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101201.prefab"
+  },
+  {
+    "Id": 101202,
+    "Name": "零2系未定名",
+    "EnglishName": "Zero_balck",
+    "HeroType": 1,
+    "SoulId": 1012,
+    "TransItem": [
+      101202,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10120201,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      11202101,
+      11202201,
+      11202301,
+      11202401,
+      11202502,
+      11202302,
+      11202202
+    ],
+    "HeroElementType": 3,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      48,
+      12,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101201.prefab"
+  },
+  {
+    "Id": 101301,
+    "Name": "莉姿",
+    "EnglishName": "Lizze_white",
+    "HeroType": 1,
+    "SoulId": 1013,
+    "TransItem": [
+      101301,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10130101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 3,
+    "DefaultSkill": [
+      11301101,
+      11301201,
+      11301301,
+      11301401,
+      11301403
+    ],
+    "HeroElementType": 3,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101301.prefab"
+  },
+  {
+    "Id": 101401,
+    "Name": "真",
+    "EnglishName": "Zhen_Tombstone",
+    "HeroType": 1,
+    "SoulId": 1014,
+    "TransItem": [
+      101401,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10140101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      11401101,
+      11401201,
+      11401301,
+      11401401,
+      11401302
+    ],
+    "HeroElementType": 3,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      11,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_101201.prefab"
+  },
+  {
+    "Id": 101501,
+    "Name": "占位3",
+    "EnglishName": "",
+    "HeroType": 3,
+    "SoulId": 1015,
+    "TransItem": [
+      101501,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10150101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 101601,
+    "Name": "占位4",
+    "EnglishName": "",
+    "HeroType": 3,
+    "SoulId": 1016,
+    "TransItem": [
+      101601,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10160101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 101701,
+    "Name": "伊睿丝",
+    "EnglishName": "Elrys_maid",
+    "HeroType": 1,
+    "SoulId": 1017,
+    "TransItem": [
+      101701,
+      40
+    ],
+    "DefaultStar": 3,
+    "DefaultSkin": 10170101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 2,
+    "DefaultSkill": [
+      11701101,
+      11701201,
+      11701301,
+      11701401,
+      11701302,
+      11701502,
+      11701402,
+      11701403,
+      11701404
+    ],
+    "HeroElementType": 5,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      250,
+      102,
+      40,
+      8,
+      3000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 101801,
+    "Name": "妲丽安·夏朵",
+    "EnglishName": "Dalian_operator",
+    "HeroType": 3,
+    "SoulId": 1018,
+    "TransItem": [
+      101801,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10180101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 101901,
+    "Name": "占位5",
+    "EnglishName": "",
+    "HeroType": 3,
+    "SoulId": 1019,
+    "TransItem": [
+      101901,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10190101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 102001,
+    "Name": "占位6",
+    "EnglishName": "",
+    "HeroType": 3,
+    "SoulId": 1020,
+    "TransItem": [
+      102001,
+      2
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 10200101,
+    "Radius": 30,
+    "IsHide": true,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101501
+    ],
+    "HeroElementType": 1,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "AttValue": [
+      300,
+      80,
+      50,
+      10,
+      4000,
+      30,
+      120,
+      10000,
+      1000,
+      3000
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 200101,
+    "Name": "警探",
+    "EnglishName": "Lead_suit_SH",
+    "HeroType": 2,
+    "SoulId": 1001,
+    "TransItem": [
+      100101,
+      10
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 20010101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 1,
+    "DefaultSkill": [
+      10101101,
+      10101201,
+      10101301,
+      10101401,
+      10101402
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      6,
+      8,
+      9
+    ],
+    "AttValue": [
+      400,
+      60,
+      20,
+      20,
+      10000,
+      0,
+      500,
+      5000,
+      100,
+      200
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100101.prefab"
+  },
+  {
+    "Id": 200201,
+    "Name": "波洛",
+    "EnglishName": "Poiro_origin",
+    "HeroType": 2,
+    "SoulId": 1002,
+    "TransItem": [
+      100201,
+      10
+    ],
+    "DefaultStar": 0,
+    "DefaultSkin": 20020101,
+    "Radius": 30,
+    "IsHide": false,
+    "HeroClass": 2,
+    "DefaultSkill": [
+      10201101,
+      10201201,
+      10201301
+    ],
+    "HeroElementType": 2,
+    "AttType": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      6,
+      8,
+      9
+    ],
+    "AttValue": [
+      400,
+      60,
+      20,
+      10,
+      10000,
+      0,
+      500,
+      5000,
+      100,
+      200
+    ],
+    "AI": "",
+    "StarPrefab": "HeroEvolution_100201.prefab"
+  }
+]

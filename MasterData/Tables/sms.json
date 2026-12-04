@@ -1,0 +1,2365 @@
+{
+  "NpcSmsMap": {
+    "1002": [
+      2001000,
+      2001001,
+      2001002,
+      2001003,
+      2001004,
+      2001005,
+      2001006,
+      2001007,
+      2001008,
+      2001009,
+      2001010,
+      2001011,
+      2001012,
+      2001013,
+      2001014,
+      2001015,
+      2001016,
+      2002001,
+      2002002,
+      2002003,
+      2002004
+    ],
+    "1004": [
+      4001000,
+      4001001,
+      4001002,
+      4001003,
+      4001004,
+      4001005,
+      4001006,
+      4001007,
+      4001008,
+      4001009,
+      4001010,
+      4001011,
+      4001012,
+      4001013,
+      4001014,
+      4001015,
+      4001016,
+      4002001,
+      4002002,
+      4002003,
+      4002004
+    ],
+    "1009": [
+      9001000,
+      9001001,
+      9001002,
+      9001003,
+      9001004,
+      9001005,
+      9001006,
+      9001007,
+      9001008,
+      9001009,
+      9001010,
+      9001011,
+      9001012,
+      9001013,
+      9001014,
+      9001015,
+      9001016,
+      9002001,
+      9002002,
+      9002003,
+      9002004
+    ],
+    "1010": [
+      10001000,
+      10001001,
+      10001002,
+      10001003,
+      10001004,
+      10001005,
+      10001006,
+      10001007,
+      10001008,
+      10001009,
+      10001010,
+      10001011,
+      10001012,
+      10001013,
+      10001014,
+      10001015,
+      10001016,
+      10002001,
+      10002002,
+      10002003,
+      10002004
+    ],
+    "1011": [
+      11001000,
+      11001001,
+      11001002,
+      11001003,
+      11001004,
+      11001005,
+      11001006,
+      11001007,
+      11001008,
+      11001009,
+      11001010,
+      11001011,
+      11001012,
+      11001013,
+      11001014,
+      11001015,
+      11001016,
+      11002001,
+      11002002,
+      11002003,
+      11002004
+    ],
+    "1012": [
+      12001000,
+      12001001,
+      12001002,
+      12001003,
+      12001004,
+      12001005,
+      12001006,
+      12001007,
+      12001008,
+      12001009,
+      12001010,
+      12001011,
+      12001012,
+      12001013,
+      12001014,
+      12001015,
+      12001016,
+      12002001,
+      12002002,
+      12002003,
+      12002004
+    ],
+    "1013": [
+      13001000,
+      13001001,
+      13001002,
+      13001003,
+      13001004,
+      13001005,
+      13001006,
+      13001007,
+      13001008,
+      13001009,
+      13001010,
+      13001011,
+      13001012,
+      13001013,
+      13001014,
+      13001015,
+      13001016,
+      13002001,
+      13002002,
+      13002003,
+      13002004
+    ]
+  },
+  "rows": [
+    {
+      "Id": 2001000,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1002
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001001,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001002,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001003,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001004,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001005,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001006,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001007,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001008,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001009,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001010,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001011,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001012,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001013,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001014,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001015,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2001016,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2002001,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8002010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2002002,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-邀约02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8002020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2002003,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8002030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 2002004,
+      "Type": 2,
+      "NpcId": 1002,
+      "Name": "波洛-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1002,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8002040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001000,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1004
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001001,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信1",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001002,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信2",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001003,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信3",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001004,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信4",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001005,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信5",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001006,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信6",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001007,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信7",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001008,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信8",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001009,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信9",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001010,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001011,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001012,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001013,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001014,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001015,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4001016,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4002001,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8004010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4002002,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-邀约02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8004020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4002003,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8004030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 4002004,
+      "Type": 2,
+      "NpcId": 1004,
+      "Name": "尤理-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1004,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8004040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001000,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1009
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001001,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001002,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001003,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001004,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001005,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001006,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001007,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001008,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001009,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001010,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001011,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001012,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001013,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001014,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001015,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9001016,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9002001,
+      "Type": 3,
+      "NpcId": 1009,
+      "Name": "今天有时间吗·一",
+      "ConditionId": 100030915,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8009010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9002002,
+      "Type": 3,
+      "NpcId": 1009,
+      "Name": "今天有时间吗·二",
+      "ConditionId": 200000187,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8009020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9002003,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8009030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 9002004,
+      "Type": 2,
+      "NpcId": 1009,
+      "Name": "未央-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1009,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8009040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001000,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1010
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001001,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001002,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001003,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        3
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001004,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        4
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001005,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        5
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001006,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        6
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001007,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        7
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001008,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        8
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001009,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        9
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001010,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        10
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001011,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        11
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001012,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        12
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001013,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        13
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001014,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        14
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001015,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        15
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10001016,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        16
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10002001,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8010010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10002002,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-邀约02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8010020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10002003,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8010030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 10002004,
+      "Type": 2,
+      "NpcId": 1010,
+      "Name": "琉焰-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1010,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8010040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001000,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1011
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001001,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001002,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001003,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001004,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001005,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001006,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001007,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001008,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001009,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001010,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001011,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001012,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001013,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001014,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001015,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11001016,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11002001,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8011010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11002002,
+      "Type": 3,
+      "NpcId": 1011,
+      "Name": "共进晚餐·一",
+      "ConditionId": 200000188,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8011020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11002003,
+      "Type": 3,
+      "NpcId": 1011,
+      "Name": "共进晚餐·二",
+      "ConditionId": 200000189,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8011030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 11002004,
+      "Type": 2,
+      "NpcId": 1011,
+      "Name": "纯-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1011,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8011040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001000,
+      "Type": 3,
+      "NpcId": 1012,
+      "Name": "获得号码的方式",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1012
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001001,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001002,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001003,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001004,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001005,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001006,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001007,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001008,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001009,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001010,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001011,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001012,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001013,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001014,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001015,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12001016,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12002001,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8012010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12002002,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-邀约02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8012020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12002003,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8012030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 12002004,
+      "Type": 2,
+      "NpcId": 1012,
+      "Name": "零-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1012,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8012040,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001000,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-初识",
+      "ConditionId": 0,
+      "TriggerType": 1,
+      "DynamicKey": [
+        1013
+      ],
+      "Reward": 0,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001001,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        1
+      ],
+      "Reward": 50,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001002,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信02",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        2
+      ],
+      "Reward": 60,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001003,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        4
+      ],
+      "Reward": 80,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001004,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        6
+      ],
+      "Reward": 100,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001005,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信05",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        8
+      ],
+      "Reward": 120,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001006,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信06",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        10
+      ],
+      "Reward": 140,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001007,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信07",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        12
+      ],
+      "Reward": 160,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001008,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信08",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        14
+      ],
+      "Reward": 170,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001009,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信09",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        16
+      ],
+      "Reward": 190,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001010,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信10",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        18
+      ],
+      "Reward": 220,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001011,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信11",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        20
+      ],
+      "Reward": 240,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001012,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信12",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        22
+      ],
+      "Reward": 260,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001013,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信13",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        24
+      ],
+      "Reward": 280,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001014,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信14",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        26
+      ],
+      "Reward": 300,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001015,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信15",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        28
+      ],
+      "Reward": 310,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13001016,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-短信16",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        30
+      ],
+      "Reward": 330,
+      "QuestID": 0,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13002001,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-邀约01",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        15
+      ],
+      "Reward": 0,
+      "QuestID": 8013010,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13002002,
+      "Type": 3,
+      "NpcId": 1013,
+      "Name": "莉姿-邀约02",
+      "ConditionId": 200000190,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        30
+      ],
+      "Reward": 0,
+      "QuestID": 8013020,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13002003,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-邀约03",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        38
+      ],
+      "Reward": 0,
+      "QuestID": 8013030,
+      "ClaimReward": []
+    },
+    {
+      "Id": 13002004,
+      "Type": 2,
+      "NpcId": 1013,
+      "Name": "莉姿-邀约04",
+      "ConditionId": 0,
+      "TriggerType": 2,
+      "DynamicKey": [
+        1013,
+        39
+      ],
+      "Reward": 0,
+      "QuestID": 8013040,
+      "ClaimReward": []
+    }
+  ]
+}

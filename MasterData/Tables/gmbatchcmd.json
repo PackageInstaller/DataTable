@@ -1,0 +1,77 @@
+[
+  {
+    "Id": 1001,
+    "Remark": "专属礼物大礼包",
+    "Cmds": "add_item 2 1000|add_item 101 10|add_item 310001 1"
+  },
+  {
+    "Id": 1002,
+    "Remark": "跳过序章任务修复",
+    "Cmds": "quest_remove 20010010|quest_accept 1000010"
+  },
+  {
+    "Id": 1003,
+    "Remark": "任务进度到达巨木",
+    "Cmds": "quest_set_status 20010010 1|quest_commit 20010010|quest_accept 20010011|quest_set_status 20010011 1|quest_commit 20010011|quest_accept 20010012|quest_set_status 20010012 1|quest_commit 20010012|quest_accept 20010013|quest_set_status 20010013 1|quest_commit 20010013|quest_accept 20010014|quest_set_status 20010014 1|quest_commit 20010014|quest_set_status 101210000 1|quest_commit 101210000|quest_set_status 101210001 1|quest_commit 101210001|quest_set_status 101210101 1|quest_commit 101210101|quest_set_status 101210104 1|quest_commit 101210104|quest_set_status 101210102 1|quest_commit 101210102|quest_set_status 101210103 1|quest_commit 101210103|quest_set_status 101210204 1|quest_commit 101210204|quest_set_status 101210205 1|quest_commit 101210205|quest_set_status 101210300 1|quest_commit 101210300|quest_set_status 101210301 1|quest_commit 101210301|quest_set_status 101210302 1|quest_commit 101210302|disable_guide"
+  },
+  {
+    "Id": 1004,
+    "Remark": "系统全开/时间可调",
+    "Cmds": "func_open -1|quest_remove 20010010|quest_remove_history 20010010"
+  },
+  {
+    "Id": 1005,
+    "Remark": "解锁灵迹",
+    "Cmds": "add_item 401001 1|add_item 401002 1|add_item 401003 1|add_item 401004 1|add_item 401005 1|add_item 401006 1|add_item 401007 1|add_item 401008 1|add_item 401009 1|add_item 401010 1|add_item 401011 1|add_item 401012 1|add_item 401013 1|add_item 401014 1|add_item 401015 1|add_item 401016 1|add_item 401017 1|add_item 401018 1|add_item 401019 1|add_item 401020 1"
+  },
+  {
+    "Id": 1006,
+    "Remark": "解锁地图",
+    "Cmds": "add_item 1000006 1|add_item 1000007 1|add_item 1000008 1|add_item 1000009 1|add_item 1000010 1|add_item 1000011 1|add_item 1000012 1"
+  },
+  {
+    "Id": 10001,
+    "Remark": "关卡-冒失小巷回档",
+    "Cmds": "quest_remove 20010010|quest_remove 20010011|quest_remove 20010012|quest_remove 20010013|quest_remove 20040010|quest_remove 20040011|quest_remove 20040030|quest_remove 20040050|quest_remove 20040051|quest_remove 20040060|quest_remove 20040061|quest_remove 20040062|quest_remove_history 20010010|quest_remove_history 20010011|quest_remove_history 20010012|quest_remove_history 20010013|quest_remove_history 20040010|quest_remove_history 20040011|quest_remove_history 20040030|quest_remove_history 20040050|quest_remove_history 20040051|quest_remove_history 20040060|quest_remove_history 20040061|quest_remove_history 20040062|clear_bag 0|clean_level_save 100|level_params 20000010 0 0"
+  },
+  {
+    "Id": 10002,
+    "Remark": "关卡-任务进度跳到北方废墟森林开始",
+    "Cmds": "quest_set_status 20010010 1|quest_set_status 20010011 1|quest_set_status 20010012 1|quest_set_status 20010013 1|quest_set_status 1000010 1|quest_set_status 1000020 1|quest_set_status 1000030 1|quest_set_status 1000040 1|quest_set_status 1000050 1|quest_set_status 1000059 1|quest_set_status 1000060 1|quest_set_status 1000070 1|quest_set_status 1000080 1|quest_set_status 1000090 1|quest_set_status 1000100 1|quest_set_status 1000110 1|quest_set_status 1000120 1|quest_set_status 1000130 1|quest_set_status 1000140 1|quest_set_status 1000150 1|quest_set_status 1000160 1|clear_bag 0|clean_level_save 101|add_item 98100 1|add_item 98110 1|add_item 700001 1"
+  },
+  {
+    "Id": 10003,
+    "Remark": "关卡-北方废墟森林回档",
+    "Cmds": "quest_remove 21010010|quest_remove 21010011|quest_remove 21010012|quest_remove 21010013|quest_remove 21010014|quest_remove 21010015|quest_remove 21010016|quest_remove 21010017|quest_remove 21010018|quest_remove 21010019|quest_remove 21010020|quest_remove 21010021|quest_remove 21010022|quest_remove 21010023|quest_remove 21010024|quest_remove 21010025|quest_remove 21010026|quest_remove 21010027|quest_remove 21010028|quest_remove 21010029|quest_remove 21040010|quest_remove 21040011|quest_remove 21040110|quest_remove 21040111|quest_remove 21040210|quest_remove 21040310|quest_remove 21040320|quest_remove_history 21010010|quest_remove_history 21010011|quest_remove_history 21010012|quest_remove_history 21010013|quest_remove_history 21010014|quest_remove_history 21010015|quest_remove_history 21010016|quest_remove_history 21010017|quest_remove_history 21010018|quest_remove_history 21010019|quest_remove_history 21010020|quest_remove_history 21010021|quest_remove_history 21010022|quest_remove_history 21010023|quest_remove_history 21010024|quest_remove_history 21010025|quest_remove_history 21010026|quest_remove_history 21010027|quest_remove_history 21010028|quest_remove_history 21010029|quest_remove_history 21040010|quest_remove_history 21040011|quest_remove_history 21040110|quest_remove_history 21040111|quest_remove_history 21040210|quest_remove_history 21040310|quest_remove_history 21040320|remove_item 21010050|remove_item 21010051|remove_item 21010052|remove_item 21010080|remove_item 21010081|remove_item 21010082|remove_item 21010083|remove_item 21010084|remove_item 21040010|remove_item 21040100|remove_item 21110010|remove_item 98003|remove_item 21040210|clean_level_save 101|quest_accept 21010010|level_params 21010030 0 0|level_params 21010070 0 0|level_params 21010080 0 0|level_params 21010090 0 0|level_params 21040110 0 0|level_params 21040210 0 0"
+  },
+  {
+    "Id": 10004,
+    "Remark": "关卡-铁甲城附近回档",
+    "Cmds": "quest_remove 12010110|quest_remove_history 12010110|quest_remove 12040110|quest_remove_history 12040110|quest_remove 12040210|quest_remove_history 12040210|quest_remove 12040310|quest_remove_history 12040310|quest_remove 12040415|quest_remove_history 12040415|quest_remove 12040410|quest_remove_history 12040410|quest_remove 12010110|quest_remove_history 12010110|remove_item 12040416|remove_item 12040310|remove_item 12040120|clean_level_save 101|quest_accept 12010110|quest_accept 12040210"
+  },
+  {
+    "Id": 10005,
+    "Remark": "关卡-任务进度跳到荧光沙漠开始",
+    "Cmds": "quest_set_status 20010010 1|quest_set_status 20010011 1|quest_set_status 20010012 1|quest_set_status 20010013 1|quest_set_status 1000010 1|quest_set_status 1000020 1|quest_set_status 1000030 1|quest_set_status 1000040 1|quest_set_status 1000050 1|quest_set_status 1000059 1|quest_set_status 1000060 1|quest_set_status 1000070 1|quest_set_status 1000080 1|quest_set_status 1000090 1|quest_set_status 1000100 1|quest_set_status 1000110 1|quest_set_status 1000120 1|quest_set_status 1000130 1|quest_set_status 1000140 1|quest_set_status 1000150 1|quest_set_status 1000160 1|quest_set_status 21010010 1|quest_set_status 21010011 1|quest_set_status 21010012 1|quest_set_status 21010013 1|quest_set_status 21010014 1|quest_set_status 21010015 1|quest_set_status 21010016 1|quest_set_status 21010017 1|quest_set_status 21010018 1|quest_set_status 21010019 1|quest_set_status 21010020 1|quest_set_status 21010021 1|quest_set_status 21010022 1|quest_set_status 21010023 1|quest_set_status 21010024 1|quest_set_status 21010025 1|quest_set_status 21010026 1|quest_set_status 21010027 1|quest_set_status 21010028 1|quest_set_status 21010029 1|quest_set_status 1000170 1|quest_set_status 1000180 1|quest_set_status 1000190 1|quest_set_status 1000200 1|quest_set_status 1000210 1|quest_set_status 1000220 1|quest_set_status 1000230 1|quest_set_status 1000240 1|quest_set_status 1000250 1|quest_set_status 1000260 1|quest_set_status 1000270 1"
+  },
+  {
+    "Id": 10006,
+    "Remark": "关卡-荧光沙漠回档",
+    "Cmds": "quest_remove 22010010|quest_remove 22010011|quest_remove 22010012|quest_remove 22010013|quest_remove 22010014|quest_remove 22010015|quest_remove 22010020|quest_remove 1000280|quest_remove 22040010|quest_remove 22040011|quest_remove 22040012|quest_remove 22040013|quest_remove 22040014|quest_remove 22040200|quest_remove 22040201|quest_remove 22040205|quest_remove 22040206|quest_remove 22040400|quest_remove_history 22010010|quest_remove_history 22010011|quest_remove_history 22010012|quest_remove_history 22010013|quest_remove_history 22010014|quest_remove_history 22010015|quest_remove_history 22010020|quest_remove_history 22040010|quest_remove_history 22040011|quest_remove_history 22040012|quest_remove_history 22040013|quest_remove_history 22040014|quest_remove_history 22040200|quest_remove_history 22040201|quest_remove_history 22040205|quest_remove_history 22040206|quest_remove_history 22040400|remove_item 98004|remove_item 22040100|remove_item 22040200|remove_item 22040205|clean_level_save 102|quest_accept 22010010|level_params 22070010 0 0|level_params 22070011 3 0|level_params 22070050 0 0|level_params 22070051 0 0|level_params 22070052 0 0"
+  },
+  {
+    "Id": 10007,
+    "Remark": "关卡-垂涎绿洲回档",
+    "Cmds": "quest_remove 22110000|quest_remove_history 22110000|quest_remove 22140110|quest_remove_history 22140110|quest_remove 22140200|quest_remove_history 22140200|quest_remove 22140220|quest_remove_history 22140220|quest_remove 22140250|quest_remove_history 22140250|quest_remove 22140400|quest_remove_history 22140400|quest_remove 22140500|quest_remove_history 22140500|clean_level_save 102|remove_item 22110010|remove_item 22110011|remove_item 22110012|remove_item 22140010|remove_item 22140020|quest_accept 22110000|quest_accept 22110000"
+  },
+  {
+    "Id": 10008,
+    "Remark": "关卡-聚散不由路回档",
+    "Cmds": "quest_remove 24110000|quest_remove_history 24110000|quest_remove 24140110|quest_remove_history 24140110|quest_remove 24140210|quest_remove_history 24140210|clean_level_save 104|remove_item 24140010|remove_item 24190010|quest_accept 24110000|quest_accept 24110000"
+  },
+  {
+    "Id": 10009,
+    "Remark": "关卡-冒失小巷深处回档",
+    "Cmds": "quest_remove 24210000|quest_remove 24210010|quest_remove 24210020|quest_remove 24210030|quest_remove 24210040|quest_remove 24210050|quest_remove 24210060|quest_remove 24210070|quest_remove 24210080|quest_remove 24210090|quest_remove 24210100|quest_remove 24210110|quest_remove 24270000|quest_remove 24270010|quest_remove 24270020|quest_remove 24270030|quest_remove 24270040|quest_remove_history 24210000|quest_remove_history 24210010|quest_remove_history 24210020|quest_remove_history 24210030|quest_remove_history 24210040|quest_remove_history 24210050|quest_remove_history 24210060|quest_remove_history 24210070|quest_remove_history 24210080|quest_remove_history 24210090|quest_remove_history 24210100|quest_remove_history 24210110|quest_remove_history 24270000|quest_remove_history 24270010|quest_remove_history 24270020|quest_remove_history 24270030|quest_remove_history 24270040|clean_level_save 102|remove_item 24270000|remove_item 24210020|remove_item 24210010|quest_accept 24210000|quest_accept 24210000"
+  }
+]

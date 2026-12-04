@@ -1,0 +1,41 @@
+[
+  {
+    "Id": 12010110,
+    "Remark": "",
+    "PlayName": "FXLSTJ_跟踪小色欲",
+    "PredefinedPath": "10101/NpcTailing_10101_1",
+    "ShowPopup": false,
+    "AbandonQuestTitle": "跟踪形迹可疑的小色欲",
+    "AbandonQuestMessage": "是否放弃挑战 放弃后将丢失本次进度，从安全点开始",
+    "AbandonTaskName": "侦探的本能，跟踪小色欲",
+    "StartTaskTitle": "跟踪形迹可疑的小色欲",
+    "StartTaskName": "\"展现尾随的技术素养 开启后会离开当前任务\"",
+    "EventEndMessage": "小色欲逃走了……"
+  },
+  {
+    "Id": 90000001,
+    "Remark": "",
+    "PlayName": "通用测试关卡0-跟踪小游戏",
+    "PredefinedPath": "1001/NpcTailing_1001_1",
+    "ShowPopup": false,
+    "AbandonQuestTitle": "跟踪形迹可疑的小色欲",
+    "AbandonQuestMessage": "是否放弃挑战 放弃后将丢失本次进度，从安全点开始",
+    "AbandonTaskName": "侦探的本能，跟踪小色欲",
+    "StartTaskTitle": "跟踪形迹可疑的小色欲",
+    "StartTaskName": "\"展现尾随的技术素养 开启后会离开当前任务\"",
+    "EventEndMessage": "小色欲逃走了……"
+  },
+  {
+    "Id": 9000002,
+    "Remark": "",
+    "PlayName": "通用测试关卡2_跟踪小游戏",
+    "PredefinedPath": "1003/NpcTailing_1003_1",
+    "ShowPopup": true,
+    "AbandonQuestTitle": "跟踪小暴食",
+    "AbandonQuestMessage": "是否放弃挑战 放弃后将丢失本次进度，从安全点开始",
+    "AbandonTaskName": "放弃任务-跟踪小暴食",
+    "StartTaskTitle": "跟踪小暴食",
+    "StartTaskName": "\"展现尾随的技术素养 开启后会离开当前任务\"",
+    "EventEndMessage": "小色欲逃走了……"
+  }
+]

@@ -1,0 +1,43 @@
+using System.Collections.Generic;
+using IQIGame.Onigao.Framework.Serialization;
+
+namespace CfgTable;
+
+internal class _TbCommonLevelScreenSwitch
+{
+	internal IReadOnlyList<IReadOnlyList<int>> _field0 { get; private set; }
+
+	internal IReadOnlyList<IReadOnlyList<int>> _field1 { get; private set; }
+
+	internal _TbCommonLevelScreenSwitch(ByteBuf _buf)
+	{
+		int num = _buf.ReadSize();
+		int[][] array = (int[][])(_field0 = new int[num][]);
+		for (int i = 0; i < num; i++)
+		{
+			int num2 = _buf.ReadSize();
+			int[] array2 = new int[num2];
+			int[] array3 = array2;
+			for (int j = 0; j < num2; j++)
+			{
+				int num3 = _buf.ReadInt();
+				array2[j] = num3;
+			}
+			array[i] = array3;
+		}
+		int num4 = _buf.ReadSize();
+		int[][] array4 = (int[][])(_field1 = new int[num4][]);
+		for (int k = 0; k < num4; k++)
+		{
+			int num5 = _buf.ReadSize();
+			int[] array5 = new int[num5];
+			int[] array6 = array5;
+			for (int l = 0; l < num5; l++)
+			{
+				int num6 = _buf.ReadInt();
+				array5[l] = num6;
+			}
+			array4[k] = array6;
+		}
+	}
+}

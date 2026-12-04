@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 101,
+    "Name": "默认",
+    "Desc": "默认聊天框",
+    "Icon": "ChatBubble_Animal_Cat.png",
+    "LeftPrefabName": "ChatBubble_Default_01_Left",
+    "RightPrefabName": "ChatBubble_Default_01_Right",
+    "IsLock": false,
+    "IsLockShow": true,
+    "Sort": 1,
+    "LockDescribtion": "默认聊天框"
+  },
+  {
+    "Id": 102,
+    "Name": "白猫",
+    "Desc": "白猫",
+    "Icon": "ChatBubble_Animal_Cat.png",
+    "LeftPrefabName": "ChatBubble_Animal_Cat_Left",
+    "RightPrefabName": "ChatBubble_Animal_Cat_Right",
+    "IsLock": false,
+    "IsLockShow": true,
+    "Sort": 2,
+    "LockDescribtion": "活动获取"
+  },
+  {
+    "Id": 103,
+    "Name": "白猫",
+    "Desc": "白猫",
+    "Icon": "ChatBubble_Animal_Cat.png",
+    "LeftPrefabName": "ChatBubble_Animal_Cat_Left",
+    "RightPrefabName": "ChatBubble_Animal_Cat_Right",
+    "IsLock": true,
+    "IsLockShow": false,
+    "Sort": 2,
+    "LockDescribtion": "活动获取"
+  }
+]

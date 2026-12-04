@@ -1,0 +1,522 @@
+[
+  {
+    "Id": 20101,
+    "EventID": 201,
+    "Desc": "在寸土寸金的海博鲁区居然有这么大的家具卖场？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20102,
+    "EventID": 201,
+    "Desc": "据说生意和销量一直不差。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 20103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20103,
+    "EventID": 201,
+    "Desc": "大概是利用了附近冒险者想要追求美好生活花钱又大手大脚的特性？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20104,
+    "EventID": 201,
+    "Desc": "一针见血。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 20201,
+    "EventID": 202,
+    "Desc": "虽然是以魔法为主要驱动力的世界，但看上去似乎也没有什么不一样的地方。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20202,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20202,
+    "EventID": 202,
+    "Desc": "波波之前是在什么样的世界？",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 20203,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20203,
+    "EventID": 202,
+    "Desc": "大概是一个整理事实，从中发现规律，做出结论的世界吧。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20204,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20204,
+    "EventID": 202,
+    "Desc": "说起来，你好像不是这座要塞的本地人吧……",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20205,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20205,
+    "EventID": 202,
+    "Desc": "确定我们走的路不会有问题？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 20206,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20206,
+    "EventID": 202,
+    "Desc": "虽然才来这里不久，但也有了一定的影响力。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 20207,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 20207,
+    "EventID": 202,
+    "Desc": "希望你说的影响力……不是之前巷子里的那些传单。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 30101,
+    "EventID": 301,
+    "Desc": "大家都很热情啊。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 30102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30102,
+    "EventID": 301,
+    "Desc": "你确定带我回家不会造成什么误会吗？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 30103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30103,
+    "EventID": 301,
+    "Desc": "还好，大家只是在开玩笑而已。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 30104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30104,
+    "EventID": 301,
+    "Desc": "而且就算造成误会，我也不嫌麻烦。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 30105,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30105,
+    "EventID": 301,
+    "Desc": "……",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 30201,
+    "EventID": 302,
+    "Desc": "虽然是教堂，但这里的氛围好像更轻松？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 30202,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30202,
+    "EventID": 302,
+    "Desc": "就好像……是旅游胜地一样。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 30203,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30203,
+    "EventID": 302,
+    "Desc": "差不多吧，卢纳教会衰落后，确实有发展旅游业的打算。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 30204,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30204,
+    "EventID": 302,
+    "Desc": "毕竟教会的运作，也需要钱。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 30205,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30205,
+    "EventID": 302,
+    "Desc": "就好像我们现在的事务所一样。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 30206,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 30206,
+    "EventID": 302,
+    "Desc": "人艰不拆……",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 101010101,
+    "EventID": 1010101,
+    "Desc": "人类活动范围因为魔力侵蚀逐渐加重而在时间上呈现以要塞为中心的放射状减弱。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 101010102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101010102,
+    "EventID": 1010101,
+    "Desc": "留下的痕迹和树干形成层同心圆差不多。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 101010103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101010103,
+    "EventID": 1010101,
+    "Desc": "波波说不定意外地适合唱歌呢。",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 101010104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101010104,
+    "EventID": 1010101,
+    "Desc": "？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 101010105,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101010105,
+    "EventID": 1010101,
+    "Desc": "一口气能说好多字，完全不用担心长音气息不足的问题。",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 101010106,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101010106,
+    "EventID": 1010101,
+    "Desc": "我是说为什么你也要跟着用同样两个字的称呼来替换我本来就是两个字的名字。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 101020101,
+    "EventID": 1010201,
+    "Desc": "这么茁壮的花蕊却无蜜可采，真可惜。",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 101020102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020102,
+    "EventID": 1010201,
+    "Desc": "这是结晶花，分布于受异常魔素侵蚀的区域。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020103,
+    "EventID": 1010201,
+    "Desc": "尽管是污染的产物，分解消散的瞬间却充满纯净的能量。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020104,
+    "EventID": 1010201,
+    "Desc": "此外……仿生蜜蜂采集魔化花蜜，能成为动力源吗？",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020105,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020105,
+    "EventID": 1010201,
+    "Desc": "没有那种设定，不过如果有花蜜就可以用来做点心哦。",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 101020106,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020106,
+    "EventID": 1010201,
+    "Desc": "会吃坏肚子的！",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 101020201,
+    "EventID": 1010202,
+    "Desc": "成功了！看来升级后的闪光灯滤片要好用不少！",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020202,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020202,
+    "EventID": 1010202,
+    "Desc": "……",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 101020203,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020203,
+    "EventID": 1010202,
+    "Desc": "喻老师，你这是有什么发现吗？",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020204,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020204,
+    "EventID": 1010202,
+    "Desc": "那些人的身上，似乎有血的味道。",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 101020205,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020205,
+    "EventID": 1010202,
+    "Desc": "血的味道……",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 101020206,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 101020206,
+    "EventID": 1010202,
+    "Desc": "看来那些人，似乎是以猎杀魔物为生的冒险者。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 102010101,
+    "EventID": 1020101,
+    "Desc": "月亮点燃银色山丘的轮廓",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010102,
+    "EventID": 1020101,
+    "Desc": "潮水包裹秘密反复起落",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010103,
+    "EventID": 1020101,
+    "Desc": "耳边阔库、咳咳……",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010104,
+    "EventID": 1020101,
+    "Desc": "最后这句歌词意境变了呢。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 102010105,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010105,
+    "EventID": 1020101,
+    "Desc": "咳、咳嚯阔嚯……",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010106,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010106,
+    "EventID": 1020101,
+    "Desc": "呼吸！游离子快呼吸！",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 102010201,
+    "EventID": 1020102,
+    "Desc": "这里的沙子一闪一闪的，似乎和普通沙子不一样。",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010202,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010202,
+    "EventID": 1020102,
+    "Desc": "不仅如此，沙子里面还有不少海洋生物的残骸。",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 102010203,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010203,
+    "EventID": 1020102,
+    "Desc": "这感觉，就好像闪闪发光的舞台一样！",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010204,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010204,
+    "EventID": 1020102,
+    "Desc": "尤理同学真的很喜欢唱歌呢~",
+    "Character": "LittleStoryHeroHead_10030101",
+    "NextDialog": 102010205,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010205,
+    "EventID": 1020102,
+    "Desc": "是啊，音乐对于我来说很重要，即便身体已经……",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010206,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010206,
+    "EventID": 1020102,
+    "Desc": "总之先找到鲸鱼吧！",
+    "Character": "LittleStoryHeroHead_10040101",
+    "NextDialog": 102010207,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010207,
+    "EventID": 1020102,
+    "Desc": "是找到圣女……",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 102010301,
+    "EventID": 1020103,
+    "Desc": "心灵的迷宫吗……",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 102010302,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010302,
+    "EventID": 1020103,
+    "Desc": "你还在想刚才爱娃说的话？",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102010303,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010303,
+    "EventID": 1020103,
+    "Desc": "嗯，毕竟这座迷宫太过复杂。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 102010304,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010304,
+    "EventID": 1020103,
+    "Desc": "这种程度就算复杂了，那么你一定没有见过侦探脑海中的图书馆。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102010305,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102010305,
+    "EventID": 1020103,
+    "Desc": "那里可是比这里更容易迷路的地方。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102010306,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 102010306,
+    "EventID": 1020103,
+    "Desc": "女孩子的心还真是复杂……",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  },
+  {
+    "Id": 102020101,
+    "EventID": 1020201,
+    "Desc": "这些洞既谈不上隐蔽也谈不上坚固……",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102020102,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102020102,
+    "EventID": 1020201,
+    "Desc": "可是除了筑巢，还有什么生物会在沙地里这样大规模地挖洞呢。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102020103,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102020103,
+    "EventID": 1020201,
+    "Desc": "唔……或许是大型捉迷藏基地？",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 102020104,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102020104,
+    "EventID": 1020201,
+    "Desc": "如果是这样，说不定我们现在正被某些“生物”盯着。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102020105,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102020105,
+    "EventID": 1020201,
+    "Desc": "被抓住的话，恐怕会当场没命。",
+    "Character": "LittleStoryHeroHead_10020101",
+    "NextDialog": 102020106,
+    "TimeDelay": 1.0
+  },
+  {
+    "Id": 102020106,
+    "EventID": 1020201,
+    "Desc": "好可怕。",
+    "Character": "LittleStoryHeroHead_10010101",
+    "NextDialog": 0,
+    "TimeDelay": 2.0
+  }
+]

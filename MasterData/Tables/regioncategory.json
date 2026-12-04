@@ -1,0 +1,60 @@
+{
+  "worldGroupMap": {
+    "1": [
+      1001001,
+      1001002,
+      1001003,
+      1001099
+    ],
+    "2": [
+      1002001
+    ]
+  },
+  "rows": [
+    {
+      "Id": 1001001,
+      "WorldGroup": 1,
+      "World": "新月大陆",
+      "WorldIcon": "World_01.png",
+      "WorldArea": "城市区域",
+      "Order": 1,
+      "Icon": "World_01_Area_01.png"
+    },
+    {
+      "Id": 1001002,
+      "WorldGroup": 1,
+      "World": "新月大陆",
+      "WorldIcon": "World_01.png",
+      "WorldArea": "北方废墟森林",
+      "Order": 2,
+      "Icon": "World_01_Area_01.png"
+    },
+    {
+      "Id": 1001003,
+      "WorldGroup": 1,
+      "World": "新月大陆",
+      "WorldIcon": "World_01.png",
+      "WorldArea": "荧光沙漠",
+      "Order": 3,
+      "Icon": "World_01_Area_01.png"
+    },
+    {
+      "Id": 1001099,
+      "WorldGroup": 1,
+      "World": "新月大陆",
+      "WorldIcon": "World_01.png",
+      "WorldArea": "测试场景",
+      "Order": 99,
+      "Icon": "World_01_Area_01.png"
+    },
+    {
+      "Id": 1002001,
+      "WorldGroup": 2,
+      "World": "世界2-测试",
+      "WorldIcon": "World_01.png",
+      "WorldArea": "荧光沙漠",
+      "Order": 3,
+      "Icon": "World_01_Area_01.png"
+    }
+  ]
+}

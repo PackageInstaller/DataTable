@@ -1,0 +1,5531 @@
+{
+  "heroIdAwakenLvMap": {
+    "100101": {
+      "0": 1001011,
+      "1": 1001012,
+      "2": 1001013,
+      "3": 1001014,
+      "4": 1001015,
+      "5": 1001016,
+      "6": 1001017,
+      "7": 1001018,
+      "8": 1001019
+    },
+    "100201": {
+      "0": 1002011,
+      "1": 1002012,
+      "2": 1002013,
+      "3": 1002014,
+      "4": 1002015,
+      "5": 1002016,
+      "6": 1002017,
+      "7": 1002018,
+      "8": 1002019
+    },
+    "100202": {
+      "0": 1002021,
+      "1": 1002022,
+      "2": 1002023,
+      "3": 1002024,
+      "4": 1002025,
+      "5": 1002026,
+      "6": 1002027,
+      "7": 1002028,
+      "8": 1002029
+    },
+    "100301": {
+      "0": 1003011,
+      "1": 1003012,
+      "2": 1003013,
+      "3": 1003014,
+      "4": 1003015,
+      "5": 1003016,
+      "6": 1003017,
+      "7": 1003018,
+      "8": 1003019
+    },
+    "100302": {
+      "0": 1003021,
+      "1": 1003022,
+      "2": 1003023,
+      "3": 1003024,
+      "4": 1003025,
+      "5": 1003026,
+      "6": 1003027,
+      "7": 1003028,
+      "8": 1003029
+    },
+    "100401": {
+      "0": 1004011,
+      "1": 1004012,
+      "2": 1004013,
+      "3": 1004014,
+      "4": 1004015,
+      "5": 1004016,
+      "6": 1004017,
+      "7": 1004018,
+      "8": 1004019
+    },
+    "100402": {
+      "0": 1004020,
+      "1": 1004021,
+      "2": 1004022,
+      "3": 1004023,
+      "4": 1004024,
+      "5": 1004025,
+      "6": 1004026,
+      "7": 1004027,
+      "8": 1004028
+    },
+    "100501": {
+      "0": 1005011,
+      "1": 1005012,
+      "2": 1005013,
+      "3": 1005014,
+      "4": 1005015,
+      "5": 1005016,
+      "6": 1005017,
+      "7": 1005018,
+      "8": 1005019
+    },
+    "100601": {
+      "0": 1006011,
+      "1": 1006012,
+      "2": 1006013,
+      "3": 1006014,
+      "4": 1006015,
+      "5": 1006016,
+      "6": 1006017,
+      "7": 1006018,
+      "8": 1006019
+    },
+    "100701": {
+      "0": 1007011,
+      "1": 1007012,
+      "2": 1007013,
+      "3": 1007014,
+      "4": 1007015,
+      "5": 1007016,
+      "6": 1007017,
+      "7": 1007018,
+      "8": 1007019
+    },
+    "100801": {
+      "0": 1008011,
+      "1": 1008012,
+      "2": 1008013,
+      "3": 1008014,
+      "4": 1008015,
+      "5": 1008016,
+      "6": 1008017,
+      "7": 1008018,
+      "8": 1008019
+    },
+    "100901": {
+      "0": 1009011,
+      "1": 1009012,
+      "2": 1009013,
+      "3": 1009014,
+      "4": 1009015,
+      "5": 1009016,
+      "6": 1009017,
+      "7": 1009018,
+      "8": 1009019
+    },
+    "100902": {
+      "0": 1009020,
+      "1": 1009021,
+      "2": 1009022,
+      "3": 1009023,
+      "4": 1009024,
+      "5": 1009025,
+      "6": 1009026,
+      "7": 1009027,
+      "8": 1009028
+    },
+    "101001": {
+      "0": 1010011,
+      "1": 1010012,
+      "2": 1010013,
+      "3": 1010014,
+      "4": 1010015,
+      "5": 1010016,
+      "6": 1010017,
+      "7": 1010018,
+      "8": 1010019
+    },
+    "101101": {
+      "0": 1011011,
+      "1": 1011012,
+      "2": 1011013,
+      "3": 1011014,
+      "4": 1011015,
+      "5": 1011016,
+      "6": 1011017,
+      "7": 1011018,
+      "8": 1011019
+    },
+    "101201": {
+      "0": 1012011,
+      "1": 1012012,
+      "2": 1012013,
+      "3": 1012014,
+      "4": 1012015,
+      "5": 1012016,
+      "6": 1012017,
+      "7": 1012018,
+      "8": 1012019
+    },
+    "101202": {
+      "0": 1012020,
+      "1": 1012021,
+      "2": 1012022,
+      "3": 1012023,
+      "4": 1012024,
+      "5": 1012025,
+      "6": 1012026,
+      "7": 1012027,
+      "8": 1012028
+    },
+    "101301": {
+      "0": 1013011,
+      "1": 1013012,
+      "2": 1013013,
+      "3": 1013014,
+      "4": 1013015,
+      "5": 1013016,
+      "6": 1013017,
+      "7": 1013018,
+      "8": 1013019
+    },
+    "101401": {
+      "0": 1014011,
+      "1": 1014012,
+      "2": 1014013,
+      "3": 1014014,
+      "4": 1014015,
+      "5": 1014016,
+      "6": 1014017,
+      "7": 1014018,
+      "8": 1014019
+    },
+    "101501": {
+      "0": 1015011,
+      "1": 1015012,
+      "2": 1015013,
+      "3": 1015014,
+      "4": 1015015,
+      "5": 1015016,
+      "6": 1015017,
+      "7": 1015018,
+      "8": 1015019
+    },
+    "101601": {
+      "0": 1016011,
+      "1": 1016012,
+      "2": 1016013,
+      "3": 1016014,
+      "4": 1016015,
+      "5": 1016016,
+      "6": 1016017,
+      "7": 1016018,
+      "8": 1016019
+    },
+    "101701": {
+      "0": 1017011,
+      "1": 1017012,
+      "2": 1017013,
+      "3": 1017014,
+      "4": 1017015,
+      "5": 1017016,
+      "6": 1017017,
+      "7": 1017018,
+      "8": 1017019
+    },
+    "101801": {
+      "0": 1018011,
+      "1": 1018012,
+      "2": 1018013,
+      "3": 1018014,
+      "4": 1018015,
+      "5": 1018016,
+      "6": 1018017,
+      "7": 1018018,
+      "8": 1018019
+    },
+    "101901": {
+      "0": 1019011,
+      "1": 1019012,
+      "2": 1019013,
+      "3": 1019014,
+      "4": 1019015,
+      "5": 1019016,
+      "6": 1019017,
+      "7": 1019018,
+      "8": 1019019
+    },
+    "102001": {
+      "0": 1020011,
+      "1": 1020012,
+      "2": 1020013,
+      "3": 1020014,
+      "4": 1020015,
+      "5": 1020016,
+      "6": 1020017,
+      "7": 1020018,
+      "8": 1020019
+    }
+  },
+  "rows": [
+    {
+      "Id": 1001011,
+      "HeroId": 100101,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001012,
+      "HeroId": 100101,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001013,
+      "HeroId": 100101,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001014,
+      "HeroId": 100101,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001015,
+      "HeroId": 100101,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001016,
+      "HeroId": 100101,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001017,
+      "HeroId": 100101,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001018,
+      "HeroId": 100101,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1001019,
+      "HeroId": 100101,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002011,
+      "HeroId": 100201,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002012,
+      "HeroId": 100201,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002013,
+      "HeroId": 100201,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002014,
+      "HeroId": 100201,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002015,
+      "HeroId": 100201,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002016,
+      "HeroId": 100201,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002017,
+      "HeroId": 100201,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002018,
+      "HeroId": 100201,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002019,
+      "HeroId": 100201,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002021,
+      "HeroId": 100202,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002022,
+      "HeroId": 100202,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002023,
+      "HeroId": 100202,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002024,
+      "HeroId": 100202,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002025,
+      "HeroId": 100202,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002026,
+      "HeroId": 100202,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002027,
+      "HeroId": 100202,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002028,
+      "HeroId": 100202,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1002029,
+      "HeroId": 100202,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003011,
+      "HeroId": 100301,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003012,
+      "HeroId": 100301,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003013,
+      "HeroId": 100301,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003014,
+      "HeroId": 100301,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003015,
+      "HeroId": 100301,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003016,
+      "HeroId": 100301,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003017,
+      "HeroId": 100301,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003018,
+      "HeroId": 100301,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003019,
+      "HeroId": 100301,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003021,
+      "HeroId": 100302,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003022,
+      "HeroId": 100302,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003023,
+      "HeroId": 100302,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003024,
+      "HeroId": 100302,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003025,
+      "HeroId": 100302,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003026,
+      "HeroId": 100302,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003027,
+      "HeroId": 100302,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003028,
+      "HeroId": 100302,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1003029,
+      "HeroId": 100302,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004011,
+      "HeroId": 100401,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004012,
+      "HeroId": 100401,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004013,
+      "HeroId": 100401,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004014,
+      "HeroId": 100401,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004015,
+      "HeroId": 100401,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004016,
+      "HeroId": 100401,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004017,
+      "HeroId": 100401,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004018,
+      "HeroId": 100401,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004019,
+      "HeroId": 100401,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004020,
+      "HeroId": 100402,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004021,
+      "HeroId": 100402,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004022,
+      "HeroId": 100402,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004023,
+      "HeroId": 100402,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004024,
+      "HeroId": 100402,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004025,
+      "HeroId": 100402,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004026,
+      "HeroId": 100402,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004027,
+      "HeroId": 100402,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1004028,
+      "HeroId": 100402,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005011,
+      "HeroId": 100501,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005012,
+      "HeroId": 100501,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005013,
+      "HeroId": 100501,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005014,
+      "HeroId": 100501,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005015,
+      "HeroId": 100501,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005016,
+      "HeroId": 100501,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005017,
+      "HeroId": 100501,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005018,
+      "HeroId": 100501,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1005019,
+      "HeroId": 100501,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006011,
+      "HeroId": 100601,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006012,
+      "HeroId": 100601,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006013,
+      "HeroId": 100601,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006014,
+      "HeroId": 100601,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006015,
+      "HeroId": 100601,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006016,
+      "HeroId": 100601,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006017,
+      "HeroId": 100601,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006018,
+      "HeroId": 100601,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1006019,
+      "HeroId": 100601,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007011,
+      "HeroId": 100701,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007012,
+      "HeroId": 100701,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007013,
+      "HeroId": 100701,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007014,
+      "HeroId": 100701,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007015,
+      "HeroId": 100701,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007016,
+      "HeroId": 100701,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007017,
+      "HeroId": 100701,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007018,
+      "HeroId": 100701,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1007019,
+      "HeroId": 100701,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008011,
+      "HeroId": 100801,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008012,
+      "HeroId": 100801,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008013,
+      "HeroId": 100801,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008014,
+      "HeroId": 100801,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008015,
+      "HeroId": 100801,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008016,
+      "HeroId": 100801,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008017,
+      "HeroId": 100801,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008018,
+      "HeroId": 100801,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1008019,
+      "HeroId": 100801,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009011,
+      "HeroId": 100901,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009012,
+      "HeroId": 100901,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009013,
+      "HeroId": 100901,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009014,
+      "HeroId": 100901,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009015,
+      "HeroId": 100901,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009016,
+      "HeroId": 100901,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009017,
+      "HeroId": 100901,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009018,
+      "HeroId": 100901,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009019,
+      "HeroId": 100901,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009020,
+      "HeroId": 100902,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009021,
+      "HeroId": 100902,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009022,
+      "HeroId": 100902,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009023,
+      "HeroId": 100902,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009024,
+      "HeroId": 100902,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009025,
+      "HeroId": 100902,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009026,
+      "HeroId": 100902,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009027,
+      "HeroId": 100902,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1009028,
+      "HeroId": 100902,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010011,
+      "HeroId": 101001,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010012,
+      "HeroId": 101001,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010013,
+      "HeroId": 101001,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010014,
+      "HeroId": 101001,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010015,
+      "HeroId": 101001,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010016,
+      "HeroId": 101001,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010017,
+      "HeroId": 101001,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010018,
+      "HeroId": 101001,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1010019,
+      "HeroId": 101001,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011011,
+      "HeroId": 101101,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011012,
+      "HeroId": 101101,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011013,
+      "HeroId": 101101,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011014,
+      "HeroId": 101101,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011015,
+      "HeroId": 101101,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011016,
+      "HeroId": 101101,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011017,
+      "HeroId": 101101,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011018,
+      "HeroId": 101101,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1011019,
+      "HeroId": 101101,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012011,
+      "HeroId": 101201,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012012,
+      "HeroId": 101201,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012013,
+      "HeroId": 101201,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012014,
+      "HeroId": 101201,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012015,
+      "HeroId": 101201,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012016,
+      "HeroId": 101201,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012017,
+      "HeroId": 101201,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012018,
+      "HeroId": 101201,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012019,
+      "HeroId": 101201,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012020,
+      "HeroId": 101202,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012021,
+      "HeroId": 101202,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012022,
+      "HeroId": 101202,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012023,
+      "HeroId": 101202,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012024,
+      "HeroId": 101202,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012025,
+      "HeroId": 101202,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012026,
+      "HeroId": 101202,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012027,
+      "HeroId": 101202,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1012028,
+      "HeroId": 101202,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013011,
+      "HeroId": 101301,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013012,
+      "HeroId": 101301,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013013,
+      "HeroId": 101301,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013014,
+      "HeroId": 101301,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013015,
+      "HeroId": 101301,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013016,
+      "HeroId": 101301,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013017,
+      "HeroId": 101301,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013018,
+      "HeroId": 101301,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1013019,
+      "HeroId": 101301,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014011,
+      "HeroId": 101401,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014012,
+      "HeroId": 101401,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014013,
+      "HeroId": 101401,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014014,
+      "HeroId": 101401,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014015,
+      "HeroId": 101401,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014016,
+      "HeroId": 101401,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014017,
+      "HeroId": 101401,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014018,
+      "HeroId": 101401,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1014019,
+      "HeroId": 101401,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015011,
+      "HeroId": 101501,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015012,
+      "HeroId": 101501,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015013,
+      "HeroId": 101501,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015014,
+      "HeroId": 101501,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015015,
+      "HeroId": 101501,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015016,
+      "HeroId": 101501,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015017,
+      "HeroId": 101501,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015018,
+      "HeroId": 101501,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1015019,
+      "HeroId": 101501,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016011,
+      "HeroId": 101601,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016012,
+      "HeroId": 101601,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016013,
+      "HeroId": 101601,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016014,
+      "HeroId": 101601,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016015,
+      "HeroId": 101601,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016016,
+      "HeroId": 101601,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016017,
+      "HeroId": 101601,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016018,
+      "HeroId": 101601,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1016019,
+      "HeroId": 101601,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017011,
+      "HeroId": 101701,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017012,
+      "HeroId": 101701,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017013,
+      "HeroId": 101701,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017014,
+      "HeroId": 101701,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017015,
+      "HeroId": 101701,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017016,
+      "HeroId": 101701,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017017,
+      "HeroId": 101701,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017018,
+      "HeroId": 101701,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1017019,
+      "HeroId": 101701,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018011,
+      "HeroId": 101801,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018012,
+      "HeroId": 101801,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018013,
+      "HeroId": 101801,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018014,
+      "HeroId": 101801,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018015,
+      "HeroId": 101801,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018016,
+      "HeroId": 101801,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018017,
+      "HeroId": 101801,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018018,
+      "HeroId": 101801,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1018019,
+      "HeroId": 101801,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019011,
+      "HeroId": 101901,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019012,
+      "HeroId": 101901,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019013,
+      "HeroId": 101901,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019014,
+      "HeroId": 101901,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019015,
+      "HeroId": 101901,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019016,
+      "HeroId": 101901,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019017,
+      "HeroId": 101901,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019018,
+      "HeroId": 101901,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1019019,
+      "HeroId": 101901,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020011,
+      "HeroId": 102001,
+      "AwakenLevel": 0,
+      "MaxHeroLevel": 20,
+      "Cost": [
+        1201,
+        180
+      ],
+      "GoldCost": [
+        1,
+        14000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020012,
+      "HeroId": 102001,
+      "AwakenLevel": 1,
+      "MaxHeroLevel": 30,
+      "Cost": [
+        1202,
+        670
+      ],
+      "GoldCost": [
+        1,
+        60000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020013,
+      "HeroId": 102001,
+      "AwakenLevel": 2,
+      "MaxHeroLevel": 40,
+      "Cost": [
+        1203,
+        1500
+      ],
+      "GoldCost": [
+        1,
+        150000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020014,
+      "HeroId": 102001,
+      "AwakenLevel": 3,
+      "MaxHeroLevel": 50,
+      "Cost": [
+        1204,
+        2700
+      ],
+      "GoldCost": [
+        1,
+        310000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020015,
+      "HeroId": 102001,
+      "AwakenLevel": 4,
+      "MaxHeroLevel": 60,
+      "Cost": [
+        1205,
+        4200
+      ],
+      "GoldCost": [
+        1,
+        540000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020016,
+      "HeroId": 102001,
+      "AwakenLevel": 5,
+      "MaxHeroLevel": 70,
+      "Cost": [
+        1206,
+        6100
+      ],
+      "GoldCost": [
+        1,
+        860000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020017,
+      "HeroId": 102001,
+      "AwakenLevel": 6,
+      "MaxHeroLevel": 80,
+      "Cost": [
+        1207,
+        8400
+      ],
+      "GoldCost": [
+        1,
+        1300000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020018,
+      "HeroId": 102001,
+      "AwakenLevel": 7,
+      "MaxHeroLevel": 90,
+      "Cost": [
+        1208,
+        11000
+      ],
+      "GoldCost": [
+        1,
+        1800000
+      ],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    },
+    {
+      "Id": 1020019,
+      "HeroId": 102001,
+      "AwakenLevel": 8,
+      "MaxHeroLevel": 100,
+      "Cost": [],
+      "GoldCost": [],
+      "UnlockHomelandSkillID": 0,
+      "UnlockHeroSkin": 0,
+      "AttType": [
+        0,
+        0
+      ],
+      "AttValue": [
+        0,
+        0
+      ]
+    }
+  ]
+}

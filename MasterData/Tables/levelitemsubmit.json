@@ -1,0 +1,525 @@
+[
+  {
+    "Id": 90000001,
+    "Remark": "",
+    "CustomizedDes": "这是测试关卡的提交",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      90000001
+    ],
+    "FailServices": [
+      3230206
+    ],
+    "IsSuccessCostItem": false,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000002,
+    "Remark": "",
+    "CustomizedDes": "这个是测试有序提交",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000002
+    ],
+    "FailServices": [
+      3446539
+    ],
+    "IsSuccessCostItem": false,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000003,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且保留",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000003,
+      90000004,
+      90000005,
+      90000006
+    ],
+    "FailServices": [
+      7430651
+    ],
+    "IsSuccessCostItem": false,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000004,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且删除",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000007
+    ],
+    "FailServices": [
+      7430651
+    ],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000005,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且删除",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000008
+    ],
+    "FailServices": [
+      7430651
+    ],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000006,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且删除",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000009
+    ],
+    "FailServices": [
+      7430651
+    ],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000007,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且删除",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000010
+    ],
+    "FailServices": [
+      7430651
+    ],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000008,
+    "Remark": "",
+    "CustomizedDes": "提交宝石并且删除",
+    "Type": 1,
+    "AllowItem": null,
+    "JudgeID": [
+      90000015
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000011,
+    "Remark": "",
+    "CustomizedDes": "提交白色道具-任务成功",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      90000011
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000012,
+    "Remark": "",
+    "CustomizedDes": "提交红色道具-任务成功",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      90000012
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000013,
+    "Remark": "",
+    "CustomizedDes": "用于给程序测试的提交的道具。",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      90000013
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 90000014,
+    "Remark": "",
+    "CustomizedDes": "提交塔块",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      90000014
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 1001,
+    "Remark": "",
+    "CustomizedDes": "该提交成功和失败都不会删除道具",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      1001
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": false,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 1002,
+    "Remark": "",
+    "CustomizedDes": "该提交成功和失败都会删除道具",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      1002
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": true
+  },
+  {
+    "Id": 12040310,
+    "Remark": "",
+    "CustomizedDes": "请使用对应钥匙",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040310
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12040311,
+    "Remark": "",
+    "CustomizedDes": "叮咚~尊敬的客人，您需要购买什么？ 如果有合适的代币，我将竭诚满足您的需求。",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040311
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12040312,
+    "Remark": "",
+    "CustomizedDes": "叮咚~尊敬的客人，您需要购买什么？ 如果有合适的代币，我将竭诚满足您的需求。",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040312
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12040313,
+    "Remark": "",
+    "CustomizedDes": "叮咚~尊敬的客人，您需要购买什么？ 如果有合适的代币，我将竭诚满足您的需求。",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040313
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12040314,
+    "Remark": "",
+    "CustomizedDes": "交出珍贵钢笔",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040314
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12040510,
+    "Remark": "",
+    "CustomizedDes": "使用美味鲜肉进行投喂",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12040510
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12010050,
+    "Remark": "",
+    "CustomizedDes": "使用对应钥匙",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12010050
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 12010060,
+    "Remark": "",
+    "CustomizedDes": "使用对应ID卡",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      12010060
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": true
+  },
+  {
+    "Id": 20040050,
+    "Remark": "",
+    "CustomizedDes": "将暗淡的月石交给流浪汉",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      20040050
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 20040060,
+    "Remark": "",
+    "CustomizedDes": "将《摩托维修指南》交给红兜帽维修员",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      20040060
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 21010050,
+    "Remark": "",
+    "CustomizedDes": "需要对应钥匙开门",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      21010050
+    ],
+    "FailServices": [
+      2773897
+    ],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 21010080,
+    "Remark": "",
+    "CustomizedDes": "放入含坐标信息的楔石",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      21010080,
+      21010081,
+      21010082,
+      21010083,
+      21010084
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 21040010,
+    "Remark": "",
+    "CustomizedDes": "将宝藏盒子交给胆小的冒险者",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      21040010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 21070010,
+    "Remark": "",
+    "CustomizedDes": "放入对应楔石",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      21070010,
+      21070011,
+      21070012,
+      21070013
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 21090020,
+    "Remark": "",
+    "CustomizedDes": "需要对应钥匙开门",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      21090020
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 22040110,
+    "Remark": "",
+    "CustomizedDes": "有什么需要鉴定的物品吗？",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      22040110,
+      22040111,
+      22040112,
+      22040113
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": false,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 22110010,
+    "Remark": "",
+    "CustomizedDes": "将收集到的物品交给小暴食",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      22110010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 22140010,
+    "Remark": "",
+    "CustomizedDes": "将果实交给詹妮莎",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      22140010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 22140210,
+    "Remark": "",
+    "CustomizedDes": "将水草交给艾克波特",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      22140210
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 24140010,
+    "Remark": "",
+    "CustomizedDes": "把玩具给猫猫",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      24140010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 24190010,
+    "Remark": "",
+    "CustomizedDes": "给猫喂粮食",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      24190010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 24190011,
+    "Remark": "",
+    "CustomizedDes": "给猫喂粮食",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      24190011
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 24210010,
+    "Remark": "",
+    "CustomizedDes": "提交月石引擎",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      24210010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  },
+  {
+    "Id": 24290010,
+    "Remark": "",
+    "CustomizedDes": "提交月石引擎",
+    "Type": 0,
+    "AllowItem": null,
+    "JudgeID": [
+      24290010
+    ],
+    "FailServices": [],
+    "IsSuccessCostItem": true,
+    "IsFailCostItem": false
+  }
+]

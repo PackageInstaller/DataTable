@@ -1,0 +1,977 @@
+[
+  {
+    "Id": 10101,
+    "AttrValueRangeMin": 120,
+    "AttrValueRangeMax": 200,
+    "FisrtValueRange": [
+      120,
+      146
+    ],
+    "SecondValueRange": [
+      147,
+      172
+    ]
+  },
+  {
+    "Id": 10102,
+    "AttrValueRangeMin": 300,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      300,
+      366
+    ],
+    "SecondValueRange": [
+      367,
+      432
+    ]
+  },
+  {
+    "Id": 10103,
+    "AttrValueRangeMin": 600,
+    "AttrValueRangeMax": 1000,
+    "FisrtValueRange": [
+      600,
+      733
+    ],
+    "SecondValueRange": [
+      734,
+      866
+    ]
+  },
+  {
+    "Id": 10104,
+    "AttrValueRangeMin": 600,
+    "AttrValueRangeMax": 1000,
+    "FisrtValueRange": [
+      600,
+      733
+    ],
+    "SecondValueRange": [
+      734,
+      866
+    ]
+  },
+  {
+    "Id": 10105,
+    "AttrValueRangeMin": 600,
+    "AttrValueRangeMax": 1000,
+    "FisrtValueRange": [
+      600,
+      733
+    ],
+    "SecondValueRange": [
+      734,
+      866
+    ]
+  },
+  {
+    "Id": 10201,
+    "AttrValueRangeMin": 68,
+    "AttrValueRangeMax": 113,
+    "FisrtValueRange": [
+      68,
+      83
+    ],
+    "SecondValueRange": [
+      84,
+      98
+    ]
+  },
+  {
+    "Id": 10202,
+    "AttrValueRangeMin": 170,
+    "AttrValueRangeMax": 283,
+    "FisrtValueRange": [
+      170,
+      207
+    ],
+    "SecondValueRange": [
+      208,
+      244
+    ]
+  },
+  {
+    "Id": 10203,
+    "AttrValueRangeMin": 340,
+    "AttrValueRangeMax": 567,
+    "FisrtValueRange": [
+      340,
+      415
+    ],
+    "SecondValueRange": [
+      416,
+      490
+    ]
+  },
+  {
+    "Id": 10204,
+    "AttrValueRangeMin": 340,
+    "AttrValueRangeMax": 567,
+    "FisrtValueRange": [
+      340,
+      415
+    ],
+    "SecondValueRange": [
+      416,
+      490
+    ]
+  },
+  {
+    "Id": 10205,
+    "AttrValueRangeMin": 340,
+    "AttrValueRangeMax": 567,
+    "FisrtValueRange": [
+      340,
+      415
+    ],
+    "SecondValueRange": [
+      416,
+      490
+    ]
+  },
+  {
+    "Id": 10301,
+    "AttrValueRangeMin": 19,
+    "AttrValueRangeMax": 32,
+    "FisrtValueRange": [
+      19,
+      23
+    ],
+    "SecondValueRange": [
+      24,
+      27
+    ]
+  },
+  {
+    "Id": 10302,
+    "AttrValueRangeMin": 48,
+    "AttrValueRangeMax": 80,
+    "FisrtValueRange": [
+      48,
+      58
+    ],
+    "SecondValueRange": [
+      59,
+      68
+    ]
+  },
+  {
+    "Id": 10303,
+    "AttrValueRangeMin": 96,
+    "AttrValueRangeMax": 160,
+    "FisrtValueRange": [
+      96,
+      117
+    ],
+    "SecondValueRange": [
+      118,
+      138
+    ]
+  },
+  {
+    "Id": 10304,
+    "AttrValueRangeMin": 96,
+    "AttrValueRangeMax": 160,
+    "FisrtValueRange": [
+      96,
+      117
+    ],
+    "SecondValueRange": [
+      118,
+      138
+    ]
+  },
+  {
+    "Id": 10305,
+    "AttrValueRangeMin": 96,
+    "AttrValueRangeMax": 160,
+    "FisrtValueRange": [
+      96,
+      117
+    ],
+    "SecondValueRange": [
+      118,
+      138
+    ]
+  },
+  {
+    "Id": 20101,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 20102,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 20103,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20104,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20105,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20201,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 20202,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 20203,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20204,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20205,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20301,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 20302,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 20303,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20304,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 20305,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30101,
+    "AttrValueRangeMin": 40,
+    "AttrValueRangeMax": 200,
+    "FisrtValueRange": [
+      40,
+      93
+    ],
+    "SecondValueRange": [
+      94,
+      146
+    ]
+  },
+  {
+    "Id": 30102,
+    "AttrValueRangeMin": 80,
+    "AttrValueRangeMax": 400,
+    "FisrtValueRange": [
+      80,
+      186
+    ],
+    "SecondValueRange": [
+      187,
+      292
+    ]
+  },
+  {
+    "Id": 30103,
+    "AttrValueRangeMin": 133,
+    "AttrValueRangeMax": 667,
+    "FisrtValueRange": [
+      133,
+      311
+    ],
+    "SecondValueRange": [
+      312,
+      489
+    ]
+  },
+  {
+    "Id": 30104,
+    "AttrValueRangeMin": 133,
+    "AttrValueRangeMax": 667,
+    "FisrtValueRange": [
+      133,
+      311
+    ],
+    "SecondValueRange": [
+      312,
+      489
+    ]
+  },
+  {
+    "Id": 30105,
+    "AttrValueRangeMin": 133,
+    "AttrValueRangeMax": 667,
+    "FisrtValueRange": [
+      133,
+      311
+    ],
+    "SecondValueRange": [
+      312,
+      489
+    ]
+  },
+  {
+    "Id": 30201,
+    "AttrValueRangeMin": 20,
+    "AttrValueRangeMax": 100,
+    "FisrtValueRange": [
+      20,
+      46
+    ],
+    "SecondValueRange": [
+      47,
+      72
+    ]
+  },
+  {
+    "Id": 30202,
+    "AttrValueRangeMin": 40,
+    "AttrValueRangeMax": 200,
+    "FisrtValueRange": [
+      40,
+      93
+    ],
+    "SecondValueRange": [
+      94,
+      146
+    ]
+  },
+  {
+    "Id": 30203,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30204,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30205,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30301,
+    "AttrValueRangeMin": 20,
+    "AttrValueRangeMax": 100,
+    "FisrtValueRange": [
+      20,
+      46
+    ],
+    "SecondValueRange": [
+      47,
+      72
+    ]
+  },
+  {
+    "Id": 30302,
+    "AttrValueRangeMin": 40,
+    "AttrValueRangeMax": 200,
+    "FisrtValueRange": [
+      40,
+      93
+    ],
+    "SecondValueRange": [
+      94,
+      146
+    ]
+  },
+  {
+    "Id": 30303,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30304,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30305,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30401,
+    "AttrValueRangeMin": 20,
+    "AttrValueRangeMax": 100,
+    "FisrtValueRange": [
+      20,
+      46
+    ],
+    "SecondValueRange": [
+      47,
+      72
+    ]
+  },
+  {
+    "Id": 30402,
+    "AttrValueRangeMin": 40,
+    "AttrValueRangeMax": 200,
+    "FisrtValueRange": [
+      40,
+      93
+    ],
+    "SecondValueRange": [
+      94,
+      146
+    ]
+  },
+  {
+    "Id": 30403,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30404,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30405,
+    "AttrValueRangeMin": 67,
+    "AttrValueRangeMax": 333,
+    "FisrtValueRange": [
+      67,
+      155
+    ],
+    "SecondValueRange": [
+      156,
+      243
+    ]
+  },
+  {
+    "Id": 30501,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 30502,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 30503,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30504,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30505,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30601,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 30602,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 30603,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30604,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30605,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30701,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 30702,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 30703,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30704,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30705,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30801,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 30802,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 30803,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30804,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30805,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30901,
+    "AttrValueRangeMin": 30,
+    "AttrValueRangeMax": 150,
+    "FisrtValueRange": [
+      30,
+      70
+    ],
+    "SecondValueRange": [
+      71,
+      110
+    ]
+  },
+  {
+    "Id": 30902,
+    "AttrValueRangeMin": 60,
+    "AttrValueRangeMax": 300,
+    "FisrtValueRange": [
+      60,
+      140
+    ],
+    "SecondValueRange": [
+      141,
+      220
+    ]
+  },
+  {
+    "Id": 30903,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30904,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  },
+  {
+    "Id": 30905,
+    "AttrValueRangeMin": 100,
+    "AttrValueRangeMax": 500,
+    "FisrtValueRange": [
+      100,
+      233
+    ],
+    "SecondValueRange": [
+      234,
+      366
+    ]
+  }
+]

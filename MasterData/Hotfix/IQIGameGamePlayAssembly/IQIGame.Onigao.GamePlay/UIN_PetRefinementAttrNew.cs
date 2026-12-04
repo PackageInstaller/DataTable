@@ -1,0 +1,85 @@
+using CfgTable;
+using IQIGame.Onigao.Framework;
+using IQIGame.Onigao.Game;
+using UnityEngine;
+
+namespace IQIGame.Onigao.GamePlay;
+
+public class UIN_PetRefinementAttrNew : UIBaseNode
+{
+	protected class UIB_UIN_PetRefinementAttrNew
+	{
+		public ExImage image { get; protected set; }
+
+		public ExText textName { get; protected set; }
+
+		public ExText textValue { get; protected set; }
+
+		public ExText textBaseValue { get; protected set; }
+
+		public GameObject bar { get; protected set; }
+
+		public virtual void InitBinding(ObjectBinding __binding)
+		{
+			__binding.TryGetVariableValue<ExImage>("image", out var value);
+			image = value;
+			__binding.TryGetVariableValue<ExText>("textName", out var value2);
+			textName = value2;
+			__binding.TryGetVariableValue<ExText>("textValue", out var value3);
+			textValue = value3;
+			__binding.TryGetVariableValue<ExText>("textBaseValue", out var value4);
+			textBaseValue = value4;
+			__binding.TryGetVariableValue<GameObject>("bar", out var value5);
+			bar = value5;
+		}
+	}
+
+	private UIN_PetColorBar _colorBar;
+
+	protected UIB_UIN_PetRefinementAttrNew ui { get; set; }
+
+	protected UIMsgDispatcher uiMsgDispatcher => _msgDispatcher as UIMsgDispatcher;
+
+	protected override void BeforeInit()
+	{
+		ui = new UIB_UIN_PetRefinementAttrNew();
+		ui.InitBinding(csObjBind);
+	}
+
+	protected override void OnInit()
+	{
+		_colorBar = InitChildNode<UIN_PetColorBar>(ui.bar);
+	}
+
+	protected override void OnShow()
+	{
+	}
+
+	protected override void OnHide()
+	{
+	}
+
+	protected override void AddUGUIListener()
+	{
+	}
+
+	protected override void AddMsgListeners()
+	{
+	}
+
+	protected override void OnDispose()
+	{
+	}
+
+	public void Show(PetAttribute petAttribute)
+	{
+		CfgAttribute cfgAttribute = TableCenter.attribute.Get(petAttribute.attrId);
+		SetImageSprite(ui.image, cfgAttribute.Icon_fullPath);
+		ui.textName.text = cfgAttribute.Name;
+		ui.textValue.text = APIAttributeUIUtils.GetStrAttributeValue(cfgAttribute.ShowType, petAttribute.attrValue);
+		ui.textBaseValue.text = $"({APIAttributeUIUtils.GetStrAttributeValue(cfgAttribute.ShowType, petAttribute.attrBaseValue)})";
+		float petAttributeBarPercent = petAttribute.GetPetAttributeBarPercent(out var tier);
+		_colorBar.Show(petAttributeBarPercent, tier);
+		Show();
+	}
+}

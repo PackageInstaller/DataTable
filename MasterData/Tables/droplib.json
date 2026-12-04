@@ -1,0 +1,4573 @@
+[
+  {
+    "Id": 1,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 1001,
+    "Remark": "",
+    "GiftItemIds": [
+      700010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 10001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1301,
+      1302,
+      1303
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 10002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1304,
+      1305,
+      1306
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 10003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1307,
+      1308,
+      1309
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 10004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      11001,
+      11002,
+      11003,
+      11004,
+      11005,
+      11006,
+      11007,
+      11008,
+      11009,
+      11010,
+      11011,
+      11012,
+      11013,
+      11014,
+      11015,
+      11016,
+      11017,
+      11018,
+      11019,
+      11020,
+      11021,
+      11022,
+      11023,
+      11024,
+      11025,
+      11026,
+      11027,
+      11028,
+      11029,
+      11030
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 1
+  },
+  {
+    "Id": 100000,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      10004
+    ],
+    "RandomType": [
+      1
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.10000000149011612
+    ],
+    "GameArea": 1
+  },
+  {
+    "Id": 100001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5005
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5006
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5007
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5008
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100005,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5009
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100006,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5010
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100007,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5011
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100008,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5012
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100009,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5013
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100010,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5017
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100011,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5018
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100012,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5019
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100013,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5020
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100014,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5021
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 100015,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      5022
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      0.05000000074505806
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 110001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6001
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [
+      1
+    ],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 110002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6002
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [
+      1
+    ],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 110003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6003
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [
+      1
+    ],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 110004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6004,
+      5016
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 110005,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6005
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [
+      1
+    ],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 110006,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6006,
+      5023
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0
+    ],
+    "GameArea": 2
+  },
+  {
+    "Id": 110007,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      6007
+    ],
+    "RandomType": [
+      2
+    ],
+    "RandomCount": [
+      1
+    ],
+    "Weights": [
+      1
+    ],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 10000000,
+    "Remark": "",
+    "GiftItemIds": [
+      98000
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040410,
+    "Remark": "",
+    "GiftItemIds": [
+      12040410
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040411,
+    "Remark": "",
+    "GiftItemIds": [
+      12040411
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040412,
+    "Remark": "",
+    "GiftItemIds": [
+      12040412
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040413,
+    "Remark": "",
+    "GiftItemIds": [
+      12040413
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040210,
+    "Remark": "",
+    "GiftItemIds": [
+      12040210
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040211,
+    "Remark": "",
+    "GiftItemIds": [
+      12040211
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12040511,
+    "Remark": "",
+    "GiftItemIds": [
+      12040511
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12010110,
+    "Remark": "",
+    "GiftItemIds": [
+      12010110
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12010111,
+    "Remark": "",
+    "GiftItemIds": [
+      12010111
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 12010112,
+    "Remark": "",
+    "GiftItemIds": [
+      12010112
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 20040031,
+    "Remark": "",
+    "GiftItemIds": [
+      20040031
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [
+      500,
+      5
+    ],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 20040050,
+    "Remark": "",
+    "GiftItemIds": [
+      20040050
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 20040060,
+    "Remark": "",
+    "GiftItemIds": [
+      20040060
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010050,
+    "Remark": "",
+    "GiftItemIds": [
+      21010050
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010051,
+    "Remark": "",
+    "GiftItemIds": [
+      21010051
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010080,
+    "Remark": "",
+    "GiftItemIds": [
+      21010080
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010081,
+    "Remark": "",
+    "GiftItemIds": [
+      21010081
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010082,
+    "Remark": "",
+    "GiftItemIds": [
+      21010082
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010083,
+    "Remark": "",
+    "GiftItemIds": [
+      21010083
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21010084,
+    "Remark": "",
+    "GiftItemIds": [
+      21010084
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21040010,
+    "Remark": "",
+    "GiftItemIds": [
+      21040010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 21110010,
+    "Remark": "",
+    "GiftItemIds": [
+      21110010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22040200,
+    "Remark": "",
+    "GiftItemIds": [
+      22040200
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22040205,
+    "Remark": "",
+    "GiftItemIds": [
+      22040205
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22090010,
+    "Remark": "",
+    "GiftItemIds": [
+      22090010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22110010,
+    "Remark": "",
+    "GiftItemIds": [
+      22110010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22110011,
+    "Remark": "",
+    "GiftItemIds": [
+      22110011
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22110012,
+    "Remark": "",
+    "GiftItemIds": [
+      22110012
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22110013,
+    "Remark": "",
+    "GiftItemIds": [
+      22110013
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22140010,
+    "Remark": "",
+    "GiftItemIds": [
+      22140010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 22140020,
+    "Remark": "",
+    "GiftItemIds": [
+      22140020
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 24140010,
+    "Remark": "",
+    "GiftItemIds": [
+      24140010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 24190010,
+    "Remark": "",
+    "GiftItemIds": [
+      24190010
+    ],
+    "GiftItemCount": [
+      15
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 24210010,
+    "Remark": "",
+    "GiftItemIds": [
+      24210010
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000001,
+    "Remark": "",
+    "GiftItemIds": [
+      1
+    ],
+    "GiftItemCount": [
+      1000
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000002,
+    "Remark": "",
+    "GiftItemIds": [
+      1,
+      12040411,
+      12040410,
+      101,
+      102,
+      22110013
+    ],
+    "GiftItemCount": [
+      100,
+      111,
+      99,
+      1,
+      10,
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000003,
+    "Remark": "",
+    "GiftItemIds": [
+      21010084,
+      21010081,
+      21010083,
+      21010080
+    ],
+    "GiftItemCount": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000004,
+    "Remark": "",
+    "GiftItemIds": [
+      1
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000005,
+    "Remark": "",
+    "GiftItemIds": [
+      1
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000006,
+    "Remark": "",
+    "GiftItemIds": [
+      1
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000007,
+    "Remark": "",
+    "GiftItemIds": [
+      1
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000008,
+    "Remark": "",
+    "GiftItemIds": [
+      91000001
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 0,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 90000009,
+    "Remark": "",
+    "GiftItemIds": [
+      91000002
+    ],
+    "GiftItemCount": [
+      1
+    ],
+    "Repeat": false,
+    "LoopCount": 0,
+    "RandomIds": [],
+    "RandomType": [],
+    "RandomCount": [],
+    "Weights": [],
+    "Rates": [],
+    "GameArea": 2
+  },
+  {
+    "Id": 98001001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1,
+      1
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      551,
+      612,
+      673
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98001002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1,
+      1
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      605,
+      672,
+      739
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98001003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1,
+      1
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      616,
+      684,
+      752
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98001004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1,
+      1
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      626,
+      696,
+      766
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98001005,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1,
+      1
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      637,
+      708,
+      779
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98002001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1101,
+      1101
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      980,
+      20
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98002002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1101,
+      1101
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      880,
+      120
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98002003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1101,
+      1101
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      860,
+      140
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98002004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1101,
+      1101
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      840,
+      160
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98002005,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1101,
+      1101
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      820,
+      180
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98003001,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1106,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      980,
+      20
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98003002,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1106,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      880,
+      120
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98003003,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1106,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      860,
+      140
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98003004,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1106,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      840,
+      160
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 98003005,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1106,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2
+    ],
+    "RandomCount": [
+      1,
+      2
+    ],
+    "Weights": [
+      820,
+      180
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 99900010,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      98001003,
+      98002003,
+      98003003
+    ],
+    "RandomType": [
+      1,
+      1,
+      1
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 99900020,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      98001001,
+      98002001,
+      98003001
+    ],
+    "RandomType": [
+      1,
+      1,
+      1
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 99900021,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      98001004,
+      98002004,
+      98003004
+    ],
+    "RandomType": [
+      1,
+      1,
+      1
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 99900030,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      98001002,
+      98002002,
+      98003002
+    ],
+    "RandomType": [
+      1,
+      1,
+      1
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 99900031,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      98001005,
+      98002005,
+      98003005
+    ],
+    "RandomType": [
+      1,
+      1,
+      1
+    ],
+    "RandomCount": [
+      1,
+      1,
+      1
+    ],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "Rates": [],
+    "GameArea": 3
+  },
+  {
+    "Id": 100100122,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310009,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 100100165,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3420,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 100100166,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4464,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 100100167,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      11970,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100390,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310007,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      30
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100393,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100395,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3000,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100396,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3000,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100398,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3000,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100435,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      10500,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100438,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3000,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100439,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100440,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310010,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100441,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310010,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100442,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3480,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100443,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3480,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100444,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3480,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100445,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4608,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100446,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4608,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100447,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4608,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100448,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      12180,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100449,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      12180,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100464,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310007,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      30
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100560,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      10500,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100561,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100563,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100564,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100565,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      10500,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100768,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4000,
+      5,
+      3,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 101100769,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10001
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      10500,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100114,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310008,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      40
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100115,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      11760,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100116,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      11760,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100118,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3360,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100121,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100122,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100123,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100125,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100126,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3360,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100127,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100128,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3360,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100129,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4320,
+      5,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100130,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3360,
+      3,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100131,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      11760,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102100135,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10002
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      11760,
+      5,
+      3,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200188,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200242,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200249,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      10,
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200251,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200183,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      20,
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200190,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200243,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200255,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      50,
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 102200279,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310011,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      200,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100069,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100045,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100068,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100085,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100066,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100086,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100067,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310011,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      100,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100101,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100106,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      3540,
+      4,
+      2
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100102,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100105,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100107,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1101,
+      1106,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      4752,
+      6,
+      4,
+      1
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100103,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100108,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      1,
+      1102,
+      1107,
+      10003
+    ],
+    "RandomType": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "RandomCount": [
+      12390,
+      5,
+      4,
+      5
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  },
+  {
+    "Id": 104100104,
+    "Remark": "",
+    "GiftItemIds": [],
+    "GiftItemCount": [],
+    "Repeat": false,
+    "LoopCount": 1,
+    "RandomIds": [
+      2,
+      310011,
+      1201
+    ],
+    "RandomType": [
+      2,
+      2,
+      2
+    ],
+    "RandomCount": [
+      100,
+      1,
+      50
+    ],
+    "Weights": [],
+    "Rates": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "GameArea": 3
+  }
+]

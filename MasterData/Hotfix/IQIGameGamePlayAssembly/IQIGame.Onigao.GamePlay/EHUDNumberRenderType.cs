@@ -1,0 +1,36 @@
+namespace IQIGame.Onigao.GamePlay;
+
+public enum EHUDNumberRenderType
+{
+	None,
+	NormalHurt,
+	SelfHurt,
+	Cure,
+	Immunity,
+	Dodge,
+	Physical,
+	Magic,
+	Ice,
+	Fire,
+	Electricity,
+	Physical_Crit,
+	Magic_Crit,
+	Ice_Crit,
+	Fire_Crit,
+	Electricity_Crit,
+	Physical_Dot,
+	Magic_Dot,
+	Ice_Dot,
+	Fire_Dot,
+	Electricity_Dot,
+	Physical_Dot_Crit,
+	Magic_Dot_Crit,
+	Ice_Dot_Crit,
+	Fire_Dot_Crit,
+	Electricity_Dot_Crit,
+	Sprite,
+	Cure_Crit,
+	WeaknessBreak,
+	Dispel,
+	Max
+}

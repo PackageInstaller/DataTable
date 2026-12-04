@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 100101,
+    "Name": "天空酒吧",
+    "BGM": 0,
+    "RoomPrefab1": "/Event_Test/TestEvent01_Room01_angle01.prefab",
+    "RoomPrefab2": "/Event_Test/TestEvent01_Room01_angle02.prefab",
+    "RoomPrefab3": "/Event_Test/TestEvent01_Room01_angle03.prefab",
+    "RoomPrefab4": "/Event_Test/TestEvent01_Room01_angle04.prefab",
+    "Story": 3003
+  },
+  {
+    "Id": 100102,
+    "Name": "天空酒吧2楼",
+    "BGM": 0,
+    "RoomPrefab1": "/Event_Test/TestEvent01_Room02_angle01.prefab",
+    "RoomPrefab2": "",
+    "RoomPrefab3": "",
+    "RoomPrefab4": "",
+    "Story": 3004
+  },
+  {
+    "Id": 100201,
+    "Name": "浣花溪公园",
+    "BGM": 0,
+    "RoomPrefab1": "/Event_Test/TestEvent02_Room01_angle01.prefab",
+    "RoomPrefab2": "",
+    "RoomPrefab3": "",
+    "RoomPrefab4": "",
+    "Story": 0
+  },
+  {
+    "Id": 1000101,
+    "Name": "案发现场",
+    "BGM": 120027,
+    "RoomPrefab1": "/Chapter00_Event01/Chapter00_Event01_Room01_angle01.prefab",
+    "RoomPrefab2": "",
+    "RoomPrefab3": "",
+    "RoomPrefab4": "",
+    "Story": 0
+  }
+]

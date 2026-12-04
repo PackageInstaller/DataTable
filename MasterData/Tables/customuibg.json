@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1001,
+    "Name": "通用背景1",
+    "Icon": "Icon_UIPhoneBG/UIPhoneBG_01.png",
+    "Background": "PhoneBG_01",
+    "IsHide": false,
+    "IsUnlock": true,
+    "GainWay": "默认解锁",
+    "UIGoTO": 0
+  },
+  {
+    "Id": 1002,
+    "Name": "通用背景2",
+    "Icon": "Icon_UIPhoneBG/UIPhoneBG_02.png",
+    "Background": "PhoneBG_02",
+    "IsHide": false,
+    "IsUnlock": true,
+    "GainWay": "默认解锁",
+    "UIGoTO": 0
+  },
+  {
+    "Id": 1003,
+    "Name": "通用背景3",
+    "Icon": "Icon_UIPhoneBG/UIPhoneBG_01.png",
+    "Background": "PhoneBG_03",
+    "IsHide": true,
+    "IsUnlock": false,
+    "GainWay": "默认解锁",
+    "UIGoTO": 0
+  },
+  {
+    "Id": 1004,
+    "Name": "皮肤时装背景",
+    "Icon": "Icon_UIPhoneBG/UIPhoneBG_01.png",
+    "Background": "PhoneBG_01",
+    "IsHide": true,
+    "IsUnlock": false,
+    "GainWay": "获得喻明瞳皮肤时装1解锁",
+    "UIGoTO": 0
+  },
+  {
+    "Id": 1005,
+    "Name": "皮肤时装背景",
+    "Icon": "Icon_UIPhoneBG/UIPhoneBG_01.png",
+    "Background": "PhoneBG_01",
+    "IsHide": true,
+    "IsUnlock": false,
+    "GainWay": "获得波洛皮肤时装1解锁",
+    "UIGoTO": 0
+  }
+]

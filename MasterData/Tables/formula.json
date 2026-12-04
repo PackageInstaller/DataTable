@@ -1,0 +1,2134 @@
+[
+  {
+    "Id": 101,
+    "Value": "1+1+fnum(102)"
+  },
+  {
+    "Id": 102,
+    "Value": "105"
+  },
+  {
+    "Id": 103,
+    "Value": "20"
+  },
+  {
+    "Id": 104,
+    "Value": "if(1>2,false,true)"
+  },
+  {
+    "Id": 105,
+    "Value": "@atk*fnum(301)*fnum(302)"
+  },
+  {
+    "Id": 109,
+    "Value": "1"
+  },
+  {
+    "Id": 111,
+    "Value": "max((#maxhp * 8000/10000),(#atk * 3))"
+  },
+  {
+    "Id": 112,
+    "Value": "(@atk*$0)"
+  },
+  {
+    "Id": 113,
+    "Value": "($0*2000/10000)"
+  },
+  {
+    "Id": 114,
+    "Value": "bBuffStack(15,1)"
+  },
+  {
+    "Id": 115,
+    "Value": "if(fnum(114)>5,16,17)"
+  },
+  {
+    "Id": 116,
+    "Value": "(@atk*fnum(301)*fnum(109)*fnum(302)+($1*@atk)"
+  },
+  {
+    "Id": 117,
+    "Value": "($0 * 1000 + 5000)/10000+($1*200)"
+  },
+  {
+    "Id": 118,
+    "Value": "(@atk*fnum(301)*fnum(109)*fnum(302)"
+  },
+  {
+    "Id": 119,
+    "Value": "if($0>30,19,0)"
+  },
+  {
+    "Id": 120,
+    "Value": "$0/10000"
+  },
+  {
+    "Id": 999105,
+    "Value": "(@atk*fnum(301)*fnum(109)*fnum(302)"
+  },
+  {
+    "Id": 999108,
+    "Value": "(@lv * 10 + 100)/(@lv * 10 + 100 + #def)"
+  },
+  {
+    "Id": 999109,
+    "Value": "(bSkill(1) * 1000 + 5000)/10000"
+  },
+  {
+    "Id": 999110,
+    "Value": "(10000+(@DamageModify-#HurtModify)+($0-$1))/10000"
+  },
+  {
+    "Id": 301,
+    "Value": "max(@atk-#def,10/100*@atk)"
+  },
+  {
+    "Id": 302,
+    "Value": "Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 303,
+    "Value": "Clamp((10000+(@DamageModify+#HurtModify+@DotModify+#HitByDotModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 1001,
+    "Value": "1<2"
+  },
+  {
+    "Id": 1002,
+    "Value": "if((@crit-#critresistance)>bRand(0,9999),true,false)"
+  },
+  {
+    "Id": 1005,
+    "Value": "2<1"
+  },
+  {
+    "Id": 1006,
+    "Value": "1<2"
+  },
+  {
+    "Id": 1007,
+    "Value": "1<2"
+  },
+  {
+    "Id": 1008,
+    "Value": "bRand(0,10000)<@cirt"
+  },
+  {
+    "Id": 1101,
+    "Value": "max(@atk-#def,10/100*@atk)*fnum(302)"
+  },
+  {
+    "Id": 1102,
+    "Value": "max(@atk-#def,10/100*@atk)*fnum(303)"
+  },
+  {
+    "Id": 1105,
+    "Value": "max(@MaxHp-#def,10/100*@atk)*@fnum(302)"
+  },
+  {
+    "Id": 1106,
+    "Value": "max(@MaxHp-#def,10/100*@atk)*@fnum(303)"
+  },
+  {
+    "Id": 1201,
+    "Value": "@atk*(10000+@Cure+#Cured)/10000"
+  },
+  {
+    "Id": 1202,
+    "Value": "@def*(10000+@Cure+#Cured)/10000"
+  },
+  {
+    "Id": 1203,
+    "Value": "@hp*(10000+@Cure+#Cured)/10000"
+  },
+  {
+    "Id": 1204,
+    "Value": "@atk*(10000+@ShieldStrength+#ShieldAffected)/10000"
+  },
+  {
+    "Id": 1205,
+    "Value": "@def*(10000+@ShieldStrength+#ShieldAffected)/10000"
+  },
+  {
+    "Id": 1206,
+    "Value": "@hp*(10000+@ShieldStrength+#ShieldAffected)/10000"
+  },
+  {
+    "Id": 1301,
+    "Value": "(100+(145-100)/(40-1)*bSkill(1))/100"
+  },
+  {
+    "Id": 1801,
+    "Value": "bCombo()"
+  },
+  {
+    "Id": 2000,
+    "Value": "if(10>bSkill(1) >0,true,false)"
+  },
+  {
+    "Id": 2001,
+    "Value": "if(bSkill(1) =1,true,false)"
+  },
+  {
+    "Id": 2002,
+    "Value": "if(bSkill(1) >1,true,false)"
+  },
+  {
+    "Id": 2003,
+    "Value": "if(bSkill(1) >2,true,false)"
+  },
+  {
+    "Id": 2004,
+    "Value": "if(bSkill(1) >3,true,false)"
+  },
+  {
+    "Id": 2005,
+    "Value": "if(bSkill(1) >4,true,false)"
+  },
+  {
+    "Id": 2010,
+    "Value": "if(bSkill(1) >9,true,false)"
+  },
+  {
+    "Id": 2011,
+    "Value": "if(20>bSkill(1) >9,true,false)"
+  },
+  {
+    "Id": 2012,
+    "Value": "if(30>bSkill(1) >9,true,false)"
+  },
+  {
+    "Id": 2020,
+    "Value": "if(bSkill(1) >19,true,false)"
+  },
+  {
+    "Id": 2021,
+    "Value": "if(30>bSkill(1) >19,true,false)"
+  },
+  {
+    "Id": 2030,
+    "Value": "if(bSkill(1) >29,true,false)"
+  },
+  {
+    "Id": 2031,
+    "Value": "if(40>bSkill(1) >29,true,false)"
+  },
+  {
+    "Id": 2040,
+    "Value": "if(bSkill(1) >39,true,false)"
+  },
+  {
+    "Id": 2041,
+    "Value": "if(50>bSkill(1) >39,true,false)"
+  },
+  {
+    "Id": 2050,
+    "Value": "if(bSkill(1) >49,true,false)"
+  },
+  {
+    "Id": 3000,
+    "Value": "if(1<2,0,1)"
+  },
+  {
+    "Id": 3001,
+    "Value": "#Def"
+  },
+  {
+    "Id": 3002,
+    "Value": "100000-#Def"
+  },
+  {
+    "Id": 3003,
+    "Value": "#Atk"
+  },
+  {
+    "Id": 3004,
+    "Value": "100000-#Atk"
+  },
+  {
+    "Id": 3005,
+    "Value": "bDistance()"
+  },
+  {
+    "Id": 3006,
+    "Value": "1000-bDistance()"
+  },
+  {
+    "Id": 3007,
+    "Value": "#Hp"
+  },
+  {
+    "Id": 3008,
+    "Value": "10000000-#Hp"
+  },
+  {
+    "Id": 10010,
+    "Value": "bBuffStack(10010,2)*#maxhp*1/100*$0"
+  },
+  {
+    "Id": 10011,
+    "Value": "max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@DotModify+#HitByDotModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10020,
+    "Value": "(15/100)*bBuffStack(10020,2)*$0"
+  },
+  {
+    "Id": 10021,
+    "Value": "(bMaxAttribute(bTeam(1,2),3)-#def)*Clamp((10000+(@DamageModify+#HurtModify))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10040,
+    "Value": "bBuffStack(10040,2)*10/100*$0"
+  },
+  {
+    "Id": 10041,
+    "Value": "Clamp((10000+(@DamageModify+#HurtModify+@DotModify+#HitByDotModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000*max(#MaxHp-#def,10/100*@atk)"
+  },
+  {
+    "Id": 10050,
+    "Value": "$0*bBuffStack(10050,1)*80/10000*max(bAvgAttribute(bTeam(1,2),3)-#def,10/100*bAvgAttribute(bTeam(1,2),3))*Clamp((10000+(#HurtModify+@DotModify+#HitByDotModify+fnum(10901402)+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10051,
+    "Value": "Floor(bBuffStack(10050,1)/2)"
+  },
+  {
+    "Id": 10052,
+    "Value": "if(bBuffStack(10050,1)>0,true,false)"
+  },
+  {
+    "Id": 10053,
+    "Value": "Floor(bBuffStack(10050,2)/2)"
+  },
+  {
+    "Id": 10054,
+    "Value": "if($0>6,18/100,if($0>5,21/100,if($0>4,28/100,if($0>3,31/100,if($0>2,36/100,if($0>1,55/100,100/100))))))"
+  },
+  {
+    "Id": 20001,
+    "Value": "1/100*@hp"
+  },
+  {
+    "Id": 20002,
+    "Value": "1/100*#hp"
+  },
+  {
+    "Id": 10101101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10101201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+bSkillVar(0,2)*10000+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10101301,
+    "Value": "if(bSkill(1) >4,10101305,if(bSkill(1) >3,10101304,if(bSkill(1) >2,10101303,if(bSkill(1) >1,10101302,10101301)))"
+  },
+  {
+    "Id": 10101401,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+bSkillVar(0,2)*10000*bBuffGroupStack(10101400,1)+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10101402,
+    "Value": "if(bBuffGroupStack(10101400,1)>5,true,fasle)"
+  },
+  {
+    "Id": 10101404,
+    "Value": "if(bGetSkill(1,1,10101401,1)>4,10101402,if(bGetSkill(1,1,10101401,1)>2,10101401,0))"
+  },
+  {
+    "Id": 10101405,
+    "Value": "if(bGetSkill(1,1,10101401,1)>2,true,fasle)"
+  },
+  {
+    "Id": 10101406,
+    "Value": "bGetSkill(1,1,10101401,1)"
+  },
+  {
+    "Id": 10101407,
+    "Value": "if(bGetSkill(1,1,10101401,1)>2,10101406,if(bGetSkill(1,1,10101401,1)>1,10101405,10101404))"
+  },
+  {
+    "Id": 10101412,
+    "Value": "if(bBuffStack(10101403,1)>0,true,fasle)"
+  },
+  {
+    "Id": 10101421,
+    "Value": "if(bGetSkill(1,1,10101401,1)>2,true,false)"
+  },
+  {
+    "Id": 10101501,
+    "Value": "if(bSkill(1) >4,10101505,if(bSkill(1) >3,10101504,if(bSkill(1) >2,10101503,if(bSkill(1) >1,10101502,10101501))))"
+  },
+  {
+    "Id": 10101502,
+    "Value": "bGetSkill(1,1,10101501,1)*30"
+  },
+  {
+    "Id": 10201101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10201201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10201211,
+    "Value": "if(bRand(1,100)<50,1,0)"
+  },
+  {
+    "Id": 10201212,
+    "Value": "if(bGetSkill(1,1,10201201,1)>1,1,fnum(10201211))"
+  },
+  {
+    "Id": 10201301,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10201302,
+    "Value": "if(bGetSkill(1,1,10201301,1) >4,10201305,if(bGetSkill(1,1,10201301,1) >3,10201304,if(bGetSkill(1,1,10201301,1) >2,10201303,if(bGetSkill(1,1,10201301,1) >1,10201302,10201301))))"
+  },
+  {
+    "Id": 10201401,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10201402,
+    "Value": "if(bBuffStack(10201401,1)>0,true,false)"
+  },
+  {
+    "Id": 10201403,
+    "Value": "if(bGetSkill(1,1,10201401,1)>4,10201402,if(bGetSkill(1,1,10201301,1)>3,10201401,10201400))"
+  },
+  {
+    "Id": 10201404,
+    "Value": "if(bGetSkill(1,1,10201401,1)>4,10201408,if(bGetSkill(1,1,10201301,1)>3,10201407,10201406))"
+  },
+  {
+    "Id": 10201411,
+    "Value": "bBuffStack(10201411,2)"
+  },
+  {
+    "Id": 10201412,
+    "Value": "if(bBuffTagStack(10201401,2)<1,true,false)"
+  },
+  {
+    "Id": 10201501,
+    "Value": "if(bGetSkill(1,1,10201501,1) >4,10201505,if(bGetSkill(1,1,10201501,1) >3,10201504,if(bGetSkill(1,1,10201501,1) >2,10201503,if(bGetSkill(1,1,10201501,1) >1,10201502,10201501))))"
+  },
+  {
+    "Id": 10202101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10202201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10202202,
+    "Value": "if(bGetSkill(1,1,10202201,1)>1,true,if(bRand(0,99)>50,true,false))"
+  },
+  {
+    "Id": 10202203,
+    "Value": "2+fnum(10202441)"
+  },
+  {
+    "Id": 10202301,
+    "Value": "bSkillVar(10202301,1)*fnum(1205)"
+  },
+  {
+    "Id": 10202310,
+    "Value": "Switch5(bGetSkill(1,1,10202301,1)-1,10202301,10202302,10202303,10202304,10202305)"
+  },
+  {
+    "Id": 10202311,
+    "Value": "Switch5(bGetSkill(1,1,10202301,1)-1,10202311,10202312,10202313,10202314,10202315)"
+  },
+  {
+    "Id": 10202401,
+    "Value": "bSkillVar(10202401,1)*fnum(1205)"
+  },
+  {
+    "Id": 10202406,
+    "Value": "Switch5(bGetSkill(1,1,10202401,1)-1,10202401,10202402,10202403,10202404,10202405)"
+  },
+  {
+    "Id": 10202411,
+    "Value": "if(bBuffStack(10202411,1)>14,true,false)"
+  },
+  {
+    "Id": 10202421,
+    "Value": "Switch5(bGetSkill(1,1,10202401,1)-1,10202421,10202422,10202422,10202423,10202424)"
+  },
+  {
+    "Id": 10202431,
+    "Value": "Switch5(bGetSkill(1,1,10202401,1)-1,10202431,10202431,10202432,10202432,10202432)"
+  },
+  {
+    "Id": 10202432,
+    "Value": "Switch5(bGetSkill(1,1,10202401,1)-1,10202451,10202451,10202452,10202452,10202452)"
+  },
+  {
+    "Id": 10202441,
+    "Value": "if(bBuffGroupStack(10202440,1)>0,5*fnum(10202442),0)"
+  },
+  {
+    "Id": 10202442,
+    "Value": "if(bBuffGroupStack(10202443,1)>0,1,0)"
+  },
+  {
+    "Id": 10202443,
+    "Value": "if(bBuffGroupStack(10202440,1)>0,1,0)"
+  },
+  {
+    "Id": 10202451,
+    "Value": "if(bBuffTagStack(10202430,1)>0,false,true)"
+  },
+  {
+    "Id": 10202501,
+    "Value": "Switch5(bGetSkill(1,1,10202501,1)-1,10202501,10202502,10202503,10202504,10202505)"
+  },
+  {
+    "Id": 10202502,
+    "Value": "if(bBuffStack(10202511,2)>0,true,false)"
+  },
+  {
+    "Id": 10301101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10301201,
+    "Value": "bSkillVar(0,1)*@atk*(10000+@Cure+#Cured+bSkillVar(0,2)*10000*fnum(10301202))/10000"
+  },
+  {
+    "Id": 10301202,
+    "Value": "if(bShield(2)>0,1,0)"
+  },
+  {
+    "Id": 10301301,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10301311,
+    "Value": "if(bGetSkill(1,1,10301301,1)>1,true,if(bRand(0,99)>50,true,false))"
+  },
+  {
+    "Id": 10301312,
+    "Value": "2+fnum(10202441)"
+  },
+  {
+    "Id": 10301401,
+    "Value": "(bSkillVar(10301401,1)+fnum(10301442)*bSkillVar(10301401,5))*fnum(1204)"
+  },
+  {
+    "Id": 10301402,
+    "Value": "fnum(1201)*(bSkillVar(10301401,3)+fnum(10301442)*bSkillVar(10301401,5))"
+  },
+  {
+    "Id": 10301407,
+    "Value": "if(bGetSkill(1,1,10301401,1)>4,10301405,if(bGetSkill(1,1,10301401,1)>3,10301404,if(bGetSkill(1,1,10301401,1)>2,10301403,if(bGetSkill(1,1,10301401,1)>1,10301402,10301401))))"
+  },
+  {
+    "Id": 10301411,
+    "Value": "if(bGetSkill(1,1,10301401,1)>4,10301415,if(bGetSkill(1,1,10301401,1)>3,10301414,if(bGetSkill(1,1,10301401,1)>2,10301413,if(bGetSkill(1,1,10301401,1)>1,10301412,10301411))))"
+  },
+  {
+    "Id": 10301421,
+    "Value": "if(bGetSkill(1,1,10301401,1)>4,10301425,if(bGetSkill(1,1,10301401,1)>3,10301424,if(bGetSkill(1,1,10301401,1)>2,10301423,if(bGetSkill(1,1,10301401,1)>1,10301422,10301421))))"
+  },
+  {
+    "Id": 10301442,
+    "Value": "if(bShield(2)>0,1,0)"
+  },
+  {
+    "Id": 10301501,
+    "Value": "120/10000*fnum(1204)"
+  },
+  {
+    "Id": 10301502,
+    "Value": "240/10000*fnum(1204)"
+  },
+  {
+    "Id": 10301503,
+    "Value": "360/10000*fnum(1204)"
+  },
+  {
+    "Id": 10301504,
+    "Value": "480/10000*fnum(1204)"
+  },
+  {
+    "Id": 10301505,
+    "Value": "600/10000*fnum(1204)"
+  },
+  {
+    "Id": 10301511,
+    "Value": "if(bGetSkill(1,1,10301501,1)>4,10301505,if(bGetSkill(1,1,10301501,1)>3,10301504,if(bGetSkill(1,1,10301501,1)>2,10301503,if(bGetSkill(1,1,10301501,1)>1,10301502,10301501))))"
+  },
+  {
+    "Id": 10302101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10302201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10302202,
+    "Value": "if(bGetSkill(1,1,10302201,1)>4,10302205,if(bGetSkill(1,1,10302201,1)>3,10302204,if(bGetSkill(1,1,10302201,1)>2,10302203,if(bGetSkill(1,1,10302201,1)>1,10302202,10302201))))"
+  },
+  {
+    "Id": 10302301,
+    "Value": "@atk*(10000+@Cure+#Cured+bBuffStack(10302413,2)*fnum(10302302))/10000*bSkillVar(0,1)"
+  },
+  {
+    "Id": 10302302,
+    "Value": "if(bGetSkill(1,1,10302301,1)>4,1500,if(bGetSkill(1,1,10302301,1)>3,1300,if(bGetSkill(1,1,10302301,1)>2,1100,if(bGetSkill(1,1,10302301,1)>1,900,700))))"
+  },
+  {
+    "Id": 10302401,
+    "Value": "bSkillVar(0,1)*fnum(1201)"
+  },
+  {
+    "Id": 10302402,
+    "Value": "5/100*fnum(1201)"
+  },
+  {
+    "Id": 10302404,
+    "Value": "bBuffStack(10302401,1)"
+  },
+  {
+    "Id": 10302405,
+    "Value": "bIsExtraTurn()"
+  },
+  {
+    "Id": 10302406,
+    "Value": "if(bGetSkill(1,1,10302401,1)>3,10302406,if(bGetSkill(1,1,10302401,1) >1,10302405,10302404))"
+  },
+  {
+    "Id": 10302501,
+    "Value": "if(bGetSkill(1,1,10302501,1)>4,10302505,if(bGetSkill(1,1,10302501,1)>3,10302504,if(bGetSkill(1,1,10302501,1)>2,10302503,if(bGetSkill(1,1,10302501,1)>1,10302502,10302501))))"
+  },
+  {
+    "Id": 10401101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10401201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10401202,
+    "Value": "if(bGetSkill(1,1,10401201,1)>4,10401205,if(bGetSkill(1,1,10401201,1)>3,10401204,if(bGetSkill(1,1,10401201,1)>2,10401203,if(bGetSkill(1,1,10401201,1)>1,10401202,10401201))))"
+  },
+  {
+    "Id": 10401301,
+    "Value": "if(bGetSkill(1,1,10401301,1)>4,10401308,if(bGetSkill(1,1,10401301,1)>3,10401307,if(bGetSkill(1,1,10401301,1)>2,10401306,if(bGetSkill(1,1,10401301,1)>1,10401305,10401304))))"
+  },
+  {
+    "Id": 10401303,
+    "Value": "if(bGetSkill(1,1,10401301,1)>4,10401315,if(bGetSkill(1,1,10401301,1)>3,10401314,if(bGetSkill(1,1,10401301,1)>2,10401313,if(bGetSkill(1,1,10401301,1)>1,10401312,10401311))))"
+  },
+  {
+    "Id": 10401401,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10401402,
+    "Value": "if(bGetSkill(1,1,10401401,1)>3,10401405,if(bGetSkill(1,1,10401401,1)>2,10401404,10401403))"
+  },
+  {
+    "Id": 10401403,
+    "Value": "bBuffGroupStack(10401403,1)"
+  },
+  {
+    "Id": 10401404,
+    "Value": "bBuffStack(10401402,1)"
+  },
+  {
+    "Id": 10401405,
+    "Value": "if(bBuffStack(10401402,1)>0,true,false)"
+  },
+  {
+    "Id": 10401406,
+    "Value": "if(bGetSkill(1,1,10401401,1)>4,true,false)"
+  },
+  {
+    "Id": 10401501,
+    "Value": "if(bGetSkill(1,1,10401501,1)>4,10401505,if(bGetSkill(1,1,10401501,1)>3,10401504,if(bGetSkill(1,1,10401501,1)>2,10401503,if(bGetSkill(1,1,10401501,1)>1,10401502,10401501))))"
+  },
+  {
+    "Id": 10402101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10402201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10402202,
+    "Value": "if(bGetSkill(1,1,10402201,1)>4,10402205,if(bGetSkill(1,1,10402201,1)>3,10402204,if(bGetSkill(1,1,10402201,1)>2,10402203,if(bGetSkill(1,1,10402201,1)>1,10402202,10402201))))"
+  },
+  {
+    "Id": 10402300,
+    "Value": "1/100*#hp"
+  },
+  {
+    "Id": 10402301,
+    "Value": "bSkillVar(10402301,1)*fnum(1101)"
+  },
+  {
+    "Id": 10402302,
+    "Value": "if(bGetSkill(1,1,10402301,1)>4,10402305,if(bGetSkill(1,1,10402301,1)>3,10402304,if(bGetSkill(1,1,10402301,1)>2,10402303,if(bGetSkill(1,1,10402301,1)>1,10402302,10402301))))"
+  },
+  {
+    "Id": 10402401,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10402402,
+    "Value": "if(bGetSkill(1,1,10402401,1)>2,10402402,10402401))"
+  },
+  {
+    "Id": 10402403,
+    "Value": "if(bGetSkill(1,1,10402401,1)>4,10402412,10402411))"
+  },
+  {
+    "Id": 10402404,
+    "Value": "bBuffGroupStack(10402501,2)"
+  },
+  {
+    "Id": 10402405,
+    "Value": "if(bBuffGroupStack(10402501,2)>9,1,0)"
+  },
+  {
+    "Id": 10402406,
+    "Value": "if(bGetSkill(1,1,10402401,1)>3,10402423,if(bGetSkill(1,1,10402401,1)>1,10402422,10402421))"
+  },
+  {
+    "Id": 10402501,
+    "Value": "if(bGetSkill(1,1,10402501,1)>4,10402505,if(bGetSkill(1,1,10402501,1)>3,10402504,if(bGetSkill(1,1,10402501,1)>2,10402503,if(bGetSkill(1,1,10402501,1)>1,10402502,10402501))))"
+  },
+  {
+    "Id": 10402511,
+    "Value": "if(bBuffStack(10402511,1)>9,true,false)"
+  },
+  {
+    "Id": 10501101,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10501201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10501202,
+    "Value": "Switch5(bSkill(1)-1,10501201,10501202,10501203,10501204,10501205)"
+  },
+  {
+    "Id": 10501301,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10501302,
+    "Value": "if(bRand(0,99)>50,1,0)"
+  },
+  {
+    "Id": 10501303,
+    "Value": "if(bGetSkill(1,1,10501301,1)>1,1,fnum(10501302))"
+  },
+  {
+    "Id": 10501400,
+    "Value": "bSkillVar(0,2)*fnum(1101)"
+  },
+  {
+    "Id": 10501401,
+    "Value": "Switch5(bGetSkill(1,1,10501401,1)-1,10501406,10501407,10501408,10501409,10501410)"
+  },
+  {
+    "Id": 10501402,
+    "Value": "Switch5(bGetSkill(1,1,10501401,1)-1,10501401,10501402,10501403,10501404,10501405)"
+  },
+  {
+    "Id": 10501403,
+    "Value": "if(bBuffGroupStack(10501400,2)>0,true,false)"
+  },
+  {
+    "Id": 10501501,
+    "Value": "if(bGetSkill(1,1,10501501,1)>4,10501505,if(bGetSkill(1,1,10501501,1)>3,10501504,if(bGetSkill(1,1,10501501,1)>2,10501503,if(bGetSkill(1,1,10501501,1)>1,10501502,10501501))))"
+  },
+  {
+    "Id": 10601101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10601201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+min($0,5)*fnum(10601202)+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10601202,
+    "Value": "fnum(10601203)*fnum(10601204)"
+  },
+  {
+    "Id": 10601203,
+    "Value": "if(bBuffStack(10601501,1)>0,1,0)"
+  },
+  {
+    "Id": 10601204,
+    "Value": "Switch5(bGetSkill(1,1,10601201,1)-1,100,150,200,250,300)"
+  },
+  {
+    "Id": 10601301,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10601302,
+    "Value": "bSkillVar(0,2)*fnum(1101)"
+  },
+  {
+    "Id": 10601303,
+    "Value": "if(bBuffStack(10601501,1)>0,true,false)"
+  },
+  {
+    "Id": 10601401,
+    "Value": "(bSkillVar(0,2)+fnum(10601403)*bSkillVar(0,4))*fnum(1101)"
+  },
+  {
+    "Id": 10601402,
+    "Value": "if(bBuffStack(10601401,1)>3,true,false)"
+  },
+  {
+    "Id": 10601403,
+    "Value": "if(bBuffStack(10601501,1)>0,1,0)"
+  },
+  {
+    "Id": 10601501,
+    "Value": "if(bGetSkill(1,1,10601501,1)>4,10601506,if(bGetSkill(1,1,10601501,1)>3,10601505,if(bGetSkill(1,1,10601501,1)>2,10601504,if(bGetSkill(1,1,10601501,1)>1,10601503,10601502))))"
+  },
+  {
+    "Id": 10601502,
+    "Value": "if(bBuffGroupStack(10601510,1)<1,true,false)"
+  },
+  {
+    "Id": 10601503,
+    "Value": "bRand(10601511,10601514)"
+  },
+  {
+    "Id": 10601511,
+    "Value": "if(bBuffStack(10601511,1)>0,true,false)"
+  },
+  {
+    "Id": 10601512,
+    "Value": "if(bBuffStack(10601512,1)>0,true,false)"
+  },
+  {
+    "Id": 10601513,
+    "Value": "if(bBuffStack(10601513,1)>0,true,false)"
+  },
+  {
+    "Id": 10601514,
+    "Value": "if(bBuffStack(10601514,1)>0,true,false)"
+  },
+  {
+    "Id": 10901101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10901201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 10901202,
+    "Value": "if(bGetSkill(1,1,10901201,1)>1,true,if(bRand(0,99)>50,true,false))"
+  },
+  {
+    "Id": 10901203,
+    "Value": "2+fnum(10202441)"
+  },
+  {
+    "Id": 10901301,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10901302,
+    "Value": "Switch5(bGetSkill(1,1,10901301,1)-1,10901301,10901302,10901303,10901304,10901305)"
+  },
+  {
+    "Id": 10901401,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10901402,
+    "Value": "bBuffStack(10901401,2)*500+bBuffStack(10901402,2)*600+bBuffStack(10901403,2)*800+bBuffStack(10901404,2)*1000"
+  },
+  {
+    "Id": 10901403,
+    "Value": "Switch5(bGetSkill(1,1,10901401,1)-1,10901401,10901401,10901402,10901403,10901404)"
+  },
+  {
+    "Id": 10901404,
+    "Value": "if(bBuffTagStack(10901400,2)>0,true,false)"
+  },
+  {
+    "Id": 10901405,
+    "Value": "if(bGetSkill(1,1,10901401,1)>1,6+fnum(10202441),4+fnum(10202441))"
+  },
+  {
+    "Id": 10901501,
+    "Value": "Switch5(bGetSkill(1,1,10901501,1)-1,10901511,10901512,10901513,10901514,10901515)"
+  },
+  {
+    "Id": 10902101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 10902201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 10902202,
+    "Value": "if(bGetSkill(1,1,10902201,1)>4,10902205,if(bGetSkill(1,1,10902201,1)>3,10902204,if(bGetSkill(1,1,10902201,1)>2,10902203,if(bGetSkill(1,1,10902201,1)>1,10902202,10902201))))"
+  },
+  {
+    "Id": 10902301,
+    "Value": "bSkillVar(0,1)*fnum(1201)"
+  },
+  {
+    "Id": 10902302,
+    "Value": "fnum(10902303)/10000*fnum(1201)"
+  },
+  {
+    "Id": 10902303,
+    "Value": "if(bGetSkill(1,1,10902301,1)>4,750,if(bGetSkill(1,1,10902301,1)>3,650,if(bGetSkill(1,1,10902301,1)>2,550,if(bGetSkill(1,1,10902301,1)>1,450,350))))"
+  },
+  {
+    "Id": 10902304,
+    "Value": "if(bGetSkill(1,1,10902301,1)>4,10902305,if(bGetSkill(1,1,10902301,1)>3,10902304,if(bGetSkill(1,1,10902301,1)>2,10902303,if(bGetSkill(1,1,10902301,1)>1,10902302,10902301))))"
+  },
+  {
+    "Id": 10902401,
+    "Value": "bSkillVar(0,1)*fnum(1201)"
+  },
+  {
+    "Id": 10902402,
+    "Value": "fnum(10902403)/10000*fnum(1201)"
+  },
+  {
+    "Id": 10902403,
+    "Value": "if(bGetSkill(1,1,10902401,1)>4,400,if(bGetSkill(1,1,10902401,1)>2,300,200))"
+  },
+  {
+    "Id": 10902404,
+    "Value": "if(bBuffStack(10902405,2)>0,true,false)"
+  },
+  {
+    "Id": 10902405,
+    "Value": "if(bGetSkill(1,1,10902401,1)>3,10902408,if(bGetSkill(1,1,10902401,1)>1,10902407,10902406))"
+  },
+  {
+    "Id": 10902406,
+    "Value": "if(bGetSkill(1,1,10902401,1)>4,10902403,if(bGetSkill(1,1,10902401,1)>2,10902402,10902401))"
+  },
+  {
+    "Id": 10902501,
+    "Value": "if(bGetSkill(1,1,10902501,1)>4,10902505,if(bGetSkill(1,1,10902501,1)>3,10902504,if(bGetSkill(1,1,10902501,1)>2,10902503,if(bGetSkill(1,1,10902501,1)>1,10902502,10902501))))"
+  },
+  {
+    "Id": 11001101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11001201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+fnum(11001202)*min($0,5)+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11001202,
+    "Value": "if(bGetSkill(1,1,11001201,1)>4,300,if(bGetSkill(1,1,11001201,1)>3,250,if(bGetSkill(1,1,11001201,1)>2,200,if(bGetSkill(1,1,11001201,1)>1,150,100))))"
+  },
+  {
+    "Id": 11001301,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11001302,
+    "Value": "if(bGetSkill(1,1,11001301,1)>4,11001305,if(bGetSkill(1,1,11001301,1)>3,11001304,if(bGetSkill(1,1,11001301,1)>2,11001303,if(bGetSkill(1,1,11001301,1)>1,11001302,11001301))))"
+  },
+  {
+    "Id": 11001401,
+    "Value": "bSkillVar(0,1)*((10000+fnum(11001402))/10000)*fnum(1101)"
+  },
+  {
+    "Id": 11001402,
+    "Value": "if(bBuffTagStack(11001501,1)>19,2000,if(bBuffTagStack(11001501,1)>14,1500,if(bBuffTagStack(11001501,1)>9,1000,if(bBuffTagStack(11001501,1)>4,500,0))))"
+  },
+  {
+    "Id": 11001404,
+    "Value": "if(bGetSkill(1,1,11001401,1)>4,11001405,if(bGetSkill(1,1,11001401,1)>3,11001404,if(bGetSkill(1,1,11001401,1)>2,11001403,11001402)))"
+  },
+  {
+    "Id": 11001501,
+    "Value": "if(bGetSkill(1,1,11001501,1)>4,11001505,if(bGetSkill(1,1,11001501,1)>3,11001504,if(bGetSkill(1,1,11001501,1)>2,11001503,if(bGetSkill(1,1,11001501,1)>1,11001502,11001501))))"
+  },
+  {
+    "Id": 11001511,
+    "Value": "if(bBuffStack(11001500,1)>9,true,false)"
+  },
+  {
+    "Id": 11101101,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11101201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+200*Ceil(bSkill(1)/10))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11101301,
+    "Value": "bSkillVar(0,1)*@atk*(10000+@Cure+#Cured+bSkillVar(0,3)*10000)/10000"
+  },
+  {
+    "Id": 11101302,
+    "Value": "if(bGetSkill(1,1,11101301,1)>1,1,fnum(11101303))"
+  },
+  {
+    "Id": 11101303,
+    "Value": "if(bRand(0,100)<50,1,0)"
+  },
+  {
+    "Id": 11101401,
+    "Value": "(bSkillVar(0,1)+Switch5(bSkill(1)-1,10,20,30,30,50)*bBuffGroupStack(11101501,1)/10000)*fnum(1201)"
+  },
+  {
+    "Id": 11101501,
+    "Value": "Switch5(bSkill(1)-1,11101501,11101502,11101503,11101504,11101505)"
+  },
+  {
+    "Id": 11101502,
+    "Value": "if(bBuffStack(11101500,1)>bBuffStack(11101506,1),bBuffStack(11101500,1)-bBuffStack(11101506,1),0)"
+  },
+  {
+    "Id": 11101503,
+    "Value": "bBuffStack(11101506,1)"
+  },
+  {
+    "Id": 11201101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11201201,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11201202,
+    "Value": "if(bGetSkill(1,1,11201201,1)>4,11201205,if(bGetSkill(1,1,11201201,1)>3,11201204,if(bGetSkill(1,1,11201201,1)>2,11201203,if(bGetSkill(1,1,11201201,1)>1,11201202,11201201))))"
+  },
+  {
+    "Id": 11201301,
+    "Value": "1/100*#hp"
+  },
+  {
+    "Id": 11201302,
+    "Value": "if(bGetSkill(1,1,11201301,1)>4,11201306,if(bGetSkill(1,1,11201301,1)>3,11201305,if(bGetSkill(1,1,11201301,1)>2,11201304,if(bGetSkill(1,1,11201301,1)>1,11201303,11201302))))"
+  },
+  {
+    "Id": 11201400,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11201401,
+    "Value": "if(bGetSkill(1,1,11201401,1)>3,11201402,if(bGetSkill(1,1,11201401,1)>1,11201401,11201400))"
+  },
+  {
+    "Id": 11201402,
+    "Value": "if(bGetSkill(1,1,11201401,1)>4,11201405,if(bGetSkill(1,1,11201401,1)>2,11201404,11201403))"
+  },
+  {
+    "Id": 11201403,
+    "Value": "3/100*@maxhp"
+  },
+  {
+    "Id": 11201404,
+    "Value": "4/100*@maxhp"
+  },
+  {
+    "Id": 11201405,
+    "Value": "5/100*@maxhp"
+  },
+  {
+    "Id": 11201406,
+    "Value": "if(bBuffStack(11201406,1)>0,true,false)"
+  },
+  {
+    "Id": 11201501,
+    "Value": "if(bGetSkill(1,1,11201501,1)>4,11201505,if(bGetSkill(1,1,11201501,1)>3,11201504,if(bGetSkill(1,1,11201501,1)>2,11201503,if(bGetSkill(1,1,11201501,1)>1,11201502,11201501))))"
+  },
+  {
+    "Id": 11202101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11202201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11202210,
+    "Value": "if(bGetSkill(1,1,11202201,1)>1,true,fnum(11202211))"
+  },
+  {
+    "Id": 11202211,
+    "Value": "if(bRand(0,100)<50,true,false)"
+  },
+  {
+    "Id": 11202221,
+    "Value": "bGetSkill(1,1,11202201,1)"
+  },
+  {
+    "Id": 11202222,
+    "Value": "if(bGetSkill(1,1,11202201,1)>2,1,0)"
+  },
+  {
+    "Id": 11202301,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11202311,
+    "Value": "if(bBuffStack(11202506,2)<1,true,false)"
+  },
+  {
+    "Id": 11202312,
+    "Value": "if(bBuffStack(11202516,2)<1,true,false)"
+  },
+  {
+    "Id": 11202313,
+    "Value": "if(bBuffStack(11202526,2)<1,true,false)"
+  },
+  {
+    "Id": 11202314,
+    "Value": "if(bBuffStack(11202536,2)<1,true,false)"
+  },
+  {
+    "Id": 11202321,
+    "Value": "Switch5(bGetSkill(1,1,11202301,1)-1,11202301,11202302,11202303,11202304,11202305)"
+  },
+  {
+    "Id": 11202401,
+    "Value": "bSkillVar(0,1)*fnum(1101)"
+  },
+  {
+    "Id": 11202402,
+    "Value": "Switch5(bGetSkill(1,1,11202401,1)-1,11202400,11202401,11202402,11202403,11202404)"
+  },
+  {
+    "Id": 11202403,
+    "Value": "Switch5(bGetSkill(1,1,11202401,1)-1,11202421,11202422,11202423,11202424,11202425)"
+  },
+  {
+    "Id": 11202411,
+    "Value": "if(fnum(11202412)*fnum(11202413)>0,true,false)"
+  },
+  {
+    "Id": 11202412,
+    "Value": "if(bBuffGroupStack(11202410,2)<1,1,0)"
+  },
+  {
+    "Id": 11202413,
+    "Value": "if(bBuffGroupStack(11202400,2)>0,1,0)"
+  },
+  {
+    "Id": 11202422,
+    "Value": "if(bBuffStack(11202411,2)>0,true,false)"
+  },
+  {
+    "Id": 11202423,
+    "Value": "if(bBuffStack(11202412,2)>0,true,false)"
+  },
+  {
+    "Id": 11202424,
+    "Value": "if(bBuffStack(11202413,2)>0,true,false)"
+  },
+  {
+    "Id": 11202425,
+    "Value": "if(bBuffStack(11202414,2)>0,true,false)"
+  },
+  {
+    "Id": 11202501,
+    "Value": "if(bGetSkill(1,1,11202501,1)>4,11202505,if(bGetSkill(1,1,11202501,1)>3,11202504,if(bGetSkill(1,1,11202501,1)>2,11202503,if(bGetSkill(1,1,11202501,1)>1,11202502,11202501))))"
+  },
+  {
+    "Id": 11202502,
+    "Value": "if(bGetSkill(1,1,11202501,1)>4,11202515,if(bGetSkill(1,1,11202501,1)>3,11202514,if(bGetSkill(1,1,11202501,1)>2,11202513,if(bGetSkill(1,1,11202501,1)>1,11202512,11202511))))"
+  },
+  {
+    "Id": 11202503,
+    "Value": "if(bGetSkill(1,1,11202501,1)>4,11202525,if(bGetSkill(1,1,11202501,1)>3,11202524,if(bGetSkill(1,1,11202501,1)>2,11202523,if(bGetSkill(1,1,11202501,1)>1,11202522,11202521))))"
+  },
+  {
+    "Id": 11202504,
+    "Value": "if(bGetSkill(1,1,11202501,1)>4,11202535,if(bGetSkill(1,1,11202501,1)>3,11202534,if(bGetSkill(1,1,11202501,1)>2,11202533,if(bGetSkill(1,1,11202501,1)>1,11202532,11202531))))"
+  },
+  {
+    "Id": 11202511,
+    "Value": "if(bGetSkill(1,1,11202501,1)>4,11202555,if(bGetSkill(1,1,11202501,1)>3,11202554,if(bGetSkill(1,1,11202501,1)>2,11202553,if(bGetSkill(1,1,11202501,1)>1,11202552,11202551))))"
+  },
+  {
+    "Id": 11202512,
+    "Value": "if(bBuffStack(11202506,2)*bBuffStack(11202516,2)*bBuffStack(11202526,2)*bBuffStack(11202536,2)>0,true,false)"
+  },
+  {
+    "Id": 11202521,
+    "Value": "if(bBuffStack(11202506,2)>0,true,false)"
+  },
+  {
+    "Id": 11202522,
+    "Value": "if(bBuffStack(11202516,2)>0,true,false)"
+  },
+  {
+    "Id": 11202523,
+    "Value": "if(bBuffStack(11202526,2)>0,true,false)"
+  },
+  {
+    "Id": 11202524,
+    "Value": "if(bBuffStack(11202536,2)>0,true,false)"
+  },
+  {
+    "Id": 11301101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11301201,
+    "Value": "bSkillVar(0,1)*fnum(1201)"
+  },
+  {
+    "Id": 11301202,
+    "Value": "bSkillVar(0,2)*fnum(1201)"
+  },
+  {
+    "Id": 11301203,
+    "Value": "if(bBuffStack(11301403,1)>0,true,false)"
+  },
+  {
+    "Id": 11301301,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11301302,
+    "Value": "if(bRand(1,100)<50,1,0)"
+  },
+  {
+    "Id": 11301303,
+    "Value": "if(bGetSkill(1,1,11301301,1)>1,1,fnum(11301302))"
+  },
+  {
+    "Id": 11301311,
+    "Value": "if($0>1,0,1)"
+  },
+  {
+    "Id": 11301401,
+    "Value": "(bSkillVar(0,1)+fnum(11301412)*bSkillVar(0,2))*fnum(1201)"
+  },
+  {
+    "Id": 11301411,
+    "Value": "if(bBuffStack(11301403,1)>3,true,false)"
+  },
+  {
+    "Id": 11301412,
+    "Value": "if(bBuffGroupStack(11301500,1)*bBuffGroupStack(11301510,1)*bBuffGroupStack(11301520,1)>0,1,0)"
+  },
+  {
+    "Id": 11301501,
+    "Value": "if(bGetSkill(1,1,11301501,1)>4,11301505,if(bGetSkill(1,1,11301501,1)>3,11301504,if(bGetSkill(1,1,11301501,1)>2,11301503,if(bGetSkill(1,1,11301501,1)>1,11301502,11301501))))"
+  },
+  {
+    "Id": 11301502,
+    "Value": "if(bGetSkill(1,1,11301501,1)>4,11301515,if(bGetSkill(1,1,11301501,1)>3,11301514,if(bGetSkill(1,1,11301501,1)>2,11301513,if(bGetSkill(1,1,11301501,1)>1,11301512,11301511))))"
+  },
+  {
+    "Id": 11301503,
+    "Value": "if(bGetSkill(1,1,11301501,1)>4,11301525,if(bGetSkill(1,1,11301501,1)>3,11301524,if(bGetSkill(1,1,11301501,1)>2,11301523,if(bGetSkill(1,1,11301501,1)>1,11301522,11301521))))"
+  },
+  {
+    "Id": 11401101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11401201,
+    "Value": "bSkillVar(11401201,1)*fnum(1101)"
+  },
+  {
+    "Id": 11401202,
+    "Value": "bSkillVar(11401201,2)*fnum(1101)"
+  },
+  {
+    "Id": 11401301,
+    "Value": "if(bGetSkill(1,1,11401301,1)>4,11401305,if(bGetSkill(1,1,11401301,1)>3,11401304,if(bGetSkill(1,1,11401301,1)>2,11401303,if(bGetSkill(1,1,11401301,1)>1,11401302,11401301))))"
+  },
+  {
+    "Id": 11401311,
+    "Value": "if(bBuffStack(11401501,1)<1,1,0)"
+  },
+  {
+    "Id": 11401312,
+    "Value": "if(bBuffStack(11401502,1)<1,1,0)"
+  },
+  {
+    "Id": 11401313,
+    "Value": "if(bBuffStack(11401503,1)<1,1,0)"
+  },
+  {
+    "Id": 11401314,
+    "Value": "if(bBuffStack(11401504,1)<1,1,0)"
+  },
+  {
+    "Id": 11401315,
+    "Value": "if(fnum(11401311)*fnum(11401312)*fnum(11401313)*fnum(11401314)>0,true,false)"
+  },
+  {
+    "Id": 11401321,
+    "Value": "if(bBuffStack(11401501,1)<1,true,false)"
+  },
+  {
+    "Id": 11401322,
+    "Value": "if(bBuffStack(11401502,1)<1,true,false)"
+  },
+  {
+    "Id": 11401323,
+    "Value": "if(bBuffStack(11401503,1)<1,true,false)"
+  },
+  {
+    "Id": 11401324,
+    "Value": "if(bBuffStack(11401504,1)<1,true,false)"
+  },
+  {
+    "Id": 11401401,
+    "Value": "if(bGetSkill(1,1,11401401,1)>4,11401415,if(bGetSkill(1,1,11401401,1)>3,11401414,if(bGetSkill(1,1,11401401,1)>2,11401413,if(bGetSkill(1,1,11401401,1)>1,11401412,11401411))))"
+  },
+  {
+    "Id": 11401402,
+    "Value": "if(bGetSkill(1,1,11401401,1)>4,11401424,if(bGetSkill(1,1,11401401,1)>3,11401423,if(bGetSkill(1,1,11401401,1)>2,11401423,if(bGetSkill(1,1,11401401,1)>1,11401422,11401421))))"
+  },
+  {
+    "Id": 11401403,
+    "Value": "if(bGetSkill(1,1,11401401,1)>2,true,false)"
+  },
+  {
+    "Id": 11401501,
+    "Value": "if(bGetSkill(1,1,11401501,1)>4,11401515,if(bGetSkill(1,1,11401501,1)>3,11401514,if(bGetSkill(1,1,11401501,1)>2,11401513,if(bGetSkill(1,1,11401501,1)>1,11401512,11401511))))"
+  },
+  {
+    "Id": 11701101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 11701201,
+    "Value": "bSkillVar(0,1)*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+bSkillVar(0,3)*10000+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11701202,
+    "Value": "if(bGetSkill(1,1,11701201,1)>1,true,if(bRand(0,99)>50,true,false))"
+  },
+  {
+    "Id": 11701203,
+    "Value": "2+fnum(10202441)"
+  },
+  {
+    "Id": 11701301,
+    "Value": "if(bBuffStack(10050,2)>0,true,false)"
+  },
+  {
+    "Id": 11701302,
+    "Value": "Switch5(bGetSkill(1,1,11701301,1)-1,11701301,11701302,11701303,11701304,11701305)"
+  },
+  {
+    "Id": 11701401,
+    "Value": "$0*bBuffStack(10050,2)*(80+fnum(11701402))/10000*max(bAvgAttribute(bTeam(1,1),3)-#def,10/100*bAvgAttribute(bTeam(1,1),3))*Clamp((10000+(@DamageModify+#HurtModify+@DotModify+#HitByDotModify+fnum(11701404)+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 11701402,
+    "Value": "if(bBuffStack(10050,2)>29,fnum(11701403),0)"
+  },
+  {
+    "Id": 11701403,
+    "Value": "Switch5(bGetSkill(1,1,11701401,1)-1,10,10,20,30,40)"
+  },
+  {
+    "Id": 11701404,
+    "Value": "bBuffStack(10901401,2)*500+bBuffStack(10901402,2)*600+bBuffStack(10901403,2)*800+bBuffStack(10901404,2)*1000"
+  },
+  {
+    "Id": 11701405,
+    "Value": "if(bBuffStack(11701402,2)>0,true,false)"
+  },
+  {
+    "Id": 11701406,
+    "Value": "if(bGetSkill(1,1,11701401,1)>1,true,false)"
+  },
+  {
+    "Id": 11701407,
+    "Value": "if(bBuffGroupStack(10901400,2)>0,true,false)"
+  },
+  {
+    "Id": 11701501,
+    "Value": "if(bBuffStack(11701512,2)>0,true,false)"
+  },
+  {
+    "Id": 11701502,
+    "Value": "Switch5(bGetSkill(1,1,11701501,1)-1,11701501,11701502,11701503,11701504,11701505)"
+  },
+  {
+    "Id": 20103110,
+    "Value": "120/100*fnum(1101)"
+  },
+  {
+    "Id": 20103210,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20103220,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20103410,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 20103411,
+    "Value": "$0*(5/100*#maxhp)"
+  },
+  {
+    "Id": 20103412,
+    "Value": "if(bBuffStack(20103510,1)>4,true,false)"
+  },
+  {
+    "Id": 20203110,
+    "Value": "120/100*fnum(1101)"
+  },
+  {
+    "Id": 20203210,
+    "Value": "100/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(20203510,1)*300+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 20203220,
+    "Value": "8/100*#maxhp"
+  },
+  {
+    "Id": 20203410,
+    "Value": "200/100*fnum(1101)"
+  },
+  {
+    "Id": 20203411,
+    "Value": "if(bBuffStack(20203510,1)>6,true,false)"
+  },
+  {
+    "Id": 20203412,
+    "Value": "if(bBuffStack(20203510,1)>10,true,false)"
+  },
+  {
+    "Id": 20303110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20303210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20303220,
+    "Value": "5/100*@maxhp"
+  },
+  {
+    "Id": 20303410,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 20304110,
+    "Value": "120/100*fnum(1101)"
+  },
+  {
+    "Id": 20304210,
+    "Value": "180/100*fnum(1101)"
+  },
+  {
+    "Id": 20304220,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20304230,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20304410,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20304412,
+    "Value": "30/100*fnum(1101)"
+  },
+  {
+    "Id": 20304413,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20304415,
+    "Value": "500/100*fnum(1101)"
+  },
+  {
+    "Id": 20304416,
+    "Value": "300/100*fnum(1101)"
+  },
+  {
+    "Id": 20304417,
+    "Value": "if(bBuffStack(20304412,2)>0,true,false)"
+  },
+  {
+    "Id": 20304510,
+    "Value": "if(bBuffStack(20304512,1)>29,true,false)"
+  },
+  {
+    "Id": 20304511,
+    "Value": "2/100*@maxhp"
+  },
+  {
+    "Id": 20404110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20404210,
+    "Value": "55/100*fnum(1101)"
+  },
+  {
+    "Id": 20404211,
+    "Value": "15/100*fnum(1101)"
+  },
+  {
+    "Id": 20404220,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20404230,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20404231,
+    "Value": "300/100*@maxhp"
+  },
+  {
+    "Id": 20404410,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 20404411,
+    "Value": "30/100*fnum(1101)"
+  },
+  {
+    "Id": 20404510,
+    "Value": "if(bBuffStack(20404510,1)>3,true,false)"
+  },
+  {
+    "Id": 20404511,
+    "Value": "if(bBuffStack(20404510,1)>6,true,false)"
+  },
+  {
+    "Id": 20404512,
+    "Value": "if(bBuffStack(20404510,1)>7,true,false)"
+  },
+  {
+    "Id": 20108101,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20108201,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 20108301,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 20108401,
+    "Value": "300/100*fnum(1101)"
+  },
+  {
+    "Id": 30101110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30101210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 30101220,
+    "Value": "50/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+5000*bBuffStack(30101221,2))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30101230,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 30101410,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 30101510,
+    "Value": "20/100*#maxhp"
+  },
+  {
+    "Id": 30201110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30201220,
+    "Value": "50/100*fnum(1201)"
+  },
+  {
+    "Id": 30201410,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 30301110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30301210,
+    "Value": "75/100*fnum(1101)"
+  },
+  {
+    "Id": 30301220,
+    "Value": "10/100*fnum(1101)"
+  },
+  {
+    "Id": 30301410,
+    "Value": "80/100*fnum(1101)"
+  },
+  {
+    "Id": 30901530,
+    "Value": "if(bBuffStack(30901531,1)>0,#Def,bDistance())"
+  },
+  {
+    "Id": 30401110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30401220,
+    "Value": "200/100*fnum(1101)"
+  },
+  {
+    "Id": 30401410,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 30401411,
+    "Value": "if(bRand(0,100)>49,1,0)"
+  },
+  {
+    "Id": 30501110,
+    "Value": "100/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(30501510,2)*2000+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30501210,
+    "Value": "150/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(30501510,2)*2000+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30501220,
+    "Value": "200/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(30501510,2)*2000+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30501410,
+    "Value": "200/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(30501510,2)*2000+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30501510,
+    "Value": "10/100*bBuffStack(30501510,2)*$0"
+  },
+  {
+    "Id": 30501511,
+    "Value": "max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@DotModify+#HitByDotModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30502110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30502210,
+    "Value": "75/100*fnum(1101)"
+  },
+  {
+    "Id": 30502211,
+    "Value": "bBuffStack(30502210,2)*10/100*$0"
+  },
+  {
+    "Id": 30502220,
+    "Value": "(150/100+350/100*bBuffStack(30502221,2))*fnum(1101)"
+  },
+  {
+    "Id": 30502410,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30503520,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30503521,
+    "Value": "if(@hp<30/100*@maxhp,true,false)"
+  },
+  {
+    "Id": 30601110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30601210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 30701110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30701210,
+    "Value": "80/100*fnum(1101)"
+  },
+  {
+    "Id": 30701221,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 30701222,
+    "Value": "if(bRand(0,100)>49,1,0)"
+  },
+  {
+    "Id": 30801110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30901110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 30901210,
+    "Value": "80/100*fnum(1101)"
+  },
+  {
+    "Id": 30901220,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 30901410,
+    "Value": "250/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+bBuffStack(30901520,1)*600+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR))/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 30901520,
+    "Value": "if(bBuffStack(30901510,2)>0,true,false)"
+  },
+  {
+    "Id": 31001110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 31001210,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 31001220,
+    "Value": "85/100*fnum(1101)"
+  },
+  {
+    "Id": 31001221,
+    "Value": "(@maxhp-@hp)*10/100"
+  },
+  {
+    "Id": 31001410,
+    "Value": "200/100*fnum(1101)"
+  },
+  {
+    "Id": 31001411,
+    "Value": "300/100*fnum(1101)"
+  },
+  {
+    "Id": 31103110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 31103210,
+    "Value": "#maxhp*10/100"
+  },
+  {
+    "Id": 31103220,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 31103410,
+    "Value": "#maxhp*30/100"
+  },
+  {
+    "Id": 31103411,
+    "Value": "@maxhp*10/100"
+  },
+  {
+    "Id": 31103510,
+    "Value": "#maxhp*5/1000*bBuffStack(31103510,1)"
+  },
+  {
+    "Id": 50102110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50102210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50102220,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50102410,
+    "Value": "@maxhp*10/100"
+  },
+  {
+    "Id": 50102411,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 50303110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50303210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50303211,
+    "Value": "10000000-#Hp"
+  },
+  {
+    "Id": 50303220,
+    "Value": "80/100*fnum(1101)"
+  },
+  {
+    "Id": 50303411,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50303412,
+    "Value": "if(bRand(0,100)<50,1,0)"
+  },
+  {
+    "Id": 50303510,
+    "Value": "min((1-@hp/@maxhp)*3000,3000)"
+  },
+  {
+    "Id": 50303520,
+    "Value": "min(@hp,@maxhp*25/100)"
+  },
+  {
+    "Id": 50303530,
+    "Value": "if(1/100000*@maxhp<@hp,true,false)"
+  },
+  {
+    "Id": 50303531,
+    "Value": "if(bBuffStack(50401520,2)>0,#maxhp*25/100,#maxhp*50/100)"
+  },
+  {
+    "Id": 50401110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50401210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50401220,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50401221,
+    "Value": "@hp*5/100"
+  },
+  {
+    "Id": 50401411,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 50401520,
+    "Value": "#maxhp*(30/100+bBuffStack(50401531,2)*30/100)"
+  },
+  {
+    "Id": 50401521,
+    "Value": "@maxhp*50/100"
+  },
+  {
+    "Id": 50401550,
+    "Value": "if(bReplaceUnitByCid(0,50303,50401551)==#guid,100,1)"
+  },
+  {
+    "Id": 50401551,
+    "Value": "bCustomProperty(0,100,0)"
+  },
+  {
+    "Id": 50603110,
+    "Value": "100/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+$0*500)/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 50603210,
+    "Value": "150/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+$0*500)/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 50603220,
+    "Value": "50/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+$0*500)/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 50603410,
+    "Value": "100/100*max(@atk-#def,10/100*@atk)*Clamp((10000+(@DamageModify+#HurtModify+@SkillModify+#HitBySkillModify+$ADA+$ADR)+$0*500)/10000,25/100,300/100)*(10000+$DA-$DR)/10000"
+  },
+  {
+    "Id": 50703110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50703210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50703220,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 50703410,
+    "Value": "250/100*fnum(1101)"
+  },
+  {
+    "Id": 50703411,
+    "Value": "@maxhp*100/100"
+  },
+  {
+    "Id": 50703412,
+    "Value": "if(bWeaknessPoint(1,0)<1,true,false)"
+  },
+  {
+    "Id": 50803110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50803210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50803211,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 50803220,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 50803410,
+    "Value": "50/100*fnum(1101)"
+  },
+  {
+    "Id": 50803510,
+    "Value": "min((1-@hp/@maxhp)*3000,3000)"
+  },
+  {
+    "Id": 50803511,
+    "Value": "if(bBuffStack(50803511,1)>0,true,false)"
+  },
+  {
+    "Id": 60103110,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 60103210,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 60103220,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 60103230,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 60103410,
+    "Value": "200/100*fnum(1101)*((100-bBuffStack(60103510,2)*50)/100)*((100+bBuffStack(60103511,2)*50)/100)"
+  },
+  {
+    "Id": 60103510,
+    "Value": "bRound()%6*60"
+  },
+  {
+    "Id": 300401,
+    "Value": "Switch5(bGetSkill(1,1,300401,1)-1,300401,300402,300403,300404,300405)"
+  },
+  {
+    "Id": 300501,
+    "Value": "Switch5(bGetSkill(1,1,300501,1)-1,300501,300502,300503,300504,300505)"
+  },
+  {
+    "Id": 300601,
+    "Value": "Switch5(bGetSkill(1,1,300601,1)-1,300601,300602,300603,300604,300605)"
+  },
+  {
+    "Id": 300701,
+    "Value": "Switch5(bGetSkill(1,1,300701,1)-1,300701,300702,300703,300704,300705)"
+  },
+  {
+    "Id": 300801,
+    "Value": "Switch5(bGetSkill(1,1,300801,1)-1,300801,300802,300803,300804,300805)"
+  },
+  {
+    "Id": 300901,
+    "Value": "Switch5(bGetSkill(1,1,300901,1)-1,300901,300902,300903,300904,300905)"
+  },
+  {
+    "Id": 301001,
+    "Value": "Switch5(bGetSkill(1,1,301001,1)-1,301001,301002,301003,301004,301005)"
+  },
+  {
+    "Id": 301101,
+    "Value": "Switch5(bGetSkill(1,1,301101,1)-1,301101,301102,301103,301104,301105)"
+  },
+  {
+    "Id": 301201,
+    "Value": "Switch5(bGetSkill(1,1,301201,1)-1,301201,301202,301203,301204,301205)"
+  },
+  {
+    "Id": 301301,
+    "Value": "Switch5(bGetSkill(1,1,301301,1)-1,301301,301302,301303,301304,301305)"
+  },
+  {
+    "Id": 301401,
+    "Value": "Switch5(bGetSkill(1,1,301401,1)-1,301401,301402,301403,301404,301405)"
+  },
+  {
+    "Id": 301501,
+    "Value": "Switch5(bGetSkill(1,1,301501,1)-1,301501,301502,301503,301504,301505)"
+  },
+  {
+    "Id": 301601,
+    "Value": "Switch5(bGetSkill(1,1,301601,1)-1,301601,301602,301603,301604,301605)"
+  },
+  {
+    "Id": 301701,
+    "Value": "Switch5(bGetSkill(1,1,301701,1)-1,301701,301702,301703,301704,301705)"
+  },
+  {
+    "Id": 301801,
+    "Value": "Switch5(bGetSkill(1,1,301801,1)-1,301801,301802,301803,301804,301805)"
+  },
+  {
+    "Id": 301901,
+    "Value": "Switch5(bGetSkill(1,1,301901,1)-1,301901,301902,301903,301904,301905)"
+  },
+  {
+    "Id": 302001,
+    "Value": "Switch5(bGetSkill(1,1,302001,1)-1,302001,302002,302003,302004,302005)"
+  },
+  {
+    "Id": 302101,
+    "Value": "Switch5(bGetSkill(1,1,302101,1)-1,302101,302102,302103,302104,302105)"
+  },
+  {
+    "Id": 302201,
+    "Value": "Switch5(bGetSkill(1,1,302201,1)-1,302201,302202,302203,302204,302205)"
+  },
+  {
+    "Id": 302301,
+    "Value": "Switch5(bGetSkill(1,1,302301,1)-1,302301,302302,302303,302304,302305)"
+  },
+  {
+    "Id": 302401,
+    "Value": "Switch5(bGetSkill(1,1,302401,1)-1,302401,302402,302403,302404,302405)"
+  },
+  {
+    "Id": 302501,
+    "Value": "Switch5(bGetSkill(1,1,302501,1)-1,302501,302502,302503,302504,302505)"
+  },
+  {
+    "Id": 302502,
+    "Value": "Switch5(bGetSkill(1,1,302501,1)-1,302511,302512,302513,302514,302515)"
+  },
+  {
+    "Id": 302503,
+    "Value": "bBuffGroupStack(302501,1)"
+  },
+  {
+    "Id": 302601,
+    "Value": "Switch5(bGetSkill(1,1,302601,1)-1,302601,302602,302603,302604,302605)"
+  },
+  {
+    "Id": 302602,
+    "Value": "Switch5(bGetSkill(1,1,302601,1)-1,302611,302612,302613,302614,302615)"
+  },
+  {
+    "Id": 302603,
+    "Value": "bBuffGroupStack(302601,1)"
+  },
+  {
+    "Id": 302701,
+    "Value": "Switch5(bGetSkill(1,1,302701,1)-1,302701,302702,302703,302704,302705)"
+  },
+  {
+    "Id": 302702,
+    "Value": "Switch5(bGetSkill(1,1,302701,1)-1,302711,302712,302713,302714,302715)"
+  },
+  {
+    "Id": 302703,
+    "Value": "bBuffGroupStack(302701,1)"
+  },
+  {
+    "Id": 302801,
+    "Value": "Switch5(bGetSkill(1,1,302801,1)-1,302801,302802,302803,302804,302805)"
+  },
+  {
+    "Id": 302901,
+    "Value": "Switch5(bGetSkill(1,1,302901,1)-1,302901,302902,302903,302904,302905)"
+  },
+  {
+    "Id": 302902,
+    "Value": "Switch5(bGetSkill(1,1,302902,1)-1,302911,302912,302913,302914,302915)"
+  },
+  {
+    "Id": 302903,
+    "Value": "bGetSkill(1,1,302901,1)"
+  },
+  {
+    "Id": 303001,
+    "Value": "Switch5(bGetSkill(1,1,303001,1)-1,303001,303002,303003,303004,303005)"
+  },
+  {
+    "Id": 303002,
+    "Value": "bIsExtraTurn()"
+  },
+  {
+    "Id": 303003,
+    "Value": "Switch5(bGetSkill(1,1,303001,1)-1,303011,303012,303013,303014,303015)"
+  },
+  {
+    "Id": 3020301,
+    "Value": "5/100*#maxhp"
+  },
+  {
+    "Id": 3030101,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 3030201,
+    "Value": "150/100*fnum(1101)"
+  },
+  {
+    "Id": 3090101,
+    "Value": "56/100*fnum(1101)"
+  },
+  {
+    "Id": 3090201,
+    "Value": "56/100*fnum(1101)"
+  },
+  {
+    "Id": 3100601,
+    "Value": "100/100*fnum(1101)"
+  },
+  {
+    "Id": 3101101,
+    "Value": "60/100*@atk*(10000+@Cure+#Cured)/10000"
+  }
+]

@@ -1,0 +1,964 @@
+{
+  "packCardsMap": {
+    "1": [
+      1
+    ],
+    "2": [
+      2
+    ],
+    "3": [
+      3
+    ],
+    "101": [
+      101001,
+      101002
+    ],
+    "102": [
+      102001,
+      102002,
+      102003,
+      102004,
+      102005,
+      102006,
+      102007,
+      102008,
+      102009,
+      102010,
+      102011,
+      102012,
+      102013,
+      102014,
+      102015,
+      102016,
+      102017,
+      102018,
+      102019,
+      102020
+    ],
+    "103": [
+      103001,
+      103002,
+      103003,
+      103004,
+      103005,
+      103006,
+      103007,
+      103008,
+      103009,
+      103010,
+      103011
+    ],
+    "10001": [
+      104001
+    ],
+    "10002": [
+      104002
+    ],
+    "10017": [
+      104017
+    ],
+    "201": [
+      201001,
+      201002,
+      201003,
+      201004,
+      201005,
+      201006,
+      201008
+    ],
+    "202": [
+      202001,
+      202002,
+      202003,
+      202004,
+      202005,
+      202006,
+      202007,
+      202008,
+      202009,
+      202010,
+      202011,
+      202012,
+      202013,
+      202014,
+      202015,
+      202016
+    ],
+    "203": [
+      203001,
+      203002,
+      203003,
+      203004,
+      203005,
+      203006
+    ],
+    "20029": [
+      204029
+    ]
+  },
+  "rows": [
+    {
+      "Id": 1,
+      "PackId": 1,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100301,
+      "CardPrefab": "Hero/HeroLotteryRes_10030101",
+      "Resource": [
+        "201008"
+      ]
+    },
+    {
+      "Id": 2,
+      "PackId": 2,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100401,
+      "CardPrefab": "Hero/HeroLotteryRes_10040101",
+      "Resource": [
+        "201010"
+      ]
+    },
+    {
+      "Id": 3,
+      "PackId": 3,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100201,
+      "CardPrefab": "Hero/HeroLotteryRes_10020101",
+      "Resource": [
+        "201004"
+      ]
+    },
+    {
+      "Id": 101001,
+      "PackId": 101,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100302,
+      "CardPrefab": "Hero/HeroLotteryRes_10030201",
+      "Resource": [
+        "201009"
+      ]
+    },
+    {
+      "Id": 101002,
+      "PackId": 101,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100601,
+      "CardPrefab": "Hero/HeroLotteryRes_10060101",
+      "Resource": [
+        "201001"
+      ]
+    },
+    {
+      "Id": 102001,
+      "PackId": 102,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 101101,
+      "CardPrefab": "Hero/HeroLotteryRes_10110101",
+      "Resource": [
+        "201005"
+      ]
+    },
+    {
+      "Id": 102002,
+      "PackId": 102,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100501,
+      "CardPrefab": "Hero/HeroLotteryRes_10050101",
+      "Resource": [
+        "201002"
+      ]
+    },
+    {
+      "Id": 102003,
+      "PackId": 102,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100901,
+      "CardPrefab": "Hero/HeroLotteryRes_10090101",
+      "Resource": [
+        "201007"
+      ]
+    },
+    {
+      "Id": 102004,
+      "PackId": 102,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100201,
+      "CardPrefab": "Hero/HeroLotteryRes_10020101",
+      "Resource": [
+        "201004"
+      ]
+    },
+    {
+      "Id": 102005,
+      "PackId": 102,
+      "ItemId": 310007,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_07",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102006,
+      "PackId": 102,
+      "ItemId": 310008,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_08",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102007,
+      "PackId": 102,
+      "ItemId": 310009,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_09",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102008,
+      "PackId": 102,
+      "ItemId": 310010,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_10",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102009,
+      "PackId": 102,
+      "ItemId": 310011,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_11",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102010,
+      "PackId": 102,
+      "ItemId": 310012,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_12",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102011,
+      "PackId": 102,
+      "ItemId": 310013,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_13",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102012,
+      "PackId": 102,
+      "ItemId": 310014,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_14",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102013,
+      "PackId": 102,
+      "ItemId": 310015,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_15",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102014,
+      "PackId": 102,
+      "ItemId": 310016,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_16",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102015,
+      "PackId": 102,
+      "ItemId": 310017,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_17",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102016,
+      "PackId": 102,
+      "ItemId": 310018,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_18",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102017,
+      "PackId": 102,
+      "ItemId": 310019,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_19",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102018,
+      "PackId": 102,
+      "ItemId": 310020,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_20",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102019,
+      "PackId": 102,
+      "ItemId": 310021,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_21",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 102020,
+      "PackId": 102,
+      "ItemId": 310022,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_22",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 103001,
+      "PackId": 103,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100301,
+      "CardPrefab": "Hero/HeroLotteryRes_10030101",
+      "Resource": [
+        "201008"
+      ]
+    },
+    {
+      "Id": 103002,
+      "PackId": 103,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100401,
+      "CardPrefab": "Hero/HeroLotteryRes_10040101",
+      "Resource": [
+        "201010"
+      ]
+    },
+    {
+      "Id": 103003,
+      "PackId": 103,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 101201,
+      "CardPrefab": "Hero/HeroLotteryRes_10120101",
+      "Resource": [
+        "201011"
+      ]
+    },
+    {
+      "Id": 103004,
+      "PackId": 103,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 101301,
+      "CardPrefab": "Hero/HeroLotteryRes_10130101",
+      "Resource": [
+        "201003"
+      ]
+    },
+    {
+      "Id": 103005,
+      "PackId": 103,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 101001,
+      "CardPrefab": "Hero/HeroLotteryRes_10100101",
+      "Resource": [
+        "201006"
+      ]
+    },
+    {
+      "Id": 103006,
+      "PackId": 103,
+      "ItemId": 310004,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_04",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 103007,
+      "PackId": 103,
+      "ItemId": 310005,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_05",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 103008,
+      "PackId": 103,
+      "ItemId": 310006,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_06",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 103009,
+      "PackId": 103,
+      "ItemId": 310001,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_01",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 103010,
+      "PackId": 103,
+      "ItemId": 310002,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_02",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 103011,
+      "PackId": 103,
+      "ItemId": 310003,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_03",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 104001,
+      "PackId": 10001,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100302,
+      "CardPrefab": "Hero/HeroLotteryRes_10030201",
+      "Resource": [
+        "201009"
+      ]
+    },
+    {
+      "Id": 104002,
+      "PackId": 10002,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 100601,
+      "CardPrefab": "Hero/HeroLotteryRes_10060101",
+      "Resource": [
+        "201001"
+      ]
+    },
+    {
+      "Id": 104017,
+      "PackId": 10017,
+      "ItemId": 0,
+      "ItemNum": 0,
+      "HeroId": 101701,
+      "CardPrefab": "Hero/HeroLotteryRes_10170101",
+      "Resource": [
+        "201017"
+      ]
+    },
+    {
+      "Id": 201001,
+      "PackId": 201,
+      "ItemId": 310023,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_23",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201002,
+      "PackId": 201,
+      "ItemId": 310024,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_24",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201003,
+      "PackId": 201,
+      "ItemId": 310025,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_25",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201004,
+      "PackId": 201,
+      "ItemId": 310026,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_26",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201005,
+      "PackId": 201,
+      "ItemId": 310027,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_27",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201006,
+      "PackId": 201,
+      "ItemId": 310028,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_28",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 201008,
+      "PackId": 201,
+      "ItemId": 310030,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_30",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    },
+    {
+      "Id": 202001,
+      "PackId": 202,
+      "ItemId": 310007,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_07",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202002,
+      "PackId": 202,
+      "ItemId": 310008,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_08",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202003,
+      "PackId": 202,
+      "ItemId": 310009,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_09",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202004,
+      "PackId": 202,
+      "ItemId": 310010,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_10",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202005,
+      "PackId": 202,
+      "ItemId": 310011,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_11",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202006,
+      "PackId": 202,
+      "ItemId": 310012,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_12",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202007,
+      "PackId": 202,
+      "ItemId": 310013,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_13",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202008,
+      "PackId": 202,
+      "ItemId": 310014,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_14",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202009,
+      "PackId": 202,
+      "ItemId": 310015,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_15",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202010,
+      "PackId": 202,
+      "ItemId": 310016,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_16",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202011,
+      "PackId": 202,
+      "ItemId": 310017,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_17",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202012,
+      "PackId": 202,
+      "ItemId": 310018,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_18",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202013,
+      "PackId": 202,
+      "ItemId": 310019,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_19",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202014,
+      "PackId": 202,
+      "ItemId": 310020,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_20",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202015,
+      "PackId": 202,
+      "ItemId": 310021,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_21",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 202016,
+      "PackId": 202,
+      "ItemId": 310022,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_22",
+      "Resource": [
+        "202004",
+        "202005",
+        "202006"
+      ]
+    },
+    {
+      "Id": 203001,
+      "PackId": 203,
+      "ItemId": 310004,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_04",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 203002,
+      "PackId": 203,
+      "ItemId": 310005,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_05",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 203003,
+      "PackId": 203,
+      "ItemId": 310006,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_06",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 203004,
+      "PackId": 203,
+      "ItemId": 310001,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_01",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 203005,
+      "PackId": 203,
+      "ItemId": 310002,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_02",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 203006,
+      "PackId": 203,
+      "ItemId": 310003,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_03",
+      "Resource": [
+        "202007",
+        "202008",
+        "202009"
+      ]
+    },
+    {
+      "Id": 204029,
+      "PackId": 20029,
+      "ItemId": 310029,
+      "ItemNum": 1,
+      "HeroId": 0,
+      "CardPrefab": "Equip/EquipLotteryRes_29",
+      "Resource": [
+        "202001",
+        "202002",
+        "202003"
+      ]
+    }
+  ]
+}

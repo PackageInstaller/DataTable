@@ -1,0 +1,336 @@
+{
+  "challengeTypeMap": {
+    "1001": [
+      1001,
+      1002,
+      1003
+    ],
+    "1002": [
+      2001,
+      2002,
+      2003
+    ],
+    "1003": [
+      3001,
+      3002,
+      3003
+    ],
+    "1004": [
+      4001,
+      4002,
+      4003
+    ],
+    "1005": [
+      5001,
+      5002,
+      5003
+    ],
+    "1006": [
+      6001,
+      6002,
+      6003
+    ]
+  },
+  "rows": [
+    {
+      "Id": 1001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1001,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level01_Monster02.png",
+      "Cost": 10,
+      "Reward": [
+        1,
+        20000
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 501001
+    },
+    {
+      "Id": 1002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1001,
+      "Unlock": 11,
+      "PreLevel": 1001,
+      "Icon": "Challenge_Level01_Monster02.png",
+      "Cost": 11,
+      "Reward": [
+        1,
+        26400
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 501002
+    },
+    {
+      "Id": 1003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1001,
+      "Unlock": 21,
+      "PreLevel": 1002,
+      "Icon": "Challenge_Level01_Monster02.png",
+      "Cost": 12,
+      "Reward": [
+        1,
+        33600
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 501003
+    },
+    {
+      "Id": 2001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1002,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level02_Monster01.png",
+      "Cost": 10,
+      "Reward": [
+        1102,
+        6,
+        1101,
+        13
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 502001
+    },
+    {
+      "Id": 2002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1002,
+      "Unlock": 11,
+      "PreLevel": 2001,
+      "Icon": "Challenge_Level02_Monster01.png",
+      "Cost": 11,
+      "Reward": [
+        1102,
+        8,
+        1101,
+        17
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 502002
+    },
+    {
+      "Id": 2003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1002,
+      "Unlock": 21,
+      "PreLevel": 2002,
+      "Icon": "Challenge_Level02_Monster01.png",
+      "Cost": 12,
+      "Reward": [
+        1102,
+        10,
+        1101,
+        23
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 502003
+    },
+    {
+      "Id": 3001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1003,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level03_Monster01.png",
+      "Cost": 10,
+      "Reward": [
+        1201,
+        125
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 503001
+    },
+    {
+      "Id": 3002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1003,
+      "Unlock": 11,
+      "PreLevel": 3001,
+      "Icon": "Challenge_Level03_Monster01.png",
+      "Cost": 11,
+      "Reward": [
+        1202,
+        138
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 503002
+    },
+    {
+      "Id": 3003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1003,
+      "Unlock": 21,
+      "PreLevel": 3002,
+      "Icon": "Challenge_Level03_Monster01.png",
+      "Cost": 12,
+      "Reward": [
+        1203,
+        150
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 503003
+    },
+    {
+      "Id": 4001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1004,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level04_Monster01.png",
+      "Cost": 10,
+      "Reward": [
+        1501,
+        100
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 504001
+    },
+    {
+      "Id": 4002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1004,
+      "Unlock": 11,
+      "PreLevel": 4001,
+      "Icon": "Challenge_Level04_Monster01.png",
+      "Cost": 11,
+      "Reward": [
+        1501,
+        132
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 504002
+    },
+    {
+      "Id": 4003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1004,
+      "Unlock": 21,
+      "PreLevel": 4002,
+      "Icon": "Challenge_Level04_Monster01.png",
+      "Cost": 12,
+      "Reward": [
+        1501,
+        168
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 504003
+    },
+    {
+      "Id": 5001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1005,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level05_Monster01.png",
+      "Cost": 10,
+      "Reward": [
+        1107,
+        6,
+        1106,
+        13
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 505001
+    },
+    {
+      "Id": 5002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1005,
+      "Unlock": 11,
+      "PreLevel": 5001,
+      "Icon": "Challenge_Level05_Monster01.png",
+      "Cost": 11,
+      "Reward": [
+        1107,
+        8,
+        1106,
+        17
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 505002
+    },
+    {
+      "Id": 5003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1005,
+      "Unlock": 21,
+      "PreLevel": 5002,
+      "Icon": "Challenge_Level05_Monster01.png",
+      "Cost": 12,
+      "Reward": [
+        1107,
+        10,
+        1106,
+        23
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 505003
+    },
+    {
+      "Id": 6001,
+      "Name": "轻松",
+      "Sorting": 1,
+      "ChallengeType": 1006,
+      "Unlock": 5,
+      "PreLevel": 0,
+      "Icon": "Challenge_Level06_Monster01.png",
+      "Cost": 10,
+      "Reward": [
+        1401,
+        2000
+      ],
+      "CombatPower": 1000,
+      "MonsterTeamGroup": 506001
+    },
+    {
+      "Id": 6002,
+      "Name": "普通",
+      "Sorting": 2,
+      "ChallengeType": 1006,
+      "Unlock": 11,
+      "PreLevel": 6001,
+      "Icon": "Challenge_Level06_Monster01.png",
+      "Cost": 11,
+      "Reward": [
+        1401,
+        2640
+      ],
+      "CombatPower": 2000,
+      "MonsterTeamGroup": 506002
+    },
+    {
+      "Id": 6003,
+      "Name": "困难",
+      "Sorting": 3,
+      "ChallengeType": 1006,
+      "Unlock": 21,
+      "PreLevel": 6002,
+      "Icon": "Challenge_Level06_Monster01.png",
+      "Cost": 12,
+      "Reward": [
+        1401,
+        3360
+      ],
+      "CombatPower": 3000,
+      "MonsterTeamGroup": 506003
+    }
+  ]
+}

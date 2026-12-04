@@ -1,0 +1,20 @@
+{
+  "MaleRoleCid": 1000,
+  "FemaleRoleCid": 2000,
+  "rows": [
+    {
+      "Id": 1000,
+      "Gender": 1,
+      "Name": "冒险者",
+      "BustImage": "Translucent/UIHeroBodyImage/Image_Lead_suit_SH_Dress_01_Battle01.png",
+      "HeadImage": "Icon_MainHead_Round/Portrait_player_11.png"
+    },
+    {
+      "Id": 2000,
+      "Gender": 0,
+      "Name": "探索者",
+      "BustImage": "Translucent/UIHeroBodyImage/Image_Lead_suit_SH_Dress_01_Battle01.png",
+      "HeadImage": "Icon_MainHead_Round/Portrait_player_12.png"
+    }
+  ]
+}

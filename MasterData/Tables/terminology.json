@@ -1,0 +1,1644 @@
+[
+  {
+    "Id": 99001,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "战斗名词1",
+    "Describe": "回合结束时受到1次暗蚀层数*攻击力最高的敌方单位15%攻击力的魔法异常伤害，并移除该效果。携带者中范围内的单位施放奥义后，暗蚀的层数+1"
+  },
+  {
+    "Id": 99002,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "战斗名词2",
+    "Describe": "速度降低10%"
+  },
+  {
+    "Id": 10040,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "暗蚀",
+    "Describe": "回合结束时受到1次暗蚀层数*攻击力最高的敌方单位15%攻击力的魔法伤害，并移除该效果"
+  },
+  {
+    "Id": 10050,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "电击",
+    "Describe": "回合结束时触发，使携带者小范围内所有友军受到电击层数*敌人0.8%平均攻击力的雷电异常伤害，本次伤害会根据命中目标的数量进行衰减。可叠加30层，触发后层数减半"
+  },
+  {
+    "Id": 10101401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "反叛",
+    "Describe": "施放反叛者<jokeR>后将获得1次额外行动"
+  },
+  {
+    "Id": 10201401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "审判",
+    "Describe": "本回合每受到1次魔法奥义伤害，受到的魔法伤害+2%，可叠加6层"
+  },
+  {
+    "Id": 10201402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "审判",
+    "Describe": "本回合每受到1次魔法奥义伤害，受到的魔法伤害+3%，可叠加6层"
+  },
+  {
+    "Id": 10201403,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "审判",
+    "Describe": "本回合每受到1次魔法奥义伤害，受到的魔法伤害+4%，可叠加6层"
+  },
+  {
+    "Id": 10202401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "静电力场",
+    "Describe": "中范围内的我方单位雷电异常伤害+5%， 给敌人添加[电击]时，额外添加5层，该效果每个单位每回合只能触发1次"
+  },
+  {
+    "Id": 10202402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "静电力场",
+    "Describe": "中范围内的我方单位雷电异常伤害+10%， 给敌人添加[电击]时，额外添加5层，该效果每个单位每回合只能触发1次"
+  },
+  {
+    "Id": 10302400,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "黄金周",
+    "Describe": "中范围内的我方单位攻击力增加，处于额外行动时，施放的战技视为奥义"
+  },
+  {
+    "Id": 10302401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "黄金周",
+    "Describe": "中范围内的我方单位攻击力+6%，处于额外行动时，施放的战技视为奥义"
+  },
+  {
+    "Id": 10302402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "黄金周",
+    "Describe": "中范围内的我方单位攻击力+8%，处于额外行动时，施放的战技视为奥义"
+  },
+  {
+    "Id": 10302403,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "黄金周",
+    "Describe": "中范围内的我方单位攻击力+10%，处于额外行动时，施放的战技视为奥义"
+  },
+  {
+    "Id": 10401301,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "共情",
+    "Describe": "受到的魔法伤害+10%"
+  },
+  {
+    "Id": 10402300,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害增加。回合开始时触发场地效果，大范围内所有敌人和我方受到1次火焰伤害。"
+  },
+  {
+    "Id": 10402301,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害+6%。回合开始时触发场地效果，大范围内所有敌人受到1次火焰伤害，所有我方受到其1%当前生命值的火焰伤害。"
+  },
+  {
+    "Id": 10402302,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害+7%。回合开始时触发场地效果，大范围内所有敌人受到1次火焰伤害，所有我方受到其1%当前生命值的火焰伤害。"
+  },
+  {
+    "Id": 10402303,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害+8%。回合开始时触发场地效果，大范围内所有敌人受到1次火焰伤害，所有我方受到其1%当前生命值的火焰伤害。"
+  },
+  {
+    "Id": 10402304,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害+9%。回合开始时触发场地效果，大范围内所有敌人受到1次火焰伤害，所有我方受到其1%当前生命值的火焰伤害。"
+  },
+  {
+    "Id": 10402305,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "地面领域",
+    "Describe": "大范围内的敌人受到的火焰伤害+10%。回合开始时触发场地效果，大范围内所有敌人受到1次火焰伤害，所有我方受到其1%当前生命值的火焰伤害。"
+  },
+  {
+    "Id": 10402500,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害增加"
+  },
+  {
+    "Id": 10402501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害+0.3%"
+  },
+  {
+    "Id": 10402502,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害+0.6%"
+  },
+  {
+    "Id": 10402503,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害+0.9%"
+  },
+  {
+    "Id": 10402504,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害+1.2%"
+  },
+  {
+    "Id": 10402505,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "赤焰",
+    "Describe": "受到的火焰伤害+1.5%"
+  },
+  {
+    "Id": 10501401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "大总统之敌",
+    "Describe": "被近战技能攻击时，受到的伤害+10%"
+  },
+  {
+    "Id": 10501402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "大总统之敌",
+    "Describe": "被近战技能攻击时，受到的伤害+15%"
+  },
+  {
+    "Id": 10501403,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "大总统之敌",
+    "Describe": "被近战技能攻击时，受到的伤害+20%"
+  },
+  {
+    "Id": 10501404,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "大总统之敌",
+    "Describe": "被近战技能攻击时，受到的伤害+25%"
+  },
+  {
+    "Id": 10501405,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "大总统之敌",
+    "Describe": "被近战技能攻击时，受到的伤害+30%"
+  },
+  {
+    "Id": 10601401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "心流",
+    "Describe": "伤害+10%"
+  },
+  {
+    "Id": 10601501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "冰心",
+    "Describe": "从相应方向施放技能时消耗冰心，触发技能的强化效果。冰心层数耗尽后，立刻获得3层冰心"
+  },
+  {
+    "Id": 10901401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "魂游九天",
+    "Describe": "受到的[电击]伤害+5%，携带者触发[电击]时额外触发2次，每个单位行动期间只能触发1次，持续2回合"
+  },
+  {
+    "Id": 10901402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "魂游九天",
+    "Describe": "受到的[电击]伤害+6%，携带者触发[电击]时额外触发2次，每个单位行动期间只能触发1次，持续2回合"
+  },
+  {
+    "Id": 10901403,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "魂游九天",
+    "Describe": "受到的[电击]伤害+8%，携带者触发[电击]时额外触发2次，每个单位行动期间只能触发1次，持续2回合"
+  },
+  {
+    "Id": 10901404,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "魂游九天",
+    "Describe": "受到的[电击]伤害+10%，携带者触发[电击]时额外触发2次，每个单位行动期间只能触发1次，持续2回合"
+  },
+  {
+    "Id": 10902401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "救援",
+    "Describe": "受到伤害后，受到未央2%攻击力的治疗，每回合最多触发2次"
+  },
+  {
+    "Id": 10902402,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "救援",
+    "Describe": "受到伤害后，受到未央3%攻击力的治疗，每回合最多触发2次"
+  },
+  {
+    "Id": 10902403,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "救援",
+    "Describe": "受到伤害后，受到未央4%攻击力的治疗，每回合最多触发2次"
+  },
+  {
+    "Id": 11001500,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力增加"
+  },
+  {
+    "Id": 11001501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力+0.2%"
+  },
+  {
+    "Id": 11001502,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力+0.4%"
+  },
+  {
+    "Id": 11001503,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力+0.6%"
+  },
+  {
+    "Id": 11001504,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力+0.8%"
+  },
+  {
+    "Id": 11001505,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "湮灭",
+    "Describe": "攻击力+1%"
+  },
+  {
+    "Id": 11101401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "为欢几何",
+    "Describe": "造成伤害后，伤害+1%。"
+  },
+  {
+    "Id": 11101500,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果提升"
+  },
+  {
+    "Id": 11101501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果+0.2%"
+  },
+  {
+    "Id": 11101502,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果+0.4%"
+  },
+  {
+    "Id": 11101503,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果+0.6%"
+  },
+  {
+    "Id": 11101504,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果+0.8%"
+  },
+  {
+    "Id": 11101505,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "知北游",
+    "Describe": "治疗效果+1%"
+  },
+  {
+    "Id": 11201301,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "守护",
+    "Describe": "受到的伤害-5%，回合开始时受到自身1%当前生命值的伤害，并使最大生命值+3%，可叠加3层，持续3回合"
+  },
+  {
+    "Id": 11201302,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "守护",
+    "Describe": "受到的伤害-5%，回合开始时受到自身1%当前生命值的伤害，并使最大生命值+3.5%，可叠加3层，持续3回合"
+  },
+  {
+    "Id": 11201303,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "守护",
+    "Describe": "受到的伤害-5%，回合开始时受到自身1%当前生命值的伤害，并使最大生命值+4%，可叠加3层，持续3回合"
+  },
+  {
+    "Id": 11201304,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "守护",
+    "Describe": "受到的伤害-5%，回合开始时受到自身1%当前生命值的伤害，并使最大生命值+4.5%，可叠加3层，持续3回合"
+  },
+  {
+    "Id": 11201305,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "守护",
+    "Describe": "受到的伤害-5%，回合开始时受到自身1%当前生命值的伤害，并使最大生命值+5%，可叠加3层，持续3回合"
+  },
+  {
+    "Id": 11202401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒破坏",
+    "Describe": "受到相应方向的近战冰霜伤害时，会被击破"
+  },
+  {
+    "Id": 11202500,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害增加，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11202501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害+2%，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11202502,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害+4%，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11202503,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害+6%，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11202504,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害+8%，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11202505,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "病毒侵蚀",
+    "Describe": "受到相应方向的冰霜伤害+10%，每个方向最多被添加1层"
+  },
+  {
+    "Id": 11301401,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "完美演出",
+    "Describe": "攻击力+10%，持续2回合"
+  },
+  {
+    "Id": 11301500,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果增加"
+  },
+  {
+    "Id": 11301501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果+2%"
+  },
+  {
+    "Id": 11301502,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果+4%"
+  },
+  {
+    "Id": 11301503,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果+6%"
+  },
+  {
+    "Id": 11301504,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果+8%"
+  },
+  {
+    "Id": 11301505,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "柔美舞步",
+    "Describe": "治疗效果+10%"
+  },
+  {
+    "Id": 11301510,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力增加"
+  },
+  {
+    "Id": 11301511,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力+2%"
+  },
+  {
+    "Id": 11301512,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力+4%"
+  },
+  {
+    "Id": 11301513,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力+6%"
+  },
+  {
+    "Id": 11301514,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力+8%"
+  },
+  {
+    "Id": 11301515,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "高贵舞步",
+    "Describe": "防御力+10%"
+  },
+  {
+    "Id": 11301520,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力增加"
+  },
+  {
+    "Id": 11301521,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力+1%"
+  },
+  {
+    "Id": 11301522,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力+2%"
+  },
+  {
+    "Id": 11301523,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力+3%"
+  },
+  {
+    "Id": 11301524,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力+4%"
+  },
+  {
+    "Id": 11301525,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "飒爽舞步",
+    "Describe": "攻击力+5%"
+  },
+  {
+    "Id": 11401501,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "真相",
+    "Describe": "相应方向受到伤害时会被击破"
+  },
+  {
+    "Id": 3010101,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "激活",
+    "Describe": "每次造成伤害后，追加一次10%自身攻击力的伤害"
+  },
+  {
+    "Id": 50303410,
+    "Group": 99,
+    "Sort": 0,
+    "Image": "",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "提线",
+    "Describe": "进行随机移动，且不可释放技能"
+  },
+  {
+    "Id": 1001,
+    "Group": 1,
+    "Sort": 1001,
+    "Image": "1002",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "暗蚀",
+    "Describe": "回合结束时受到1次暗蚀层数*攻击力最高的敌方单位15%攻击力的暗蚀伤害，并移除该效果。携带者中范围内的单位施放奥义后，暗蚀的层数+1"
+  },
+  {
+    "Id": 1002,
+    "Group": 1,
+    "Sort": 1002,
+    "Image": "1003",
+    "IsLock": false,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "极寒",
+    "Describe": "速度降低10%"
+  },
+  {
+    "Id": 1003,
+    "Group": 1,
+    "Sort": 1003,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "点击测试1",
+    "Describe": "技能名词点击测试1"
+  },
+  {
+    "Id": 1004,
+    "Group": 1,
+    "Sort": 1004,
+    "Image": "1003",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "点击测试2",
+    "Describe": "技能名词点击测试2"
+  },
+  {
+    "Id": 1005,
+    "Group": 1,
+    "Sort": 1005,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试1",
+    "Describe": "搜索测试1"
+  },
+  {
+    "Id": 1006,
+    "Group": 1,
+    "Sort": 1006,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试2",
+    "Describe": "搜索测试2"
+  },
+  {
+    "Id": 1007,
+    "Group": 1,
+    "Sort": 1007,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试3",
+    "Describe": "搜索测试3"
+  },
+  {
+    "Id": 1008,
+    "Group": 1,
+    "Sort": 1008,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试4",
+    "Describe": "搜索测试4"
+  },
+  {
+    "Id": 1009,
+    "Group": 1,
+    "Sort": 1009,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试5",
+    "Describe": "搜索测试5"
+  },
+  {
+    "Id": 1010,
+    "Group": 1,
+    "Sort": 1010,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试6",
+    "Describe": "搜索测试6"
+  },
+  {
+    "Id": 1011,
+    "Group": 1,
+    "Sort": 1011,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试7",
+    "Describe": "搜索测试7"
+  },
+  {
+    "Id": 1012,
+    "Group": 1,
+    "Sort": 1012,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      102020001
+    ],
+    "IsHide": true,
+    "Name": "搜索测试8",
+    "Describe": "搜索测试8"
+  },
+  {
+    "Id": 2001,
+    "Group": 2,
+    "Sort": 2001,
+    "Image": "1004",
+    "IsLock": true,
+    "StoryDialogId": [
+      102040001,
+      102090002
+    ],
+    "IsHide": true,
+    "Name": "尤里新篇1或未央新篇2",
+    "Describe": "查看剧情尤里新篇1或未央新篇2解锁"
+  },
+  {
+    "Id": 2002,
+    "Group": 2,
+    "Sort": 2002,
+    "Image": "1001",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "齐格飞",
+    "Describe": "作为骑士精神的典范，被塑造为兼具勇武与仁德的悲剧英雄。"
+  },
+  {
+    "Id": 3001,
+    "Group": 3,
+    "Sort": 3001,
+    "Image": "1002",
+    "IsLock": true,
+    "StoryDialogId": [
+      102040002
+    ],
+    "IsHide": true,
+    "Name": "尤里新篇2",
+    "Describe": "查看剧情尤里新篇2解锁"
+  },
+  {
+    "Id": 3002,
+    "Group": 3,
+    "Sort": 3002,
+    "Image": "1003",
+    "IsLock": true,
+    "StoryDialogId": [
+      102090001
+    ],
+    "IsHide": true,
+    "Name": "未央新篇1",
+    "Describe": "查看剧情未央新篇1解锁"
+  },
+  {
+    "Id": 4001,
+    "Group": 4,
+    "Sort": 4001,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "剧情点击测试1",
+    "Describe": "点我一下点我一下1111111111"
+  },
+  {
+    "Id": 4002,
+    "Group": 4,
+    "Sort": 4002,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "剧情点击测试2",
+    "Describe": "点我一下点我一下22222222点我一下点我一下3333333333点我一下点我一下3333333333"
+  },
+  {
+    "Id": 4003,
+    "Group": 4,
+    "Sort": 4003,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [],
+    "IsHide": true,
+    "Name": "剧情点击测试3",
+    "Describe": "点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333点我一下点我一下3333333333"
+  },
+  {
+    "Id": 10001,
+    "Group": 1,
+    "Sort": 10001,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      1002
+    ],
+    "IsHide": false,
+    "Name": "世卫局",
+    "Describe": "非官方管理组织世界防卫局的简称。成员被授予警探虚衔，行动全凭个人意愿，只要是能将世界导向正面的理念，都可以写进信条。“警探”二字取“警醒世人，探查真相”之意。世卫局人数不明，总部所在地不明，有说只是一个保管着最低限度武器和月石的仓库，从各方面来讲都几乎不可能从外部瓦解。若非说有一个象征的话，那必是创始人卜龙星（被成员们取绰号“老爹”）无疑，追随着他的伟岸背影的成员们凭借一腔热血奔赴各地，致力于摆平犯罪和不公之事，除净社会上的病态，还世人身心健康，可谓是这个黑夜里为数不多的光亮。"
+  },
+  {
+    "Id": 10002,
+    "Group": 2,
+    "Sort": 10002,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      1002
+    ],
+    "IsHide": false,
+    "Name": "利托瑞斯要塞",
+    "Describe": "克雷森特公国境内最大的要塞，是一座现代化大都市。是由魔女之家、旧骑士团和公国联合形成的超大要塞群中最大的一座。"
+  },
+  {
+    "Id": 10003,
+    "Group": 1,
+    "Sort": 10003,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      1002
+    ],
+    "IsHide": false,
+    "Name": "魔女",
+    "Describe": "掌握着古老魔法的神秘族群，魔力储量比一般人更大。旧卢纳时期曾被骑士团狩猎，如今翻案后或融入社会，或在各方要职落脚。"
+  },
+  {
+    "Id": 10004,
+    "Group": 3,
+    "Sort": 10004,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001003
+    ],
+    "IsHide": false,
+    "Name": "王牌",
+    "Describe": "作为我手中强力武器的专属名字。这是一种多段连接枪管，通过旋转部件改变枪膛内蚀刻的魔力回路，从而为子弹附魔实现多种杀伤效果的大杀器。不同于新时代的月石能量，它的原理室依靠直接存储击发魔素的旧时代技术。"
+  },
+  {
+    "Id": 10005,
+    "Group": 3,
+    "Sort": 10005,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001003
+    ],
+    "IsHide": false,
+    "Name": "灵魂协调装置RX",
+    "Describe": "灵魂协调装置RX（Rebirth eXtender）是一种基于百年前卢纳教会失落技术、经改良复刻的灵魂协调与召唤装置。它由两部分组成：一个可变形为手机背壳的便携式罗盘（RX），以及一台位于秘密基地内的主机。并不是所有人都拥有使用它的资质，至少目前没有人能使用它。"
+  },
+  {
+    "Id": 10006,
+    "Group": 1,
+    "Sort": 10006,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001004
+    ],
+    "IsHide": false,
+    "Name": "卢纳教会",
+    "Describe": "分为旧卢纳和新卢纳教会。旧卢纳教会为早年新月大陆的强大教会组织，在教皇艾德里安的领导下拥有绝对的影响力，之后因为教皇阴谋败露，被传说中的英雄阻止，之后教会渐渐衰败。如今新卢纳被最虔诚的一派所控制，他们深信女神期盼着世界的毁灭，为旧时代的教皇正名，认为神所希冀的毁灭有其意义，像是看着潮水从脚踝开始淹没却无处可逃的缓慢苦刑是人在死前必须经历的过程，因此不会自杀但不吝制造身体和精神上的痛苦，渴望能借此连接女神的意志，聆听女神的教诲。那姿态过于崇高，以致一些对生活失去希望之人亦被吸引而纷至沓来。在过去的斗争中，他们抱着矛盾心理销毁了被证实与女神并无关系、却是由前教皇所主导的人偶技术相关成果，禁止对境界的探索，放任境界吞噬大陆。"
+  },
+  {
+    "Id": 10007,
+    "Group": 3,
+    "Sort": 10007,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001004
+    ],
+    "IsHide": false,
+    "Name": "月石",
+    "Describe": "有别于上世纪从境界内取出仅由教团掌握的结晶，新型月石是真正来自月球的石块，同样含有本源能量但是结构有所区别。仅一轻卡车斗大小的整块碎片便造就了数百年前凡纳尔帝国的昌盛，如今更随月瞳崩落而有或大或小更多碎片散落在新月大陆各处。未经加工的月石无法向外供能，需要打孔令其产生拓扑相变，从而释放能量，在月石因能量耗散而自我扭转的过程中，由于孔洞效应引发的状态变化，局部能量会反向传递并凝聚成薄膜以稳定整体结构，这也是要塞防护罩的灵感来源之一。放入引擎时，薄膜被插槽中间的特殊凸起顶开，覆盖至月石表面如丝线般流动，激活内部的能量循环，起到通断开关的作用。"
+  },
+  {
+    "Id": 10008,
+    "Group": 1,
+    "Sort": 10008,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      20010030
+    ],
+    "IsHide": false,
+    "Name": "公司",
+    "Describe": "花园公司，简称公司。世界上最大的生物医疗科技集团，长期收购作为能源的月石，同时研发出了以月石引擎为驱动的大量产品。不受任何政府控制，把月石技术和商品卖往所有国家，某种程度上杜绝某个国家拥有压倒性优势的情况，令世界保持着一种摇摇欲坠的平衡。"
+  },
+  {
+    "Id": 10009,
+    "Group": 3,
+    "Sort": 10009,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      20010030
+    ],
+    "IsHide": false,
+    "Name": "月石引擎",
+    "Describe": "以月石作为能源，加装在由公司推出的各类“商品”中的驱动模块。本质是透过与商品壳体相连的阴刻回路，以魔法般的方式使之按照既定功能运作，因此商品内部并没有机械结构，不知为何能动使得这项技术变得难以复刻。在花园公司向全世界贩卖回路蓝图的当今，已成为维持人类社会运转所必不可少的支撑骨，也是引起掠夺和能源危机的主因。"
+  },
+  {
+    "Id": 10010,
+    "Group": 1,
+    "Sort": 10010,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      20010030
+    ],
+    "IsHide": false,
+    "Name": "红兜帽",
+    "Describe": "历史悠久的暴走族集团，自从公国颁布《禁摩令》之后，本地党羽就窝进冒失小巷，有传言说他们是被更大的势力卸掉轮胎拴上锁链，成为了看门狗。"
+  },
+  {
+    "Id": 10011,
+    "Group": 2,
+    "Sort": 10011,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      20010065
+    ],
+    "IsHide": false,
+    "Name": "海博鲁区",
+    "Describe": "取高速行进（highball）之意命名，发展迅速，符合利托瑞斯体量的大型商业区。在许多角度都看得到相当夸张的花园公司大楼。伦歌尼亚大街的小广场有音乐喷泉，剧院和博物馆（内含天文馆）也不能少。既有能体验一站式购物的综合百货超市月半家，也有分门别类的专卖店满足需求，大小餐饮店更是琳琅满目。公司及其合作伙伴经常要出差，还设有冒险者公会，因此商务酒店和旅馆很多，是人口流动最频繁的区域。"
+  },
+  {
+    "Id": 10012,
+    "Group": 4,
+    "Sort": 10012,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      20010065
+    ],
+    "IsHide": false,
+    "Name": "This girl",
+    "Describe": "“this girl”是数年前在全世界范围流行的都市传说，有许多人不约而同地频繁在梦中见到一名陌生女孩，女孩似乎在求助，但是醒来只记得容貌，先是第一个为此苦恼的人在心理医生根据其描述绘制出该女孩的画像后，其他来看诊的人碰巧瞥见画像就脱口而出自己也曾在梦中见过，觉得有趣的医生将画像上传至网络观察，发现有更多人声称在梦中见过她，于是诞生了“this girl”的都市传说。"
+  },
+  {
+    "Id": 10013,
+    "Group": 4,
+    "Sort": 10013,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001020
+    ],
+    "IsHide": false,
+    "Name": "魔素污染",
+    "Describe": "百年前大地震之后才泄漏的来自境界的本源能量，被解释为魔法元素，过去旧卢纳教会将其定义成女神的馈赠，并利用它开发出了与魔女抗衡的魔法技术。魔素充斥于境界和旷野中。高浓度魔素对人类有害。生物为适应魔素而在体内演化出了存储器官。人类的魔力器官是“无形”的，因此直接暴露在高浓度魔素中会中毒、昏迷乃至死亡，必须依赖月石护符生成的屏障保护。"
+  },
+  {
+    "Id": 10014,
+    "Group": 4,
+    "Sort": 10014,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001020
+    ],
+    "IsHide": false,
+    "Name": "特别能源搜索部",
+    "Describe": "简称“特搜部”，是花园公司组织架构下的一个特殊部门，目的是寻找可以替代月石头的全新能源，当然，这只是明面上的目的。"
+  },
+  {
+    "Id": 10015,
+    "Group": 4,
+    "Sort": 10015,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001030
+    ],
+    "IsHide": false,
+    "Name": "大迷宫",
+    "Describe": "大迷宫：宇宙在无数次大爆炸与大坍缩中永恒循环。每次爆炸生成无数平行世界，而在多元宇宙中心的奇点处，凝成了一座大迷宫，蕴藏巨大的本源之力。该存在于高维空间不断膨胀，势必吞噬所有世界。单个世界坠入后，于迷宫甬道中逐渐被拆解，在其所在纪元完结前，物质、能量与灵魂彼此转化并步入漫长的消化进程，直到最后一个世界回归本源形态，再次重复终结与重生。只有极少的残存灵魂和结晶化能量会以大爆炸的方式进入下一个纪元。"
+  },
+  {
+    "Id": 10016,
+    "Group": 4,
+    "Sort": 10016,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001030
+    ],
+    "IsHide": false,
+    "Name": "魔女境界",
+    "Describe": "又称境界。百年前大地震后，世界各地突然出现诡异的巨木，这些巨木连接着充满魔物和陷阱的无序世界——魔女境界。能够吞噬灵魂，内存魔物。魔女境界与大迷宫是不同时期的叫法。在魔女被正名之后，魔女境界一般称作大迷宫或境界。"
+  },
+  {
+    "Id": 10017,
+    "Group": 4,
+    "Sort": 10017,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001030
+    ],
+    "IsHide": false,
+    "Name": "人偶",
+    "Describe": "从外部获取灵魂，再放入特制的人造胚体制造出的人偶。外表和人无异，适应性良好。最完美的方式，限制是一定要有高强度的灵魂，和能与其构筑契约的人偶师。人偶能够自由进出魔女境界。"
+  },
+  {
+    "Id": 10018,
+    "Group": 4,
+    "Sort": 10018,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001030
+    ],
+    "IsHide": false,
+    "Name": "共鸣驱动",
+    "Describe": "被召唤者统一携带的附件，不属于她们的世界，而是与主角缔结灵魂契约的证明。存封着被召唤者一部分力量，可以通过某种方式解封。"
+  },
+  {
+    "Id": 10019,
+    "Group": 4,
+    "Sort": 10019,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001030
+    ],
+    "IsHide": false,
+    "Name": "灵迹",
+    "Describe": "每位被召唤的少女有且仅有一个灵魂，在被召唤过来后则是对应其人生中不同阶段的灵迹。简单说，不同的灵迹是一个人生命中某个很有代表性的阶段。"
+  },
+  {
+    "Id": 10020,
+    "Group": 1,
+    "Sort": 10020,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001050
+    ],
+    "IsHide": false,
+    "Name": "警探事务所",
+    "Describe": "我被分配到利托瑞斯之后，继承了前任警探的事务所。位于公寓二楼，登记在世卫局某人名下的房产，警探代理。"
+  },
+  {
+    "Id": 10021,
+    "Group": 2,
+    "Sort": 10021,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001050
+    ],
+    "IsHide": false,
+    "Name": "伊特诺区",
+    "Describe": "建立在沙化大海上的新领土，住宅和公寓密集，一楼店面商住混用。承载着诸多烦恼同时也充满活力。高楼之间总有不少让人迷路的小巷，路灯照不到的黑暗中或许有眼睛在窥视。"
+  },
+  {
+    "Id": 10022,
+    "Group": 1,
+    "Sort": 10022,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001085
+    ],
+    "IsHide": false,
+    "Name": "冒险者公会",
+    "Describe": "冒险者聚集的组织。登记成为冒险者后，会在手机内安装一个全球联网的公会卡，用以记录冒险者信息和同步委托数据，也有专为无手机人士准备的实体卡。\n委托一般通过手机收发，内容包括但不限于找宠物、收集资源、讨伐魔物、调解纠纷、送快递等等，新手可以租赁装备，费用从报酬中扣除，有时甚至被套死，为了还款不得不长期从事，这类人多是在社会上无法立足最后沦落至此的局促之人，最后往往在高报酬的危险委托中丧生，若是侥幸完成，将得到指名委托的机会。顾名思义，由公会或出得起大价钱的个人团体向特定冒险者提出的委托，关系到冒险者生涯及声誉。\n集传统公会功能于一体的现代化设施，有可爱的看板娘以及经验丰富的新手教官。若是碰上棘手的委托，不妨在大厅喝杯茶物色队友。"
+  },
+  {
+    "Id": 10023,
+    "Group": 3,
+    "Sort": 10023,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010010
+    ],
+    "IsHide": false,
+    "Name": "月石护符",
+    "Describe": "经过改造的月石能产生中和异常魔素、隔绝辐射的屏障，人类依靠月石屏障在要塞内生存，在外活动则需佩戴内置微型月石引擎的“护符”进行防护。"
+  },
+  {
+    "Id": 10024,
+    "Group": 4,
+    "Sort": 10024,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010020
+    ],
+    "IsHide": false,
+    "Name": "魔物",
+    "Describe": "受魔素影响而异化的生物，体内演化出了能存储和利用魔素的魔力器官，以理智为代价适应了环境。不同于魔物，人类没有演化的时间。有一种说法是，人类的魔力器官为“无形”，或者说人类本身就是一个个大小不均的容器。所以异常魔素只会被无条件接受却难以纳入循环，这使得绝大多数人只要暴露在高浓度辐射中就会迅速失去意识，接着肉体与魔素同化，变成结晶，最后连灵魂也会消散。魔素本质上是意识化的，而包括灵魂在内的一切都会以能量的形式回归本源——大迷宫，其中包含的负面情绪或者说执念与魔素再结合，就诞生了名为“七宗罪”的趋近人形的魔物。"
+  },
+  {
+    "Id": 10025,
+    "Group": 4,
+    "Sort": 10025,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010050
+    ],
+    "IsHide": false,
+    "Name": "月石战争",
+    "Describe": "因为月瞳崩落，导致大量月石落入这个世界，为了争夺这些月石，人们展开了第一次月石战争，国家、教会展开了混战，其中克雷森特在混战中崛起。再这时候还陆续发生战争，参战国表面是国家，实际是国家背后的公司。花园公司也在战争中获得诸多好处。"
+  },
+  {
+    "Id": 10026,
+    "Group": 2,
+    "Sort": 10026,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010050
+    ],
+    "IsHide": false,
+    "Name": "万方区",
+    "Describe": "利托瑞斯要塞内的其中一片区域。过去的老旧厂区，第二次月石大战之前，公司曾为了生产引擎和新药而大量招募世界各地的工人，战后，被政府以改建为由遣散，本地人迁往伊特诺区，失去了家园的外国人则留了下来，为了守住可以回去的地方而展开了漫长的斗争。期间，与这些人取得联系的难民们接二连三地涌入利托瑞斯，逐渐凝聚成一股势力，他们占据早已成为第二故乡的厂区，并且为了表达没有在此之上进一步挤占本地人生存空间的意图，开辟了北侧山谷，不少本地人也加入了支持行列。在制造无数流血和牺牲后，发觉还是咬不动这块骨头——同时开始意识到此处结合外国人所能带来的利益——的政府承认了这些人的努力，正式接纳他们为克雷森特公国的新移民，并取来自各地之意将包括山区在内的厂区划为万方区。"
+  },
+  {
+    "Id": 10027,
+    "Group": 4,
+    "Sort": 10027,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010070
+    ],
+    "IsHide": false,
+    "Name": "世界之瘤",
+    "Describe": "看起来像是死去钙化的肿瘤。其存在会不断吸取大地的养分，并不断恶化周边的魔素环境。其根系难以估算长度，无法以寻常手段铲除。会偶发大范围的魔素潮汐，从而吸引魔物并可能跨时空转移个体。净化后，世界之瘤的外壳会像经过漫长光阴般风化崩溃，露出内部结构上像消波块的巨大结晶体，该晶体被称为 “消波晶块”。"
+  },
+  {
+    "Id": 10028,
+    "Group": 3,
+    "Sort": 10028,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010110
+    ],
+    "IsHide": false,
+    "Name": "传送装置",
+    "Describe": "旧卢纳时期，用于快速将人偶传送至于巨木入口的装置。"
+  },
+  {
+    "Id": 10029,
+    "Group": 1,
+    "Sort": 10029,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      21010150
+    ],
+    "IsHide": false,
+    "Name": "卢纳教团",
+    "Describe": "心由神在，福悦皆罪。如今的卢纳教团，被最虔诚的一派所控制，他们深信女神期盼着世界的毁灭，为旧时代的教皇正名，认为神所希冀的毁灭有其意义，像是看着潮水从脚踝开始淹没却无处可逃的缓慢苦刑是人在死前必须经历的过程，因此不会自杀但不吝制造身体和精神上的痛苦，渴望能借此连接女神的意志，聆听女神的教诲。那姿态过于崇高，以致一些对生活失去希望之人亦被吸引而纷至沓来。在过去的斗争中，他们抱着矛盾心理销毁了被证实与女神并无关系、却是由前教皇所主导的人偶技术相关成果，禁止对境界的探索，放任境界吞噬大陆。现已没有人偶师这个职业。而那些人偶们自然随着或死于非命或寿终正寝的人偶师们一起，以灵魂之态回归到大迷宫之中。"
+  },
+  {
+    "Id": 10030,
+    "Group": 1,
+    "Sort": 10030,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001155
+    ],
+    "IsHide": false,
+    "Name": "圣颂队",
+    "Describe": "将沉溺于机械，提供药物和安乐死业务的花园公司视为必须铲除的邪恶。失去圣都之后，地位最高的大主教订定新的教条。手下有视死如归的武装力量圣颂队，不着铠甲。会一边念诵祈祷文一边进行自杀式攻击，总是伴随令人汗毛倒竖的光景。"
+  },
+  {
+    "Id": 10031,
+    "Group": 1,
+    "Sort": 10031,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001155
+    ],
+    "IsHide": false,
+    "Name": "阿卡狄亚",
+    "Describe": "吉儿专属跑车的名字，拥有花园公司最新的无人驾驶技术，该项技术似乎只有吉儿这辆车有，这辆车也是之前救我时候的那辆车，由于处于测试阶段，因此并不清楚何时批量化投产。"
+  },
+  {
+    "Id": 10032,
+    "Group": 2,
+    "Sort": 10032,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001103
+    ],
+    "IsHide": false,
+    "Name": "新卢纳教堂",
+    "Describe": "并非曾经的卢纳教团第11分教会，而是由内乱中获胜的一派仿佛割席般摒弃过去积累的一切，在另一个方位新建的教堂。外观上，承袭了卢纳一贯的建筑风格，但内在变得十分朴素，只有女神像装点得富丽堂皇，也没有了生错时代的地下基地——如今反而充满落后气息。教会大祭司认为月瞳崩落乃女神传达出不愿再注视地上污秽的启示，为了洗净世人的罪孽，需要像新教义所讲的那样，给予世界一次刻骨铭心的毁灭。这座教堂只作为女神在地上的象征，向渴望通过受苦聆听女神教诲的信徒敞开大门，而成为神职人员后，会被派去屏障外进行巡礼，所以教堂内的神职人员并不多。"
+  },
+  {
+    "Id": 10033,
+    "Group": 1,
+    "Sort": 10033,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      101001120
+    ],
+    "IsHide": false,
+    "Name": "要塞警备团",
+    "Describe": "隶属于公国政府军，政府军代表着克雷森特大公，手握生杀予夺的权力。团长瓦妮拉·杜厄丽思掌权时期，在大街上要是看到端着步枪和月石导杖走在一起的人马，悄悄绕开便是，要塞内估计只有军队这么招摇。万一对上视线，指不定要查你的案底，好让接下来的制裁显得名正言顺。但若是一穷二白，反而能留得一条小命，只是会背上无力承担的债务，过上宛如畜牲被压榨的生活，为了还债再度犯罪的话当场处决，赃物自然不会还给受害者，简直就是给人当枪使，不想死得毫无尊严就去和冒险家们抢夺月石吧，虽然也一样凶多吉少就是了。"
+  },
+  {
+    "Id": 10034,
+    "Group": 4,
+    "Sort": 10034,
+    "Image": "",
+    "IsLock": true,
+    "StoryDialogId": [
+      22040010
+    ],
+    "IsHide": false,
+    "Name": "心之壁",
+    "Describe": "荧光沙漠中的一种特殊墙体，沙之傀儡可以通过控制让其升起或降下，从而改变迷宫内整体的墙体结构。至于其名字的由来，或许可以参考爱娃所说的话。"
+  }
+]

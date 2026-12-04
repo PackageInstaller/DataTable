@@ -1,0 +1,122 @@
+{
+  "Level_ElevatorDuration": 1200,
+  "Level_RotRestoreDelay": 2000,
+  "RoleSoulId": 1001,
+  "FormMaxCount": 20,
+  "FormRegularHeroCount": 4,
+  "FormBenchHeroCount": 0,
+  "FormBenchHeroStartPos": 11,
+  "FormNameMaxLen": 10,
+  "HeroUpLvCostItems": [
+    1101,
+    30,
+    1102,
+    100,
+    1103,
+    300,
+    1104,
+    1000
+  ],
+  "HeroUpLvCostMoney": [
+    1,
+    10
+  ],
+  "MaxHeroAwakenLv": 2,
+  "CollectItemQuest": 2001,
+  "EquipUpLvCostItems": [
+    1106,
+    30,
+    1107,
+    100,
+    1108,
+    300,
+    1109,
+    1000
+  ],
+  "EquipUpLvCostMoney": [
+    1,
+    10
+  ],
+  "MaxHeroEquipColumn": 1,
+  "LimitLvUnlockHeroEquipColumns": [
+    1
+  ],
+  "LimitLvUnlockHeroPetColumn": 1,
+  "PetExpItemCid": 1401,
+  "PetUnlockAttributeSlotCost": [
+    1403
+  ],
+  "PetNameMaxLen": 6,
+  "MainCityRegions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "MainCityCameraDefaultParam": [
+    25.0,
+    7.0
+  ],
+  "MaxQuestTrackCount": 2,
+  "MaxComboRange": 100,
+  "DayHourRange": [
+    6,
+    18
+  ],
+  "FriendParam": [
+    50,
+    20,
+    10,
+    50
+  ],
+  "ChatParam": [
+    500,
+    10,
+    999,
+    1
+  ],
+  "CollectionItemQuest": 2001,
+  "DailyGiveGiftMaxCount": 100,
+  "DefaultMainCityRegionId": 2,
+  "RetroactivelySignInCostItems": [
+    120,
+    1
+  ],
+  "ContinuousSignInQuest": 2002,
+  "PetPopItemCid": 122,
+  "PetRefineItemCid": 1404,
+  "PetEggChallengeCD": 200,
+  "PetIncubateMaxCount": 100,
+  "PetAttrPool1": [
+    2,
+    3,
+    4
+  ],
+  "PetAttrPool2": [
+    18,
+    19,
+    20
+  ],
+  "PetAttrPool3": [
+    12,
+    22,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "DailyDatingMaxCount": 10,
+  "ChangeNameConsumption": [
+    2,
+    50
+  ],
+  "ChangeNameCD": 0,
+  "MailNumLimit": 50,
+  "rows": []
+}

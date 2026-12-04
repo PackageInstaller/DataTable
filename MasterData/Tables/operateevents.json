@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1001,
+    "Name": "扭蛋",
+    "FunctionButton": 1,
+    "FunctionType": 0,
+    "Type": 1,
+    "jumpFunction": 0,
+    "OpenWeekTime": [],
+    "OpenDelayTime": 0,
+    "EndDuration": 0,
+    "CloseDuration": 0
+  },
+  {
+    "Id": 1002,
+    "Name": "投票",
+    "FunctionButton": 1,
+    "FunctionType": 0,
+    "Type": 2,
+    "jumpFunction": 0,
+    "OpenWeekTime": [],
+    "OpenDelayTime": 0,
+    "EndDuration": 0,
+    "CloseDuration": 0
+  },
+  {
+    "Id": 1003,
+    "Name": "签到",
+    "FunctionButton": 1,
+    "FunctionType": 0,
+    "Type": 3,
+    "jumpFunction": 0,
+    "OpenWeekTime": [],
+    "OpenDelayTime": 0,
+    "EndDuration": 0,
+    "CloseDuration": 0
+  },
+  {
+    "Id": 2001,
+    "Name": "世界boss",
+    "FunctionButton": 2,
+    "FunctionType": 10035,
+    "Type": 201,
+    "jumpFunction": 0,
+    "OpenWeekTime": [
+      1
+    ],
+    "OpenDelayTime": 14400,
+    "EndDuration": 590400,
+    "CloseDuration": 604790
+  }
+]

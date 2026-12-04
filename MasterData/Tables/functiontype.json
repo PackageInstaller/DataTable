@@ -1,0 +1,324 @@
+[
+  {
+    "Id": 10001,
+    "Name": "关卡",
+    "LockNotice": "该区域尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10002,
+    "Name": "背包",
+    "LockNotice": "背包尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10003,
+    "Name": "邮件",
+    "LockNotice": "邮件尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10004,
+    "Name": "灵迹列表",
+    "LockNotice": "灵迹列表尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10005,
+    "Name": "灵迹升级",
+    "LockNotice": "灵迹升级尚未解锁",
+    "PreFunctionType": 10004,
+    "IsShow": false
+  },
+  {
+    "Id": 10006,
+    "Name": "灵迹升星",
+    "LockNotice": "灵迹升星尚未解锁",
+    "PreFunctionType": 10004,
+    "IsShow": false
+  },
+  {
+    "Id": 10007,
+    "Name": "灵迹缘轨",
+    "LockNotice": "灵迹缘轨尚未解锁",
+    "PreFunctionType": 10004,
+    "IsShow": true
+  },
+  {
+    "Id": 10008,
+    "Name": "灵迹技能强化",
+    "LockNotice": "灵迹技能强化尚未解锁",
+    "PreFunctionType": 10004,
+    "IsShow": false
+  },
+  {
+    "Id": 10009,
+    "Name": "灵迹整备",
+    "LockNotice": "灵迹整备尚未解锁",
+    "PreFunctionType": 10004,
+    "IsShow": false
+  },
+  {
+    "Id": 10010,
+    "Name": "编队",
+    "LockNotice": "编队尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10011,
+    "Name": "商城",
+    "LockNotice": "商城尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10012,
+    "Name": "蕴灵",
+    "LockNotice": "蕴灵尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10013,
+    "Name": "绊影（宠物）",
+    "LockNotice": "绊影尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10014,
+    "Name": "任务",
+    "LockNotice": "任务尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10015,
+    "Name": "主线任务",
+    "LockNotice": "主线任务尚未解锁",
+    "PreFunctionType": 10014,
+    "IsShow": false
+  },
+  {
+    "Id": 10016,
+    "Name": "支线任务",
+    "LockNotice": "支线任务尚未解锁",
+    "PreFunctionType": 10014,
+    "IsShow": false
+  },
+  {
+    "Id": 10017,
+    "Name": "成就任务",
+    "LockNotice": "成就任务尚未解锁",
+    "PreFunctionType": 10014,
+    "IsShow": false
+  },
+  {
+    "Id": 10018,
+    "Name": "活动任务",
+    "LockNotice": "活动任务尚未解锁",
+    "PreFunctionType": 10014,
+    "IsShow": false
+  },
+  {
+    "Id": 10019,
+    "Name": "开启大地图",
+    "LockNotice": "地图尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10020,
+    "Name": "地图传送",
+    "LockNotice": "地图传送尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10021,
+    "Name": "主城",
+    "LockNotice": "主城尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10022,
+    "Name": "好友",
+    "LockNotice": "好友尚未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10023,
+    "Name": "收集物",
+    "LockNotice": "收集物未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10024,
+    "Name": "灵魂回忆",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10028,
+    "IsShow": false
+  },
+  {
+    "Id": 10025,
+    "Name": "灵魂送礼",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10028,
+    "IsShow": false
+  },
+  {
+    "Id": 10026,
+    "Name": "灵魂新篇",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10028,
+    "IsShow": false
+  },
+  {
+    "Id": 10027,
+    "Name": "抽卡（祈愿）",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10028,
+    "Name": "相伴功能",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10029,
+    "Name": "试炼入口（公会入口）",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10030,
+    "Name": "签到",
+    "LockNotice": "签到未解锁功能",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10031,
+    "Name": "爬塔功能",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10029,
+    "IsShow": false
+  },
+  {
+    "Id": 10032,
+    "Name": "挑战功能（试炼）",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10029,
+    "IsShow": false
+  },
+  {
+    "Id": 10033,
+    "Name": "宠物蛋挑战",
+    "LockNotice": "未解锁功能",
+    "PreFunctionType": 10029,
+    "IsShow": false
+  },
+  {
+    "Id": 10034,
+    "Name": "日常任务",
+    "LockNotice": "日常任务功能未解锁",
+    "PreFunctionType": 10015,
+    "IsShow": false
+  },
+  {
+    "Id": 10035,
+    "Name": "世界boss",
+    "LockNotice": "",
+    "PreFunctionType": 10029,
+    "IsShow": false
+  },
+  {
+    "Id": 10036,
+    "Name": "约会",
+    "LockNotice": "约会未解锁",
+    "PreFunctionType": 10028,
+    "IsShow": false
+  },
+  {
+    "Id": 10037,
+    "Name": "名词档案",
+    "LockNotice": "名词档案未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10038,
+    "Name": "家园",
+    "LockNotice": "",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10039,
+    "Name": "通行证",
+    "LockNotice": "通行证未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10040,
+    "Name": "档案",
+    "LockNotice": "档案尚未未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  },
+  {
+    "Id": 10041,
+    "Name": "灵迹档案",
+    "LockNotice": "灵迹档案未解锁档案",
+    "PreFunctionType": 10040,
+    "IsShow": false
+  },
+  {
+    "Id": 10042,
+    "Name": "魔物档案",
+    "LockNotice": "魔物档案未解锁档案",
+    "PreFunctionType": 10040,
+    "IsShow": false
+  },
+  {
+    "Id": 10043,
+    "Name": "剧情回顾",
+    "LockNotice": "剧情回顾未解锁档案",
+    "PreFunctionType": 10040,
+    "IsShow": false
+  },
+  {
+    "Id": 10044,
+    "Name": "人物档案",
+    "LockNotice": "任务档案未解锁档案",
+    "PreFunctionType": 10040,
+    "IsShow": false
+  },
+  {
+    "Id": 10045,
+    "Name": "CG瞬间",
+    "LockNotice": "CG瞬间未解锁档案",
+    "PreFunctionType": 10040,
+    "IsShow": false
+  },
+  {
+    "Id": 10046,
+    "Name": "短信",
+    "LockNotice": "短信功能未解锁",
+    "PreFunctionType": 0,
+    "IsShow": false
+  }
+]

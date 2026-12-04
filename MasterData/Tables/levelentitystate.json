@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Remark": "",
+    "AnimAction": [
+      1001,
+      1002
+    ],
+    "ActionDuration": [
+      5000,
+      5000
+    ],
+    "InitialState": 0,
+    "ElapsedTimeOnInit": 2000
+  },
+  {
+    "Id": 2,
+    "Remark": "",
+    "AnimAction": [
+      1001,
+      1002
+    ],
+    "ActionDuration": [
+      1000,
+      1000
+    ],
+    "InitialState": 0,
+    "ElapsedTimeOnInit": 2000
+  },
+  {
+    "Id": 3,
+    "Remark": "",
+    "AnimAction": [
+      1001,
+      1002
+    ],
+    "ActionDuration": [
+      5000,
+      5000
+    ],
+    "InitialState": 0,
+    "ElapsedTimeOnInit": 2000
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1001,
+    "Name": "经典",
+    "Sort": 1001,
+    "Prefab": "PlayerBusinessCard_Default.prefab",
+    "Image": "Icon_PlayerBusinessCard_01.png",
+    "IsLock": false,
+    "LockDesc": "尚未解锁",
+    "IsShow": true
+  },
+  {
+    "Id": 1002,
+    "Name": "敬请期待",
+    "Sort": 1002,
+    "Prefab": "PlayerBusinessCard_01.prefab",
+    "Image": "Icon_PlayerBusinessCard_02.png",
+    "IsLock": true,
+    "LockDesc": "尚未解锁",
+    "IsShow": false
+  },
+  {
+    "Id": 1003,
+    "Name": "敬请期待",
+    "Sort": 1003,
+    "Prefab": "PlayerBusinessCard_01.prefab",
+    "Image": "Icon_PlayerBusinessCard_02.png",
+    "IsLock": true,
+    "LockDesc": "尚未解锁",
+    "IsShow": false
+  },
+  {
+    "Id": 1004,
+    "Name": "敬请期待",
+    "Sort": 1004,
+    "Prefab": "PlayerBusinessCard_01.prefab",
+    "Image": "Icon_PlayerBusinessCard_02.png",
+    "IsLock": true,
+    "LockDesc": "尚未解锁",
+    "IsShow": false
+  },
+  {
+    "Id": 1005,
+    "Name": "敬请期待",
+    "Sort": 1005,
+    "Prefab": "PlayerBusinessCard_01.prefab",
+    "Image": "Icon_PlayerBusinessCard_02.png",
+    "IsLock": true,
+    "LockDesc": "活动获取",
+    "IsShow": false
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "Id": 1,
+    "Name": "通用-测试场景",
+    "Desc": "通用-测试场景",
+    "Regions": [
+      1001,
+      1002,
+      1003
+    ],
+    "ResetOnLeave": false
+  },
+  {
+    "Id": 2,
+    "Name": "通用-美术用测试场景",
+    "Desc": "通用-美术用测试场景",
+    "Regions": [
+      90001,
+      90002,
+      90003,
+      90004,
+      90005
+    ],
+    "ResetOnLeave": true
+  },
+  {
+    "Id": 100,
+    "Name": "冒失小巷",
+    "Desc": "平凡的序章地图",
+    "Regions": [
+      10001,
+      10402,
+      10403
+    ],
+    "ResetOnLeave": false
+  },
+  {
+    "Id": 101,
+    "Name": "序章-北方废墟森林",
+    "Desc": "平凡的序章地图1",
+    "Regions": [
+      10102,
+      10101
+    ],
+    "ResetOnLeave": false
+  },
+  {
+    "Id": 102,
+    "Name": "序章-荧光沙漠",
+    "Desc": "平凡的序章地图2",
+    "Regions": [
+      10201,
+      10202
+    ],
+    "ResetOnLeave": false
+  },
+  {
+    "Id": 104,
+    "Name": "间章-聚散不由路",
+    "Desc": "间章-聚散不由路",
+    "Regions": [
+      10401
+    ],
+    "ResetOnLeave": false
+  }
+]

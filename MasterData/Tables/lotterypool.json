@@ -1,0 +1,82 @@
+[
+  {
+    "Id": 1,
+    "SPPack": 101,
+    "SPPackPercentage": 1.0,
+    "OtherPacks": [
+      102,
+      103
+    ],
+    "OtherPackWeights": [
+      9,
+      90
+    ],
+    "InsureTimes": 80
+  },
+  {
+    "Id": 2,
+    "SPPack": 201,
+    "SPPackPercentage": 1.0,
+    "OtherPacks": [
+      202,
+      203
+    ],
+    "OtherPackWeights": [
+      9,
+      90
+    ],
+    "InsureTimes": 80
+  },
+  {
+    "Id": 3,
+    "SPPack": 2,
+    "SPPackPercentage": 0.0,
+    "OtherPacks": [
+      203
+    ],
+    "OtherPackWeights": [
+      100
+    ],
+    "InsureTimes": 10
+  },
+  {
+    "Id": 4,
+    "SPPack": 3,
+    "SPPackPercentage": 100.0,
+    "OtherPacks": [
+      3
+    ],
+    "OtherPackWeights": [
+      0
+    ],
+    "InsureTimes": 10
+  },
+  {
+    "Id": 10003,
+    "SPPack": 10017,
+    "SPPackPercentage": 1.0,
+    "OtherPacks": [
+      102,
+      103
+    ],
+    "OtherPackWeights": [
+      9,
+      90
+    ],
+    "InsureTimes": 80
+  },
+  {
+    "Id": 20003,
+    "SPPack": 20029,
+    "SPPackPercentage": 1.0,
+    "OtherPacks": [
+      202,
+      203
+    ],
+    "OtherPackWeights": [
+      9,
+      90
+    ],
+    "InsureTimes": 80
+  }
+]

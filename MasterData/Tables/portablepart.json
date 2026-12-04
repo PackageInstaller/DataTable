@@ -1,0 +1,270 @@
+{
+  "portablItemPartMap": {
+    "700001": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5
+    },
+    "700100": {
+      "1": 6,
+      "2": 7,
+      "3": 8,
+      "4": 9,
+      "5": 10
+    },
+    "700200": {
+      "1": 11,
+      "2": 12,
+      "3": 13,
+      "4": 14,
+      "5": 15
+    },
+    "91100000": {
+      "1": 91100000,
+      "5": 91100004
+    },
+    "91100001": {
+      "2": 91100001
+    },
+    "91100002": {
+      "3": 91100002
+    },
+    "91100003": {
+      "4": 91100003
+    }
+  },
+  "rows": [
+    {
+      "Id": 1,
+      "ItemId": 700001,
+      "PartId": 1,
+      "AddService": [
+        3602624
+      ],
+      "RemoveService": [
+        3602302
+      ],
+      "UseService": [
+        3602611
+      ],
+      "Name": "打光v2.0",
+      "Describe": "闪光灯滤片智能控制台，可开关照明模式。\n2.0版本新功能：可以改变频谱发出特别的光。",
+      "Icon": "Icon_Item/Item_Icon_Protable_LightAPP2.png"
+    },
+    {
+      "Id": 2,
+      "ItemId": 700001,
+      "PartId": 2,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 3,
+      "ItemId": 700001,
+      "PartId": 3,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 4,
+      "ItemId": 700001,
+      "PartId": 4,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 5,
+      "ItemId": 700001,
+      "PartId": 5,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 6,
+      "ItemId": 700100,
+      "PartId": 1,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 7,
+      "ItemId": 700100,
+      "PartId": 2,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 8,
+      "ItemId": 700100,
+      "PartId": 3,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 9,
+      "ItemId": 700100,
+      "PartId": 4,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 10,
+      "ItemId": 700100,
+      "PartId": 5,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 11,
+      "ItemId": 700200,
+      "PartId": 1,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 12,
+      "ItemId": 700200,
+      "PartId": 2,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 13,
+      "ItemId": 700200,
+      "PartId": 3,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 14,
+      "ItemId": 700200,
+      "PartId": 4,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 15,
+      "ItemId": 700200,
+      "PartId": 5,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 91100000,
+      "ItemId": 91100000,
+      "PartId": 1,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "测试-生成实体",
+      "Describe": "测试-生成实体",
+      "Icon": "Icon_Item/Item_Icon_MazeTask_YGSM_SquidShell.png"
+    },
+    {
+      "Id": 91100001,
+      "ItemId": 91100001,
+      "PartId": 2,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    },
+    {
+      "Id": 91100002,
+      "ItemId": 91100002,
+      "PartId": 3,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [
+        6392427
+      ],
+      "Name": "",
+      "Describe": "",
+      "Icon": "Icon_Item/Item_Icon_MazeTask_FXSL_Sliding.png"
+    },
+    {
+      "Id": 91100003,
+      "ItemId": 91100003,
+      "PartId": 4,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [
+        6392549
+      ],
+      "Name": "",
+      "Describe": "",
+      "Icon": "Icon_Item/Item_Icon_MazeTask_FXSL_Sliding.png"
+    },
+    {
+      "Id": 91100004,
+      "ItemId": 91100000,
+      "PartId": 5,
+      "AddService": [],
+      "RemoveService": [],
+      "UseService": [],
+      "Name": "",
+      "Describe": "",
+      "Icon": ""
+    }
+  ]
+}

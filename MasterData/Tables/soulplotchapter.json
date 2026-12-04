@@ -1,0 +1,1959 @@
+{
+  "GroupIdMap": {
+    "10200": [
+      1020001,
+      1020002,
+      1020003,
+      1020004
+    ],
+    "10201": [
+      1020101,
+      1020102,
+      1020103,
+      1020104,
+      1020105,
+      1020106
+    ],
+    "10300": [
+      1030001,
+      1030002,
+      1030003
+    ],
+    "10301": [
+      1030101,
+      1030102,
+      1030103
+    ],
+    "10302": [
+      1030201,
+      1030202,
+      1030203
+    ],
+    "10400": [
+      1040001,
+      1040002,
+      1040003,
+      1040004
+    ],
+    "10401": [
+      1040101,
+      1040102,
+      1040103,
+      1040104,
+      1040105,
+      1040106
+    ],
+    "10500": [
+      1050001,
+      1050002,
+      1050003
+    ],
+    "10501": [
+      1050101,
+      1050102,
+      1050103
+    ],
+    "10600": [
+      1060001,
+      1060002,
+      1060003
+    ],
+    "10601": [
+      1060101,
+      1060102,
+      1060103
+    ],
+    "10900": [
+      1090001,
+      1090002,
+      1090003,
+      1090004
+    ],
+    "10901": [
+      1090101,
+      1090102,
+      1090103,
+      1090104,
+      1090105,
+      1090106
+    ],
+    "11000": [
+      1100001,
+      1100002,
+      1100003,
+      1100004
+    ],
+    "11001": [
+      1100101,
+      1100102,
+      1100103,
+      1100104,
+      1100105,
+      1100106
+    ],
+    "11100": [
+      1110001,
+      1110002,
+      1110003,
+      1110004
+    ],
+    "11101": [
+      1110101,
+      1110102,
+      1110103,
+      1110104,
+      1110105,
+      1110106
+    ],
+    "11200": [
+      1120001,
+      1120002,
+      1120003,
+      1120004
+    ],
+    "11201": [
+      1120101,
+      1120102,
+      1120103,
+      1120104,
+      1120105,
+      1120106
+    ],
+    "11300": [
+      1130001,
+      1130002,
+      1130003,
+      1130004
+    ],
+    "11301": [
+      1130101,
+      1130102,
+      1130103,
+      1130104,
+      1130105,
+      1130106
+    ]
+  },
+  "rows": [
+    {
+      "Id": 1020001,
+      "ChapterName": "第一幕",
+      "Name": "奇怪的委托人",
+      "SoulPlotGroupId": 10200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020002,
+      "ChapterName": "第二幕",
+      "Name": "内衣大盗？！",
+      "SoulPlotGroupId": 10200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102020002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020003,
+      "ChapterName": "第三幕",
+      "Name": "犯罪侧写",
+      "SoulPlotGroupId": 10200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102020003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020004,
+      "ChapterName": "第四幕",
+      "Name": "咎由自取",
+      "SoulPlotGroupId": 10200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102020004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020101,
+      "ChapterName": "第一幕",
+      "Name": "星蚀的回忆复现",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020102,
+      "ChapterName": "第二幕",
+      "Name": "已知宇宙的题辞",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020103,
+      "ChapterName": "第三幕",
+      "Name": "永昼机关的悖论",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020104,
+      "ChapterName": "第四幕",
+      "Name": "残响少女的八音盒",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020105,
+      "ChapterName": "第五幕",
+      "Name": "星辰盗窃的薛定谔",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1020106,
+      "ChapterName": "第六幕",
+      "Name": "宇宙创生的观测者",
+      "SoulPlotGroupId": 10201,
+      "NeedHeroLevel": [
+        100201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102020106,
+      "QuestId": 0,
+      "PlotReward": [
+        10020102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030001,
+      "ChapterName": "第一幕",
+      "Name": "喻明瞳新篇0章节a",
+      "SoulPlotGroupId": 10300,
+      "NeedHeroLevel": [
+        0,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030002,
+      "ChapterName": "第二幕",
+      "Name": "喻明瞳新篇0章节b",
+      "SoulPlotGroupId": 10300,
+      "NeedHeroLevel": [
+        0,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030003,
+      "ChapterName": "第三幕",
+      "Name": "喻明瞳新篇0章节c",
+      "SoulPlotGroupId": 10300,
+      "NeedHeroLevel": [
+        0,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030101,
+      "ChapterName": "第一幕",
+      "Name": "喻明瞳新篇1章节a",
+      "SoulPlotGroupId": 10301,
+      "NeedHeroLevel": [
+        100301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030102,
+      "ChapterName": "第二幕",
+      "Name": "喻明瞳新篇1章节b",
+      "SoulPlotGroupId": 10301,
+      "NeedHeroLevel": [
+        100301,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030103,
+      "ChapterName": "第三幕",
+      "Name": "喻明瞳新篇1章节c",
+      "SoulPlotGroupId": 10301,
+      "NeedHeroLevel": [
+        100301,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030201,
+      "ChapterName": "第一幕",
+      "Name": "喻明瞳新篇2章节a",
+      "SoulPlotGroupId": 10302,
+      "NeedHeroLevel": [
+        100302,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030202,
+      "ChapterName": "第二幕",
+      "Name": "喻明瞳新篇2章节b",
+      "SoulPlotGroupId": 10302,
+      "NeedHeroLevel": [
+        100302,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1030203,
+      "ChapterName": "第三幕",
+      "Name": "喻明瞳新篇2章节c",
+      "SoulPlotGroupId": 10302,
+      "NeedHeroLevel": [
+        100302,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        10030102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040001,
+      "ChapterName": "第一幕",
+      "Name": "遗愿清单",
+      "SoulPlotGroupId": 10400,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102040001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040002,
+      "ChapterName": "第二幕",
+      "Name": "来组乐队吧",
+      "SoulPlotGroupId": 10400,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102040002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040003,
+      "ChapterName": "第三幕",
+      "Name": "树里",
+      "SoulPlotGroupId": 10400,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102040003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040004,
+      "ChapterName": "第四幕",
+      "Name": "嘶吼吧",
+      "SoulPlotGroupId": 10400,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102040004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040101,
+      "ChapterName": "第一幕",
+      "Name": "airi的新消息",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040102,
+      "ChapterName": "第二幕",
+      "Name": "打工",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040103,
+      "ChapterName": "第三幕",
+      "Name": "女仆游离子",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040104,
+      "ChapterName": "第四幕",
+      "Name": "音乐的堡垒",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040105,
+      "ChapterName": "第五幕",
+      "Name": "跨越时间的合奏",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1040106,
+      "ChapterName": "第六幕",
+      "Name": "那些划过夜空的星星",
+      "SoulPlotGroupId": 10401,
+      "NeedHeroLevel": [
+        100401,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102040106,
+      "QuestId": 0,
+      "PlotReward": [
+        10040102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050001,
+      "ChapterName": "第一幕",
+      "Name": "千里好新篇0章节a",
+      "SoulPlotGroupId": 10500,
+      "NeedHeroLevel": [
+        0,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050002,
+      "ChapterName": "第二幕",
+      "Name": "千里好新篇0章节b",
+      "SoulPlotGroupId": 10500,
+      "NeedHeroLevel": [
+        0,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050003,
+      "ChapterName": "第三幕",
+      "Name": "千里好新篇0章节c",
+      "SoulPlotGroupId": 10500,
+      "NeedHeroLevel": [
+        0,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050101,
+      "ChapterName": "第一幕",
+      "Name": "千里好新篇1章节a",
+      "SoulPlotGroupId": 10501,
+      "NeedHeroLevel": [
+        100501,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050102,
+      "ChapterName": "第二幕",
+      "Name": "千里好新篇1章节b",
+      "SoulPlotGroupId": 10501,
+      "NeedHeroLevel": [
+        100501,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1050103,
+      "ChapterName": "第三幕",
+      "Name": "千里好新篇1章节c",
+      "SoulPlotGroupId": 10501,
+      "NeedHeroLevel": [
+        100501,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060001,
+      "ChapterName": "第一幕",
+      "Name": "冬雪赤音新篇0章节a",
+      "SoulPlotGroupId": 10600,
+      "NeedHeroLevel": [
+        0,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060002,
+      "ChapterName": "第二幕",
+      "Name": "冬雪赤音新篇0章节b",
+      "SoulPlotGroupId": 10600,
+      "NeedHeroLevel": [
+        0,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060003,
+      "ChapterName": "第三幕",
+      "Name": "冬雪赤音新篇0章节c",
+      "SoulPlotGroupId": 10600,
+      "NeedHeroLevel": [
+        0,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060101,
+      "ChapterName": "第一幕",
+      "Name": "冬雪赤音新篇1章节a",
+      "SoulPlotGroupId": 10601,
+      "NeedHeroLevel": [
+        100601,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060102,
+      "ChapterName": "第二幕",
+      "Name": "冬雪赤音新篇1章节b",
+      "SoulPlotGroupId": 10601,
+      "NeedHeroLevel": [
+        100601,
+        20
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1060103,
+      "ChapterName": "第三幕",
+      "Name": "冬雪赤音新篇1章节c",
+      "SoulPlotGroupId": 10601,
+      "NeedHeroLevel": [
+        100601,
+        30
+      ],
+      "UnlockFavorDegreeLevel": 99,
+      "StoryDialog": 102020001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        10,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090001,
+      "ChapterName": "第一幕",
+      "Name": "记忆丢失",
+      "SoulPlotGroupId": 10900,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102090001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090002,
+      "ChapterName": "第二幕",
+      "Name": "刺激疗法",
+      "SoulPlotGroupId": 10900,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102090002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090003,
+      "ChapterName": "第三幕",
+      "Name": "安魂师",
+      "SoulPlotGroupId": 10900,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102090003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090004,
+      "ChapterName": "第四幕",
+      "Name": "欢迎加入",
+      "SoulPlotGroupId": 10900,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102090004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090101,
+      "ChapterName": "第一幕",
+      "Name": "屋内有鬼",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090102,
+      "ChapterName": "第二幕",
+      "Name": "屋外也有鬼",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090103,
+      "ChapterName": "第三幕",
+      "Name": "全城都是鬼",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090104,
+      "ChapterName": "第四幕",
+      "Name": "化身为鬼",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090105,
+      "ChapterName": "第五幕",
+      "Name": "鬼魂之家",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1090106,
+      "ChapterName": "第六幕",
+      "Name": "心的归宿",
+      "SoulPlotGroupId": 10901,
+      "NeedHeroLevel": [
+        100901,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102090106,
+      "QuestId": 0,
+      "PlotReward": [
+        10090102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100001,
+      "ChapterName": "第一幕",
+      "Name": "初次合作",
+      "SoulPlotGroupId": 11000,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102100001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100002,
+      "ChapterName": "第二幕",
+      "Name": "魔法师的骄傲",
+      "SoulPlotGroupId": 11000,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102100002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100003,
+      "ChapterName": "第三幕",
+      "Name": "新尝试",
+      "SoulPlotGroupId": 11000,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102100003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100004,
+      "ChapterName": "第四幕",
+      "Name": "传说的魔法",
+      "SoulPlotGroupId": 11000,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102100004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100101,
+      "ChapterName": "第一幕",
+      "Name": "科技与魔法",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100102,
+      "ChapterName": "第二幕",
+      "Name": "研究再开",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100103,
+      "ChapterName": "第三幕",
+      "Name": "调优",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100104,
+      "ChapterName": "第四幕",
+      "Name": "新功能",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100105,
+      "ChapterName": "第五幕",
+      "Name": "阶段性结束",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1100106,
+      "ChapterName": "第六幕",
+      "Name": "新装备",
+      "SoulPlotGroupId": 11001,
+      "NeedHeroLevel": [
+        101001,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102100106,
+      "QuestId": 0,
+      "PlotReward": [
+        10100102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110001,
+      "ChapterName": "第一幕",
+      "Name": "新生",
+      "SoulPlotGroupId": 11100,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102110001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110002,
+      "ChapterName": "第二幕",
+      "Name": "初相识",
+      "SoulPlotGroupId": 11100,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102110002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110003,
+      "ChapterName": "第三幕",
+      "Name": "往日的幻影",
+      "SoulPlotGroupId": 11100,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102110003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110004,
+      "ChapterName": "第四幕",
+      "Name": "故事新篇",
+      "SoulPlotGroupId": 11100,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102110004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110101,
+      "ChapterName": "第一幕",
+      "Name": "剧团委托",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110102,
+      "ChapterName": "第二幕",
+      "Name": "初上手演技",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110103,
+      "ChapterName": "第三幕",
+      "Name": "转场",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110104,
+      "ChapterName": "第四幕",
+      "Name": "迈开步子",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110105,
+      "ChapterName": "第五幕",
+      "Name": "台词功底",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1110106,
+      "ChapterName": "第六幕",
+      "Name": "幕后致谢",
+      "SoulPlotGroupId": 11101,
+      "NeedHeroLevel": [
+        101101,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102110106,
+      "QuestId": 0,
+      "PlotReward": [
+        10110102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120001,
+      "ChapterName": "第一幕",
+      "Name": "不一样的世界",
+      "SoulPlotGroupId": 11200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102120001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120002,
+      "ChapterName": "第二幕",
+      "Name": "热销的秘密",
+      "SoulPlotGroupId": 11200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102120002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120003,
+      "ChapterName": "第三幕",
+      "Name": "隔着玻璃看世界",
+      "SoulPlotGroupId": 11200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102120003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120004,
+      "ChapterName": "第四幕",
+      "Name": "关于梦",
+      "SoulPlotGroupId": 11200,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102120004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120101,
+      "ChapterName": "第一幕",
+      "Name": "零的消失",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120102,
+      "ChapterName": "第二幕",
+      "Name": "真假守护者零",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120103,
+      "ChapterName": "第三幕",
+      "Name": "混乱与矛盾的世界",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120104,
+      "ChapterName": "第四幕",
+      "Name": "初恋是包子的香气",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120105,
+      "ChapterName": "第五幕",
+      "Name": "空心的人",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1120106,
+      "ChapterName": "第六幕",
+      "Name": "唯一",
+      "SoulPlotGroupId": 11201,
+      "NeedHeroLevel": [
+        101201,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102120106,
+      "QuestId": 0,
+      "PlotReward": [
+        10120102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130001,
+      "ChapterName": "第一幕",
+      "Name": "初遇·莉姿角度",
+      "SoulPlotGroupId": 11300,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102130001,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130002,
+      "ChapterName": "第二幕",
+      "Name": "初遇·对话",
+      "SoulPlotGroupId": 11300,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102130002,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130003,
+      "ChapterName": "第三幕",
+      "Name": "沙漠与脚印",
+      "SoulPlotGroupId": 11300,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102130003,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130004,
+      "ChapterName": "第四幕",
+      "Name": "变化",
+      "SoulPlotGroupId": 11300,
+      "NeedHeroLevel": [
+        0,
+        1
+      ],
+      "UnlockFavorDegreeLevel": 1,
+      "StoryDialog": 102130004,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        10
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130101,
+      "ChapterName": "第一幕",
+      "Name": "舞蹈灵魂",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130101,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130102,
+      "ChapterName": "第二幕",
+      "Name": "孤岛",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130102,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130103,
+      "ChapterName": "第三幕",
+      "Name": "椰子蟹",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130103,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130104,
+      "ChapterName": "第四幕",
+      "Name": "金杯",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130104,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130105,
+      "ChapterName": "第五幕",
+      "Name": "选择",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130105,
+      "QuestId": 0,
+      "PlotReward": [
+        1,
+        100,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    },
+    {
+      "Id": 1130106,
+      "ChapterName": "第六幕",
+      "Name": "一口锅",
+      "SoulPlotGroupId": 11301,
+      "NeedHeroLevel": [
+        101301,
+        10
+      ],
+      "UnlockFavorDegreeLevel": 5,
+      "StoryDialog": 102130106,
+      "QuestId": 0,
+      "PlotReward": [
+        10130102,
+        1,
+        2,
+        5
+      ],
+      "StoryDialogGroup": []
+    }
+  ]
+}

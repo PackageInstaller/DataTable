@@ -1,0 +1,100 @@
+[
+  {
+    "Id": 1001,
+    "Sorting": 1,
+    "ChallengeType": 1001,
+    "PetName": "森林食人草",
+    "PetImage": "monster_SnapperM003.png",
+    "Reward": [
+      5010,
+      1
+    ],
+    "CombatPower": 13200,
+    "MonsterTeamGroup": 507002,
+    "Unlock": 100020002
+  },
+  {
+    "Id": 1002,
+    "Sorting": 2,
+    "ChallengeType": 1001,
+    "PetName": "大山猪领主",
+    "PetImage": "m_monster_BoarM002.png",
+    "Reward": [
+      5013,
+      1
+    ],
+    "CombatPower": 12500,
+    "MonsterTeamGroup": 507003,
+    "Unlock": 100020003
+  },
+  {
+    "Id": 1003,
+    "Sorting": 3,
+    "ChallengeType": 1001,
+    "PetName": "暴怒巨熊",
+    "PetImage": "monster_BaonujuxiongM001.png",
+    "Reward": [
+      5016,
+      1
+    ],
+    "CombatPower": 13200,
+    "MonsterTeamGroup": 507004,
+    "Unlock": 100020004
+  },
+  {
+    "Id": 1004,
+    "Sorting": 4,
+    "ChallengeType": 1001,
+    "PetName": "嗜血巨蜓",
+    "PetImage": "monster_QingtingM003.png",
+    "Reward": [
+      5007,
+      1
+    ],
+    "CombatPower": 13200,
+    "MonsterTeamGroup": 507001,
+    "Unlock": 100020001
+  },
+  {
+    "Id": 2002,
+    "Sorting": 1,
+    "ChallengeType": 1002,
+    "PetName": "嗜血绒绒蛾",
+    "PetImage": "monster_RongrongeM003.png",
+    "Reward": [
+      5022,
+      1
+    ],
+    "CombatPower": 50500,
+    "MonsterTeamGroup": 507005,
+    "Unlock": 100020005
+  },
+  {
+    "Id": 2003,
+    "Sorting": 2,
+    "ChallengeType": 1002,
+    "PetName": "魔化食人花",
+    "PetImage": "monster_ShirouhuaM001.png",
+    "Reward": [
+      5023,
+      1
+    ],
+    "CombatPower": 24500,
+    "MonsterTeamGroup": 507006,
+    "Unlock": 100020006
+  },
+  {
+    "Id": 2004,
+    "Sorting": 3,
+    "ChallengeType": 1002,
+    "PetName": "沙漠食人草",
+    "PetImage": "monster_SnapperM006.png",
+    "Reward": [
+      5019,
+      1
+    ],
+    "CombatPower": 50500,
+    "MonsterTeamGroup": 507007,
+    "Unlock": 100020007
+  }
+]

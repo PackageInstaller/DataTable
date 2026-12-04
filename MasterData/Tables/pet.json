@@ -1,0 +1,1260 @@
+[
+  {
+    "Id": 30201,
+    "Name": "巨翅蜻蜓",
+    "Type": 1,
+    "TypeName": "普通",
+    "Sort": 101,
+    "Icon": "m_monster_QingtingM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_QingtingM001.png",
+    "PetBodyImage": "UIPetBody_QingtingM001.png",
+    "BattleEntityAsset": "monster_QingtingM001",
+    "UIEntityAsset": "monster_QingtingM001",
+    "EntityID": 1030101,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.07000000029802322,
+      -0.1599999964237213
+    ],
+    "DepotScale": 1.0,
+    "DepotPosition": [
+      0.0,
+      -0.25999999046325684
+    ],
+    "EntityModelScale": 0.30000001192092896,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10101,
+        1,
+        10201,
+        1,
+        10301,
+        1
+      ],
+      [
+        20101,
+        1,
+        20201,
+        1,
+        20301,
+        1
+      ],
+      [
+        30101,
+        1,
+        30201,
+        1,
+        30301,
+        1,
+        30401,
+        0,
+        30501,
+        1,
+        30601,
+        1,
+        30701,
+        1,
+        30801,
+        1,
+        30901,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30202,
+    "Name": "魔化巨蜓",
+    "Type": 2,
+    "TypeName": "精英",
+    "Sort": 102,
+    "Icon": "m_monster_QingtingM002.png",
+    "PetHalfBodyImage": "UIPetHalfBody_QingtingM002.png",
+    "PetBodyImage": "UIPetBody_QingtingM002.png",
+    "BattleEntityAsset": "monster_QingtingM002",
+    "UIEntityAsset": "monster_QingtingM002",
+    "EntityID": 1030102,
+    "IncubationScale": 0.6000000238418579,
+    "IncubationPosition": [
+      0.1860000044107437,
+      -0.12999999523162842
+    ],
+    "DepotScale": 0.949999988079071,
+    "DepotPosition": [
+      0.0,
+      -0.20000000298023224
+    ],
+    "EntityModelScale": 0.3499999940395355,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10102,
+        1,
+        10202,
+        1,
+        10302,
+        1
+      ],
+      [
+        20102,
+        1,
+        20202,
+        1,
+        20302,
+        1
+      ],
+      [
+        30102,
+        1,
+        30202,
+        1,
+        30302,
+        1,
+        30402,
+        0,
+        30502,
+        1,
+        30602,
+        1,
+        30702,
+        1,
+        30802,
+        1,
+        30902,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30203,
+    "Name": "嗜血巨蜓",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 103,
+    "Icon": "m_monster_QingtingM003.png",
+    "PetHalfBodyImage": "UIPetHalfBody_QingtingM003.png",
+    "PetBodyImage": "UIPetBody_QingtingM003.png",
+    "BattleEntityAsset": "monster_QingtingM003",
+    "UIEntityAsset": "monster_QingtingM003",
+    "EntityID": 1030103,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.20999999344348907,
+      -0.367000013589859
+    ],
+    "DepotScale": 1.100000023841858,
+    "DepotPosition": [
+      0.0,
+      -0.15000000596046448
+    ],
+    "EntityModelScale": 0.4000000059604645,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30301,
+    "Name": "森林食肉草",
+    "Type": 1,
+    "TypeName": "普通",
+    "Sort": 104,
+    "Icon": "m_monster_SnapperM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM001.png",
+    "PetBodyImage": "UIPetBody_SnapperM001.png",
+    "BattleEntityAsset": "monster_SnapperM002",
+    "UIEntityAsset": "monster_SnapperM002",
+    "EntityID": 1030201,
+    "IncubationScale": 1.0,
+    "IncubationPosition": [
+      0.09200000017881393,
+      -0.04899999871850014
+    ],
+    "DepotScale": 1.100000023841858,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.3499999940395355,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10101,
+        1,
+        10201,
+        1,
+        10301,
+        1
+      ],
+      [
+        20101,
+        1,
+        20201,
+        1,
+        20301,
+        1
+      ],
+      [
+        30101,
+        1,
+        30201,
+        1,
+        30301,
+        1,
+        30401,
+        0,
+        30501,
+        1,
+        30601,
+        1,
+        30701,
+        1,
+        30801,
+        1,
+        30901,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30302,
+    "Name": "森林食兽草",
+    "Type": 2,
+    "TypeName": "精英",
+    "Sort": 105,
+    "Icon": "m_monster_SnapperM002.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM002.png",
+    "PetBodyImage": "UIPetBody_SnapperM002.png",
+    "BattleEntityAsset": "monster_SnapperM001",
+    "UIEntityAsset": "monster_SnapperM001",
+    "EntityID": 1030202,
+    "IncubationScale": 0.8999999761581421,
+    "IncubationPosition": [
+      0.11999999731779099,
+      -0.03500000014901161
+    ],
+    "DepotScale": 1.100000023841858,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.4000000059604645,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10102,
+        1,
+        10202,
+        1,
+        10302,
+        1
+      ],
+      [
+        20102,
+        1,
+        20202,
+        1,
+        20302,
+        1
+      ],
+      [
+        30102,
+        1,
+        30202,
+        1,
+        30302,
+        1,
+        30402,
+        0,
+        30502,
+        1,
+        30602,
+        1,
+        30702,
+        1,
+        30802,
+        1,
+        30902,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30303,
+    "Name": "森林食人草",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 106,
+    "Icon": "m_monster_SnapperM003.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM003.png",
+    "PetBodyImage": "UIPetBody_SnapperM003.png",
+    "BattleEntityAsset": "monster_SnapperM003",
+    "UIEntityAsset": "monster_SnapperM003",
+    "EntityID": 1030203,
+    "IncubationScale": 0.75,
+    "IncubationPosition": [
+      0.17599999904632568,
+      -0.07000000029802322
+    ],
+    "DepotScale": 0.8999999761581421,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.44999998807907104,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30401,
+    "Name": "大山猪",
+    "Type": 1,
+    "TypeName": "普通",
+    "Sort": 107,
+    "Icon": "m_monster_BoarM003.png",
+    "PetHalfBodyImage": "UIPetHalfBody_BoarM003.png",
+    "PetBodyImage": "UIPetBody_BoarM003.png",
+    "BattleEntityAsset": "monster_BoarM003",
+    "UIEntityAsset": "monster_BoarM003",
+    "EntityID": 1030301,
+    "IncubationScale": 1.0,
+    "IncubationPosition": [
+      0.10000000149011612,
+      -0.03500000014901161
+    ],
+    "DepotScale": 1.399999976158142,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.4000000059604645,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10101,
+        1,
+        10201,
+        1,
+        10301,
+        1
+      ],
+      [
+        20101,
+        1,
+        20201,
+        1,
+        20301,
+        1
+      ],
+      [
+        30101,
+        1,
+        30201,
+        1,
+        30301,
+        1,
+        30401,
+        0,
+        30501,
+        1,
+        30601,
+        1,
+        30701,
+        1,
+        30801,
+        1,
+        30901,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30402,
+    "Name": "狂野大山猪",
+    "Type": 2,
+    "TypeName": "精英",
+    "Sort": 108,
+    "Icon": "m_monster_BoarM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_BoarM001.png",
+    "PetBodyImage": "UIPetBody_BoarM001.png",
+    "BattleEntityAsset": "monster_BoarM001",
+    "UIEntityAsset": "monster_BoarM001",
+    "EntityID": 1030302,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.15000000596046448,
+      -0.06300000101327896
+    ],
+    "DepotScale": 1.2000000476837158,
+    "DepotPosition": [
+      0.18000000715255737,
+      -0.05000000074505806
+    ],
+    "EntityModelScale": 0.44999998807907104,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10102,
+        1,
+        10202,
+        1,
+        10302,
+        1
+      ],
+      [
+        20102,
+        1,
+        20202,
+        1,
+        20302,
+        1
+      ],
+      [
+        30102,
+        1,
+        30202,
+        1,
+        30302,
+        1,
+        30402,
+        0,
+        30502,
+        1,
+        30602,
+        1,
+        30702,
+        1,
+        30802,
+        1,
+        30902,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30403,
+    "Name": "大山猪领主",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 109,
+    "Icon": "m_monster_BoarM002.png",
+    "PetHalfBodyImage": "UIPetHalfBody_BoarM002.png",
+    "PetBodyImage": "UIPetBody_BoarM002.png",
+    "BattleEntityAsset": "monster_BoarM002",
+    "UIEntityAsset": "monster_BoarM002",
+    "EntityID": 1030303,
+    "IncubationScale": 0.699999988079071,
+    "IncubationPosition": [
+      0.39399999380111694,
+      -0.06300000101327896
+    ],
+    "DepotScale": 0.8500000238418579,
+    "DepotPosition": [
+      0.27000001072883606,
+      -0.05000000074505806
+    ],
+    "EntityModelScale": 0.5,
+    "InitialLevel": 1,
+    "LevelLimit": 20,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30502,
+    "Name": "暴怒巨熊",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 112,
+    "Icon": "m_monster_BaonujuxiongM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_BaonujuxiongM001.png",
+    "PetBodyImage": "UIPetBody_BaonujuxiongM001.png",
+    "BattleEntityAsset": "monster_BaonujuxiongM001",
+    "UIEntityAsset": "monster_BaonujuxiongM001",
+    "EntityID": 1030501,
+    "IncubationScale": 0.44999998807907104,
+    "IncubationPosition": [
+      0.27799999713897705,
+      -0.04899999871850014
+    ],
+    "DepotScale": 0.6499999761581421,
+    "DepotPosition": [
+      0.0560000017285347,
+      -0.10000000149011612
+    ],
+    "EntityModelScale": 0.25,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30901,
+    "Name": "沙漠食肉草",
+    "Type": 1,
+    "TypeName": "普通",
+    "Sort": 201,
+    "Icon": "m_monster_SnapperM004.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM004.png",
+    "PetBodyImage": "UIPetBody_SnapperM004.png",
+    "BattleEntityAsset": "monster_SnapperM004",
+    "UIEntityAsset": "monster_SnapperM004",
+    "EntityID": 1031001,
+    "IncubationScale": 1.0,
+    "IncubationPosition": [
+      0.08399999886751175,
+      -0.0560000017285347
+    ],
+    "DepotScale": 1.2000000476837158,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.3499999940395355,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10101,
+        1,
+        10201,
+        1,
+        10301,
+        1
+      ],
+      [
+        20101,
+        1,
+        20201,
+        1,
+        20301,
+        1
+      ],
+      [
+        30101,
+        1,
+        30201,
+        1,
+        30301,
+        1,
+        30401,
+        0,
+        30501,
+        1,
+        30601,
+        1,
+        30701,
+        1,
+        30801,
+        1,
+        30901,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30902,
+    "Name": "沙漠食兽草",
+    "Type": 2,
+    "TypeName": "精英",
+    "Sort": 202,
+    "Icon": "m_monster_SnapperM005.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM005.png",
+    "PetBodyImage": "UIPetBody_SnapperM005.png",
+    "BattleEntityAsset": "monster_SnapperM005",
+    "UIEntityAsset": "monster_SnapperM005",
+    "EntityID": 1031002,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.11400000005960464,
+      -0.06499999761581421
+    ],
+    "DepotScale": 1.2000000476837158,
+    "DepotPosition": [
+      0.0,
+      0.0
+    ],
+    "EntityModelScale": 0.4000000059604645,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10102,
+        1,
+        10202,
+        1,
+        10302,
+        1
+      ],
+      [
+        20102,
+        1,
+        20202,
+        1,
+        20302,
+        1
+      ],
+      [
+        30102,
+        1,
+        30202,
+        1,
+        30302,
+        1,
+        30402,
+        0,
+        30502,
+        1,
+        30602,
+        1,
+        30702,
+        1,
+        30802,
+        1,
+        30902,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 30903,
+    "Name": "沙漠食人草",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 203,
+    "Icon": "m_monster_SnapperM006.png",
+    "PetHalfBodyImage": "UIPetHalfBody_SnapperM006.png",
+    "PetBodyImage": "UIPetBody_SnapperM006.png",
+    "BattleEntityAsset": "monster_SnapperM006",
+    "UIEntityAsset": "monster_SnapperM006",
+    "EntityID": 1031003,
+    "IncubationScale": 0.6499999761581421,
+    "IncubationPosition": [
+      0.12999999523162842,
+      -0.05999999865889549
+    ],
+    "DepotScale": 1.0,
+    "DepotPosition": [
+      0.11999999731779099,
+      -0.11999999731779099
+    ],
+    "EntityModelScale": 0.44999998807907104,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 31001,
+    "Name": "巨翅绒绒蛾",
+    "Type": 1,
+    "TypeName": "普通",
+    "Sort": 204,
+    "Icon": "m_monster_RongrongeM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_RongrongeM001.png",
+    "PetBodyImage": "UIPetBody_RongrongeM001.png",
+    "BattleEntityAsset": "monster_RongrongeM001",
+    "UIEntityAsset": "monster_RongrongeM001",
+    "EntityID": 1031101,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.18400000035762787,
+      -0.3709999918937683
+    ],
+    "DepotScale": 1.0,
+    "DepotPosition": [
+      -0.035999998450279236,
+      -0.35100001096725464
+    ],
+    "EntityModelScale": 0.30000001192092896,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10101,
+        1,
+        10201,
+        1,
+        10301,
+        1
+      ],
+      [
+        20101,
+        1,
+        20201,
+        1,
+        20301,
+        1
+      ],
+      [
+        30101,
+        1,
+        30201,
+        1,
+        30301,
+        1,
+        30401,
+        0,
+        30501,
+        1,
+        30601,
+        1,
+        30701,
+        1,
+        30801,
+        1,
+        30901,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 31002,
+    "Name": "魔化绒绒蛾",
+    "Type": 2,
+    "TypeName": "精英",
+    "Sort": 205,
+    "Icon": "m_monster_RongrongeM002.png",
+    "PetHalfBodyImage": "UIPetHalfBody_RongrongeM002.png",
+    "PetBodyImage": "UIPetBody_RongrongeM002.png",
+    "BattleEntityAsset": "monster_RongrongeM002",
+    "UIEntityAsset": "monster_RongrongeM002",
+    "EntityID": 1031102,
+    "IncubationScale": 0.8500000238418579,
+    "IncubationPosition": [
+      0.26600000262260437,
+      -0.5699999928474426
+    ],
+    "DepotScale": 1.0,
+    "DepotPosition": [
+      0.0,
+      -0.5
+    ],
+    "EntityModelScale": 0.3499999940395355,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10102,
+        1,
+        10202,
+        1,
+        10302,
+        1
+      ],
+      [
+        20102,
+        1,
+        20202,
+        1,
+        20302,
+        1
+      ],
+      [
+        30102,
+        1,
+        30202,
+        1,
+        30302,
+        1,
+        30402,
+        0,
+        30502,
+        1,
+        30602,
+        1,
+        30702,
+        1,
+        30802,
+        1,
+        30902,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 31003,
+    "Name": "嗜血绒绒蛾",
+    "Type": 3,
+    "TypeName": "首领",
+    "Sort": 206,
+    "Icon": "m_monster_RongrongeM003.png",
+    "PetHalfBodyImage": "UIPetHalfBody_RongrongeM003.png",
+    "PetBodyImage": "UIPetBody_RongrongeM003.png",
+    "BattleEntityAsset": "monster_RongrongeM003",
+    "UIEntityAsset": "monster_RongrongeM003",
+    "EntityID": 1031103,
+    "IncubationScale": 0.5,
+    "IncubationPosition": [
+      0.20399999618530273,
+      -0.13199999928474426
+    ],
+    "DepotScale": 0.75,
+    "DepotPosition": [
+      -0.009999999776482582,
+      -0.20000000298023224
+    ],
+    "EntityModelScale": 0.4000000059604645,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  },
+  {
+    "Id": 31103,
+    "Name": "魔化食人花",
+    "Type": 3,
+    "TypeName": "领主",
+    "Sort": 207,
+    "Icon": "m_monster_ShirouhuaM001.png",
+    "PetHalfBodyImage": "UIPetHalfBody_ShirouhuaM001.png",
+    "PetBodyImage": "UIPetBody_ShirouhuaM001.png",
+    "BattleEntityAsset": "monster_ShirouhuaM001",
+    "UIEntityAsset": "monster_ShirouhuaM001",
+    "EntityID": 1031204,
+    "IncubationScale": 0.3499999940395355,
+    "IncubationPosition": [
+      0.22200000286102295,
+      -0.019999999552965164
+    ],
+    "DepotScale": 0.5,
+    "DepotPosition": [
+      0.03500000014901161,
+      -0.07000000029802322
+    ],
+    "EntityModelScale": 0.2199999988079071,
+    "InitialLevel": 1,
+    "LevelLimit": 25,
+    "RandomPabilityPoolId": [
+      [
+        10103,
+        1,
+        10203,
+        1,
+        10303,
+        1
+      ],
+      [
+        20103,
+        1,
+        20203,
+        1,
+        20303,
+        1
+      ],
+      [
+        30103,
+        1,
+        30203,
+        1,
+        30303,
+        1,
+        30403,
+        0,
+        30503,
+        1,
+        30603,
+        1,
+        30703,
+        1,
+        30803,
+        1,
+        30903,
+        1
+      ]
+    ],
+    "ReSelectCost": [
+      1404,
+      1
+    ],
+    "ReleaseReward": [
+      1401,
+      100,
+      122,
+      10
+    ]
+  }
+]
