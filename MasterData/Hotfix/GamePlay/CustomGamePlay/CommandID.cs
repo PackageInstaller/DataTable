@@ -1,0 +1,38 @@
+namespace CustomGamePlay;
+
+public enum CommandID
+{
+	ENone = 0,
+	ECauseDamage = 1,
+	EWeaponFireBefore = 2,
+	ECreateBullet = 3,
+	EHurt = 4,
+	EOnHit = 5,
+	ECauseDead = 6,
+	ECreateAoe = 7,
+	EProgressFull = 8,
+	ETickType = 9,
+	EOnMoveStateEnter = 10,
+	EOnMoveStateExit = 11,
+	EOutBattleState = 12,
+	EEnterBattleState = 13,
+	EEnterAIState = 14,
+	EOutAIState = 15,
+	EOnBulletHit = 16,
+	EOnPassiveSkillRemove = 17,
+	EProgressAccumulate = 18,
+	ESwitchRole = 19,
+	EOnPassiveSkillAdd = 20,
+	EOnPassiveSkillTrigger = 21,
+	EOnPassiveSkillApply = 22,
+	EOnMakeEntityHitWall = 23,
+	EOnBeforeGetDamage = 24,
+	EApplyHeal = 25,
+	EOnGetHeal = 26,
+	EOnAbilityTrigger = 28,
+	EOnHealthChange = 29,
+	EOnArmorChange = 30,
+	EOnGetHit = 31,
+	EOnAssist = 32,
+	Max = 33
+}

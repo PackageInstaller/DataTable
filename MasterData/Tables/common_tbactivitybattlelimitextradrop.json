@@ -1,0 +1,653 @@
+[
+  {
+    "Id": 1,
+    "ActivityId": 1042,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2025-11-28 04:00:00",
+    "EndTime": "2025-12-01 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 2,
+    "ActivityId": 1042,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2025-12-05 04:00:00",
+    "EndTime": "2025-12-08 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 3,
+    "ActivityId": 1042,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2025-12-12 04:00:00",
+    "EndTime": "2025-12-15 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 4,
+    "ActivityId": 2005,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2025-06-20 10:00:00",
+    "EndTime": "2025-12-18 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 5,
+    "ActivityId": 1070,
+    "ModleId": 80002,
+    "IsLocalTime": true,
+    "StartTime": "2025-12-19 04:00:00",
+    "EndTime": "2025-12-22 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 6,
+    "ActivityId": 1070,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2025-12-26 04:00:00",
+    "EndTime": "2025-12-29 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 7,
+    "ActivityId": 1070,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-01-02 04:00:00",
+    "EndTime": "2026-01-05 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 8,
+    "ActivityId": 1103,
+    "ModleId": 0,
+    "IsLocalTime": true,
+    "StartTime": "2025-12-24 04:00:00",
+    "EndTime": "2026-01-05 03:59:59",
+    "MaxCount": 3,
+    "Reward": {
+      "26": 50,
+      "2": 10
+    },
+    "num": 2,
+    "i": 2,
+    "key": 2,
+    "value": 10
+  },
+  {
+    "Id": 9,
+    "ActivityId": 1205,
+    "ModleId": 80003,
+    "IsLocalTime": true,
+    "StartTime": "2026-01-30 04:00:00",
+    "EndTime": "2026-02-02 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 10,
+    "ActivityId": 1205,
+    "ModleId": 80004,
+    "IsLocalTime": true,
+    "StartTime": "2026-02-06 04:00:00",
+    "EndTime": "2026-02-09 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 11,
+    "ActivityId": 1205,
+    "ModleId": 80005,
+    "IsLocalTime": true,
+    "StartTime": "2026-02-13 04:00:00",
+    "EndTime": "2026-02-16 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 12,
+    "ActivityId": 1205,
+    "ModleId": 80006,
+    "IsLocalTime": true,
+    "StartTime": "2026-02-20 04:00:00",
+    "EndTime": "2026-02-23 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 13,
+    "ActivityId": 1205,
+    "ModleId": 80007,
+    "IsLocalTime": true,
+    "StartTime": "2026-02-27 04:00:00",
+    "EndTime": "2026-03-02 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 14,
+    "ActivityId": 1205,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-06 04:00:00",
+    "EndTime": "2026-03-09 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7013": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 15,
+    "ActivityId": 1205,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-13 04:00:00",
+    "EndTime": "2026-03-16 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7013": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 16,
+    "ActivityId": 1205,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-20 04:00:00",
+    "EndTime": "2026-03-23 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7013": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 17,
+    "ActivityId": 1205,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-27 04:00:00",
+    "EndTime": "2026-03-30 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7013": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 18,
+    "ActivityId": 1205,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-04-03 04:00:00",
+    "EndTime": "2026-04-06 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7013": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 19,
+    "ActivityId": 1154,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-01-09 04:00:00",
+    "EndTime": "2026-01-12 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 20,
+    "ActivityId": 1154,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-01-16 04:00:00",
+    "EndTime": "2026-01-19 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 21,
+    "ActivityId": 1154,
+    "ModleId": 20004,
+    "IsLocalTime": true,
+    "StartTime": "2026-01-23 04:00:00",
+    "EndTime": "2026-01-26 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "7011": 1,
+      "2": 4,
+      "1": 5000,
+      "7": 500
+    },
+    "num": 4,
+    "i": 4,
+    "key": 7,
+    "value": 500
+  },
+  {
+    "Id": 23,
+    "ActivityId": 1401,
+    "ModleId": 80008,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-06 04:00:00",
+    "EndTime": "2026-03-09 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 24,
+    "ActivityId": 1401,
+    "ModleId": 80009,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-13 04:00:00",
+    "EndTime": "2026-03-16 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 25,
+    "ActivityId": 1401,
+    "ModleId": 80010,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-20 04:00:00",
+    "EndTime": "2026-03-23 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 26,
+    "ActivityId": 1401,
+    "ModleId": 80011,
+    "IsLocalTime": true,
+    "StartTime": "2026-03-27 04:00:00",
+    "EndTime": "2026-03-30 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 27,
+    "ActivityId": 1401,
+    "ModleId": 80012,
+    "IsLocalTime": true,
+    "StartTime": "2026-04-03 04:00:00",
+    "EndTime": "2026-04-06 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 4,
+      "1": 2000,
+      "93005": 500
+    },
+    "num": 3,
+    "i": 3,
+    "key": 93005,
+    "value": 500
+  },
+  {
+    "Id": 28,
+    "ActivityId": 1401,
+    "ModleId": 80013,
+    "IsLocalTime": true,
+    "StartTime": "2026-04-10 04:00:00",
+    "EndTime": "2026-04-13 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 29,
+    "ActivityId": 1401,
+    "ModleId": 80014,
+    "IsLocalTime": true,
+    "StartTime": "2026-04-17 04:00:00",
+    "EndTime": "2026-04-20 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 30,
+    "ActivityId": 1401,
+    "ModleId": 80015,
+    "IsLocalTime": true,
+    "StartTime": "2026-04-24 04:00:00",
+    "EndTime": "2026-04-27 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 31,
+    "ActivityId": 1401,
+    "ModleId": 80016,
+    "IsLocalTime": true,
+    "StartTime": "2026-05-01 04:00:00",
+    "EndTime": "2026-05-04 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 32,
+    "ActivityId": 1401,
+    "ModleId": 80017,
+    "IsLocalTime": true,
+    "StartTime": "2026-05-08 04:00:00",
+    "EndTime": "2026-05-11 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 33,
+    "ActivityId": 1401,
+    "ModleId": 80018,
+    "IsLocalTime": true,
+    "StartTime": "2026-05-15 04:00:00",
+    "EndTime": "2026-05-18 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 34,
+    "ActivityId": 1401,
+    "ModleId": 80019,
+    "IsLocalTime": true,
+    "StartTime": "2026-05-22 04:00:00",
+    "EndTime": "2026-05-25 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 35,
+    "ActivityId": 1401,
+    "ModleId": 80020,
+    "IsLocalTime": true,
+    "StartTime": "2026-05-29 04:00:00",
+    "EndTime": "2026-06-01 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 36,
+    "ActivityId": 1401,
+    "ModleId": 80021,
+    "IsLocalTime": true,
+    "StartTime": "2026-06-05 04:00:00",
+    "EndTime": "2026-06-08 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  },
+  {
+    "Id": 37,
+    "ActivityId": 1401,
+    "ModleId": 80022,
+    "IsLocalTime": true,
+    "StartTime": "2026-06-12 04:00:00",
+    "EndTime": "2026-06-15 03:59:59",
+    "MaxCount": 2,
+    "Reward": {
+      "2": 5,
+      "1": 3000
+    },
+    "num": 2,
+    "i": 2,
+    "key": 1,
+    "value": 3000
+  }
+]

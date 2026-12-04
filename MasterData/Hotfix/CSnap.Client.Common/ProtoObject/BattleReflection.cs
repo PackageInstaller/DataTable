@@ -1,0 +1,71 @@
+using System;
+using Google.Protobuf.Reflection;
+
+namespace ProtoObject;
+
+public static class BattleReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static BattleReflection()
+	{
+		descriptor = FileDescriptor.FromGeneratedCode(Convert.FromBase64String("ChNvYmplY3QvYmF0dGxlLnByb3RvEgxwcm90b19vYmplY3QaEm9iamVjdC90" + "cm9vcC5wcm90bxoRb2JqZWN0L3VzZXIucHJvdG8i8QIKEFN0YXJ0QmF0dGxl" + "UGFyYW0SDwoHdmVyc2lvbhgBIAEoBRIRCgllbnRyeVR5cGUYAiABKAkSEAoI" + "Z2FtZVR5cGUYAyABKAkSFQoNbWF0Y2hSb29tVHlwZRgEIAEoCRIPCgdncm91" + "cElkGAUgASgFEhIKCm1hcEdyb3VwSWQYBiABKAUSEQoJbW9kZVBhcmFtGAcg" + "ASgFEhcKD2luaXRNZW1iZXJDb3VudBgIIAEoBRIaChJmaWxsQ2FtcEFpTWF4" + "Q291bnQYCSABKAUSEwoLYWxsX2FpX3Rlc3QYCiABKAgSEAoIZ2FtZV93YXkY" + "CyABKAUSRwoNbG9iYnlfY29udHJvbBgMIAMoCzIwLnByb3RvX29iamVjdC5T" + "dGFydEJhdHRsZVBhcmFtLkxvYmJ5Q29udHJvbEVudHJ5GjMKEUxvYmJ5Q29u" + "dHJvbEVudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgCIAEoBToCOAEizwMK" + "D0NyZWF0ZVJvb21QYXJhbRINCgVtYXBJZBgBIAEoBRIMCgRuYW1lGAIgASgJ" + "EjsKB3NldHRpbmcYAyADKAsyKi5wcm90b19vYmplY3QuQ3JlYXRlUm9vbVBh" + "cmFtLlNldHRpbmdFbnRyeRIVCg1tYXRjaFJvb21UeXBlGAQgASgJEhAKCHJv" + "b21UeXBlGAUgASgFEhIKCm1hcEdyb3VwSWQYBiABKAUSEQoJbW9kZVBhcmFt" + "GAcgASgFEhQKDE93bmVyQ291bnRyeRgIIAEoCRIRCglkc1ZlcnNpb24YCSAB" + "KAUSFQoNbG9iYnlfbW9kZV9pZBgKIAEoBRIQCghnYW1lX3dheRgLIAEoBRJG" + "Cg1sb2JieV9jb250cm9sGAwgAygLMi8ucHJvdG9fb2JqZWN0LkNyZWF0ZVJv" + "b21QYXJhbS5Mb2JieUNvbnRyb2xFbnRyeRITCgtkc2FfYXJlYV9pZBgNIAEo" + "BRouCgxTZXR0aW5nRW50cnkSCwoDa2V5GAEgASgFEg0KBXZhbHVlGAIgASgF" + "OgI4ARozChFMb2JieUNvbnRyb2xFbnRyeRILCgNrZXkYASABKAUSDQoFdmFs" + "dWUYAiABKAU6AjgBIscDCg5HYW1lQmF0dGxlUm9vbRIOCgZyb29tSWQYASAB" + "KA0SMgoIYWxsVXNlcnMYAiADKAsyIC5wcm90b19vYmplY3QuVXNlckJhdHRs" + "ZVNob3dJbmZvEhIKCmJhdHRsZVR5cGUYAyABKAUSDQoFbWFwSWQYBCABKAUS" + "EAoIcm9vbU5hbWUYBSABKAkSOgoHc2V0dGluZxgGIAMoCzIpLnByb3RvX29i" + "amVjdC5HYW1lQmF0dGxlUm9vbS5TZXR0aW5nRW50cnkSEQoJcm9vbVN0YXRl" + "GAcgASgFEhAKCHJvb21UeXBlGAggASgFEhIKCm1hcEdyb3VwSWQYCSABKAUS" + "EQoJbW9kZVBhcmFtGAogASgFEhUKDWxvYmJ5X21vZGVfaWQYCyABKAUSNAoK" + "c3BlY3RhdG9ycxgMIAMoCzIgLnByb3RvX29iamVjdC5Vc2VyQmFzZVNpbXBs" + "ZVNob3cSNwoNYWxsX3NwZWN0YXRvchgNIAMoCzIgLnByb3RvX29iamVjdC5V" + "c2VyQmF0dGxlU2hvd0luZm8aLgoMU2V0dGluZ0VudHJ5EgsKA2tleRgBIAEo" + "BRINCgV2YWx1ZRgCIAEoBToCOAEi+QIKFkdhbWVCYXR0bGVSb29tT3ZlcnZp" + "ZXcSDgoGcm9vbUlkGAEgASgNEhAKCHJvb21OYW1lGAIgASgJEhIKCmJhdHRs" + "ZVR5cGUYAyABKAUSDQoFbWFwSWQYBCABKAUSEQoJcm9vbVN0YXRlGAUgASgF" + "Eg0KBWNvdW50GAYgASgFEhIKCmNvdW50TGltaXQYByABKAUSEAoIcm9vbVR5" + "cGUYCCABKAUSQgoHc2V0dGluZxgJIAMoCzIxLnByb3RvX29iamVjdC5HYW1l" + "QmF0dGxlUm9vbU92ZXJ2aWV3LlNldHRpbmdFbnRyeRIVCg1sb2JieV9tb2Rl" + "X2lkGAogASgFEhcKD3NwZWN0YXRvcl9jb3VudBgLIAEoBRIXCg9zcGVjdGF0" + "b3JfbGltaXQYDCABKAUSFQoNcm9vbV9vd25lcl9pZBgNIAEoDRouCgxTZXR0" + "aW5nRW50cnkSCwoDa2V5GAEgASgFEg0KBXZhbHVlGAIgASgFOgI4ASLsAgoO" + "VXNlckJhdHRsZUluZm8SJgoFdHJvb3AYASABKAsyFy5wcm90b19vYmplY3Qu" + "VXNlclRyb29wEkkKEHVzZXJfcGFyYW1faW5fZHMYAiADKAsyLy5wcm90b19v" + "YmplY3QuVXNlckJhdHRsZUluZm8uVXNlclBhcmFtSW5Ec0VudHJ5EhIKCmRz" + "X3ZlcnNpb24YBCABKAUSDwoHY291bnRyeRgFIAEoCRILCgNkYW4YBiABKAUS" + "EAoIYW5pbV9pZHMYByADKAUSGAoQdXNlcl9wb3dlcl9sZXZlbBgIIAEoBRIc" + "ChR3YWl0aW5nX2Rvd25sb2FkX21hcBgJIAMoBRIXCg9kYW5fcHJvdGVjdF93" + "YXkYCiABKAUSHAoUb3Blbl9iYXR0bGVfZnVuY3Rpb24YCyADKAUaNAoSVXNl" + "clBhcmFtSW5Ec0VudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgCIAEoAzoC" + "OAEiwAEKElVzZXJCYXR0bGVTaG93SW5mbxINCgVzdGF0ZRgCIAEoBRINCgVv" + "d25lchgDIAEoCBIMCgRpc0FpGAUgASgIEj8KFXVzZXJfYmFzZV9zaW1wbGVf" + "c2hvdxgHIAEoCzIgLnByb3RvX29iamVjdC5Vc2VyQmFzZVNpbXBsZVNob3cS" + "PQoUdXNlcl90cm9vcF9zaG93X2Jhc2UYCCABKAsyHy5wcm90b19vYmplY3Qu" + "VXNlclRyb29wU2hvd0Jhc2Ui4wEKElVzZXJTZXR0bGVTaG93SW5mbxImCgV0" + "cm9vcBgCIAEoCzIXLnByb3RvX29iamVjdC5Vc2VyVHJvb3ASNQoPdXNlcl9z" + "ZXR0bGVtZW50GAMgASgLMhwucHJvdG9fb2JqZWN0LlVzZXJTZXR0bGVtZW50" + "EhEKCWxpa2VDb3VudBgEIAEoBRIMCgRjYW1wGAUgASgFEgwKBGlzQWkYBiAB" + "KAgSPwoVdXNlcl9iYXNlX3NpbXBsZV9zaG93GAcgASgLMiAucHJvdG9fb2Jq" + "ZWN0LlVzZXJCYXNlU2ltcGxlU2hvdyKhBAoOVXNlclNldHRsZW1lbnQSKgoE" + "cm9sZRgBIAMoCzIcLnByb3RvX29iamVjdC5Sb2xlU2V0dGxlbWVudBILCgNl" + "eHAYAiABKAUSOAoGcmV3YXJkGAMgAygLMigucHJvdG9fb2JqZWN0LlVzZXJT" + "ZXR0bGVtZW50LlJld2FyZEVudHJ5Eg0KBWdyYWRlGAUgASgFEgsKA212cBgG" + "IAEoCBISCgpncmFkZVNjb3JlGAcgASgFEkYKDXVzZXJTdGF0aXN0aWMYCCAD" + "KAsyLy5wcm90b19vYmplY3QuVXNlclNldHRsZW1lbnQuVXNlclN0YXRpc3Rp" + "Y0VudHJ5EjoKB2JveE9wZW4YCSADKAsyKS5wcm90b19vYmplY3QuVXNlclNl" + "dHRsZW1lbnQuQm94T3BlbkVudHJ5EjgKDnN0YWdlU3RhdGlzdGljGAogAygL" + "MiAucHJvdG9fb2JqZWN0LlVzZXJTdGFnZVN0YXRpc3RpYxIZChFMZWF2ZV9t" + "YXRjaF9lYXJseRgLIAEoCBotCgtSZXdhcmRFbnRyeRILCgNrZXkYASABKAUS" + "DQoFdmFsdWUYAiABKAU6AjgBGjQKElVzZXJTdGF0aXN0aWNFbnRyeRILCgNr" + "ZXkYASABKAUSDQoFdmFsdWUYAiABKAM6AjgBGi4KDEJveE9wZW5FbnRyeRIL" + "CgNrZXkYASABKAUSDQoFdmFsdWUYAiABKAU6AjgBIloKElVzZXJTdGFnZVN0" + "YXRpc3RpYxINCgVzdGFnZRgBIAEoBRISCgpncmFkZVNjb3JlGAIgASgFEhMK" + "C3RpbWVDb25zdW1lGAMgASgFEgwKBHBhc3MYBCABKAgi0AIKDlJvbGVTZXR0" + "bGVtZW50Eg4KBnJvbGVJZBgBIAEoBRITCgtwZXJmb3JtYW5jZRgCIAEoBRI+" + "CglzdGF0aXN0aWMYAyADKAsyKy5wcm90b19vYmplY3QuUm9sZVNldHRsZW1l" + "bnQuU3RhdGlzdGljRW50cnkSCgoCYmQYBCADKAUSCwoDb3V0GAUgASgIElIK" + "E2tpbGxNb25zdGVySWQyQ291bnQYBiADKAsyNS5wcm90b19vYmplY3QuUm9s" + "ZVNldHRsZW1lbnQuS2lsbE1vbnN0ZXJJZDJDb3VudEVudHJ5GjAKDlN0YXRp" + "c3RpY0VudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgCIAEoAzoCOAEaOgoY" + "S2lsbE1vbnN0ZXJJZDJDb3VudEVudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1" + "ZRgCIAEoAzoCOAEi5wMKDlJvb21TZXR0bGVtZW50Eg0KBW1hcElkGAEgASgF" + "EhIKCmJhdHRsZVR5cGUYAiABKAUSOQoPc2V0dGxlU2hvd1VzZXJzGAMgAygL" + "MiAucHJvdG9fb2JqZWN0LlVzZXJTZXR0bGVTaG93SW5mbxIOCgZyZXN1bHQY" + "BCABKAUSEgoKc2V0dGxlVGltZRgFIAEoAxIQCghyb29tVHlwZRgGIAEoBRIR" + "Cgltb2RlUGFyYW0YByABKAUSRgoNY2FtcFN0YXRpc3RpYxgKIAMoCzIvLnBy" + "b3RvX29iamVjdC5Sb29tU2V0dGxlbWVudC5DYW1wU3RhdGlzdGljRW50cnkS" + "EwoLZHVyaW5nX3RpbWUYCyABKAUSFwoPc2V0dGxlbWVudF9ndWlkGAwgASgE" + "EhQKDG1hcF9ncm91cF9pZBgNIAEoBRIVCg1sb2JieV9tb2RlX2lkGA4gASgF" + "EhEKCWJhdHRsZV9pZBgPIAEoBRITCgt3aW5uZXJfY2FtcBgQIAEoBRIQCghn" + "YW1lX3dheRgRIAEoBRpRChJDYW1wU3RhdGlzdGljRW50cnkSCwoDa2V5GAEg" + "ASgFEioKBXZhbHVlGAIgASgLMhsucHJvdG9fb2JqZWN0LkNhbXBTdGF0aXN0" + "aWM6AjgBIpwCChBUaGlua2luZ0RhdGFUeXBlEg0KBXR5cGVzGAEgASgFEg4K" + "BmlzRmxhZxgCIAEoCBILCgNzdHIYAyABKAkSDgoGaW50VmFsGAQgASgDEhAK" + "CGZsb2F0VmFsGAUgASgCEi8KB2xpc3RWYWwYBiADKAsyHi5wcm90b19vYmpl" + "Y3QuVGhpbmtpbmdEYXRhVHlwZRI6CgZtYXBWYWwYByADKAsyKi5wcm90b19v" + "YmplY3QuVGhpbmtpbmdEYXRhVHlwZS5NYXBWYWxFbnRyeRpNCgtNYXBWYWxF" + "bnRyeRILCgNrZXkYASABKAkSLQoFdmFsdWUYAiABKAsyHi5wcm90b19vYmpl" + "Y3QuVGhpbmtpbmdEYXRhVHlwZToCOAEixAEKDFRoaW5raW5nRGF0YRIRCgll" + "dmVudE5hbWUYASABKAkSDgoGdXNlcklkGAIgASgNEj4KCnByb3BlcnRpZXMY" + "AyADKAsyKi5wcm90b19vYmplY3QuVGhpbmtpbmdEYXRhLlByb3BlcnRpZXNF" + "bnRyeRpRCg9Qcm9wZXJ0aWVzRW50cnkSCwoDa2V5GAEgASgJEi0KBXZhbHVl" + "GAIgASgLMh4ucHJvdG9fb2JqZWN0LlRoaW5raW5nRGF0YVR5cGU6AjgBItgC" + "CgxEc1NldHRsZW1lbnQSOAoHbWVtYmVycxgBIAMoCzInLnByb3RvX29iamVj" + "dC5Ec1NldHRsZW1lbnQuTWVtYmVyc0VudHJ5EhIKCndpbm5lckNhbXAYAiAB" + "KAUSRAoNY2FtcFN0YXRpc3RpYxgDIAMoCzItLnByb3RvX29iamVjdC5Ec1Nl" + "dHRsZW1lbnQuQ2FtcFN0YXRpc3RpY0VudHJ5EhMKC2R1cmluZ190aW1lGAQg" + "ASgFGkwKDE1lbWJlcnNFbnRyeRILCgNrZXkYASABKA0SKwoFdmFsdWUYAiAB" + "KAsyHC5wcm90b19vYmplY3QuVXNlclNldHRsZW1lbnQ6AjgBGlEKEkNhbXBT" + "dGF0aXN0aWNFbnRyeRILCgNrZXkYASABKAUSKgoFdmFsdWUYAiABKAsyGy5w" + "cm90b19vYmplY3QuQ2FtcFN0YXRpc3RpYzoCOAEigAEKDUNhbXBTdGF0aXN0" + "aWMSPQoJc3RhdGlzdGljGAEgAygLMioucHJvdG9fb2JqZWN0LkNhbXBTdGF0" + "aXN0aWMuU3RhdGlzdGljRW50cnkaMAoOU3RhdGlzdGljRW50cnkSCwoDa2V5" + "GAEgASgFEg0KBXZhbHVlGAIgASgDOgI4ASK5AQoYVXNlck1vZGVTZXR0bGVt" + "ZW50UmVjb2RlEhUKDWxvYmJ5X21vZGVfaWQYASABKAUSFgoOd2lubmluZ19z" + "dHJlYWsYAiABKAUSFQoNbG9zaW5nX3N0cmVhaxgDIAEoBRISCgpwYXNzX2d1" + "aWRlGAYgASgIEhcKD2V4cGVyaWVuY2VzX251bRgHIAEoBRIVCg13aW5uaW5n" + "X2NvdW50GAggASgFEhMKC3RvdGFsX2NvdW50GAkgASgFIp8CChJTZXR0bGVt" + "ZW50QmFzZVNob3cSFwoPc2V0dGxlbWVudF9ndWlkGAEgASgEEg4KBnJlc3Vs" + "dBgCIAEoBRITCgtzZXR0bGVfdGltZRgDIAEoAxIOCgZkdXJpbmcYBCABKAUS" + "DgoGbWFwX2lkGAUgASgFEgsKA212cBgGIAEoCBI4CgRkYXRhGAggAygLMiou" + "cHJvdG9fb2JqZWN0LlNldHRsZW1lbnRCYXNlU2hvdy5EYXRhRW50cnkSDQoF" + "dHJvb3AYCSADKAUSEQoJcm9vbV90eXBlGAogASgFEhUKDWxvYmJ5X21vZGVf" + "aWQYCyABKAUaKwoJRGF0YUVudHJ5EgsKA2tleRgBIAEoBRINCgV2YWx1ZRgC" + "IAEoAzoCOAEqNgoRVVNFUl9CQVRUTEVfU1RBVEUSCAoETk9ORRAAEgsKB1BS" + "RVBBUkUQARIKCgZCQVRUTEUQAiosChBCQVRUTEVfUk9PTV9UWVBFEgYKAlY1" + "EAASBwoDUFZFEAESBwoDUFZQEAIqdwoRQkFUVExFX1JPT01fU1RBVEUSCwoH" + "Q1JFQVRFRBAAEhEKDVdBSVRJTkdfU1RBUlQQARIMCghGSUdIVElORxACEg4K" + "ClNFVFRMRU1FTlQQAxIMCghCQU5fUElDSxAEEhYKEldBSVRJTkdfRU5URVJf" + "R0FNRRAFKpsBChhCQVRUTEVfUk9PTV9TRVRUSU5HX1RZUEUSEgoOUk9PTV9J" + "RF9ISURERU4QABIQCgxST09NX1ZJU0lCTEUQARIPCgtST09NX0NVVF9JThAC" + "EhkKFVJPT01fQkFUVExJTkdfVklTSUJMRRADEhcKE1JPT01fRlJJRU5EX1ZJ" + "U0lCTEUQBBIUChBST09NX1dBVENIX0ZJR0hUEAUqUgoPQkFUVExFX0dBTUVf" + "V0FZEhMKD0dBTUVfV0FZX05PUk1BTBAAEhEKDUdBTUVfV0FZX1dBUk0QARIX" + "ChNHQU1FX1dBWV9FWFBFUklFTkNFEAIqXwoPREFOX1BST1RFQ1RfV0FZEhgK" + "FERBTl9QUk9URUNUX1dBWV9OT05FEAASGAoUREFOX1BST1RFQ1RfV0FZX0lU" + "RU0QARIYChREQU5fUFJPVEVDVF9XQVlfQlVGRhACKjcKElJPT01fU0VUVExF" + "X1JFU1VMVBILCgdWSUNUT1JZEAASCgoGREVGRUFUEAESCAoERFJBVxACKlYK" + "F1RISU5LSU5HX0RBVEFfVFlQRV9FTlVNEggKBEJPT0wQABIKCgZTVFJJTkcQ" + "ARIHCgNJTlQQAhIJCgVGTE9BVBADEggKBExJU1QQBBIHCgNNQVAQBSouChJM" + "T0JCWV9DT05UUk9MX1RZUEUSGAoUTE9CQllfQ09OVFJPTF9CRF9CVVkQACqo" + "AQoTUEVSRk9STUFOQ0VfSElTVE9SWRIICgRLSUxMEAASCAoEREVBRBABEgoK" + "BkFTU0lTVBACEggKBEdPTEQQAxIJCgVHUkFERRAEEgsKB09SR19EQU4QBRIL" + "CgdDVVJfREFOEAYSDQoJT1JHX1NDT1JFEAcSDQoJQ1VSX1NDT1JFEAgSEQoN" + "UFVTSF9ESVNUQU5DRRAJEhEKDURBTl9QUk9URUNURUQQCkIXWhVweC9wcm90" + "by9wcm90b19vYmplY3RiBnByb3RvMw=="), new FileDescriptor[2]
+		{
+			TroopReflection.Descriptor,
+			UserReflection.Descriptor
+		}, new GeneratedClrTypeInfo(new Type[10]
+		{
+			typeof(USER_BATTLE_STATE),
+			typeof(BATTLE_ROOM_TYPE),
+			typeof(BATTLE_ROOM_STATE),
+			typeof(BATTLE_ROOM_SETTING_TYPE),
+			typeof(BATTLE_GAME_WAY),
+			typeof(DAN_PROTECT_WAY),
+			typeof(ROOM_SETTLE_RESULT),
+			typeof(THINKING_DATA_TYPE_ENUM),
+			typeof(LOBBY_CONTROL_TYPE),
+			typeof(PERFORMANCE_HISTORY)
+		}, new GeneratedClrTypeInfo[17]
+		{
+			new GeneratedClrTypeInfo(typeof(StartBattleParam), StartBattleParam.Parser, new string[12]
+			{
+				"Version", "EntryType", "GameType", "MatchRoomType", "GroupId", "MapGroupId", "ModeParam", "InitMemberCount", "FillCampAiMaxCount", "AllAiTest",
+				"GameWay", "LobbyControl"
+			}, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(CreateRoomParam), CreateRoomParam.Parser, new string[13]
+			{
+				"MapId", "Name", "Setting", "MatchRoomType", "RoomType", "MapGroupId", "ModeParam", "OwnerCountry", "DsVersion", "LobbyModeId",
+				"GameWay", "LobbyControl", "DsaAreaId"
+			}, null, null, new GeneratedClrTypeInfo[2]),
+			new GeneratedClrTypeInfo(typeof(GameBattleRoom), GameBattleRoom.Parser, new string[13]
+			{
+				"RoomId", "AllUsers", "BattleType", "MapId", "RoomName", "Setting", "RoomState", "RoomType", "MapGroupId", "ModeParam",
+				"LobbyModeId", "Spectators", "AllSpectator"
+			}, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(GameBattleRoomOverview), GameBattleRoomOverview.Parser, new string[13]
+			{
+				"RoomId", "RoomName", "BattleType", "MapId", "RoomState", "Count", "CountLimit", "RoomType", "Setting", "LobbyModeId",
+				"SpectatorCount", "SpectatorLimit", "RoomOwnerId"
+			}, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(UserBattleInfo), UserBattleInfo.Parser, new string[10] { "Troop", "UserParamInDs", "DsVersion", "Country", "Dan", "AnimIds", "UserPowerLevel", "WaitingDownloadMap", "DanProtectWay", "OpenBattleFunction" }, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(UserBattleShowInfo), UserBattleShowInfo.Parser, new string[5] { "State", "Owner", "IsAi", "UserBaseSimpleShow", "UserTroopShowBase" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(UserSettleShowInfo), UserSettleShowInfo.Parser, new string[6] { "Troop", "UserSettlement", "LikeCount", "Camp", "IsAi", "UserBaseSimpleShow" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(UserSettlement), UserSettlement.Parser, new string[10] { "Role", "Exp", "Reward", "Grade", "Mvp", "GradeScore", "UserStatistic", "BoxOpen", "StageStatistic", "LeaveMatchEarly" }, null, null, new GeneratedClrTypeInfo[3]),
+			new GeneratedClrTypeInfo(typeof(UserStageStatistic), UserStageStatistic.Parser, new string[4] { "Stage", "GradeScore", "TimeConsume", "Pass" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(RoleSettlement), RoleSettlement.Parser, new string[6] { "RoleId", "Performance", "Statistic", "Bd", "Out", "KillMonsterId2Count" }, null, null, new GeneratedClrTypeInfo[2]),
+			new GeneratedClrTypeInfo(typeof(RoomSettlement), RoomSettlement.Parser, new string[15]
+			{
+				"MapId", "BattleType", "SettleShowUsers", "Result", "SettleTime", "RoomType", "ModeParam", "CampStatistic", "DuringTime", "SettlementGuid",
+				"MapGroupId", "LobbyModeId", "BattleId", "WinnerCamp", "GameWay"
+			}, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(ThinkingDataType), ThinkingDataType.Parser, new string[7] { "Types_", "IsFlag", "Str", "IntVal", "FloatVal", "ListVal", "MapVal" }, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(ThinkingData), ThinkingData.Parser, new string[3] { "EventName", "UserId", "Properties" }, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(DsSettlement), DsSettlement.Parser, new string[4] { "Members", "WinnerCamp", "CampStatistic", "DuringTime" }, null, null, new GeneratedClrTypeInfo[2]),
+			new GeneratedClrTypeInfo(typeof(CampStatistic), CampStatistic.Parser, new string[1] { "Statistic" }, null, null, new GeneratedClrTypeInfo[1]),
+			new GeneratedClrTypeInfo(typeof(UserModeSettlementRecode), UserModeSettlementRecode.Parser, new string[7] { "LobbyModeId", "WinningStreak", "LosingStreak", "PassGuide", "ExperiencesNum", "WinningCount", "TotalCount" }, null, null, null),
+			new GeneratedClrTypeInfo(typeof(SettlementBaseShow), SettlementBaseShow.Parser, new string[10] { "SettlementGuid", "Result", "SettleTime", "During", "MapId", "Mvp", "Data", "Troop", "RoomType", "LobbyModeId" }, null, null, new GeneratedClrTypeInfo[1])
+		}));
+	}
+}

@@ -1,0 +1,327 @@
+[
+  {
+    "Id": 85000,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800001,
+      800002,
+      800002
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800001,
+    "SpeedyEffectSocket": "TrailingEffect",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 100,
+    "ListIcon": 100078,
+    "Name": 80260,
+    "Quality": 4,
+    "ObtainId": 85000,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800002,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90107
+  },
+  {
+    "Id": 85001,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800003,
+      800004,
+      800004
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800002,
+    "SpeedyEffectSocket": "",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 101,
+    "ListIcon": 100081,
+    "Name": 80262,
+    "Quality": 4,
+    "ObtainId": 85001,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800004,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90108
+  },
+  {
+    "Id": 85002,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800005,
+      800006,
+      800006
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800003,
+    "SpeedyEffectSocket": "",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 102,
+    "ListIcon": 100080,
+    "Name": 80261,
+    "Quality": 4,
+    "ObtainId": 85002,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800006,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90109
+  },
+  {
+    "Id": 85003,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800007,
+      800008,
+      800008
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800004,
+    "SpeedyEffectSocket": "TrailingEffect",
+    "SpeedyEffectId": 800009,
+    "BasicSequence": 1,
+    "ListIcon": 100076,
+    "Name": 80257,
+    "Quality": 5,
+    "ObtainId": 85003,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800008,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90110
+  },
+  {
+    "Id": 85004,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800010,
+      800011,
+      800011
+    ],
+    "SimulationDirection": {
+      "800010": [
+        1,
+        0,
+        -1
+      ]
+    },
+    "NormalEffectId": 800006,
+    "SpeedyEffectSocket": "TrailingEffect",
+    "SpeedyEffectId": 800012,
+    "BasicSequence": 2,
+    "ListIcon": 100077,
+    "Name": 80259,
+    "Quality": 5,
+    "ObtainId": 85004,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800011,
+    "num3": 1,
+    "k": 1,
+    "key": 800010,
+    "num4": 3,
+    "list": [
+      1,
+      0,
+      -1
+    ],
+    "l": 3,
+    "item3": -1,
+    "Explain": 90111
+  },
+  {
+    "Id": 85005,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800013,
+      800014,
+      800014
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800008,
+    "SpeedyEffectSocket": "",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 103,
+    "ListIcon": 100079,
+    "Name": 80258,
+    "Quality": 4,
+    "ObtainId": 85005,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800014,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90112
+  },
+  {
+    "Id": 85006,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800015,
+      800016,
+      800016
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 800009,
+    "SpeedyEffectSocket": "",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 104,
+    "ListIcon": 100075,
+    "Name": 80256,
+    "Quality": 4,
+    "ObtainId": 85006,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800016,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90113
+  },
+  {
+    "Id": 85007,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800017,
+      800018,
+      800018
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 0,
+    "SpeedyEffectSocket": "TrailingEffect",
+    "SpeedyEffectId": 800019,
+    "BasicSequence": 3,
+    "ListIcon": 100161,
+    "Name": 80371,
+    "Quality": 5,
+    "ObtainId": 85007,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800018,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90159
+  },
+  {
+    "Id": 85008,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800020,
+      800021,
+      800021
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 0,
+    "SpeedyEffectSocket": "TrailingEffect",
+    "SpeedyEffectId": 800022,
+    "BasicSequence": 4,
+    "ListIcon": 100162,
+    "Name": 80372,
+    "Quality": 5,
+    "ObtainId": 85008,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800021,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90160
+  },
+  {
+    "Id": 85009,
+    "EffectSocket": [
+      "TrailingEffect",
+      "TrailingEffectL",
+      "TrailingEffectR"
+    ],
+    "EffectId": [
+      800023,
+      800024,
+      800024
+    ],
+    "SimulationDirection": {},
+    "NormalEffectId": 0,
+    "SpeedyEffectSocket": "",
+    "SpeedyEffectId": 0,
+    "BasicSequence": 105,
+    "ListIcon": 100167,
+    "Name": 80388,
+    "Quality": 4,
+    "ObtainId": 85009,
+    "num": 3,
+    "i": 3,
+    "item": "TrailingEffectR",
+    "num2": 3,
+    "j": 3,
+    "item2": 800024,
+    "num3": 0,
+    "k": 0,
+    "Explain": 90169
+  }
+]

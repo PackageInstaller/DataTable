@@ -1,0 +1,45 @@
+[
+  {
+    "ID": 1,
+    "PrefabPath": "PlayerHUDInfo3DController",
+    "BindType": 0,
+    "Position": [
+      0.0,
+      -0.30000001192092896,
+      0.30000001192092896
+    ],
+    "Rotation": [],
+    "num": 3,
+    "i": 3,
+    "num2": 0.30000001192092896,
+    "num3": 0,
+    "j": 0
+  },
+  {
+    "ID": 2,
+    "PrefabPath": "BattlePvpbrawlInteractTimeLeft3DController",
+    "BindType": 1,
+    "Position": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Rotation": [],
+    "num": 3,
+    "i": 3,
+    "num2": 0.0,
+    "num3": 0,
+    "j": 0
+  },
+  {
+    "ID": 3,
+    "PrefabPath": "BuildingInfo3DController",
+    "BindType": 1,
+    "Position": [],
+    "Rotation": [],
+    "num": 0,
+    "i": 0,
+    "num3": 0,
+    "j": 0
+  }
+]

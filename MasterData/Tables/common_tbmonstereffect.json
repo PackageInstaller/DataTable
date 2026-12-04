@@ -1,0 +1,639 @@
+[
+  {
+    "Id": 198,
+    "State": 3,
+    "Effect": [
+      419804,
+      419804,
+      419804,
+      419804,
+      419804,
+      419804
+    ],
+    "AttachPoint": [
+      "Nozzle_L0",
+      "Nozzle_L1",
+      "Nozzle_L2",
+      "Nozzle_R0",
+      "Nozzle_R1",
+      "Nozzle_R2"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 6,
+    "i": 6,
+    "item": 419804,
+    "num2": 6,
+    "j": 6,
+    "item2": "Nozzle_R2"
+  },
+  {
+    "Id": 198,
+    "State": 2,
+    "Effect": [
+      419805,
+      419805,
+      419805,
+      419805,
+      419805,
+      419805,
+      419804,
+      419804,
+      419804,
+      419804,
+      419804,
+      419804,
+      419806
+    ],
+    "AttachPoint": [
+      "Nozzle_L0",
+      "Nozzle_L1",
+      "Nozzle_L2",
+      "Nozzle_R0",
+      "Nozzle_R1",
+      "Nozzle_R2",
+      "Nozzle_L0",
+      "Nozzle_L1",
+      "Nozzle_L2",
+      "Nozzle_R0",
+      "Nozzle_R1",
+      "Nozzle_R2",
+      "Foot"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 13,
+    "i": 13,
+    "item": 419806,
+    "num2": 13,
+    "j": 13,
+    "item2": "Foot"
+  },
+  {
+    "Id": 199,
+    "State": 1,
+    "Effect": [
+      419909
+    ],
+    "AttachPoint": [
+      "FX_3"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 419909,
+    "num2": 1,
+    "j": 1,
+    "item2": "FX_3"
+  },
+  {
+    "Id": 101,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 102,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 103,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 104,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 105,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 106,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 107,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 108,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 109,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 110,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 111,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 112,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 113,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 114,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 115,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 116,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 117,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 118,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 119,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 120,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 121,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 122,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 123,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 124,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 125,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 126,
+    "State": 1,
+    "Effect": [
+      412608,
+      412609,
+      412610,
+      412611,
+      412612,
+      412613,
+      412616,
+      412617,
+      412618,
+      412619
+    ],
+    "AttachPoint": [
+      "Fx_Light",
+      "Fan_L",
+      "Fan_L2",
+      "Fan_R",
+      "Fan_R2",
+      "Fx_Head",
+      "Fan_L",
+      "Fan_L2",
+      "Fan_R",
+      "Fan_R2"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 10,
+    "i": 10,
+    "item": 412619,
+    "num2": 10,
+    "j": 10,
+    "item2": "Fan_R2"
+  },
+  {
+    "Id": 133,
+    "State": 1,
+    "Effect": [],
+    "AttachPoint": [],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 140,
+    "State": 1,
+    "Effect": [
+      400014
+    ],
+    "AttachPoint": [
+      "Fx_Shield"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 400014,
+    "num2": 1,
+    "j": 1,
+    "item2": "Fx_Shield"
+  },
+  {
+    "Id": 141,
+    "State": 1,
+    "Effect": [
+      400014
+    ],
+    "AttachPoint": [
+      "Head"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 400014,
+    "num2": 1,
+    "j": 1,
+    "item2": "Head"
+  },
+  {
+    "Id": 142,
+    "State": 1,
+    "Effect": [
+      400014
+    ],
+    "AttachPoint": [
+      "Bip001 L UpperArm"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 400014,
+    "num2": 1,
+    "j": 1,
+    "item2": "Bip001 L UpperArm"
+  },
+  {
+    "Id": 146,
+    "State": 1,
+    "Effect": [
+      101037
+    ],
+    "AttachPoint": [
+      "Root"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 101037,
+    "num2": 1,
+    "j": 1,
+    "item2": "Root"
+  },
+  {
+    "Id": 147,
+    "State": 1,
+    "Effect": [
+      101037
+    ],
+    "AttachPoint": [
+      "Root"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 101037,
+    "num2": 1,
+    "j": 1,
+    "item2": "Root"
+  },
+  {
+    "Id": 150,
+    "State": 1,
+    "Effect": [
+      100045
+    ],
+    "AttachPoint": [
+      "Foot"
+    ],
+    "EffectType": 0,
+    "EffectActiveSelf": true,
+    "num": 1,
+    "i": 1,
+    "item": 100045,
+    "num2": 1,
+    "j": 1,
+    "item2": "Foot"
+  },
+  {
+    "Id": 14011,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [
+      "Bip001 R UpperArm"
+    ],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 1,
+    "j": 1,
+    "item2": "Bip001 R UpperArm"
+  },
+  {
+    "Id": 14012,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 14020,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 14511,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 14512,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 14520,
+    "State": 1001,
+    "Effect": [
+      491403
+    ],
+    "AttachPoint": [],
+    "EffectType": 1,
+    "EffectActiveSelf": false,
+    "num": 1,
+    "i": 1,
+    "item": 491403,
+    "num2": 0,
+    "j": 0
+  }
+]

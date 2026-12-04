@@ -1,0 +1,157 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CSnap.Client.Common</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="Luban">
+      <HintPath>../../Dll/Assemblies/Luban.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf">
+      <HintPath>../../../dll/Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.MonoBehaviour">
+      <HintPath>../../../dll/AK.Wwise.Unity.MonoBehaviour.dll</HintPath>
+    </Reference>
+    <Reference Include="AK.Wwise.Unity.API">
+      <HintPath>../../../dll/AK.Wwise.Unity.API.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../../dll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapCore">
+      <HintPath>../../../dll/CSnapCore.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>../../../dll/UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Entitas.Lite">
+      <HintPath>../../../dll/Entitas.Lite.dll</HintPath>
+    </Reference>
+    <Reference Include="GamePlay">
+      <HintPath>../../Dll/Assemblies/GamePlay.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>../../../dll/UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.GamePlay">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.GamePlay.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapAssetRuntime">
+      <HintPath>../../../dll/CSnapAssetRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.CSnapAsset.Runtime">
+      <HintPath>../../../dll/CSnap.Framework.CSnapAsset.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Core">
+      <HintPath>../../../dll/CSnap.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>../../../dll/Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>../../../dll/Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>../../../dll/Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="Boxophobic.AtmosphericHeightFog.Runtime">
+      <HintPath>../../../dll/Boxophobic.AtmosphericHeightFog.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>../../../dll/Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>../../../dll/UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>../../../dll/UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="MagicaCloth">
+      <HintPath>../../../dll/MagicaCloth.dll</HintPath>
+    </Reference>
+    <Reference Include="SunbornSDKScripts">
+      <HintPath>../../../dll/SunbornSDKScripts.dll</HintPath>
+    </Reference>
+    <Reference Include="GMESDKScript">
+      <HintPath>../../../dll/GMESDKScript.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Setting">
+      <HintPath>../../Dll/Assemblies/CSnap.Setting.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../dll/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ShareSDKScripts">
+      <HintPath>../../../dll/ShareSDKScripts.dll</HintPath>
+    </Reference>
+    <Reference Include="ThinkingAnalytics">
+      <HintPath>../../../dll/ThinkingAnalytics.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixEntry">
+      <HintPath>../../../dll/HotfixEntry.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Utils">
+      <HintPath>../../../dll/CSnap.Framework.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="NetEase">
+      <HintPath>../../../dll/NetEase.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.UIFramework">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.UIFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="BaseContainer">
+      <HintPath>../../../dll/BaseContainer.dll</HintPath>
+    </Reference>
+    <Reference Include="Math">
+      <HintPath>../../../dll/Math.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib">
+      <HintPath>../../../dll/ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>../../../dll/System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.HotfixRuntime">
+      <HintPath>../../../dll/CSnap.Framework.HotfixRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixBefore">
+      <HintPath>../../Dll/Assemblies/HotfixBefore.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>../../../dll/UnityEngine.JSONSerializeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>../../../dll/UnityEngine.ImageConversionModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>../../../dll/Unity.Collections.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

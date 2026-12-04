@@ -1,0 +1,841 @@
+[
+  {
+    "ID": 1,
+    "Typ": 1,
+    "IsLocalTime": false,
+    "StartTime": "2025-10-23 06:00:00",
+    "EndTime": "2025-12-25 03:59:59",
+    "IsOpen": true,
+    "RewardPool": [
+      [
+        2001001003,
+        1,
+        8
+      ],
+      [
+        2001011002,
+        1,
+        2350
+      ],
+      [
+        2315,
+        1,
+        2350
+      ],
+      [
+        85006,
+        1,
+        92
+      ],
+      [
+        114001005,
+        1,
+        2600
+      ],
+      [
+        2916,
+        1,
+        2600
+      ]
+    ],
+    "TicketCost": [
+      [
+        101001,
+        1
+      ],
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        8
+      ],
+      [
+        101001,
+        16
+      ],
+      [
+        101001,
+        29
+      ]
+    ],
+    "TicketCostPrice": [
+      [
+        101001,
+        1
+      ],
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        8
+      ],
+      [
+        101001,
+        16
+      ],
+      [
+        101001,
+        29
+      ]
+    ],
+    "StageReward": [],
+    "GuaranteedPrizePool": 1,
+    "GuaranteedPrizeIsContinue": false,
+    "FirstDrawFree": false,
+    "GetAll": false,
+    "MainRewardID": [
+      0
+    ],
+    "Tittle": 80152,
+    "SubTittle": 707,
+    "TitleIcon": "Assets/GameRes/UI/Lobby/Atlas/Lottery/Tab_Gacha_Second01.png",
+    "EnterTab": "Assets/GameRes/UI/Lobby/Atlas/lobby/Img_Main_TurnTable.png",
+    "Prefab": "LotteryNightItem",
+    "Content": 8269,
+    "ExchangeItemID": 0,
+    "Navigate": 0,
+    "CollectReward": [
+      [
+        2401,
+        1
+      ]
+    ],
+    "FirstGift": [
+      101002,
+      1
+    ],
+    "ImageLocalization": 1,
+    "BackgroundImg": 13,
+    "SpecailDisplaymg": [
+      670,
+      672,
+      0,
+      0,
+      673,
+      0
+    ],
+    "SkinDisplayContronller": "",
+    "SkinDisplayTransform": 0,
+    "num": 6,
+    "i": 6,
+    "num2": 3,
+    "array": [
+      2916,
+      1,
+      2600
+    ],
+    "j": 3,
+    "num3": 2600,
+    "num4": 6,
+    "k": 6,
+    "num5": 2,
+    "array2": [
+      101001,
+      29
+    ],
+    "l": 2,
+    "num6": 29,
+    "num7": 6,
+    "m": 6,
+    "num8": 2,
+    "array3": [
+      101001,
+      29
+    ],
+    "n": 2,
+    "num9": 29,
+    "num10": 0,
+    "num11": 0,
+    "num15": 1,
+    "num16": 1,
+    "item": 0,
+    "num17": 1,
+    "num18": 1,
+    "num19": 2,
+    "array5": [
+      2401,
+      1
+    ],
+    "num20": 2,
+    "num21": 1,
+    "num22": 2,
+    "num23": 2,
+    "item2": 1,
+    "num24": 6,
+    "num25": 6,
+    "item3": 0
+  },
+  {
+    "ID": 2,
+    "Typ": 1,
+    "IsLocalTime": false,
+    "StartTime": "2025-10-23 06:00:00",
+    "EndTime": "2025-12-25 03:59:59",
+    "IsOpen": true,
+    "RewardPool": [
+      [
+        111000009,
+        1,
+        8
+      ],
+      [
+        2218,
+        1,
+        2350
+      ],
+      [
+        2122,
+        1,
+        2600
+      ],
+      [
+        2503,
+        1,
+        92
+      ],
+      [
+        112001006,
+        1,
+        2350
+      ],
+      [
+        2015,
+        1,
+        2600
+      ]
+    ],
+    "TicketCost": [
+      [
+        101001,
+        1
+      ],
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        6
+      ],
+      [
+        101001,
+        12
+      ],
+      [
+        101001,
+        19
+      ]
+    ],
+    "TicketCostPrice": [
+      [
+        101001,
+        1
+      ],
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        6
+      ],
+      [
+        101001,
+        12
+      ],
+      [
+        101001,
+        19
+      ]
+    ],
+    "StageReward": [],
+    "GuaranteedPrizePool": 1,
+    "GuaranteedPrizeIsContinue": false,
+    "FirstDrawFree": false,
+    "GetAll": false,
+    "MainRewardID": [
+      0
+    ],
+    "Tittle": 80152,
+    "SubTittle": 708,
+    "TitleIcon": "Assets/GameRes/UI/Lobby/Atlas/Lottery/Tab_Gacha_Second02.png",
+    "EnterTab": "Assets/GameRes/UI/Lobby/Atlas/lobby/Img_Main_TurnTable.png",
+    "Prefab": "LotteryNightItem",
+    "Content": 8269,
+    "ExchangeItemID": 0,
+    "Navigate": 0,
+    "CollectReward": [
+      [
+        2401,
+        1
+      ]
+    ],
+    "FirstGift": [],
+    "ImageLocalization": 1,
+    "BackgroundImg": 13,
+    "SpecailDisplaymg": [
+      671,
+      0,
+      0,
+      0,
+      674,
+      0
+    ],
+    "SkinDisplayContronller": "",
+    "SkinDisplayTransform": 0,
+    "num": 6,
+    "i": 6,
+    "num2": 3,
+    "array": [
+      2015,
+      1,
+      2600
+    ],
+    "j": 3,
+    "num3": 2600,
+    "num4": 6,
+    "k": 6,
+    "num5": 2,
+    "array2": [
+      101001,
+      19
+    ],
+    "l": 2,
+    "num6": 19,
+    "num7": 6,
+    "m": 6,
+    "num8": 2,
+    "array3": [
+      101001,
+      19
+    ],
+    "n": 2,
+    "num9": 19,
+    "num10": 0,
+    "num11": 0,
+    "num15": 1,
+    "num16": 1,
+    "item": 0,
+    "num17": 1,
+    "num18": 1,
+    "num19": 2,
+    "array5": [
+      2401,
+      1
+    ],
+    "num20": 2,
+    "num21": 1,
+    "num22": 0,
+    "num23": 0,
+    "num24": 6,
+    "num25": 6,
+    "item3": 0
+  },
+  {
+    "ID": 3,
+    "Typ": 1,
+    "IsLocalTime": false,
+    "StartTime": "2025-12-25 04:00:00",
+    "EndTime": "2026-01-28 03:59:59",
+    "IsOpen": true,
+    "RewardPool": [
+      [
+        2001005003,
+        1,
+        8
+      ],
+      [
+        115000007,
+        1,
+        20
+      ],
+      [
+        2001013005,
+        1,
+        300
+      ],
+      [
+        116001009,
+        1,
+        1072
+      ],
+      [
+        85001,
+        1,
+        1200
+      ],
+      [
+        2001010002,
+        1,
+        1500
+      ],
+      [
+        2513,
+        1,
+        2400
+      ],
+      [
+        113001006,
+        1,
+        3500
+      ]
+    ],
+    "TicketCost": [
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        3
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        6
+      ],
+      [
+        101001,
+        10
+      ],
+      [
+        101001,
+        15
+      ],
+      [
+        101001,
+        20
+      ],
+      [
+        101001,
+        28
+      ]
+    ],
+    "TicketCostPrice": [
+      [
+        101001,
+        2
+      ],
+      [
+        101001,
+        3
+      ],
+      [
+        101001,
+        4
+      ],
+      [
+        101001,
+        6
+      ],
+      [
+        101001,
+        10
+      ],
+      [
+        101001,
+        15
+      ],
+      [
+        101001,
+        20
+      ],
+      [
+        101001,
+        28
+      ]
+    ],
+    "StageReward": [
+      [
+        15,
+        6083,
+        1
+      ],
+      [
+        20,
+        101006,
+        2
+      ],
+      [
+        25,
+        6084,
+        1
+      ],
+      [
+        40,
+        101006,
+        7
+      ],
+      [
+        80,
+        2410,
+        1
+      ]
+    ],
+    "GuaranteedPrizePool": 1,
+    "GuaranteedPrizeIsContinue": false,
+    "FirstDrawFree": false,
+    "GetAll": false,
+    "MainRewardID": [
+      0,
+      1
+    ],
+    "Tittle": 80164,
+    "SubTittle": 707,
+    "TitleIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityLotteryTab/Icon_Lottery_Tab01.png",
+    "EnterTab": "Assets/GameRes/UI/Lobby/Atlas/lobby/EventIcon/Icon_Main_LotteryBg2.png",
+    "Prefab": "LotteryNightItem",
+    "Content": 194248,
+    "ExchangeItemID": 0,
+    "Navigate": 0,
+    "CollectReward": [],
+    "FirstGift": [
+      101006,
+      1
+    ],
+    "ImageLocalization": 1,
+    "BackgroundImg": 43,
+    "SpecailDisplaymg": [],
+    "SkinDisplayContronller": "",
+    "SkinDisplayTransform": 0,
+    "num": 8,
+    "i": 8,
+    "num2": 3,
+    "array": [
+      113001006,
+      1,
+      3500
+    ],
+    "j": 3,
+    "num3": 3500,
+    "num4": 8,
+    "k": 8,
+    "num5": 2,
+    "array2": [
+      101001,
+      28
+    ],
+    "l": 2,
+    "num6": 28,
+    "num7": 8,
+    "m": 8,
+    "num8": 2,
+    "array3": [
+      101001,
+      28
+    ],
+    "n": 2,
+    "num9": 28,
+    "num10": 5,
+    "num11": 5,
+    "num12": 3,
+    "array4": [
+      80,
+      2410,
+      1
+    ],
+    "num13": 3,
+    "num14": 1,
+    "num15": 2,
+    "num16": 2,
+    "item": 1,
+    "num17": 0,
+    "num18": 0,
+    "num22": 2,
+    "num23": 2,
+    "item2": 1,
+    "num24": 0,
+    "num25": 0
+  },
+  {
+    "ID": 4,
+    "Typ": 3,
+    "IsLocalTime": false,
+    "StartTime": "2026-01-28 11:00:00",
+    "EndTime": "2026-03-04 03:59:59",
+    "IsOpen": true,
+    "RewardPool": [
+      [
+        2001004005,
+        1,
+        1
+      ],
+      [
+        114000013,
+        1,
+        2
+      ],
+      [
+        2001013005,
+        1,
+        50
+      ],
+      [
+        2001012007,
+        1,
+        50
+      ],
+      [
+        116001009,
+        1,
+        120
+      ],
+      [
+        115001009,
+        1,
+        120
+      ],
+      [
+        2001008004,
+        1,
+        80
+      ],
+      [
+        2001010002,
+        1,
+        80
+      ],
+      [
+        2001006004,
+        1,
+        80
+      ],
+      [
+        2001009002,
+        1,
+        80
+      ],
+      [
+        2001011002,
+        1,
+        80
+      ],
+      [
+        111002008,
+        1,
+        100
+      ],
+      [
+        114001005,
+        1,
+        100
+      ],
+      [
+        112001007,
+        1,
+        100
+      ],
+      [
+        116000008,
+        1,
+        100
+      ],
+      [
+        113001006,
+        1,
+        100
+      ],
+      [
+        115000008,
+        1,
+        100
+      ],
+      [
+        114000005,
+        1,
+        100
+      ],
+      [
+        111002002,
+        1,
+        100
+      ],
+      [
+        111000008,
+        1,
+        100
+      ],
+      [
+        112000008,
+        1,
+        100
+      ],
+      [
+        27,
+        2,
+        3260
+      ],
+      [
+        27,
+        4,
+        3028
+      ],
+      [
+        27,
+        6,
+        1850
+      ],
+      [
+        27,
+        8,
+        100
+      ],
+      [
+        27,
+        10,
+        10
+      ],
+      [
+        27,
+        20,
+        4
+      ],
+      [
+        27,
+        40,
+        3
+      ],
+      [
+        27,
+        60,
+        2
+      ]
+    ],
+    "TicketCost": [
+      [
+        30,
+        1
+      ]
+    ],
+    "TicketCostPrice": [
+      [
+        30,
+        1
+      ]
+    ],
+    "StageReward": [
+      [
+        10,
+        31,
+        3
+      ],
+      [
+        30,
+        6103,
+        1
+      ],
+      [
+        50,
+        830004,
+        1
+      ],
+      [
+        80,
+        6104,
+        1
+      ],
+      [
+        130,
+        2416,
+        1
+      ]
+    ],
+    "GuaranteedPrizePool": 0,
+    "GuaranteedPrizeIsContinue": false,
+    "FirstDrawFree": false,
+    "GetAll": false,
+    "MainRewardID": [
+      0,
+      1
+    ],
+    "Tittle": 80158,
+    "SubTittle": 707,
+    "TitleIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityLotteryTab/Icon_Lottery_Tab02.png",
+    "EnterTab": "Assets/GameRes/UI/Lobby/Atlas/lobby/EventIcon/Icon_Main_LotteryBg3.png",
+    "Prefab": "LotteryNightItem",
+    "Content": 194382,
+    "ExchangeItemID": 27,
+    "Navigate": 133,
+    "CollectReward": [],
+    "FirstGift": [
+      31,
+      1
+    ],
+    "ImageLocalization": 1,
+    "BackgroundImg": 27,
+    "SpecailDisplaymg": [],
+    "SkinDisplayContronller": "Assets/GameRes/GameResMobile/Lobby/Avatar/Player/MG_Pkp/MG_Pkp_005/Data/LobbUI_MG_Pkp_005.overrideController",
+    "SkinDisplayTransform": 147,
+    "num": 29,
+    "i": 29,
+    "num2": 3,
+    "array": [
+      27,
+      60,
+      2
+    ],
+    "j": 3,
+    "num3": 2,
+    "num4": 1,
+    "k": 1,
+    "num5": 2,
+    "array2": [
+      30,
+      1
+    ],
+    "l": 2,
+    "num6": 1,
+    "num7": 1,
+    "m": 1,
+    "num8": 2,
+    "array3": [
+      30,
+      1
+    ],
+    "n": 2,
+    "num9": 1,
+    "num10": 5,
+    "num11": 5,
+    "num12": 3,
+    "array4": [
+      130,
+      2416,
+      1
+    ],
+    "num13": 3,
+    "num14": 1,
+    "num15": 2,
+    "num16": 2,
+    "item": 1,
+    "num17": 0,
+    "num18": 0,
+    "num22": 2,
+    "num23": 2,
+    "item2": 1,
+    "num24": 0,
+    "num25": 0
+  }
+]

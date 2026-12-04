@@ -1,0 +1,11 @@
+namespace CSnap.Core;
+
+public enum BotTaskType
+{
+	SEEK_AND_DESTROY,
+	HOLD_POSITION,
+	FOLLOW,
+	MOVE_TO_LAST_KNOWN_ENEMY_POSITION,
+	ESCAPE_FROM_FLAMES,
+	NUM_TASKS
+}

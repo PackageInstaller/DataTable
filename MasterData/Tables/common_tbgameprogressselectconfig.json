@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "DisPlayName": "存储",
+    "DisPlayDescribe": "将受到的伤害按照一定比例存储起来，触发按键打出去",
+    "BuffIcon": "StorageBuff"
+  },
+  {
+    "Id": 2,
+    "DisPlayName": "斩杀",
+    "DisPlayDescribe": "子弹命中敌人时，若其血线低于一定百分比则有概率直接死亡",
+    "BuffIcon": "ExecuteBuff"
+  },
+  {
+    "Id": 3,
+    "DisPlayName": "点燃",
+    "DisPlayDescribe": "命中敌人时，有概率给其挂上点燃状态",
+    "BuffIcon": "icon_buff_baoliehuohua"
+  },
+  {
+    "Id": 4,
+    "DisPlayName": "易伤",
+    "DisPlayDescribe": "攻击敌人时会添加易伤效果（受到伤害增加）",
+    "BuffIcon": "WeaknessBuff"
+  },
+  {
+    "Id": 5,
+    "DisPlayName": "惊喜盲盒",
+    "DisPlayDescribe": "敌人死亡时会随机掉落一个物品",
+    "BuffIcon": "RaffleBuff"
+  },
+  {
+    "Id": 6,
+    "DisPlayName": "护盾",
+    "DisPlayDescribe": "添加一层护盾效果（能抵挡一次任意量的伤害）",
+    "BuffIcon": "ShieldBuff"
+  }
+]

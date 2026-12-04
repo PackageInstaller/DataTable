@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1001,
+    "DisplayTime": 3,
+    "PrepareTime": 30,
+    "LockTime": 10,
+    "BanTime": 0,
+    "AiPickRoleDelayTimeMin": 1,
+    "AiPickRoleDelayTimeMax": 20
+  },
+  {
+    "Id": 1002,
+    "DisplayTime": 3,
+    "PrepareTime": 15,
+    "LockTime": 5,
+    "BanTime": 0,
+    "AiPickRoleDelayTimeMin": 1,
+    "AiPickRoleDelayTimeMax": 10
+  },
+  {
+    "Id": 9999,
+    "DisplayTime": 3,
+    "PrepareTime": 300,
+    "LockTime": 60,
+    "BanTime": 0,
+    "AiPickRoleDelayTimeMin": 1,
+    "AiPickRoleDelayTimeMax": 60
+  }
+]

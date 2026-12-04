@@ -1,0 +1,98 @@
+[
+  {
+    "ID": 1,
+    "YearID": 1,
+    "SeasonName": 11508,
+    "StartTime": "2025-06-25 10:00:00",
+    "EndTime": "2025-09-24 23:59:59",
+    "TimeTips": "2025 06 - 09",
+    "TireScoreGroup": [
+      1
+    ],
+    "PrefabName": "",
+    "RewardShow": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "IsTest": [
+      1
+    ],
+    "LadderStartTime": "2025-06-25 10:00:00",
+    "LadderEndTime": "2025-09-24 23:59:59",
+    "StartImageLocal": 4,
+    "RewardImageLocal": 6,
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 4,
+    "j": 4,
+    "item2": 2,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "ID": 2,
+    "YearID": 1,
+    "SeasonName": 110255,
+    "StartTime": "2025-11-21 00:00:00",
+    "EndTime": "2026-01-27 23:59:59",
+    "TimeTips": "2025 11 - 2026 01",
+    "TireScoreGroup": [
+      1
+    ],
+    "PrefabName": "SeasonStartS1Item",
+    "RewardShow": [
+      2,
+      2407,
+      116000005,
+      2001006009
+    ],
+    "IsTest": [],
+    "LadderStartTime": "2025-11-21 00:00:00",
+    "LadderEndTime": "2026-01-27 23:59:59",
+    "StartImageLocal": 5,
+    "RewardImageLocal": 7,
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 4,
+    "j": 4,
+    "item2": 2001006009,
+    "num3": 0,
+    "k": 0
+  },
+  {
+    "ID": 3,
+    "YearID": 2,
+    "SeasonName": 110256,
+    "StartTime": "2026-01-28 00:00:00",
+    "EndTime": "2026-04-08 23:59:59",
+    "TimeTips": "2026 01 - 2026 04",
+    "TireScoreGroup": [
+      1
+    ],
+    "PrefabName": "SeasonStartS2Item",
+    "RewardShow": [
+      2,
+      2415,
+      113001002,
+      2001010007
+    ],
+    "IsTest": [],
+    "LadderStartTime": "2026-01-28 00:00:00",
+    "LadderEndTime": "2026-04-08 23:59:59",
+    "StartImageLocal": 8,
+    "RewardImageLocal": 9,
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 4,
+    "j": 4,
+    "item2": 2001010007,
+    "num3": 0,
+    "k": 0
+  }
+]

@@ -1,0 +1,5156 @@
+[
+  {
+    "ID": 1,
+    "TierResID": 1010,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12500,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1200,
+      1299
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [
+      [
+        10,
+        9,
+        4
+      ],
+      [
+        20,
+        18,
+        7
+      ]
+    ],
+    "TireJump": [
+      [
+        10,
+        8,
+        2
+      ],
+      [
+        20,
+        17,
+        3
+      ]
+    ],
+    "MatchLimit": [
+      0,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1299,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 0,
+    "l": 0,
+    "num5": 2,
+    "m": 2,
+    "num6": 3,
+    "array": [
+      20,
+      18,
+      7
+    ],
+    "n": 3,
+    "num7": 7,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      3
+    ],
+    "num11": 3,
+    "num12": 3,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 2,
+    "TierResID": 1020,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12501,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1300,
+      1399
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 2000
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        3
+      ],
+      [
+        20,
+        17,
+        4
+      ]
+    ],
+    "MatchLimit": [
+      -1,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 2000,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      4
+    ],
+    "num11": 3,
+    "num12": 4,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 3,
+    "TierResID": 1030,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12502,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1400,
+      1499
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000,
+      "1": 10000,
+      "7011": 1
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        4
+      ],
+      [
+        20,
+        17,
+        5
+      ]
+    ],
+    "MatchLimit": [
+      -2,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 7011,
+    "value2": 1,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      5
+    ],
+    "num11": 3,
+    "num12": 5,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 4,
+    "TierResID": 2010,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12503,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1500,
+      1599
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [
+      [
+        10,
+        9,
+        7
+      ],
+      [
+        20,
+        18,
+        11
+      ]
+    ],
+    "TireJump": [
+      [
+        10,
+        8,
+        5
+      ],
+      [
+        20,
+        17,
+        6
+      ]
+    ],
+    "MatchLimit": [
+      -3,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 2,
+    "m": 2,
+    "num6": 3,
+    "array": [
+      20,
+      18,
+      11
+    ],
+    "n": 3,
+    "num7": 11,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      6
+    ],
+    "num11": 3,
+    "num12": 6,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 5,
+    "TierResID": 2020,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12504,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1600,
+      1699
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        6
+      ],
+      [
+        20,
+        17,
+        7
+      ]
+    ],
+    "MatchLimit": [
+      -4,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1699,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      7
+    ],
+    "num11": 3,
+    "num12": 7,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 6,
+    "TierResID": 2030,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12505,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1700,
+      1799
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        7
+      ],
+      [
+        20,
+        17,
+        8
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      8
+    ],
+    "num11": 3,
+    "num12": 8,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 7,
+    "TierResID": 3010,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12506,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1800,
+      1899
+    ],
+    "InheritedPoints": 1600,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [
+      [
+        10,
+        9,
+        11
+      ],
+      [
+        20,
+        18,
+        15
+      ]
+    ],
+    "TireJump": [
+      [
+        10,
+        8,
+        8
+      ],
+      [
+        20,
+        17,
+        9
+      ]
+    ],
+    "MatchLimit": [
+      -2,
+      7
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1899,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 2,
+    "m": 2,
+    "num6": 3,
+    "array": [
+      20,
+      18,
+      15
+    ],
+    "n": 3,
+    "num7": 15,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      9
+    ],
+    "num11": 3,
+    "num12": 9,
+    "num13": 2,
+    "num14": 2,
+    "item3": 7
+  },
+  {
+    "ID": 8,
+    "TierResID": 3020,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12507,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1900,
+      1999
+    ],
+    "InheritedPoints": 1600,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        9
+      ],
+      [
+        20,
+        17,
+        10
+      ]
+    ],
+    "MatchLimit": [
+      -7,
+      6
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10
+    ],
+    "num11": 3,
+    "num12": 10,
+    "num13": 2,
+    "num14": 2,
+    "item3": 6
+  },
+  {
+    "ID": 9,
+    "TierResID": 3030,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12508,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2000,
+      2099
+    ],
+    "InheritedPoints": 1700,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10
+      ],
+      [
+        20,
+        17,
+        11
+      ]
+    ],
+    "MatchLimit": [
+      -8,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      11
+    ],
+    "num11": 3,
+    "num12": 11,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 10,
+    "TierResID": 3040,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12509,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2100,
+      2199
+    ],
+    "InheritedPoints": 1700,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        11
+      ],
+      [
+        20,
+        17,
+        12
+      ]
+    ],
+    "MatchLimit": [
+      -9,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2199,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      12
+    ],
+    "num11": 3,
+    "num12": 12,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 11,
+    "TierResID": 4010,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12510,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2200,
+      2299
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [
+      [
+        10,
+        9,
+        15
+      ],
+      [
+        20,
+        18,
+        20
+      ]
+    ],
+    "TireJump": [
+      [
+        10,
+        8,
+        12
+      ],
+      [
+        20,
+        17,
+        13
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2299,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 2,
+    "m": 2,
+    "num6": 3,
+    "array": [
+      20,
+      18,
+      20
+    ],
+    "n": 3,
+    "num7": 20,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      13
+    ],
+    "num11": 3,
+    "num12": 13,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 12,
+    "TierResID": 4020,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12511,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2300,
+      2399
+    ],
+    "InheritedPoints": 1900,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        13
+      ],
+      [
+        20,
+        17,
+        14
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      14
+    ],
+    "num11": 3,
+    "num12": 14,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 13,
+    "TierResID": 4030,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12512,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2400,
+      2499
+    ],
+    "InheritedPoints": 2000,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        14
+      ],
+      [
+        20,
+        17,
+        15
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      15
+    ],
+    "num11": 3,
+    "num12": 15,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 14,
+    "TierResID": 4040,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12513,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2500,
+      2599
+    ],
+    "InheritedPoints": 2100,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        15
+      ],
+      [
+        20,
+        17,
+        16
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      16
+    ],
+    "num11": 3,
+    "num12": 16,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 15,
+    "TierResID": 5010,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12514,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2600,
+      2699
+    ],
+    "InheritedPoints": 2200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [
+      [
+        10,
+        9,
+        20
+      ]
+    ],
+    "TireJump": [
+      [
+        10,
+        8,
+        16
+      ],
+      [
+        20,
+        17,
+        17
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2699,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 1,
+    "m": 1,
+    "num6": 3,
+    "array": [
+      10,
+      9,
+      20
+    ],
+    "n": 3,
+    "num7": 20,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      17
+    ],
+    "num11": 3,
+    "num12": 17,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 16,
+    "TierResID": 5020,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12515,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2700,
+      2799
+    ],
+    "InheritedPoints": 2300,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        17
+      ],
+      [
+        20,
+        17,
+        18
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      18
+    ],
+    "num11": 3,
+    "num12": 18,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 17,
+    "TierResID": 5030,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12516,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2800,
+      2899
+    ],
+    "InheritedPoints": 2400,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        18
+      ],
+      [
+        20,
+        17,
+        19
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2899,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      19
+    ],
+    "num11": 3,
+    "num12": 19,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 18,
+    "TierResID": 5040,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12517,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2900,
+      2999
+    ],
+    "InheritedPoints": 2500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        19
+      ],
+      [
+        20,
+        17,
+        20
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      20
+    ],
+    "num11": 3,
+    "num12": 20,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 19,
+    "TierResID": 5050,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12518,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3000,
+      3099
+    ],
+    "InheritedPoints": 2600,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        20
+      ],
+      [
+        20,
+        17,
+        21
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      21
+    ],
+    "num11": 3,
+    "num12": 21,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 20,
+    "TierResID": 6010,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12519,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3100,
+      3199
+    ],
+    "InheritedPoints": 2700,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        21
+      ],
+      [
+        20,
+        17,
+        22
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3199,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      22
+    ],
+    "num11": 3,
+    "num12": 22,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 21,
+    "TierResID": 6020,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12520,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3200,
+      3299
+    ],
+    "InheritedPoints": 2800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        22
+      ],
+      [
+        20,
+        17,
+        23
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3299,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      23
+    ],
+    "num11": 3,
+    "num12": 23,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 22,
+    "TierResID": 6030,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12521,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3300,
+      3399
+    ],
+    "InheritedPoints": 2900,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        23
+      ],
+      [
+        20,
+        17,
+        24
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      24
+    ],
+    "num11": 3,
+    "num12": 24,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 23,
+    "TierResID": 6040,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12522,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3400,
+      3499
+    ],
+    "InheritedPoints": 3000,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        24
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 1,
+    "num9": 1,
+    "num10": 3,
+    "array2": [
+      10,
+      8,
+      24
+    ],
+    "num11": 3,
+    "num12": 24,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 24,
+    "TierResID": 6050,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 12523,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3500,
+      3599
+    ],
+    "InheritedPoints": 3100,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 25,
+    "TierResID": 7010,
+    "GroupID": 7,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 0,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3600,
+      3699
+    ],
+    "InheritedPoints": 3200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3699,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 26,
+    "TierResID": 8010,
+    "GroupID": 8,
+    "GameModeID": 20004,
+    "SeasonID": 1,
+    "TierName": 0,
+    "TierIcon": 0,
+    "TierGName": 0,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3700,
+      9999
+    ],
+    "InheritedPoints": 3300,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -5,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 9999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 10201,
+    "TierResID": 1010,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12500,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1200,
+      1299
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {},
+    "SeasonReward": {
+      "1": 500
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      0,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1299,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 500,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10202,
+    "TierResID": 1020,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12501,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1300,
+      1399
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 600
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10203
+      ],
+      [
+        20,
+        17,
+        10204
+      ]
+    ],
+    "MatchLimit": [
+      -1,
+      12
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 600,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10204
+    ],
+    "num11": 3,
+    "num12": 10204,
+    "num13": 2,
+    "num14": 2,
+    "item3": 12
+  },
+  {
+    "ID": 10203,
+    "TierResID": 1030,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12502,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1400,
+      1499
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 700
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10204
+      ],
+      [
+        20,
+        17,
+        10205
+      ]
+    ],
+    "MatchLimit": [
+      -2,
+      11
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 700,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10205
+    ],
+    "num11": 3,
+    "num12": 10205,
+    "num13": 2,
+    "num14": 2,
+    "item3": 11
+  },
+  {
+    "ID": 10204,
+    "TierResID": 2010,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12503,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1500,
+      1599
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "11001": 5
+    },
+    "SeasonReward": {
+      "1": 800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10205
+      ],
+      [
+        20,
+        17,
+        10206
+      ]
+    ],
+    "MatchLimit": [
+      -3,
+      15
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1599,
+    "num2": 1,
+    "j": 1,
+    "key": 11001,
+    "value": 5,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10206
+    ],
+    "num11": 3,
+    "num12": 10206,
+    "num13": 2,
+    "num14": 2,
+    "item3": 15
+  },
+  {
+    "ID": 10205,
+    "TierResID": 2020,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12504,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1600,
+      1699
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10206
+      ],
+      [
+        20,
+        17,
+        10207
+      ]
+    ],
+    "MatchLimit": [
+      -4,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1699,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10207
+    ],
+    "num11": 3,
+    "num12": 10207,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10206,
+    "TierResID": 2030,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12505,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1700,
+      1799
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10207
+      ],
+      [
+        20,
+        17,
+        10208
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10208
+    ],
+    "num11": 3,
+    "num12": 10208,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10207,
+    "TierResID": 3010,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12506,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1800,
+      1899
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "2126": 1
+    },
+    "SeasonReward": {
+      "1": 1100
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10208
+      ],
+      [
+        20,
+        17,
+        10209
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      17
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1899,
+    "num2": 1,
+    "j": 1,
+    "key": 2126,
+    "value": 1,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1100,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10209
+    ],
+    "num11": 3,
+    "num12": 10209,
+    "num13": 2,
+    "num14": 2,
+    "item3": 17
+  },
+  {
+    "ID": 10208,
+    "TierResID": 3020,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12507,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1900,
+      1999
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1200
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10209
+      ],
+      [
+        20,
+        17,
+        10210
+      ]
+    ],
+    "MatchLimit": [
+      -7,
+      16
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1200,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10210
+    ],
+    "num11": 3,
+    "num12": 10210,
+    "num13": 2,
+    "num14": 2,
+    "item3": 16
+  },
+  {
+    "ID": 10209,
+    "TierResID": 3030,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12508,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2000,
+      2099
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1300
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10210
+      ],
+      [
+        20,
+        17,
+        10211
+      ]
+    ],
+    "MatchLimit": [
+      -8,
+      15
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1300,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10211
+    ],
+    "num11": 3,
+    "num12": 10211,
+    "num13": 2,
+    "num14": 2,
+    "item3": 15
+  },
+  {
+    "ID": 10210,
+    "TierResID": 3040,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12509,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2100,
+      2199
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1400
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10211
+      ],
+      [
+        20,
+        17,
+        10212
+      ]
+    ],
+    "MatchLimit": [
+      -9,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2199,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1400,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10212
+    ],
+    "num11": 3,
+    "num12": 10212,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10211,
+    "TierResID": 4010,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12510,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2200,
+      2299
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "2221": 1
+    },
+    "SeasonReward": {
+      "2506": 1,
+      "1": 1500
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10212
+      ],
+      [
+        20,
+        17,
+        10213
+      ]
+    ],
+    "MatchLimit": [
+      -10,
+      15
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2299,
+    "num2": 1,
+    "j": 1,
+    "key": 2221,
+    "value": 1,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1500,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10213
+    ],
+    "num11": 3,
+    "num12": 10213,
+    "num13": 2,
+    "num14": 2,
+    "item3": 15
+  },
+  {
+    "ID": 10212,
+    "TierResID": 4020,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12511,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2300,
+      2399
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2506": 1,
+      "1": 1600
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10213
+      ],
+      [
+        20,
+        17,
+        10214
+      ]
+    ],
+    "MatchLimit": [
+      -11,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1600,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10214
+    ],
+    "num11": 3,
+    "num12": 10214,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10213,
+    "TierResID": 4030,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12512,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2400,
+      2499
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2506": 1,
+      "1": 1700
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10214
+      ],
+      [
+        20,
+        17,
+        10215
+      ]
+    ],
+    "MatchLimit": [
+      -12,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1700,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10215
+    ],
+    "num11": 3,
+    "num12": 10215,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10214,
+    "TierResID": 4040,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12513,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2500,
+      2599
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2506": 1,
+      "1": 1800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10215
+      ],
+      [
+        20,
+        17,
+        10216
+      ]
+    ],
+    "MatchLimit": [
+      -13,
+      12
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10216
+    ],
+    "num11": 3,
+    "num12": 10216,
+    "num13": 2,
+    "num14": 2,
+    "item3": 12
+  },
+  {
+    "ID": 10215,
+    "TierResID": 5010,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12514,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2600,
+      2699
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2319": 1
+    },
+    "SeasonReward": {
+      "2507": 1,
+      "1": 1900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -11,
+      11
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2699,
+    "num2": 1,
+    "j": 1,
+    "key": 2319,
+    "value": 1,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 11
+  },
+  {
+    "ID": 10216,
+    "TierResID": 5020,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12515,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2700,
+      2799
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2507": 1,
+      "1": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -12,
+      10
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 10
+  },
+  {
+    "ID": 10217,
+    "TierResID": 5030,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12516,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2800,
+      2899
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2507": 1,
+      "1": 2100
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -13,
+      9
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2899,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2100,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 9
+  },
+  {
+    "ID": 10218,
+    "TierResID": 5040,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12517,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2900,
+      2999
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2507": 1,
+      "1": 2200
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      8
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2200,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 8
+  },
+  {
+    "ID": 10219,
+    "TierResID": 5050,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12518,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3000,
+      3099
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2507": 1,
+      "1": 2300
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -15,
+      7
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2300,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 7
+  },
+  {
+    "ID": 10220,
+    "TierResID": 6010,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12519,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3100,
+      3199
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "116000005": 1
+    },
+    "SeasonReward": {
+      "2508": 1,
+      "2": 200,
+      "1": 2400
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -13,
+      6
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3199,
+    "num2": 1,
+    "j": 1,
+    "key": 116000005,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2400,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 6
+  },
+  {
+    "ID": 10221,
+    "TierResID": 6020,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12520,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3200,
+      3299
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2508": 1,
+      "2": 200,
+      "1": 2500
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3299,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2500,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 10222,
+    "TierResID": 6030,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12521,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3300,
+      3399
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2508": 1,
+      "2": 200,
+      "1": 2600
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -15,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2600,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 10223,
+    "TierResID": 6040,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12522,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3400,
+      3499
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2508": 1,
+      "2": 200,
+      "1": 2700
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -16,
+      3
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2700,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 3
+  },
+  {
+    "ID": 10224,
+    "TierResID": 6050,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12523,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3500,
+      3599
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2508": 1,
+      "2": 200,
+      "1": 2800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -17,
+      2
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 2
+  },
+  {
+    "ID": 10225,
+    "TierResID": 7010,
+    "GroupID": 7,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12532,
+    "TierIcon": 0,
+    "TierGName": 12532,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3600,
+      3699
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2001006009": 1
+    },
+    "SeasonReward": {
+      "2509": 1,
+      "2": 300,
+      "1": 2900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      1
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3699,
+    "num2": 1,
+    "j": 1,
+    "key": 2001006009,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 1
+  },
+  {
+    "ID": 10226,
+    "TierResID": 8010,
+    "GroupID": 8,
+    "GameModeID": 20004,
+    "SeasonID": 2,
+    "TierName": 12533,
+    "TierIcon": 0,
+    "TierGName": 12533,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3700,
+      9999
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2407": 1
+    },
+    "SeasonReward": {
+      "2510": 1,
+      "2": 500,
+      "1": 3000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -11,
+      0
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 9999,
+    "num2": 1,
+    "j": 1,
+    "key": 2407,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 3000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 0
+  },
+  {
+    "ID": 10301,
+    "TierResID": 1010,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12500,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1200,
+      1299
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {},
+    "SeasonReward": {
+      "1": 500
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      0,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1299,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 500,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10302,
+    "TierResID": 1020,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12501,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1300,
+      1399
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 600
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10303
+      ],
+      [
+        20,
+        17,
+        10304
+      ]
+    ],
+    "MatchLimit": [
+      -1,
+      12
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 600,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10304
+    ],
+    "num11": 3,
+    "num12": 10304,
+    "num13": 2,
+    "num14": 2,
+    "item3": 12
+  },
+  {
+    "ID": 10303,
+    "TierResID": 1030,
+    "GroupID": 1,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12502,
+    "TierIcon": 0,
+    "TierGName": 12526,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1400,
+      1499
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 700
+    },
+    "InactivityPenalty": [],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10304
+      ],
+      [
+        20,
+        17,
+        10305
+      ]
+    ],
+    "MatchLimit": [
+      -2,
+      11
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 700,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10305
+    ],
+    "num11": 3,
+    "num12": 10305,
+    "num13": 2,
+    "num14": 2,
+    "item3": 11
+  },
+  {
+    "ID": 10304,
+    "TierResID": 2010,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12503,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1500,
+      1599
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "11001": 5
+    },
+    "SeasonReward": {
+      "1": 800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10305
+      ],
+      [
+        20,
+        17,
+        10306
+      ]
+    ],
+    "MatchLimit": [
+      -3,
+      15
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1599,
+    "num2": 1,
+    "j": 1,
+    "key": 11001,
+    "value": 5,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10306
+    ],
+    "num11": 3,
+    "num12": 10306,
+    "num13": 2,
+    "num14": 2,
+    "item3": 15
+  },
+  {
+    "ID": 10305,
+    "TierResID": 2020,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12504,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1600,
+      1699
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10306
+      ],
+      [
+        20,
+        17,
+        10307
+      ]
+    ],
+    "MatchLimit": [
+      -4,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1699,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10307
+    ],
+    "num11": 3,
+    "num12": 10307,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10306,
+    "TierResID": 2030,
+    "GroupID": 2,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12505,
+    "TierIcon": 0,
+    "TierGName": 12527,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1700,
+      1799
+    ],
+    "InheritedPoints": 1200,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10307
+      ],
+      [
+        20,
+        17,
+        10308
+      ]
+    ],
+    "MatchLimit": [
+      -5,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10308
+    ],
+    "num11": 3,
+    "num12": 10308,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10307,
+    "TierResID": 3010,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12506,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1800,
+      1899
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "2140": 1
+    },
+    "SeasonReward": {
+      "1": 1100
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10308
+      ],
+      [
+        20,
+        17,
+        10309
+      ]
+    ],
+    "MatchLimit": [
+      -6,
+      17
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1899,
+    "num2": 1,
+    "j": 1,
+    "key": 2140,
+    "value": 1,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1100,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10309
+    ],
+    "num11": 3,
+    "num12": 10309,
+    "num13": 2,
+    "num14": 2,
+    "item3": 17
+  },
+  {
+    "ID": 10308,
+    "TierResID": 3020,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12507,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      1900,
+      1999
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1200
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10309
+      ],
+      [
+        20,
+        17,
+        10310
+      ]
+    ],
+    "MatchLimit": [
+      -7,
+      16
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 1999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1200,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10310
+    ],
+    "num11": 3,
+    "num12": 10310,
+    "num13": 2,
+    "num14": 2,
+    "item3": 16
+  },
+  {
+    "ID": 10309,
+    "TierResID": 3030,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12508,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2000,
+      2099
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1300
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10310
+      ],
+      [
+        20,
+        17,
+        10311
+      ]
+    ],
+    "MatchLimit": [
+      -8,
+      15
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1300,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10311
+    ],
+    "num11": 3,
+    "num12": 10311,
+    "num13": 2,
+    "num14": 2,
+    "item3": 15
+  },
+  {
+    "ID": 10310,
+    "TierResID": 3040,
+    "GroupID": 3,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12509,
+    "TierIcon": 0,
+    "TierGName": 12528,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2100,
+      2199
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "1": 1400
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10311
+      ],
+      [
+        20,
+        17,
+        10312
+      ]
+    ],
+    "MatchLimit": [
+      -9,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2199,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 1,
+    "k": 1,
+    "key2": 1,
+    "value2": 1400,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10312
+    ],
+    "num11": 3,
+    "num12": 10312,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10311,
+    "TierResID": 4010,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12510,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2200,
+      2299
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "2239": 1
+    },
+    "SeasonReward": {
+      "2519": 1,
+      "1": 1500
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10312
+      ],
+      [
+        20,
+        17,
+        10313
+      ]
+    ],
+    "MatchLimit": [
+      -10,
+      14
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2299,
+    "num2": 1,
+    "j": 1,
+    "key": 2239,
+    "value": 1,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1500,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10313
+    ],
+    "num11": 3,
+    "num12": 10313,
+    "num13": 2,
+    "num14": 2,
+    "item3": 14
+  },
+  {
+    "ID": 10312,
+    "TierResID": 4020,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12511,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2300,
+      2399
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2519": 1,
+      "1": 1600
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10313
+      ],
+      [
+        20,
+        17,
+        10314
+      ]
+    ],
+    "MatchLimit": [
+      -11,
+      13
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1600,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10314
+    ],
+    "num11": 3,
+    "num12": 10314,
+    "num13": 2,
+    "num14": 2,
+    "item3": 13
+  },
+  {
+    "ID": 10313,
+    "TierResID": 4030,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12512,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2400,
+      2499
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2519": 1,
+      "1": 1700
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10314
+      ],
+      [
+        20,
+        17,
+        10315
+      ]
+    ],
+    "MatchLimit": [
+      -12,
+      12
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1700,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10315
+    ],
+    "num11": 3,
+    "num12": 10315,
+    "num13": 2,
+    "num14": 2,
+    "item3": 12
+  },
+  {
+    "ID": 10314,
+    "TierResID": 4040,
+    "GroupID": 4,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12513,
+    "TierIcon": 0,
+    "TierGName": 12529,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2500,
+      2599
+    ],
+    "InheritedPoints": 1500,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2519": 1,
+      "1": 1800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [
+      [
+        10,
+        8,
+        10315
+      ],
+      [
+        20,
+        17,
+        10316
+      ]
+    ],
+    "MatchLimit": [
+      -13,
+      11
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 2,
+    "num9": 2,
+    "num10": 3,
+    "array2": [
+      20,
+      17,
+      10316
+    ],
+    "num11": 3,
+    "num12": 10316,
+    "num13": 2,
+    "num14": 2,
+    "item3": 11
+  },
+  {
+    "ID": 10315,
+    "TierResID": 5010,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12514,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2600,
+      2699
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2329": 1
+    },
+    "SeasonReward": {
+      "2520": 1,
+      "1": 1900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -11,
+      11
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2699,
+    "num2": 1,
+    "j": 1,
+    "key": 2329,
+    "value": 1,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 1900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 11
+  },
+  {
+    "ID": 10316,
+    "TierResID": 5020,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12515,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2700,
+      2799
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2520": 1,
+      "1": 2000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -12,
+      10
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2799,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 10
+  },
+  {
+    "ID": 10317,
+    "TierResID": 5030,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12516,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2800,
+      2899
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2520": 1,
+      "1": 2100
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -13,
+      9
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2899,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2100,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 9
+  },
+  {
+    "ID": 10318,
+    "TierResID": 5040,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12517,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      2900,
+      2999
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2520": 1,
+      "1": 2200
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      8
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2999,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2200,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 8
+  },
+  {
+    "ID": 10319,
+    "TierResID": 5050,
+    "GroupID": 5,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12518,
+    "TierIcon": 0,
+    "TierGName": 12530,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3000,
+      3099
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2520": 1,
+      "1": 2300
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -15,
+      7
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3099,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 2,
+    "k": 2,
+    "key2": 1,
+    "value2": 2300,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 7
+  },
+  {
+    "ID": 10320,
+    "TierResID": 6010,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12519,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3100,
+      3199
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "113001002": 1
+    },
+    "SeasonReward": {
+      "2521": 1,
+      "2": 200,
+      "1": 2400
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -13,
+      6
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3199,
+    "num2": 1,
+    "j": 1,
+    "key": 113001002,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2400,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 6
+  },
+  {
+    "ID": 10321,
+    "TierResID": 6020,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12520,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3200,
+      3299
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2521": 1,
+      "2": 200,
+      "1": 2500
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      5
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3299,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2500,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 5
+  },
+  {
+    "ID": 10322,
+    "TierResID": 6030,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12521,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3300,
+      3399
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2521": 1,
+      "2": 200,
+      "1": 2600
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -15,
+      4
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3399,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2600,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 4
+  },
+  {
+    "ID": 10323,
+    "TierResID": 6040,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12522,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3400,
+      3499
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2521": 1,
+      "2": 200,
+      "1": 2700
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -16,
+      3
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3499,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2700,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 3
+  },
+  {
+    "ID": 10324,
+    "TierResID": 6050,
+    "GroupID": 6,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12523,
+    "TierIcon": 0,
+    "TierGName": 12531,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3500,
+      3599
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "1": 2000
+    },
+    "SeasonReward": {
+      "2521": 1,
+      "2": 200,
+      "1": 2800
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -17,
+      2
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3599,
+    "num2": 1,
+    "j": 1,
+    "key": 1,
+    "value": 2000,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2800,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 2
+  },
+  {
+    "ID": 10325,
+    "TierResID": 7010,
+    "GroupID": 7,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12532,
+    "TierIcon": 0,
+    "TierGName": 12532,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3600,
+      3899
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2001010007": 1
+    },
+    "SeasonReward": {
+      "2522": 1,
+      "2": 300,
+      "1": 2900
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -14,
+      1
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 3899,
+    "num2": 1,
+    "j": 1,
+    "key": 2001010007,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 2900,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 1
+  },
+  {
+    "ID": 10326,
+    "TierResID": 8010,
+    "GroupID": 8,
+    "GameModeID": 20004,
+    "SeasonID": 3,
+    "TierName": 12533,
+    "TierIcon": 0,
+    "TierGName": 12533,
+    "TierGIcon": 0,
+    "ScoreRange": [
+      3900,
+      99999
+    ],
+    "InheritedPoints": 1800,
+    "ReachingReward": {
+      "2415": 1
+    },
+    "SeasonReward": {
+      "2523": 1,
+      "2": 500,
+      "1": 3000
+    },
+    "InactivityPenalty": [
+      7,
+      20
+    ],
+    "GTireJump": [],
+    "TireJump": [],
+    "MatchLimit": [
+      -11,
+      0
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 99999,
+    "num2": 1,
+    "j": 1,
+    "key": 2415,
+    "value": 1,
+    "num3": 3,
+    "k": 3,
+    "key2": 1,
+    "value2": 3000,
+    "num4": 2,
+    "l": 2,
+    "item2": 20,
+    "num5": 0,
+    "m": 0,
+    "num8": 0,
+    "num9": 0,
+    "num13": 2,
+    "num14": 2,
+    "item3": 0
+  }
+]

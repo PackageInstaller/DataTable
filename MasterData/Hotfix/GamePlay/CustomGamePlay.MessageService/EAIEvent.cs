@@ -1,0 +1,35 @@
+namespace CustomGamePlay.MessageService;
+
+public enum EAIEvent
+{
+	AIEventMin = 1000,
+	AIPreBorn = 1001,
+	AIBorn = 1002,
+	AIDeath = 1003,
+	AICombat = 1004,
+	AICombatGuard = 1005,
+	AIReady = 1006,
+	AIIdle = 1007,
+	AIBeenDamaged = 1008,
+	AIDestroy = 1009,
+	AIFsmStateChanged = 1010,
+	EnterBossBattle = 1011,
+	ExitBossBattle = 1012,
+	EnergyBarTrigger = 1013,
+	AIRemove = 1014,
+	AIEnterCombat = 1015,
+	AIExitCombat = 1016,
+	AIBossChangePhase = 1017,
+	AIBodyPart = 1018,
+	AICommunicateLevel = 1019,
+	AIUnlockTarget = 1020,
+	AIlockTarget = 1021,
+	AIOwnerTarget = 1022,
+	PayloadPickUp = 1023,
+	PayloadDropDown = 1024,
+	PVPBossDataRefresh = 1025,
+	PVPBossSpawn = 1026,
+	PVPBossDead = 1027,
+	BeBossSkillLocked = 1028,
+	AIEventMax = 1999
+}

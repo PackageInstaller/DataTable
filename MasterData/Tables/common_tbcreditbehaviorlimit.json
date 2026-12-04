@@ -1,0 +1,282 @@
+[
+  {
+    "Id": 1,
+    "EventId": "RESTRICT_LOGIN",
+    "Describe": 33496,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 2,
+    "EventId": "MUTE",
+    "Describe": 33497,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 3,
+    "EventId": "LIMIT_REWARD",
+    "Describe": 33498,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 4,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33499,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 5,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33500,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 6,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33501,
+    "LimitTime": 0,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 7,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33502,
+    "LimitTime": 300,
+    "Tips": 0,
+    "IsGM": 0
+  },
+  {
+    "Id": 102,
+    "EventId": "MUTE",
+    "Describe": 33515,
+    "LimitTime": 600,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 104,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33516,
+    "LimitTime": 600,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 105,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33517,
+    "LimitTime": 600,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 106,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33518,
+    "LimitTime": 600,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 107,
+    "EventId": "MUTE",
+    "Describe": 33519,
+    "LimitTime": 3600,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 108,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33520,
+    "LimitTime": 3600,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 109,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33521,
+    "LimitTime": 3600,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 110,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33522,
+    "LimitTime": 3600,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 111,
+    "EventId": "MUTE",
+    "Describe": 33523,
+    "LimitTime": 10800,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 112,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33524,
+    "LimitTime": 10800,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 113,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33525,
+    "LimitTime": 10800,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 114,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33526,
+    "LimitTime": 10800,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 115,
+    "EventId": "MUTE",
+    "Describe": 33527,
+    "LimitTime": 86400,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 116,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33528,
+    "LimitTime": 86400,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 117,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33529,
+    "LimitTime": 86400,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 118,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33530,
+    "LimitTime": 86400,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 119,
+    "EventId": "MUTE",
+    "Describe": 33531,
+    "LimitTime": 604800,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 120,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33532,
+    "LimitTime": 604800,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 121,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33533,
+    "LimitTime": 604800,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 122,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33534,
+    "LimitTime": 604800,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 123,
+    "EventId": "MUTE",
+    "Describe": 33535,
+    "LimitTime": 2592000,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 124,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33536,
+    "LimitTime": 2592000,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 125,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33537,
+    "LimitTime": 2592000,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 126,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33538,
+    "LimitTime": 2592000,
+    "Tips": 2014,
+    "IsGM": 1
+  },
+  {
+    "Id": 127,
+    "EventId": "MUTE",
+    "Describe": 33539,
+    "LimitTime": 0,
+    "Tips": 2010,
+    "IsGM": 1
+  },
+  {
+    "Id": 128,
+    "EventId": "LIMIT_MATCH",
+    "Describe": 33540,
+    "LimitTime": 0,
+    "Tips": 2012,
+    "IsGM": 1
+  },
+  {
+    "Id": 129,
+    "EventId": "LIMIT_RANK",
+    "Describe": 33541,
+    "LimitTime": 0,
+    "Tips": 2013,
+    "IsGM": 1
+  },
+  {
+    "Id": 130,
+    "EventId": "LIMIT_TEAMING",
+    "Describe": 33542,
+    "LimitTime": 0,
+    "Tips": 2014,
+    "IsGM": 1
+  }
+]

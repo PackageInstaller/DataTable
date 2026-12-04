@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Enum": "LoginLoad",
+    "RefreshType": 1,
+    "RefreshParam": [],
+    "RefreshOrder": 3,
+    "TipSubject": 1,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Id": 2,
+    "Enum": "IngameLoad",
+    "RefreshType": 1,
+    "RefreshParam": [
+      2000,
+      3
+    ],
+    "RefreshOrder": 1,
+    "TipSubject": 2,
+    "num": 2,
+    "i": 2,
+    "item": 3
+  }
+]

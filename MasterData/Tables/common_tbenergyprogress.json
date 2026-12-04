@@ -1,0 +1,110 @@
+[
+  {
+    "Id": 10005000,
+    "Note": "爆裂开火进度条",
+    "EnergyType": 1,
+    "TirrgerValue": 100.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 1,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 10005001,
+    "Note": "爆裂开火进度条+",
+    "EnergyType": 1,
+    "TirrgerValue": 50.0,
+    "MinValue": 20.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 1,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 20005000,
+    "Note": "颜色积累进度条",
+    "EnergyType": 2,
+    "TirrgerValue": 3.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 1,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 30005000,
+    "Note": "怒气条",
+    "EnergyType": 3,
+    "TirrgerValue": 100.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 1,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 40005000,
+    "Note": "怪物通用硬直条",
+    "EnergyType": 4,
+    "TirrgerValue": 100.0,
+    "MinValue": 0.0,
+    "Cooldown": 2.0,
+    "MaxTriggerNum": 100,
+    "TriggerIncreasePercent": 200,
+    "DecreasePreDuration": 2.0,
+    "DecreaseRate": 10000.0
+  },
+  {
+    "Id": 50005000,
+    "Note": "特殊武器（机枪）的过热进度条",
+    "EnergyType": 5,
+    "TirrgerValue": 100.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 0,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 50006000,
+    "Note": "特殊武器（ump9）的能量条",
+    "EnergyType": 6,
+    "TirrgerValue": 30.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 0,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 50007000,
+    "Note": "特殊武器（机枪）的预热条",
+    "EnergyType": 7,
+    "TirrgerValue": 100.0,
+    "MinValue": 0.0,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 0,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  },
+  {
+    "Id": 50008000,
+    "Note": "特殊武器狙击枪的蓄力值",
+    "EnergyType": 8,
+    "TirrgerValue": 6.0,
+    "MinValue": 0.5,
+    "Cooldown": 0.0,
+    "MaxTriggerNum": 0,
+    "TriggerIncreasePercent": 0,
+    "DecreasePreDuration": 0.0,
+    "DecreaseRate": 0.0
+  }
+]

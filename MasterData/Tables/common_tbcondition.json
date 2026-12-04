@@ -1,0 +1,807 @@
+[
+  {
+    "Id": 1,
+    "Enum": "UserLevel",
+    "Parameters": "账号等级",
+    "Jump": 0,
+    "Explain": 14
+  },
+  {
+    "Id": 2,
+    "Enum": "RoleGrade",
+    "Parameters": "角色id|角色等级",
+    "Jump": 0,
+    "Explain": 15
+  },
+  {
+    "Id": 3,
+    "Enum": "AddItemCount",
+    "Parameters": "道具id|道具数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 4,
+    "Enum": "UseItemCount",
+    "Parameters": "道具id|道具数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 5,
+    "Enum": "CompleteActivityTask",
+    "Parameters": "任务idList",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 6,
+    "Enum": "ReceiveTask",
+    "Parameters": "任务id",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 7,
+    "Enum": "UnlockRoleBdCount",
+    "Parameters": "解锁n张卡牌",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 8,
+    "Enum": "KillMonster",
+    "Parameters": "怪物id|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 9,
+    "Enum": "BattleTowerSingleGameKillMonster",
+    "Parameters": "怪物类型|单局总数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 10,
+    "Enum": "BattleTowerLevel",
+    "Parameters": "塔层数",
+    "Jump": 0,
+    "Explain": 42001
+  },
+  {
+    "Id": 11,
+    "Enum": "BattleTowerLevelScore",
+    "Parameters": "塔层数|评级",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 12,
+    "Enum": "BattleTowerPassCount",
+    "Parameters": "通关次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 13,
+    "Enum": "KillBossUseTime",
+    "Parameters": "怪物id,时间",
+    "Jump": 0,
+    "Explain": 42002
+  },
+  {
+    "Id": 14,
+    "Enum": "KillMonsterCount",
+    "Parameters": "怪物数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 15,
+    "Enum": "KillMonsterByRole",
+    "Parameters": "角色id|怪物id|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 16,
+    "Enum": "BattleTowerCompleteTask",
+    "Parameters": "爬塔完成任务数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 17,
+    "Enum": "BattleTowerSingleGameClearBaseCount",
+    "Parameters": "清空据点数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 18,
+    "Enum": "BattleTowerTotalCompleteTask",
+    "Parameters": "爬塔完成任务数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 19,
+    "Enum": "BattleTowerJoin",
+    "Parameters": "参与爬塔",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 20,
+    "Enum": "BattleDamage",
+    "Parameters": "单局伤害",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 21,
+    "Enum": "BattleAccumulateDamage",
+    "Parameters": "累计伤害",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 22,
+    "Enum": "BattleDsDbCount",
+    "Parameters": "局内装备bd卡数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 23,
+    "Enum": "BattleModeJoin",
+    "Parameters": "参与玩法",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 24,
+    "Enum": "BattleKillEnemyCount",
+    "Parameters": "指定玩法下单局击杀数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 25,
+    "Enum": "BattleAccumulateKillEnemyCount",
+    "Parameters": "指定玩法下累计击杀数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 26,
+    "Enum": "BattleWinnerCount",
+    "Parameters": "指定玩法下胜利",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 27,
+    "Enum": "BattleDsBoxNum",
+    "Parameters": "局内打开宝箱次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 28,
+    "Enum": "GradeRoleNum",
+    "Parameters": "N各角色达到指定等阶",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 29,
+    "Enum": "RoleGradeUpNum",
+    "Parameters": "角色升阶次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 30,
+    "Enum": "OpenCRBoxNum",
+    "Parameters": "解锁CR箱子",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 31,
+    "Enum": "ShopBuy",
+    "Parameters": "商店购买",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 32,
+    "Enum": "UnlockRole",
+    "Parameters": "解锁新角色",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 33,
+    "Enum": "UnlockCRSlot",
+    "Parameters": "已经解锁CR宝箱槽位",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 34,
+    "Enum": "FriendCount",
+    "Parameters": "添加N个好友",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 35,
+    "Enum": "LikeCount",
+    "Parameters": "点赞数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 36,
+    "Enum": "UserRSkillCount",
+    "Parameters": "使用终结技",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 37,
+    "Enum": "UnlockRoleSkin",
+    "Parameters": "解锁新皮肤",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 38,
+    "Enum": "PlayerTeamFormationUp",
+    "Parameters": "判断玩家当前编队位置上阵",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 39,
+    "Enum": "PlayerIsInBattleTeam",
+    "Parameters": "判断玩家已经在战斗队列中",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 40,
+    "Enum": "SevenTaskStatus",
+    "Parameters": "判断玩家七日任务对应任务状态",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 41,
+    "Enum": "ModeSingleGameKillMonster",
+    "Parameters": "玩法id|怪物类型|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 42,
+    "Enum": "InfinitePoiPassMainTowerGrade",
+    "Parameters": "难度id|评级",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 43,
+    "Enum": "InfinitePoiPassMainTowerCount",
+    "Parameters": "难度id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 44,
+    "Enum": "InfinitePoiTotalCompleteTask",
+    "Parameters": "",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 45,
+    "Enum": "InfinitePoiJoinCount",
+    "Parameters": "难度id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 46,
+    "Enum": "ModeSingleGameCompleteTask",
+    "Parameters": "玩法Id|任务数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 47,
+    "Enum": "ModeSingleGameClearBaseCount",
+    "Parameters": "玩法Id|据点数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 48,
+    "Enum": "CumulativeLoginDays",
+    "Parameters": "天数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 49,
+    "Enum": "ShopCost",
+    "Parameters": "商店id|消耗道具类型|购买次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 50,
+    "Enum": "ModeKillMonsterCount",
+    "Parameters": "玩法Id|击杀怪物数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 51,
+    "Enum": "PvpModeKillEnemyCount",
+    "Parameters": "Pvp模式杀敌数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 52,
+    "Enum": "ModeCombatBattleDamage",
+    "Parameters": "对战类型|伤害",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 53,
+    "Enum": "ModeTeamCount",
+    "Parameters": "玩法Id|组队次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 54,
+    "Enum": "CumulativeDiamondRecharge",
+    "Parameters": "累计充值钻石",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 55,
+    "Enum": "CumulativeRecharge",
+    "Parameters": "累积充值金额（创角开始）",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 56,
+    "Enum": "ActivityCumulativeRecharge",
+    "Parameters": "累积充值金额（活动期间）",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 57,
+    "Enum": "SeasonModeTierMaxScore",
+    "Parameters": "modeId|天梯分",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 58,
+    "Enum": "BuyGrowthFund",
+    "Parameters": "购买成长基金",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 59,
+    "Enum": "JoinBattleWithPveScoreLimit",
+    "Parameters": "玩法id|pve评级条件|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 60,
+    "Enum": "JoinBattleWithSkinPveScoreLimit",
+    "Parameters": "玩法id|pve评级条件|皮肤id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 61,
+    "Enum": "JoinBattleWithRolePveScoreLimit",
+    "Parameters": "玩法id|pve评级条件|角色id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 62,
+    "Enum": "DestroyTheDefenseTower",
+    "Parameters": "数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 63,
+    "Enum": "JoinBattleWithWeaponSkinPveScoreLimit",
+    "Parameters": "玩法id|pve评级条件|武器皮肤id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 64,
+    "Enum": "CheckHaveRole",
+    "Parameters": "检查是否拥有角色",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 65,
+    "Enum": "UseItemTypeCount",
+    "Parameters": "道具类型|道具数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 66,
+    "Enum": "LobbyModeJoin",
+    "Parameters": "参与指定大厅模式",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 67,
+    "Enum": "LobbyKillEnemyCount",
+    "Parameters": "指定大厅模式下单局击杀数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 68,
+    "Enum": "LobbyModeAccumulateKillEnemyCount",
+    "Parameters": "指定大厅模式下累计击杀数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 69,
+    "Enum": "LobbyModeWinnerCount",
+    "Parameters": "指定大厅模式下胜利",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 70,
+    "Enum": "LobbyModeSingleGameKillMonster",
+    "Parameters": "大厅模式Id|怪物类型|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 71,
+    "Enum": "LobbyModeSingleGameCompleteTask",
+    "Parameters": "大厅模式Id|任务数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 72,
+    "Enum": "LobbyModeSingleGameClearBaseCount",
+    "Parameters": "大厅模式Id|据点数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 73,
+    "Enum": "LobbyModeKillMonsterCount",
+    "Parameters": "大厅模式Id|击杀怪物数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 74,
+    "Enum": "LobbyModeTeamCount",
+    "Parameters": "大厅模式Id|组队次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 76,
+    "Enum": "JoinLobbyModeWithPveScoreLimit",
+    "Parameters": "大厅模式Id|pve评级条件|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 77,
+    "Enum": "JoinLobbyModeWithSkinPveScoreLimit",
+    "Parameters": "大厅模式Id|pve评级条件|皮肤id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 78,
+    "Enum": "JoinLobbyModeWithRolePveScoreLimit",
+    "Parameters": "大厅模式Id|pve评级条件|角色id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 79,
+    "Enum": "JoinLobbyModeWithWeaponSkinPveScoreLimit",
+    "Parameters": "大厅模式Id|pve评级条件|武器皮肤id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 80,
+    "Enum": "LobbyModeMaxGold",
+    "Parameters": "指定大厅模式下最高经济",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 81,
+    "Enum": "LobbyModeMaxShopLevel",
+    "Parameters": "指定大厅模式下最高商店等级",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 82,
+    "Enum": "CumulativePushingTime",
+    "Parameters": "个人累计推车时间:秒",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 83,
+    "Enum": "LobbyModeCumulativeAssist",
+    "Parameters": "指定大厅模式下累计完成助攻",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 84,
+    "Enum": "OwnFriendCount",
+    "Parameters": "拥有N个好友",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 85,
+    "Enum": "ProficiencyLevelUpCount",
+    "Parameters": "提升N次熟练度等级",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 86,
+    "Enum": "AnyRoleProficiencyLevel",
+    "Parameters": "任意人形熟练度达到N级",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 87,
+    "Enum": "AllTypeLotteryCount",
+    "Parameters": "参与N次抽奖",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 88,
+    "Enum": "PremiumQualitySpecialBdCount",
+    "Parameters": "数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 89,
+    "Enum": "EquipBdCount",
+    "Parameters": "品质|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 90,
+    "Enum": "UnlockRoleSkinCount",
+    "Parameters": "角色皮肤数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 91,
+    "Enum": "UnlockWeaponSkinCount",
+    "Parameters": "武器皮肤数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 92,
+    "Enum": "GainRoleAffectionCount",
+    "Parameters": "接受任务后累计获取的好感度",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 93,
+    "Enum": "ApplyFriendCount",
+    "Parameters": "申请好友数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 94,
+    "Enum": "RechargeProduct",
+    "Parameters": "价格id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 95,
+    "Enum": "CheckUserItemCount",
+    "Parameters": "道具id|数量|满足或不满足",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 96,
+    "Enum": "InviteeBindInviteCode",
+    "Parameters": "社交裂变被邀请者绑定邀请码",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 97,
+    "Enum": "InviteeSingleBattle",
+    "Parameters": "社交裂变被邀请者参与玩法",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 98,
+    "Enum": "InviteeTogetherBattle",
+    "Parameters": "社交裂变协作完成战斗",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 99,
+    "Enum": "CheckIsRoleInTroop",
+    "Parameters": "判断某个角色是否上阵",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 100,
+    "Enum": "DefeatMinions",
+    "Parameters": "击败小兵数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 101,
+    "Enum": "DealDamageToTheTower",
+    "Parameters": "造成N点伤害 ",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 102,
+    "Enum": "LobbyModeMvpCount",
+    "Parameters": "大厅模式Id|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 103,
+    "Enum": "LobbyModeGradeScore",
+    "Parameters": "大厅模式Id|评分",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 104,
+    "Enum": "LobbyModeKillRoleAndAssist",
+    "Parameters": "大厅模式Id|数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 105,
+    "Enum": "LobbyModeAccumulateBattleCount",
+    "Parameters": "大厅模式Id|创角后累计次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 106,
+    "Enum": "LobbyModeAccumulateWinnerCount",
+    "Parameters": "大厅模式Id|创角后累计次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 107,
+    "Enum": "TeamRecruitCount",
+    "Parameters": "大厅模式Id|招募次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 108,
+    "Enum": "ApplyDecoration",
+    "Parameters": "装饰类型|装备次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 109,
+    "Enum": "ChatInChannel",
+    "Parameters": "频道类型|聊天次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 110,
+    "Enum": "ShareGame",
+    "Parameters": "分享次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 111,
+    "Enum": "OpenCardPackageCount",
+    "Parameters": "集卡活动期数Id|兑奖次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 112,
+    "Enum": "ActivityCumulativeRechargeDays",
+    "Parameters": "累计充值天数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 113,
+    "Enum": "BuyProduct",
+    "Parameters": "商品id|购买数量",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 114,
+    "Enum": "PassLobbyTime",
+    "Parameters": "大厅模式Id|时间（单位秒）|次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 115,
+    "Enum": "LotteryCount",
+    "Parameters": "抽奖类型|抽奖次数",
+    "Jump": 0,
+    "Explain": 0
+  },
+  {
+    "Id": 116,
+    "Enum": "UnlockRoleCount",
+    "Parameters": "角色数量",
+    "Jump": 0,
+    "Explain": 0
+  }
+]

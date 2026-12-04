@@ -1,0 +1,32 @@
+[
+  {
+    "TaskID": 0,
+    "TaskPromptText": "",
+    "TaskTargetNote": "无任务",
+    "TaskUpdate": false
+  },
+  {
+    "TaskID": 1,
+    "TaskPromptText": "前往目标点 {0}",
+    "TaskTargetNote": "进入Trigger",
+    "TaskUpdate": true
+  },
+  {
+    "TaskID": 3,
+    "TaskPromptText": "清理区域内指定怪物",
+    "TaskTargetNote": "击杀指定怪物",
+    "TaskUpdate": true
+  },
+  {
+    "TaskID": 5,
+    "TaskPromptText": "清理区域内指定怪物",
+    "TaskTargetNote": "击杀全部怪物",
+    "TaskUpdate": false
+  },
+  {
+    "TaskID": 7,
+    "TaskPromptText": "目标点{0}",
+    "TaskTargetNote": "守护目标",
+    "TaskUpdate": true
+  }
+]

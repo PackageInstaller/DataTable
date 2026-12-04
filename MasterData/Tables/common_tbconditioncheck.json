@@ -1,0 +1,1380 @@
+[
+  {
+    "Id": 38,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 11201031,
+    "Source": 0,
+    "Type": 10,
+    "CheckLogic": 0,
+    "ParamA": [
+      1001
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 1001,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19000000,
+    "Source": 0,
+    "Type": 14,
+    "CheckLogic": 0,
+    "ParamA": [
+      2
+    ],
+    "ParamB": [
+      5
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "item2": 5
+  },
+  {
+    "Id": 19101100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19101101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19101101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19101101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19101110,
+      19101120,
+      19101130
+    ],
+    "ParamB": [],
+    "num": 3,
+    "i": 3,
+    "item": 19101130,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19101110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      37,
+      3
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 3,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19101120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      26,
+      1
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 1,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19101130,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      52,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19101131,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      800
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 800,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19102100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19102101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19102101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19102101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19102110,
+      19102120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19102120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19102110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      26,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19102120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      37,
+      3
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 3,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19103100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19103101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19103101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19103101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19103110,
+      19103120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19103120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19103110,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19103120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      53,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19103121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 2,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19104100,
+    "Source": 0,
+    "Type": 14,
+    "CheckLogic": 0,
+    "ParamA": [
+      2
+    ],
+    "ParamB": [
+      5
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "item2": 5
+  },
+  {
+    "Id": 19105100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19105101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19105101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19105101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19105110,
+      19105120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19105120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19105110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      28,
+      3
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 3,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19105120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      55,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19105121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      800
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 800,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19106100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19106101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19106101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19106101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19106110,
+      19106120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19106120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19106110,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19106120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      57,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19106121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19108100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19108101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19108101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19108101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19108110,
+      19108120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19108120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19108110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191083,
+      1
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 1,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19108120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191086,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19108121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      800
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 800,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19109100,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191091,
+      2
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 2,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19109101,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19110100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19110101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19110101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19110101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19110110,
+      19110120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19110120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19110110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      58,
+      3
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 3,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19110120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      33,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19110121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      800
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 800,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19111100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19111101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19111101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19111101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19111110,
+      19111120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19111120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19111110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191111,
+      1
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 1,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19111120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191112,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19111121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      800
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 800,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19112100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19112110
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19112110,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19112101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19112110,
+      19112120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19112120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19112110,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      35,
+      2
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 2,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19112120,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19113101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19113101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19113110,
+      19113120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19113120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113110,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      80191130,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19113122,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 1,
+    "ParamA": [
+      50020133,
+      50020137
+    ],
+    "ParamB": [
+      2,
+      0
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 19113123,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19113121,
+      19113122
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19113122,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19116100,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      19000000,
+      19116101
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19116101,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19116101,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 0,
+    "ParamA": [
+      19116110,
+      19116120
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 19116120,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19116110,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19116120,
+    "Source": 0,
+    "Type": 13,
+    "CheckLogic": 2,
+    "ParamA": [
+      19116121,
+      0
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 19116121,
+    "Source": 1,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      500
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 500,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 44103001,
+    "Source": 1,
+    "Type": 12,
+    "CheckLogic": 2,
+    "ParamA": [
+      3
+    ],
+    "ParamB": [
+      350
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 3,
+    "num2": 1,
+    "j": 1,
+    "item2": 350
+  },
+  {
+    "Id": 43990001,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      43990002,
+      43990003,
+      43990004
+    ],
+    "ParamB": [],
+    "num": 3,
+    "i": 3,
+    "item": 43990004,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 43990002,
+    "Source": 0,
+    "Type": 2,
+    "CheckLogic": 1,
+    "ParamA": [
+      350
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 350,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 43990003,
+    "Source": 0,
+    "Type": 14,
+    "CheckLogic": 1,
+    "ParamA": [
+      1,
+      0,
+      0
+    ],
+    "ParamB": [
+      3003
+    ],
+    "num": 3,
+    "i": 3,
+    "item": 0,
+    "num2": 1,
+    "j": 1,
+    "item2": 3003
+  },
+  {
+    "Id": 43990004,
+    "Source": 0,
+    "Type": 21,
+    "CheckLogic": 0,
+    "ParamA": [
+      1,
+      0,
+      0,
+      4
+    ],
+    "ParamB": [
+      3003
+    ],
+    "num": 4,
+    "i": 4,
+    "item": 4,
+    "num2": 1,
+    "j": 1,
+    "item2": 3003
+  },
+  {
+    "Id": 50020131,
+    "Source": 1,
+    "Type": 12,
+    "CheckLogic": 2,
+    "ParamA": [
+      3
+    ],
+    "ParamB": [
+      1
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 3,
+    "num2": 1,
+    "j": 1,
+    "item2": 1
+  },
+  {
+    "Id": 50026161,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      80105165
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 80105165,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 50026162,
+    "Source": 1,
+    "Type": 18,
+    "CheckLogic": 1,
+    "ParamA": [
+      10000
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 10000,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 50026163,
+    "Source": 1,
+    "Type": 10,
+    "CheckLogic": 0,
+    "ParamA": [
+      1001,
+      1002
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 1002,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 50026164,
+    "Source": 1,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      50026161,
+      50026162,
+      50026163
+    ],
+    "ParamB": [],
+    "num": 3,
+    "i": 3,
+    "item": 50026163,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 50026165,
+    "Source": 1,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      50026161,
+      50026163
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 50026163,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 80103131,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      80103136
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 80103136,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105130,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      50020137
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105131,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      80105133
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 80105133,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105132,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      80105133,
+      50020133,
+      50020137
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 3,
+    "i": 3,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105133,
+    "Source": 3,
+    "Type": 3,
+    "CheckLogic": 1,
+    "ParamA": [
+      80105133
+    ],
+    "ParamB": [
+      2,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 80105133,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105134,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      80105134
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 80105134,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105135,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      50020133,
+      50020137
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105136,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 1,
+    "ParamA": [
+      50020133,
+      50020137
+    ],
+    "ParamB": [
+      2,
+      0
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105137,
+    "Source": 1,
+    "Type": 3,
+    "CheckLogic": 0,
+    "ParamA": [
+      50020137
+    ],
+    "ParamB": [
+      1,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 50020137,
+    "num2": 2,
+    "j": 2,
+    "item2": 0
+  },
+  {
+    "Id": 80105138,
+    "Source": 1,
+    "Type": 18,
+    "CheckLogic": 2,
+    "ParamA": [
+      30000
+    ],
+    "ParamB": [],
+    "num": 1,
+    "i": 1,
+    "item": 30000,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 80105139,
+    "Source": 0,
+    "Type": 23,
+    "CheckLogic": 1,
+    "ParamA": [
+      80105137,
+      80105138
+    ],
+    "ParamB": [],
+    "num": 2,
+    "i": 2,
+    "item": 80105138,
+    "num2": 0,
+    "j": 0
+  }
+]

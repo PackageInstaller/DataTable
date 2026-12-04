@@ -1,0 +1,827 @@
+[
+  {
+    "Id": 1,
+    "DropIDs": [
+      10000
+    ],
+    "TagList": [
+      4001
+    ],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.004999999888241291,
+    "KillAddPer": 0.004000000189989805,
+    "num": 1,
+    "i": 1,
+    "item": 10000,
+    "num2": 1,
+    "j": 1,
+    "item2": 4001,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 2,
+    "DropIDs": [
+      10000,
+      10001,
+      10002
+    ],
+    "TagList": [],
+    "Weights": [
+      1,
+      1,
+      1
+    ],
+    "NormalPer": 0.009999999776482582,
+    "KillAddPer": 0.0010000000474974513,
+    "num": 3,
+    "i": 3,
+    "item": 10002,
+    "num2": 0,
+    "j": 0,
+    "num3": 3,
+    "k": 3,
+    "item3": 1
+  },
+  {
+    "Id": 3,
+    "DropIDs": [
+      10001,
+      10002
+    ],
+    "TagList": [],
+    "Weights": [
+      1,
+      1
+    ],
+    "NormalPer": 0.009999999776482582,
+    "KillAddPer": 0.0010000000474974513,
+    "num": 2,
+    "i": 2,
+    "item": 10002,
+    "num2": 0,
+    "j": 0,
+    "num3": 2,
+    "k": 2,
+    "item3": 1
+  },
+  {
+    "Id": 5,
+    "DropIDs": [
+      10005
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 10005,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 6,
+    "DropIDs": [
+      40001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 40001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 7,
+    "DropIDs": [
+      40002
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 40002,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 25,
+    "DropIDs": [
+      20001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 20001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 26,
+    "DropIDs": [
+      20002
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 20002,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 10001,
+    "DropIDs": [
+      90011,
+      90012,
+      90013,
+      90014,
+      90015
+    ],
+    "TagList": [],
+    "Weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "NormalPer": 0.800000011920929,
+    "KillAddPer": 0.0,
+    "num": 5,
+    "i": 5,
+    "item": 90015,
+    "num2": 0,
+    "j": 0,
+    "num3": 5,
+    "k": 5,
+    "item3": 1
+  },
+  {
+    "Id": 10002,
+    "DropIDs": [
+      90016,
+      90017,
+      90018,
+      90019,
+      90020
+    ],
+    "TagList": [],
+    "Weights": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "NormalPer": 0.5,
+    "KillAddPer": 0.0,
+    "num": 5,
+    "i": 5,
+    "item": 90020,
+    "num2": 0,
+    "j": 0,
+    "num3": 5,
+    "k": 5,
+    "item3": 1
+  },
+  {
+    "Id": 90001,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.6000000238418579,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90002,
+    "DropIDs": [
+      90002
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.029999999329447746,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90002,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90003,
+    "DropIDs": [
+      90003
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.009999999776482582,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90003,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 1000001,
+    "DropIDs": [
+      1000001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 1000001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 1000010,
+    "DropIDs": [
+      1000010
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 1000010,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 101,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.07999999821186066,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 102,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.09000000357627869,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 103,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.10000000149011612,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 104,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.20000000298023224,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 105,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.22499999403953552,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 106,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.25,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 107,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 108,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.6000000238418579,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 109,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.800000011920929,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 110,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 201,
+    "DropIDs": [
+      90001
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90001,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 202,
+    "DropIDs": [
+      90004
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90004,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 301,
+    "DropIDs": [
+      90006
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.008999999612569809,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90006,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 302,
+    "DropIDs": [
+      90005
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.020250000059604645,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90005,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 303,
+    "DropIDs": [
+      90005
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 0.00279000005684793,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90005,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90011,
+    "DropIDs": [
+      90011
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90011,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90012,
+    "DropIDs": [
+      90012
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90012,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90013,
+    "DropIDs": [
+      90013
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90013,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90014,
+    "DropIDs": [
+      90014
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90014,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90015,
+    "DropIDs": [
+      90015
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90015,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90016,
+    "DropIDs": [
+      90016
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90016,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90017,
+    "DropIDs": [
+      90017
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90017,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90018,
+    "DropIDs": [
+      90018
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90018,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90019,
+    "DropIDs": [
+      90019
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90019,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  },
+  {
+    "Id": 90020,
+    "DropIDs": [
+      90020
+    ],
+    "TagList": [],
+    "Weights": [
+      1
+    ],
+    "NormalPer": 1.0,
+    "KillAddPer": 0.0,
+    "num": 1,
+    "i": 1,
+    "item": 90020,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 1
+  }
+]

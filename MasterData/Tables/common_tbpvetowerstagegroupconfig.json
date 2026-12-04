@@ -1,0 +1,1318 @@
+[
+  {
+    "Id": 0,
+    "StageGroup": {
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        30021001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 0,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        150
+      ],
+      [
+        0,
+        150
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 1,
+    "i": 1,
+    "key": 30021001,
+    "value": 0,
+    "num2": 1,
+    "j": 1,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      30021001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 1,
+    "m": 1,
+    "item": {
+      "GroupAreaID": 0,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      150
+    ],
+    "num9": 2,
+    "num10": 150,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 1,
+    "StageGroup": {
+      "20011001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20011001": 1,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20001001,
+        1
+      ],
+      [
+        30021001,
+        1
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 1,
+        "IDMS": 20011001,
+        "ExtendModeID": 1
+      },
+      {
+        "GroupAreaID": 1,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        150
+      ],
+      [
+        0,
+        150
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30021001,
+      1
+    ],
+    "l": 2,
+    "num5": 1,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 1,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      150
+    ],
+    "num9": 2,
+    "num10": 150,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 2,
+    "StageGroup": {
+      "20011001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20011001": 2,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20161001,
+        0
+      ],
+      [
+        30061001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 2,
+        "IDMS": 20011001,
+        "ExtendModeID": 2
+      },
+      {
+        "GroupAreaID": 2,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        450
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      100.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30061001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 2,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      10
+    ],
+    "num9": 2,
+    "num10": 10,
+    "num11": 2,
+    "num12": 2,
+    "num13": 100.0
+  },
+  {
+    "Id": 3,
+    "StageGroup": {
+      "20011001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20011001": 3,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20101001,
+        0
+      ],
+      [
+        30061001,
+        1
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 3,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 3,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        550
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      60.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30061001,
+      1
+    ],
+    "l": 2,
+    "num5": 1,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 3,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      15
+    ],
+    "num9": 2,
+    "num10": 15,
+    "num11": 2,
+    "num12": 2,
+    "num13": 60.0
+  },
+  {
+    "Id": 4,
+    "StageGroup": {
+      "20011001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20011001": 4,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20071001,
+        0
+      ],
+      [
+        30041001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 4,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 4,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        700
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      10.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30041001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 4,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      100
+    ],
+    "num9": 2,
+    "num10": 100,
+    "num11": 2,
+    "num12": 2,
+    "num13": 10.0
+  },
+  {
+    "Id": 5,
+    "StageGroup": {
+      "20041001": 1,
+      "30051001": 0
+    },
+    "StageGroupID": {
+      "20041001": 5,
+      "30051001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20131001,
+        5
+      ],
+      [
+        30021001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 5,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 5,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "StageScoreParam": [
+      2.5,
+      15.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30051001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30051001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30021001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 5,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      100
+    ],
+    "num9": 2,
+    "num10": 100,
+    "num11": 2,
+    "num12": 2,
+    "num13": 15.0
+  },
+  {
+    "Id": 6,
+    "StageGroup": {
+      "20031001": 1,
+      "30051001": 0
+    },
+    "StageGroupID": {
+      "20031001": 6,
+      "30051001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20081001,
+        0
+      ],
+      [
+        30061001,
+        2
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 6,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 6,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        900
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "StageScoreParam": [
+      1.5,
+      120.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30051001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30051001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30061001,
+      2
+    ],
+    "l": 2,
+    "num5": 2,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 6,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      20
+    ],
+    "num9": 2,
+    "num10": 20,
+    "num11": 2,
+    "num12": 2,
+    "num13": 120.0
+  },
+  {
+    "Id": 7,
+    "StageGroup": {
+      "20131001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20131001": 7,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20021001,
+        0
+      ],
+      [
+        30071001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 7,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 7,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        900
+      ],
+      [
+        0,
+        40
+      ]
+    ],
+    "StageScoreParam": [
+      2.0,
+      65.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30071001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 7,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      40
+    ],
+    "num9": 2,
+    "num10": 40,
+    "num11": 2,
+    "num12": 2,
+    "num13": 65.0
+  },
+  {
+    "Id": 8,
+    "StageGroup": {
+      "20031001": 1,
+      "30051001": 0
+    },
+    "StageGroupID": {
+      "20031001": 6,
+      "30051001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20111001,
+        0
+      ],
+      [
+        30051001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 6,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 6,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        800
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "StageScoreParam": [
+      2.5,
+      60.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30051001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30051001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30051001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 6,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      50
+    ],
+    "num9": 2,
+    "num10": 50,
+    "num11": 2,
+    "num12": 2,
+    "num13": 60.0
+  },
+  {
+    "Id": 9,
+    "StageGroup": {
+      "20131001": 1,
+      "30021001": 0
+    },
+    "StageGroupID": {
+      "20131001": 7,
+      "30021001": 0
+    },
+    "StageGroupsLobby": [
+      [
+        20171001,
+        0
+      ],
+      [
+        30091001,
+        0
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 7,
+        "IDMS": 20011001,
+        "ExtendModeID": 3
+      },
+      {
+        "GroupAreaID": 7,
+        "IDMS": 30021001,
+        "ExtendModeID": 0
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        1000
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "StageScoreParam": [
+      2.5,
+      85.0
+    ],
+    "num": 2,
+    "i": 2,
+    "key": 30021001,
+    "value": 0,
+    "num2": 2,
+    "j": 2,
+    "key2": 30021001,
+    "value2": 0,
+    "num3": 2,
+    "k": 2,
+    "num4": 2,
+    "array": [
+      30091001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 2,
+    "m": 2,
+    "item": {
+      "GroupAreaID": 7,
+      "IDMS": 30021001,
+      "ExtendModeID": 0
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      50
+    ],
+    "num9": 2,
+    "num10": 50,
+    "num11": 2,
+    "num12": 2,
+    "num13": 85.0
+  },
+  {
+    "Id": 998,
+    "StageGroup": {
+      "20021001": 1
+    },
+    "StageGroupID": {
+      "20021001": 998
+    },
+    "StageGroupsLobby": [
+      [
+        20021001,
+        998
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 998,
+        "IDMS": 20021001,
+        "ExtendModeID": 998
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        49950
+      ],
+      [
+        0,
+        49950
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 1,
+    "i": 1,
+    "key": 20021001,
+    "value": 1,
+    "num2": 1,
+    "j": 1,
+    "key2": 20021001,
+    "value2": 998,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20021001,
+      998
+    ],
+    "l": 2,
+    "num5": 998,
+    "num6": 1,
+    "m": 1,
+    "item": {
+      "GroupAreaID": 998,
+      "IDMS": 20021001,
+      "ExtendModeID": 998
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      49950
+    ],
+    "num9": 2,
+    "num10": 49950,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 999,
+    "StageGroup": {
+      "20021001": 1
+    },
+    "StageGroupID": {
+      "20021001": 999
+    },
+    "StageGroupsLobby": [
+      [
+        20021001,
+        999
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 998,
+        "IDMS": 20021001,
+        "ExtendModeID": 999
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        50000
+      ],
+      [
+        0,
+        50000
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 1,
+    "i": 1,
+    "key": 20021001,
+    "value": 1,
+    "num2": 1,
+    "j": 1,
+    "key2": 20021001,
+    "value2": 999,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20021001,
+      999
+    ],
+    "l": 2,
+    "num5": 999,
+    "num6": 1,
+    "m": 1,
+    "item": {
+      "GroupAreaID": 998,
+      "IDMS": 20021001,
+      "ExtendModeID": 999
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      50000
+    ],
+    "num9": 2,
+    "num10": 50000,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 9999,
+    "StageGroup": {
+      "10011001": 1
+    },
+    "StageGroupID": {
+      "10011001": 9999
+    },
+    "StageGroupsLobby": [
+      [
+        10011001,
+        9999
+      ]
+    ],
+    "StageGroups": [
+      {
+        "GroupAreaID": 9999,
+        "IDMS": 10011001,
+        "ExtendModeID": 9999
+      }
+    ],
+    "StageScoreRange": [
+      [
+        0,
+        500000
+      ],
+      [
+        0,
+        500000
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 1,
+    "i": 1,
+    "key": 10011001,
+    "value": 1,
+    "num2": 1,
+    "j": 1,
+    "key2": 10011001,
+    "value2": 9999,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      10011001,
+      9999
+    ],
+    "l": 2,
+    "num5": 9999,
+    "num6": 1,
+    "m": 1,
+    "item": {
+      "GroupAreaID": 9999,
+      "IDMS": 10011001,
+      "ExtendModeID": 9999
+    },
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      500000
+    ],
+    "num9": 2,
+    "num10": 500000,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 8888,
+    "StageGroup": {},
+    "StageGroupID": {},
+    "StageGroupsLobby": [
+      [
+        20011001,
+        1
+      ],
+      [
+        20021001,
+        998
+      ],
+      [
+        20011001,
+        2
+      ],
+      [
+        20011001,
+        3
+      ],
+      [
+        30021001,
+        0
+      ]
+    ],
+    "StageGroups": [],
+    "StageScoreRange": [
+      [
+        0,
+        444450
+      ],
+      [
+        0,
+        444450
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 5,
+    "k": 5,
+    "num4": 2,
+    "array": [
+      30021001,
+      0
+    ],
+    "l": 2,
+    "num5": 0,
+    "num6": 0,
+    "m": 0,
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      444450
+    ],
+    "num9": 2,
+    "num10": 444450,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 8887,
+    "StageGroup": {},
+    "StageGroupID": {},
+    "StageGroupsLobby": [
+      [
+        20031001,
+        2
+      ]
+    ],
+    "StageGroups": [],
+    "StageScoreRange": [
+      [
+        0,
+        444400
+      ],
+      [
+        0,
+        444400
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20031001,
+      2
+    ],
+    "l": 2,
+    "num5": 2,
+    "num6": 0,
+    "m": 0,
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      444400
+    ],
+    "num9": 2,
+    "num10": 444400,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 8884,
+    "StageGroup": {},
+    "StageGroupID": {},
+    "StageGroupsLobby": [
+      [
+        20031001,
+        2
+      ]
+    ],
+    "StageGroups": [],
+    "StageScoreRange": [
+      [
+        0,
+        444250
+      ],
+      [
+        0,
+        444250
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20031001,
+      2
+    ],
+    "l": 2,
+    "num5": 2,
+    "num6": 0,
+    "m": 0,
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      444250
+    ],
+    "num9": 2,
+    "num10": 444250,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 8898,
+    "StageGroup": {},
+    "StageGroupID": {},
+    "StageGroupsLobby": [
+      [
+        20141001,
+        2
+      ]
+    ],
+    "StageGroups": [],
+    "StageScoreRange": [
+      [
+        0,
+        444950
+      ],
+      [
+        0,
+        444950
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20141001,
+      2
+    ],
+    "l": 2,
+    "num5": 2,
+    "num6": 0,
+    "m": 0,
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      444950
+    ],
+    "num9": 2,
+    "num10": 444950,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  },
+  {
+    "Id": 8899,
+    "StageGroup": {},
+    "StageGroupID": {},
+    "StageGroupsLobby": [
+      [
+        20141001,
+        2
+      ]
+    ],
+    "StageGroups": [],
+    "StageScoreRange": [
+      [
+        0,
+        445000
+      ],
+      [
+        0,
+        445000
+      ]
+    ],
+    "StageScoreParam": [
+      1.0,
+      1.0
+    ],
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "num4": 2,
+    "array": [
+      20141001,
+      2
+    ],
+    "l": 2,
+    "num5": 2,
+    "num6": 0,
+    "m": 0,
+    "num7": 2,
+    "n": 2,
+    "num8": 2,
+    "array2": [
+      0,
+      445000
+    ],
+    "num9": 2,
+    "num10": 445000,
+    "num11": 2,
+    "num12": 2,
+    "num13": 1.0
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "Id": 1,
+    "Desc": "测试1",
+    "ServerOnce": false,
+    "ServerWaitTime": 9,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/TestTimeLinePrefab.prefab"
+  },
+  {
+    "Id": 2,
+    "Desc": "测试怪物动画镜头（请在map20021001 extendMode998 测试）",
+    "ServerOnce": false,
+    "ServerWaitTime": 10,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/TestMonsterTimeLinePrefab.prefab"
+  },
+  {
+    "Id": 3,
+    "Desc": "精英BOSS入场镜头 (单人锁场景)",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/EliteMonsterIntroWorldPosition.prefab"
+  },
+  {
+    "Id": 4,
+    "Desc": "精英BOSS入场镜头 (锁角色)",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/EliteMonsterIntro.prefab"
+  },
+  {
+    "Id": 5,
+    "Desc": "黑眼Evo入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/DartureEvoIntro.prefab"
+  },
+  {
+    "Id": 6,
+    "Desc": "钢铁剑龙入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/MechaZJIntro.prefab"
+  },
+  {
+    "Id": 7,
+    "Desc": "混沌剑龙入场镜头 ",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/MechaZJBIntro.prefab"
+  },
+  {
+    "Id": 8,
+    "Desc": "钢铁猛犸入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/TankIntro.prefab"
+  },
+  {
+    "Id": 9,
+    "Desc": "双钢铁猛犸入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/TankTwinIntro.prefab"
+  },
+  {
+    "Id": 10,
+    "Desc": "岩浆BOSS关入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/LavaBossIntro.prefab"
+  },
+  {
+    "Id": 11,
+    "Desc": "广场生存BOSS关入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/PlazaSurviveIntro.prefab"
+  },
+  {
+    "Id": 12,
+    "Desc": "飞行BOSS入场镜头",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/AirBossIntro.prefab"
+  },
+  {
+    "Id": 13,
+    "Desc": "测试单机关timeine-序章-飞行",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/FlightCam.prefab"
+  },
+  {
+    "Id": 14,
+    "Desc": "测试单机关timeine-序章-巨型boss",
+    "ServerOnce": false,
+    "ServerWaitTime": 4,
+    "ClientOnly": false,
+    "Priority": 0,
+    "Skipable": false,
+    "ResPath": "Assets/GameRes/GameResMobile/Battle/TimeLine/Prefab/BossCam.prefab"
+  }
+]

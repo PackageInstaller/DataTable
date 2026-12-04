@@ -1,0 +1,36 @@
+namespace CustomGamePlay.MessageService;
+
+public enum BattleEvent
+{
+	OnEntityOnHit = 9000,
+	OnEntityBeHit = 9001,
+	OnEntityDeath = 9002,
+	OnEntityRespawn = 9003,
+	OnEntityBulletOnHit = 9004,
+	OnEntityBeHurt = 9005,
+	OnItemEnterBackPack = 9006,
+	OnPlayerBattleStateChange = 9007,
+	OnEntityPassiveSkillRemove = 9008,
+	OnLocalRoleEntityDeath = 9009,
+	OnLocalRoleEntityRespawn = 9010,
+	OnRefreshButtonCd = 9011,
+	OnEntityPassiveSkillTrigger = 9012,
+	OnEntityPassiveSkillAdd = 9013,
+	OnPlayerKillNumChange = 9014,
+	OnEntityReconnectRebuildFinish = 9015,
+	OnEntityDamageNotify = 9016,
+	OnEntityAbilityActive = 9100,
+	OnEntityAbilityDeactive = 9101,
+	OnAbilityEnterCd = 9102,
+	OnAbilityExitCd = 9103,
+	BDRefreshUIPublicCD = 9104,
+	BDRefreshUICD = 9105,
+	OnAbilityPhaseChange = 9106,
+	OnAbilityRefreshUI = 9107,
+	OnAbilityEscapeFreeze = 9108,
+	OnReplayRecordOver = 9989,
+	OnDisConnect = 9990,
+	OnGameMatchPhaseChanged = 9997,
+	OnGameOver = 9998,
+	BattleEventMax = 9999
+}

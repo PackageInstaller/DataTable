@@ -1,0 +1,715 @@
+[
+  {
+    "Id": 0,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 12,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 15,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 75,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 4001,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 12,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 15,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 75,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [
+      400,
+      200
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 2,
+    "num8": 2,
+    "item7": 200
+  },
+  {
+    "Id": 4002,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 12,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 15,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 75,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [
+      400,
+      200
+    ],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 2,
+    "num8": 2,
+    "item7": 200
+  },
+  {
+    "Id": 2001,
+    "ModeEconomicSwitch": false,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 0,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 400,
+    "ContinuousKillDuration": 0,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      99,
+      0,
+      4
+    ],
+    "KillRewardExtraCut": [
+      99,
+      0,
+      10
+    ],
+    "AssistRewardPercentage": 100,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 2002,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 0,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 0,
+    "ContinuousKillDuration": 0,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      99,
+      0,
+      4
+    ],
+    "KillRewardExtraCut": [
+      99,
+      0,
+      10
+    ],
+    "AssistRewardPercentage": 100,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 2003,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 0,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 400,
+    "ContinuousKillDuration": 0,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      99,
+      0,
+      4
+    ],
+    "KillRewardExtraCut": [
+      99,
+      0,
+      10
+    ],
+    "AssistRewardPercentage": 100,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 2004,
+    "ModeEconomicSwitch": false,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 0,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 400,
+    "ContinuousKillDuration": 0,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      99,
+      0,
+      4
+    ],
+    "KillRewardExtraCut": [
+      99,
+      0,
+      10
+    ],
+    "AssistRewardPercentage": 100,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 6001,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 20,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 100,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      1000,
+      4
+    ],
+    "PayloadCheckpointCoin": 1300,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 2,
+    "n": 2,
+    "item6": 4,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 5001,
+    "ModeEconomicSwitch": false,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 20,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 100,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 5002,
+    "ModeEconomicSwitch": false,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 20,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 100,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  },
+  {
+    "Id": 1201,
+    "ModeEconomicSwitch": true,
+    "ModeUPLEVELINTERVAL": 5000,
+    "ModeUPLEVELEXP": 0,
+    "TimeAddCoinScoreInterval": 5000,
+    "TimeAddCoinScore": 0,
+    "RoundVictoryAddCoin": [
+      3200,
+      2000
+    ],
+    "RoundFailureAddCoin": [
+      4000,
+      2000
+    ],
+    "KillCreditDuration": 5000,
+    "BotKillCreditDuration": 5000,
+    "AssistDuration": 5000,
+    "RoleAssCoinScore": 0,
+    "ContinuousKillDuration": 5000,
+    "ContinuousKillDurationArray": [
+      7000,
+      9000,
+      11000,
+      15000
+    ],
+    "MaxContinuousKill": 5,
+    "KillRewardExtraAdd": [
+      2,
+      40,
+      4
+    ],
+    "KillRewardExtraCut": [
+      1,
+      20,
+      10
+    ],
+    "AssistRewardPercentage": 50,
+    "PayloadControlCoin": [
+      0
+    ],
+    "PayloadCheckpointCoin": 0,
+    "DragonCoin": [],
+    "num": 2,
+    "i": 2,
+    "item": 2000,
+    "num2": 2,
+    "j": 2,
+    "item2": 2000,
+    "num3": 4,
+    "k": 4,
+    "item3": 15000,
+    "num4": 3,
+    "l": 3,
+    "item4": 4,
+    "num5": 3,
+    "m": 3,
+    "item5": 10,
+    "num6": 1,
+    "n": 1,
+    "item6": 0,
+    "num7": 0,
+    "num8": 0
+  }
+]

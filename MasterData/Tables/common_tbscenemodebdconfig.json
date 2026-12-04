@@ -1,0 +1,84 @@
+[
+  {
+    "Id": 1001,
+    "AllocateValueType": 2,
+    "BDAllocateValue": [
+      30,
+      180,
+      380,
+      640,
+      960,
+      1340,
+      1780,
+      2280
+    ],
+    "num": 8,
+    "i": 8,
+    "item": 2280
+  },
+  {
+    "Id": 1101,
+    "AllocateValueType": 2,
+    "BDAllocateValue": [
+      30,
+      210,
+      480,
+      850,
+      1340,
+      1950,
+      2680,
+      3530
+    ],
+    "num": 8,
+    "i": 8,
+    "item": 3530
+  },
+  {
+    "Id": 2001,
+    "AllocateValueType": 1,
+    "BDAllocateValue": [
+      0,
+      120,
+      240,
+      360,
+      480
+    ],
+    "num": 5,
+    "i": 5,
+    "item": 480
+  },
+  {
+    "Id": 3001,
+    "AllocateValueType": 2,
+    "BDAllocateValue": [
+      0,
+      1000,
+      2000,
+      3000,
+      4500,
+      6000,
+      7500,
+      9000
+    ],
+    "num": 8,
+    "i": 8,
+    "item": 9000
+  },
+  {
+    "Id": 4001,
+    "AllocateValueType": 2,
+    "BDAllocateValue": [
+      5,
+      400,
+      800,
+      1400,
+      2200,
+      3400,
+      4800,
+      6400
+    ],
+    "num": 8,
+    "i": 8,
+    "item": 6400
+  }
+]

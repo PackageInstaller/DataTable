@@ -1,0 +1,1862 @@
+[
+  {
+    "EventProperties": "timestamp",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "user_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "user_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "user_openId",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "user_level",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "session_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "platform",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "event_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "device_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "os_version",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "app_version",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "device_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "channel_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "latency",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "fps",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "crash_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "error_code",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "button_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "screen_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "click_position",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "start_position",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "end_position",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "direction",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "scroll_direction",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "input_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "input_value",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "input_field_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "from_menu",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "to_menu",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "page_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "load_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "popup_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "interaction_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "error_message",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "user_action",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "setting_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "old_value",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "new_value",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "tutorial_step_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "action_taken",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "login_streak",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "region",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "session_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_play_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_sessions",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "day",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "retained",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "logout_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "logout_info",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "app_launch_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "initialization_start_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "initialization_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "splash_screen_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "assets_loading_start_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "assets_loading_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "assets_loaded_successfully",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "loading_failure_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "login_start_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "authentication_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "authentication_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "login_success",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "login_failure_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "login_completed_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "total_login_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "average_fps_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "min_fps_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "max_memory_usage_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "cpu_usage_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "ping_time_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "packet_loss_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "download_speed_during_loading",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "new_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "consumable_itemid",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "avatarframe_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "acquisition_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "avatarframe_historyid",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "match_model",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "team_size",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "player_score ",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "expected_wait_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "wait_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "team_composition",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "match_ratinggap",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "match_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "team_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "opponent_ids",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "failure_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "cancel_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "interruption_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "match_info",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "match_score",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "currency_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "currency_amount",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "item_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "item_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "item_category",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "balance_after_spend",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "item_price",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "purchase_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "transaction_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "payment_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "balance_after_purchase",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bundle_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "bundle_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "items_included",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "subscription_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "subscription_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "subscription_period",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "real_money_amount",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "entry_fee",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "balance_after_participation",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "refund_amount",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "refund_reason",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "chest_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "slot_state ",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "slot_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "unlock_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "source_event",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "chestget_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "chest_open_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "reward_id",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "is_reward_collected",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "lineup_seat",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "lineup_info",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "idms",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "role_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "role_gettime",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "mail_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "sender_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "subject",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "mail_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "attachments",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "attachment_claimed",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "attachment_claim_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "recipients_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "add_method",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "invite_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "friend_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "invite_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "task_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_status",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_category",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_priority",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_reward",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "task_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bonus_reward_earned",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "reward_claim_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "retry_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "possess_list",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "skincurr_list",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "possess_type",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "variant_possess_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "equip_type",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "skin_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "variant_equip_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "skin_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "skin_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "currency_used",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "skin_curr_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "skin_previous_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "event_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "device_info",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "level_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "average_fps",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "min_fps",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "max_fps",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "fps_drop_detected",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "fps_drop_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "network_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "signal_strength",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "ping_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "jitter",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "packet_loss",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "server_ip",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "gamestart_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "loading_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "resource_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "loading_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "loading_success",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "crash_time",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "stack_trace",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "bd_slot",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "bd_storage",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "source_user_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "source_role_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "target_user_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "target_role_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "damage_value",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "hit_location",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "hp_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "damage_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "damage_type_id",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "is_critical_hit",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "source_position",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "target_position",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "is_kill",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "target_life_span",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "time_since_last_heal",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "is_Rescue",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "control_scheme",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "button_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "skill_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "skill_cooldown_remaining",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "skill_energy_cost",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "skill_targeting_mode",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "total_kills_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "user_kills_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_kills_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_roledeaths",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_assists_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_damage_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "weapon_damage_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "active_skill_damage_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "passive_skill_damage_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_shots_fired_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "active_skill_uses_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "passive_skill_triggers_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_damage_taken_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "self_damage_taken_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "summon_damage_taken_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "self_damage_taken_events_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "summon_damage_taken_events_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_life_span_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "self_healing_received_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "self_healing_events_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "healing_given_to_others_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "healing_events_given_to_others_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "default_weapon_accuracy_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "default_weapon_critical_rate_byrole",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_analysis",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "bd_total_damage",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_average_damage",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_overlay_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_kill_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_group_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_group_quantity",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bd_equipped_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bullet_analysis",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "bullet_id ",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bullet_total_damage ",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bullet_average_damage ",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "bullet_fire_count ",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "aoe_analysis",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "aoe_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "aoe_total_damage",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "aoe_average_damage",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "aoe_trigger_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_analysis",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "monster_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_total_damage",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_skill_uses",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_user_kills",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_damage_taken",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_damage_taken_events",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_life_span",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_healing_done",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "monster_healing_events",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "role_usage",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "role_usage_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "role_total_distance_moved",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_battle_duration",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "battle_mode",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "battle_type",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "battle_result",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "progress_bar_completion",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "total_monster_kills",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "battle_map",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "old_user_level",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "time_treasure_slot",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "treasure_chest_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "cost_item",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "drop_item",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "bd_list",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "before_role_grade",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "after_role_grade",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "role_source",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "role_id_list",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "mail_code",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "mail_sender_uid",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "mail_title",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "team_ids",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "room_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "code",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "mode_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "match_cfg_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "match_pool_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "start_match_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "room_count",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "member_info",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "camp_info",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "troop_index",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "member_index",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "member_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "old_memberId",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "troop_info",
+    "DataType": 2
+  },
+  {
+    "EventProperties": "map_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "room_type",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "source",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "old_skin_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "invited_time",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "agree",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "add_items",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "role_level_list",
+    "DataType": 3
+  },
+  {
+    "EventProperties": "guide_map_name",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "guide_group_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "guide_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "guide_type",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "guide_skip",
+    "DataType": 4
+  },
+  {
+    "EventProperties": "setting_old_value_number",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "setting_new_value_number",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "activity_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "activity_task_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "online_reward_id",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "device_level",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "soc_score",
+    "DataType": 1
+  },
+  {
+    "EventProperties": "performance_path",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_1",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_2",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_3",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_4",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_5",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_6",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_7",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_8",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_9",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_10",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_11",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_12",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_13",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_14",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_15",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_16",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_17",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_18",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_19",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_20",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_21",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_22",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_23",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_24",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_25",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_26",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_27",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_28",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_29",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_30",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_31",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_32",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_33",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_34",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_35",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_36",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_37",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_38",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_39",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_40",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_41",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_42",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_43",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_44",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_45",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_46",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_47",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_48",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_49",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_50",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_51",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_52",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_53",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_54",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_55",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_56",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_57",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_58",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_59",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_60",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_61",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_62",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_63",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_64",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_65",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_66",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_67",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_68",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_69",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_70",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_71",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_72",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_73",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_74",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_75",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_76",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_77",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_78",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_79",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_80",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_81",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_82",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_83",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_84",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_85",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_86",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_87",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_88",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_89",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_90",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_91",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_92",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_93",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_94",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_95",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_96",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_97",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_98",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_99",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_100",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_101",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_102",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_103",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_104",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_105",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_106",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_107",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_108",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_109",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_110",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_111",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_112",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_113",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_114",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_115",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_116",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_117",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_118",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_119",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_120",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_121",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_122",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_123",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_124",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_125",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_126",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_127",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_128",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_129",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_130",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_131",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_132",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_133",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_134",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_135",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_136",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_137",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_138",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_139",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_140",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_141",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_142",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_143",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_144",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_145",
+    "DataType": 0
+  },
+  {
+    "EventProperties": "extra_146",
+    "DataType": 0
+  }
+]

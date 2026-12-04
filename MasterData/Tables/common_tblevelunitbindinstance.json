@@ -1,0 +1,45 @@
+[
+  {
+    "Id": 1,
+    "Desc": "双BOSS（濒死，连线）",
+    "LogicBindType": 1,
+    "RendBindType": 1,
+    "EventParam": [
+      2
+    ],
+    "RendBindResPath": "FX_Monster_Boss_Line_01",
+    "num": 1,
+    "i": 1,
+    "item": 2
+  },
+  {
+    "Id": 2,
+    "Desc": "占个位置，没用",
+    "LogicBindType": 2,
+    "RendBindType": 0,
+    "EventParam": [],
+    "RendBindResPath": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Id": 3,
+    "Desc": "黑眼光墙连线",
+    "LogicBindType": 0,
+    "RendBindType": 1,
+    "EventParam": [],
+    "RendBindResPath": "FX_Monster_Boss_Line_01",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Id": 4,
+    "Desc": "传送测试",
+    "LogicBindType": 3,
+    "RendBindType": 0,
+    "EventParam": [],
+    "RendBindResPath": "",
+    "num": 0,
+    "i": 0
+  }
+]

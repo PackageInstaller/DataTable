@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "Desc": "测试机关-全部",
+    "FlowPath": "FlowController/ExportInteractFlow/TestOrganFlow_1"
+  },
+  {
+    "Id": 2,
+    "Desc": "测试机关-顺序",
+    "FlowPath": "FlowController/ExportInteractFlow/TestOrganFlow_2"
+  },
+  {
+    "Id": 3,
+    "Desc": "测试机关-手动电梯",
+    "FlowPath": "FlowController/ExportInteractFlow/TestOrganFlow_DriftPlatform"
+  },
+  {
+    "Id": 4,
+    "Desc": "黑眼光柱1个",
+    "FlowPath": "FlowController/ExportInteractFlow/BlackEyeOrgan1"
+  },
+  {
+    "Id": 5,
+    "Desc": "黑眼光柱2个",
+    "FlowPath": "FlowController/ExportInteractFlow/BlackEyeOrgan2"
+  },
+  {
+    "Id": 6,
+    "Desc": "黑眼光柱3个",
+    "FlowPath": "FlowController/ExportInteractFlow/BlackEyeOrgan3"
+  },
+  {
+    "Id": 7,
+    "Desc": "黑眼光柱4个",
+    "FlowPath": "FlowController/ExportInteractFlow/BlackEyeOrgan4"
+  },
+  {
+    "Id": 8,
+    "Desc": "测试推箱子",
+    "FlowPath": "FlowController/ExportInteractFlow/TestPushBox"
+  },
+  {
+    "Id": 9,
+    "Desc": "测试跳台（垂直不锁冲刺",
+    "FlowPath": ""
+  },
+  {
+    "Id": 10,
+    "Desc": "测试跳台（横向锁冲刺",
+    "FlowPath": ""
+  },
+  {
+    "Id": 100,
+    "Desc": "BD随机宝箱组4随1（已解锁）",
+    "FlowPath": "FlowController/ExportInteractFlow/BDChestOrganUnlocked"
+  },
+  {
+    "Id": 101,
+    "Desc": "BD随机宝箱组4随1（未解锁）",
+    "FlowPath": "FlowController/ExportInteractFlow/BDChestOrganLocked"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "Id": 0,
+    "Name": "Earth",
+    "DefaultBulletHitEvent": "play_battle_bullet_gravel",
+    "CanPene": false,
+    "PeneLevel": 3,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 1,
+    "Name": "Cement",
+    "DefaultBulletHitEvent": "play_battle_bullet_gravel",
+    "CanPene": false,
+    "PeneLevel": 3,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 2,
+    "Name": "Concrete",
+    "DefaultBulletHitEvent": "play_battle_bullet_gravel",
+    "CanPene": false,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 3,
+    "Name": "Fabric",
+    "DefaultBulletHitEvent": "",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 4,
+    "Name": "Glass",
+    "DefaultBulletHitEvent": "play_battle_bullet_glass",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 5,
+    "Name": "Grass",
+    "DefaultBulletHitEvent": "",
+    "CanPene": false,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 6,
+    "Name": "Metal",
+    "DefaultBulletHitEvent": "play_battle_bullet_metal",
+    "CanPene": true,
+    "PeneLevel": 2,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 7,
+    "Name": "Wood",
+    "DefaultBulletHitEvent": "play_battle_bullet_wood",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 8,
+    "Name": "Plastic",
+    "DefaultBulletHitEvent": "",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 9,
+    "Name": "Water",
+    "DefaultBulletHitEvent": "",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": true,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 10,
+    "Name": "Sand",
+    "DefaultBulletHitEvent": "play_battle_bullet_sand",
+    "CanPene": false,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 11,
+    "Name": "Gravel",
+    "DefaultBulletHitEvent": "play_battle_bullet_gravel",
+    "CanPene": false,
+    "PeneLevel": 3,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 12,
+    "Name": "Paper",
+    "DefaultBulletHitEvent": "",
+    "CanPene": true,
+    "PeneLevel": 1,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  },
+  {
+    "Id": 13,
+    "Name": "PenetrableShield",
+    "DefaultBulletHitEvent": "play_battle_bullet_metal",
+    "CanPene": true,
+    "PeneLevel": 2,
+    "MinPene": 1.0,
+    "CanAvoidFallDamage": false,
+    "BaseDecay": 50.0,
+    "ExtraDecay": 30.0
+  }
+]

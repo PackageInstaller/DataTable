@@ -1,0 +1,3615 @@
+[
+  {
+    "Id": 10001,
+    "Modedescribe": 70,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012001": 100,
+      "60022001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      60012001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5306,
+    "ModeComment": 0,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 60022001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60012001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 10002,
+    "Modedescribe": 0,
+    "Icon": 2613,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [],
+    "TeamListShow": false,
+    "MapPool": {
+      "20023001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "Faction": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "MinTeamPerson": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "CampLimit": 5,
+    "MaxPerson": 15,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 0,
+    "MinMap": [
+      20023001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5310,
+    "ModeComment": 7305,
+    "Label": 7313,
+    "num": 0,
+    "i": 0,
+    "num2": 1,
+    "j": 1,
+    "key": 20023001,
+    "value": 100,
+    "num3": 5,
+    "k": 5,
+    "item2": 3,
+    "num4": 5,
+    "l": 5,
+    "item3": 5,
+    "num5": 5,
+    "m": 5,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 20023001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 10004,
+    "Modedescribe": 20,
+    "Icon": 2628,
+    "TabIcon": 2135,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50024001": 100,
+      "50044001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50024001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5301,
+    "ModeComment": 7309,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 50044001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50024001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 10005,
+    "Modedescribe": 60,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50045001": 100,
+      "70015001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5317,
+    "ModeComment": 7302,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 10006,
+    "Modedescribe": 80,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "80016001": 100,
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      80016001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5316,
+    "ModeComment": 7301,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 80016001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 10007,
+    "Modedescribe": 0,
+    "Icon": 2639,
+    "TabIcon": 2150,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50024001": 100,
+      "50044001": 100,
+      "60012001": 50,
+      "60022001": 50,
+      "70012001": 50,
+      "50022001": 50
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50024001,
+      60012001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 2,
+    "GameModeName": 5321,
+    "ModeComment": 7323,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 6,
+    "j": 6,
+    "key": 50022001,
+    "value": 50,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 2,
+    "num8": 2,
+    "item6": 60012001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 20004,
+    "Modedescribe": 0,
+    "Icon": 2638,
+    "TabIcon": 2151,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      3
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50024001": 100,
+      "50044001": 100,
+      "60012001": 100,
+      "60022001": 100,
+      "70012001": 100,
+      "50022001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50024001,
+      50044001,
+      60012001,
+      60022001,
+      70012001,
+      50022001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 1001,
+    "TimeLimit": [],
+    "ListOrder": 1,
+    "GameModeName": 5320,
+    "ModeComment": 7322,
+    "Label": 7315,
+    "num": 1,
+    "i": 1,
+    "item": 3,
+    "num2": 6,
+    "j": 6,
+    "key": 50022001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 6,
+    "num8": 6,
+    "item6": 50022001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 30001,
+    "Modedescribe": 0,
+    "Icon": 2641,
+    "TabIcon": 2149,
+    "ModeGroup": 5325,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "60021201": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      3
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 3,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [],
+    "WatchNum": 0,
+    "MinMap": [
+      60021201
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 1002,
+    "TimeLimit": [
+      "2026-01-28 00:00:00",
+      "2026-06-16 23:59:59"
+    ],
+    "ListOrder": 99,
+    "GameModeName": 5325,
+    "ModeComment": 7329,
+    "Label": 7312,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 60021201,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 3,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60021201,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-06-16 23:59:59"
+  },
+  {
+    "Id": 40004,
+    "Modedescribe": 0,
+    "Icon": 2628,
+    "TabIcon": 0,
+    "ModeGroup": 30183,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50024001": 100,
+      "50044001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [],
+    "WatchNum": 10,
+    "MinMap": [
+      50024001
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5301,
+    "ModeComment": 7309,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 2,
+    "j": 2,
+    "key": 50044001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50024001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40001,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 30183,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012001": 100,
+      "60022001": 100,
+      "70012001": 100,
+      "50022001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [],
+    "WatchNum": 10,
+    "MinMap": [
+      60012001
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5306,
+    "ModeComment": 0,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 4,
+    "j": 4,
+    "key": 50022001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60012001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40005,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 30183,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "90115001": 100,
+      "90135001": 100,
+      "90145001": 100,
+      "50045001": 100,
+      "70015001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 10,
+    "MinMap": [
+      50045001
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5318,
+    "ModeComment": 7302,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 5,
+    "j": 5,
+    "key": 70015001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40006,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 30183,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "80016001": 100,
+      "90106001": 100,
+      "50046001": 100,
+      "90086001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 10,
+    "MinMap": [
+      80016001
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5316,
+    "ModeComment": 7301,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 4,
+    "j": 4,
+    "key": 90086001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 80016001,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40007,
+    "Modedescribe": 0,
+    "Icon": 2628,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50024001": 100,
+      "50044001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 5,
+    "MinMap": [],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 7309,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 2,
+    "j": 2,
+    "key": 50044001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 0,
+    "num8": 0,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40008,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012001": 100,
+      "60022001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 5,
+    "MinMap": [],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 7304,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 2,
+    "j": 2,
+    "key": 60022001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 0,
+    "num8": 0,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40009,
+    "Modedescribe": 0,
+    "Icon": 2628,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50045002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 5,
+    "MinMap": [],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 7309,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 1,
+    "j": 1,
+    "key": 50045002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 0,
+    "num8": 0,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40010,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "80016001": 100,
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": false,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 5,
+    "MinMap": [],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 7304,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 2,
+    "j": 2,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 0,
+    "num8": 0,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40011,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "90145002": 100,
+      "90135002": 100,
+      "50045002": 100,
+      "70015002": 100,
+      "90115002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 5,
+    "MinMap": [],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5317,
+    "ModeComment": 7304,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 5,
+    "j": 5,
+    "key": 90115002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 0,
+    "num8": 0,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40012,
+    "Modedescribe": 0,
+    "Icon": 0,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60021201": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      3
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 3,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 0,
+    "MinMap": [
+      60021201
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5325,
+    "ModeComment": 7329,
+    "Label": 7312,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 1,
+    "j": 1,
+    "key": 60021201,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 3,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60021201,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 40013,
+    "Modedescribe": 0,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 30183,
+    "ModeLabel": [
+      4
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012003": 100,
+      "60022003": 100,
+      "70012003": 100,
+      "50022003": 100,
+      "90172003": 100,
+      "90182003": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [],
+    "WatchNum": 10,
+    "MinMap": [
+      60012003
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 0,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 4,
+    "num2": 6,
+    "j": 6,
+    "key": 90182003,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 0,
+    "n": 0,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60012003,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50001,
+    "Modedescribe": 0,
+    "Icon": 2614,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      1,
+      6
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "10081002": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      1
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 1,
+    "SoloMatch": true,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      10081002
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5305,
+    "ModeComment": 7316,
+    "Label": null,
+    "num": 2,
+    "i": 2,
+    "item": 6,
+    "num2": 1,
+    "j": 1,
+    "key": 10081002,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 1,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 10081002,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50002,
+    "Modedescribe": 0,
+    "Icon": 2616,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      1,
+      6
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "10091004": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      1
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 1,
+    "SoloMatch": true,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": true,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      10091004
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5309,
+    "ModeComment": 7317,
+    "Label": 7314,
+    "num": 2,
+    "i": 2,
+    "item": 6,
+    "num2": 1,
+    "j": 1,
+    "key": 10091004,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 1,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 10091004,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50003,
+    "Modedescribe": 0,
+    "Icon": 2617,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      5,
+      6
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "20021005": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      1
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 1,
+    "SoloMatch": true,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      20021005
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5445,
+    "ModeComment": 7308,
+    "Label": 7314,
+    "num": 2,
+    "i": 2,
+    "item": 6,
+    "num2": 1,
+    "j": 1,
+    "key": 20021005,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 1,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 20021005,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50004,
+    "Modedescribe": 0,
+    "Icon": 2617,
+    "TabIcon": 0,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      5,
+      6
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "20021005": 100
+    },
+    "CombatType": 1,
+    "Team": [
+      1
+    ],
+    "Faction": [
+      1
+    ],
+    "MinTeamPerson": [
+      1
+    ],
+    "CampLimit": 1,
+    "MaxPerson": 1,
+    "SoloMatch": true,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      20021005
+    ],
+    "GoldBonusCard": 0,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 5445,
+    "ModeComment": 7308,
+    "Label": 7314,
+    "num": 2,
+    "i": 2,
+    "item": 6,
+    "num2": 1,
+    "j": 1,
+    "key": 20021005,
+    "value": 100,
+    "num3": 1,
+    "k": 1,
+    "item2": 1,
+    "num4": 1,
+    "l": 1,
+    "item3": 1,
+    "num5": 1,
+    "m": 1,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 20021005,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50005,
+    "Modedescribe": 20,
+    "Icon": 2628,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      1,
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "50024002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      3,
+      3
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50024002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 7309,
+    "Label": 7314,
+    "num": 2,
+    "i": 2,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50024002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 3,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50024002,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50006,
+    "Modedescribe": 70,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      1,
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      60012002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 0,
+    "Label": 7313,
+    "num": 2,
+    "i": 2,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 60012002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60012002,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 50007,
+    "Modedescribe": 70,
+    "Icon": 2612,
+    "TabIcon": 2135,
+    "ModeGroup": 0,
+    "ModeLabel": [
+      1,
+      2
+    ],
+    "TeamListShow": false,
+    "MapPool": {
+      "60012004": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": false,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      60012004
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [],
+    "ListOrder": 0,
+    "GameModeName": 0,
+    "ModeComment": 0,
+    "Label": 7313,
+    "num": 2,
+    "i": 2,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 60012004,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 60012004,
+    "num9": 0,
+    "num10": 0
+  },
+  {
+    "Id": 80001,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2025-12-11 00:00:00",
+      "2025-12-17 23:59:59"
+    ],
+    "ListOrder": 3,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2025-12-17 23:59:59"
+  },
+  {
+    "Id": 80002,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2025-12-17 00:00:00",
+      "2025-12-26 23:59:59"
+    ],
+    "ListOrder": 4,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2025-12-26 23:59:59"
+  },
+  {
+    "Id": 80003,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-01-30 04:00:00",
+      "2026-02-02 03:59:59"
+    ],
+    "ListOrder": 5,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-02-02 03:59:59"
+  },
+  {
+    "Id": 80004,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-02-06 04:00:00",
+      "2026-02-09 03:59:59"
+    ],
+    "ListOrder": 6,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-02-09 03:59:59"
+  },
+  {
+    "Id": 80005,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-02-13 04:00:00",
+      "2026-02-16 03:59:59"
+    ],
+    "ListOrder": 7,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-02-16 03:59:59"
+  },
+  {
+    "Id": 80006,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-02-20 04:00:00",
+      "2026-02-23 03:59:59"
+    ],
+    "ListOrder": 8,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-02-23 03:59:59"
+  },
+  {
+    "Id": 80007,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-02-27 04:00:00",
+      "2026-03-02 03:59:59"
+    ],
+    "ListOrder": 9,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-03-02 03:59:59"
+  },
+  {
+    "Id": 80008,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-03-06 04:00:00",
+      "2026-03-09 03:59:59"
+    ],
+    "ListOrder": 10,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-03-09 03:59:59"
+  },
+  {
+    "Id": 80009,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-03-13 04:00:00",
+      "2026-03-16 03:59:59"
+    ],
+    "ListOrder": 11,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-03-16 03:59:59"
+  },
+  {
+    "Id": 80010,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-03-20 04:00:00",
+      "2026-03-23 03:59:59"
+    ],
+    "ListOrder": 12,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-03-23 03:59:59"
+  },
+  {
+    "Id": 80011,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-03-27 04:00:00",
+      "2026-03-30 03:59:59"
+    ],
+    "ListOrder": 13,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-03-30 03:59:59"
+  },
+  {
+    "Id": 80012,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-04-03 04:00:00",
+      "2026-04-06 03:59:59"
+    ],
+    "ListOrder": 14,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-04-06 03:59:59"
+  },
+  {
+    "Id": 80013,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-04-10 04:00:00",
+      "2026-04-13 03:59:59"
+    ],
+    "ListOrder": 15,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-04-13 03:59:59"
+  },
+  {
+    "Id": 80014,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-04-17 04:00:00",
+      "2026-04-20 03:59:59"
+    ],
+    "ListOrder": 16,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-04-20 03:59:59"
+  },
+  {
+    "Id": 80015,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-04-24 04:00:00",
+      "2026-04-27 03:59:59"
+    ],
+    "ListOrder": 17,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-04-27 03:59:59"
+  },
+  {
+    "Id": 80016,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-05-01 04:00:00",
+      "2026-05-04 03:59:59"
+    ],
+    "ListOrder": 18,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-05-04 03:59:59"
+  },
+  {
+    "Id": 80017,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-05-08 04:00:00",
+      "2026-05-11 03:59:59"
+    ],
+    "ListOrder": 19,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-05-11 03:59:59"
+  },
+  {
+    "Id": 80018,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-05-15 04:00:00",
+      "2026-05-18 03:59:59"
+    ],
+    "ListOrder": 20,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-05-18 03:59:59"
+  },
+  {
+    "Id": 80019,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-05-22 04:00:00",
+      "2026-05-25 03:59:59"
+    ],
+    "ListOrder": 21,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-05-25 03:59:59"
+  },
+  {
+    "Id": 80020,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-05-29 04:00:00",
+      "2026-06-01 03:59:59"
+    ],
+    "ListOrder": 22,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-06-01 03:59:59"
+  },
+  {
+    "Id": 80021,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50045002": 100,
+      "70015002": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50045002
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-06-05 04:00:00",
+      "2026-06-08 03:59:59"
+    ],
+    "ListOrder": 23,
+    "GameModeName": 5322,
+    "ModeComment": 7324,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 2,
+    "j": 2,
+    "key": 70015002,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50045002,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-06-08 03:59:59"
+  },
+  {
+    "Id": 80022,
+    "Modedescribe": 0,
+    "Icon": 2640,
+    "TabIcon": 2152,
+    "ModeGroup": 5321,
+    "ModeLabel": [
+      2
+    ],
+    "TeamListShow": true,
+    "MapPool": {
+      "50046001": 100
+    },
+    "CombatType": 2,
+    "Team": [
+      5,
+      5
+    ],
+    "Faction": [
+      1,
+      2
+    ],
+    "MinTeamPerson": [
+      1,
+      1
+    ],
+    "CampLimit": 2,
+    "MaxPerson": 10,
+    "SoloMatch": false,
+    "IfNoMatch": false,
+    "IsOpen": true,
+    "IdleDetermination": true,
+    "IsTest": false,
+    "GameReward": [
+      3,
+      2,
+      1
+    ],
+    "WatchNum": 0,
+    "MinMap": [
+      50046001
+    ],
+    "GoldBonusCard": 1,
+    "BanPickId": 0,
+    "TimeLimit": [
+      "2026-06-12 04:00:00",
+      "2026-06-15 03:59:59"
+    ],
+    "ListOrder": 24,
+    "GameModeName": 5323,
+    "ModeComment": 7325,
+    "Label": 7313,
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 1,
+    "j": 1,
+    "key": 50046001,
+    "value": 100,
+    "num3": 2,
+    "k": 2,
+    "item2": 5,
+    "num4": 2,
+    "l": 2,
+    "item3": 2,
+    "num5": 2,
+    "m": 2,
+    "item4": 1,
+    "num6": 3,
+    "n": 3,
+    "item5": 1,
+    "num7": 1,
+    "num8": 1,
+    "item6": 50046001,
+    "num9": 2,
+    "num10": 2,
+    "item7": "2026-06-15 03:59:59"
+  }
+]

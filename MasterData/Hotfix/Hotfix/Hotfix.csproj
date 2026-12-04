@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Hotfix</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="CSnap.Framework.HotfixRuntime">
+      <HintPath>../../../dll/CSnap.Framework.HotfixRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixEntry">
+      <HintPath>../../../dll/HotfixEntry.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapAssetRuntime">
+      <HintPath>../../../dll/CSnapAssetRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../dll/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.CSnapAsset.Runtime">
+      <HintPath>../../../dll/CSnap.Framework.CSnapAsset.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixBefore">
+      <HintPath>../../Dll/Assemblies/HotfixBefore.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapAssetCoreRuntime">
+      <HintPath>../../../dll/CSnapAssetCoreRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

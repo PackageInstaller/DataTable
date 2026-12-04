@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 1,
+    "Movesound1p": "play_playerfs",
+    "WalkSound1p": "play_playerfs_walk",
+    "MovesoundTeammate": "play_playerfs_3p",
+    "MovesoundEnemy": "play_playerfs_3p_enemy",
+    "JumpSound": "play_character_jump",
+    "JumpSound3p": "play_character_jump_3p",
+    "JumpLandSound": "play_character_jump_land",
+    "JumpLandSound3p": "play_character_jump_land_3p",
+    "DeathSound": "play_ui_die",
+    "KillSound": "play_character_die_3p",
+    "RespawnSound": "play_ui_respawn",
+    "FarAttackHit": "play_character_far_attack_hit",
+    "FarAttackHit3p": "play_character_far_attack_hit_3p",
+    "NearAttackHit": "",
+    "NearAttackHit3p": "",
+    "ShieldFarAttackHit": "play_character_sg_shield_far_hit",
+    "ShieldFarAttackHit3p": "play_character_sg_shield_far_hit_3p",
+    "BreakArmorAttacker": "play_ui_hit_shieldbroken",
+    "BreakArmorVictim": "play_character_attack_hit_shieldbroken",
+    "ShieldNearAttackHit": "",
+    "ShieldNearAttackHit3p": ""
+  }
+]

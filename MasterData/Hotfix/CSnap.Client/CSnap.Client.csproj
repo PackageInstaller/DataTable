@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CSnap.Client</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="GamePlay">
+      <HintPath>../../Dll/Assemblies/GamePlay.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../dll/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Windows">
+      <HintPath>../../Dll/Assemblies/CSnap.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Core">
+      <HintPath>../../../dll/CSnap.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Client.Common">
+      <HintPath>../../Dll/Assemblies/CSnap.Client.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Performance">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.Performance.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixBefore">
+      <HintPath>../../Dll/Assemblies/HotfixBefore.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Client.Preload">
+      <HintPath>../../Dll/Assemblies/CSnap.Client.Preload.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,111 @@
+[
+  {
+    "Id": 1,
+    "TargetFilterId": 31,
+    "Radius": 0,
+    "KeepDistance": 0,
+    "MaxNum": 3,
+    "IsSetAbilityTarget": 1,
+    "BlockWhenOwnerDead": 1,
+    "LockOnType": 1,
+    "ParamA": [
+      302701
+    ],
+    "ParamB": [],
+    "ParamC": [],
+    "ParamD": [],
+    "ParamE": [],
+    "num": 1,
+    "i": 1,
+    "item": 302701,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0,
+    "num5": 0,
+    "m": 0
+  },
+  {
+    "Id": 50026165,
+    "TargetFilterId": 50026162,
+    "Radius": 0,
+    "KeepDistance": 0,
+    "MaxNum": 5,
+    "IsSetAbilityTarget": 0,
+    "BlockWhenOwnerDead": 0,
+    "LockOnType": 1,
+    "ParamA": [
+      601607
+    ],
+    "ParamB": [],
+    "ParamC": [],
+    "ParamD": [],
+    "ParamE": [
+      "Root"
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 601607,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0,
+    "num5": 1,
+    "m": 1,
+    "item5": "Root"
+  },
+  {
+    "Id": 50027131,
+    "TargetFilterId": 50027134,
+    "Radius": 0,
+    "KeepDistance": 25000,
+    "MaxNum": 1,
+    "IsSetAbilityTarget": 1,
+    "BlockWhenOwnerDead": 1,
+    "LockOnType": 2,
+    "ParamA": [
+      601317,
+      0,
+      0,
+      0
+    ],
+    "ParamB": [
+      50027132,
+      601316,
+      0,
+      0,
+      0
+    ],
+    "ParamC": [
+      600
+    ],
+    "ParamD": [
+      50027132,
+      50027135,
+      50027138
+    ],
+    "ParamE": [
+      "Root",
+      "play_character_pa15_skill_passive_select"
+    ],
+    "num": 4,
+    "i": 4,
+    "item": 0,
+    "num2": 5,
+    "j": 5,
+    "item2": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 600,
+    "num4": 3,
+    "l": 3,
+    "item4": 50027138,
+    "num5": 2,
+    "m": 2,
+    "item5": "play_character_pa15_skill_passive_select"
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "Id": 3,
+    "ScreenId": "LotteryOBAOAMainItem",
+    "TabSelectPrefab": "",
+    "BgPrefab": "LotteryCapsuleTypsItemBg",
+    "OpenPrefab": "",
+    "LimitPrefab": "",
+    "BgTexture": "",
+    "RolePrefab": "",
+    "TitlePrefab": "LotteryCapsuleTypsItemTitle",
+    "PreviewBtnPrefab": "LotteryRewardPreViewButton",
+    "PreviewBtnPos1": [
+      63,
+      271
+    ],
+    "PreviewBtnPos2": [
+      63,
+      196
+    ],
+    "ProgressPositon": 0,
+    "ProgressBgColor": "#0869DD",
+    "ProgressFillColor": "#FFFFFF",
+    "DescBgIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Img_Lottery_BtnBg.png",
+    "DescBgColor": "#0869DD",
+    "DescIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Btn_Lottery_Btn02.png",
+    "RewardIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Btn_Lottery_Btn01.png",
+    "ShopIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Img_Lottery_BtnDeco.png",
+    "ShopPosition": -104,
+    "TenpuchaBtnPrefab": "LotteryCapsultTenButton",
+    "SinglepuchaBtnPrefab": "",
+    "num": 2,
+    "i": 2,
+    "item": 271,
+    "num2": 2,
+    "j": 2,
+    "item2": 196
+  },
+  {
+    "Id": 4,
+    "ScreenId": "LotteryPkpCapsuleToysItem",
+    "TabSelectPrefab": "LotteryPkpCapsuleSelectTabItem",
+    "BgPrefab": "LotteryCapsuleTypsItemBg",
+    "OpenPrefab": "LotteryPkpOpenPanelController",
+    "LimitPrefab": "LotteryPkpLimitPanelController",
+    "BgTexture": "",
+    "RolePrefab": "PKP_UI_3D",
+    "TitlePrefab": "LotteryCapsuleTypsItemTitle",
+    "PreviewBtnPrefab": "LotteryRewardPreViewButton",
+    "PreviewBtnPos1": [
+      63,
+      271
+    ],
+    "PreviewBtnPos2": [
+      63,
+      196
+    ],
+    "ProgressPositon": 0,
+    "ProgressBgColor": "#0869DD",
+    "ProgressFillColor": "#FFFFFF",
+    "DescBgIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Img_Lottery_BtnBg.png",
+    "DescBgColor": "#0869DD",
+    "DescIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Btn_Lottery_Btn02.png",
+    "RewardIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Btn_Lottery_Btn01.png",
+    "ShopIcon": "Assets/GameRes/UI/Lobby/Atlas/ActivityOBAOA/Lottery/Img_Lottery_BtnDeco.png",
+    "ShopPosition": -104,
+    "TenpuchaBtnPrefab": "LotteryCapsultTenButton",
+    "SinglepuchaBtnPrefab": "",
+    "num": 2,
+    "i": 2,
+    "item": 271,
+    "num2": 2,
+    "j": 2,
+    "item2": 196
+  }
+]

@@ -1,0 +1,42 @@
+using UnityEngine;
+
+namespace CSnap.Client.Flows;
+
+internal class AOTDummy
+{
+	private CallableActionNode_Custom<bool> CSnap_Client_CallableActionNode_Custom_System_Boolean;
+
+	private CallableActionNode_Custom<float> CSnap_Client_CallableActionNode_Custom_System_Single;
+
+	private CallableActionNode_Custom<int> CSnap_Client_CallableActionNode_Custom_System_Int32;
+
+	private CallableActionNode_Custom<Vector2> CSnap_Client_CallableActionNode_Custom_UnityEngine_Vector2;
+
+	private CallableActionNode_Custom<Vector3> CSnap_Client_CallableActionNode_Custom_UnityEngine_Vector3;
+
+	private CallableActionNode_Custom<Vector4> CSnap_Client_CallableActionNode_Custom_UnityEngine_Vector4;
+
+	private CallableActionNode_Custom<Quaternion> CSnap_Client_CallableActionNode_Custom_UnityEngine_Quaternion;
+
+	private CallableActionNode_Custom<Keyframe> CSnap_Client_CallableActionNode_Custom_UnityEngine_Keyframe;
+
+	private CallableActionNode_Custom<Bounds> CSnap_Client_CallableActionNode_Custom_UnityEngine_Bounds;
+
+	private CallableActionNode_Custom<Color> CSnap_Client_CallableActionNode_Custom_UnityEngine_Color;
+
+	private CallableActionNode_Custom<Rect> CSnap_Client_CallableActionNode_Custom_UnityEngine_Rect;
+
+	private CallableActionNode_Custom<ContactPoint> CSnap_Client_CallableActionNode_Custom_UnityEngine_ContactPoint;
+
+	private CallableActionNode_Custom<ContactPoint2D> CSnap_Client_CallableActionNode_Custom_UnityEngine_ContactPoint2D;
+
+	private CallableActionNode_Custom<RaycastHit> CSnap_Client_CallableActionNode_Custom_UnityEngine_RaycastHit;
+
+	private CallableActionNode_Custom<RaycastHit2D> CSnap_Client_CallableActionNode_Custom_UnityEngine_RaycastHit2D;
+
+	private CallableActionNode_Custom<Ray> CSnap_Client_CallableActionNode_Custom_UnityEngine_Ray;
+
+	private CallableActionNode_Custom<Space> CSnap_Client_CallableActionNode_Custom_UnityEngine_Space;
+
+	private CallableActionNode_Custom<LayerMask> CSnap_Client_CallableActionNode_Custom_UnityEngine_LayerMask;
+}

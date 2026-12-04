@@ -1,0 +1,5 @@
+public enum ICON_PACK_TYPE
+{
+	ICON_PACK_PLAYER,
+	ICON_PACK_DECOY
+}

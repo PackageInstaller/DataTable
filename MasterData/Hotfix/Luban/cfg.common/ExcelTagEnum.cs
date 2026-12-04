@@ -1,0 +1,35 @@
+namespace cfg.common;
+
+public enum ExcelTagEnum
+{
+	None = 1000,
+	PlayerRole = 1001,
+	LocalPlayerRole = 1002,
+	MonsterTag = 1003,
+	SummonedTag = 1004,
+	AoeTag = 1005,
+	WeaponTag = 1006,
+	BulletTag = 1007,
+	DropItemTag = 1008,
+	InteractTag = 1009,
+	CameraTag = 1010,
+	LaserTag = 1011,
+	ProjectileTag = 1012,
+	DriftPlatForm = 1013,
+	StrongHold = 1014,
+	NormalTag = 1015,
+	EliteTag = 1016,
+	BossTag = 1017,
+	TurretTag = 1018,
+	CompositeOrgan = 1019,
+	ClientCheckInteract = 1020,
+	SoliderTag = 1021,
+	VehicleTag = 1022,
+	ObstacleItemTag = 1023,
+	MinionTag = 1024,
+	CarTag = 1025,
+	DragonTag = 1026,
+	SmallDragonTag = 1027,
+	ZakoTag = 1028,
+	EntityEndTag = 2000
+}

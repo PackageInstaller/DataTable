@@ -1,0 +1,132 @@
+[
+  {
+    "Id": 1,
+    "Desc": "酒店电梯",
+    "LegalEntityType": [
+      1
+    ],
+    "BDList": [
+      50208001
+    ],
+    "DefaultAddNavMesh": false,
+    "ServerResPath": "Level/RealInteract/LiftHotel",
+    "ClientResPath": "LiftHotel",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 1,
+    "j": 1,
+    "item2": 50208001
+  },
+  {
+    "Id": 2,
+    "Desc": "开放式电梯",
+    "LegalEntityType": [
+      1
+    ],
+    "BDList": [
+      50208001
+    ],
+    "DefaultAddNavMesh": false,
+    "ServerResPath": "Level/RealInteract/LiftOpen",
+    "ClientResPath": "LiftOpen",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 1,
+    "j": 1,
+    "item2": 50208001
+  },
+  {
+    "Id": 3,
+    "Desc": "测试光墙载体(空物体)",
+    "LegalEntityType": [
+      3
+    ],
+    "BDList": [],
+    "DefaultAddNavMesh": false,
+    "ServerResPath": "Level/RealInteract/Empty",
+    "ClientResPath": "Empty",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 1,
+    "i": 1,
+    "item": 3,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 4,
+    "Desc": "岩浆平台",
+    "LegalEntityType": [],
+    "BDList": [],
+    "DefaultAddNavMesh": true,
+    "ServerResPath": "Level/RealInteract/LavaLift1",
+    "ClientResPath": "LavaLift1",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 5,
+    "Desc": "岩浆平台小",
+    "LegalEntityType": [],
+    "BDList": [],
+    "DefaultAddNavMesh": true,
+    "ServerResPath": "Level/RealInteract/LavaLift2",
+    "ClientResPath": "LavaLift2",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 6,
+    "Desc": "岩浆平台白",
+    "LegalEntityType": [],
+    "BDList": [],
+    "DefaultAddNavMesh": true,
+    "ServerResPath": "Level/RealInteract/LavaLift1",
+    "ClientResPath": "LavaLift3",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0
+  },
+  {
+    "Id": 100,
+    "Desc": "测试手动电梯",
+    "LegalEntityType": [],
+    "BDList": [
+      50208001
+    ],
+    "DefaultAddNavMesh": false,
+    "ServerResPath": "Level/RealInteract/LiftHotel",
+    "ClientResPath": "LiftHotel",
+    "ShowMap": 0,
+    "ShowMapIcon": 0,
+    "IconRender": 0,
+    "num": 0,
+    "i": 0,
+    "num2": 1,
+    "j": 1,
+    "item2": 50208001
+  }
+]

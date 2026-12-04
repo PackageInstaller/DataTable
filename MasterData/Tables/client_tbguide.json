@@ -1,0 +1,182 @@
+[
+  {
+    "GroupId": 1,
+    "TypeId": 0,
+    "PreGroup": [],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 50006,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "GroupId": 11,
+    "TypeId": 0,
+    "PreGroup": [
+      1
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 1
+  },
+  {
+    "GroupId": 13,
+    "TypeId": 0,
+    "PreGroup": [
+      11
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 11
+  },
+  {
+    "GroupId": 12,
+    "TypeId": 0,
+    "PreGroup": [
+      13
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 50007,
+    "num": 1,
+    "i": 1,
+    "item": 13
+  },
+  {
+    "GroupId": 14,
+    "TypeId": 0,
+    "PreGroup": [
+      12
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 12
+  },
+  {
+    "GroupId": 5,
+    "TypeId": 0,
+    "PreGroup": [
+      14
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 50005,
+    "num": 1,
+    "i": 1,
+    "item": 14
+  },
+  {
+    "GroupId": 6,
+    "TypeId": 0,
+    "PreGroup": [
+      5
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 5
+  },
+  {
+    "GroupId": 15,
+    "TypeId": 0,
+    "PreGroup": [
+      6
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 6
+  },
+  {
+    "GroupId": 16,
+    "TypeId": 0,
+    "PreGroup": [
+      15
+    ],
+    "PostGroup": 0,
+    "Examine": true,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 1,
+    "i": 1,
+    "item": 15
+  },
+  {
+    "GroupId": 1,
+    "TypeId": 10041004,
+    "PreGroup": [],
+    "PostGroup": 0,
+    "Examine": false,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "GroupId": 2,
+    "TypeId": 10041004,
+    "PreGroup": [],
+    "PostGroup": 0,
+    "Examine": false,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "GroupId": 1,
+    "TypeId": 10031002,
+    "PreGroup": [],
+    "PostGroup": 0,
+    "Examine": false,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "GroupId": 2,
+    "TypeId": 10031002,
+    "PreGroup": [],
+    "PostGroup": 0,
+    "Examine": false,
+    "IsBranch": false,
+    "Instantly": false,
+    "TargetGameMode": 0,
+    "num": 0,
+    "i": 0
+  }
+]

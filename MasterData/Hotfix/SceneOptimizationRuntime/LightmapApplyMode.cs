@@ -1,0 +1,6 @@
+public enum LightmapApplyMode
+{
+	STATIC_LIGHTMAP_INDEX,
+	STATIC_LIGHTMAP_ST,
+	BOTH_STATIC_LIGHTMAP
+}

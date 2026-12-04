@@ -1,0 +1,2154 @@
+[
+  {
+    "Id": 1,
+    "Type": 4,
+    "Animation": "Lobby_Win",
+    "Voice": 0,
+    "CyclingCD": 0.0,
+    "Explain": 877
+  },
+  {
+    "Id": 2,
+    "Type": 2,
+    "Animation": "",
+    "Voice": 0,
+    "CyclingCD": 0.0,
+    "Explain": 598
+  },
+  {
+    "Id": 1001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 1002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 1003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 1004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 1005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 1006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 1007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 1008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 1009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 1010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 1011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 1012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 1013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 1014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 1015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 1016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 1017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101017,
+    "CyclingCD": 0.0,
+    "Explain": 1230
+  },
+  {
+    "Id": 1018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101018,
+    "CyclingCD": 0.0,
+    "Explain": 1231
+  },
+  {
+    "Id": 1019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101019,
+    "CyclingCD": 0.0,
+    "Explain": 1232
+  },
+  {
+    "Id": 1020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400101020,
+    "CyclingCD": 0.0,
+    "Explain": 1233
+  },
+  {
+    "Id": 2001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 2002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 2003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 2004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 2005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 2006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 2007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 2008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 2009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 2010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 2011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 2012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 2013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 2014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 2015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 2016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 2017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 2018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201018,
+    "CyclingCD": 0.0,
+    "Explain": 1234
+  },
+  {
+    "Id": 2019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201019,
+    "CyclingCD": 0.0,
+    "Explain": 1235
+  },
+  {
+    "Id": 2020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201020,
+    "CyclingCD": 0.0,
+    "Explain": 1258
+  },
+  {
+    "Id": 2021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400201021,
+    "CyclingCD": 0.0,
+    "Explain": 1259
+  },
+  {
+    "Id": 3001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 3002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 3003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 3004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 3005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 3006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 3007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 3008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 3009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 3010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 3011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 3012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 3013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 3014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 3015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 3016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 3017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 3018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301018,
+    "CyclingCD": 0.0,
+    "Explain": 1236
+  },
+  {
+    "Id": 3019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301019,
+    "CyclingCD": 0.0,
+    "Explain": 1237
+  },
+  {
+    "Id": 3020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301020,
+    "CyclingCD": 0.0,
+    "Explain": 1260
+  },
+  {
+    "Id": 3021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400301021,
+    "CyclingCD": 0.0,
+    "Explain": 1261
+  },
+  {
+    "Id": 4001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 4002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 4003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 4004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 4005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 4006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 4007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 4008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 4009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 4010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 4011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 4012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 4013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 4014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 4015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 4016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 4017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 4018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401018,
+    "CyclingCD": 0.0,
+    "Explain": 1238
+  },
+  {
+    "Id": 4019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401019,
+    "CyclingCD": 0.0,
+    "Explain": 1239
+  },
+  {
+    "Id": 4020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401020,
+    "CyclingCD": 0.0,
+    "Explain": 1240
+  },
+  {
+    "Id": 4021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400401021,
+    "CyclingCD": 0.0,
+    "Explain": 1262
+  },
+  {
+    "Id": 5001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 5002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 5003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 5004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 5005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 5006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 5007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 5008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 5009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 5010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 5011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 5012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 5013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 5014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 5015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 5016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 5017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 5018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501018,
+    "CyclingCD": 0.0,
+    "Explain": 1255
+  },
+  {
+    "Id": 5019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501019,
+    "CyclingCD": 0.0,
+    "Explain": 1241
+  },
+  {
+    "Id": 5020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501020,
+    "CyclingCD": 0.0,
+    "Explain": 1242
+  },
+  {
+    "Id": 5021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400501021,
+    "CyclingCD": 0.0,
+    "Explain": 1243
+  },
+  {
+    "Id": 6001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 6002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 6003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 6004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 6005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 6006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601006,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 6007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601007,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 6008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601008,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 6009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601009,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 6010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601010,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 6011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601011,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 6012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601012,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 6013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601013,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 6014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601014,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 6015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601015,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 6016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601016,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 6017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601017,
+    "CyclingCD": 0.0,
+    "Explain": 1244
+  },
+  {
+    "Id": 6018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601018,
+    "CyclingCD": 0.0,
+    "Explain": 1245
+  },
+  {
+    "Id": 6019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601019,
+    "CyclingCD": 0.0,
+    "Explain": 1277
+  },
+  {
+    "Id": 6020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400601020,
+    "CyclingCD": 0.0,
+    "Explain": 1278
+  },
+  {
+    "Id": 7001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 7002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 7003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 7004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 7005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 7006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 7007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 7008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 7009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 7010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 7011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 7012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 7013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 7014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 7015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 7016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 7017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 7018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701018,
+    "CyclingCD": 0.0,
+    "Explain": 1263
+  },
+  {
+    "Id": 7019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701019,
+    "CyclingCD": 0.0,
+    "Explain": 1264
+  },
+  {
+    "Id": 7020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701020,
+    "CyclingCD": 0.0,
+    "Explain": 1265
+  },
+  {
+    "Id": 7021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400701021,
+    "CyclingCD": 0.0,
+    "Explain": 1266
+  },
+  {
+    "Id": 8001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 8002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 8003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 8004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 8005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 8006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 8007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 8008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 8009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 8010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 8011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 8012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 8013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 8014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 8015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 8016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 8017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 8018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801018,
+    "CyclingCD": 0.0,
+    "Explain": 1246
+  },
+  {
+    "Id": 8019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801019,
+    "CyclingCD": 0.0,
+    "Explain": 1267
+  },
+  {
+    "Id": 8020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400801020,
+    "CyclingCD": 0.0,
+    "Explain": 1268
+  },
+  {
+    "Id": 9001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 9002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 9003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 9004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 9005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 9006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 9007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 9008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 9009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 9010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 9011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 9012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 9013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 9014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 9015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 9016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 9017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 9018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901018,
+    "CyclingCD": 0.0,
+    "Explain": 1256
+  },
+  {
+    "Id": 9019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901019,
+    "CyclingCD": 0.0,
+    "Explain": 1247
+  },
+  {
+    "Id": 9020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901020,
+    "CyclingCD": 0.0,
+    "Explain": 1248
+  },
+  {
+    "Id": 9021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 400901021,
+    "CyclingCD": 0.0,
+    "Explain": 1269
+  },
+  {
+    "Id": 10001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 10002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 10003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 10004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 10005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 10006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 10007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 10008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 10009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 10010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 10011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 10012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 10013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 10014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 10015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 10016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 10017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 10018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001018,
+    "CyclingCD": 0.0,
+    "Explain": 1249
+  },
+  {
+    "Id": 10019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001019,
+    "CyclingCD": 0.0,
+    "Explain": 1270
+  },
+  {
+    "Id": 10020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001020,
+    "CyclingCD": 0.0,
+    "Explain": 1271
+  },
+  {
+    "Id": 10021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401001021,
+    "CyclingCD": 0.0,
+    "Explain": 1272
+  },
+  {
+    "Id": 11001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 11002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 11003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 11004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 11005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 11006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 11007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 11008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 11009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 11010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 11011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 11012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 11013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 11014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 11015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 11016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 11017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 11018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101018,
+    "CyclingCD": 0.0,
+    "Explain": 1257
+  },
+  {
+    "Id": 11019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101019,
+    "CyclingCD": 0.0,
+    "Explain": 1250
+  },
+  {
+    "Id": 11020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101020,
+    "CyclingCD": 0.0,
+    "Explain": 1251
+  },
+  {
+    "Id": 11021,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401101021,
+    "CyclingCD": 0.0,
+    "Explain": 1273
+  },
+  {
+    "Id": 12001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 12002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 12003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 12004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 12005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 12006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 12007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 12008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 12009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 12010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 12011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 12012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 12013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 12014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 12015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 12016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 12017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 12018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201018,
+    "CyclingCD": 0.0,
+    "Explain": 1252
+  },
+  {
+    "Id": 12019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201019,
+    "CyclingCD": 0.0,
+    "Explain": 1253
+  },
+  {
+    "Id": 12020,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401201020,
+    "CyclingCD": 0.0,
+    "Explain": 1274
+  },
+  {
+    "Id": 13001,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301001,
+    "CyclingCD": 0.0,
+    "Explain": 1225
+  },
+  {
+    "Id": 13002,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301002,
+    "CyclingCD": 0.0,
+    "Explain": 806
+  },
+  {
+    "Id": 13003,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301003,
+    "CyclingCD": 0.0,
+    "Explain": 260
+  },
+  {
+    "Id": 13004,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301004,
+    "CyclingCD": 0.0,
+    "Explain": 1226
+  },
+  {
+    "Id": 13005,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301005,
+    "CyclingCD": 0.0,
+    "Explain": 1227
+  },
+  {
+    "Id": 13006,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301006,
+    "CyclingCD": 0.0,
+    "Explain": 1228
+  },
+  {
+    "Id": 13007,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301007,
+    "CyclingCD": 0.0,
+    "Explain": 29314
+  },
+  {
+    "Id": 13008,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301008,
+    "CyclingCD": 0.0,
+    "Explain": 146
+  },
+  {
+    "Id": 13009,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301009,
+    "CyclingCD": 0.0,
+    "Explain": 147
+  },
+  {
+    "Id": 13010,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301010,
+    "CyclingCD": 0.0,
+    "Explain": 148
+  },
+  {
+    "Id": 13011,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301011,
+    "CyclingCD": 0.0,
+    "Explain": 1229
+  },
+  {
+    "Id": 13012,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301012,
+    "CyclingCD": 0.0,
+    "Explain": 169
+  },
+  {
+    "Id": 13013,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301013,
+    "CyclingCD": 0.0,
+    "Explain": 1254
+  },
+  {
+    "Id": 13014,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301014,
+    "CyclingCD": 0.0,
+    "Explain": 1224
+  },
+  {
+    "Id": 13015,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301015,
+    "CyclingCD": 0.0,
+    "Explain": 799
+  },
+  {
+    "Id": 13016,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301016,
+    "CyclingCD": 0.0,
+    "Explain": 800
+  },
+  {
+    "Id": 13017,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301017,
+    "CyclingCD": 0.0,
+    "Explain": 801
+  },
+  {
+    "Id": 13018,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301018,
+    "CyclingCD": 0.0,
+    "Explain": 1275
+  },
+  {
+    "Id": 13019,
+    "Type": 1,
+    "Animation": "",
+    "Voice": 401301019,
+    "CyclingCD": 0.0,
+    "Explain": 1276
+  }
+]

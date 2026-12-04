@@ -1,0 +1,164 @@
+[
+  {
+    "ID": 1001,
+    "Description": "通用玩家冲刺移动",
+    "ClientConfigName": "CommonDashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonDashMoveConfig"
+  },
+  {
+    "ID": 1003,
+    "Description": "通用玩家跳跃移动",
+    "ClientConfigName": "CommonJumpMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonJumpMoveConfig"
+  },
+  {
+    "ID": 1004,
+    "Description": "通用玩家下落移动",
+    "ClientConfigName": "CommonFallingMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonFallingMoveConfig"
+  },
+  {
+    "ID": 1005,
+    "Description": "通用跳台",
+    "ClientConfigName": "CommonInteractJumpMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonInteractJumpMoveConfig"
+  },
+  {
+    "ID": 1011,
+    "Description": "冲刺配置Ots14",
+    "ClientConfigName": "Ots14_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Ots14MoveConfigs\\Ots14_DashMoveConfig"
+  },
+  {
+    "ID": 1021,
+    "Description": "冲刺配置Mp7",
+    "ClientConfigName": "Mp7_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Mp7MoveConfigs\\Mp7_DashMoveConfig"
+  },
+  {
+    "ID": 1031,
+    "Description": "冲刺配置Spas12",
+    "ClientConfigName": "Spas12_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Spas12MoveConfigs\\Spas12_DashMoveConfig"
+  },
+  {
+    "ID": 1041,
+    "Description": "冲刺配置Pkp",
+    "ClientConfigName": "Pkp_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\PkpMoveConfigs\\Pkp_DashMoveConfig"
+  },
+  {
+    "ID": 1051,
+    "Description": "冲刺配置Wa2000",
+    "ClientConfigName": "Wa2000_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Wa2000MoveConfigs\\Wa2000_DashMoveConfig"
+  },
+  {
+    "ID": 1061,
+    "Description": "冲刺配置M1895",
+    "ClientConfigName": "M1895_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\M1895MoveConfigs\\M1895_DashMoveConfig"
+  },
+  {
+    "ID": 1071,
+    "Description": "冲刺配置Rcb",
+    "ClientConfigName": "Rcb_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\RcbMoveConfigs\\Rcb_DashMoveConfig"
+  },
+  {
+    "ID": 1081,
+    "Description": "冲刺配置Ak12",
+    "ClientConfigName": "Ak12_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Ak12MoveConfigs\\Ak12_DashMoveConfig"
+  },
+  {
+    "ID": 1091,
+    "Description": "冲刺配置Ump9",
+    "ClientConfigName": "Ump9_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Ump9MoveConfigs\\Ump9_DashMoveConfig"
+  },
+  {
+    "ID": 1101,
+    "Description": "冲刺配置Aa12",
+    "ClientConfigName": "Aa12_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Aa12MoveConfigs\\Aa12_DashMoveConfig"
+  },
+  {
+    "ID": 1111,
+    "Description": "冲刺配置Mg4",
+    "ClientConfigName": "Mg4_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Mg4MoveConfigs\\Mg4_DashMoveConfig"
+  },
+  {
+    "ID": 1121,
+    "Description": "冲刺配置M1891",
+    "ClientConfigName": "M1891_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\M1891MoveConfigs\\M1891_DashMoveConfig"
+  },
+  {
+    "ID": 1131,
+    "Description": "冲刺配置Pa15",
+    "ClientConfigName": "Pa15_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Pa15MoveConfigs\\Pa15_DashMoveConfig"
+  },
+  {
+    "ID": 1141,
+    "Description": "冲刺配置Cpb",
+    "ClientConfigName": "Cpb_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CpbMoveConfigs\\Cpb_DashMoveConfig"
+  },
+  {
+    "ID": 1161,
+    "Description": "冲刺配置Vector",
+    "ClientConfigName": "Vector_DashMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\VectorMoveConfigs\\Vector_DashMoveConfig"
+  },
+  {
+    "ID": 1200,
+    "Description": "通用玩家二段跳移动",
+    "ClientConfigName": "CommonDoubleJumpMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonDoubleJumpMoveConfig"
+  },
+  {
+    "ID": 1201,
+    "Description": "Ump9大招一段位移",
+    "ClientConfigName": "Ump9_SpecialMoveOneConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Ump9MoveConfigs\\Ump9_SpecialMoveOneConfig"
+  },
+  {
+    "ID": 1202,
+    "Description": "Ump9大招二段位移",
+    "ClientConfigName": "Ump9_SpecialMoveTwoConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\Ump9MoveConfigs\\Ump9_SpecialMoveTwoConfig"
+  },
+  {
+    "ID": 2001,
+    "Description": "叠加移动基础idle状态",
+    "ClientConfigName": "CommonAdditiveIdleConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonAdditiveIdleConfig"
+  },
+  {
+    "ID": 2002,
+    "Description": "叠加移动自定义速度移动",
+    "ClientConfigName": "CommonAdditiveCustomVelocityMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonAdditiveCustomVelocityMoveConfig"
+  },
+  {
+    "ID": 2003,
+    "Description": "叠加移动程序位移运动",
+    "ClientConfigName": "CommonAdditiveProceduralMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonAdditiveProceduralMoveConfig"
+  },
+  {
+    "ID": 2004,
+    "Description": "叠加跳台运动",
+    "ClientConfigName": "CommonAdditiveInteractJumpMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\CommonAdditiveInteractJumpMoveConfig"
+  },
+  {
+    "ID": 4001,
+    "Description": "怪物击退移动",
+    "ClientConfigName": "MonsterrepelMoveConfig",
+    "ServerConfigPath": "Configs\\ExportConfig\\MoveConfig\\CommonMoveConfig\\MonsterrepelMoveConfig"
+  }
+]

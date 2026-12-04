@@ -1,0 +1,203 @@
+[
+  {
+    "Id": 1,
+    "Desc": "测试召唤物1",
+    "GroupType": 1,
+    "SurviveCntType": 0,
+    "SurviveCount": 0,
+    "OverSurviveRangeOper": 1,
+    "SurviveTime": 5000,
+    "ClearType": 0,
+    "BasePropInitType": 0,
+    "BasePropParam": 902,
+    "SeniorPropInitType": 0,
+    "SeniorPropParam": 1,
+    "HurtBelong": [
+      1000,
+      0
+    ],
+    "BeHurtBelong": [
+      1000,
+      0
+    ],
+    "MonsterTypeId": 1,
+    "BehaviorTreePath": "Assets/Resources/AI/DecisionMaker/BTAssets/SummonedTestBT.asset",
+    "PassiveSkillGroupIds": [
+      20001001,
+      20002003,
+      20001002
+    ],
+    "SkillGroupItem": {
+      "10001001": 1,
+      "10001002": 1,
+      "10001003": 1,
+      "10001004": 1,
+      "10001005": 1,
+      "10001006": 1,
+      "10001007": 1,
+      "10001008": 1,
+      "0": 2
+    },
+    "Exp": 200,
+    "SliderValue": 50,
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 2,
+    "j": 2,
+    "item2": 0,
+    "num3": 3,
+    "k": 3,
+    "item3": 20001002,
+    "num4": 9,
+    "l": 9,
+    "key": 0,
+    "value": 2
+  },
+  {
+    "Id": 2,
+    "Desc": "测试召唤物2",
+    "GroupType": 2,
+    "SurviveCntType": 1,
+    "SurviveCount": 1,
+    "OverSurviveRangeOper": 0,
+    "SurviveTime": 5000,
+    "ClearType": 0,
+    "BasePropInitType": 0,
+    "BasePropParam": 1,
+    "SeniorPropInitType": 0,
+    "SeniorPropParam": 1,
+    "HurtBelong": [
+      1000,
+      0
+    ],
+    "BeHurtBelong": [
+      1000,
+      0
+    ],
+    "MonsterTypeId": 2,
+    "BehaviorTreePath": "Assets/Resources/AI/DecisionMaker/BTAssets/SummonedTestBT.asset",
+    "PassiveSkillGroupIds": [
+      20001001,
+      20002003
+    ],
+    "SkillGroupItem": {
+      "10001001": 1,
+      "10001002": 1,
+      "10001003": 1,
+      "10001004": 1,
+      "10001005": 1,
+      "10001006": 1,
+      "10001007": 1,
+      "10001008": 1,
+      "0": 2
+    },
+    "Exp": 200,
+    "SliderValue": 50,
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 2,
+    "j": 2,
+    "item2": 0,
+    "num3": 2,
+    "k": 2,
+    "item3": 20002003,
+    "num4": 9,
+    "l": 9,
+    "key": 0,
+    "value": 2
+  },
+  {
+    "Id": 3,
+    "Desc": "测试召唤物3",
+    "GroupType": 2,
+    "SurviveCntType": 1,
+    "SurviveCount": 1,
+    "OverSurviveRangeOper": 0,
+    "SurviveTime": 5000,
+    "ClearType": 0,
+    "BasePropInitType": 0,
+    "BasePropParam": 1,
+    "SeniorPropInitType": 0,
+    "SeniorPropParam": 1,
+    "HurtBelong": [
+      1000,
+      0
+    ],
+    "BeHurtBelong": [
+      1000,
+      0
+    ],
+    "MonsterTypeId": 2,
+    "BehaviorTreePath": "Assets/Resources/AI/DecisionMaker/BTAssets/SummonedTestBT.asset",
+    "PassiveSkillGroupIds": [
+      20001001,
+      20002003
+    ],
+    "SkillGroupItem": {
+      "10001001": 1,
+      "10001002": 1,
+      "10001003": 1,
+      "10001004": 1,
+      "10001005": 1,
+      "10001006": 1,
+      "10001007": 1,
+      "10001008": 1,
+      "0": 2
+    },
+    "Exp": 200,
+    "SliderValue": 50,
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 2,
+    "j": 2,
+    "item2": 0,
+    "num3": 2,
+    "k": 2,
+    "item3": 20002003,
+    "num4": 9,
+    "l": 9,
+    "key": 0,
+    "value": 2
+  },
+  {
+    "Id": 4,
+    "Desc": "boss可被摧毁导弹",
+    "GroupType": 4,
+    "SurviveCntType": 0,
+    "SurviveCount": 0,
+    "OverSurviveRangeOper": 1,
+    "SurviveTime": 8000,
+    "ClearType": 1,
+    "BasePropInitType": 0,
+    "BasePropParam": 902,
+    "SeniorPropInitType": 0,
+    "SeniorPropParam": 1,
+    "HurtBelong": [
+      1000,
+      0
+    ],
+    "BeHurtBelong": [
+      1000,
+      0
+    ],
+    "MonsterTypeId": 201,
+    "BehaviorTreePath": "Assets/Resources/AI/DecisionMaker/BTAssets/SummonedTestBT.asset",
+    "PassiveSkillGroupIds": [],
+    "SkillGroupItem": {},
+    "Exp": 0,
+    "SliderValue": 0,
+    "num": 2,
+    "i": 2,
+    "item": 0,
+    "num2": 2,
+    "j": 2,
+    "item2": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  }
+]

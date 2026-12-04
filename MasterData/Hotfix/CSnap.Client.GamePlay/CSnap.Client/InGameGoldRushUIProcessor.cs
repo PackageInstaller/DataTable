@@ -1,0 +1,70 @@
+using CSnap.Core;
+using CustomGamePlay;
+using cfg.client;
+
+namespace CSnap.Client;
+
+public class InGameGoldRushUIProcessor : InGameUIProcessor
+{
+	public override void StartStateProcess(uint idMS)
+	{
+		base.StartStateProcess(idMS);
+		InitInGameUI();
+		ShowAllScreen(idMS);
+	}
+
+	private static void ShowAllScreen(uint idMS)
+	{
+		int modeIdByIdMS = (int)LevelUtils.GetModeIdByIdMS(idMS);
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("InGameWindowController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("HUDPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("FirePanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("BattlePlayerHudPanelController");
+		if (MonoSingleton<GameSettingManager>.Instance.s_SubBtnFire == 1)
+		{
+			MonoSingleton<UIViewManager>.Instance.OpenScreen("LeftFirePanelController");
+		}
+		if (MonoSingleton<GameSettingManager>.Instance.SubFireBtnVisible(modeIdByIdMS))
+		{
+			MonoSingleton<UIViewManager>.Instance.OpenScreen("SubFirePanelController");
+		}
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("SkillDebutPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("TeamatePanel");
+		if (MonoSingleton<GameSettingManager>.Instance.AimBtnVisible())
+		{
+			MonoSingleton<UIViewManager>.Instance.OpenScreen("AimPanelController");
+		}
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("JumpPanelComtroller");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("DamageTextPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("GetHitHudPanel");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("ReloadAmmoPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("MiniMapPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("SprintPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("JoyStickPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("ItemObtainPromptPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("GoldRushScorePanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("BtnHUDChatPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("SimpleChatPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("SpeakPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("AudioPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("SettingPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("BDCDPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("HurtHPFramePanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("BeScannedPanelController");
+		MonoSingleton<UIViewManager>.Instance.OpenScreen("BattleHitCountPanelController", "DamageTextPanelController");
+		GameStoreMode gameStoreMode = PbConfigManager.GetTables().TbGameStoreMode.Get(modeIdByIdMS);
+		if (gameStoreMode != null && gameStoreMode.IsShow)
+		{
+			MonoSingleton<UIViewManager>.Instance.OpenScreen("BtnHUDStorePanelController");
+			MonoSingleton<UIViewManager>.Instance.RegisterScreen("BattleStoreMainPanelController");
+		}
+		InGameUIProcessor.HandleCommon(idMS);
+	}
+
+	public override void EndStateProcess()
+	{
+		Signals.Get<InGameAllPanelCloseSignal>().Dispatch();
+		ResetInGameUI();
+		MonoSingleton<UIViewManager>.Instance.CloseAllScreenOutGame();
+	}
+}

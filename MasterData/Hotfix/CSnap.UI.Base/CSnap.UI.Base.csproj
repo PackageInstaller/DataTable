@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CSnap.UI.Base</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="CSnap.Framework.Core">
+      <HintPath>../../../dll/CSnap.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.UIFramework">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.UIFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../dll/UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../dll/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapCore">
+      <HintPath>../../../dll/CSnapCore.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Client.Common">
+      <HintPath>../../Dll/Assemblies/CSnap.Client.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="GamePlay">
+      <HintPath>../../Dll/Assemblies/GamePlay.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.PrefabPool">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.PrefabPool.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../dll/UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Luban">
+      <HintPath>../../Dll/Assemblies/Luban.dll</HintPath>
+    </Reference>
+    <Reference Include="Entitas.Lite">
+      <HintPath>../../../dll/Entitas.Lite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="HotfixBefore">
+      <HintPath>../../Dll/Assemblies/HotfixBefore.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Performance">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.Performance.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.GamePlay.TPS">
+      <HintPath>../../Dll/Assemblies/CSnap.Framework.GamePlay.TPS.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

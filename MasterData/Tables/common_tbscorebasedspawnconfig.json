@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 1,
+    "DefaultScore": 100.0,
+    "SpawnPointRaidus": 10.0,
+    "MaxSafeDistance": 30.0,
+    "EnemyDistanceMaxBonus": 100.0,
+    "NearbyTeammateBonus": 25.0,
+    "LastUsedSpawnPointPenalty": 25.0,
+    "NearbyDeathPointPenalty": 50.0,
+    "DistinguishCamp": true
+  },
+  {
+    "Id": 2,
+    "DefaultScore": 100.0,
+    "SpawnPointRaidus": 10.0,
+    "MaxSafeDistance": 30.0,
+    "EnemyDistanceMaxBonus": 100.0,
+    "NearbyTeammateBonus": 25.0,
+    "LastUsedSpawnPointPenalty": 25.0,
+    "NearbyDeathPointPenalty": 50.0,
+    "DistinguishCamp": false
+  }
+]

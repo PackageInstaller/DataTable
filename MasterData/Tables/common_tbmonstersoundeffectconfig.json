@@ -1,0 +1,314 @@
+[
+  {
+    "ID": 1,
+    "Movesound": "",
+    "JumpSound": "",
+    "JumpLandSound": "",
+    "BirthSound": "",
+    "NoArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "NoArmorHitSoundGroupMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitGroupSoundEffect": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "ArmorDestroyedSoundEffect": {
+      "0": "play_enemy_kcco_without_armor"
+    },
+    "KilledSoundEffect": {
+      "0": "play_enemy_kcco_die_engine"
+    },
+    "WeakKilledSoundEffect": {
+      "0": "play_enemy_kcco_die_explode"
+    },
+    "Death3PSoundEffect": {
+      "0": "play_enemy_kcco_die_explode"
+    },
+    "num": 6,
+    "i": 6,
+    "key": 8,
+    "value": "play_enemy_mechanical_under_atk_without_armor",
+    "num2": 6,
+    "j": 6,
+    "key2": 8,
+    "value2": "play_enemy_mechanical_under_attack",
+    "num3": 6,
+    "k": 6,
+    "key3": 8,
+    "value3": "play_enemy_mechanical_under_atk_without_armor",
+    "num4": 6,
+    "l": 6,
+    "key4": 8,
+    "value4": "play_enemy_mechanical_under_attack",
+    "num5": 1,
+    "m": 1,
+    "key5": 0,
+    "value5": "play_enemy_kcco_without_armor",
+    "num6": 1,
+    "n": 1,
+    "key6": 0,
+    "value6": "play_enemy_kcco_die_engine",
+    "num7": 1,
+    "num8": 1,
+    "key7": 0,
+    "value7": "play_enemy_kcco_die_explode",
+    "num9": 1,
+    "num10": 1,
+    "key8": 0,
+    "value8": "play_enemy_kcco_die_explode"
+  },
+  {
+    "ID": 2,
+    "Movesound": "",
+    "JumpSound": "",
+    "JumpLandSound": "",
+    "BirthSound": "",
+    "NoArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "NoArmorHitSoundGroupMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitGroupSoundEffect": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "ArmorDestroyedSoundEffect": {
+      "0": "play_enemy_kcco_without_armor"
+    },
+    "KilledSoundEffect": {
+      "0": "play_enemy_zako_die"
+    },
+    "WeakKilledSoundEffect": {
+      "0": "play_enemy_kcco_die_explode"
+    },
+    "Death3PSoundEffect": {
+      "0": "play_enemy_kcco_die_explode"
+    },
+    "num": 6,
+    "i": 6,
+    "key": 8,
+    "value": "play_enemy_mechanical_under_atk_without_armor",
+    "num2": 6,
+    "j": 6,
+    "key2": 8,
+    "value2": "play_enemy_mechanical_under_attack",
+    "num3": 6,
+    "k": 6,
+    "key3": 8,
+    "value3": "play_enemy_mechanical_under_atk_without_armor",
+    "num4": 6,
+    "l": 6,
+    "key4": 8,
+    "value4": "play_enemy_mechanical_under_attack",
+    "num5": 1,
+    "m": 1,
+    "key5": 0,
+    "value5": "play_enemy_kcco_without_armor",
+    "num6": 1,
+    "n": 1,
+    "key6": 0,
+    "value6": "play_enemy_zako_die",
+    "num7": 1,
+    "num8": 1,
+    "key7": 0,
+    "value7": "play_enemy_kcco_die_explode",
+    "num9": 1,
+    "num10": 1,
+    "key8": 0,
+    "value8": "play_enemy_kcco_die_explode"
+  },
+  {
+    "ID": 3,
+    "Movesound": "",
+    "JumpSound": "",
+    "JumpLandSound": "",
+    "BirthSound": "",
+    "NoArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitSoundTagMap": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "NoArmorHitSoundGroupMap": {
+      "0": "play_enemy_mechanical_under_atk_without_armor",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_atk_without_armor",
+      "5": "play_enemy_mechanical_under_atk_without_armor",
+      "8": "play_enemy_mechanical_under_atk_without_armor"
+    },
+    "ArmorHitGroupSoundEffect": {
+      "0": "play_enemy_mechanical_under_attack",
+      "1": "play_enemy_mechanical_under_acc_atk_without_armor",
+      "2": "play_enemy_soli_mechanical_under_atk_without_armor",
+      "4": "play_enemy_mechanical_under_attack",
+      "5": "play_enemy_mechanical_under_attack",
+      "8": "play_enemy_mechanical_under_attack"
+    },
+    "ArmorDestroyedSoundEffect": {
+      "0": "play_enemy_kcco_without_armor"
+    },
+    "KilledSoundEffect": {
+      "0": "play_enemy_boss_cyclops_roc_explode"
+    },
+    "WeakKilledSoundEffect": {
+      "0": "play_enemy_boss_cyclops_roc_explode"
+    },
+    "Death3PSoundEffect": {
+      "0": "play_enemy_boss_cyclops_roc_explode"
+    },
+    "num": 6,
+    "i": 6,
+    "key": 8,
+    "value": "play_enemy_mechanical_under_atk_without_armor",
+    "num2": 6,
+    "j": 6,
+    "key2": 8,
+    "value2": "play_enemy_mechanical_under_attack",
+    "num3": 6,
+    "k": 6,
+    "key3": 8,
+    "value3": "play_enemy_mechanical_under_atk_without_armor",
+    "num4": 6,
+    "l": 6,
+    "key4": 8,
+    "value4": "play_enemy_mechanical_under_attack",
+    "num5": 1,
+    "m": 1,
+    "key5": 0,
+    "value5": "play_enemy_kcco_without_armor",
+    "num6": 1,
+    "n": 1,
+    "key6": 0,
+    "value6": "play_enemy_boss_cyclops_roc_explode",
+    "num7": 1,
+    "num8": 1,
+    "key7": 0,
+    "value7": "play_enemy_boss_cyclops_roc_explode",
+    "num9": 1,
+    "num10": 1,
+    "key8": 0,
+    "value8": "play_enemy_boss_cyclops_roc_explode"
+  },
+  {
+    "ID": 4,
+    "Movesound": "",
+    "JumpSound": "",
+    "JumpLandSound": "",
+    "BirthSound": "play_character_mg4_activeskill_release_3p",
+    "NoArmorHitSoundTagMap": {
+      "0": "play_character_mg4_activeskill_affected_3p"
+    },
+    "ArmorHitSoundTagMap": {
+      "0": "play_character_mg4_activeskill_affected_3p"
+    },
+    "NoArmorHitSoundGroupMap": {
+      "0": "play_character_mg4_activeskill_affected_3p"
+    },
+    "ArmorHitGroupSoundEffect": {
+      "0": "play_character_mg4_activeskill_affected_3p"
+    },
+    "ArmorDestroyedSoundEffect": {
+      "0": "play_character_mg4_activeskill_dissipation_3p"
+    },
+    "KilledSoundEffect": {
+      "0": "play_character_mg4_activeskill_dissipation_3p"
+    },
+    "WeakKilledSoundEffect": {
+      "0": "play_character_mg4_activeskill_dissipation_3p"
+    },
+    "Death3PSoundEffect": {
+      "0": "play_character_mg4_activeskill_dissipation_3p"
+    },
+    "num": 1,
+    "i": 1,
+    "key": 0,
+    "value": "play_character_mg4_activeskill_affected_3p",
+    "num2": 1,
+    "j": 1,
+    "key2": 0,
+    "value2": "play_character_mg4_activeskill_affected_3p",
+    "num3": 1,
+    "k": 1,
+    "key3": 0,
+    "value3": "play_character_mg4_activeskill_affected_3p",
+    "num4": 1,
+    "l": 1,
+    "key4": 0,
+    "value4": "play_character_mg4_activeskill_affected_3p",
+    "num5": 1,
+    "m": 1,
+    "key5": 0,
+    "value5": "play_character_mg4_activeskill_dissipation_3p",
+    "num6": 1,
+    "n": 1,
+    "key6": 0,
+    "value6": "play_character_mg4_activeskill_dissipation_3p",
+    "num7": 1,
+    "num8": 1,
+    "key7": 0,
+    "value7": "play_character_mg4_activeskill_dissipation_3p",
+    "num9": 1,
+    "num10": 1,
+    "key8": 0,
+    "value8": "play_character_mg4_activeskill_dissipation_3p"
+  }
+]

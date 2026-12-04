@@ -1,0 +1,10 @@
+namespace CustomGamePlay;
+
+public enum ANTICHEAT_POSITION_ABNORMALTYPE
+{
+	None,
+	SPEED_HACK,
+	FLY_HACK,
+	INFINITE_JUMP,
+	NOCLIP
+}

@@ -1,0 +1,666 @@
+[
+  {
+    "Id": 1,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20011
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20011,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 2,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20023,
+      20021,
+      20022
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20022,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 3,
+    "ItemType": [
+      3,
+      4
+    ],
+    "ItemCount": 4,
+    "BDType": [],
+    "ReferenceBDMode": [],
+    "GroupName": 12073,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [],
+    "num": 2,
+    "i": 2,
+    "item": 4,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 0,
+    "m": 0
+  },
+  {
+    "Id": 11,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20011
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20011,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 12,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20033,
+      20031,
+      20032
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20032,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 13,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20012
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20012,
+    "num4": 1,
+    "l": 1,
+    "item4": 1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 14,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20043,
+      20041,
+      20042
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      8
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20042,
+    "num4": 1,
+    "l": 1,
+    "item4": 8,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 15,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20013
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20013,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 16,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20053,
+      20051,
+      20052
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      -1
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20052,
+    "num4": 1,
+    "l": 1,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 17,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20012
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 1,
+    "BuyLimitArr": [
+      1,
+      0,
+      -1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20012,
+    "num4": 3,
+    "l": 3,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 18,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20043,
+      20041,
+      20042
+    ],
+    "GroupName": 641,
+    "RoundResetType": 2,
+    "BuyLimitArr": [
+      4,
+      -1,
+      -1
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20042,
+    "num4": 3,
+    "l": 3,
+    "item4": -1,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 19,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20012
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      2
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20012,
+    "num4": 1,
+    "l": 1,
+    "item4": 2,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 20,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20043,
+      20041,
+      20042
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      12
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20042,
+    "num4": 1,
+    "l": 1,
+    "item4": 12,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 21,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20012
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20012,
+    "num4": 1,
+    "l": 1,
+    "item4": 1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 22,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20063,
+      20061,
+      20062
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      8
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20062,
+    "num4": 1,
+    "l": 1,
+    "item4": 8,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  },
+  {
+    "Id": 23,
+    "ItemType": [
+      1
+    ],
+    "ItemCount": 3,
+    "BDType": [],
+    "ReferenceBDMode": [
+      20012
+    ],
+    "GroupName": 12071,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      1
+    ],
+    "GoodsLst": [
+      2001,
+      2002,
+      2003,
+      2004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 1,
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 20012,
+    "num4": 1,
+    "l": 1,
+    "item4": 1,
+    "num5": 4,
+    "m": 4,
+    "item5": 2004
+  },
+  {
+    "Id": 24,
+    "ItemType": [
+      2
+    ],
+    "ItemCount": 3,
+    "BDType": [
+      12094,
+      12092,
+      12093
+    ],
+    "ReferenceBDMode": [
+      20073,
+      20071,
+      20072
+    ],
+    "GroupName": 641,
+    "RoundResetType": 0,
+    "BuyLimitArr": [
+      8
+    ],
+    "GoodsLst": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "num": 1,
+    "i": 1,
+    "item": 2,
+    "num2": 3,
+    "j": 3,
+    "item2": 12093,
+    "num3": 3,
+    "k": 3,
+    "item3": 20072,
+    "num4": 1,
+    "l": 1,
+    "item4": 8,
+    "num5": 4,
+    "m": 4,
+    "item5": 3004
+  }
+]

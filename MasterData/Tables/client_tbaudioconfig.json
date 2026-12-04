@@ -1,0 +1,560 @@
+[
+  {
+    "Id": 1000,
+    "AudioKey": "play_voice_broadcast_combat_01",
+    "Priority": 1,
+    "Queue": 1,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1001,
+    "AudioKey": "play_voice_broadcast_countdown",
+    "Priority": 1,
+    "Queue": 1,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1002,
+    "AudioKey": "play_voice_broadcast_start",
+    "Priority": 1,
+    "Queue": 1,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1003,
+    "AudioKey": "play_voice_broadcast_combat_02",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1004,
+    "AudioKey": "play_voice_broadcast_combat_03",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1005,
+    "AudioKey": "play_voice_broadcast_combat_04",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1006,
+    "AudioKey": "play_voice_broadcast_combat_05",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1007,
+    "AudioKey": "play_voice_broadcast_combat_06",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1008,
+    "AudioKey": "play_voice_broadcast_combat_07",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1009,
+    "AudioKey": "play_voice_broadcast_combat_08",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1010,
+    "AudioKey": "play_voice_broadcast_combat_09",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1011,
+    "AudioKey": "play_voice_broadcast_combat_10",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1012,
+    "AudioKey": "play_voice_broadcast_combat_11",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1013,
+    "AudioKey": "play_voice_broadcast_combat_12",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1014,
+    "AudioKey": "play_voice_broadcast_combat_13",
+    "Priority": 1,
+    "Queue": 3,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1015,
+    "AudioKey": "play_voice_broadcast_victory",
+    "Priority": 1,
+    "Queue": 4,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": true
+  },
+  {
+    "Id": 1016,
+    "AudioKey": "play_voice_broadcast_defeat",
+    "Priority": 1,
+    "Queue": 4,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": true
+  },
+  {
+    "Id": 1017,
+    "AudioKey": "play_voice_broadcast_draw",
+    "Priority": 1,
+    "Queue": 4,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": true
+  },
+  {
+    "Id": 1018,
+    "AudioKey": "play_voice_broadcast_escort_01",
+    "Priority": 1,
+    "Queue": 5,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1019,
+    "AudioKey": "play_voice_broadcast_escort_02",
+    "Priority": 1,
+    "Queue": 5,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1020,
+    "AudioKey": "play_voice_broadcast_escort_03",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1021,
+    "AudioKey": "play_voice_broadcast_escort_04",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1022,
+    "AudioKey": "play_voice_broadcast_escort_05",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1023,
+    "AudioKey": "play_voice_broadcast_escort_06",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1024,
+    "AudioKey": "play_voice_broadcast_escort_07",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1025,
+    "AudioKey": "play_voice_broadcast_escort_08",
+    "Priority": 1,
+    "Queue": 6,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1026,
+    "AudioKey": "play_voice_broadcast_overtime",
+    "Priority": 1,
+    "Queue": 7,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1027,
+    "AudioKey": "play_ui_voice_kill_firstblood",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1028,
+    "AudioKey": "play_ui_voice_shutdown",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1029,
+    "AudioKey": "play_ui_voice_rampage",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1030,
+    "AudioKey": "play_ui_voice_killingspree",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1031,
+    "AudioKey": "play_ui_voice_dominating",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1032,
+    "AudioKey": "play_ui_voice_unstoppable",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1033,
+    "AudioKey": "play_ui_voice_godlike",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1034,
+    "AudioKey": "play_ui_voice_legendary",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1035,
+    "AudioKey": "play_voice_broadcast_wipedout",
+    "Priority": 1,
+    "Queue": 8,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1036,
+    "AudioKey": "play_voice_broadcast_controlpoint_01",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1038,
+    "AudioKey": "play_voice_broadcast_controlpoint_02",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1039,
+    "AudioKey": "play_voice_broadcast_controlpoint_03",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1040,
+    "AudioKey": "play_voice_broadcast_controlpoint_04",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1041,
+    "AudioKey": "play_voice_broadcast_controlpoint_05",
+    "Priority": 2,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1042,
+    "AudioKey": "play_voice_broadcast_controlpoint_06",
+    "Priority": 2,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1043,
+    "AudioKey": "play_voice_broadcast_controlpoint_07",
+    "Priority": 2,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1044,
+    "AudioKey": "play_voice_broadcast_controlpoint_08",
+    "Priority": 2,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1045,
+    "AudioKey": "play_voice_broadcast_competition_01",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1046,
+    "AudioKey": "play_voice_broadcast_competition_02",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1047,
+    "AudioKey": "play_voice_broadcast_competition_03",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1048,
+    "AudioKey": "play_voice_broadcast_competition_04",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1049,
+    "AudioKey": "play_voice_broadcast_competition_05",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1050,
+    "AudioKey": "play_voice_broadcast_competition_06",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1051,
+    "AudioKey": "play_voice_broadcast_competition_07",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1052,
+    "AudioKey": "play_voice_broadcast_guide_02",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1053,
+    "AudioKey": "play_voice_broadcast_guide_03",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1054,
+    "AudioKey": "play_voice_broadcast_guide_04",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1055,
+    "AudioKey": "play_voice_broadcast_guide_05",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1056,
+    "AudioKey": "play_voice_broadcast_guide_06",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1057,
+    "AudioKey": "play_voice_broadcast_guide_07",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1058,
+    "AudioKey": "play_voice_broadcast_guide_08",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1059,
+    "AudioKey": "play_voice_broadcast_pve_01",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1060,
+    "AudioKey": "play_voice_broadcast_pve_02",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1061,
+    "AudioKey": "play_voice_broadcast_pve_03",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  },
+  {
+    "Id": 1062,
+    "AudioKey": "play_voice_broadcast_guide_01",
+    "Priority": 1,
+    "Queue": 2,
+    "ConflictType": 0,
+    "DelayPlayTime": 0,
+    "Shutdown": false
+  }
+]

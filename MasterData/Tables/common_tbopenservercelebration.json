@@ -1,0 +1,93 @@
+[
+  {
+    "Id": 1,
+    "ActivityId": 1087,
+    "Cardpacket": 90147,
+    "Itemlist": [
+      90128,
+      90132,
+      90133,
+      90129,
+      90131,
+      90130
+    ],
+    "Rewards": {
+      "90150": 1
+    },
+    "Limit": 6,
+    "TimeType": 2,
+    "StartTime": "2026-01-28 11:00:00",
+    "EndTime": "",
+    "Name": 8678,
+    "StartDay": 1,
+    "DurationDay": 7,
+    "num": 6,
+    "i": 6,
+    "item": 90130,
+    "num2": 1,
+    "j": 1,
+    "key": 90150,
+    "value": 1
+  },
+  {
+    "Id": 2,
+    "ActivityId": 1087,
+    "Cardpacket": 90148,
+    "Itemlist": [
+      90139,
+      90134,
+      90137,
+      90138,
+      90135,
+      90136
+    ],
+    "Rewards": {
+      "90153": 1
+    },
+    "Limit": 6,
+    "TimeType": 2,
+    "StartTime": "",
+    "EndTime": "",
+    "Name": 8679,
+    "StartDay": 8,
+    "DurationDay": 7,
+    "num": 6,
+    "i": 6,
+    "item": 90136,
+    "num2": 1,
+    "j": 1,
+    "key": 90153,
+    "value": 1
+  },
+  {
+    "Id": 3,
+    "ActivityId": 1087,
+    "Cardpacket": 90149,
+    "Itemlist": [
+      90140,
+      90141,
+      90142,
+      90143,
+      90144,
+      90145,
+      90146
+    ],
+    "Rewards": {
+      "90151": 1
+    },
+    "Limit": 6,
+    "TimeType": 2,
+    "StartTime": "",
+    "EndTime": "",
+    "Name": 8680,
+    "StartDay": 15,
+    "DurationDay": 7,
+    "num": 7,
+    "i": 7,
+    "item": 90146,
+    "num2": 1,
+    "j": 1,
+    "key": 90151,
+    "value": 1
+  }
+]

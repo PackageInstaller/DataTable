@@ -1,0 +1,37 @@
+namespace CustomGamePlay;
+
+public enum USER_STATISTIC_TYPE
+{
+	None,
+	PassTime,
+	PassBossTime,
+	CompleteTaskCount,
+	StrongPoint,
+	EquipBDNum,
+	TowerScore,
+	StagePoiCount,
+	PoiCount,
+	GoldNum,
+	OrgDan,
+	CurDan,
+	OrgDanScore,
+	CurDanScore,
+	FavorabilityScore,
+	TierBaseScore,
+	TierPreformanceScore,
+	TierOpponentStrengthScore,
+	TierSettleScore,
+	TierSettleDan,
+	PushCarrierTime,
+	DoubleKill,
+	TripleKill,
+	QuadraKill,
+	PentaKill,
+	StoreLevel,
+	RoleBDBuyTimes_5,
+	AwayFromKeyboardTime,
+	DanProtect,
+	AFKPenalty,
+	RewardRate,
+	TypeEnumEnd
+}

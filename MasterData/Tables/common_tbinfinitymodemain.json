@@ -1,0 +1,158 @@
+[
+  {
+    "Id": 1,
+    "Model": 1101,
+    "Condition": [
+      [
+        1,
+        1
+      ]
+    ],
+    "IfOnce": false,
+    "Sort": 2,
+    "OpenCycle": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "FunSwitch": 1,
+    "Name": 5501,
+    "ImageResource": "",
+    "RankRuleId": 13,
+    "LimitRank": [
+      [
+        0,
+        100,
+        1
+      ],
+      [
+        101,
+        1000,
+        2
+      ],
+      [
+        1001,
+        2000,
+        3
+      ],
+      [
+        2001,
+        3000,
+        4
+      ]
+    ],
+    "ScoreRange": [
+      0,
+      3000
+    ],
+    "StageBaseScore": [
+      1000,
+      1000
+    ],
+    "num": 1,
+    "i": 1,
+    "num2": 2,
+    "array": [
+      1,
+      1
+    ],
+    "j": 2,
+    "num3": 1,
+    "num4": 7,
+    "k": 7,
+    "item": 7,
+    "num5": 4,
+    "l": 4,
+    "num6": 3,
+    "array2": [
+      2001,
+      3000,
+      4
+    ],
+    "m": 3,
+    "num7": 4,
+    "num8": 2,
+    "n": 2,
+    "item2": 3000,
+    "num9": 2,
+    "num10": 2,
+    "item3": 1000
+  },
+  {
+    "Id": 99999,
+    "Model": 1001,
+    "Condition": [
+      [
+        1,
+        1
+      ]
+    ],
+    "IfOnce": true,
+    "Sort": 1,
+    "OpenCycle": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "FunSwitch": 1,
+    "Name": 5406,
+    "ImageResource": "",
+    "RankRuleId": 0,
+    "LimitRank": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        200,
+        4
+      ]
+    ],
+    "ScoreRange": [
+      0,
+      200
+    ],
+    "StageBaseScore": [
+      0,
+      0
+    ],
+    "num": 1,
+    "i": 1,
+    "num2": 2,
+    "array": [
+      1,
+      1
+    ],
+    "j": 2,
+    "num3": 1,
+    "num4": 7,
+    "k": 7,
+    "item": 7,
+    "num5": 2,
+    "l": 2,
+    "num6": 3,
+    "array2": [
+      2,
+      200,
+      4
+    ],
+    "m": 3,
+    "num7": 4,
+    "num8": 2,
+    "n": 2,
+    "item2": 200,
+    "num9": 2,
+    "num10": 2,
+    "item3": 0
+  }
+]

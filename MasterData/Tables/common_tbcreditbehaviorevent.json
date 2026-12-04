@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1000,
+    "EventId": "P_MATCH_FINISH",
+    "DescId": 33476,
+    "Delta": 100,
+    "DailyLimit": 10
+  },
+  {
+    "Id": 1001,
+    "EventId": "P_MATCH_MVP",
+    "DescId": 33477,
+    "Delta": 100,
+    "DailyLimit": 5
+  },
+  {
+    "Id": 1002,
+    "EventId": "P_LOGIN",
+    "DescId": 33482,
+    "Delta": 200,
+    "DailyLimit": 1
+  },
+  {
+    "Id": 2000,
+    "EventId": "N_CHAT_TOXIC",
+    "DescId": 33480,
+    "Delta": -500,
+    "DailyLimit": 0
+  },
+  {
+    "Id": 2001,
+    "EventId": "N_CHAT_SPAM",
+    "DescId": 33479,
+    "Delta": -200,
+    "DailyLimit": 0
+  },
+  {
+    "Id": 2002,
+    "EventId": "N_MATCH_AFK",
+    "DescId": 33481,
+    "Delta": -500,
+    "DailyLimit": 0
+  },
+  {
+    "Id": 2003,
+    "EventId": "N_MATCH_INT",
+    "DescId": 167,
+    "Delta": -400,
+    "DailyLimit": 0
+  },
+  {
+    "Id": 2004,
+    "EventId": "N_MATCH_CHEAT",
+    "DescId": 33478,
+    "Delta": -4000,
+    "DailyLimit": 0
+  }
+]

@@ -1,0 +1,558 @@
+[
+  {
+    "Name": "暂停所有怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "停止/启动所有AI",
+    "Handler": "AllAIBehaviorEnable",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "启用所有怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "停止/启动所有AI",
+    "Handler": "AllAIBehaviorEnable",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "暂停敌方怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "启用/停止敌方AI",
+    "Handler": "EnemyAIBehaviorEnable",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "启用敌方怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "启用/停止敌方AI",
+    "Handler": "EnemyAIBehaviorEnable",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "暂停友方怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "启用/停止友方AI",
+    "Handler": "AllyAIBehaviorEnable",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "启用友方怪物AI",
+    "ShowCustomize": true,
+    "HandlerDes": "启用/停止友方AI",
+    "Handler": "AllyAIBehaviorEnable",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "停止AI不需要填参数\n启用AI随便填一个参数如 1",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "对局胜利结算",
+    "ShowCustomize": true,
+    "HandlerDes": "对局强制结算",
+    "Handler": "SetGameOver",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "对局失败结算",
+    "ShowCustomize": true,
+    "HandlerDes": "对局强制结算",
+    "Handler": "SetGameOver",
+    "ParamList": [
+      "-1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "-1"
+  },
+  {
+    "Name": "对局平局结算",
+    "ShowCustomize": true,
+    "HandlerDes": "对局强制结算",
+    "Handler": "SetGameOver",
+    "ParamList": [
+      "0"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "0"
+  },
+  {
+    "Name": "回合胜利结算",
+    "ShowCustomize": true,
+    "HandlerDes": "回合强制结算",
+    "Handler": "SetRoundOver",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "回合失败结算",
+    "ShowCustomize": true,
+    "HandlerDes": "回合强制结算",
+    "Handler": "SetRoundOver",
+    "ParamList": [
+      "-1"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "-1"
+  },
+  {
+    "Name": "回合平局结算",
+    "ShowCustomize": true,
+    "HandlerDes": "回合强制结算",
+    "Handler": "SetRoundOver",
+    "ParamList": [
+      "0"
+    ],
+    "GrayUseable": 1,
+    "Desc": "胜利结算 ： 1\n失败结算: -1\n平局结算：0",
+    "num": 1,
+    "i": 1,
+    "item": "0"
+  },
+  {
+    "Name": "暂停所有机器人AI",
+    "ShowCustomize": true,
+    "HandlerDes": "暂停所有机器人AI",
+    "Handler": "StopAllBot",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "恢复所有机器人AI",
+    "ShowCustomize": true,
+    "HandlerDes": "恢复所有机器人AI",
+    "Handler": "StartAllBot",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "设置最大血量",
+    "ShowCustomize": false,
+    "HandlerDes": "设置最大血量",
+    "Handler": "SetMaxHp",
+    "ParamList": [
+      "99999999"
+    ],
+    "GrayUseable": 0,
+    "Desc": "99999",
+    "num": 1,
+    "i": 1,
+    "item": "99999999"
+  },
+  {
+    "Name": "设置当前血量",
+    "ShowCustomize": false,
+    "HandlerDes": "设置当前血量",
+    "Handler": "SetHp",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "99999",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "断线重连",
+    "ShowCustomize": true,
+    "HandlerDes": "断线重连",
+    "Handler": "TestConnectionLost",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "金币+999",
+    "ShowCustomize": true,
+    "HandlerDes": "添加道具",
+    "Handler": "AddItemByID",
+    "ParamList": [
+      "18,999"
+    ],
+    "GrayUseable": 1,
+    "Desc": "道具id,道具数量(注意英文逗号)如 15,1",
+    "num": 1,
+    "i": 1,
+    "item": "18,999"
+  },
+  {
+    "Name": "立刻到时",
+    "ShowCustomize": true,
+    "HandlerDes": "立刻到时",
+    "Handler": "TimeOver",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "停止计时",
+    "ShowCustomize": true,
+    "HandlerDes": "停止计时",
+    "Handler": "TimeStop",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "自杀",
+    "ShowCustomize": true,
+    "HandlerDes": "自杀",
+    "Handler": "KillSelf",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "立刻跳POI",
+    "ShowCustomize": true,
+    "HandlerDes": "立刻跳POI",
+    "Handler": "ChangePoiImmediatly",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "取消localPlayer的挂机检测",
+    "ShowCustomize": true,
+    "HandlerDes": "取消localPlayer的挂机检测",
+    "Handler": "StopAFK",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "无",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "关闭AI购买",
+    "ShowCustomize": true,
+    "HandlerDes": "AI购买开关",
+    "Handler": "AIEnablePurchase",
+    "ParamList": [
+      "0"
+    ],
+    "GrayUseable": 0,
+    "Desc": "开启:1 关闭:0",
+    "num": 1,
+    "i": 1,
+    "item": "0"
+  },
+  {
+    "Name": "开启AI购买",
+    "ShowCustomize": true,
+    "HandlerDes": "AI购买开关",
+    "Handler": "AIEnablePurchase",
+    "ParamList": [
+      "1"
+    ],
+    "GrayUseable": 0,
+    "Desc": "开启:1 关闭:0",
+    "num": 1,
+    "i": 1,
+    "item": "1"
+  },
+  {
+    "Name": "传送",
+    "ShowCustomize": false,
+    "HandlerDes": "传送",
+    "Handler": "TeleportCurRole",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "目标点坐标，如 -120 0.5 55",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "投降",
+    "ShowCustomize": false,
+    "HandlerDes": "投降",
+    "Handler": "Surrender",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "第一个参表示几个同意，默认当前玩家同意；第二个参表示拒绝，不填也行\n如：2:3 或者 2",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "招怪",
+    "ShowCustomize": false,
+    "HandlerDes": "招怪",
+    "Handler": "SpawnMonster",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "参数1为怪物InstanceId ，参数2大于等于0时激活AI，小于0不激活AI\n参数3、4、5表示在指定位置招怪\n可以只填怪物ID，在附近招怪，也可以全填如 101 1 -120 0.5 55",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "添加队伍积分",
+    "ShowCustomize": false,
+    "HandlerDes": "添加队伍积分",
+    "Handler": "AddCampScore",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "队伍ID 队伍积分，如 1 10",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "填充Bulletid",
+    "ShowCustomize": false,
+    "HandlerDes": "填充Bulletid",
+    "Handler": "SetBulletId",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "清空子弹设置",
+    "ShowCustomize": false,
+    "HandlerDes": "清空子弹设置",
+    "Handler": "ClearBulletId",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "ds技能预测一律失败",
+    "ShowCustomize": false,
+    "HandlerDes": "ds技能预测一律失败",
+    "Handler": "SetAbilityServerPredictionKeyFail",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "清空BUFF设置",
+    "ShowCustomize": false,
+    "HandlerDes": "清空BUFF设置",
+    "Handler": "ClearBuffId",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "设置兵线间隔",
+    "ShowCustomize": false,
+    "HandlerDes": "设置兵线间隔",
+    "Handler": "SetSpawnMonsterLineTime",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "间隔时间(s)如 10",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "开/关刷怪并干掉所有怪物",
+    "ShowCustomize": false,
+    "HandlerDes": "开/关刷怪并干掉所有怪物",
+    "Handler": "SetStopAndKillSpawnMonster",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "创建特殊弹掉落",
+    "ShowCustomize": false,
+    "HandlerDes": "创建特殊弹掉落",
+    "Handler": "DropSpecialBuildDeck",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "dropItemid,真实id(某些特殊掉落物专属)(注意英文逗号)如 1001,15",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "离开战斗",
+    "ShowCustomize": false,
+    "HandlerDes": "离开战斗",
+    "Handler": "LevelKickPlayerOut",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "改变占领进度",
+    "ShowCustomize": false,
+    "HandlerDes": "改变占领进度",
+    "Handler": "ChangeOccupyValue",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "队伍1扣除5点胜利进度：1,-5",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "占点模式模拟有人占点",
+    "ShowCustomize": false,
+    "HandlerDes": "占点模式模拟有人占点",
+    "Handler": "OccupySimulateOccupy",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "队伍1新增一个占点：1",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "占领倒计时立刻结束",
+    "ShowCustomize": false,
+    "HandlerDes": "占领倒计时立刻结束",
+    "Handler": "OccupyLockTimeEnd",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "设置server反作弊开关",
+    "ShowCustomize": false,
+    "HandlerDes": "设置server反作弊开关",
+    "Handler": "SetServerAntiCheat",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "type,isOn",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "设置慢动作速率",
+    "ShowCustomize": false,
+    "HandlerDes": "设置慢动作速率",
+    "Handler": "TimeScale",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "速率(如0.5),1为原始",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "打印BD权重日志",
+    "ShowCustomize": false,
+    "HandlerDes": "打印BD权重日志",
+    "Handler": "ShowBDWeights",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "添加被动",
+    "ShowCustomize": false,
+    "HandlerDes": "添加被动",
+    "Handler": "GmAddPassiveSkillGroup",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "20",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "移除被动",
+    "ShowCustomize": false,
+    "HandlerDes": "移除被动",
+    "Handler": "GmRemovePassiveSkillGroup",
+    "ParamList": [],
+    "GrayUseable": 1,
+    "Desc": "20",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "伤害细节打印日志",
+    "ShowCustomize": true,
+    "HandlerDes": "伤害细节打印日志",
+    "Handler": "GmSetSendDamageDetailDebugLog",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "",
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Name": "指定交互物切换状态",
+    "ShowCustomize": false,
+    "HandlerDes": "指定交互物切换状态",
+    "Handler": "ChangeInteractState",
+    "ParamList": [],
+    "GrayUseable": 0,
+    "Desc": "entityID,状态Id",
+    "num": 0,
+    "i": 0
+  }
+]

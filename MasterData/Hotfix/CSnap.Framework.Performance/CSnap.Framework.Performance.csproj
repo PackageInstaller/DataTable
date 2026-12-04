@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CSnap.Framework.Performance</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../dll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>../../../dll/Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Core">
+      <HintPath>../../../dll/CSnap.Framework.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapCore">
+      <HintPath>../../../dll/CSnapCore.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnapAssetRuntime">
+      <HintPath>../../../dll/CSnapAssetRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>../../../dll/UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.Utils">
+      <HintPath>../../../dll/CSnap.Framework.Utils.dll</HintPath>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>../../../dll/UniTask.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../../dll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>../../../dll/System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Entitas.Lite">
+      <HintPath>../../../dll/Entitas.Lite.dll</HintPath>
+    </Reference>
+    <Reference Include="CSnap.Framework.CSnapAsset.Runtime">
+      <HintPath>../../../dll/CSnap.Framework.CSnapAsset.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="GamePlay">
+      <HintPath>../../Dll/Assemblies/GamePlay.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>../../../dll/Unity.Collections.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+[
+  {
+    "Id": 1,
+    "PackageName": "ModeExtension",
+    "PackageShowName": 110149,
+    "Describe": "包含了所有玩法资源",
+    "UseType": true,
+    "GroupsOrType": "modeextension",
+    "Platform": "Android",
+    "IsEnable": true,
+    "IsNecessary": false
+  },
+  {
+    "Id": 2,
+    "PackageName": "SkinAllAssets",
+    "PackageShowName": 110148,
+    "Describe": "包含了所有商业化资源",
+    "UseType": true,
+    "GroupsOrType": "skin",
+    "Platform": "Android",
+    "IsEnable": true,
+    "IsNecessary": false
+  }
+]

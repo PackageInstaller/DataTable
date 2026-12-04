@@ -1,0 +1,770 @@
+[
+  {
+    "Id": 1,
+    "Video": "Assets/GameRes/UI/Lobby/Video/MainBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainBG_1624x602_1_03.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 2,
+    "Video": "Assets/GameRes/UI/Lobby/Video/ShopQualityGB.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainInterface_3246x826_1.jpg",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 3,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_1.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 4,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponComBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponComBG_1624x602_1.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 5,
+    "Video": "Assets/GameRes/UI/Lobby/Video/LevelUpBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/LevelUpBG_1624x602_1.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 6,
+    "Video": "Assets/GameRes/UI/Lobby/Video/MainStartBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainStartBG_1624x602_1.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": true,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 7,
+    "Video": "Assets/GameRes/UI/Lobby/Video/MainLoopBG_1624x602_1.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainBG_1624x602_1_03.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 8,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_M1895_Atompunk.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_M1895_Atompunk.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 9,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Spas12_GoodNight.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Spas12_GoodNight.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 10,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Ots14_Thief.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Ots14_Thief.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 11,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SG_Aa12_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SG_Aa12_003.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1399999856948853
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1399999856948853
+  },
+  {
+    "Id": 12,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SR_M1891_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SR_M1891_003.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.20999999344348907,
+      42.0,
+      0.0,
+      1.399999976158142
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.399999976158142
+  },
+  {
+    "Id": 13,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_AR_Ots14_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_Ots14_Thief.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 14,
+    "Video": "Assets/GameRes/UI/Lobby/Video/Bp_Bg_1624x602_01.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainBG_1624x602_1_03.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 15,
+    "Video": "Assets/GameRes/UI/Lobby/Video/Bp_Bg_1624x602_02.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/MainBG_1624x602_1_03.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 16,
+    "Video": "Assets/GameRes/UI/Lobby/Video/ShopBG_1624x602_03.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/QualityBG_01.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 17,
+    "Video": "Assets/GameRes/UI/Lobby/Video/ShopBG_1624x602_02.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/QualityBG_02.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 18,
+    "Video": "Assets/GameRes/UI/Lobby/Video/ShopBG_1624x602_01.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/QualityBG_03.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      0.0,
+      -0.15000000596046448,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 19,
+    "Video": "Assets/GameRes/UI/Lobby/Video/UserInfoBG_1624X602.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/UserInfoBG_1624X602.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.4699999988079071,
+      -1.0,
+      0.0,
+      1.0
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.0
+  },
+  {
+    "Id": 20,
+    "Video": "Assets/GameRes/Hotfix/HotfixVideo/login_001_movie.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/login_001_movie.png",
+    "Uoffset": 0.0,
+    "Brightness": [],
+    "AspectRatio": 0,
+    "AutoRelease": false,
+    "SceneType": 0,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Id": 21,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_HG_M1895_007.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_HG_M1895_007.png",
+    "Uoffset": 0.5600000023841858,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.2089999914169312
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.2089999914169312
+  },
+  {
+    "Id": 22,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_HG_Pa15_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_HG_Pa15_003.png",
+    "Uoffset": 0.5600000023841858,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.4040000438690186
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.4040000438690186
+  },
+  {
+    "Id": 23,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_MG_Mg4_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_MG_Mg4_003.png",
+    "Uoffset": 0.5899999737739563,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.225000023841858
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.225000023841858
+  },
+  {
+    "Id": 24,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SG_Spas12_005.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SG_Spas12_005.png",
+    "Uoffset": 0.4399999976158142,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.4730000495910645
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.4730000495910645
+  },
+  {
+    "Id": 25,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SMG_Mp7_005.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SMG_Mp7_005.png",
+    "Uoffset": 0.6200000047683716,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.2869999408721924
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.2869999408721924
+  },
+  {
+    "Id": 26,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SMG_Ump9_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SMG_Ump9_003.png",
+    "Uoffset": 0.5600000023841858,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.3420000076293945
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.3420000076293945
+  },
+  {
+    "Id": 27,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_MG_Pkp_005.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_MG_Pkp_005.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 28,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Aa12_Seaside.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Aa12_Seaside.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 29,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Ak12_Wolf.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Ak12_Wolf.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 30,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_M1891_Moon.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_M1891_Moon.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 31,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Mg4_School.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Mg4_School.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 32,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Mp7_Spar.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Mp7_Spar.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 33,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Ots14_Thief02.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Ots14_Thief02.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 34,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Pa15_Champagne.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Pa15_Champagne.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 35,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Pkp_Bride.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Pkp_Bride.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 36,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Pkp_Trumpet.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Pkp_Trumpet.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 37,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Ump9_Banquet.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Ump9_Banquet.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 38,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Wa2000_Island.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Wa2000_Island.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 39,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Wa2000_Mecha.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Wa2000_Mecha.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 40,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Ots14_Thief02.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Ots14_Thief02.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 41,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Pa15_Champagne02.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Pa15_Champagne02.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 42,
+    "Video": "Assets/GameRes/UI/Lobby/Video/WeaponBG_1624x602_Gold.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/WeaponBG_1624x602_Gold.png",
+    "Uoffset": 0.5,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.1660000085830688
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.1660000085830688
+  },
+  {
+    "Id": 43,
+    "Video": "Assets/GameRes/UI/Lobby/Video/CharacterBG_1624x602_SR_Wa2000_003.mp4",
+    "TexturePath": "Assets/GameRes/UI/Lobby/Texture/BG/CharacterBG_1624x602_SG_Aa12_003.png",
+    "Uoffset": 0.5600000023841858,
+    "Brightness": [
+      -0.25,
+      0.23999999463558197,
+      -0.009999999776482582,
+      1.4040000438690186
+    ],
+    "AspectRatio": 3,
+    "AutoRelease": false,
+    "SceneType": 1,
+    "num": 4,
+    "i": 4,
+    "item": 1.4040000438690186
+  }
+]

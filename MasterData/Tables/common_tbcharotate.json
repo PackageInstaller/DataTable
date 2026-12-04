@@ -1,0 +1,30 @@
+[
+  {
+    "Id": 10001,
+    "StateName": "Idle",
+    "Min": 0,
+    "Max": 0,
+    "Speed": 5
+  },
+  {
+    "Id": 10002,
+    "StateName": "Walk",
+    "Min": 0,
+    "Max": 100,
+    "Speed": 5
+  },
+  {
+    "Id": 10003,
+    "StateName": "Sprint",
+    "Min": 0,
+    "Max": 200,
+    "Speed": 5
+  },
+  {
+    "Id": 10004,
+    "StateName": "Air",
+    "Min": 0,
+    "Max": 0,
+    "Speed": 5
+  }
+]

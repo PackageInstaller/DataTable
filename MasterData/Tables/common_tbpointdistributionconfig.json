@@ -1,0 +1,366 @@
+[
+  {
+    "Id": 10000001,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 1,
+    "Coordinates": 0,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 1,
+    "DistributionType": 1,
+    "ParamA": 1,
+    "ParamB": 1,
+    "ParamC": 0,
+    "ParamD": 0,
+    "RuleType": 1,
+    "RuleParamA": 1,
+    "RuleParamB": 1,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 10000002,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 2,
+    "Coordinates": 0,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 1,
+    "DistributionType": 1,
+    "ParamA": 1,
+    "ParamB": 1,
+    "ParamC": 0,
+    "ParamD": 0,
+    "RuleType": 1,
+    "RuleParamA": 1,
+    "RuleParamB": 1,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 10001001,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 20,
+    "Coordinates": 2,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 1.0,
+      "Z": 2.0
+    },
+    "GenerationNum": 100,
+    "DistributionType": 1,
+    "ParamA": 3,
+    "ParamB": 2,
+    "ParamC": 0,
+    "ParamD": 0,
+    "RuleType": 1,
+    "RuleParamA": 5,
+    "RuleParamB": 15,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 20001001,
+    "CenterType": 1,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 20,
+    "Coordinates": 2,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 1.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 20,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 4,
+    "ParamC": 2,
+    "ParamD": 3,
+    "RuleType": 1,
+    "RuleParamA": 5,
+    "RuleParamB": 15,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 3008101,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 20,
+    "DistributionType": 1,
+    "ParamA": 3,
+    "ParamB": 4,
+    "ParamC": 0,
+    "ParamD": 4,
+    "RuleType": 2,
+    "RuleParamA": 10,
+    "RuleParamB": 10,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 3199301,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": -5.0
+    },
+    "GenerationNum": 20,
+    "DistributionType": 1,
+    "ParamA": 2,
+    "ParamB": 4,
+    "ParamC": 0,
+    "ParamD": 4,
+    "RuleType": 2,
+    "RuleParamA": 10,
+    "RuleParamB": 10,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 3199302,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": -5.0
+    },
+    "GenerationNum": 20,
+    "DistributionType": 2,
+    "ParamA": 2,
+    "ParamB": 10,
+    "ParamC": 7,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 5,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 3199303,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 10.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 9,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 10,
+    "ParamC": 7,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 3199304,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 9,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 10,
+    "ParamC": 7,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 60197001,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 1.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 9,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 10,
+    "ParamC": 10,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 60197002,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 9,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 10,
+    "ParamC": 10,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 60196001,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 9,
+    "DistributionType": 2,
+    "ParamA": 1,
+    "ParamB": 10,
+    "ParamC": 10,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  },
+  {
+    "Id": 60196002,
+    "CenterType": 2,
+    "CenterParam": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "TimeOffsetParam": 0,
+    "Coordinates": 1,
+    "CenterOffset": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "GenerationNum": 3,
+    "DistributionType": 1,
+    "ParamA": 1,
+    "ParamB": 5,
+    "ParamC": 0,
+    "ParamD": 2,
+    "RuleType": 1,
+    "RuleParamA": 3,
+    "RuleParamB": 3,
+    "SortType": 0,
+    "SortParamA": 0,
+    "SortParamB": 0
+  }
+]

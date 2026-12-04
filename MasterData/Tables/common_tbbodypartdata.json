@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1001,
+    "OffsetNum": 0,
+    "MaterialIndex": 3,
+    "IsLeft": false,
+    "HealthNum": 25000,
+    "HitEffectIndex": 400008,
+    "DestroyEffectIndex": 419703,
+    "HurtRate": 1.0,
+    "ColliderName": "WheelFL",
+    "DestroySocketName": "WheelFL"
+  },
+  {
+    "Id": 1002,
+    "OffsetNum": 1,
+    "MaterialIndex": 2,
+    "IsLeft": true,
+    "HealthNum": 25000,
+    "HitEffectIndex": 400008,
+    "DestroyEffectIndex": 419703,
+    "HurtRate": 1.0,
+    "ColliderName": "WheelFR",
+    "DestroySocketName": "WheelFR"
+  },
+  {
+    "Id": 1003,
+    "OffsetNum": 2,
+    "MaterialIndex": 4,
+    "IsLeft": false,
+    "HealthNum": 25000,
+    "HitEffectIndex": 400008,
+    "DestroyEffectIndex": 419703,
+    "HurtRate": 1.0,
+    "ColliderName": "Elbow_R_Collider",
+    "DestroySocketName": "Elbow_R_Collider"
+  },
+  {
+    "Id": 1004,
+    "OffsetNum": 3,
+    "MaterialIndex": 5,
+    "IsLeft": true,
+    "HealthNum": 25000,
+    "HitEffectIndex": 400008,
+    "DestroyEffectIndex": 419703,
+    "HurtRate": 1.0,
+    "ColliderName": "Spine_M_Collider",
+    "DestroySocketName": "Spine_M_Collider"
+  }
+]

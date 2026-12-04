@@ -1,0 +1,502 @@
+[
+  {
+    "Id": 14011,
+    "Name": "EliteBanditArsonist",
+    "Desc": "一级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 2000,
+    "Armor": 1000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      12000,
+      9000,
+      6000,
+      3000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 3000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14012,
+    "Name": "Bandit_14012",
+    "Desc": "二级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 3000,
+    "Armor": 2000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      12000,
+      9000,
+      6000,
+      3000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 3000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14013,
+    "Name": "EliteBanditArsonist",
+    "Desc": "一级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 2000,
+    "Armor": 1000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      12000,
+      9000,
+      6000,
+      3000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 3000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14020,
+    "Name": "Tank_Ld",
+    "Desc": "终极守卫",
+    "PrefabPath": "Tank_Ld",
+    "AnimationConfigPath": "Tank_Ld_AnimationConfig",
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "HudDisplay": 1900,
+    "Health": 4000,
+    "Armor": 3000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      20000,
+      15000,
+      10000,
+      5000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2002,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 5000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14021,
+    "Name": "Tank_Ld",
+    "Desc": "终极守卫",
+    "PrefabPath": "Tank_Ld",
+    "AnimationConfigPath": "Tank_Ld_AnimationConfig",
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "HudDisplay": 1900,
+    "Health": 4000,
+    "Armor": 3000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      20000,
+      15000,
+      10000,
+      5000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2002,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 5000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14511,
+    "Name": "EliteBanditArsonist",
+    "Desc": "一级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 2000,
+    "Armor": 1000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      12000,
+      9000,
+      6000,
+      3000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 3000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14512,
+    "Name": "Bandit_14512",
+    "Desc": "二级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 3000,
+    "Armor": 2000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      12000,
+      9000,
+      6000,
+      3000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 3000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14513,
+    "Name": "EliteBanditArsonist",
+    "Desc": "一级守卫",
+    "PrefabPath": "Arsonist",
+    "AnimationConfigPath": "Arsonist_AnimationConfig",
+    "Scale": {
+      "x": 1.5,
+      "y": 1.5,
+      "z": 1.5
+    },
+    "HudDisplay": 1900,
+    "Health": 2000,
+    "Armor": 1000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      6000,
+      4500,
+      3000,
+      1500
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2001,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 1500,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14520,
+    "Name": "Tank_Ld",
+    "Desc": "终极守卫",
+    "PrefabPath": "Tank_Ld",
+    "AnimationConfigPath": "Tank_Ld_AnimationConfig",
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "HudDisplay": 1900,
+    "Health": 4000,
+    "Armor": 3000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      20000,
+      15000,
+      10000,
+      5000
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2002,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 5000,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  },
+  {
+    "Id": 14521,
+    "Name": "Tank_Ld",
+    "Desc": "终极守卫",
+    "PrefabPath": "Tank_Ld",
+    "AnimationConfigPath": "Tank_Ld_AnimationConfig",
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "HudDisplay": 1900,
+    "Health": 4000,
+    "Armor": 3000,
+    "BaseThreatValue": 8.0,
+    "TalentSkillGroupID": [
+      61000101,
+      61000201,
+      61000301
+    ],
+    "InvincibleBuffId": 50007001,
+    "AttackRange": 10.0,
+    "ShowAttackRange": 12.0,
+    "AttackLimitHeight": 5.0,
+    "AttackBD": 61000001,
+    "AttackEffectIndex": 419916,
+    "HitConfigID": 0,
+    "HealthThreshold": [
+      6000,
+      4500,
+      3000,
+      1500
+    ],
+    "HealthThresholdScore": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "GuideID": 2002,
+    "num": 3,
+    "i": 3,
+    "item": 61000301,
+    "num2": 4,
+    "j": 4,
+    "item2": 1500,
+    "num3": 4,
+    "k": 4,
+    "item3": 100
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "Id": 1,
+    "PayPrice": 99,
+    "PaidCurrency": {
+      "99": 100
+    },
+    "IconId": 622,
+    "DoubleGiftCurrency": {},
+    "PermanentGiftCurrency": {},
+    "RebateRatio": "",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 100,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0
+  },
+  {
+    "Id": 3,
+    "PayPrice": 499,
+    "PaidCurrency": {
+      "99": 500
+    },
+    "IconId": 623,
+    "DoubleGiftCurrency": {
+      "2": 40
+    },
+    "PermanentGiftCurrency": {
+      "2": 30
+    },
+    "RebateRatio": "0.06",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 500,
+    "num2": 1,
+    "j": 1,
+    "key2": 2,
+    "value2": 40,
+    "num3": 1,
+    "k": 1,
+    "key3": 2,
+    "value3": 30
+  },
+  {
+    "Id": 4,
+    "PayPrice": 999,
+    "PaidCurrency": {
+      "99": 1000
+    },
+    "IconId": 624,
+    "DoubleGiftCurrency": {
+      "2": 100
+    },
+    "PermanentGiftCurrency": {
+      "2": 80
+    },
+    "RebateRatio": "0.08",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 1000,
+    "num2": 1,
+    "j": 1,
+    "key2": 2,
+    "value2": 100,
+    "num3": 1,
+    "k": 1,
+    "key3": 2,
+    "value3": 80
+  },
+  {
+    "Id": 5,
+    "PayPrice": 1999,
+    "PaidCurrency": {
+      "99": 2000
+    },
+    "IconId": 625,
+    "DoubleGiftCurrency": {
+      "2": 240
+    },
+    "PermanentGiftCurrency": {
+      "2": 200
+    },
+    "RebateRatio": "0.1",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 2000,
+    "num2": 1,
+    "j": 1,
+    "key2": 2,
+    "value2": 240,
+    "num3": 1,
+    "k": 1,
+    "key3": 2,
+    "value3": 200
+  },
+  {
+    "Id": 6,
+    "PayPrice": 4999,
+    "PaidCurrency": {
+      "99": 5000
+    },
+    "IconId": 626,
+    "DoubleGiftCurrency": {
+      "2": 750
+    },
+    "PermanentGiftCurrency": {
+      "2": 600
+    },
+    "RebateRatio": "0.12",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 5000,
+    "num2": 1,
+    "j": 1,
+    "key2": 2,
+    "value2": 750,
+    "num3": 1,
+    "k": 1,
+    "key3": 2,
+    "value3": 600
+  },
+  {
+    "Id": 7,
+    "PayPrice": 9999,
+    "PaidCurrency": {
+      "99": 10000
+    },
+    "IconId": 627,
+    "DoubleGiftCurrency": {
+      "2": 2000
+    },
+    "PermanentGiftCurrency": {
+      "2": 1500
+    },
+    "RebateRatio": "0.15",
+    "num": 1,
+    "i": 1,
+    "key": 99,
+    "value": 10000,
+    "num2": 1,
+    "j": 1,
+    "key2": 2,
+    "value2": 2000,
+    "num3": 1,
+    "k": 1,
+    "key3": 2,
+    "value3": 1500
+  }
+]

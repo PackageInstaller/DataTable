@@ -1,0 +1,1056 @@
+[
+  {
+    "UIControlType": "AimPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -125.0,
+    "PosY": 483.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "AudioPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 387.0,
+    "PosY": -199.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BattleKillTipsPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -265.0,
+    "PosY": -110.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BattlePvpbrawlScoreBoardPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      1.0
+    ],
+    "AnchorType": 1,
+    "PosX": 0.0,
+    "PosY": -30.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "BtnHUDBagPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.0,
+      1.0
+    ],
+    "AnchorType": 0,
+    "PosX": 40.0,
+    "PosY": -167.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "BtnHUDChatPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 387.0,
+    "PosY": -269.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BtnHUDStorePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 88.0,
+    "PosY": -364.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "CancelTotalPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 580.0,
+    "PosY": 570.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ChangeGunPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -135.0,
+    "PosY": 155.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "FirePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -348.0,
+    "PosY": 348.0,
+    "Scale": 1.2000000476837158,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "GrenadePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -571.0,
+    "PosY": 229.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "InteractivePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -577.0,
+    "PosY": 534.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ItemObtainPromptPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 150.0,
+    "PosY": -165.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "JoyStickPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 520.0,
+    "PosY": 312.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "JumpPanelComtroller",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -92.0,
+    "PosY": 294.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "LeftFirePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 214.0,
+    "PosY": 68.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "MiniMapPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 194.0,
+    "PosY": -163.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "MissionDescribePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -239.0,
+    "PosY": -184.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "NewBackpackHudPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.0
+    ],
+    "AnchorType": 7,
+    "PosX": 0.0,
+    "PosY": 0.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.0
+  },
+  {
+    "UIControlType": "OpenGuidePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 453.0,
+    "PosY": -269.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "PoiOpenTimePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 46.0,
+    "PosY": -285.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ReloadAmmoPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -498.0,
+    "PosY": 98.0,
+    "Scale": 1.100000023841858,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "RightCancelTotalPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -110.0,
+    "PosY": 704.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SettingPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.0,
+      1.0
+    ],
+    "AnchorType": 0,
+    "PosX": 360.0,
+    "PosY": -30.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "SkillDebutPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -255.0,
+    "PosY": 602.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SpeakPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 387.0,
+    "PosY": -128.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SprintPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -298.0,
+    "PosY": 98.0,
+    "Scale": 1.100000023841858,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SubFirePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -601.0,
+    "PosY": 352.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SwitchAutoFirePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 105.0,
+    "PosY": 105.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SwitchBattleRolePanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      1.0,
+      0.5
+    ],
+    "AnchorType": 5,
+    "PosX": 0.0,
+    "PosY": 295.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "VotingHudPanelController",
+    "GroupId": -1,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 295.0,
+    "PosY": 0.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "AimPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -125.0,
+    "PosY": 483.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "AudioPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -387.0,
+    "PosY": -199.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BattleKillTipsPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 285.0,
+    "PosY": -108.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BattlePvpbrawlScoreBoardPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      1.0
+    ],
+    "AnchorType": 1,
+    "PosX": 0.0,
+    "PosY": -30.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "BtnHUDBagPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.0,
+      1.0
+    ],
+    "AnchorType": 2,
+    "PosX": -92.0,
+    "PosY": -166.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "BtnHUDChatPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -387.0,
+    "PosY": -269.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "BtnHUDStorePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 7,
+    "PosX": -902.0,
+    "PosY": 777.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "CancelTotalPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 580.0,
+    "PosY": 570.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ChangeGunPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -135.0,
+    "PosY": 155.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "FirePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -348.0,
+    "PosY": 348.0,
+    "Scale": 1.2000000476837158,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "GrenadePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -571.0,
+    "PosY": 229.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "InteractivePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -610.0,
+    "PosY": 542.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ItemObtainPromptPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 150.0,
+    "PosY": -165.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "JoyStickPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 520.0,
+    "PosY": 312.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "JumpPanelComtroller",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -92.0,
+    "PosY": 294.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "LeftFirePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 214.0,
+    "PosY": 68.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "MiniMapPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -194.0,
+    "PosY": -163.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "MissionDescribePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": 189.0,
+    "PosY": 200.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "NewBackpackHudPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.0
+    ],
+    "AnchorType": 7,
+    "PosX": 0.0,
+    "PosY": 0.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.0
+  },
+  {
+    "UIControlType": "OpenGuidePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -453.0,
+    "PosY": -269.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "PoiOpenTimePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 0,
+    "PosX": 46.0,
+    "PosY": -285.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "ReloadAmmoPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -498.0,
+    "PosY": 98.0,
+    "Scale": 1.100000023841858,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "RightCancelTotalPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -110.0,
+    "PosY": 704.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SettingPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      1.0,
+      1.0
+    ],
+    "AnchorType": 2,
+    "PosX": -360.0,
+    "PosY": -30.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 1.0
+  },
+  {
+    "UIControlType": "SkillDebutPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -260.0,
+    "PosY": 582.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SpeakPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 2,
+    "PosX": -387.0,
+    "PosY": -128.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SprintPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -298.0,
+    "PosY": 98.0,
+    "Scale": 1.100000023841858,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SubFirePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 8,
+    "PosX": -601.0,
+    "PosY": 352.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SwitchAutoFirePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 6,
+    "PosX": 110.0,
+    "PosY": 122.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "SwitchBattleRolePanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      1.0,
+      0.5
+    ],
+    "AnchorType": 5,
+    "PosX": 0.0,
+    "PosY": 295.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": true,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  },
+  {
+    "UIControlType": "VotingHudPanelController",
+    "GroupId": -2,
+    "RealPivot": [
+      0.5,
+      0.5
+    ],
+    "AnchorType": 3,
+    "PosX": 295.0,
+    "PosY": 0.0,
+    "Scale": 1.0,
+    "Alpha": 1.0,
+    "IsInvisible": false,
+    "num": 2,
+    "i": 2,
+    "item": 0.5
+  }
+]

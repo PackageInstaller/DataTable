@@ -1,0 +1,3672 @@
+[
+  {
+    "Id": 111000001,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14",
+    "LobbyPrefabR": [
+      "Ots14_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000002,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Luxury",
+    "LobbyPrefabR": [
+      "Ots14_Luxury_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500013": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500013,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000003,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Competition",
+    "LobbyPrefabR": [
+      "Ots14_Competition_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500051": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500051,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000004,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Star",
+    "LobbyPrefabR": [
+      "Ots14_Star_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000005,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Animal",
+    "LobbyPrefabR": [
+      "Ots14_Animal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000006,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Cloud",
+    "LobbyPrefabR": [
+      "Ots14_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000007,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Fragile",
+    "LobbyPrefabR": [
+      "Ots14_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000008,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Green",
+    "LobbyPrefabR": [
+      "Ots14_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000009,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Thief",
+    "LobbyPrefabR": [
+      "Ots14_Thief_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000010,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_StePunk",
+    "LobbyPrefabR": [
+      "Ots14_StePunk_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500236": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500236,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000011,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Gold",
+    "LobbyPrefabR": [
+      "Ots14_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500104": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500104,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000012,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Chibi",
+    "LobbyPrefabR": [
+      "Ots14_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111000013,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_Thief02",
+    "LobbyPrefabR": [
+      "Ots14_Thief02_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000001,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7",
+    "LobbyPrefabR": [
+      "Mp7_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000002,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Anubis",
+    "LobbyPrefabR": [
+      "Mp7_Anubis_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000003,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Code",
+    "LobbyPrefabR": [
+      "Mp7_Code_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000004,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Star",
+    "LobbyPrefabR": [
+      "Mp7_Star_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000005,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Spar",
+    "LobbyPrefabR": [
+      "Mp7_Spar_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500076": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500076,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000006,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Candy",
+    "LobbyPrefabR": [
+      "Mp7_Candy_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500049": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500049,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000007,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Cloud",
+    "LobbyPrefabR": [
+      "Mp7_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000008,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Fragile",
+    "LobbyPrefabR": [
+      "Mp7_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000009,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Green",
+    "LobbyPrefabR": [
+      "Mp7_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000010,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Wing",
+    "LobbyPrefabR": [
+      "Mp7_Wing_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500065": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500065,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000011,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Gold",
+    "LobbyPrefabR": [
+      "Mp7_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500109": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500109,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000012,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Chibi",
+    "LobbyPrefabR": [
+      "Mp7_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112000013,
+    "WeaponType": 11102,
+    "WeaponModel": "MP7",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mp7_Animal",
+    "LobbyPrefabR": [
+      "Mp7_Animal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000001,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12",
+    "LobbyPrefabR": [
+      "Spas12_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000002,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_StePunk",
+    "LobbyPrefabR": [
+      "Spas12_StePunk_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500017": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500017,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000003,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Ukiyoe",
+    "LobbyPrefabR": [
+      "Spas12_Ukiyoe_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000004,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Thorns",
+    "LobbyPrefabR": [
+      "Spas12_Thorns_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000005,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Gift",
+    "LobbyPrefabR": [
+      "Spas12_Gift_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000006,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Cloud",
+    "LobbyPrefabR": [
+      "Spas12_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000007,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Fragile",
+    "LobbyPrefabR": [
+      "Spas12_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000008,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Green",
+    "LobbyPrefabR": [
+      "Spas12_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000009,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Evil",
+    "LobbyPrefabR": [
+      "Spas12_Evil_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500067": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500067,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000010,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_GoodNight",
+    "LobbyPrefabR": [
+      "Spas12_GoodNight_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500085": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500085,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000011,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Gold",
+    "LobbyPrefabR": [
+      "Spas12_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500119": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500119,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000012,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Dragon",
+    "LobbyPrefabR": [
+      "Spas12_Dragon_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000013,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Chibi",
+    "LobbyPrefabR": [
+      "Spas12_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113000014,
+    "WeaponType": 11103,
+    "WeaponModel": "SPAS-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Spas12_Food",
+    "LobbyPrefabR": [
+      "Spas12_Food_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500278": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500278,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000001,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp",
+    "LobbyPrefabR": [
+      "Pkp_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000002,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Trumpet",
+    "LobbyPrefabR": [
+      "Pkp_Trumpet_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500000": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500000,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000003,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Arrow",
+    "LobbyPrefabR": [
+      "Pkp_Arrow_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000004,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Gift",
+    "LobbyPrefabR": [
+      "Pkp_Gift_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000005,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Animal",
+    "LobbyPrefabR": [
+      "Pkp_Animal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000006,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Cloud",
+    "LobbyPrefabR": [
+      "Pkp_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000007,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Fragile",
+    "LobbyPrefabR": [
+      "Pkp_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000008,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Green",
+    "LobbyPrefabR": [
+      "Pkp_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000009,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Horror",
+    "LobbyPrefabR": [
+      "Pkp_Horror_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500061": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500061,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000010,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Magic",
+    "LobbyPrefabR": [
+      "Pkp_Magic_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500063": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500063,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000011,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Gold",
+    "LobbyPrefabR": [
+      "Pkp_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500114": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500114,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000012,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Biochemical",
+    "LobbyPrefabR": [
+      "Pkp_Biochemical_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500148": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500148,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000013,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Bride",
+    "LobbyPrefabR": [
+      "Pkp_Bride_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500160": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500160,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000014,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Chibi",
+    "LobbyPrefabR": [
+      "Pkp_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114000015,
+    "WeaponType": 11104,
+    "WeaponModel": "PKP",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pkp_Bride02",
+    "LobbyPrefabR": [
+      "Pkp_Bride02_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500160": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500160,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000001,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000",
+    "LobbyPrefabR": [
+      "Wa2000_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000002,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Glass",
+    "LobbyPrefabR": [
+      "Wa2000_Glass_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000003,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Lava",
+    "LobbyPrefabR": [
+      "Wa2000_Lava_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500008": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500008,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000004,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Ukiyoe",
+    "LobbyPrefabR": [
+      "Wa2000_Ukiyoe_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000005,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Ice",
+    "LobbyPrefabR": [
+      "Wa2000_Ice_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000006,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Mecha",
+    "LobbyPrefabR": [
+      "Wa2000_Mecha_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500039": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500039,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000007,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Island",
+    "LobbyPrefabR": [
+      "Wa2000_Island_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500029": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500029,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000008,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Cloud",
+    "LobbyPrefabR": [
+      "Wa2000_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000009,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Fragile",
+    "LobbyPrefabR": [
+      "Wa2000_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000010,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Green",
+    "LobbyPrefabR": [
+      "Wa2000_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000011,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Embossment",
+    "LobbyPrefabR": [
+      "Wa2000_Embossment_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500095": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500095,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000012,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Futuristic",
+    "LobbyPrefabR": [
+      "Wa2000_Futuristic_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000013,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Gold",
+    "LobbyPrefabR": [
+      "Wa2000_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500124": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500124,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000014,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Chibi",
+    "LobbyPrefabR": [
+      "Wa2000_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000015,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Island02",
+    "LobbyPrefabR": [
+      "Wa2000_Island02_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115000016,
+    "WeaponType": 11105,
+    "WeaponModel": "WA2000",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Wa2000_Sports",
+    "LobbyPrefabR": [
+      "Wa2000_Sports_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500282": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500282,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000001,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895",
+    "LobbyPrefabR": [
+      "M1895_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000002,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Sticker",
+    "LobbyPrefabR": [
+      "M1895_Sticker_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000003,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Motor",
+    "LobbyPrefabR": [
+      "M1895_Motor_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500015": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500015,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000004,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Jigsaw",
+    "LobbyPrefabR": [
+      "M1895_Jigsaw_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000005,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Ghost",
+    "LobbyPrefabR": [
+      "M1895_Ghost_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000006,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Atompunk",
+    "LobbyPrefabR": [
+      "M1895_Atompunk_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500019": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500019,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000007,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Cloud",
+    "LobbyPrefabR": [
+      "M1895_Cloud_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000008,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Fragile",
+    "LobbyPrefabR": [
+      "M1895_Fragile_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000009,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Green",
+    "LobbyPrefabR": [
+      "M1895_Green_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000010,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Rocket",
+    "LobbyPrefabR": [
+      "M1895_Rocket_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500079": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500079,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000011,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Gold",
+    "LobbyPrefabR": [
+      "M1895_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500129": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500129,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116000012,
+    "WeaponType": 11106,
+    "WeaponModel": "M1895",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1895_Chibi",
+    "LobbyPrefabR": [
+      "M1895_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 117000001,
+    "WeaponType": 11107,
+    "WeaponModel": "RCB",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Rcb",
+    "LobbyPrefabR": [
+      "Rcb_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002001,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12",
+    "LobbyPrefabR": [
+      "Ak12_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002002,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Animal",
+    "LobbyPrefabR": [
+      "Ak12_Animal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002003,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Chibi",
+    "LobbyPrefabR": [
+      "Ak12_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002004,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Formula",
+    "LobbyPrefabR": [
+      "Ak12_Formula_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500215": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500215,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002005,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Gold",
+    "LobbyPrefabR": [
+      "Ak12_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500259": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500259,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002006,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Wolf",
+    "LobbyPrefabR": [
+      "Ak12_Wolf_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500198": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500198,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002007,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Modernize",
+    "LobbyPrefabR": [
+      "Ak12_Modernize_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500279": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500279,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111002008,
+    "WeaponType": 11101,
+    "WeaponModel": "Ak12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ak12_Star",
+    "LobbyPrefabR": [
+      "Ak12_Star_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111001002,
+    "WeaponType": 11101,
+    "WeaponModel": "QBZ-97",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Qbz97_Abyssal",
+    "LobbyPrefabR": [
+      "Qbz97_Abyssal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 111001001,
+    "WeaponType": 11101,
+    "WeaponModel": "QBZ-97",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14",
+    "LobbyPrefabR": [
+      "Ots14_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001001,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9",
+    "LobbyPrefabR": [
+      "Ump9_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001002,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Piano",
+    "LobbyPrefabR": [
+      "Ump9_Piano_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500183": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500183,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001003,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Banquet",
+    "LobbyPrefabR": [
+      "Ump9_Banquet_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500177": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500177,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001004,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Chocolate",
+    "LobbyPrefabR": [
+      "Ump9_Chocolate_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500189": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500189,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001005,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Joy",
+    "LobbyPrefabR": [
+      "Ump9_Joy_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500187": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500187,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001006,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Code",
+    "LobbyPrefabR": [
+      "Ump9_Code_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001007,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Cake",
+    "LobbyPrefabR": [
+      "Ump9_Cake_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001008,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Anubis",
+    "LobbyPrefabR": [
+      "Ump9_Anubis_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001009,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Chibi",
+    "LobbyPrefabR": [
+      "Ump9_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001010,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Gold",
+    "LobbyPrefabR": [
+      "Ump9_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500249": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500249,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112001011,
+    "WeaponType": 11102,
+    "WeaponModel": "UMP-9",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ump9_Flower",
+    "LobbyPrefabR": [
+      "Ump9_Flower_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001001,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12",
+    "LobbyPrefabR": [
+      "Aa12_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001002,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Abyssal",
+    "LobbyPrefabR": [
+      "Aa12_Abyssal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001003,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Seaside",
+    "LobbyPrefabR": [
+      "Aa12_Seaside_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001004,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Botany",
+    "LobbyPrefabR": [
+      "Aa12_Botany_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500093": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500093,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001005,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Shark",
+    "LobbyPrefabR": [
+      "Aa12_Shark_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001006,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Snake",
+    "LobbyPrefabR": [
+      "Aa12_Snake_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001007,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Gold",
+    "LobbyPrefabR": [
+      "Aa12_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500134": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500134,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001008,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Radio",
+    "LobbyPrefabR": [
+      "Aa12_Radio_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500146": "Magazine"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500146,
+    "value": "Magazine",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 113001009,
+    "WeaponType": 11103,
+    "WeaponModel": "AA-12",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Aa12_Chibi",
+    "LobbyPrefabR": [
+      "Aa12_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001001,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4",
+    "LobbyPrefabR": [
+      "Mg4_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001002,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Disco",
+    "LobbyPrefabR": [
+      "Mg4_Disco_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500185": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500185,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001003,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Grimm",
+    "LobbyPrefabR": [
+      "Mg4_Grimm_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500195": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500195,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001004,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Cake",
+    "LobbyPrefabR": [
+      "Mg4_Cake_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500191": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500191,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001005,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Neon",
+    "LobbyPrefabR": [
+      "Mg4_Neon_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001006,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Chibi",
+    "LobbyPrefabR": [
+      "Mg4_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001007,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Gold",
+    "LobbyPrefabR": [
+      "Mg4_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500254": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500254,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001008,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_School",
+    "LobbyPrefabR": [
+      "Mg4_School_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 114001009,
+    "WeaponType": 11104,
+    "WeaponModel": "MG4",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Mg4_Snow",
+    "LobbyPrefabR": [
+      "Mg4_Snow_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500207": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500207,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001001,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891",
+    "LobbyPrefabR": [
+      "M1891_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001002,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Gold",
+    "LobbyPrefabR": [
+      "M1891_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500139": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500139,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001003,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Gift",
+    "LobbyPrefabR": [
+      "M1891_Gift_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001004,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Insect",
+    "LobbyPrefabR": [
+      "M1891_Insect_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001005,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Moon",
+    "LobbyPrefabR": [
+      "M1891_Moon_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500151": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500151,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001006,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Tracker",
+    "LobbyPrefabR": [
+      "M1891_Tracker_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500157": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500157,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001007,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Halloween",
+    "LobbyPrefabR": [
+      "M1891_Halloween_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001008,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Chibi",
+    "LobbyPrefabR": [
+      "M1891_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 115001009,
+    "WeaponType": 11105,
+    "WeaponModel": "M1891",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=M1891_Brutalism",
+    "LobbyPrefabR": [
+      "M1891_Brutalism_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500213": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500213,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116001001,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15",
+    "LobbyPrefabR": [
+      "Pa15_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116001002,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Circus",
+    "LobbyPrefabR": [
+      "Pa15_Circus_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Circus_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116001003,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Celebration",
+    "LobbyPrefabR": [
+      "Pa15_Celebration_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Celebration_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116001004,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Champagne",
+    "LobbyPrefabR": [
+      "Pa15_Champagne_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Champagne_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500167": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500167": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500167,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500167,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001005,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Champagne02",
+    "LobbyPrefabR": [
+      "Pa15_Champagne02_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Champagne02_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500226": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500226": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500226,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500226,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001006,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Chibi",
+    "LobbyPrefabR": [
+      "Pa15_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Chibi_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 116001007,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Gold",
+    "LobbyPrefabR": [
+      "Pa15_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Gold_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500264": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500264": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500264,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500264,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001008,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Horror",
+    "LobbyPrefabR": [
+      "Pa15_Horror_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Horror_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500193": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500193": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500193,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500193,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001009,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Medical",
+    "LobbyPrefabR": [
+      "Pa15_Medical_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Medical_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500209": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500209": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500209,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500209,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001010,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_ThrillRide",
+    "LobbyPrefabR": [
+      "Pa15_ThrillRide_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_ThrillRide_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500211": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500211": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500211,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500211,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 116001011,
+    "WeaponType": 11106,
+    "WeaponModel": "PA-15",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Pa15_Thunder",
+    "LobbyPrefabR": [
+      "Pa15_Thunder_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [
+      "Pa15_Thunder_L_Lobby",
+      "LeftHandWeapon"
+    ],
+    "LobbyNormalVFXR": {
+      "500241": "Weapon"
+    },
+    "LobbyNormalVFXL": {
+      "500241": "Weapon_L"
+    },
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 2,
+    "j": 2,
+    "item2": "LeftHandWeapon",
+    "num3": 1,
+    "k": 1,
+    "key": 500241,
+    "value": "Weapon",
+    "num4": 1,
+    "l": 1,
+    "key2": 500241,
+    "value2": "Weapon_L"
+  },
+  {
+    "Id": 117001001,
+    "WeaponType": 11107,
+    "WeaponModel": "CQB",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Rcb",
+    "LobbyPrefabR": [],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 131000001,
+    "WeaponType": 11115,
+    "WeaponModel": "Tangdao",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Tangdao",
+    "LobbyPrefabR": [],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002001,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector",
+    "LobbyPrefabR": [
+      "Vector_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002002,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Valentine",
+    "LobbyPrefabR": [
+      "Vector_Valentine_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500284": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500284,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002003,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Office",
+    "LobbyPrefabR": [
+      "Vector_Office_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500286": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500286,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002004,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Abyssal",
+    "LobbyPrefabR": [
+      "Vector_Abyssal_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002005,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Star",
+    "LobbyPrefabR": [
+      "Vector_Star_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002006,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Chibi",
+    "LobbyPrefabR": [
+      "Vector_Chibi_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 112002007,
+    "WeaponType": 11102,
+    "WeaponModel": "Vector",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Vector_Gold",
+    "LobbyPrefabR": [
+      "Vector_Gold_Lobby",
+      "RightHandWeapon"
+    ],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {
+      "500290": "Weapon"
+    },
+    "LobbyNormalVFXL": {},
+    "num": 2,
+    "i": 2,
+    "item": "RightHandWeapon",
+    "num2": 0,
+    "j": 0,
+    "num3": 1,
+    "k": 1,
+    "key": 500290,
+    "value": "Weapon",
+    "num4": 0,
+    "l": 0
+  },
+  {
+    "Id": 999999999,
+    "WeaponType": 11101,
+    "WeaponModel": "OTs-14",
+    "WeaponConfigName": "WeaponPersistenceConfigInstantData=Ots14_BlackModel",
+    "LobbyPrefabR": [],
+    "LobbyPrefabL": [],
+    "LobbyNormalVFXR": {},
+    "LobbyNormalVFXL": {},
+    "num": 0,
+    "i": 0,
+    "num2": 0,
+    "j": 0,
+    "num3": 0,
+    "k": 0,
+    "num4": 0,
+    "l": 0
+  }
+]

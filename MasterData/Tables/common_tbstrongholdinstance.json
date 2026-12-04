@@ -1,0 +1,2573 @@
+[
+  {
+    "Id": 1,
+    "Desc": "大桥",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": false,
+    "RootPath": "StrongHold_Daqiao",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51001,
+    "num": 1,
+    "i": 1,
+    "item": 1
+  },
+  {
+    "Id": 2,
+    "Desc": "集装箱堆场",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      2
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Jizhuangxiang",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51002,
+    "num": 1,
+    "i": 1,
+    "item": 2
+  },
+  {
+    "Id": 3,
+    "Desc": "中转仓库",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      3
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": false,
+    "RootPath": "StrongHold_Zhongzhuancangku",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51003,
+    "num": 1,
+    "i": 1,
+    "item": 3
+  },
+  {
+    "Id": 4,
+    "Desc": "燃料储存区",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      2003100101
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StHold_Fuel",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 15123,
+    "num": 1,
+    "i": 1,
+    "item": 2003100101
+  },
+  {
+    "Id": 100,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      10010501
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51013,
+    "num": 1,
+    "i": 1,
+    "item": 10010501
+  },
+  {
+    "Id": 101,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010502
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51014,
+    "num": 1,
+    "i": 1,
+    "item": 10010502
+  },
+  {
+    "Id": 102,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010503
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51015,
+    "num": 1,
+    "i": 1,
+    "item": 10010503
+  },
+  {
+    "Id": 103,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      10010504
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51016,
+    "num": 1,
+    "i": 1,
+    "item": 10010504
+  },
+  {
+    "Id": 104,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010505
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51017,
+    "num": 1,
+    "i": 1,
+    "item": 10010505
+  },
+  {
+    "Id": 105,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      10010506
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51009,
+    "num": 1,
+    "i": 1,
+    "item": 10010506
+  },
+  {
+    "Id": 106,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010507
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51018,
+    "num": 1,
+    "i": 1,
+    "item": 10010507
+  },
+  {
+    "Id": 107,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      10010508
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51019,
+    "num": 1,
+    "i": 1,
+    "item": 10010508
+  },
+  {
+    "Id": 108,
+    "Desc": "City_Hotel-1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010101
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51017,
+    "num": 1,
+    "i": 1,
+    "item": 10010101
+  },
+  {
+    "Id": 109,
+    "Desc": "City_Hotel-1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010102
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51009,
+    "num": 1,
+    "i": 1,
+    "item": 10010102
+  },
+  {
+    "Id": 110,
+    "Desc": "City_Hotel-1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10010103
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51018,
+    "num": 1,
+    "i": 1,
+    "item": 10010103
+  },
+  {
+    "Id": 2010101,
+    "Desc": "卸货码头",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      2010101
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51028,
+    "num": 1,
+    "i": 1,
+    "item": 2010101
+  },
+  {
+    "Id": 2010102,
+    "Desc": "大型仓库",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      2010111
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51029,
+    "num": 1,
+    "i": 1,
+    "item": 2010111
+  },
+  {
+    "Id": 2010103,
+    "Desc": "近海装卸间",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      2010131
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51030,
+    "num": 1,
+    "i": 1,
+    "item": 2010131
+  },
+  {
+    "Id": 2010104,
+    "Desc": "装货码头",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      2010141
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51031,
+    "num": 1,
+    "i": 1,
+    "item": 2010141
+  },
+  {
+    "Id": 2010105,
+    "Desc": "中转仓库",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      2010161
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51003,
+    "num": 1,
+    "i": 1,
+    "item": 2010161
+  },
+  {
+    "Id": 2010106,
+    "Desc": "集装箱堆场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      2010151
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Jizhuangxiang",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51002,
+    "num": 1,
+    "i": 1,
+    "item": 2010151
+  },
+  {
+    "Id": 2010107,
+    "Desc": "转运仓库",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      2010121
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Zhongzhuancangku",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51027,
+    "num": 1,
+    "i": 1,
+    "item": 2010121
+  },
+  {
+    "Id": 2010108,
+    "Desc": "地下建筑",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      2010171
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_UG1",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51032,
+    "num": 1,
+    "i": 1,
+    "item": 2010171
+  },
+  {
+    "Id": 2010109,
+    "Desc": "大桥",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      2010181
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Daqiao",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51001,
+    "num": 1,
+    "i": 1,
+    "item": 2010181
+  },
+  {
+    "Id": 20000001,
+    "Desc": "西停车场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1001
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51004,
+    "num": 1,
+    "i": 1,
+    "item": 1001
+  },
+  {
+    "Id": 20000002,
+    "Desc": "汉堡店",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1002
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51005,
+    "num": 1,
+    "i": 1,
+    "item": 1002
+  },
+  {
+    "Id": 20000003,
+    "Desc": "商场西侧",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      1003
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51006,
+    "num": 1,
+    "i": 1,
+    "item": 1003
+  },
+  {
+    "Id": 20000004,
+    "Desc": "商场顶楼",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1004
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51026,
+    "num": 1,
+    "i": 1,
+    "item": 1004
+  },
+  {
+    "Id": 20000005,
+    "Desc": "商场东侧",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      1005
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51008,
+    "num": 1,
+    "i": 1,
+    "item": 1005
+  },
+  {
+    "Id": 20000006,
+    "Desc": "咖啡厅",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      1006
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51009,
+    "num": 1,
+    "i": 1,
+    "item": 1006
+  },
+  {
+    "Id": 20000007,
+    "Desc": "东停车场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1007
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51010,
+    "num": 1,
+    "i": 1,
+    "item": 1007
+  },
+  {
+    "Id": 20000008,
+    "Desc": "广场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1008
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51011,
+    "num": 1,
+    "i": 1,
+    "item": 1008
+  },
+  {
+    "Id": 20000009,
+    "Desc": "桥底",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      1009
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_09",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51012,
+    "num": 1,
+    "i": 1,
+    "item": 1009
+  },
+  {
+    "Id": 20000011,
+    "Desc": "广场-夜晚-地下建筑1",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      2001
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51005,
+    "num": 1,
+    "i": 1,
+    "item": 2001
+  },
+  {
+    "Id": 20000012,
+    "Desc": "广场-夜晚-地下建筑2",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      2002
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51011,
+    "num": 1,
+    "i": 1,
+    "item": 2002
+  },
+  {
+    "Id": 2007100101,
+    "Desc": "燃料储存区",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      200701
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 15123,
+    "num": 1,
+    "i": 1,
+    "item": 200701
+  },
+  {
+    "Id": 2007100102,
+    "Desc": "测试场地",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      200702
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51020,
+    "num": 1,
+    "i": 1,
+    "item": 200702
+  },
+  {
+    "Id": 2007100103,
+    "Desc": "办公区",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      200703
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51021,
+    "num": 1,
+    "i": 1,
+    "item": 200703
+  },
+  {
+    "Id": 2007100104,
+    "Desc": "副厂区",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      200704
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51022,
+    "num": 1,
+    "i": 1,
+    "item": 200704
+  },
+  {
+    "Id": 2007100105,
+    "Desc": "主厂区",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      200705
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51023,
+    "num": 1,
+    "i": 1,
+    "item": 200705
+  },
+  {
+    "Id": 2007100106,
+    "Desc": "工地",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      200706
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51024,
+    "num": 1,
+    "i": 1,
+    "item": 200706
+  },
+  {
+    "Id": 2007100107,
+    "Desc": "装卸车间",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      200707
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 15120,
+    "num": 1,
+    "i": 1,
+    "item": 200707
+  },
+  {
+    "Id": 2007100108,
+    "Desc": "地下建筑",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      200708
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 200708
+  },
+  {
+    "Id": 2007100109,
+    "Desc": "地下建筑",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      200709
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_09",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 200709
+  },
+  {
+    "Id": 2007100110,
+    "Desc": "测试用据点1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      10
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 10
+  },
+  {
+    "Id": 2007100111,
+    "Desc": "测试用据点2",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      11
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 11
+  },
+  {
+    "Id": 2007100112,
+    "Desc": "测试用据点3",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      12
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 12
+  },
+  {
+    "Id": 2007100113,
+    "Desc": "测试用据点4",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      13
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 13
+  },
+  {
+    "Id": 2007100,
+    "Desc": "测试用空据点",
+    "Difficulty": 1,
+    "LevelMissionGroups": [],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 0,
+    "i": 0
+  },
+  {
+    "Id": 2016100110,
+    "Desc": "plaza静态怪据点1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201610
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 201610
+  },
+  {
+    "Id": 2016100111,
+    "Desc": "plaza静态怪据点2",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201611
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 201611
+  },
+  {
+    "Id": 2016100112,
+    "Desc": "plaza静态怪据点3",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201612
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 201612
+  },
+  {
+    "Id": 2016100113,
+    "Desc": "plaza静态怪据点4",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201613
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 201613
+  },
+  {
+    "Id": 2016100114,
+    "Desc": "plaza静态怪据点5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201614
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 0,
+    "PlayerExitTip": 0,
+    "MissionClearTip": 0,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 201614
+  },
+  {
+    "Id": 2015100101,
+    "Desc": "燃料储存区",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201501
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 15123,
+    "num": 1,
+    "i": 1,
+    "item": 201501
+  },
+  {
+    "Id": 2015100102,
+    "Desc": "测试场地",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201502
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51020,
+    "num": 1,
+    "i": 1,
+    "item": 201502
+  },
+  {
+    "Id": 2015100103,
+    "Desc": "办公区",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201503
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51021,
+    "num": 1,
+    "i": 1,
+    "item": 201503
+  },
+  {
+    "Id": 2015100104,
+    "Desc": "副厂区",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201504
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51022,
+    "num": 1,
+    "i": 1,
+    "item": 201504
+  },
+  {
+    "Id": 2015100105,
+    "Desc": "主厂区",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201505
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51023,
+    "num": 1,
+    "i": 1,
+    "item": 201505
+  },
+  {
+    "Id": 2015100106,
+    "Desc": "工地",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201506
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51024,
+    "num": 1,
+    "i": 1,
+    "item": 201506
+  },
+  {
+    "Id": 2015100107,
+    "Desc": "装卸车间",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201507
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 15120,
+    "num": 1,
+    "i": 1,
+    "item": 201507
+  },
+  {
+    "Id": 2014100101,
+    "Desc": "卸货码头",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201401
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51028,
+    "num": 1,
+    "i": 1,
+    "item": 201401
+  },
+  {
+    "Id": 2014100102,
+    "Desc": "大型仓库",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201402
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51029,
+    "num": 1,
+    "i": 1,
+    "item": 201402
+  },
+  {
+    "Id": 2014100103,
+    "Desc": "近海装卸间",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201403
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51030,
+    "num": 1,
+    "i": 1,
+    "item": 201403
+  },
+  {
+    "Id": 2014100104,
+    "Desc": "装货码头",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201404
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51031,
+    "num": 1,
+    "i": 1,
+    "item": 201404
+  },
+  {
+    "Id": 2014100105,
+    "Desc": "中转仓库",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201405
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51003,
+    "num": 1,
+    "i": 1,
+    "item": 201405
+  },
+  {
+    "Id": 2014100106,
+    "Desc": "集装箱堆场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201406
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Jizhuangxiang",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51002,
+    "num": 1,
+    "i": 1,
+    "item": 201406
+  },
+  {
+    "Id": 2014100107,
+    "Desc": "转运仓库",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201407
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Zhongzhuancangku",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51027,
+    "num": 1,
+    "i": 1,
+    "item": 201407
+  },
+  {
+    "Id": 2014100108,
+    "Desc": "地下建筑",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201408
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_UG1",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51032,
+    "num": 1,
+    "i": 1,
+    "item": 201408
+  },
+  {
+    "Id": 2014100109,
+    "Desc": "大桥",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201409
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_Daqiao",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51001,
+    "num": 1,
+    "i": 1,
+    "item": 201409
+  },
+  {
+    "Id": 2014100110,
+    "Desc": "地下建筑",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201410
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 201410
+  },
+  {
+    "Id": 2014100111,
+    "Desc": "地下建筑",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201411
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 201411
+  },
+  {
+    "Id": 2013110101,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201301
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51013,
+    "num": 1,
+    "i": 1,
+    "item": 201301
+  },
+  {
+    "Id": 2013110102,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201302
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51014,
+    "num": 1,
+    "i": 1,
+    "item": 201302
+  },
+  {
+    "Id": 2013110103,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201303
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51015,
+    "num": 1,
+    "i": 1,
+    "item": 201303
+  },
+  {
+    "Id": 2013110104,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201304
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51016,
+    "num": 1,
+    "i": 1,
+    "item": 201304
+  },
+  {
+    "Id": 2013110105,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201305
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51017,
+    "num": 1,
+    "i": 1,
+    "item": 201305
+  },
+  {
+    "Id": 2013110106,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201306
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51009,
+    "num": 1,
+    "i": 1,
+    "item": 201306
+  },
+  {
+    "Id": 2013110107,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201307
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51018,
+    "num": 1,
+    "i": 1,
+    "item": 201307
+  },
+  {
+    "Id": 2013110108,
+    "Desc": "City_Hotel-5",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201308
+    ],
+    "ActiveShutDownTime": 2.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51019,
+    "num": 1,
+    "i": 1,
+    "item": 201308
+  },
+  {
+    "Id": 2016110101,
+    "Desc": "西停车场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201601
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51004,
+    "num": 1,
+    "i": 1,
+    "item": 201601
+  },
+  {
+    "Id": 2016110102,
+    "Desc": "汉堡店",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201602
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51005,
+    "num": 1,
+    "i": 1,
+    "item": 201602
+  },
+  {
+    "Id": 2016110103,
+    "Desc": "商场西侧",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201603
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51006,
+    "num": 1,
+    "i": 1,
+    "item": 201603
+  },
+  {
+    "Id": 2016110104,
+    "Desc": "商场顶楼",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201604
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51026,
+    "num": 1,
+    "i": 1,
+    "item": 201604
+  },
+  {
+    "Id": 2016110105,
+    "Desc": "商场东侧",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201605
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51008,
+    "num": 1,
+    "i": 1,
+    "item": 201605
+  },
+  {
+    "Id": 2016110106,
+    "Desc": "咖啡厅",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201606
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51009,
+    "num": 1,
+    "i": 1,
+    "item": 201606
+  },
+  {
+    "Id": 2016110107,
+    "Desc": "东停车场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201607
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51010,
+    "num": 1,
+    "i": 1,
+    "item": 201607
+  },
+  {
+    "Id": 2016110108,
+    "Desc": "广场",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      201608
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51011,
+    "num": 1,
+    "i": 1,
+    "item": 201608
+  },
+  {
+    "Id": 2016110109,
+    "Desc": "桥底",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      201609
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_09",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51012,
+    "num": 1,
+    "i": 1,
+    "item": 201609
+  },
+  {
+    "Id": 2016110110,
+    "Desc": "广场-夜晚-地下建筑1",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201610
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 201610
+  },
+  {
+    "Id": 2016110111,
+    "Desc": "广场-夜晚-地下建筑2",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      201611
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 201611
+  },
+  {
+    "Id": 2014110101,
+    "Desc": "测试用刷怪据点1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1101
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1101
+  },
+  {
+    "Id": 2014110102,
+    "Desc": "测试用刷怪据点2",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1102
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1102
+  },
+  {
+    "Id": 2014110103,
+    "Desc": "测试用刷怪据点3",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1103
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1103
+  },
+  {
+    "Id": 2014110104,
+    "Desc": "测试用刷怪据点4",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1104
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1104
+  },
+  {
+    "Id": 2014110105,
+    "Desc": "测试用刷怪据点5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1105
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1105
+  },
+  {
+    "Id": 2014110106,
+    "Desc": "测试用刷怪据点6",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1106
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1106
+  },
+  {
+    "Id": 2014110107,
+    "Desc": "测试用刷怪据点7",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1107
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1107
+  },
+  {
+    "Id": 2014110108,
+    "Desc": "测试用刷怪据点8",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1108
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1108
+  },
+  {
+    "Id": 2014110109,
+    "Desc": "测试用刷怪据点9",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1109
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1109
+  },
+  {
+    "Id": 2014110110,
+    "Desc": "测试用刷怪据点10",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1110
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1110
+  },
+  {
+    "Id": 2014110111,
+    "Desc": "测试用刷怪据点11",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1111
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1111
+  },
+  {
+    "Id": 2014110112,
+    "Desc": "测试用刷怪据点12",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1112
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1112
+  },
+  {
+    "Id": 2014110113,
+    "Desc": "测试用刷怪据点13",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1113
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1113
+  },
+  {
+    "Id": 2014110114,
+    "Desc": "测试用刷怪据点14",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1114
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1114
+  },
+  {
+    "Id": 2014110115,
+    "Desc": "测试用刷怪据点15",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      1115
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 1115
+  },
+  {
+    "Id": 2021110101,
+    "Desc": "沙漠1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202101
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_01",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51033,
+    "num": 1,
+    "i": 1,
+    "item": 202101
+  },
+  {
+    "Id": 2021110102,
+    "Desc": "沙漠2",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      202102
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_02",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51034,
+    "num": 1,
+    "i": 1,
+    "item": 202102
+  },
+  {
+    "Id": 2021110103,
+    "Desc": "沙漠3",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      202103
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_03",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51035,
+    "num": 1,
+    "i": 1,
+    "item": 202103
+  },
+  {
+    "Id": 2021110104,
+    "Desc": "沙漠4",
+    "Difficulty": 2,
+    "LevelMissionGroups": [
+      202104
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_04",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51036,
+    "num": 1,
+    "i": 1,
+    "item": 202104
+  },
+  {
+    "Id": 2021110105,
+    "Desc": "沙漠5",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      202105
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_05",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51037,
+    "num": 1,
+    "i": 1,
+    "item": 202105
+  },
+  {
+    "Id": 2021110106,
+    "Desc": "沙漠 UG1",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      202106
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_06",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 202106
+  },
+  {
+    "Id": 2021110107,
+    "Desc": "沙漠 UG2",
+    "Difficulty": 3,
+    "LevelMissionGroups": [
+      202107
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_07",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": 51025,
+    "num": 1,
+    "i": 1,
+    "item": 202107
+  },
+  {
+    "Id": 2021110108,
+    "Desc": "沙漠8",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202108
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "StrongHold_08",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202108
+  },
+  {
+    "Id": 2024110101,
+    "Desc": "kt-1",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202401
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202401
+  },
+  {
+    "Id": 2024110102,
+    "Desc": "kt-2",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202402
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202402
+  },
+  {
+    "Id": 2024110103,
+    "Desc": "kt-3",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202403
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202403
+  },
+  {
+    "Id": 2024110104,
+    "Desc": "kt-4",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202404
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202404
+  },
+  {
+    "Id": 2024110105,
+    "Desc": "kt-5",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202405
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202405
+  },
+  {
+    "Id": 2024110106,
+    "Desc": "kt-6",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202406
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202406
+  },
+  {
+    "Id": 2024110107,
+    "Desc": "kt-7",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202407
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202407
+  },
+  {
+    "Id": 2024110108,
+    "Desc": "kt-8",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202408
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202408
+  },
+  {
+    "Id": 2024110109,
+    "Desc": "kt-9",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202409
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202409
+  },
+  {
+    "Id": 2024110110,
+    "Desc": "kt-10",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202410
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202410
+  },
+  {
+    "Id": 2024110111,
+    "Desc": "kt-11",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202411
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202411
+  },
+  {
+    "Id": 2024110112,
+    "Desc": "kt-12",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202412
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202412
+  },
+  {
+    "Id": 2024110113,
+    "Desc": "kt-13",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202413
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202413
+  },
+  {
+    "Id": 2024110114,
+    "Desc": "kt-14",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202414
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202414
+  },
+  {
+    "Id": 2024110115,
+    "Desc": "kt-15",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202415
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202415
+  },
+  {
+    "Id": 2024110116,
+    "Desc": "kt-16",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202416
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202416
+  },
+  {
+    "Id": 2024110117,
+    "Desc": "kt-17",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202417
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202417
+  },
+  {
+    "Id": 2024110118,
+    "Desc": "kt-18",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202418
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202418
+  },
+  {
+    "Id": 2024110119,
+    "Desc": "kt-19",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202419
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202419
+  },
+  {
+    "Id": 2024110120,
+    "Desc": "kt-20",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202420
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202420
+  },
+  {
+    "Id": 2024110121,
+    "Desc": "kt-21",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202421
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202421
+  },
+  {
+    "Id": 2024110122,
+    "Desc": "kt-22",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202422
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202422
+  },
+  {
+    "Id": 2024110123,
+    "Desc": "kt-23",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202423
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202423
+  },
+  {
+    "Id": 2024110124,
+    "Desc": "kt-24",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202424
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202424
+  },
+  {
+    "Id": 2024110125,
+    "Desc": "kt-25",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202425
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202425
+  },
+  {
+    "Id": 2024110126,
+    "Desc": "kt-26",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202426
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202426
+  },
+  {
+    "Id": 2024110127,
+    "Desc": "kt-27",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202427
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202427
+  },
+  {
+    "Id": 2024110128,
+    "Desc": "kt-28",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202428
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202428
+  },
+  {
+    "Id": 2024110129,
+    "Desc": "kt-29",
+    "Difficulty": 1,
+    "LevelMissionGroups": [
+      202429
+    ],
+    "ActiveShutDownTime": 3.0,
+    "StateBackClear": true,
+    "RootPath": "",
+    "PlayerEnterTip": 1500,
+    "PlayerExitTip": 1400,
+    "MissionClearTip": 1600,
+    "Name": null,
+    "num": 1,
+    "i": 1,
+    "item": 202429
+  }
+]

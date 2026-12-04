@@ -1,0 +1,125 @@
+[
+  {
+    "Id": 1,
+    "Note": "全模式前台角色护盾恢复系统\n",
+    "ApplyMode": [
+      0
+    ],
+    "LifeTime": -1,
+    "UseAdditionalParams": true,
+    "UseAdditionalParamsMode": 1,
+    "EventParamA": [
+      0
+    ],
+    "StrEventParamA": "被打断后停止{A/1000}s后重新恢复CD",
+    "EventParamB": [
+      0
+    ],
+    "StrEventParamB": "护盾正常恢复间隔{B/1000}s",
+    "EventParamC": [
+      0
+    ],
+    "StrEventParamC": "护盾每次恢复{C/1000},默认值，\n玩家单独配置属性系数",
+    "EventParamD": [],
+    "StrEventParamD": "作用类型:Role|Monster (暂未启用)",
+    "EventParamE": [],
+    "num": 1,
+    "i": 1,
+    "item": 0,
+    "num2": 1,
+    "j": 1,
+    "item2": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 0,
+    "num4": 1,
+    "l": 1,
+    "item4": 0,
+    "num5": 0,
+    "m": 0,
+    "num6": 0,
+    "n": 0
+  },
+  {
+    "Id": 2,
+    "Note": "PVP防御塔范围内开关无敌系统和表现",
+    "ApplyMode": [
+      0
+    ],
+    "LifeTime": -1,
+    "UseAdditionalParams": true,
+    "UseAdditionalParamsMode": 1,
+    "EventParamA": [
+      10000
+    ],
+    "StrEventParamA": "检测{A/1000}范围内有敌方范围触发",
+    "EventParamB": [
+      0
+    ],
+    "StrEventParamB": "",
+    "EventParamC": [
+      0
+    ],
+    "StrEventParamC": "",
+    "EventParamD": [],
+    "StrEventParamD": "",
+    "EventParamE": [],
+    "num": 1,
+    "i": 1,
+    "item": 0,
+    "num2": 1,
+    "j": 1,
+    "item2": 10000,
+    "num3": 1,
+    "k": 1,
+    "item3": 0,
+    "num4": 1,
+    "l": 1,
+    "item4": 0,
+    "num5": 0,
+    "m": 0,
+    "num6": 0,
+    "n": 0
+  },
+  {
+    "Id": 3,
+    "Note": "PVP安全区血量恢复系统(暂未启用)",
+    "ApplyMode": [
+      0
+    ],
+    "LifeTime": -1,
+    "UseAdditionalParams": true,
+    "UseAdditionalParamsMode": 1,
+    "EventParamA": [
+      0
+    ],
+    "StrEventParamA": "被打断后停止{A/1000}s后重新恢复CD",
+    "EventParamB": [
+      0
+    ],
+    "StrEventParamB": "血量正常恢复间隔{B/1000}s",
+    "EventParamC": [
+      0
+    ],
+    "StrEventParamC": "血量每次恢复{C/1000}，默认值\n玩家单独配置属性系数",
+    "EventParamD": [],
+    "StrEventParamD": "作用类型:Role|Monster (暂未启用)",
+    "EventParamE": [],
+    "num": 1,
+    "i": 1,
+    "item": 0,
+    "num2": 1,
+    "j": 1,
+    "item2": 0,
+    "num3": 1,
+    "k": 1,
+    "item3": 0,
+    "num4": 1,
+    "l": 1,
+    "item4": 0,
+    "num5": 0,
+    "m": 0,
+    "num6": 0,
+    "n": 0
+  }
+]
