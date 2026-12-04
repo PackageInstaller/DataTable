@@ -42,6 +42,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/FalloutTamira`            | FalloutTamira            | 异尘：达米拉                                          |
 | `game/FyorasSouls`              | FyorasSouls              | 芙娅之魂                                              |
 | `game/GirlsCreationR`           | GirlsCreationR           | 草画                                                  |
+| `game/GirlsFrontlineFireControl` | GirlsFrontlineFireControl |
 | `game/GoddessOrder`             | GoddessOrder             | 最速关服二游                                          |
 | `game/HorcruxCollege`           | HorcruxCollege           | 魂器学院                                              |
 | `game/IMYSR`                    | IMYSR                    | 爱丽丝圣礼                                            |
