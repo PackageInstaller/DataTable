@@ -50,7 +50,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/IllusionConnect`           | IllusionConnect           | 梦境链接                                              |
 | `game/IronSaga`                  | IronSaga                  | 机动战队大作战                                        |
 | `game/KalpaOfUniverse`           | KalpaOfUniverse           | 天地劫                                                |
-| `game/LeapOverTheRainbow` | LeapOverTheRainbow |
+| `game/LeapOverTheRainbow`        | LeapOverTheRainbow        | 湮灭：边境线                                          |
 | `game/LegendOfAoqi`              | LegendOfAoqi              | 奥奇传说                                              |
 | `game/LostSword`                 | LostSword                 | 丢剑                                                  |
 | `game/Lumin`                     | Lumin                     | 绿梦：时空之声                                        |
@@ -97,7 +97,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/TenkeiParadox`             | TenkeiParadox             | 天启                                                  |
 | `game/TouhouLostWord`            | TouhouLostWord            | 东方归言录                                            |
 | `game/TrickcalRevive`            | TrickcalRevive            | 坨坨可爱捏                                            |
-| `game/TrinityGearsPeriMeter` | TrinityGearsPeriMeter |
+| `game/TrinityGearsPeriMeter`     | TrinityGearsPeriMeter     |                                                       |
 | `game/TwinkleStarKnights`        | TwinkleStarKnights        | 闪耀星骑士                                            |
 | `game/WarshipGirlsR`             | WarshipGirlsR             | 战舰少女R                                             |
 | `game/WitchSpring`               | WitchSpring               | 第五部啥时候出？                                      |
