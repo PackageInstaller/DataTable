@@ -1,0 +1,88 @@
+using System.Collections.Generic;
+using UnityEngine.UI;
+
+public class NPPBPMFCPCI : NELFCKKNDPD, FKOILDJOEEA
+{
+	private Dictionary<int, OHIMIDAKCFI> OFFIIEPHGHO = new Dictionary<int, OHIMIDAKCFI>();
+
+	private HashSet<int> BCDLGENOHEG = new HashSet<int>();
+
+	public void GADGPIKLDGC(int EBIKBKEKOHI, AKPOCAGEFHI CHLOOJCBMLD)
+	{
+		switch (EBIKBKEKOHI)
+		{
+		case 5:
+		{
+			global::CGHNCGPINDG<int, int, object> cGHNCGPINDG = (global::CGHNCGPINDG<int, int, object>)CHLOOJCBMLD;
+			if (OFFIIEPHGHO.ContainsKey(cGHNCGPINDG.BGHNGDJOPPC))
+			{
+				ICGIBJMKKJL.JDBICMFCDPD($"this key: {(MHFMELJNKHH)cGHNCGPINDG.BGHNGDJOPPC} is exist, add failed !");
+			}
+			KNLIIFNIHAE(cGHNCGPINDG.BGHNGDJOPPC, cGHNCGPINDG.MLFAICGELIL, (GFButton)cGHNCGPINDG.MOJFFFDCIOM);
+			break;
+		}
+		case 6:
+		{
+			global::LEPKPCNLOJE<int> lEPKPCNLOJE3 = (global::LEPKPCNLOJE<int>)CHLOOJCBMLD;
+			OMGJIIPIJOC(lEPKPCNLOJE3.BGHNGDJOPPC);
+			break;
+		}
+		case 7:
+		{
+			global::LEPKPCNLOJE<int> lEPKPCNLOJE2 = (global::LEPKPCNLOJE<int>)CHLOOJCBMLD;
+			BCDLGENOHEG.Add(lEPKPCNLOJE2.BGHNGDJOPPC);
+			break;
+		}
+		case 8:
+		{
+			global::LEPKPCNLOJE<int> lEPKPCNLOJE = (global::LEPKPCNLOJE<int>)CHLOOJCBMLD;
+			BCDLGENOHEG.Add(lEPKPCNLOJE.BGHNGDJOPPC);
+			break;
+		}
+		}
+	}
+
+	public void JHPBPHNNDNB(bool NMBFAHLNFFF)
+	{
+		foreach (OHIMIDAKCFI value in OFFIIEPHGHO.Values)
+		{
+			if (BCDLGENOHEG == null || !BCDLGENOHEG.Contains((int)value.OMLJOLDNBOE))
+			{
+				value.JEKKLONAJKK = NMBFAHLNFFF;
+			}
+		}
+	}
+
+	public override void FALCDMCOLAO(bool KOIOGLNOFPH)
+	{
+		foreach (OHIMIDAKCFI value in OFFIIEPHGHO.Values)
+		{
+			DMAIBPDOCDD.GFKELAFAJHE.HEEJBBBGNNC(value);
+		}
+	}
+
+	private void OMGJIIPIJOC(int JJHIEGJDPCP)
+	{
+		if (OFFIIEPHGHO.TryGetValue(JJHIEGJDPCP, out var value))
+		{
+			DMAIBPDOCDD.GFKELAFAJHE.HEEJBBBGNNC(value);
+			OFFIIEPHGHO.Remove(JJHIEGJDPCP);
+		}
+		else
+		{
+			ICGIBJMKKJL.JDBICMFCDPD($"this key: {(MHFMELJNKHH)JJHIEGJDPCP} is not exist, remove failed !");
+		}
+	}
+
+	private void KNLIIFNIHAE(int JJHIEGJDPCP, int PEDPBELODOD, GFButton IGFOELMFLOP, int KBOMBCDDAMK = 0)
+	{
+		NOLAKFMHDBG mGECHKNIMJO = new NOLAKFMHDBG((MHFMELJNKHH)JJHIEGJDPCP, (HCBCJBILGHI)PEDPBELODOD, IGFOELMFLOP, KBOMBCDDAMK);
+		KNLIIFNIHAE(mGECHKNIMJO);
+	}
+
+	private void KNLIIFNIHAE(NOLAKFMHDBG MGECHKNIMJO)
+	{
+		OFFIIEPHGHO.Add((int)MGECHKNIMJO.OMLJOLDNBOE, MGECHKNIMJO);
+		DMAIBPDOCDD.GFKELAFAJHE.LFNNAENJADC(MGECHKNIMJO);
+	}
+}

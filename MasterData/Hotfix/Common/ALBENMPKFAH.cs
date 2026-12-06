@@ -1,0 +1,10 @@
+public struct ALBENMPKFAH(uint EBIKBKEKOHI, int DONIJOKCEHD)
+{
+	public JGPNLAAMGPM MMPOODBFDHA = JGPNLAAMGPM.Waiting;
+
+	public int DLDNFIGCCAD = -1;
+
+	public int NIGNAOPNOIE = DONIJOKCEHD;
+
+	public uint EGMMPPMFOHG = EBIKBKEKOHI;
+}

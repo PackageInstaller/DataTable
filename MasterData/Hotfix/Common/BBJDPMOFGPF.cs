@@ -1,0 +1,6 @@
+public struct BBJDPMOFGPF
+{
+	public CDANOCKKMAJ NDLNINNCHLP;
+
+	public DKMJKFFDNND ENPBIJHCCDI;
+}

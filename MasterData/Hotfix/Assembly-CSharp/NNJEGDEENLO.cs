@@ -1,0 +1,4 @@
+public interface NNJEGDEENLO
+{
+	bool MENCPPOGDBP(NJBJOMLGMAB NMHIDLMLBHE);
+}

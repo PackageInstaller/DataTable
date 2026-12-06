@@ -1,0 +1,81 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class NNEPKCPFIJJ
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private RectTransform ABDALNLHEPI;
+
+	private RectTransform OFEPJABGGOF;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private Image GCLAMIDCKEG;
+
+	private Image EIFODNMBELL;
+
+	private Image JHAABHALCFA;
+
+	public NNEPKCPFIJJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ABDALNLHEPI = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Empty");
+		OFEPJABGGOF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Chip");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		EIFODNMBELL = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityLine2");
+		JHAABHALCFA = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityLine1");
+	}
+
+	public void PKBKGFGNFBL(int CBJNDIILHBB, uint GNJBJFIDANB)
+	{
+		PGGOGJLNCOD dataById = LKPKEOCIFAI.BBMLAIOMPGN.GetDataById(CBJNDIILHBB);
+		AGHHMENBCAK(dataById.KJBIJECCEMK != 0);
+		bool flag = dataById.DOOMPPCCIDO > Singleton<CHBCOICEBKF>.Instance.HKCFDGJBEHK;
+		DLKGNKNFGEA.KJKHOEOBEPE(flag);
+		if (flag)
+		{
+			ABDALNLHEPI.KJKHOEOBEPE(JLDANEKNAAH: false);
+			OFEPJABGGOF.KJKHOEOBEPE(JLDANEKNAAH: false);
+			return;
+		}
+		ABDALNLHEPI.KJKHOEOBEPE(GNJBJFIDANB == 0);
+		OFEPJABGGOF.KJKHOEOBEPE(GNJBJFIDANB != 0);
+		if (GNJBJFIDANB != 0)
+		{
+			GFPDJEOLCMC gFPDJEOLCMC = Singleton<CDKEAIBCBLG>.Instance.HOELKAKAAKO(GNJBJFIDANB);
+			EGAJENCNBJL dataById2 = LKPKEOCIFAI.MEAKKLIIPJE.GetDataById(gFPDJEOLCMC.MCGAGLHLLPG);
+			Color color = HOMJKCMHFCE.BNKHNBLJLLJ(gFPDJEOLCMC.DKIABEEOKOP().IILPPJKCLIO);
+			color.a = JHAABHALCFA.color.a;
+			JHAABHALCFA.color = color;
+			color.a = EIFODNMBELL.color.a;
+			EIFODNMBELL.color = color;
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.CBCCOEEJCOB(dataById2.AIFNMLOLAGL);
+		}
+		else
+		{
+			JHAABHALCFA.color = Color.white;
+			EIFODNMBELL.color = Color.white;
+		}
+	}
+}

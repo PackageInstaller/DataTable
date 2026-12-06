@@ -1,0 +1,14 @@
+public class GGFKEGDIFBK : JEDDCELOEPH.CLFPKNOMCEK
+{
+	private const string FJIOMMKMKFD = "God";
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		CFKGNJFCCFB(MKJAGHBNNEC("God", 3));
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+	}
+
+	public override void CKJMPBMDOBD(FLJEKFHPFPE IAGHNCKEIFD)
+	{
+	}
+}

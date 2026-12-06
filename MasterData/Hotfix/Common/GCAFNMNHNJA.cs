@@ -1,0 +1,8 @@
+public struct GCAFNMNHNJA
+{
+	public OGLGGHCHOLG KAALFCONENL;
+
+	public bool CJJKNKMKKPB;
+
+	public OGLGGHCHOLG AGENIPLOEDP;
+}

@@ -1,0 +1,4 @@
+internal interface ELGJDFCJHKF
+{
+	bool IBFNLPOKECA(AJJHPCKPHJO NJLELAOLJLP);
+}

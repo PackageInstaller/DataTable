@@ -1,0 +1,24 @@
+using UnityEngine;
+
+public class ILFNDHOCCMF : PLKMDBGDNHC
+{
+	public readonly long NNABKFKCLGO;
+
+	public readonly long GFOOCHEGJGC;
+
+	public readonly int DHAMIEEEICI;
+
+	public readonly bool KLGEILAOABE;
+
+	public readonly float OJCMHBFMPAM;
+
+	public ILFNDHOCCMF(long FGPMAENBCIF, long DLDIHLOHMLM, Vector3 DKEFJCJFPHJ, int IBNPLHLDFEH, bool FHNLKBDMLNL, float NLEPJEHDPIN)
+		: base(DKEFJCJFPHJ)
+	{
+		NNABKFKCLGO = FGPMAENBCIF;
+		GFOOCHEGJGC = DLDIHLOHMLM;
+		DHAMIEEEICI = IBNPLHLDFEH;
+		KLGEILAOABE = FHNLKBDMLNL;
+		OJCMHBFMPAM = NLEPJEHDPIN;
+	}
+}

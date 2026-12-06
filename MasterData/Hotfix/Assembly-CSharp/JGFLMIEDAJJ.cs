@@ -1,0 +1,93 @@
+using System;
+using System.Collections.Generic;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class JGFLMIEDAJJ
+{
+	private List<DJBCIHDDGJF> NMADCNHILHG = new List<DJBCIHDDGJF>();
+
+	private int JFDBEBMJNEE;
+
+	private LCBLEONIMMM HFFCFNDGBJJ;
+
+	private List<FPBCEDOHOLD> FJEEOEOJKHP;
+
+	private Action<DJBCIHDDGJF> JJKNCOLEFOO;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text PDBODOOLDOD;
+
+	private Text ALECGJNLLNK;
+
+	private ScrollListChild EBPEENBINEJ;
+
+	public JGFLMIEDAJJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void DKBBCPGLHPN()
+	{
+		foreach (DJBCIHDDGJF item in NMADCNHILHG)
+		{
+			item.AGHHMENBCAK(IDJOLHPECMD: false);
+		}
+		for (int i = 0; i < FJEEOEOJKHP.Count; i++)
+		{
+			DJBCIHDDGJF dJBCIHDDGJF;
+			if (i < NMADCNHILHG.Count)
+			{
+				dJBCIHDDGJF = NMADCNHILHG.get_Item(i);
+			}
+			else
+			{
+				dJBCIHDDGJF = new DJBCIHDDGJF(EBPEENBINEJ.GHHMGPGKEBD());
+				NMADCNHILHG.Add(dJBCIHDDGJF);
+			}
+			dJBCIHDDGJF.AGHHMENBCAK(IDJOLHPECMD: true);
+			dJBCIHDDGJF.PKBKGFGNFBL(FJEEOEOJKHP.get_Item(i), HFFCFNDGBJJ, JJKNCOLEFOO);
+		}
+		if (JFDBEBMJNEE == 0)
+		{
+			JJKNCOLEFOO?.Invoke(NMADCNHILHG.get_Item(0));
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		PDBODOOLDOD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TextName");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		EBPEENBINEJ = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_GrpSkillList");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, LCBLEONIMMM HFFCFNDGBJJ, List<FPBCEDOHOLD> FJEEOEOJKHP, Action<DJBCIHDDGJF> JJKNCOLEFOO = null)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		this.HFFCFNDGBJJ = HFFCFNDGBJJ;
+		this.FJEEOEOJKHP = FJEEOEOJKHP;
+		this.JJKNCOLEFOO = JJKNCOLEFOO;
+		PDBODOOLDOD.text = LKPKEOCIFAI.IMKBEOKKEBE.GetDataById((long)HFFCFNDGBJJ).LOFOELMBDBM.EFBNCCHMFCE;
+		if (HFFCFNDGBJJ == LCBLEONIMMM.Item)
+		{
+			ALECGJNLLNK.text = $"{FJEEOEOJKHP.Count}/{Singleton<IKLGPGLPCHM>.Instance.IHKJGLOKOPE()}";
+		}
+		else
+		{
+			ALECGJNLLNK.text = FJEEOEOJKHP.Count.ToString();
+		}
+		DKBBCPGLHPN();
+	}
+}

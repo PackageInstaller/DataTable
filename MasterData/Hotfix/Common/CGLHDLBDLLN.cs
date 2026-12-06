@@ -1,0 +1,12 @@
+public struct CGLHDLBDLLN
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG KGFPFIAICLJ;
+
+	public OGLGGHCHOLG DIKIMMHBIBO;
+
+	public bool GADHCOLICFC;
+
+	public int GLBLMGBGLAB;
+}

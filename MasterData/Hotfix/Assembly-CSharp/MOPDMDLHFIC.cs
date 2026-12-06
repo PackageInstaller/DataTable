@@ -1,0 +1,41 @@
+public class MOPDMDLHFIC : global::AHAAAPDFHHJ<CMJCNIBGKCK>
+{
+	private DCDGFNLILCJ NAFMNHGGGJH;
+
+	public override void GCOIBHGFMOC()
+	{
+		base.GCOIBHGFMOC();
+		NAFMNHGGGJH = null;
+	}
+
+	protected override void LKOLLIOIEBI()
+	{
+		base.LKOLLIOIEBI();
+		if (NAFMNHGGGJH.EJDNGDNKGOK())
+		{
+			KIKIGOOBEJP();
+		}
+	}
+
+	public MOPDMDLHFIC(MLGCBFDMNPA LBAGFFMFJLC)
+		: base(LBAGFFMFJLC)
+	{
+	}
+
+	protected override void HPEMFOAJBLD()
+	{
+		if (IAMNDCLKDIB.GGCNAAFDMME != 0L)
+		{
+			HCMEGELGGDA hCMEGELGGDA = PEIMNEINELE.DKOAFMOOAJI.EPNMLFLMPJF(IAMNDCLKDIB.GGCNAAFDMME);
+			if (hCMEGELGGDA != null)
+			{
+				hCMEGELGGDA.JEMOHMDKCNI?.ACEIALCAGCA(1f);
+				NAFMNHGGGJH = hCMEGELGGDA.PFACEDBCFFP;
+			}
+		}
+		if (NAFMNHGGGJH == null)
+		{
+			KIKIGOOBEJP();
+		}
+	}
+}

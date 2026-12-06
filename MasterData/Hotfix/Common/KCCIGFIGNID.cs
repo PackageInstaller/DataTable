@@ -1,0 +1,33 @@
+using System.Collections.Generic;
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.MoveEnd)]
+internal class KCCIGFIGNID : ENBCHGELAGL
+{
+	public List<NCNLJOAEJGK> LPKNPCOLKDJ;
+
+	public int GANEAEFOHEO;
+
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.MoveEnd;
+
+	public override void Clear()
+	{
+		base.Clear();
+		if (LPKNPCOLKDJ != null)
+		{
+			global::CBJBMMNFNCJ<List<NCNLJOAEJGK>>.ReleaseGlobal(LPKNPCOLKDJ);
+			LPKNPCOLKDJ = null;
+		}
+		GANEAEFOHEO = 0;
+	}
+
+	public void PKBKGFGNFBL(Unique HLENOEFFOKD, List<NCNLJOAEJGK> LJOKKHADJFE, int ILELGOOFCFG)
+	{
+		PGLIFEADPLM = HLENOEFFOKD;
+		CJFMKBOELMI = HLENOEFFOKD;
+		GANEAEFOHEO = ILELGOOFCFG;
+		LPKNPCOLKDJ = global::CBJBMMNFNCJ<List<NCNLJOAEJGK>>.BPNNBLKPKGL();
+		GANEAEFOHEO = ILELGOOFCFG;
+		LPKNPCOLKDJ.AddRange(LJOKKHADJFE);
+	}
+}

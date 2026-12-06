@@ -1,0 +1,57 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class FBCOBJNPCFJ : IGKPLGMPOJP
+{
+	private List<HCMEGELGGDA> NLOBPPEIOGM = new List<HCMEGELGGDA>();
+
+	private CBECIGCMOBD GFKBKBMMPCO;
+
+	private void ELOGIKMHKJE(DNJBEJGCEKM IHIJNGMLPPK)
+	{
+		BLJMGAJFFDM bLJMGAJFFDM = IHIJNGMLPPK.PGLIFEADPLM as BLJMGAJFFDM;
+		if (bLJMGAJFFDM.EJLEOJLLAEN.GPNEDNDNELJ == GFKBKBMMPCO.GIHKAGKCKEL.GPNEDNDNELJ && bLJMGAJFFDM.CHOJAILHNIJ is HCMEGELGGDA item)
+		{
+			NLOBPPEIOGM.Add(item);
+		}
+	}
+
+	public void Update()
+	{
+	}
+
+	public void CBBMKKMGCCE()
+	{
+		Singleton<MessageSystemEx>.Instance.RemoveListener(60u, ELOGIKMHKJE);
+		float num = float.MaxValue;
+		CGCCHFPOPNE cGCCHFPOPNE = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.NKGFNBPBCGI<HGNAHHMJPDP>()?.CGCCHFPOPNE;
+		if (cGCCHFPOPNE != null)
+		{
+			foreach (HCMEGELGGDA item in NLOBPPEIOGM)
+			{
+				float num2 = Vector3.Distance(GFKBKBMMPCO.GIHKAGKCKEL.JILALONNJLE.BMPKMJAHGJB, item.JEMOHMDKCNI.BMPKMJAHGJB);
+				if (num2 < num && cGCCHFPOPNE.OLHJHPNJCMF(GFKBKBMMPCO.GIHKAGKCKEL as HCMEGELGGDA, item))
+				{
+					num = num2;
+				}
+				if (cGCCHFPOPNE.OLHJHPNJCMF(item, GFKBKBMMPCO.GIHKAGKCKEL as HCMEGELGGDA) && !item.MPBBNIJPGEH && item.HCNPPNMBPCP == HHICNJACKJF.kStand && item.JEMOHMDKCNI.CIENNEBFEHB != null && item.JEMOHMDKCNI.CIENNEBFEHB.MNFGLBBFAJJ)
+				{
+					item.OJJIHPLEFLM(GFKBKBMMPCO.GIHKAGKCKEL.JILALONNJLE.BMPKMJAHGJB, 90f);
+				}
+			}
+		}
+		NLOBPPEIOGM.Clear();
+	}
+
+	public FBCOBJNPCFJ(CBECIGCMOBD JKLFJLDHAFG)
+	{
+		GFKBKBMMPCO = JKLFJLDHAFG;
+		Singleton<MessageSystemEx>.Instance.AddListener(60u, ELOGIKMHKJE);
+	}
+
+	public void KBIEPEIGKDF()
+	{
+	}
+}

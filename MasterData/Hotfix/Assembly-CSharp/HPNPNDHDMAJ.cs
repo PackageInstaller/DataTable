@@ -1,0 +1,51 @@
+internal sealed class HPNPNDHDMAJ : LPPHDHKPMPJ
+{
+	private readonly NOIBENINIII DOELOLPEPAN;
+
+	private readonly int FCJGAJJLPCL;
+
+	private bool FBIMINBKACL;
+
+	private static bool CBPHFEHJGJP()
+	{
+		return MADPHEKFNMM.IMEHFOJFKKB?.GKONFHOIGOA ?? false;
+	}
+
+	public HPNPNDHDMAJ(NOIBENINIII DKCCIKDMMLJ, int PPOBNPLCMNF)
+	{
+		DOELOLPEPAN = DKCCIKDMMLJ;
+		FCJGAJJLPCL = PPOBNPLCMNF;
+	}
+
+	public void FCHGPGONDMM(bool KGLHBNLBMMA)
+	{
+		if (DOELOLPEPAN.NKGLAKNLJJM != null)
+		{
+			if (!KGLHBNLBMMA && AODDKHINEHK(DOELOLPEPAN) && !CBPHFEHJGJP())
+			{
+				ICGIBJMKKJL.JDBICMFCDPD($"[Cutscene] hide master without camera takeover castId={FCJGAJJLPCL}(按显隐标记执行,玩法相机继续跟随隐身主控)");
+			}
+			DOELOLPEPAN.NKGLAKNLJJM.JOAKNDDDMGP(KGLHBNLBMMA);
+			FBIMINBKACL = true;
+		}
+	}
+
+	public void KCCFLHAEGFG()
+	{
+		if (FBIMINBKACL && DOELOLPEPAN != null && DOELOLPEPAN.NKGLAKNLJJM != null)
+		{
+			DOELOLPEPAN.NKGLAKNLJJM.JOAKNDDDMGP(JLDANEKNAAH: true);
+		}
+		FBIMINBKACL = false;
+	}
+
+	private static bool AODDKHINEHK(NOIBENINIII DKCCIKDMMLJ)
+	{
+		NOIBENINIII nOIBENINIII = ((PHLALMOHEID.NJDAHKKCOKB != null) ? PHLALMOHEID.NJDAHKKCOKB.AGKLHECLKBL : null);
+		if (nOIBENINIII != null)
+		{
+			return DKCCIKDMMLJ == nOIBENINIII;
+		}
+		return false;
+	}
+}

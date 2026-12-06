@@ -1,0 +1,9 @@
+public abstract class KAOEAFDAPGH : KCAFDMFNDJC
+{
+	protected readonly EECGILIAIAN OJMGDPAPKNL;
+
+	protected KAOEAFDAPGH(EECGILIAIAN FBDAJJHBKAD)
+	{
+		OJMGDPAPKNL = FBDAJJHBKAD;
+	}
+}

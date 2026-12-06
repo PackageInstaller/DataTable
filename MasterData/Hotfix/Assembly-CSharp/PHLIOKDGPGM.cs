@@ -1,0 +1,21 @@
+public enum PHLIOKDGPGM
+{
+	DzData_AI,
+	DzData_Animation,
+	DzData_Car,
+	DzData_CarPoint,
+	DzData_Effect,
+	DzData_Element,
+	DzData_Interact,
+	DzData_Model,
+	DzData_Monster,
+	DzData_Skill,
+	DzData_Sound,
+	DzData_Attribute,
+	DzData_Buff,
+	DzData_Physic,
+	DzData_State,
+	DzData_Sync,
+	DzData_View,
+	Count
+}

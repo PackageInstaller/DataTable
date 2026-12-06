@@ -1,0 +1,8 @@
+public struct GHMNLIIJMFL
+{
+	public OGLGGHCHOLG MCECGOJNAPA;
+
+	public OGLGGHCHOLG MHHLPMPBCDJ;
+
+	public ulong NFFKJPBFJEF;
+}

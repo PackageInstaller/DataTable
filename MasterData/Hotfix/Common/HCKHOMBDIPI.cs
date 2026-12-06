@@ -1,0 +1,6 @@
+public struct HCKHOMBDIPI
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+}

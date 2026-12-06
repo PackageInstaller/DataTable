@@ -1,0 +1,83 @@
+using Google.Protobuf.Collections;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GIBJNDPKNNP
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image OLLHFPJANGP;
+
+	private ScrollListChild INAHHCMGGDA;
+
+	private ScrollListChild PPNNALCGPOL;
+
+	private ScrollListChild HOCLKJGGIMN;
+
+	private ScrollListChild OILAHMPEFLJ;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		OLLHFPJANGP = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Head");
+		INAHHCMGGDA = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mChild_Weapon");
+		PPNNALCGPOL = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mChild_SlotOne");
+		HOCLKJGGIMN = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mChild_SlotTwo");
+		OILAHMPEFLJ = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mChild_SlotThree");
+	}
+
+	public GIBJNDPKNNP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void LFPDGOONEEO(ScrollListChild IIHMKDNGOAA, PDGMKLNKBLL DMLAAAJAFLL)
+	{
+		IIHMKDNGOAA.PNIJEOPHBEE();
+		new LNENNOMAAOK(IIHMKDNGOAA.JBJILGPFMHJ()).PKBKGFGNFBL(DMLAAAJAFLL);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void ILPPGLBPLAA(GLHJJIHKCFG AKHEIPMHGGB, bool BDMDNPEEJEE)
+	{
+		HBNAENDIDKG hBNAENDIDKG = HOMJKCMHFCE.NMLFEMACNPN(AOGPPEHKHIF.GLBGLPMLFDM(AKHEIPMHGGB.LMDNLBCMGBO, AKHEIPMHGGB.BJHIGAPDGBP));
+		OLLHFPJANGP.NOKAKOLECDM(APCFNMEIDEM.BFPDFLJOIIE(hBNAENDIDKG?.FPGEFLMBLHH));
+		PODNAICEHFL pODNAICEHFL = new PODNAICEHFL(INAHHCMGGDA.JBJILGPFMHJ());
+		if (!APDLGFBNGBI.PABCHPGPJPA(AKHEIPMHGGB, out var DCNNKENIBCN))
+		{
+			return;
+		}
+		pODNAICEHFL.IJHMDPLPOKG(DCNNKENIBCN);
+		RepeatedField<PDGMKLNKBLL> repeatedField = DCNNKENIBCN.PEHCALJNMGF.AMOLAHHJGOH;
+		for (int i = 0; i < repeatedField.Count; i++)
+		{
+			ScrollListChild iIHMKDNGOAA = null;
+			switch (i)
+			{
+			case 0:
+				iIHMKDNGOAA = PPNNALCGPOL;
+				break;
+			case 1:
+				iIHMKDNGOAA = HOCLKJGGIMN;
+				break;
+			case 2:
+				iIHMKDNGOAA = OILAHMPEFLJ;
+				break;
+			}
+			LFPDGOONEEO(iIHMKDNGOAA, repeatedField[i]);
+		}
+		OILAHMPEFLJ.KJKHOEOBEPE(repeatedField.Count > 2);
+	}
+}

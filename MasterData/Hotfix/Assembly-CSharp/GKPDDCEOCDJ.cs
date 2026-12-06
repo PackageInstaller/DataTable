@@ -1,0 +1,42 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GKPDDCEOCDJ
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text OGGOKLGICCO;
+
+	private Text ALECGJNLLNK;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void EHHDIGMOFAA(string BFMLOLHOLPC, string INBEPFFJIJG)
+	{
+		AGAKLCLLJEN.MEGBENKDIPG(OGGOKLGICCO, BFMLOLHOLPC);
+		AGAKLCLLJEN.MEGBENKDIPG(ALECGJNLLNK, INBEPFFJIJG);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public GKPDDCEOCDJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		OGGOKLGICCO = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Rate");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+	}
+}

@@ -1,0 +1,53 @@
+using Google.Protobuf.Reflection;
+
+public enum DEGGELNAKJC
+{
+	[OriginalName("EsOptionIdEnum_none")]
+	None,
+	[OriginalName("CloseRange")]
+	CloseRange,
+	[OriginalName("MediumRange")]
+	MediumRange,
+	[OriginalName("LongRange")]
+	LongRange,
+	[OriginalName("Off")]
+	Off,
+	[OriginalName("On")]
+	On,
+	[OriginalName("DefaultLayout")]
+	DefaultLayout,
+	[OriginalName("CustomLayout")]
+	CustomLayout,
+	[OriginalName("Nearest")]
+	Nearest,
+	[OriginalName("AllWithinRange")]
+	AllWithinRange,
+	[OriginalName("NoviceMode")]
+	NoviceMode,
+	[OriginalName("DefaultMode")]
+	DefaultMode,
+	[OriginalName("CustomMode")]
+	CustomMode,
+	[OriginalName("Aim_RightHalfScreen")]
+	AimRightHalfScreen,
+	[OriginalName("Aim_RightFireBtn")]
+	AimRightFireBtn,
+	[OriginalName("Enable_Both")]
+	EnableBoth,
+	[OriginalName("Low")]
+	Low,
+	[OriginalName("Medium")]
+	Medium,
+	[OriginalName("High")]
+	High,
+	[OriginalName("Target_NearestToCrosshair")]
+	TargetNearestToCrosshair,
+	[OriginalName("Target_LowestHP")]
+	TargetLowestHp,
+	[OriginalName("Touch_LeftHalfAny")]
+	TouchLeftHalfAny,
+	[OriginalName("Fixed")]
+	Fixed,
+	[OriginalName("Touch_RightHalfAny")]
+	TouchRightHalfAny
+}

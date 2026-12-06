@@ -1,0 +1,70 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MAHDIEICLKL : DBOOHNKJMPC
+{
+	private LuaBindingNew DFGIIKKMIEJ;
+
+	private Text JNIFLDMOINM;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform PEJKICLDGMI;
+
+	private RectTransform FACEBPGFMND;
+
+	private Image OACODFHMBMA;
+
+	private Image PFAIICPAKOC;
+
+	private Text JDFJJFILKAL;
+
+	private Text DOIDDACBMGL;
+
+	public MAHDIEICLKL(GameObject JNGEDDIBDCA)
+		: base(JNGEDDIBDCA)
+	{
+	}
+
+	public void BFGDLCJNHGK(uint GLMHFKJLMDP, int IMBDBDFDNLH)
+	{
+		PEJKICLDGMI.KJKHOEOBEPE(JLDANEKNAAH: true);
+		FACEBPGFMND.KJKHOEOBEPE(JLDANEKNAAH: false);
+		GCLAMIDCKEG.sprite = DLPLGNHPJKE.EKNGEJOEJBB(GLMHFKJLMDP);
+		JNIFLDMOINM.text = $"{IMBDBDFDNLH}%";
+	}
+
+	public void ANGKMFFHOPH(uint MCIINMAPGGK, int GBIDLLLDJGL)
+	{
+		PEJKICLDGMI.KJKHOEOBEPE(JLDANEKNAAH: false);
+		FACEBPGFMND.KJKHOEOBEPE(JLDANEKNAAH: true);
+		MMHMPMJMHHN dataById = LKPKEOCIFAI.PBKIOJKNIAI.GetDataById(MCIINMAPGGK);
+		if (dataById != null)
+		{
+			OACODFHMBMA.sprite = APCFNMEIDEM.HKAOKHNKAIE(dataById.HJANMMINPGN);
+			DOIDDACBMGL.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+			JDFJJFILKAL.text = ((GBIDLLLDJGL == 1) ? HOMJKCMHFCE.OEFJKLGKDEC(660188) : HOMJKCMHFCE.OEFJKLGKDEC(660187));
+			Color color = HOMJKCMHFCE.BNKHNBLJLLJ((int)dataById.LLHOLOLDGHL);
+			PFAIICPAKOC.color = color;
+			DOIDDACBMGL.color = color;
+		}
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+	}
+
+	public override void BECGLGNGOJH()
+	{
+		DFGIIKKMIEJ = GLBFMEOGCKC.GetComponent<LuaBindingNew>();
+		JNIFLDMOINM = DFGIIKKMIEJ.GMBACJEEACH<Text>("mText_Description");
+		GCLAMIDCKEG = DFGIIKKMIEJ.GMBACJEEACH<Image>("mImg_Icon");
+		PEJKICLDGMI = DFGIIKKMIEJ.GMBACJEEACH<RectTransform>("mTrans_GrpChr");
+		FACEBPGFMND = DFGIIKKMIEJ.GMBACJEEACH<RectTransform>("mTrans_Card");
+		OACODFHMBMA = DFGIIKKMIEJ.GMBACJEEACH<Image>("mImg_CardSkillIcon");
+		PFAIICPAKOC = DFGIIKKMIEJ.GMBACJEEACH<Image>("mImg_CardQualityBar");
+		JDFJJFILKAL = DFGIIKKMIEJ.GMBACJEEACH<Text>("mText_CardOp");
+		DOIDDACBMGL = DFGIIKKMIEJ.GMBACJEEACH<Text>("mText_CardName");
+	}
+}

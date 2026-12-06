@@ -1,0 +1,18 @@
+public class JGPHEMDCNKE : OEKIFGPLMFM
+{
+	public int MEAFFAFOFIL;
+
+	public JGPHEMDCNKE(int MOKNBJCEJLL)
+	{
+		MEAFFAFOFIL = MOKNBJCEJLL;
+	}
+
+	public bool IFFPPDILBLP(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (MEAFFAFOFIL == 0)
+		{
+			return true;
+		}
+		return DKCCIKDMMLJ.DNBIKKEBMFE != MEAFFAFOFIL;
+	}
+}

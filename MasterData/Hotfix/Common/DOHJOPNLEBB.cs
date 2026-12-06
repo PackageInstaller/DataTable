@@ -1,0 +1,12 @@
+public struct DOHJOPNLEBB
+{
+	public JJHGMIPGMLH NDLNINNCHLP;
+
+	public uint HIEIAKBBOAE;
+
+	public long NNABKFKCLGO;
+
+	public OGLGGHCHOLG FALMJCKOIGB;
+
+	public OGLGGHCHOLG BPAMDEBIHLO;
+}

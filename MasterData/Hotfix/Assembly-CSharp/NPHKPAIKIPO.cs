@@ -1,0 +1,27 @@
+public class NPHKPAIKIPO : FOMOACPELIG
+{
+	protected override PGIDJFMDDPH.IBFLKBGCOKM.DJFICEOMFGF.BCFAMAOIBGO FPKOKNHAMMA()
+	{
+		return PGIDJFMDDPH.IBFLKBGCOKM.DJFICEOMFGF.BCFAMAOIBGO.All;
+	}
+
+	protected override bool IAEAODFINFO(PGIDJFMDDPH.IBFLKBGCOKM.DJFICEOMFGF CBJNHMPKKCN)
+	{
+		if (!DMAIBPDOCDD.BPPADJBBEHI.OPIMDFJHOPG(CBJNHMPKKCN.LIHJJMOOKNP.EEKPIJAHOFK, out var DDFADAHHMOJ))
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("更新玩家数据失败 UID = {0}", CBJNHMPKKCN.LIHJJMOOKNP.EEKPIJAHOFK);
+			return false;
+		}
+		DDFADAHHMOJ.IPKPAKLGPGH.OBCKABFMBDE(CBJNHMPKKCN.LIHJJMOOKNP);
+		return true;
+	}
+
+	public NPHKPAIKIPO()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Invalid branch target*/;
+	}
+}

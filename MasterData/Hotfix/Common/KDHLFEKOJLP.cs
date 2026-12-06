@@ -1,0 +1,4 @@
+public interface KDHLFEKOJLP<T> : GKOJNOMLOKC where T : struct, global::KDHLFEKOJLP<T>
+{
+	HADAEKHDBME DKOHKGJGLEF(T FAGMGGJEEDO);
+}

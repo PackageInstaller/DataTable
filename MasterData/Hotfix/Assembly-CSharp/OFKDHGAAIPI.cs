@@ -1,0 +1,65 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class OFKDHGAAIPI
+{
+	private int HKBAIFNIMHM;
+
+	private int PMGFOCHIHDI;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private NumberText FDKPAKBPJJD;
+
+	private GFButton FFMKONOGMHJ;
+
+	public void IBMEPEINHAB(int HKBAIFNIMHM)
+	{
+		this.HKBAIFNIMHM = HKBAIFNIMHM;
+		FDKPAKBPJJD.FGJKKIAINKM(PMGFOCHIHDI, CAHNGHENMPE: false);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+		FDKPAKBPJJD.DDCCEPJFNBH(null);
+	}
+
+	public void BIAOPJMJOEO(ButtonEventTriggerListener.KLCLKGNOJHB JJKNCOLEFOO)
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = JJKNCOLEFOO;
+	}
+
+	private string EAHCMBKANLM(float INBEPFFJIJG)
+	{
+		return $"{INBEPFFJIJG:F0}/{HKBAIFNIMHM}";
+	}
+
+	public void LCAJPHIDEHO(int INBEPFFJIJG, bool PJKJCMGMNFK = false)
+	{
+		PMGFOCHIHDI = INBEPFFJIJG;
+		FDKPAKBPJJD.FGJKKIAINKM(INBEPFFJIJG, PJKJCMGMNFK);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FDKPAKBPJJD = EBPOFLJGDIC.GMBACJEEACH<NumberText>("mText_CollectionCount");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+	}
+
+	public OFKDHGAAIPI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		FDKPAKBPJJD.DDCCEPJFNBH(EAHCMBKANLM);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

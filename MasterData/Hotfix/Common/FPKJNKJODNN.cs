@@ -1,0 +1,72 @@
+using System;
+using System.Collections.Generic;
+using GF2.BattleRecorder;
+using ProtoCsmsg;
+using ProtoObject;
+
+public interface FPKJNKJODNN : EJNPNLJPIGJ
+{
+	COEAFFDHKOD OMNMBGLKBOL { get; }
+
+	StageSide PLPMIMIMGCB { get; }
+
+	StageSide PEMKBPECDED { get; }
+
+	LAGDGBCOLJP EDJONGGPIBN { get; }
+
+	long JBKAGNAHCPG { get; }
+
+	NBCRecorder HDLLEENHECA { get; }
+
+	StageOther HANLLKICLBO { get; }
+
+	object PGHFDOKFGJO { get; }
+
+	NFFBAGPNLOF CHOJENMFDCM { get; }
+
+	HashSet<KAPDDFHCLLF> NIBAGKCFBHC { get; }
+
+	void EOFFLOAGNEJ(MLFDMFHLKCJ NAMCBNHFBKP);
+
+	void DJGEAPEIENO(NBCOP OBAIPGKGPAH, StageSide ECPLMNIMDGH);
+
+	void BGEIFPKJBJP(NBCRecorder BGJCLEHHLPN);
+
+	void JPAEJOILPNH();
+
+	void AAOGPAHNNHK(NFFBAGPNLOF FLFDCHOOANI);
+
+	void KJIKBJOPADB(Action<Exception> AKKLOFIIDKE);
+
+	IBNIPDLJNJP PIHMDJCIJOG();
+
+	void EAALKIIMEHK(PCIINAAEJCL PFLGFEHHHDO);
+
+	void OIDGFPIENGH(Action<IABCJINPGJE> MGCKAAFJNKF);
+
+	bool FAJGLFIGNEJ(KAPDDFHCLLF PHCHPJFAKBB);
+
+	void BFDANJGANNM(StageBattle MBCFHKCBIEH, StageOther AKBBDBGCBGD);
+
+	void BLFPGCKKFLE(StageBattle LJCJKHOPPEL, StageOther AKBBDBGCBGD);
+
+	void GGMBBFPLMHH();
+
+	void PKLCIDMAGMO();
+
+	void OFCHJEBIIKP();
+
+	void Start();
+
+	void GCOIBHGFMOC();
+
+	void Update();
+
+	bool ABHFEEKFBIH(KAPDDFHCLLF PHCHPJFAKBB);
+
+	void NMMPIBKFIDE(NBCOP OBAIPGKGPAH);
+
+	PCIINAAEJCL NCHAOPMPIGE();
+
+	void IJMGEPACICN();
+}

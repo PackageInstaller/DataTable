@@ -1,0 +1,3 @@
+public class MNBINGJAOEC : global::BPFEJBKFNEL<KKJJKAJPACE>
+{
+}

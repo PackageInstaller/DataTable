@@ -1,0 +1,8 @@
+public struct NBFMONGFLMD
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public int ACABKJKHFCH;
+}

@@ -1,0 +1,12 @@
+public struct NECFFJCAMPN
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int EJHJDLJEOOM;
+
+	public int HOBCBDGNONA;
+
+	public int MFDDJAIAONJ;
+
+	public OGLGGHCHOLG FAHCDBGEAKH;
+}

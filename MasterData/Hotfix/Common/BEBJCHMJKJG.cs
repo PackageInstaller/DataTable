@@ -1,0 +1,10 @@
+public struct BEBJCHMJKJG
+{
+	public uint EKNFKEKBCBK;
+
+	public int IMCLHANGPAJ;
+
+	public OGLGGHCHOLG NCHPJCAHFPK;
+
+	public OGLGGHCHOLG JLHMKBPLDGB;
+}

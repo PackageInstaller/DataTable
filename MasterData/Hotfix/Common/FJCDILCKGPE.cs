@@ -1,0 +1,6 @@
+public struct FJCDILCKGPE
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public IJCIEHIIDLB MDOEPDEILIN;
+}

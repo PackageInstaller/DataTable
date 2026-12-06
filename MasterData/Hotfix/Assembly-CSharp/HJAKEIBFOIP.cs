@@ -1,0 +1,8 @@
+public struct HJAKEIBFOIP(uint GLMHFKJLMDP, uint MFEDIPDEJIO, uint HIHOPLBLHGM)
+{
+	public uint OMPKIALFHKL = GLMHFKJLMDP;
+
+	public uint GEHDGIPELJC = MFEDIPDEJIO;
+
+	public uint MGHHIKEPMBM = HIHOPLBLHGM;
+}

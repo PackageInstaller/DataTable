@@ -1,0 +1,19 @@
+using System.Collections.Generic;
+
+public class MADFMPNCKHF : LNMHJAHPIAE
+{
+	private void FFBMNJKKICC()
+	{
+		FGBKLDGJDIJ.DNPCPKHLBGE.KPOBJBNKLJP();
+	}
+
+	public MADFMPNCKHF(GFFCHMAEOHN ACAPFEHHJGN)
+		: base(ACAPFEHHJGN)
+	{
+	}
+
+	public override void JKKGALGKGDB(in List<IHOLFPCHAGL> OFFIIEPHGHO)
+	{
+		OFFIIEPHGHO.Add(new KDKMGKGJMEC(AMGPMBCLBIO.TrackQuest, OAFLPPPGJKF.Down, FFBMNJKKICC));
+	}
+}

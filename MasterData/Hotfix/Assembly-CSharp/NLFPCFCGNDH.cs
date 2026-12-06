@@ -1,0 +1,12 @@
+public interface NLFPCFCGNDH
+{
+	void FALCDMCOLAO(bool KOIOGLNOFPH);
+
+	void IMMBAAMFMKB();
+
+	void CBNHIAGIGNK();
+
+	void OONPKLNIDAK();
+
+	void OHFINPJHGHO(bool LAPECPONGPF);
+}

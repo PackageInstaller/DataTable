@@ -1,0 +1,33 @@
+using UnityEngine;
+
+public class DOBJOEAACGM : NPIAGJKKNOD
+{
+	public Vector3 CBCJEDEKIHO => KFPGBENBMNM.DIMLPEDMIBI.EKJFIIHOJHE();
+
+	public Vector3 MENFAEGDEJF => KFPGBENBMNM.DIMLPEDMIBI.DACBCIOGCBL();
+
+	public DGDGLHGLCLC COAJIAIFHLN => KFPGBENBMNM.COAJIAIFHLN;
+
+	public Transform JKECPNIAEIG
+	{
+		get
+		{
+			if (KFPGBENBMNM == null)
+			{
+				return null;
+			}
+			return KFPGBENBMNM.DIMLPEDMIBI.FMFKPIGFEJD;
+		}
+	}
+
+	public bool HOAOCHJOAKC(out BDMBBEEBBJP KJOPGNCHDOD)
+	{
+		KJOPGNCHDOD = KFPGBENBMNM;
+		return true;
+	}
+
+	public DOBJOEAACGM(FCIFDACEPBE NMMILDIJDLE)
+		: base(NMMILDIJDLE)
+	{
+	}
+}

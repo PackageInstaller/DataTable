@@ -1,0 +1,126 @@
+using System;
+using System.Diagnostics;
+using GF2.Data;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+public sealed class ALPAJHCEDDK : global::LINLNMOMNGG<OOGCEMJDKHA>, IMessage<ALPAJHCEDDK>, IMessage, IEquatable<ALPAJHCEDDK>, IDeepCloneable<ALPAJHCEDDK>
+{
+	private static readonly MessageParser<ALPAJHCEDDK> MMNJJHHIGGP = new MessageParser<ALPAJHCEDDK>(() => new ALPAJHCEDDK());
+
+	public const int DLBKJPPCCOB = 1;
+
+	private static readonly FieldCodec<OOGCEMJDKHA> IKCNIGOHBDJ = FieldCodec.ForMessage(10u, OOGCEMJDKHA.IDHIIDONIOL);
+
+	private readonly RepeatedField<OOGCEMJDKHA> LOMMLHFDEBO = new RepeatedField<OOGCEMJDKHA>();
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ALPAJHCEDDK> IDHIIDONIOL => MMNJJHHIGGP;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor AJBGJDMNCDO => DungeonEnemyReflection.Descriptor.MessageTypes.get_Item(1);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.BGGABFNADFN => AJBGJDMNCDO;
+
+	[DebuggerNonUserCode]
+	public RepeatedField<OOGCEMJDKHA> MDOEPDEILIN => LOMMLHFDEBO;
+
+	[DebuggerNonUserCode]
+	public ALPAJHCEDDK Clone()
+	{
+		return new ALPAJHCEDDK(this);
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		return 0 + LOMMLHFDEBO.CalculateSize(IKCNIGOHBDJ);
+	}
+
+	public override RepeatedField<OOGCEMJDKHA> GHMPEKMPECH()
+	{
+		return MDOEPDEILIN;
+	}
+
+	[DebuggerNonUserCode]
+	public ALPAJHCEDDK()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ALPAJHCEDDK(ALPAJHCEDDK FAGMGGJEEDO)
+		: this()
+	{
+		LOMMLHFDEBO = FAGMGGJEEDO.LOMMLHFDEBO.Clone();
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ALPAJHCEDDK FAGMGGJEEDO)
+	{
+		if (FAGMGGJEEDO == null)
+		{
+			return false;
+		}
+		if (FAGMGGJEEDO == this)
+		{
+			return true;
+		}
+		if (!LOMMLHFDEBO.Equals(FAGMGGJEEDO.LOMMLHFDEBO))
+		{
+			return false;
+		}
+		return true;
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream PIDKCNDGKEF)
+	{
+		LOMMLHFDEBO.WriteTo(PIDKCNDGKEF, IKCNIGOHBDJ);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object FAGMGGJEEDO)
+	{
+		return Equals(FAGMGGJEEDO as ALPAJHCEDDK);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		return 1 ^ LOMMLHFDEBO.GetHashCode();
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ALPAJHCEDDK FAGMGGJEEDO)
+	{
+		if (FAGMGGJEEDO != null)
+		{
+			LOMMLHFDEBO.Add(FAGMGGJEEDO.LOMMLHFDEBO);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream NJLELAOLJLP)
+	{
+		uint num;
+		while ((num = NJLELAOLJLP.ReadTag()) != 0)
+		{
+			if (num != 10)
+			{
+				NJLELAOLJLP.SkipLastField();
+			}
+			else
+			{
+				LOMMLHFDEBO.AddEntriesFrom(NJLELAOLJLP, IKCNIGOHBDJ);
+			}
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return string.Empty;
+	}
+}

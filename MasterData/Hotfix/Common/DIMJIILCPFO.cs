@@ -1,0 +1,18 @@
+public interface DIMJIILCPFO
+{
+	void KKOEODNHGHI(int DHELIDOJAOP);
+
+	void HAEHGAGAGBM(long JJHIEGJDPCP, string IMBDBDFDNLH);
+
+	void LJIAGLOFMFN(string CIKJEHLNBCI = "");
+
+	void CFAGEAGKLIM<T>(T MJCKAFAFJCH) where T : struct, GKOJNOMLOKC;
+
+	void DIFICMPDBGI<T>(T MJCKAFAFJCH) where T : struct, GKOJNOMLOKC;
+
+	int NDEAONAHAOC(byte[] LCNHFANPFOA);
+
+	int ACLCJCKGFIN<T>(T MJCKAFAFJCH) where T : struct, GKOJNOMLOKC;
+
+	void FJIJNEPFJOL();
+}

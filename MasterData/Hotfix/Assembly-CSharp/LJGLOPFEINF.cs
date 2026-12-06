@@ -1,0 +1,44 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LJGLOPFEINF
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Image FOCKCAOHMBF;
+
+	public LJGLOPFEINF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		FOCKCAOHMBF = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_OutfitCollectionGrade");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void DLLKBLONLCE(uint JJDBINEHHEK)
+	{
+		PBOAHFAGLBP dataById = LKPKEOCIFAI.AJHIBKPAOCD.GetDataById(JJDBINEHHEK);
+		JPABPGHLFBM dataById2 = LKPKEOCIFAI.MHBLLECOAOF.GetDataById(dataById.BELBBODPENA);
+		DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(590005, JJDBINEHHEK);
+		FOCKCAOHMBF.sprite = APCFNMEIDEM.OOIALDOLBOF(dataById2.EKDFJJFFLFP);
+	}
+}

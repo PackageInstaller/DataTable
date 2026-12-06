@@ -1,0 +1,50 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class JHKPIDPMLGL : global::ILIPKMFINDP<FHKNLCALJCN.CIBDPHHAGOF>
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton BHMBNPHKLKN;
+
+	public JHKPIDPMLGL(RectTransform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	protected override void OHDNOGJGOEC(FHKNLCALJCN.CIBDPHHAGOF OLPJCDCCCHI)
+	{
+		switch (OLPJCDCCCHI)
+		{
+		case FHKNLCALJCN.CIBDPHHAGOF.GoodsList:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(826056);
+			break;
+		case FHKNLCALJCN.CIBDPHHAGOF.PurchaseHistory:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(826055);
+			break;
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+	}
+}

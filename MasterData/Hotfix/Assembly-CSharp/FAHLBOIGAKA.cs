@@ -1,0 +1,8 @@
+public struct FAHLBOIGAKA(long OJIOAGFFKHB, uint GJLKHGAMFCF, uint EHBKGIFJMGB)
+{
+	public long GOABFOMAKED = OJIOAGFFKHB;
+
+	public uint BOHJCMEPBHO = GJLKHGAMFCF;
+
+	public uint HGBFLAPDKOG = EHBKGIFJMGB;
+}

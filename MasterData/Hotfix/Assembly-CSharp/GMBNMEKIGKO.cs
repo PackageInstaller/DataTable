@@ -1,0 +1,34 @@
+public class GMBNMEKIGKO : OJGDKOKJOID
+{
+	private readonly string CNBMGONANMF;
+
+	public override bool GHMDAAPAMHM => true;
+
+	public override void DGFCIHCNDKP()
+	{
+		base.DGFCIHCNDKP();
+		if (FGHIOHCPJCF is MNLCOEFAPKJ { EBIOPCOGKMC: var eBIOPCOGKMC })
+		{
+			OOEDOMCFFAM oOEDOMCFFAM = eBIOPCOGKMC?.JKBFIAPPDKF;
+			if (oOEDOMCFFAM != null && FGHIOHCPJCF.JILALONNJLE is GCDEMCOHMAH gCDEMCOHMAH)
+			{
+				gCDEMCOHMAH.PADJHECFOCO(oOEDOMCFFAM, CNBMGONANMF, new PMOFCMNLOIB(false, 1f, false, null, 0u, false), out var _);
+			}
+		}
+	}
+
+	public GMBNMEKIGKO(FOLIEOFGDCF HLENOEFFOKD, string CNBMGONANMF)
+		: base(HLENOEFFOKD, 0L)
+	{
+		this.CNBMGONANMF = CNBMGONANMF;
+	}
+
+	public override void Update()
+	{
+		base.Update();
+		if (CHOJAILHNIJ is HCMEGELGGDA hCMEGELGGDA && (hCMEGELGGDA.CIPDHFAMGLP || hCMEGELGGDA.LADOMFNPHAO))
+		{
+			CMDIPCEEPHO();
+		}
+	}
+}

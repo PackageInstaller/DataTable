@@ -1,0 +1,14 @@
+public abstract class ONHFANNBJPC : global::LEHDKCGLGDI<BDFKKLCPFGI, AKKFPAFPIJA, ICECBCKKIEI>
+{
+	public override void KHKKOIACPJF(BDFKKLCPFGI DMLAAAJAFLL)
+	{
+	}
+
+	public override void BNFHAFJAGEO(AKKFPAFPIJA MPAEEPBKAFK)
+	{
+	}
+
+	public override void HNPFKHLMMMD(BDFKKLCPFGI DMLAAAJAFLL)
+	{
+	}
+}

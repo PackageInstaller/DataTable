@@ -1,0 +1,8 @@
+public struct GHNOBDEPCDB
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG MBKPEFHIGHA;
+
+	public int HPMLIOLJFFH;
+}

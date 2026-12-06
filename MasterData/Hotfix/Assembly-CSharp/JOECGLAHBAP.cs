@@ -1,0 +1,37 @@
+using System;
+
+internal struct JOECGLAHBAP(int MKDADJAHLFC, int CMDHCAPOEDJ, int IGGPKDNEDOE, int FLPBGHJNCKL, int NIHLECCPOBD = 0) : IEquatable<JOECGLAHBAP>
+{
+	public int MKDADJAHLFC = MKDADJAHLFC;
+
+	public int CMDHCAPOEDJ = CMDHCAPOEDJ;
+
+	public int IGGPKDNEDOE = IGGPKDNEDOE;
+
+	public int FLPBGHJNCKL = FLPBGHJNCKL;
+
+	public int NIHLECCPOBD = NIHLECCPOBD;
+
+	public bool Equals(JOECGLAHBAP FAGMGGJEEDO)
+	{
+		if (MKDADJAHLFC == FAGMGGJEEDO.MKDADJAHLFC && CMDHCAPOEDJ == FAGMGGJEEDO.CMDHCAPOEDJ && IGGPKDNEDOE == FAGMGGJEEDO.IGGPKDNEDOE && FLPBGHJNCKL == FAGMGGJEEDO.FLPBGHJNCKL)
+		{
+			return NIHLECCPOBD == FAGMGGJEEDO.NIHLECCPOBD;
+		}
+		return false;
+	}
+
+	public override bool Equals(object BPNAMLNEDMJ)
+	{
+		if (BPNAMLNEDMJ is JOECGLAHBAP)
+		{
+			return Equals((JOECGLAHBAP)BPNAMLNEDMJ);
+		}
+		return false;
+	}
+
+	public override int GetHashCode()
+	{
+		return (((((((MKDADJAHLFC * 397) ^ CMDHCAPOEDJ) * 397) ^ IGGPKDNEDOE) * 397) ^ FLPBGHJNCKL) * 397) ^ NIHLECCPOBD;
+	}
+}

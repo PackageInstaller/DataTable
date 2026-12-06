@@ -1,0 +1,12 @@
+public class MNMOPKHDLME
+{
+	public bool BFEPAPJNADG;
+
+	public float BELDAPGMAEI;
+
+	public MNMOPKHDLME(bool BFEPAPJNADG, float BELDAPGMAEI)
+	{
+		this.BFEPAPJNADG = BFEPAPJNADG;
+		this.BELDAPGMAEI = BELDAPGMAEI;
+	}
+}

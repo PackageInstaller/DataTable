@@ -1,0 +1,12 @@
+using System;
+
+public interface PHGOAJEOCEM
+{
+	void FKOHOJPEOKB(string IHIJNGMLPPK);
+
+	void LEFEEHCOJEP(CCNAJFDBDHA NJMOPBODHLJ);
+
+	void KMHEJNGOEBK(Action EKKHGACDHMG);
+
+	void NMMJKOMMAJC();
+}

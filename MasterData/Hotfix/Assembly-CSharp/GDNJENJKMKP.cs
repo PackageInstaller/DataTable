@@ -1,0 +1,20 @@
+public enum GDNJENJKMKP
+{
+	Damage,
+	Cure,
+	ArmorDamage,
+	CoverDamage,
+	Attribute,
+	AddBuff,
+	UpdateBuff,
+	DisperseBuff,
+	BuffTime,
+	Repel,
+	KnockUp,
+	InterruptSkill,
+	CameraShake,
+	CreateSummon,
+	SoundField,
+	ChangeHatred,
+	Count
+}

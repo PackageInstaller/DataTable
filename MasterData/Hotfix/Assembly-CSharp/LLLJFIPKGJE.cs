@@ -1,0 +1,51 @@
+public class LLLJFIPKGJE : JFKCECHCMMP
+{
+	public int DBGOLOGCEBL;
+
+	public int DNKINNAGKKE;
+
+	public JHLACOJELLB FPMLBNIJPCJ;
+
+	public LLLJFIPKGJE(int MMFFNBMOIDG, int IMBDBDFDNLH, JHLACOJELLB PELKKCIGPIM)
+	{
+		DBGOLOGCEBL = MMFFNBMOIDG;
+		DNKINNAGKKE = IMBDBDFDNLH;
+		FPMLBNIJPCJ = PELKKCIGPIM;
+	}
+
+	public MKOACACMMOJ BKOOEELFODE(NOIBENINIII OLIOHPIGCIM, NOIBENINIII DKCCIKDMMLJ, CABOLFFPIPE JJKLPBJIONI, NBMOLDKLMIA EFJNAGEOFLA)
+	{
+		int num = DKCCIKDMMLJ.MFIOGNJJLCB.JOKJKBCBJAG(DBGOLOGCEBL);
+		bool flag = false;
+		switch (FPMLBNIJPCJ)
+		{
+		case JHLACOJELLB.Equal:
+			flag = num == DNKINNAGKKE;
+			break;
+		case JHLACOJELLB.Greater:
+			flag = num > DNKINNAGKKE;
+			break;
+		case JHLACOJELLB.Less:
+			flag = num < DNKINNAGKKE;
+			break;
+		case JHLACOJELLB.GreaterEqual:
+			flag = num >= DNKINNAGKKE;
+			break;
+		case JHLACOJELLB.LessEqual:
+			flag = num <= DNKINNAGKKE;
+			break;
+		case JHLACOJELLB.NotEaual:
+			flag = num != DNKINNAGKKE;
+			break;
+		default:
+			ICGIBJMKKJL.HCACLDKOOCC($"AttributeConditition 配置错误：{FPMLBNIJPCJ}");
+			break;
+		}
+		if (flag)
+		{
+			return MKOACACMMOJ.KPJMJDBIFAE;
+		}
+		string bOCLDIAIIEM = KOGHHNJMGHO.ALPNAACBMPL(PJJEJNAMPAL.CheckAttribute);
+		return new MKOACACMMOJ(LKGCPLHEDDK.AttributeCheckError, bOCLDIAIIEM);
+	}
+}

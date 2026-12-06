@@ -1,0 +1,20 @@
+public enum IHLAHMAKEGL
+{
+	DarKovVolumeTriggerSystem,
+	DarKovPresentStageSystem,
+	DarKovCutsceneSystem,
+	DarKovAVGSystem,
+	DarKovAoiAutoMoverSystem,
+	AISystem,
+	AOISystem,
+	AutoInteractionSystem,
+	BulletSystem,
+	DarKovFogVisibilitySystem,
+	ElementSystem,
+	ElementalGridSystem,
+	EntityUpdateSystem,
+	HUDSystem,
+	PhysicSystem,
+	TaskSystem,
+	Count
+}

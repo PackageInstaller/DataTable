@@ -1,0 +1,47 @@
+public struct PFOKKIECJCM
+{
+	public readonly bool NPIFCIFMACE;
+
+	public readonly bool EMCFOMBAIBG;
+
+	public int DNKINNAGKKE;
+
+	public bool PIAEMCBMDCH
+	{
+		get
+		{
+			if (!NPIFCIFMACE)
+			{
+				return !EMCFOMBAIBG;
+			}
+			return false;
+		}
+	}
+
+	public override string ToString()
+	{
+		return $"是否为表达式:{NPIFCIFMACE} 值:{DNKINNAGKKE.ToString()}";
+	}
+
+	public PFOKKIECJCM(string CDCBOFGHCKH, string MGFEPBABBCE = "#", int KAABCJHOAGA = 1)
+	{
+		if (CDCBOFGHCKH.DMILCPDEDKK(MGFEPBABBCE))
+		{
+			NPIFCIFMACE = true;
+			EMCFOMBAIBG = false;
+			DNKINNAGKKE = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(CDCBOFGHCKH.Substring(MGFEPBABBCE.Length, CDCBOFGHCKH.Length - MGFEPBABBCE.Length).BBIDCLOJABF());
+		}
+		else if (CDCBOFGHCKH.DMILCPDEDKK("&"))
+		{
+			EMCFOMBAIBG = true;
+			NPIFCIFMACE = false;
+			DNKINNAGKKE = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(CDCBOFGHCKH.Substring(MGFEPBABBCE.Length, CDCBOFGHCKH.Length - MGFEPBABBCE.Length).BBIDCLOJABF());
+		}
+		else
+		{
+			NPIFCIFMACE = false;
+			EMCFOMBAIBG = false;
+			DNKINNAGKKE = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(CDCBOFGHCKH.BBIDCLOJABF()) * KAABCJHOAGA;
+		}
+	}
+}

@@ -1,0 +1,12 @@
+public interface KDJLDLBJPBK
+{
+	IJEEMAOCCFE LJEEAADBLOF { get; }
+
+	PJMCJFAEDFP LMIIDBEPPIF { get; }
+
+	void GCOIBHGFMOC();
+
+	void CLGAGEKLBFG();
+
+	bool ELGOLLCIBLK(string LOFOELMBDBM, string OICLNGFHCKK = "");
+}

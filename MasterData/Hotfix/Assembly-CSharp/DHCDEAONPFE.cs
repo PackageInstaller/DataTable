@@ -1,0 +1,33 @@
+using UnityEngine;
+
+internal class DHCDEAONPFE : FEFMLDCIBJL
+{
+	public readonly uint JDIGIMPAKNJ;
+
+	public readonly Vector3 ENDCAJMJALL;
+
+	public readonly Vector3 INEFCDHNNDM;
+
+	public DHCDEAONPFE(uint BKKFAHBKMGN, uint BPOALLGDMBH, Vector3 GCPIBHIMNNP, Vector3 PPNKICEHMAO, uint JDCCNFNLBIP)
+		: base(BKKFAHBKMGN, JDCCNFNLBIP)
+	{
+		JDIGIMPAKNJ = BPOALLGDMBH;
+		ENDCAJMJALL = GCPIBHIMNNP;
+		INEFCDHNNDM = PPNKICEHMAO;
+	}
+
+	public override bool BKOOEELFODE(object LDEKBANOCEF, params uint[] OJNHCEHPAFK)
+	{
+		int num = DMAIBPDOCDD.BNNAOFANOEO.GMDNMDHMKPM;
+		if (JDIGIMPAKNJ != num)
+		{
+			return false;
+		}
+		Vector3 pLBJLNMMDCI = FONNPDOGBPC.IIDAPCCPAON();
+		if (DMAIBPDOCDD.CNEGNMJOJDI.CPFIKNHOLPH(ENDCAJMJALL, INEFCDHNNDM, pLBJLNMMDCI))
+		{
+			return base.BKOOEELFODE(LDEKBANOCEF);
+		}
+		return false;
+	}
+}

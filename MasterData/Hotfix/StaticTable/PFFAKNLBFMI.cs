@@ -1,0 +1,44 @@
+using System.ComponentModel;
+
+public enum PFFAKNLBFMI
+{
+	Dynamic_None,
+	[Description("承受的初始伤害")]
+	Dynamicpredamage,
+	[Description("承受的最终伤害")]
+	Dynamicpostdamage,
+	[Description("造成的初始治疗")]
+	Dynamicpreheal,
+	[Description("造成的最终治疗")]
+	Dynamicpostheal,
+	[Description("承受的最终稳态伤害")]
+	Dynamicpostsuppressdamage,
+	[Description("造成的最终稳态伤害")]
+	Dynamicmakesuppressdamage,
+	[Description("造成的最终伤害")]
+	Dynamicmakepostdamage,
+	[Description("上一次消耗的导染")]
+	Dynamicpotentialconsume,
+	[Description("承受的溢出稳态伤害")]
+	Dynamicoverflowdamage,
+	[Description("造成的溢出稳态伤害")]
+	Dynamicmakeoverflowdamage,
+	[Description("施法者给予的治疗溢出量")]
+	CasterPostHpOverflow,
+	[Description("承受者获得的治疗溢出量")]
+	ReceiverGetHpOverflow,
+	[Description("上次承伤值，特定刷新时机")]
+	Dynamicspecifylasthurtvalue,
+	[Description("造成的施加最终护盾值(不分类)")]
+	DynamicPostShieldhp,
+	[Description("造成的施加最终1类护盾值")]
+	DynamicPostShieldhp_1,
+	[Description("造成的施加最终2类护盾值")]
+	DynamicPostShieldhp_2,
+	[Description("造成的施加最终3类护盾值")]
+	DynamicPostShieldhp_3,
+	[Description("延迟伤害总上限值")]
+	Maxhurtrecord,
+	[Description("剩余未释放的伤害")]
+	Currenthurtrecord
+}

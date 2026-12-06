@@ -1,0 +1,121 @@
+using System;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using Lobby.World;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class BNOBLHEGPIF
+{
+	public AFLDDPJFLJD IMGOHLBEKFF;
+
+	public bool MEONIBBPMGI;
+
+	private Action<BNOBLHEGPIF> BBOLIGLOAOC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Animator KNLOEPNJDIK;
+
+	private RectTransform EPMPLPGCNAN;
+
+	private RectTransform BIKDNDBOLHC;
+
+	private Image LBHEJMDLBEI;
+
+	private RectTransform DFEBJPFIKOK;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private RectTransform PMGIGMFDFMD;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+		EPMPLPGCNAN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpNone");
+		BIKDNDBOLHC = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpAvatar");
+		LBHEJMDLBEI = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Chr");
+		DFEBJPFIKOK = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpSkinLcok");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		PMGIGMFDFMD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Selected");
+	}
+
+	public void PKBKGFGNFBL(AFLDDPJFLJD JKKGCLPPBLH, Action<BNOBLHEGPIF> JJKNCOLEFOO = null)
+	{
+		IMGOHLBEKFF = JKKGCLPPBLH;
+		BBOLIGLOAOC = JJKNCOLEFOO;
+		EPMPLPGCNAN.KJKHOEOBEPE(JKKGCLPPBLH == null);
+		BIKDNDBOLHC.KJKHOEOBEPE(JKKGCLPPBLH != null);
+		FFMKONOGMHJ.enabled = JKKGCLPPBLH != null;
+		if (JKKGCLPPBLH == null)
+		{
+			DFEBJPFIKOK.KJKHOEOBEPE(JLDANEKNAAH: false);
+			KOLLOHEBLOO(IEDFNEGOLPB: false);
+			return;
+		}
+		uint num = MonoSingleton<LobbyHelper>.IMEHFOJFKKB.ModelMgr.MBNJNCHOOPF();
+		PMGIGMFDFMD.KJKHOEOBEPE(JKKGCLPPBLH.NFNNCOGKONI == num);
+		MEONIBBPMGI = ((JKKGCLPPBLH.CICBJAGANKJ == 0 || Singleton<BJMKLHLNMJL>.Instance.FJMOFKDCHHI((uint)LGKMAACCKOO.LobbyCommanderClothes.GetHashCode(), JKKGCLPPBLH.CICBJAGANKJ) != 0) ? true : false);
+		DFEBJPFIKOK.KJKHOEOBEPE(!MEONIBBPMGI);
+		KOLLOHEBLOO(MEONIBBPMGI && Singleton<ELCLECKEIGP>.Instance.AHIGKKEDJBG(JKKGCLPPBLH.NFNNCOGKONI));
+		string cLPIBAHMDDP = ((Singleton<AccountNetCmdHandler>.Instance.INKHHLBJPNH() == CKAPHICAFCE.Male) ? JKKGCLPPBLH.CJJEJFLDNPN : JKKGCLPPBLH.OKCGNFOGGDO);
+		LBHEJMDLBEI.sprite = APCFNMEIDEM.KDGEMOJPHDK(cLPIBAHMDDP);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void KOLLOHEBLOO(bool IEDFNEGOLPB)
+	{
+		HDNOCBKKKCH.KJKHOEOBEPE(IEDFNEGOLPB);
+	}
+
+	public BNOBLHEGPIF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		FFMKONOGMHJ.HNHNMLLJGOI((GameObject PJIBLJBPEAO) =>
+		{
+			if (!MEONIBBPMGI)
+			{
+				PDOCNHDPILG.LMNJKPJOPIG(803004);
+			}
+			else
+			{
+				Singleton<ELCLECKEIGP>.Instance.AAAHGDJEIJJ(IMGOHLBEKFF.NFNNCOGKONI);
+				BBOLIGLOAOC?.Invoke(this);
+			}
+		});
+	}
+
+	[CompilerGenerated]
+	private void OGAPKIAGEHM(GameObject PJIBLJBPEAO)
+	{
+		if (!MEONIBBPMGI)
+		{
+			PDOCNHDPILG.LMNJKPJOPIG(803004);
+			return;
+		}
+		Singleton<ELCLECKEIGP>.Instance.AAAHGDJEIJJ(IMGOHLBEKFF.NFNNCOGKONI);
+		BBOLIGLOAOC?.Invoke(this);
+	}
+
+	public void OnSelect(bool GFDABLKFBKG)
+	{
+		FFMKONOGMHJ.interactable = !GFDABLKFBKG;
+	}
+
+	public void MHEEICBDOEE()
+	{
+		UnityEngine.Object.Destroy(IIOABMACGMK.gameObject);
+	}
+}

@@ -1,0 +1,59 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EKIPDHHDBOK
+{
+	private Action<EKIPDHHDBOK> ACAFANAFPJM;
+
+	public int LNPALEMIPEB;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text AEAEMNGPIFA;
+
+	private GFButton FFMKONOGMHJ;
+
+	public void PKBKGFGNFBL(int KCNEMJOFANK, Action<EKIPDHHDBOK> ACAFANAFPJM)
+	{
+		AEAEMNGPIFA.text = $"{KCNEMJOFANK / 60}MIN";
+		this.ACAFANAFPJM = ACAFANAFPJM;
+		LNPALEMIPEB = KCNEMJOFANK;
+	}
+
+	public EKIPDHHDBOK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = MHACCJMAHDA;
+	}
+
+	public void ABDJHMBFMBN(bool NGADOECMJMP)
+	{
+		FFMKONOGMHJ.interactable = NGADOECMJMP;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void MHACCJMAHDA(GameObject PJIBLJBPEAO)
+	{
+		ACAFANAFPJM(this);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		AEAEMNGPIFA = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Time");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+	}
+}

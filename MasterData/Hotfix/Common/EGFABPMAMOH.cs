@@ -1,0 +1,100 @@
+using System.Runtime.CompilerServices;
+using GF2.Battle.Meta;
+using GF2.FixedMath;
+
+[IEODEIBLCDF(CEHLJPFLKEE.OnRoleHurt)]
+internal class EGFABPMAMOH : ENBCHGELAGL, PNCLCHPNGBI, HHDOMPHJFKI, GBJHBJKJCKL, MHENBDMLMAE
+{
+	public ulong AIEENGEABHG;
+
+	public int DKHBOGAMFFE;
+
+	public ulong NFFKJPBFJEF;
+
+	public int MCECGOJNAPA;
+
+	[CompilerGenerated]
+	private int HIJLDIHPFFF__BackingField;
+
+	public bool FBNGPDLOGJI;
+
+	public int JCCIOMCKNOH;
+
+	public fix64 PGHDMHHPBCD;
+
+	public StageSide AANCIBBGIIP;
+
+	public int HCJPPENCLFB;
+
+	public int AGOJPOMBPDK;
+
+	public bool BPDEODGLJGD;
+
+	public bool KHBFGJKIODL;
+
+	public int EAMBKEOEAOB;
+
+	public EBHEIOBDAML EBHEIOBDAML;
+
+	public GGDHJOHFDPA AOLNEMEDBHL;
+
+	public int PNJBKICKDLH
+	{
+		[CompilerGenerated]
+		get
+		{
+			return HIJLDIHPFFF__BackingField;
+		}
+		[CompilerGenerated]
+		set
+		{
+			HIJLDIHPFFF__BackingField = value;
+		}
+	}
+
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.OnRoleHurt;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK, Unique GEEIOAEFEIG, ulong ECHDFDEMOHA, int CPGODOAFLFF, ulong COMOPPJNCBP, int JDIOPLGDMBD, int JKJFFNKCNIF, bool DFOHHLDOJHC, int LNMBPJHDCHD, StageSide PAAHLLJAPNI, int FGBALLEPPIP, int LKJJDDCIOML, bool HMBKNFKJHPD = false, bool JPHLPGNFDMP = false)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = GEEIOAEFEIG;
+		AIEENGEABHG = ECHDFDEMOHA;
+		DKHBOGAMFFE = CPGODOAFLFF;
+		NFFKJPBFJEF = COMOPPJNCBP;
+		MCECGOJNAPA = JDIOPLGDMBD;
+		PNJBKICKDLH = JKJFFNKCNIF;
+		FBNGPDLOGJI = DFOHHLDOJHC;
+		JCCIOMCKNOH = LNMBPJHDCHD;
+		AANCIBBGIIP = PAAHLLJAPNI;
+		HCJPPENCLFB = FGBALLEPPIP;
+		AGOJPOMBPDK = LKJJDDCIOML;
+		BPDEODGLJGD = HMBKNFKJHPD;
+		KHBFGJKIODL = JPHLPGNFDMP;
+	}
+
+	public override void Clear()
+	{
+		base.Clear();
+		AIEENGEABHG = 0uL;
+		DKHBOGAMFFE = 0;
+		NFFKJPBFJEF = 0uL;
+		MCECGOJNAPA = 0;
+		PNJBKICKDLH = 0;
+		FBNGPDLOGJI = false;
+		JCCIOMCKNOH = 0;
+		AANCIBBGIIP = StageSide.NAN;
+		HCJPPENCLFB = 0;
+		AGOJPOMBPDK = 0;
+		BPDEODGLJGD = false;
+		KHBFGJKIODL = false;
+		EBHEIOBDAML = EBHEIOBDAML.None;
+		AOLNEMEDBHL = default;
+		PGHDMHHPBCD = default;
+		EAMBKEOEAOB = 0;
+	}
+
+	public override string NKJBPLGIDKM()
+	{
+		return $"[Sender:{PGLIFEADPLM.BitId}],[Receiver:{CJFMKBOELMI.BitId}],[AbilityTag:{AIEENGEABHG}]," + $"[AbilityId:{DKHBOGAMFFE}],[BuffType:{NFFKJPBFJEF}],[BuffId:{MCECGOJNAPA}],[ElementType:{PNJBKICKDLH}]," + $"[IsCrit:{FBNGPDLOGJI}],[Delta:{JCCIOMCKNOH}],[MakerSide:{AANCIBBGIIP}],[UniqueId:{HCJPPENCLFB}]," + $"[WeaponType:{AGOJPOMBPDK}],[HasCoverResist:{BPDEODGLJGD}],[HealReverse:{KHBFGJKIODL}]";
+	}
+}

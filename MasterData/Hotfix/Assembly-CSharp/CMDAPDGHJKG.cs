@@ -1,0 +1,8 @@
+public interface CMDAPDGHJKG
+{
+	HOMOEOCDEBP DHIHBJODJLA();
+
+	void JPNOPOCODEK();
+
+	void FGJBANIBOHB();
+}

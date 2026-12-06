@@ -1,0 +1,88 @@
+using System;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LJLDOLPHPPP
+{
+	public PICCAADLCED FOBCKJFECND;
+
+	private Action<LJLDOLPHPPP> BBOLIGLOAOC;
+
+	public int JFDBEBMJNEE;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton KMLOIEHOADE;
+
+	private Animator JINPKGHJDFA;
+
+	private Image OLLHFPJANGP;
+
+	private RectTransform NDKDJMEBOGA;
+
+	[CompilerGenerated]
+	private void OGAPKIAGEHM(GameObject PJIBLJBPEAO)
+	{
+		BBOLIGLOAOC?.Invoke(this);
+	}
+
+	public void NKKEJDKGIKJ(bool GFDABLKFBKG)
+	{
+		KMLOIEHOADE.interactable = !GFDABLKFBKG;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		KMLOIEHOADE = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChessGuideDetaillsListItem");
+		JINPKGHJDFA = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_ChessGuideDetaillsListItem");
+		OLLHFPJANGP = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Head");
+		NDKDJMEBOGA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_New");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void MLHFPCCOMFM(bool OLNJLCGMCGL)
+	{
+		JINPKGHJDFA.SetBool("Lock", OLNJLCGMCGL);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, PICCAADLCED DMLAAAJAFLL, Action<LJLDOLPHPPP> JJKNCOLEFOO)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		FOBCKJFECND = DMLAAAJAFLL;
+		BBOLIGLOAOC = JJKNCOLEFOO;
+		OLLHFPJANGP.sprite = DLPLGNHPJKE.EKNGEJOEJBB(FOBCKJFECND.IHCHOJFOAAJ);
+		DCLHIBHKHKB.text = FOBCKJFECND.LOFOELMBDBM.EFBNCCHMFCE;
+		MKHOMKGKKHK(KNFEIEGADEF: false);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public LJLDOLPHPPP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		KMLOIEHOADE.HNHNMLLJGOI((GameObject PJIBLJBPEAO) =>
+		{
+			BBOLIGLOAOC?.Invoke(this);
+		});
+	}
+
+	public void MKHOMKGKKHK(bool KNFEIEGADEF)
+	{
+		NDKDJMEBOGA.KJKHOEOBEPE(KNFEIEGADEF);
+	}
+}

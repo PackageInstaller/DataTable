@@ -1,0 +1,6 @@
+public struct BMONOANPHPA
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+
+	public OGLGGHCHOLG HLEBMFPLKGE;
+}

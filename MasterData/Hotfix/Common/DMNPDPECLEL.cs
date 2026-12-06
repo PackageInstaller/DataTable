@@ -1,0 +1,4 @@
+public struct DMNPDPECLEL
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

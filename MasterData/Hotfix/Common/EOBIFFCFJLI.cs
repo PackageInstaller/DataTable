@@ -1,0 +1,4 @@
+public struct EOBIFFCFJLI
+{
+	public CEPAJMMKMGH NDLNINNCHLP;
+}

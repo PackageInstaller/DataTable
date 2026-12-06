@@ -1,0 +1,6 @@
+public interface JFFGIDKLPOF
+{
+	int BJHIGAPDGBP { get; }
+
+	void CINCEPAENNM(object KLEKEKBHFIK, NJEHENANDJI IPPKNICKMLE);
+}

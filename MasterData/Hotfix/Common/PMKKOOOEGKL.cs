@@ -1,0 +1,57 @@
+internal class PMKKOOOEGKL : NBHGBMOLMBH, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	protected override void FJMPDHPGCLH()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<KLKJBBMLDCI>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, CLEHACFJAFN(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public override string JBGCBJKFMMD(JHIPCCLDIPC JGKAHBPHPFO)
+	{
+		return "延迟稳态崩溃恢复";
+	}
+
+	public KLKJBBMLDCI CLEHACFJAFN(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new KLKJBBMLDCI
+		{
+			NDLNINNCHLP = LBMDIGEHIGH(MLJAAIOBKGA)
+		};
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 23;
+		/*Error near IL_0004: Read out of bounds.*/;
+	}
+
+	protected override PJMGLJMCBAL AAEKKHJGJPG()
+	{
+		return PJMGLJMCBAL.DelaySuppressRecover;
+	}
+
+	protected void KDDHKNKGMEJ(in KLKJBBMLDCI HPNGLGIGKNE, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in HPNGLGIGKNE.NDLNINNCHLP, MLJAAIOBKGA);
+	}
+}

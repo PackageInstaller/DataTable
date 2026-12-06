@@ -1,0 +1,6 @@
+public struct EBAJPPFHDKM
+{
+	public KECDGOEIGAL NDLNINNCHLP;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+}

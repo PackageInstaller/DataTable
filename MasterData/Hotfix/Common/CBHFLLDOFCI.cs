@@ -1,0 +1,16 @@
+public struct CBHFLLDOFCI
+{
+	public int LLEPEIHMGFO;
+
+	public EDJAKPLCBOF JJEIJPAPPME;
+
+	public int IJNFOGCCCBH;
+
+	public bool OCIOBMEDLEB;
+
+	public OLDDNFCCPKO OGBLPOGMMJM;
+
+	public int IGGCGCNCHBD;
+
+	public CGLHEAGFNGC IDHPFBOAFPG;
+}

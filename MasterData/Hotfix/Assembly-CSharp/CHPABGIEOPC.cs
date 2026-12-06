@@ -1,0 +1,53 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using GF2.UI;
+using SuperScrollView;
+
+public class CHPABGIEOPC : LHBAPFDOGEF
+{
+	protected override SuperGridScrollerController NOEIKDNGCCF()
+	{
+		return BPLLFLAGILB.HGILCMFLJDC();
+	}
+
+	protected override void GMEFNBIMCGK(LoopGridViewItem OIAPNLFMIFI)
+	{
+		HEOOLOIGJID iMBDBDFDNLH = new HEOOLOIGJID(OIAPNLFMIFI.HEBBAPGFALO);
+		OIAPNLFMIFI.DMLAAAJAFLL = iMBDBDFDNLH;
+	}
+
+	protected override void DGJBJBDPNMD(List<uint> IMLHJMNMDNG)
+	{
+		OFKKIJKFKDA dataById = LKPKEOCIFAI.EGFIDGNJPGB.GetDataById(61L);
+		for (int i = 0; i < dataById.BJHIGAPDGBP.Count; i++)
+		{
+			OIJFLKHENML dataById2 = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(dataById.BJHIGAPDGBP[i]);
+			if (dataById2 != null)
+			{
+				IPLKCKKPEBM dataById3 = LKPKEOCIFAI.CIIMGBJJPDD.GetDataById(PLNOKHGIEKN.HFKGKBDACPP((LGKMAACCKOO)dataById2.PAPJDGEPNMB, dataById2.IHCHOJFOAAJ));
+				if (dataById3 != null && HOMJKCMHFCE.LCKCNCHCODK(dataById3.IHCHOJFOAAJ, HOMJKCMHFCE.AMIMOHLAOML.WeaponModSkin) && !dataById3.KOFHBELEBAE && (GGFKMNJJDLE == 0 || GGFKMNJJDLE == dataById3.PIBBACCGMAL) && (!dataById3.BDOACHPHOKE || Singleton<NHMFHBPOCJF>.Instance.IEMBEHPHOOG((uint)dataById2.PAPJDGEPNMB, dataById3.IHCHOJFOAAJ)))
+				{
+					BHBKBMJLPOC.Add(dataById2.IHCHOJFOAAJ);
+				}
+			}
+		}
+	}
+
+	protected override global::KKOINPFMOIF<uint> FCMKOPGAECE()
+	{
+		global::KKOINPFMOIF<uint> kKOINPFMOIF = new global::KKOINPFMOIF<uint>();
+		kKOINPFMOIF.OMFFJCOCGIF(new KGFMBMOLMIJ());
+		kKOINPFMOIF.OMFFJCOCGIF(new HHLHNHODOKE());
+		return kKOINPFMOIF;
+	}
+
+	protected override void LONFKADMIAH(int JFDBEBMJNEE, LoopGridViewItem OIAPNLFMIFI)
+	{
+		if (OIAPNLFMIFI.DMLAAAJAFLL is HEOOLOIGJID hEOOLOIGJID)
+		{
+			hEOOLOIGJID.PKBKGFGNFBL(AEHOBKJIEPP.get_Item(JFDBEBMJNEE));
+			hEOOLOIGJID.OCJHPGDFPFE(AEHOBKJIEPP.get_Item(JFDBEBMJNEE) == LLJFBGEOGHE);
+			hEOOLOIGJID.BIAOPJMJOEO(CFHIPHDPNFF);
+		}
+	}
+}

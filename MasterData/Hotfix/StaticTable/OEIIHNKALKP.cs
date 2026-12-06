@@ -1,0 +1,34 @@
+using GF2.Data;
+
+public class OEIIHNKALKP
+{
+	public readonly bool LOILLEENKPO;
+
+	public readonly DevelopProperty JCJFNEAEIDM;
+
+	public readonly DevelopProperty JAONGHCNHNL;
+
+	public readonly DevelopProperty DPCNHDOICNN;
+
+	public readonly DevelopProperty KCEBDOHHEPH;
+
+	public readonly int PEMLBHGDGNI;
+
+	public readonly int MDKMLFBKAHH;
+
+	public OEIIHNKALKP(string[] ODFJMDIFLHB)
+	{
+		LOILLEENKPO = ODFJMDIFLHB.Length == 6;
+		if (!LOILLEENKPO)
+		{
+			NKPCJIMOOLG.NHADPLDNKPF("配指错误的属性条件！");
+			return;
+		}
+		JCJFNEAEIDM = ODFJMDIFLHB[0].FGGNFGFHFCG();
+		JAONGHCNHNL = ODFJMDIFLHB[1].FGGNFGFHFCG();
+		DPCNHDOICNN = ODFJMDIFLHB[2].FGGNFGFHFCG();
+		KCEBDOHHEPH = ODFJMDIFLHB[3].FGGNFGFHFCG();
+		PEMLBHGDGNI = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(ODFJMDIFLHB[4].BBIDCLOJABF());
+		MDKMLFBKAHH = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(ODFJMDIFLHB[5].BBIDCLOJABF());
+	}
+}

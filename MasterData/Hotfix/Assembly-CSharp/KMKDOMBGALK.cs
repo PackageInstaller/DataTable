@@ -1,0 +1,10 @@
+internal interface KMKDOMBGALK
+{
+	bool MEPEJJFPMLJ { get; }
+
+	void IMEPJLNLACH();
+
+	void OAOIIJMJILL(EEPFACLAADJ PCINPFGPMMK);
+
+	void LBKGANCGOOB();
+}

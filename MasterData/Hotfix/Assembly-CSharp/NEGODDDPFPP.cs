@@ -1,0 +1,71 @@
+using System;
+using System.Collections.Generic;
+
+public static class NEGODDDPFPP
+{
+	private static readonly Dictionary<uint, HHPKDEMOEGM> DBOFBIELGCC;
+
+	private static readonly Dictionary<string, HHPKDEMOEGM> ELKADEFCCNK;
+
+	public static bool NKELJAFCIED(uint OMDPMFDBGBO, string OBPFFNOFNIO, out HHPKDEMOEGM BOEELJBBKPE)
+	{
+		BOEELJBBKPE = null;
+		if (OMDPMFDBGBO != 0 && DBOFBIELGCC.TryGetValue(OMDPMFDBGBO, out BOEELJBBKPE))
+		{
+			return true;
+		}
+		if (!string.IsNullOrEmpty(OBPFFNOFNIO))
+		{
+			return ELKADEFCCNK.TryGetValue(OBPFFNOFNIO, out BOEELJBBKPE);
+		}
+		return false;
+	}
+
+	public static void HBADCEFODGB(uint NDJODELPCEN, string OBPFFNOFNIO, HHPKDEMOEGM BOEELJBBKPE)
+	{
+		if (BOEELJBBKPE != null)
+		{
+			DBOFBIELGCC.set_Item(NDJODELPCEN, BOEELJBBKPE);
+			if (!string.IsNullOrEmpty(OBPFFNOFNIO))
+			{
+				ELKADEFCCNK.set_Item(OBPFFNOFNIO, BOEELJBBKPE);
+			}
+		}
+	}
+
+	public static void HBADCEFODGB(HLMIIOLGMIA OMDPMFDBGBO, HHPKDEMOEGM BOEELJBBKPE)
+	{
+		HBADCEFODGB((uint)OMDPMFDBGBO, OMDPMFDBGBO.ToString(), BOEELJBBKPE);
+	}
+
+	public static HHPKDEMOEGM BGBEDMMLGBD()
+	{
+		if (DBOFBIELGCC.TryGetValue(0u, out var value))
+		{
+			return value;
+		}
+		return null;
+	}
+
+	static NEGODDDPFPP()
+	{
+		DBOFBIELGCC = new Dictionary<uint, HHPKDEMOEGM>();
+		ELKADEFCCNK = new Dictionary<string, HHPKDEMOEGM>(StringComparer.OrdinalIgnoreCase);
+		JDBGINCCKAM bOEELJBBKPE = new JDBGINCCKAM();
+		HBADCEFODGB(HLMIIOLGMIA.OpenQuestUi, new MDAHJEFLDCO());
+		HBADCEFODGB(HLMIIOLGMIA.None, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.RemoveItem, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.UnlockCharacter, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.OpenStoreUi, new FBJKBFJFFGL());
+		HBADCEFODGB(HLMIIOLGMIA.EquipSp, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.TeleportLevel, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.SpawnEnemy, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.RemoveEnemy, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.GiveReward, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.ResetLevel, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.CastSkill, new PBMNKFMICKF());
+		HBADCEFODGB(HLMIIOLGMIA.PlayTimeline, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.SwitchIobjState, bOEELJBBKPE);
+		HBADCEFODGB(HLMIIOLGMIA.OpenSubmitUi, new BEEAHHCAJJL());
+	}
+}

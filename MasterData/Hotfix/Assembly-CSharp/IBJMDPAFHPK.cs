@@ -1,0 +1,4 @@
+public interface IBJMDPAFHPK
+{
+	void OLFCLGNCLAO(FPFBJGCLBPG CKCCKKHKBOL);
+}

@@ -1,0 +1,12 @@
+public struct JGFMMHNHALO
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public int GLBLMGBGLAB;
+
+	public int CFKGHJHDNIC;
+
+	public int BOPAOKKIPMD;
+
+	public OGLGGHCHOLG JEBKNLNLDKK;
+}

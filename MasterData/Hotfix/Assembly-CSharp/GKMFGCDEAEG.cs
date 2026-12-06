@@ -1,0 +1,127 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GKMFGCDEAEG : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	public class IGGFIDCFBBO
+	{
+		public KCGABDGICPG MHGMCHFCNEC;
+
+		public MFNFLIEADHP LNMMGEBFIAF;
+
+		public DALANANJKPD ECHMEODICMO;
+
+		public IGGFIDCFBBO(KCGABDGICPG LCKIJLBGJKO, MFNFLIEADHP AIEEOHNGEGG, DALANANJKPD AEIHLNILLBN)
+		{
+			MHGMCHFCNEC = LCKIJLBGJKO;
+			LNMMGEBFIAF = AIEEOHNGEGG;
+			ECHMEODICMO = AEIHLNILLBN;
+		}
+	}
+
+	private IGGFIDCFBBO GADOOBILDBI;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text MDPHBEDHNFI;
+
+	private Button GDAFPBPJKPG;
+
+	private Button GLPJIOOPPGJ;
+
+	private Button MDOKDHOMPNJ;
+
+	private Text DCMBJCNLOPN;
+
+	private Image FDICMEEPPGO;
+
+	private Text EHMNJHLPHFP;
+
+	protected override void CADMIGPKNIM()
+	{
+		base.CADMIGPKNIM();
+		BLNADMDHGNK();
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		EAIELJDFLDI();
+		Singleton<MGAKAMGODCN>.Instance.NKJAOHCBLMB(GADOOBILDBI.MHGMCHFCNEC.IHCHOJFOAAJ, 1);
+		Singleton<MGAKAMGODCN>.Instance.MKPLCENMLFM(Singleton<MGAKAMGODCN>.Instance.DFONBLHDGMM() + 1);
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		base.FALCDMCOLAO();
+	}
+
+	public GKMFGCDEAEG(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+		GADOOBILDBI = BLBAOLKJKLI.CEGOMBCLFEM as IGGFIDCFBBO;
+	}
+
+	private void EAIELJDFLDI()
+	{
+		GDAFPBPJKPG.HNHNMLLJGOI(PMFPKGHKKNI);
+		MDOKDHOMPNJ.HNHNMLLJGOI(PMFPKGHKKNI);
+		GLPJIOOPPGJ.HNHNMLLJGOI(PMFPKGHKKNI);
+	}
+
+	private void PMFPKGHKKNI(GameObject PJIBLJBPEAO)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		((short[])/*Error near IL_0004: Stack underflow*/)[/*Error near IL_0004: Stack underflow*/] = 8;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected override void HEIOIBOCHLK()
+	{
+		base.HEIOIBOCHLK();
+		BLNADMDHGNK();
+	}
+
+	private void BLNADMDHGNK()
+	{
+		if (GADOOBILDBI != null && GADOOBILDBI.MHGMCHFCNEC != null)
+		{
+			Singleton<MGAKAMGODCN>.Instance.PIFFEFJBIBL((int)GADOOBILDBI.MHGMCHFCNEC.IHCHOJFOAAJ, 1);
+			FDICMEEPPGO.sprite = APCFNMEIDEM.DJPIJMGCPPB("RecentActivitie/" + GADOOBILDBI.MHGMCHFCNEC.DFDMCFCONIB);
+			MDPHBEDHNFI.text = GADOOBILDBI.MHGMCHFCNEC.CLMEOFDNOGP.EFBNCCHMFCE;
+			DCMBJCNLOPN.text = GADOOBILDBI.MHGMCHFCNEC.IMDKAHOPCPC.EFBNCCHMFCE;
+			EHMNJHLPHFP.text = GADOOBILDBI.MHGMCHFCNEC.JCCADHNHNNC.EFBNCCHMFCE;
+		}
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+		GDAFPBPJKPG = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Close");
+		GLPJIOOPPGJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_BtnGoto");
+		MDOKDHOMPNJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_GrpClose");
+		DCMBJCNLOPN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Desc");
+		FDICMEEPPGO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_Bg");
+		EHMNJHLPHFP = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Open");
+	}
+
+	protected override void IMMBAAMFMKB(bool CEHPAIFMFEJ)
+	{
+		base.IMMBAAMFMKB(CEHPAIFMFEJ);
+		BLNADMDHGNK();
+	}
+}

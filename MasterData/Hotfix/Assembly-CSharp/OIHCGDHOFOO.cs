@@ -1,0 +1,179 @@
+using System.Runtime.CompilerServices;
+
+public class OIHCGDHOFOO : HCMEGELGGDA
+{
+	[CompilerGenerated]
+	private KPJEMJMDFLI AJMGAPFJMAI__BackingField;
+
+	[CompilerGenerated]
+	private readonly bool IMKJFJADOLN__BackingField;
+
+	[CompilerGenerated]
+	private readonly uint IPELGMLIEPD__BackingField;
+
+	[CompilerGenerated]
+	private readonly uint KMFDFGCLFKL__BackingField;
+
+	[CompilerGenerated]
+	private readonly HCMEGELGGDA COFAFHNIGIJ__BackingField;
+
+	[CompilerGenerated]
+	private HCMEGELGGDA NAFLOMNHCJG__BackingField;
+
+	[CompilerGenerated]
+	private readonly PEKEJOKLNKD DJMMBMGHEDI__BackingField;
+
+	private uint KAHDBLJILMJ;
+
+	public KPJEMJMDFLI HAFNBBGCHFJ
+	{
+		[CompilerGenerated]
+		get
+		{
+			return AJMGAPFJMAI__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			AJMGAPFJMAI__BackingField = value;
+		}
+	}
+
+	public override bool MLAHCNOFMJH
+	{
+		[CompilerGenerated]
+		get
+		{
+			return IMKJFJADOLN__BackingField;
+		}
+	}
+
+	public override uint FHLLOFEAJDN
+	{
+		[CompilerGenerated]
+		get
+		{
+			return IPELGMLIEPD__BackingField;
+		}
+	}
+
+	public override uint HJAMBANEMFE
+	{
+		[CompilerGenerated]
+		get
+		{
+			return KMFDFGCLFKL__BackingField;
+		}
+	}
+
+	public HCMEGELGGDA KJHHMPMPNLN
+	{
+		[CompilerGenerated]
+		get
+		{
+			return COFAFHNIGIJ__BackingField;
+		}
+	}
+
+	public HCMEGELGGDA CAHMGKCBHIH
+	{
+		[CompilerGenerated]
+		get
+		{
+			return NAFLOMNHCJG__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			NAFLOMNHCJG__BackingField = value;
+		}
+	}
+
+	public PEKEJOKLNKD PEKEJOKLNKD
+	{
+		[CompilerGenerated]
+		get
+		{
+			return DJMMBMGHEDI__BackingField;
+		}
+	}
+
+	public override uint GEHDGIPELJC => KAHDBLJILMJ;
+
+	public OIHCGDHOFOO(MLGCBFDMNPA LBAGFFMFJLC, CLIPCMHDIHF AELKCIIBIFL, FEEBKCEFLHH BOPKJLOJELG)
+		: base(LBAGFFMFJLC, AELKCIIBIFL.EMELMHEJHPF, BOPKJLOJELG)
+	{
+		HAFNBBGCHFJ = LKPKEOCIFAI.GCKPKAJPLBG.GetDataById(AELKCIIBIFL.CAOHJJMKKBC);
+		GGHOMCKIIKB = true;
+		HCMEGELGGDA hCMEGELGGDA = IMGJCKONECM.DKOAFMOOAJI.EPNMLFLMPJF(AELKCIIBIFL.AEBGIGLHENM);
+		CAHMGKCBHIH = IMGJCKONECM.DKOAFMOOAJI.EPNMLFLMPJF(AELKCIIBIFL.OLGAMPAGFCE);
+		if (CAHMGKCBHIH == null)
+		{
+			NKPCJIMOOLG.HCACLDKOOCC("MirageObjectView Master is null! MakerId: {0}", AELKCIIBIFL.OLGAMPAGFCE);
+		}
+		if (hCMEGELGGDA == null)
+		{
+			foreach (HCMEGELGGDA item in IMGJCKONECM.DKOAFMOOAJI.IJELEMFGGKK())
+			{
+				if (item.GPNEDNDNELJ == AELKCIIBIFL.AEBGIGLHENM)
+				{
+					hCMEGELGGDA = item;
+					break;
+				}
+			}
+		}
+		AENAHKGIEBP = hCMEGELGGDA.AENAHKGIEBP;
+		COFAFHNIGIJ__BackingField = hCMEGELGGDA;
+		IMKJFJADOLN__BackingField = hCMEGELGGDA.MLAHCNOFMJH;
+		IPELGMLIEPD__BackingField = hCMEGELGGDA.FHLLOFEAJDN;
+		KMFDFGCLFKL__BackingField = hCMEGELGGDA.HJAMBANEMFE;
+		MPFHIJHNEIP = hCMEGELGGDA.MPFHIJHNEIP;
+		AFKFLNAHFON(AELKCIIBIFL.FKDPNFIBGHL);
+		if (!HAFNBBGCHFJ.IEHDNALLFLO)
+		{
+			KAHDBLJILMJ = AELKCIIBIFL.HLKLIBMCDPN;
+		}
+		else
+		{
+			KAHDBLJILMJ = 0u;
+		}
+		if (MFOJJCADFLK.FNGCCMMKDEK(HAFNBBGCHFJ.MOLMKCBPIAH.EFBNCCHMFCE))
+		{
+			MIEPEBJGECJ.HEAKDELLBPK = hCMEGELGGDA.BOJNNPENBGF.HEAKDELLBPK;
+		}
+		else
+		{
+			MIEPEBJGECJ.HEAKDELLBPK = HAFNBBGCHFJ.MOLMKCBPIAH.EFBNCCHMFCE;
+		}
+		if (MFOJJCADFLK.FNGCCMMKDEK(HAFNBBGCHFJ.GECJANICDID))
+		{
+			MIEPEBJGECJ.NMNNDHHFFIC = hCMEGELGGDA.BOJNNPENBGF.NMNNDHHFFIC;
+			MIEPEBJGECJ.BFBADFOJAOI = hCMEGELGGDA.BOJNNPENBGF.BFBADFOJAOI;
+		}
+		else
+		{
+			MIEPEBJGECJ.NMNNDHHFFIC = "Summon";
+			MIEPEBJGECJ.BFBADFOJAOI = HAFNBBGCHFJ.GECJANICDID;
+		}
+		JJFJOECBHPM = hCMEGELGGDA.JJFJOECBHPM;
+		MJKKDIJGFNA = hCMEGELGGDA.MJKKDIJGFNA;
+		HOEMCOPCBLP = hCMEGELGGDA.HOEMCOPCBLP;
+		GOOJKACKHMK = new HGMCBKNLAEM(hCMEGELGGDA.GOOJKACKHMK);
+		PGFHGNNBODG = hCMEGELGGDA.PGFHGNNBODG;
+		KGBBPAOIJAE = hCMEGELGGDA.KGBBPAOIJAE;
+		if (hCMEGELGGDA is IMIPKEGHHMP { PEKEJOKLNKD: not null } iMIPKEGHHMP)
+		{
+			DJMMBMGHEDI__BackingField = new PEKEJOKLNKD(iMIPKEGHHMP.PEKEJOKLNKD.CHENDFHAIIL, iMIPKEGHHMP.PEKEJOKLNKD.KHPLPJKICCD);
+		}
+	}
+
+	public override bool EBFKGAAALJG(JGLEJONPJJG EBMBKEMFICN)
+	{
+		bool result = base.EBFKGAAALJG(EBMBKEMFICN);
+		if (CAHMGKCBHIH != null)
+		{
+			result = EBMBKEMFICN.GPNEDNDNELJ == CAHMGKCBHIH.GPNEDNDNELJ;
+		}
+		return result;
+	}
+}

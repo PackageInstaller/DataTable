@@ -1,0 +1,6 @@
+public struct PBMMENIJMFC
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public OGLGGHCHOLG HDNDEJGKKOK;
+}

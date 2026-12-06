@@ -1,0 +1,27 @@
+public enum JDHFEOIGKOI
+{
+	InDzGame,
+	InDzBattle,
+	IsReconnectDzGame,
+	InDzGameServer,
+	InDzBattleWithNeedNet,
+	DzOxygenActive,
+	DzMapChange,
+	DzGameSettle,
+	DzEnterFinishPerform,
+	IsSendBuryPointMsg,
+	IsLoadingDarkScene,
+	IsLoadingMainUI,
+	IsHaveDzCar,
+	IsDzSavePointLoad,
+	DzBattleOverFail,
+	PlayEnterBattlePerform,
+	ReadyDzMapServerReceive,
+	Revive,
+	InDzRougeSelectGun,
+	CarDestroyInBattle,
+	QuickKillEnterAimStop,
+	IndirectEnterBattle,
+	DzSlgTimelinePlay,
+	DevTestMode
+}

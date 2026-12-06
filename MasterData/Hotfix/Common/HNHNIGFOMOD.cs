@@ -1,0 +1,6 @@
+public struct HNHNIGFOMOD
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+
+	public OGLGGHCHOLG NDGBEHGPBKG;
+}

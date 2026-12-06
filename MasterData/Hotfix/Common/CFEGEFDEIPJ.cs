@@ -1,0 +1,14 @@
+public struct CFEGEFDEIPJ
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public OGLGGHCHOLG AKNMOAMGLPO;
+
+	public OGLGGHCHOLG LPGCNOINDBB;
+
+	public int PLOJGEPEHHL;
+
+	public int HNOEJNCHJKJ;
+
+	public int CJOMAJGLOCJ;
+}

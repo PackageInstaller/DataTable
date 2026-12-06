@@ -1,0 +1,8 @@
+public struct HBHJLJCLDOI
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public FNDGNPNPHIO HPCGEINKFNM;
+
+	public int MFBCBGKKEDB;
+}

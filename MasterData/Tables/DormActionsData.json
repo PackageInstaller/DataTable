@@ -1,0 +1,383 @@
+[
+  {
+    "1": 3011,
+    "2": 3,
+    "3": "坐姿说话-椅",
+    "4": "c_Groza_behave_SitByChairTalk"
+  },
+  {
+    "1": 3012,
+    "2": 3,
+    "3": "坐姿-说话-椅",
+    "4": "c_Groza_behave_SitByChairToTalk"
+  },
+  {
+    "1": 3040,
+    "2": 3,
+    "3": "坐姿床里-床边",
+    "4": "c_Groza_idle_SitOutOnBed"
+  },
+  {
+    "1": 3041,
+    "2": 3,
+    "3": "坐姿床边发呆",
+    "4": "c_Groza_behave_MontionlessOnbed_1"
+  },
+  {
+    "1": 3042,
+    "2": 3,
+    "3": "坐姿床边-发呆",
+    "4": "c_Groza_behave_SitOnBedToMontionlessOnbed"
+  },
+  {
+    "1": 3043,
+    "2": 3,
+    "3": "发呆-坐姿床边",
+    "4": "c_Groza_behave_MontionlessOnbedToSitOnBed"
+  },
+  {
+    "1": 3044,
+    "2": 3,
+    "3": "床上听音乐",
+    "4": "c_Groza_behave_ListentoMusic_1"
+  },
+  {
+    "1": 3045,
+    "2": 3,
+    "3": "坐姿床边-听音乐",
+    "4": "c_Groza_behave_SitOnBedToListentoMusic"
+  },
+  {
+    "1": 3046,
+    "2": 3,
+    "3": "听音乐-坐姿床边",
+    "4": "c_Groza_behave_ListentoMusicToSitOnBed"
+  },
+  {
+    "1": 3047,
+    "2": 3,
+    "3": "贴海报",
+    "4": "c_Groza_behave_Poster_1"
+  },
+  {
+    "1": 3048,
+    "2": 3,
+    "3": "坐姿床边-贴海报",
+    "4": "c_Groza_behave_SitOnBedToPoster"
+  },
+  {
+    "1": 3049,
+    "2": 3,
+    "3": "贴海报-坐姿床边",
+    "4": "c_Groza_behave_PosterToSitOnBed"
+  },
+  {
+    "1": 1,
+    "2": 3,
+    "3": "坐姿拿出书",
+    "4": "c_Groza_SitbyChairTakeBookFront"
+  },
+  {
+    "1": 2,
+    "2": 3,
+    "3": "坐姿阅读",
+    "4": "c_Groza_SitbyChairReadingIdle",
+    "8": 10
+  },
+  {
+    "1": 3,
+    "2": 3,
+    "3": "坐姿收书",
+    "4": "c_Groza_SitbyChairPutDownBookFront"
+  },
+  {
+    "1": 4,
+    "2": 3,
+    "3": "坐姿看向镜头(椅)",
+    "4": "c_Groza_SitbyChairLookAtCamera"
+  },
+  {
+    "1": 5,
+    "2": 3,
+    "3": "坐姿看向镜头idle(椅)",
+    "4": "c_Groza_SitbyChairLookAtCameraIdle"
+  },
+  {
+    "1": 6,
+    "2": 3,
+    "3": "坐姿看离镜头_过渡动作(椅)",
+    "4": "c_Groza_SitbyChairLookOutCamera"
+  },
+  {
+    "1": 7,
+    "2": 3,
+    "3": "听音乐",
+    "4": "c_Groza_behave_ListenMusic"
+  },
+  {
+    "1": 3000,
+    "2": 3,
+    "3": "站姿idle-转身用",
+    "4": "c_Groza_idle_Stand1ForBlendTree"
+  },
+  {
+    "1": 3001,
+    "2": 3,
+    "3": "站姿idle",
+    "4": "c_Groza_idle_stand1",
+    "8": 2
+  },
+  {
+    "1": 3002,
+    "2": 3,
+    "3": "坐姿椅-idle",
+    "4": "c_Groza_idle_SitbyChair",
+    "5": "开心",
+    "6": 1,
+    "8": 2
+  },
+  {
+    "1": 3003,
+    "2": 3,
+    "3": "坐姿床-idle",
+    "4": "c_Groza_idle_SitbyBed",
+    "5": "开心",
+    "6": 1
+  },
+  {
+    "1": 3004,
+    "2": 3,
+    "3": "站姿idle-2",
+    "4": "c_Groza_idle_stand2"
+  },
+  {
+    "1": 3005,
+    "2": 3,
+    "3": "站姿1-看镜头",
+    "4": "c_Groza_idle_Stand1LookAtCamera"
+  },
+  {
+    "1": 3006,
+    "2": 3,
+    "3": "站姿1-看镜头idle",
+    "4": "c_Groza_idle_Stand1LookAtCameraIdle"
+  },
+  {
+    "1": 3025,
+    "2": 3,
+    "3": "弯腰",
+    "4": "c_Groza_behave_bow"
+  },
+  {
+    "1": 3026,
+    "2": 3,
+    "3": "敲窗户",
+    "4": "c_Groza_behave_KonckWindow"
+  },
+  {
+    "1": 3027,
+    "2": 3,
+    "3": "半弯腰",
+    "4": "c_Groza_behave_bow1"
+  },
+  {
+    "1": 3028,
+    "2": 3,
+    "3": "撩头发",
+    "4": "c_Groza_behave_HairLift"
+  },
+  {
+    "1": 3029,
+    "2": 3,
+    "3": "收礼物1",
+    "4": "c_Groza_behave_GiftRecieve1"
+  },
+  {
+    "1": 3030,
+    "2": 3,
+    "3": "收礼物2",
+    "4": "c_Groza_behave_GiftRecieve2"
+  },
+  {
+    "1": 3031,
+    "2": 3,
+    "3": "说话-不开心",
+    "4": "c_Groza_behave_unhappy",
+    "5": "悲伤",
+    "6": 2
+  },
+  {
+    "1": 3032,
+    "2": 3,
+    "3": "说话-疑惑",
+    "4": "c_Groza_behave_doubt",
+    "5": "惊喜",
+    "6": 5
+  },
+  {
+    "1": 3033,
+    "2": 3,
+    "3": "说话-叹气",
+    "4": "c_Groza_behave_sigh",
+    "5": "吃惊",
+    "6": 4
+  },
+  {
+    "1": 3034,
+    "2": 3,
+    "3": "说话-茫然",
+    "4": "c_Groza_behave_confuse"
+  },
+  {
+    "1": 3035,
+    "2": 3,
+    "3": "说话-微笑",
+    "4": "c_Groza_behave_smile"
+  },
+  {
+    "1": 3036,
+    "2": 3,
+    "3": "说话-思考1",
+    "4": "c_Groza_behave_think1"
+  },
+  {
+    "1": 3037,
+    "2": 3,
+    "3": "说话-思考2",
+    "4": "c_Groza_behave_think2"
+  },
+  {
+    "1": 3038,
+    "2": 3,
+    "3": "坐姿床边-床里",
+    "4": "c_Groza_idle_SitInToBed"
+  },
+  {
+    "1": 3039,
+    "2": 3,
+    "3": "坐姿床上",
+    "4": "c_Groza_idle_SitOnBed"
+  },
+  {
+    "1": 3050,
+    "2": 3,
+    "3": "邀请上床",
+    "4": "c_Groza_behave_inviteOnbed_1"
+  },
+  {
+    "1": 3051,
+    "2": 3,
+    "3": "坐姿床边-邀请上床",
+    "4": "c_Groza_behave_SitOnBedToinviteOnbed"
+  },
+  {
+    "1": 3052,
+    "2": 3,
+    "3": "邀请上床-坐姿床边",
+    "4": "c_Groza_behave_inviteOnbedToSitOnBed"
+  },
+  {
+    "1": 3053,
+    "2": 3,
+    "3": "睡觉",
+    "4": "c_Groza_behave_Sleep"
+  },
+  {
+    "1": 3054,
+    "2": 3,
+    "3": "坐姿床边-睡觉",
+    "4": "c_Groza_behave_SitOnBedToSleep"
+  },
+  {
+    "1": 3055,
+    "2": 3,
+    "3": "睡觉-坐姿床边",
+    "4": "c_Groza_behave_SleepToSitOnBed"
+  },
+  {
+    "1": 3056,
+    "2": 3,
+    "3": "惊醒",
+    "4": "c_Groza_behave_ShockAwake"
+  },
+  {
+    "1": 3101,
+    "2": 3,
+    "3": "坐姿拿书-椅子",
+    "4": "c_Groza_SitByChairGetBook"
+  },
+  {
+    "1": 3102,
+    "2": 3,
+    "3": "坐姿翻书-椅子",
+    "4": "c_Groza_behave_SitByChairPaging",
+    "8": 3
+  },
+  {
+    "1": 3103,
+    "2": 3,
+    "3": "坐姿合上书本-椅子",
+    "4": "c_Groza_SitByChairCloseBook"
+  },
+  {
+    "1": 3104,
+    "2": 3,
+    "3": "坐姿看书-椅子",
+    "4": "c_Groza_behave_SitByChairReading"
+  },
+  {
+    "1": 3105,
+    "2": 3,
+    "3": "上床侧躺",
+    "4": "c_Groza_behave_LayDownOnBed"
+  },
+  {
+    "1": 3106,
+    "2": 3,
+    "3": "睡觉呼吸",
+    "4": "c_Groza_behave_SleepIdle",
+    "8": 10
+  },
+  {
+    "1": 3107,
+    "2": 3,
+    "3": "睡醒起床",
+    "4": "c_Groza_behave_GetAwake"
+  },
+  {
+    "1": 3108,
+    "2": 3,
+    "3": "伸懒腰",
+    "4": "c_Groza_behave_StretchInDream"
+  },
+  {
+    "1": 3109,
+    "2": 3,
+    "3": "坐姿看书-记笔记",
+    "4": "c_Groza_behave_SitByChairTakeNote"
+  },
+  {
+    "1": 3110,
+    "2": 3,
+    "3": "坐姿看书-挠头",
+    "4": "c_Groza_behave_SitByChairReadScratch"
+  },
+  {
+    "1": 30051,
+    "2": 3,
+    "3": "站姿说话1",
+    "4": "c_Groza_StandTalk1"
+  },
+  {
+    "1": 30052,
+    "2": 3,
+    "3": "跳舞",
+    "4": "c_Groza_Dance"
+  },
+  {
+    "1": 10,
+    "2": 3,
+    "3": "脸部表情测试",
+    "4": "c_Groza_idle_Stand1ForBlendTree_Facetest"
+  }
+]

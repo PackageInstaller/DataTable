@@ -1,0 +1,45 @@
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class HPINHPLCCNF
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private RectTransform ELOACBFFLGO;
+
+	private UIReplaceSkin PHCECPODPJA;
+
+	public void PKMBMEGGPAJ(uint LCHBIFICKIB)
+	{
+		JFEDNJNHILL.AKCGLEODELE(PHCECPODPJA, LCHBIFICKIB);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public HPINHPLCCNF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ELOACBFFLGO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Now");
+		PHCECPODPJA = EBPOFLJGDIC.GMBACJEEACH<UIReplaceSkin>("mSkin_Theme");
+	}
+
+	public void MEFAHDKAHJM(bool IDJOLHPECMD)
+	{
+		ELOACBFFLGO.KJKHOEOBEPE(IDJOLHPECMD);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

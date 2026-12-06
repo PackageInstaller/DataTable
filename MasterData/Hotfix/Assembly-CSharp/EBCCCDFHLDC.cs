@@ -1,0 +1,14 @@
+public struct EBCCCDFHLDC
+{
+	public int MBOJBMMMKMN;
+
+	public bool AJKFHCPKDPE;
+
+	public KIGIFPPMDJM CBJIPHODKNB;
+
+	public MODJOHAABAE FIMFBMBPEOE;
+
+	public HLNADPBABED LHCFDKAOEJJ;
+
+	public int AINPKHLOLNM;
+}

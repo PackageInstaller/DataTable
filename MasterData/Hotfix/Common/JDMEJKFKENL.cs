@@ -1,0 +1,4 @@
+public struct JDMEJKFKENL
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

@@ -1,0 +1,242 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using DarkSpace;
+using Google.Protobuf.Collections;
+
+public class EFNAKENMKLE
+{
+	[CompilerGenerated]
+	private MBAIELLLPIB PLKCAKGPBAJ__BackingField;
+
+	[CompilerGenerated]
+	private GDBJCAIAGKJ OOBPAEKKGCA__BackingField;
+
+	[CompilerGenerated]
+	private NNECHHNFMHJ ELOBKBLGCAL__BackingField;
+
+	[CompilerGenerated]
+	private OKGMDDMBDBM EJKLDMPJBKB__BackingField;
+
+	[CompilerGenerated]
+	private Dictionary<LPJOIEEJGJA, LCGMAOLJIFG> ENDJBLDKLEL__BackingField;
+
+	private string GIDHKHBPFKA = "BlockCollider";
+
+	public MBAIELLLPIB EGNBCCBBDJM
+	{
+		[CompilerGenerated]
+		get
+		{
+			return PLKCAKGPBAJ__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			PLKCAKGPBAJ__BackingField = value;
+		}
+	}
+
+	public GDBJCAIAGKJ GLBIIAOKAOA
+	{
+		[CompilerGenerated]
+		get
+		{
+			return OOBPAEKKGCA__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			OOBPAEKKGCA__BackingField = value;
+		}
+	}
+
+	public NNECHHNFMHJ OGILMFLIGLL
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ELOBKBLGCAL__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			ELOBKBLGCAL__BackingField = value;
+		}
+	}
+
+	public OKGMDDMBDBM FBAIFJBOFDO
+	{
+		[CompilerGenerated]
+		get
+		{
+			return EJKLDMPJBKB__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			EJKLDMPJBKB__BackingField = value;
+		}
+	}
+
+	public Dictionary<LPJOIEEJGJA, LCGMAOLJIFG> GNKDPGJEODE
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ENDJBLDKLEL__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			ENDJBLDKLEL__BackingField = value;
+		}
+	}
+
+	public void BCPMMLICFGG(uint IHFNNGEKEBJ, uint PKHGKBIKOFK)
+	{
+		if (GNKDPGJEODE == null)
+		{
+			GNKDPGJEODE = new Dictionary<LPJOIEEJGJA, LCGMAOLJIFG>();
+		}
+		HACMDALHJLM dataById = LKPKEOCIFAI.MOLNALAIACP.GetDataById(PKHGKBIKOFK);
+		RepeatedField<int> repeatedField = dataById.BNPJMIMLHEH;
+		RepeatedField<int> repeatedField2 = dataById.IIGPMGCOMDM;
+		RepeatedField<int> repeatedField3 = dataById.ANDJIDGGKCO;
+		if (repeatedField.Count == repeatedField2.Count && repeatedField.Count == repeatedField3.Count)
+		{
+			LCGMAOLJIFG value = LCGMAOLJIFG.LDKFHAONCEJ(dataById);
+			GNKDPGJEODE.Add((LPJOIEEJGJA)IHFNNGEKEBJ, value);
+		}
+	}
+
+	public void NHADGMBGJIC(int DCNCKLOKFJM, BJLJOELEJPG BLBAOLKJKLI)
+	{
+		if (FBAIFJBOFDO == null)
+		{
+			FBAIFJBOFDO = new OKGMDDMBDBM();
+		}
+		FBAIFJBOFDO.NHADGMBGJIC(DCNCKLOKFJM, BLBAOLKJKLI);
+	}
+
+	public void NHADGMBGJIC(int DCNCKLOKFJM, NOBGLCCDBLE BLBAOLKJKLI)
+	{
+		if (OGILMFLIGLL == null)
+		{
+			OGILMFLIGLL = new NNECHHNFMHJ();
+		}
+		OGILMFLIGLL.NHADGMBGJIC(DCNCKLOKFJM, BLBAOLKJKLI);
+	}
+
+	public void NHADGMBGJIC<T>(T DCNCKLOKFJM, DecoPerformFxParam BLBAOLKJKLI) where T : Enum
+	{
+		NHADGMBGJIC(DCNCKLOKFJM.GetHashCode(), BLBAOLKJKLI);
+	}
+
+	public void KCCLAGOGPMH(BDMBBEEBBJP JFBOPDPJMIN, IKDBLFHJGFF IMKMEEMFBJP)
+	{
+		JFBOPDPJMIN.DJAJNFKKHEH(new FHDFJPENKAP(JFBOPDPJMIN, this));
+		if (EGNBCCBBDJM != null)
+		{
+			IMKMEEMFBJP.MFHMFNGOOHD<JNNOHDBODEI>(GMBCPLHBDMI.DzDecoStateAniComp).KLILEMFNENK(EGNBCCBBDJM);
+		}
+		if (GLBIIAOKAOA != null)
+		{
+			IMKMEEMFBJP.MFHMFNGOOHD<KIKOMEADHCL>(GMBCPLHBDMI.DzDecoPhysicsComp).KLILEMFNENK(GLBIIAOKAOA);
+		}
+		if (FBAIFJBOFDO != null && !JFBOPDPJMIN.EECLMFDFDOC.KICKGBKOBGA)
+		{
+			IMKMEEMFBJP.MFHMFNGOOHD<CHFBEHHOOLJ>(GMBCPLHBDMI.DzDecoEffectComp).KLILEMFNENK(FBAIFJBOFDO);
+		}
+		else
+		{
+			IMKMEEMFBJP.FMACDHPGLKN(GMBCPLHBDMI.DzDecoEffectComp);
+		}
+		IMKMEEMFBJP.MFHMFNGOOHD<NHAEPHIFDOO>(GMBCPLHBDMI.DzDecoOutLineComp).KLILEMFNENK(FBAIFJBOFDO);
+		IMKMEEMFBJP.MFHMFNGOOHD<OJCAPNKKNKM>(GMBCPLHBDMI.DecoAirDropComp).FEFCMDCNIAL(JFBOPDPJMIN.EECLMFDFDOC.OBMHACCDHGK, JFBOPDPJMIN.EECLMFDFDOC.OBMHACCDHGK);
+		JFBOPDPJMIN.DJAJNFKKHEH(new PKFFGDOAMML(JFBOPDPJMIN));
+	}
+
+	public void NHADGMBGJIC<T>(T DCNCKLOKFJM, BHFILJAOGFE BLBAOLKJKLI) where T : Enum
+	{
+		NHADGMBGJIC(DCNCKLOKFJM.GetHashCode(), BLBAOLKJKLI);
+	}
+
+	public bool BNKOFPHJIBI(LPJOIEEJGJA MAOMKHKMBOB, out LCGMAOLJIFG JKNKDBHOIDE)
+	{
+		if (GNKDPGJEODE == null)
+		{
+			JKNKDBHOIDE = null;
+			return false;
+		}
+		return GNKDPGJEODE.TryGetValue(MAOMKHKMBOB, out JKNKDBHOIDE);
+	}
+
+	public void NHADGMBGJIC<T>(T DCNCKLOKFJM, NOBGLCCDBLE BLBAOLKJKLI) where T : Enum
+	{
+		NHADGMBGJIC(DCNCKLOKFJM.GetHashCode(), BLBAOLKJKLI);
+	}
+
+	public void PLBKDLLOLPH(int DCNCKLOKFJM, AMIDLGNGHOB DMLAAAJAFLL)
+	{
+		NHADGMBGJIC(DCNCKLOKFJM, BJLJOELEJPG.JANFANJGILJ(1 == DMLAAAJAFLL.MBNFMNFMGIE));
+		if (!string.IsNullOrEmpty(DMLAAAJAFLL.PCCJJJBHHLJ))
+		{
+			NHADGMBGJIC(DCNCKLOKFJM, BHFILJAOGFE.MHFHCGMEHPN(DMLAAAJAFLL.PCCJJJBHHLJ));
+		}
+		NHADGMBGJIC(DCNCKLOKFJM, NOBGLCCDBLE.GEFGJCBIINJ(DMLAAAJAFLL.EABCJLHBIOD));
+		NHADGMBGJIC(DCNCKLOKFJM, KANLOOJIFNH.KHGAGANBNKP(GIDHKHBPFKA, DMLAAAJAFLL.EABCJLHBIOD));
+	}
+
+	public void NHADGMBGJIC(int DCNCKLOKFJM, DecoPerformFxParam BLBAOLKJKLI)
+	{
+		if (FBAIFJBOFDO == null)
+		{
+			FBAIFJBOFDO = new OKGMDDMBDBM();
+		}
+		if (BLBAOLKJKLI.dzAssetID == 0)
+		{
+			NKPCJIMOOLG.HCACLDKOOCC($"DecoAssetsEffectParam effectID = {BLBAOLKJKLI.dzAssetID}");
+		}
+		else
+		{
+			FBAIFJBOFDO.NHADGMBGJIC(DCNCKLOKFJM, BLBAOLKJKLI);
+		}
+	}
+
+	public void NHADGMBGJIC<T>(T DCNCKLOKFJM, KANLOOJIFNH BLBAOLKJKLI) where T : Enum
+	{
+		NHADGMBGJIC(DCNCKLOKFJM.GetHashCode(), BLBAOLKJKLI);
+	}
+
+	public void MOCGDGKLAOJ()
+	{
+		if (FBAIFJBOFDO == null)
+		{
+			FBAIFJBOFDO = new OKGMDDMBDBM();
+		}
+	}
+
+	public void NHADGMBGJIC(int DCNCKLOKFJM, BHFILJAOGFE BLBAOLKJKLI)
+	{
+		if (EGNBCCBBDJM == null)
+		{
+			EGNBCCBBDJM = new MBAIELLLPIB();
+		}
+		EGNBCCBBDJM.NHADGMBGJIC(DCNCKLOKFJM, BLBAOLKJKLI);
+	}
+
+	public void NHADGMBGJIC<T>(T DCNCKLOKFJM, BJLJOELEJPG BLBAOLKJKLI) where T : Enum
+	{
+		NHADGMBGJIC(DCNCKLOKFJM.GetHashCode(), BLBAOLKJKLI);
+	}
+
+	public void NHADGMBGJIC(int DCNCKLOKFJM, KANLOOJIFNH BLBAOLKJKLI)
+	{
+		if (GLBIIAOKAOA == null)
+		{
+			GLBIIAOKAOA = new GDBJCAIAGKJ();
+		}
+		GLBIIAOKAOA.NHADGMBGJIC(DCNCKLOKFJM, BLBAOLKJKLI);
+	}
+}

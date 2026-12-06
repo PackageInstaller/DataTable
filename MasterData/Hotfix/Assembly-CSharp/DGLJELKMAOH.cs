@@ -1,0 +1,31 @@
+public static class DGLJELKMAOH
+{
+	public static bool CCMIHKDCKPG()
+	{
+		bool flag = GPIJIHNFMFL.OJBHEOJMCMG(BKEMMFGEMKA.LCDPGLOIAGK());
+		bool flag2 = GPIJIHNFMFL.OJBHEOJMCMG(BBBDEOLGJAM.LCDPGLOIAGK());
+		return flag & flag2;
+	}
+
+	public static string IAEPGHFGOGO(bool CNNDFDNKAJM)
+	{
+		if (CNNDFDNKAJM)
+		{
+			return "tutorial_newbie_mobile";
+		}
+		return "tutorial_newbie_pc";
+	}
+
+	public static bool DPDOMOFBFAB(out string IJKAOEOOGLH)
+	{
+		CFJNEFGKILH oCNLNDDDMFI = new CFJNEFGKILH();
+		AAELDBLMPHC.CCMIHKDCKPG(oCNLNDDDMFI);
+		FNAIAGJGGDH fNAIAGJGGDH = new FNAIAGJGGDH();
+		fNAIAGJGGDH.BINMAMMDPFN(oCNLNDDDMFI);
+		ADHEICPFDLI aDHEICPFDLI = new ADHEICPFDLI();
+		bool flag = fNAIAGJGGDH.LDLOOKIHCMO(BKEMMFGEMKA.LCDPGLOIAGK(), aDHEICPFDLI);
+		bool flag2 = fNAIAGJGGDH.LDLOOKIHCMO(BBBDEOLGJAM.LCDPGLOIAGK(), aDHEICPFDLI);
+		IJKAOEOOGLH = aDHEICPFDLI.KMNGABNNAEK();
+		return flag & flag2;
+	}
+}

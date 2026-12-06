@@ -1,0 +1,43 @@
+using System;
+using UnityEngine;
+
+public interface GLMODAAAOHM
+{
+	uint HLGOBEKGCCA { get; }
+
+	CNIHEGJDDHA DLMPLBKPLHF { get; set; }
+
+	GLMODAAAOHM JOFACNGGJHI { get; set; }
+
+	GLMODAAAOHM LFGLKOPNHPI { get; set; }
+
+	GLMODAAAOHM ABNHPANKMDI { get; set; }
+
+	Transform OHFHGEIBEFP { get; set; }
+
+	bool IGEOKNILOCF { get; set; }
+
+	AMNCOLGCLID JAEFHOENKDA { get; set; }
+
+	AMNCOLGCLID IPOHCNEOJCO { get; set; }
+
+	void BDMCJKAAOCL(double LNMBPJHDCHD);
+
+	void NKICCIJLMBM(Vector3 CODEEEGHGAE, Vector3 PBDDOIKGMDA);
+
+	void OCJHPGDFPFE(bool AEGBDPPNNHC);
+
+	void EDCPAHMMPKP(bool MLAEJJNBIAI);
+
+	void PCHJACLDKCP();
+
+	void FKMOPLFDHKC(Action<GLMODAAAOHM, bool, bool> EKKHGACDHMG);
+
+	void HHMMGKMILOG();
+
+	void KCKMOHCANIL(Vector3 CODEEEGHGAE, Vector3 PBDDOIKGMDA);
+
+	void MHEEICBDOEE();
+
+	void PKBKGFGNFBL(uint JBNLGMDCFFI, CNIHEGJDDHA DMLAAAJAFLL);
+}

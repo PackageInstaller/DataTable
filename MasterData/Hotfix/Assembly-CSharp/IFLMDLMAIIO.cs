@@ -1,0 +1,6 @@
+internal class IFLMDLMAIIO : DAIKOABFMKG
+{
+	public HFMKEFCNACE IFECOKPIPNB;
+
+	public bool PIKMELFJMGI;
+}

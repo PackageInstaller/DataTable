@@ -1,0 +1,131 @@
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EKFOMOJNKGE
+{
+	private GCHALHNLMBC FCCAIMEGIKH;
+
+	private IHCDJNCOPJI BPNEIOEJLPG = IHCDJNCOPJI.None;
+
+	private uint HEHKKJEEAGM;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image BKOIDJAIBMC;
+
+	private Animator EOBHELMIIEL;
+
+	private GFButton LGIJLGKEHGO;
+
+	private RectTransform CCDLDCKEFBC;
+
+	private RectTransform MJCKNHFCFIA;
+
+	private RectTransform FJBBJEGHDDH;
+
+	private RectTransform GOFNDIFHDHM;
+
+	private RectTransform OKFDFEBLECD;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform MLOABHJEPEE;
+
+	public void LKOLLIOIEBI()
+	{
+		MLOABHJEPEE.KJKHOEOBEPE(FCCAIMEGIKH.OJGNECENELD > 1.4f);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void LCOBBBDGKOL(uint EGKGCKCLHHJ)
+	{
+		HEHKKJEEAGM = EGKGCKCLHHJ;
+		IIOABMACGMK.gameObject.name = "Talent-" + EGKGCKCLHHJ;
+		LAKKNGLBGFN dataById = LKPKEOCIFAI.PMEFIGEBGOE.GetDataById(EGKGCKCLHHJ);
+		EOBHELMIIEL.SetBool("Big", dataById.HFBGFMCKKFO == 2);
+		OKFDFEBLECD.KJKHOEOBEPE(dataById.NMMAOCKAJHG == 0 && dataById.JHKALBHFGFN != 0);
+		GOFNDIFHDHM.KJKHOEOBEPE(dataById.NMMAOCKAJHG == 1);
+		FJBBJEGHDDH.KJKHOEOBEPE(dataById.NMMAOCKAJHG == 2);
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(dataById.HMBHHBPCHIP);
+		BKOIDJAIBMC.sprite = MCMDOCNFDEG.FAAFPNFCDEJ(dataById.AEBKKCMDGII);
+		IHCDJNCOPJI iHCDJNCOPJI = Singleton<MHJIIPMGNOD>.Instance.ELJEGNEHKJD(EGKGCKCLHHJ);
+		if (BPNEIOEJLPG == iHCDJNCOPJI)
+		{
+			return;
+		}
+		if (iHCDJNCOPJI == IHCDJNCOPJI.Locked)
+		{
+			EOBHELMIIEL.SetInteger("Switch", 0);
+		}
+		if (iHCDJNCOPJI == IHCDJNCOPJI.Unlocked)
+		{
+			EOBHELMIIEL.SetInteger("Switch", 2);
+		}
+		if (iHCDJNCOPJI == IHCDJNCOPJI.CanEnable)
+		{
+			EOBHELMIIEL.SetInteger("Switch", 1);
+		}
+		if (iHCDJNCOPJI == IHCDJNCOPJI.Enabled)
+		{
+			if (BPNEIOEJLPG == IHCDJNCOPJI.CanEnable)
+			{
+				EOBHELMIIEL.SetInteger("Switch", 3);
+			}
+			else
+			{
+				EOBHELMIIEL.SetInteger("Switch", 4);
+			}
+		}
+		BPNEIOEJLPG = iHCDJNCOPJI;
+	}
+
+	[CompilerGenerated]
+	private void OGAPKIAGEHM(GameObject PJIBLJBPEAO)
+	{
+		FCCAIMEGIKH.LPIEOEAHMAG(HEHKKJEEAGM);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BKOIDJAIBMC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImgIcon");
+		EOBHELMIIEL = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator");
+		LGIJLGKEHGO = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn");
+		CCDLDCKEFBC = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpBig");
+		MJCKNHFCFIA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpSmall");
+		FJBBJEGHDDH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpLineTop");
+		GOFNDIFHDHM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpLineLeft");
+		OKFDFEBLECD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpLineBottom");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		MLOABHJEPEE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Name");
+	}
+
+	public EKFOMOJNKGE(Transform IIHMKDNGOAA, GCHALHNLMBC LOLDKFJKGNO)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		FCCAIMEGIKH = LOLDKFJKGNO;
+		MHCKECCEIAH.DCCGIKDBLPO(LGIJLGKEHGO).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			FCCAIMEGIKH.LPIEOEAHMAG(HEHKKJEEAGM);
+		};
+	}
+
+	public void NKKEJDKGIKJ(bool FMDHHEJLPML)
+	{
+		LGIJLGKEHGO.interactable = !FMDHHEJLPML;
+	}
+}

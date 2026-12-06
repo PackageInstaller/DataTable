@@ -1,0 +1,4 @@
+public struct CPALAGLPPJL
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

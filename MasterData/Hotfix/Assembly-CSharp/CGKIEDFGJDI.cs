@@ -1,0 +1,4 @@
+public interface CGKIEDFGJDI : MLDEKKGCFHG
+{
+	FHMLOLGIBEK CKLKMJFIKBK { get; set; }
+}

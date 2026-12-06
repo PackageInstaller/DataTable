@@ -1,0 +1,78 @@
+using System.Linq;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class JNCCICMMLGM
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text JDHONFBEKIM;
+
+	private Image GLACBMCIGOG;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Animator IIELBLPBLKC;
+
+	private RectTransform MEGEKLANDEH;
+
+	private RectTransform DLKGNKNFGEA;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public JNCCICMMLGM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JDHONFBEKIM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Level");
+		GLACBMCIGOG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_CoreIcon");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+		MEGEKLANDEH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lv");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+	}
+
+	public void PKBKGFGNFBL(uint GLMHFKJLMDP, DKNLBJLDEBP FMIMJPGEAEL, UnityAction OBCBPFPFOEO = null)
+	{
+		FFMKONOGMHJ.ABKMCKCGHPF(OBCBPFPFOEO);
+		DLKGNKNFGEA.KJKHOEOBEPE(FMIMJPGEAEL == null);
+		MEGEKLANDEH.KJKHOEOBEPE(FMIMJPGEAEL != null);
+		if (FMIMJPGEAEL == null)
+		{
+			PCODPEIDJAH dataById = LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(GLMHFKJLMDP);
+			if (dataById != null && dataById.BCFPNALHMNP.Count > 0)
+			{
+				uint num = dataById.BCFPNALHMNP.First();
+				LAGPCGHMOKH dataById2 = LKPKEOCIFAI.FKADMBBJEEB.GetDataById(num);
+				Sprite iFECOKPIPNB = APCFNMEIDEM.CBCCOEEJCOB("Assets/_UI/" + dataById2.KHBLLOBIMPO);
+				GLACBMCIGOG.DMDCAAIMKDO(iFECOKPIPNB);
+			}
+		}
+		else
+		{
+			LAGPCGHMOKH dataById3 = LKPKEOCIFAI.FKADMBBJEEB.GetDataById(FMIMJPGEAEL.FMKFMEAFALO);
+			Sprite iFECOKPIPNB2 = APCFNMEIDEM.CBCCOEEJCOB("Assets/_UI/" + dataById3.KHBLLOBIMPO);
+			GLACBMCIGOG.DMDCAAIMKDO(iFECOKPIPNB2);
+			string text = LKPKEOCIFAI.GJBEGBIIAGH.GetDataById(55L).NHIJNFCHPLL.EFBNCCHMFCE;
+			JDHONFBEKIM.text = text + FMIMJPGEAEL.PMIPILNEJPJ;
+			Singleton<LIKELBFEHGG>.Instance.MAEHBIDPLCO(FMIMJPGEAEL.OMPKIALFHKL);
+		}
+	}
+}

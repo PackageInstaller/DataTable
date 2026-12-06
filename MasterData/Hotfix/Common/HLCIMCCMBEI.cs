@@ -1,0 +1,4 @@
+public struct HLCIMCCMBEI
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

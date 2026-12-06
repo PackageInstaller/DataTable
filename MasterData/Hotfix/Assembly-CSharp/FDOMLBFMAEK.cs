@@ -1,0 +1,24 @@
+using System;
+using System.Text;
+
+public sealed class FDOMLBFMAEK : PFOHOGPEOAD
+{
+	private readonly long APCDGIMGOGC;
+
+	public FDOMLBFMAEK(EECGILIAIAN FBDAJJHBKAD, long EAFLHPHKJIA)
+		: base(FBDAJJHBKAD)
+	{
+		APCDGIMGOGC = Math.Max(0L, EAFLHPHKJIA);
+	}
+
+	protected override KJDPLLNIBGE KAFJNIDDLCP(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		OJMGDPAPKNL?.OAEOOCICFFD(APCDGIMGOGC);
+		return KJDPLLNIBGE.SUCC;
+	}
+
+	protected override void DBACIKCGNHB(StringBuilder NLPHAFMBOPM, ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		NLPHAFMBOPM.Append(" | minAlertScore=").Append(APCDGIMGOGC);
+	}
+}

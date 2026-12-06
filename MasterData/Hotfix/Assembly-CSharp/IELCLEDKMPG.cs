@@ -1,0 +1,58 @@
+using UnityEngine;
+
+public class IELCLEDKMPG : AHFGENBAAEC
+{
+	private Vector2 NFMGKABHHOC;
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, global::LKIEDBJHDOG<KCKFAOPPOGK> PPDCFMMNJGJ)
+	{
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+		FFFGAJGEOLP.GIHKAGKCKEL.FJKPHKGNIPE(NFMGKABHHOC);
+	}
+
+	private bool NNBEOIKNBFN(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		LAMDHKACOKG lAMDHKACOKG = (LAMDHKACOKG)KADMGCKFHND;
+		if (OGMLIHDGKGH)
+		{
+			OGMLIHDGKGH = false;
+			FFFGAJGEOLP.OBOONDNMPED<IELCLEDKMPG>(lAMDHKACOKG);
+		}
+		else
+		{
+			Vector2 vector = (lAMDHKACOKG.AAOPHNMCDBF + lAMDHKACOKG.MLBGGGPCBLM) * 0.5f;
+			FFFGAJGEOLP.GIHKAGKCKEL.CABBBFHHILF(vector, vector - NFMGKABHHOC);
+			NFMGKABHHOC = vector;
+			PAGOHPJDHHE = lAMDHKACOKG;
+		}
+		return true;
+	}
+
+	public IELCLEDKMPG()
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		checked
+		{
+			_ = /*Error near IL_0003: Stack underflow*/+ /*Error near IL_0003: Stack underflow*/;
+			/*Error near IL_0003: Unknown opcode: 0xAD*/;
+		}
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		PAGOHPJDHHE = (LAMDHKACOKG)LCHDHKPOFMB;
+		NFMGKABHHOC = (PAGOHPJDHHE.AAOPHNMCDBF + PAGOHPJDHHE.MLBGGGPCBLM) * 0.5f;
+		FFFGAJGEOLP.GIHKAGKCKEL.KELIHLCOCIH(NFMGKABHHOC);
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		POKNMPLHGLK(4u, NNBEOIKNBFN);
+	}
+}

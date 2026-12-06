@@ -1,0 +1,4 @@
+public struct DEENNMOIJHE
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+}

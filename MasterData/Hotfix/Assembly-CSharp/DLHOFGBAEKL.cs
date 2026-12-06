@@ -1,0 +1,90 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DLHOFGBAEKL
+{
+	public int NHHDEPOAKBJ;
+
+	public int PNOMLMOGIPK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform NDKDJMEBOGA;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private RectTransform OEJJFBBMOGN;
+
+	private Image GCLAMIDCKEG;
+
+	public GFButton NIALENCKBPJ => FFMKONOGMHJ;
+
+	public void PKBKGFGNFBL(PLLDEKBIMMH DMLAAAJAFLL, int JFDBEBMJNEE)
+	{
+		PNOMLMOGIPK = JFDBEBMJNEE;
+		DLKGNKNFGEA.gameObject.SetActive(!Singleton<HNODGCDADKL>.Instance.NEMFIMFAEHL(DMLAAAJAFLL.IHCHOJFOAAJ));
+	}
+
+	public void PKBKGFGNFBL(AACNJJHLDHM DMLAAAJAFLL, int JFDBEBMJNEE)
+	{
+		NHHDEPOAKBJ = JFDBEBMJNEE;
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(DMLAAAJAFLL.LOFOELMBDBM);
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.IIJIOGDLGDF(DMLAAAJAFLL.GPCAEFFCAME);
+		DLKGNKNFGEA.gameObject.JMHGAPHAOEO(!Singleton<HNODGCDADKL>.Instance.GEAKJMNJLBO(DMLAAAJAFLL.IHCHOJFOAAJ));
+	}
+
+	public void CHCPAPEHNOG(bool BBIDFCCAKMM)
+	{
+		if (FFMKONOGMHJ != null)
+		{
+			FFMKONOGMHJ.interactable = !BBIDFCCAKMM;
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		NDKDJMEBOGA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_New");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		OEJJFBBMOGN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgSel");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	public DLHOFGBAEKL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (IIOABMACGMK != null)
+		{
+			Object.Destroy(IIOABMACGMK.gameObject);
+			IIOABMACGMK = null;
+		}
+	}
+
+	public void CNLCEMGCJGH(bool JMIBAFKJDJF)
+	{
+		if (NDKDJMEBOGA != null)
+		{
+			NDKDJMEBOGA.gameObject.SetActive(JMIBAFKJDJF);
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

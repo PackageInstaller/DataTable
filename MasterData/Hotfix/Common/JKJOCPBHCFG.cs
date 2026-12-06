@@ -1,0 +1,20 @@
+using System.Collections.Generic;
+
+public interface JKJOCPBHCFG
+{
+	long OKKOBIGLBFL { get; }
+
+	FMBKFPANHPM EMJLFHOMIFE { get; }
+
+	FDCHPMPNOCK HNJLGJEHPDF(long MGCHOMNCHKJ);
+
+	int INNFKJGBLEA(long MGCHOMNCHKJ);
+
+	LHKFBABNPMG NEHEJOKLGAO(uint IHCHOJFOAAJ);
+
+	ICollection<BOOLOCPEPFN> JLACLGKNGDE();
+
+	int HBBBGEIJIIG(StageSide ECPLMNIMDGH);
+
+	ICollection<KeyValuePair<uint, bool>> FNNBMONBEJP();
+}

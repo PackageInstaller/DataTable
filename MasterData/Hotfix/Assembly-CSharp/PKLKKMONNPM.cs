@@ -1,0 +1,31 @@
+using CommonFrameWork;
+using GF2.Message;
+
+public class PKLKKMONNPM : KNENPGBDCJE
+{
+	public override void FAGHHFMMNLH()
+	{
+	}
+
+	public override void MGNDPPLEBDM(ACKOOLJKGCD ILCDDLDDHCM, object AAIHONDHEGA)
+	{
+		if (ILCDDLDDHCM == ACKOOLJKGCD.Died)
+		{
+			HGMNBDLHGPF dHMIJOPKNOE = HFDJAMHIMAA<CEPLGABIMLC>().DHMIJOPKNOE;
+			int iMBDBDFDNLH = dHMIJOPKNOE.GOLBJICPKEE;
+			Singleton<CCIBFPNNJGO>.Instance.EGIHJBJBGKO((uint)iMBDBDFDNLH);
+			int iMBDBDFDNLH2 = dHMIJOPKNOE.CFPDINLKEEA;
+			Singleton<CCIBFPNNJGO>.Instance.BMLCGHNDNHE((uint)iMBDBDFDNLH2);
+			if (AGFOOEIJDHF is MIDCHPOCOAJ mIDCHPOCOAJ)
+			{
+				uint pAPJDGEPNMB = mIDCHPOCOAJ.INPCDELNIBI().PAPJDGEPNMB;
+				Singleton<CCIBFPNNJGO>.Instance.PGCHCGGFPGA(pAPJDGEPNMB, 1u);
+			}
+			Singleton<MessageSystemEx>.Instance.SendMessage(FAHAJLEKHAM.OnEnemyKilled, AGFOOEIJDHF, null);
+		}
+	}
+
+	public override void PPDFDNHBAIB()
+	{
+	}
+}

@@ -1,0 +1,8 @@
+public struct LOFAFFKBFAG(bool OIKBOGPMPMI, bool DEDMOHPPFOD, bool BINGCINBMBG)
+{
+	public bool CDKBOMJHPDC = OIKBOGPMPMI;
+
+	public bool MPNFMKKAELO = DEDMOHPPFOD;
+
+	public bool JGFHDKGGEGJ = BINGCINBMBG;
+}

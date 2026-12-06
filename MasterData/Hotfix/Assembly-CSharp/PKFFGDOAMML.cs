@@ -1,0 +1,27 @@
+public class PKFFGDOAMML : FMABEJIKOKB, HJMBKBNJAML
+{
+	protected BDMBBEEBBJP AGFOOEIJDHF;
+
+	public PKFFGDOAMML(BDMBBEEBBJP AGFOOEIJDHF)
+		: base(AGFOOEIJDHF)
+	{
+		this.AGFOOEIJDHF = AGFOOEIJDHF;
+	}
+
+	public void HKNEPIEJNNK(IKDBLFHJGFF IMKMEEMFBJP)
+	{
+	}
+
+	public override void Destroy()
+	{
+		DMAIBPDOCDD.AOMCEGAEPMB.JHPEFFKCANO(AGFOOEIJDHF);
+	}
+
+	public override void Init()
+	{
+	}
+
+	public void LBDLCCAFBDM(IKDBLFHJGFF IMKMEEMFBJP)
+	{
+	}
+}

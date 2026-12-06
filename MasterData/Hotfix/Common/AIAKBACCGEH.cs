@@ -1,0 +1,6 @@
+public struct AIAKBACCGEH
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+
+	public OGLGGHCHOLG JDCHPHOLLJM;
+}

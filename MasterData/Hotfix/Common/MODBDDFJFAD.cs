@@ -1,0 +1,4 @@
+public struct MODBDDFJFAD
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

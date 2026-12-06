@@ -1,0 +1,93 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class IFHELNHIOEB
+{
+	private Action<int> LCFOKDFLPPJ;
+
+	private GlobalTab LALOIALOBAN;
+
+	private int GBFDGLCHEBG;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton JLJLPHODLMM;
+
+	private Animator ONHPFNJHMBJ;
+
+	private Component HCCCMKBBEIF;
+
+	private RectTransform HDNOCBKKKCH;
+
+	public void MEGBENKDIPG(string EFAOABPGIJN)
+	{
+		DCLHIBHKHKB.text = EFAOABPGIJN;
+	}
+
+	private void FJNHIPFPBME(GameObject PJIBLJBPEAO)
+	{
+		LCFOKDFLPPJ?.Invoke(GBFDGLCHEBG);
+	}
+
+	public void GHFBIPNAGJM(bool NGADOECMJMP)
+	{
+		JLJLPHODLMM.interactable = NGADOECMJMP;
+	}
+
+	public void MAIFJPCNBGP(bool IDJOLHPECMD)
+	{
+		HDNOCBKKKCH.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public IFHELNHIOEB(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, Action<int> JJKNCOLEFOO)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(POPBKJOCPNH.CGNOCBAOAAE.get_Item(JFDBEBMJNEE));
+		LCFOKDFLPPJ = JJKNCOLEFOO;
+		MHCKECCEIAH.DCCGIKDBLPO(JLJLPHODLMM).onClick = FJNHIPFPBME;
+		ONHPFNJHMBJ.SetBool("Unlock", value: true);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		HNPDKPBBNJF.BGEOHDGJPOC(IIOABMACGMK);
+	}
+
+	public void LDHOJBIGGDF(uint FDALOPCPACA)
+	{
+		LALOIALOBAN = IIOABMACGMK.GGIKAPJFCNL<GlobalTab>();
+		LALOIALOBAN.LMHPHFOAOAJ(FDALOPCPACA);
+	}
+
+	public GlobalTab BNMGLCDJFAD()
+	{
+		return LALOIALOBAN;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		JLJLPHODLMM = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChrBarrackTopBarItemV3");
+		ONHPFNJHMBJ = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_ChrBarrackTopBarItemV3");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<Component>("mObj_RedPoint");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+	}
+}

@@ -1,0 +1,6 @@
+public struct OBJNAPMMNII
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public IKHJMCMMANM AFCCBLKODAE;
+}

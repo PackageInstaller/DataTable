@@ -1,0 +1,116 @@
+using System.Collections.Generic;
+using ProtoObject;
+
+public class MICJOAPKCJA : AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public Dictionary<uint, FHOACECHAHK> PHCIBPKGEAC = new Dictionary<uint, FHOACECHAHK>();
+
+	private uint BLDBOKNAMJP;
+
+	public SLGInfo HLPFBCFMBNI;
+
+	public BGMLLHBLMKG[] BIPGMNKDJMN;
+
+	public int MDLJCPCEJCM;
+
+	public int JNMGEKPDOCF;
+
+	public ulong FJLPDJOIEAI;
+
+	public byte IDCDOBMGOKG;
+
+	public unsafe uint MKOFJDNGCCE
+	{
+		get
+		{
+			return BLDBOKNAMJP;
+		}
+		set
+		{
+			if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+			{
+				/*Error: Invalid branch target*/;
+			}
+			_ = *(int*)(nint)/*Error near IL_0003: Stack underflow*/;
+			_ = 4.0068768E-20f;
+			/*Error: End of method reached without returning.*/;
+		}
+	}
+
+	public unsafe void GDNHGDBGDJN(uint ADGAEJOCILH)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = *(int*)(nint)/*Error near IL_0003: Stack underflow*/;
+		_ = 4.0068768E-20f;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public virtual void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, FHOACECHAHK>, uint, FHOACECHAHK>(PHCIBPKGEAC);
+		PHCIBPKGEAC = null;
+		BLDBOKNAMJP = 0u;
+		HLPFBCFMBNI = null;
+		HNHBCCDGDDP.HLLDFDHEBDH(BIPGMNKDJMN);
+		BIPGMNKDJMN = null;
+		MDLJCPCEJCM = 0;
+		JNMGEKPDOCF = 0;
+		FJLPDJOIEAI = 0uL;
+		IDCDOBMGOKG = 0;
+	}
+
+	public virtual void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, NOBLNBGNACL(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public LLDFHHNKKKC NOBLNBGNACL(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new LLDFHHNKKKC
+		{
+			PHCIBPKGEAC = MLJAAIOBKGA.LCFLIKEAFNJ(PHCIBPKGEAC),
+			BLDBOKNAMJP = BLDBOKNAMJP,
+			HLPFBCFMBNI = MLJAAIOBKGA.NLNBKPFBHOE(HLPFBCFMBNI),
+			BIPGMNKDJMN = MLJAAIOBKGA.NBJAIIHOMJG(BIPGMNKDJMN),
+			MDLJCPCEJCM = MDLJCPCEJCM,
+			JNMGEKPDOCF = JNMGEKPDOCF,
+			FJLPDJOIEAI = FJLPDJOIEAI,
+			IDCDOBMGOKG = IDCDOBMGOKG
+		};
+	}
+
+	protected void KDDHKNKGMEJ(in LLDFHHNKKKC DKPLIDCKNED, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		Dictionary<uint, FHOACECHAHK> pHCIBPKGEAC = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, FHOACECHAHK>, uint, FHOACECHAHK>(DKPLIDCKNED.PHCIBPKGEAC);
+		PHCIBPKGEAC = pHCIBPKGEAC;
+		BLDBOKNAMJP = DKPLIDCKNED.BLDBOKNAMJP;
+		var (array, length) = MLJAAIOBKGA.LLINGPAECFD(DKPLIDCKNED.HLPFBCFMBNI);
+		if (array != null)
+		{
+			HLPFBCFMBNI = SLGInfo.Parser.ParseFrom(array, 0, length);
+		}
+		else
+		{
+			HLPFBCFMBNI = null;
+		}
+		BIPGMNKDJMN = MLJAAIOBKGA.DILACAFPPLJ<BGMLLHBLMKG>(DKPLIDCKNED.BIPGMNKDJMN);
+		MDLJCPCEJCM = DKPLIDCKNED.MDLJCPCEJCM;
+		JNMGEKPDOCF = DKPLIDCKNED.JNMGEKPDOCF;
+		FJLPDJOIEAI = DKPLIDCKNED.FJLPDJOIEAI;
+		IDCDOBMGOKG = DKPLIDCKNED.IDCDOBMGOKG;
+	}
+
+	public virtual void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<LLDFHHNKKKC>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+}

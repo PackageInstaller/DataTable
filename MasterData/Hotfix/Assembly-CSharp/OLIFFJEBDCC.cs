@@ -1,0 +1,80 @@
+using Activities.ActivityKittyCafe;
+using CommonFrameWork;
+using UnityEngine;
+
+public class OLIFFJEBDCC : EEMKIBJFPHI
+{
+	private float DPCKFGIENCK;
+
+	private float LBJILDFAHJN;
+
+	private float KMFNIOKKHED;
+
+	private bool DGEMNPHGMHJ;
+
+	public override MMFACILJIJO CCIFEBJNJCJ => MMFACILJIJO.ActorIdle;
+
+	private void BAPNIHEEELB()
+	{
+		if (!DGEMNPHGMHJ)
+		{
+			return;
+		}
+		DGEMNPHGMHJ = false;
+		if (!Singleton<LMAIIFAKIDH>.Instance.JOFMDJDMOMI(KAPLDNKJLPK.FFBPLOIDHDG))
+		{
+			bool flag = MonoSingleton<ActivityKittyCafeHelper>.IMEHFOJFKKB.ModelInteractManager.NBNJFGBNCHF(INEKKKBCCKI.GIHKAGKCKEL, out var OLKHODEOIHJ);
+			if (null != OLKHODEOIHJ && OLKHODEOIHJ.DDJOICBAOMO())
+			{
+				OLKHODEOIHJ.CLHJCHMOMGK(ABIFNFEAIOP: false);
+			}
+			if (!flag)
+			{
+				KAPLDNKJLPK.BFIOPAOHAGE();
+			}
+		}
+	}
+
+	public void NIJFFGMNDOI(float HDGJFHGEPFM)
+	{
+		float num = DPCKFGIENCK - KMFNIOKKHED;
+		float num2 = HDGJFHGEPFM - num;
+		if (num2 > 0f)
+		{
+			LBJILDFAHJN = Mathf.Max(LBJILDFAHJN, DPCKFGIENCK + num2);
+		}
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<ActivityKittyCafeModel> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		DGEMNPHGMHJ = true;
+		LBJILDFAHJN = KAPLDNKJLPK.BNLKJLCIBEG;
+		DPCKFGIENCK = LBJILDFAHJN;
+		if (LCHDHKPOFMB != null)
+		{
+			KMFNIOKKHED = (float)LCHDHKPOFMB;
+		}
+		else
+		{
+			KMFNIOKKHED = 0f;
+		}
+		INEKKKBCCKI.GIHKAGKCKEL.DKGGMKJAHCK = KMFNIOKKHED;
+		KAPLDNKJLPK.JOKEPOONJAH();
+	}
+
+	public override void LKOLLIOIEBI(global::HNKLHDJFJJL<ActivityKittyCafeModel> FFFGAJGEOLP, float LPEDLCHNPJK, float AANEOANGHGB)
+	{
+		base.LKOLLIOIEBI(FFFGAJGEOLP, LPEDLCHNPJK, AANEOANGHGB);
+		BAPNIHEEELB();
+		if (!INEKKKBCCKI.GIHKAGKCKEL.AJAFILEEGBP())
+		{
+			KMFNIOKKHED += Time.deltaTime;
+			INEKKKBCCKI.GIHKAGKCKEL.DKGGMKJAHCK = KMFNIOKKHED;
+			if (KMFNIOKKHED >= LBJILDFAHJN)
+			{
+				INEKKKBCCKI.OBOONDNMPED<PAFEDLGIIMO>(INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP);
+			}
+		}
+	}
+}

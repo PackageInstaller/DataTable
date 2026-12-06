@@ -1,0 +1,20 @@
+using Google.Protobuf.Collections;
+
+public class OEJNNDOLAMF
+{
+	public readonly MKKFBLBNOOI BFBOANGGIMC;
+
+	public readonly uint AIBKBCOCBHJ;
+
+	public readonly JBBELMPDNEK GGPLDOMPEAJ;
+
+	public readonly RepeatedField<uint> PLPJCFCGJME;
+
+	public OEJNNDOLAMF(MKKFBLBNOOI LHKJMMGBLII, uint PGNOLEELLJC, JBBELMPDNEK MJCHBFCKBBO, RepeatedField<uint> FPMMANGEHOK)
+	{
+		BFBOANGGIMC = LHKJMMGBLII;
+		AIBKBCOCBHJ = PGNOLEELLJC;
+		GGPLDOMPEAJ = MJCHBFCKBBO;
+		PLPJCFCGJME = FPMMANGEHOK;
+	}
+}

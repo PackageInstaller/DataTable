@@ -1,0 +1,97 @@
+public class BMOGJEMBMFC : FGGLNBCJEKL, GBGKODMIKAO, CIIEOGNMMGP, ODNDGNACLCE
+{
+	private NEOJGGPMMEN LAONPODPNOO;
+
+	private MLGCBFDMNPA PEIMNEINELE;
+
+	private HCALMJANMKN HCPJGGCANCO;
+
+	public BHGHELKIHFD JCAIGNJFKBG => LAONPODPNOO;
+
+	public FNFMPJCPLFL DCKPBPAGOLG => HCPJGGCANCO;
+
+	public void PBNBCIIBAGJ(int ENLCOGLMFFL)
+	{
+		HCPJGGCANCO?.EPFELMIKKAE(ENLCOGLMFFL);
+		PEIMNEINELE.DBKDFKOEEIF.SendMessage(670u, null);
+	}
+
+	public void JFDPBFKFPGK(int JOCLPKEJGPM, int HIDMHKCBMGC, int DKFIMLKHMJN)
+	{
+		LAONPODPNOO = new NEOJGGPMMEN
+		{
+			IIIGGOLFMIK = JOCLPKEJGPM,
+			NHDHPPHIPCD = HIDMHKCBMGC,
+			FBPIIKEBCAB = DKFIMLKHMJN
+		};
+		PEIMNEINELE.DBKDFKOEEIF.SendMessage(670u, null);
+	}
+
+	public void Release()
+	{
+	}
+
+	public void Init(INNEPKDCCGK LBAGFFMFJLC)
+	{
+		PEIMNEINELE = LBAGFFMFJLC as MLGCBFDMNPA;
+	}
+
+	public void EEPAINHEDFA(int JOCLPKEJGPM)
+	{
+		LAONPODPNOO.IIIGGOLFMIK = JOCLPKEJGPM;
+		PEIMNEINELE.DBKDFKOEEIF.SendMessage(670u, null);
+	}
+
+	public void FDCHEKJPFDJ(IBNIPDLJNJP MJCKAFAFJCH)
+	{
+		if (MJCKAFAFJCH.BBIFNDJHIMF != null && MJCKAFAFJCH.BBIFNDJHIMF.JCAIGNJFKBG != null)
+		{
+			ILLHJMBJLDK iLLHJMBJLDK = MJCKAFAFJCH.BBIFNDJHIMF.JCAIGNJFKBG;
+			LAONPODPNOO = new NEOJGGPMMEN
+			{
+				IIIGGOLFMIK = iLLHJMBJLDK.CPBCCELOMJJ,
+				NHDHPPHIPCD = iLLHJMBJLDK.ECFJNJHLJDG,
+				FBPIIKEBCAB = iLLHJMBJLDK.HNGACEDKJOA
+			};
+		}
+	}
+
+	public void FIHHNGMMKNE(uint JOCLPKEJGPM, uint HIDMHKCBMGC, uint BJHIGAPDGBP, int ACMPCDIFEBJ, int DCNCKLOKFJM, uint JJDBINEHHEK, uint FJLPDJOIEAI)
+	{
+		HCPJGGCANCO = new HCALMJANMKN
+		{
+			OBELJBAFONM = JOCLPKEJGPM,
+			BOLNHJPCGLC = HIDMHKCBMGC,
+			FDGBMNHFJAL = BJHIGAPDGBP,
+			IEHAHIOKPEA = ACMPCDIFEBJ,
+			BFNMHCFDELN = DCNCKLOKFJM,
+			CBLHHMLLKCE = JJDBINEHHEK,
+			FMMHLGLPKKM = FJLPDJOIEAI
+		};
+		HCPJGGCANCO.EPFELMIKKAE(1);
+		PEIMNEINELE.DBKDFKOEEIF.SendMessage(670u, null);
+	}
+
+	public void AGOCBNJKFCJ()
+	{
+		LAONPODPNOO = null;
+	}
+
+	public BMOGJEMBMFC()
+	{
+		//IL_0003: Invalid comparison between Unknown and I
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if ((nint)/*Error near IL_0005: Stack underflow*/ < checked((nint)/*Error near IL_0003: Stack underflow*/))
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+}

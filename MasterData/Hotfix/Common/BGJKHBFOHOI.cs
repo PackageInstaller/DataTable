@@ -1,0 +1,8 @@
+public struct BGJKHBFOHOI
+{
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public OGLGGHCHOLG FIAAPAIGPJA;
+
+	public long AFIEFKMPLDO;
+}

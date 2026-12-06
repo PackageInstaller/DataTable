@@ -1,0 +1,47 @@
+using System.Collections.Generic;
+
+public class MNPEGCBCNFM : BPIGECPAGPF
+{
+	internal enum PCGAPNDNAMA
+	{
+		All,
+		Any
+	}
+
+	private readonly IReadOnlyList<BPIGECPAGPF> OECOGAGJPMH;
+
+	private readonly PCGAPNDNAMA CCAHDMJKLIO;
+
+	public KJDPLLNIBGE AMAINBNGKAK(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		if (OECOGAGJPMH.Count == 0)
+		{
+			return KJDPLLNIBGE.FAIL;
+		}
+		if (CCAHDMJKLIO == PCGAPNDNAMA.All)
+		{
+			foreach (BPIGECPAGPF item in OECOGAGJPMH)
+			{
+				if (item.AMAINBNGKAK(JDNMKPCKAOB) != KJDPLLNIBGE.SUCC)
+				{
+					return KJDPLLNIBGE.FAIL;
+				}
+			}
+			return KJDPLLNIBGE.SUCC;
+		}
+		foreach (BPIGECPAGPF item2 in OECOGAGJPMH)
+		{
+			if (item2.AMAINBNGKAK(JDNMKPCKAOB) == KJDPLLNIBGE.SUCC)
+			{
+				return KJDPLLNIBGE.SUCC;
+			}
+		}
+		return KJDPLLNIBGE.FAIL;
+	}
+
+	internal MNPEGCBCNFM(PCGAPNDNAMA GDOKHMHOCKH, IReadOnlyList<BPIGECPAGPF> GDOIMPJOAPF)
+	{
+		CCAHDMJKLIO = GDOKHMHOCKH;
+		OECOGAGJPMH = GDOIMPJOAPF;
+	}
+}

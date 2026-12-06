@@ -1,0 +1,16 @@
+using GF2.Data;
+
+public class AKFJNFHECHA : HCMEGELGGDA
+{
+	public override void MGAFHOLJMJN(DevelopProperty EFKLPICPEEE, int MMOOFMKFLBC, int LNMBPJHDCHD)
+	{
+	}
+
+	public AKFJNFHECHA(MLGCBFDMNPA LBAGFFMFJLC)
+		: base(LBAGFFMFJLC, new NJMGPBBOCHA(), FEEBKCEFLHH.eGod)
+	{
+		MPFHIJHNEIP = 1u;
+		GOOJKACKHMK = new HGMCBKNLAEM(0u);
+		JAPMGIGGKDP = false;
+	}
+}

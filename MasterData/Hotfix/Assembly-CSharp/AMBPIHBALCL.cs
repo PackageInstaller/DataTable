@@ -1,0 +1,67 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AMBPIHBALCL
+{
+	public GFButton NIALENCKBPJ;
+
+	private Image OBHCELMDBLN;
+
+	private Transform BDPENFDOCPE;
+
+	public JHPCIBIEANF IOMJJOIODFH;
+
+	private Action<JHPCIBIEANF, AMBPIHBALCL> CCIECMBEKLP;
+
+	private uint CCHKHABFNNM;
+
+	private Action<uint, AMBPIHBALCL> IJIJELHINIL;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		BDPENFDOCPE = IIHMKDNGOAA;
+		LuaBindingNew component = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		OBHCELMDBLN = component.GMBACJEEACH<Image>("mImg_Avatar");
+	}
+
+	public void PKBKGFGNFBL(JHPCIBIEANF CPKBPLNJJAK, Action<JHPCIBIEANF, AMBPIHBALCL> KJLINAEHFBG)
+	{
+		IOMJJOIODFH = CPKBPLNJJAK;
+		OBHCELMDBLN.sprite = APCFNMEIDEM.ICELCMNAENC(IOMJJOIODFH.BBMNEBPFMPL);
+		CCIECMBEKLP = KJLINAEHFBG;
+	}
+
+	public void FFAFHIPONJA(uint CCHKHABFNNM, Action<uint, AMBPIHBALCL> KJLINAEHFBG)
+	{
+		this.CCHKHABFNNM = CCHKHABFNNM;
+		MAILIGGMICF dataById = LKPKEOCIFAI.AOPHEMDDPPC.GetDataById(CCHKHABFNNM);
+		if (dataById != null)
+		{
+			OBHCELMDBLN.sprite = APCFNMEIDEM.ICELCMNAENC(dataById.BBMNEBPFMPL);
+			IJIJELHINIL = KJLINAEHFBG;
+		}
+	}
+
+	public AMBPIHBALCL(Transform JOKHGFMKLHL, Transform NMMILDIJDLE)
+	{
+		Transform iIHMKDNGOAA = UnityEngine.Object.Instantiate(JOKHGFMKLHL, NMMILDIJDLE);
+		CABFAEFNFJI(iIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		UnityEngine.Object.Destroy(BDPENFDOCPE.gameObject);
+	}
+
+	public void FDLJOFLLPCM(GameObject BPNAMLNEDMJ)
+	{
+		CCIECMBEKLP(IOMJJOIODFH, this);
+	}
+
+	public void NLOPIIDKEMF(GameObject BPNAMLNEDMJ)
+	{
+		IJIJELHINIL(CCHKHABFNNM, this);
+	}
+}

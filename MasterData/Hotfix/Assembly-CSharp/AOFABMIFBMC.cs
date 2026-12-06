@@ -1,0 +1,12 @@
+using System;
+
+public class AOFABMIFBMC : CCDCOAOOJIJ
+{
+	public Action HPFJDJLMIGD;
+
+	public AOFABMIFBMC(FOLIEOFGDCF IOJPEFJHEJM, Action EPCOOECJFFH)
+		: base(IOJPEFJHEJM)
+	{
+		HPFJDJLMIGD = EPCOOECJFFH;
+	}
+}

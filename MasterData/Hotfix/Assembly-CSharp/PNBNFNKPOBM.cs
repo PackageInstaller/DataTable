@@ -1,0 +1,28 @@
+public enum PNBNFNKPOBM
+{
+	DarKovData_Attribute,
+	DarKovData_Area,
+	DarKovData_BehaviourTree,
+	DarKovData_Buff,
+	DarKovData_Bullet,
+	DarKovData_Camp,
+	DarKovData_Chain,
+	DarKovData_Element,
+	DarKovData_ElementalStain,
+	DarKovData_EnemyData,
+	DarKovData_Equip,
+	DarKovData_FindPath,
+	DarKovData_InteractData,
+	DarKovData_Model,
+	DarKovData_NpcData,
+	DarKovData_Physic,
+	DarKovData_Projectile,
+	DarKovData_Shield,
+	DarKovData_Skill,
+	DarKovData_SkillPoint,
+	DarKovData_State,
+	DarKovData_UnitTransform,
+	DarKovData_View,
+	DarKovData_Weapon,
+	Count
+}

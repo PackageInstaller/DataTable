@@ -1,0 +1,46 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ODEICEOMMGD
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ODBKPPCJABF;
+
+	private Animator IIELBLPBLKC;
+
+	public void GBAHFMJDMEJ(string DGHIOOJCBNJ)
+	{
+		AGAKLCLLJEN.MEGBENKDIPG(ODBKPPCJABF, DGHIOOJCBNJ);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public ODEICEOMMGD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ODBKPPCJABF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Tips");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+	}
+
+	public void AJLFGOLFHLC(int ANBGMENAJGI)
+	{
+		AGAKLCLLJEN.AJCJJBBPHFH(IIELBLPBLKC, "Switch", ANBGMENAJGI);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

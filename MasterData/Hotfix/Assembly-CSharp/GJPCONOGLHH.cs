@@ -1,0 +1,85 @@
+public struct GJPCONOGLHH
+{
+	public LHNAPMBFONB OEDJAIAEONJ;
+
+	public OBINOKFIDEO PAPJDGEPNMB;
+
+	public uint PCLAANFNHBN;
+
+	public uint OPECJMCDENM;
+
+	public bool ODMLFPNCMDF(NIHDAEAFJCK GOCNNGIMMGI)
+	{
+		if (PAPJDGEPNMB != OBINOKFIDEO.Property)
+		{
+			return false;
+		}
+		if (GOCNNGIMMGI != (NIHDAEAFJCK)OEDJAIAEONJ.BJHIGAPDGBP)
+		{
+			return false;
+		}
+		return true;
+	}
+
+	public bool GGGBDIJMKJM()
+	{
+		DLMJGBOMKKP();
+		return OPECJMCDENM >= PCLAANFNHBN;
+	}
+
+	public float PIDIFPDLIJC()
+	{
+		if (PCLAANFNHBN == 0)
+		{
+			return 0f;
+		}
+		float num = (float)OPECJMCDENM / (float)PCLAANFNHBN;
+		if (!(num > 1f))
+		{
+			return num;
+		}
+		return 1f;
+	}
+
+	public static GJPCONOGLHH PLNLFKLHGAI(OBINOKFIDEO PAPJDGEPNMB, uint KKLFMJKNCEE, uint INBEPFFJIJG)
+	{
+		GJPCONOGLHH result = default;
+		switch (PAPJDGEPNMB)
+		{
+		case OBINOKFIDEO.Item:
+			result.OEDJAIAEONJ = LHNAPMBFONB.FAPPFAFNNDM(KKLFMJKNCEE);
+			break;
+		case OBINOKFIDEO.Property:
+			result.OEDJAIAEONJ = LHNAPMBFONB.MIJELGFJFNP(KKLFMJKNCEE);
+			break;
+		}
+		result.PAPJDGEPNMB = PAPJDGEPNMB;
+		result.PCLAANFNHBN = INBEPFFJIJG;
+		result.DLMJGBOMKKP();
+		return result;
+	}
+
+	public static GJPCONOGLHH PLNLFKLHGAI(int PAPJDGEPNMB, uint KKLFMJKNCEE, uint INBEPFFJIJG)
+	{
+		return PLNLFKLHGAI((OBINOKFIDEO)PAPJDGEPNMB, KKLFMJKNCEE, INBEPFFJIJG);
+	}
+
+	public void DLMJGBOMKKP()
+	{
+		switch (PAPJDGEPNMB)
+		{
+		case OBINOKFIDEO.Item:
+			OPECJMCDENM = DMAIBPDOCDD.HNONMLLAKCE.CHDFDGDMIHC(OEDJAIAEONJ.BJHIGAPDGBP);
+			break;
+		case OBINOKFIDEO.Property:
+			OPECJMCDENM = FPBFKNMHPJF.HJDOGMMOIGF.JMJGDAGECHD((NIHDAEAFJCK)OEDJAIAEONJ.BJHIGAPDGBP);
+			break;
+		}
+	}
+
+	public (uint, uint) FLKBJBNKNBD()
+	{
+		DLMJGBOMKKP();
+		return (OPECJMCDENM, PCLAANFNHBN);
+	}
+}

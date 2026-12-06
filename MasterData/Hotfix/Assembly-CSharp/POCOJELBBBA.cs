@@ -1,0 +1,6 @@
+public interface POCOJELBBBA
+{
+	void ODMILLEJGPM(long MGCHOMNCHKJ);
+
+	void GBPLLACHKLN(long MGCHOMNCHKJ);
+}

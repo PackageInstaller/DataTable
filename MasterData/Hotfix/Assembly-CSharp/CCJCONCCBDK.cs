@@ -1,0 +1,40 @@
+using CommonFrameWork;
+
+public class CCJCONCCBDK : LFLLPMBIKGI
+{
+	private int JOMMOHDJCLJ;
+
+	private KNNBKLJMOCC ACJJOELEKOG;
+
+	public CCJCONCCBDK(int IGKHDPHPLJE)
+	{
+		JOMMOHDJCLJ = IGKHDPHPLJE;
+		ACJJOELEKOG = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.EDFGGBOLIEP;
+	}
+
+	protected override void LKOLLIOIEBI(float PBJNMIALFIJ, float BBJGKMCLDNF)
+	{
+		if (!ACJJOELEKOG.CEGLHPJPGDC && JOMMOHDJCLJ == ACJJOELEKOG.OEOKGIFEJKG)
+		{
+			MCHDLFOLIFB();
+		}
+	}
+
+	public override void DGFCIHCNDKP()
+	{
+		if (JOMMOHDJCLJ == 0)
+		{
+			ACJJOELEKOG.PKNFHEFCEIC();
+		}
+		else
+		{
+			ACJJOELEKOG.CBGIOMPMLIF(JOMMOHDJCLJ - 1);
+		}
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		ACJJOELEKOG = null;
+		base.GCOIBHGFMOC();
+	}
+}

@@ -1,0 +1,20 @@
+public interface OJCOOELDPEF
+{
+	void LPGHBBNLIFA();
+
+	void DPCFMBIMPJA();
+
+	int ALJNEAICCBP();
+
+	void CLMHKIKNFKA();
+
+	MDAJHMOKBBG MHLMGFELEJF(string MHCLLDKNEPE);
+
+	int BBFINDBJOKF();
+
+	void GCOIBHGFMOC();
+
+	int COIDGLLAMHB();
+
+	int JEANMHPKIMF();
+}

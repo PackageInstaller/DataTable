@@ -1,0 +1,37 @@
+using UnityEngine;
+
+public class ANINBBPOBLN : FMABEJIKOKB
+{
+	private float IBPCGIFFECM;
+
+	private float DJDIEELCCBG = 1f;
+
+	public void OIAEGPNOJFH(MAJJKGOBIAC.LCJGKPGCDHA.ILFKPOOPINP.MODGDJAJEMN.NGKODNBPAJG GBIDLLLDJGL)
+	{
+		JCFBEKBMEJI.MJPCBDEJIBN.INCFBIOMIDB(GIHKAGKCKEL.EJNJEKKMDMC, GBIDLLLDJGL);
+	}
+
+	public override void Init()
+	{
+	}
+
+	public bool CBODKGGOJKB()
+	{
+		return Time.realtimeSinceStartup - IBPCGIFFECM < DJDIEELCCBG;
+	}
+
+	public void AMJAKDCAGJK(uint BPLBJGJBDIC)
+	{
+		IBPCGIFFECM = Time.realtimeSinceStartup;
+		JCFBEKBMEJI.MJPCBDEJIBN.FBALKABIIMK(BPLBJGJBDIC);
+	}
+
+	public override void Destroy()
+	{
+	}
+
+	public ANINBBPOBLN(BDMBBEEBBJP AGFOOEIJDHF)
+		: base(AGFOOEIJDHF)
+	{
+	}
+}

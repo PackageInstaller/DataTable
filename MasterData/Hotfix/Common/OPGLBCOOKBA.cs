@@ -1,0 +1,4 @@
+public struct OPGLBCOOKBA
+{
+	public POJJHLAJPKB NDLNINNCHLP;
+}

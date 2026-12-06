@@ -1,0 +1,9 @@
+public enum JJAAHPHAONG
+{
+	BASIC = 1,
+	GUARD,
+	SURVIVE,
+	ATTACK,
+	ACTION,
+	SPECIAL
+}

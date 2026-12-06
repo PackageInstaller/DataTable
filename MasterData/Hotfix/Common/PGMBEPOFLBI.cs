@@ -1,0 +1,12 @@
+public struct PGMBEPOFLBI
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public int GLBLMGBGLAB;
+
+	public int FBBGKCGONBN;
+
+	public OGLGGHCHOLG GBCBNMGENIF;
+
+	public OGLGGHCHOLG PLDNADKNAIA;
+}

@@ -1,0 +1,29 @@
+using GF2.FixedMath;
+
+public sealed class ODKBNOACIAM : CCDJKBGOKHL
+{
+	public ODKBNOACIAM(EECGILIAIAN FBDAJJHBKAD)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 48;
+		/*Error near IL_0004: Unknown opcode: 0xBC*/;
+	}
+
+	public override long OOPCDMFNNIE(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		EECGILIAIAN oJMGDPAPKNL = OJMGDPAPKNL;
+		if (oJMGDPAPKNL == null || !AJDMEJFJFGD.OCKEEMGEBEL(JDNMKPCKAOB, oJMGDPAPKNL, out var IEELGIJIDAL))
+		{
+			return -1L;
+		}
+		fixV3 fixV4 = oJMGDPAPKNL.BMPKMJAHGJB;
+		if (fix64.EMJMCILLGIE(fixV3.CBMMNJHIOLH(fixV4, IEELGIJIDAL.BMPKMJAHGJB), oJMGDPAPKNL.BALBOPDPDHC))
+		{
+			return -1L;
+		}
+		return (IEELGIJIDAL.FLLNDMIMMII ? oJMGDPAPKNL.NLICEAIDEDE(oJMGDPAPKNL.DECAHODEMEC, IEELGIJIDAL.EAAJCAGDKEI) : oJMGDPAPKNL.NLFLAAAOCOJ(fixV4, IEELGIJIDAL.BMPKMJAHGJB)) ? 300 : (-1);
+	}
+}

@@ -1,0 +1,6 @@
+using System.Threading.Tasks;
+
+internal interface IBFIJHJHKEC : KLIJODJNBGE, IIMAKPCFDJK
+{
+	Task GGBAHENBMOM(PKDJPKBCHAD OGPFOJIEJMD);
+}

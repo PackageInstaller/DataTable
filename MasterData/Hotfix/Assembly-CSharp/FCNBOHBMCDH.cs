@@ -1,0 +1,1 @@
+public delegate void FCNBOHBMCDH(ushort GHMKAPFNMBM, byte[] DMLAAAJAFLL, int MKEMAJFGGCH, int CCFNJIAIHMB, bool GEHHHCDPFAN);

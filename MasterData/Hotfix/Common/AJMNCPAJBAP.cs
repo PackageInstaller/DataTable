@@ -1,0 +1,4 @@
+public struct AJMNCPAJBAP
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

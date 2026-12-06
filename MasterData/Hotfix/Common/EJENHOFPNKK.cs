@@ -1,0 +1,10 @@
+public struct EJENHOFPNKK
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG PCBBLBAGLCP;
+
+	public bool JEDFJMILMHM;
+
+	public uint GBOKPMOONBC;
+}

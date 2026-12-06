@@ -1,0 +1,102 @@
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class PEMEKJOCHNG : BFBGKPLCHHB
+{
+	private string LDDPBBGKIPA = EGKLCIMIGDP.NCKJMBBKBOL.RunLoop.ToString();
+
+	private string LDLMCOOCDBP = EGKLCIMIGDP.NCKJMBBKBOL.Rotate.ToString();
+
+	private GLIINMBDFHA HLEIGDNEJGK;
+
+	private bool MANLMKFOFMD;
+
+	private bool FFJJJCHAPFI;
+
+	private Vector3 FFDFOADOEEF;
+
+	private bool GGLLFMDMPID;
+
+	protected override bool Update()
+	{
+		return MANLMKFOFMD;
+	}
+
+	private bool LCKAMNFPNGG()
+	{
+		if (++FGBDJEOILHE > DAGOOPKAJFH)
+		{
+			Debug.LogError($"frame-<color={DebugCenter.PCJGPPIKIKM(Time.frameCount)}>{Time.frameCount}</color> {GetType()} 状态异常.预期进入动画状态机{LDDPBBGKIPA} 当前信息 {LFPPIPOANDF.ToString()}");
+			return true;
+		}
+		return false;
+	}
+
+	public PEMEKJOCHNG(FOLIEOFGDCF ENIPNLNMCMH, Vector3 OPADFCOKLIM, Vector3 KJHBGFCCFCE, GLIINMBDFHA ONNELPALJIH, AAONPFIMGLM MABCKMJCDCD)
+		: base(ENIPNLNMCMH, MABCKMJCDCD)
+	{
+		FAIIENDDDAB = KJHBGFCCFCE;
+		EIKJBOCFHBH = OPADFCOKLIM;
+		HLEIGDNEJGK = ONNELPALJIH;
+	}
+
+	public override void Start()
+	{
+		base.Start();
+		MANLMKFOFMD = false;
+		MDCIBFIPOCF = JOPHHGNACBO.KEDKDBNFCJF;
+		EODBMLMOJAP = JOPHHGNACBO.BMPKMJAHGJB;
+		Singleton<MessageSystemEx>.Instance.SendMessage(681u, CLOEALKFFOF);
+	}
+
+	protected override void KBIEPEIGKDF()
+	{
+		if (!GGLLFMDMPID)
+		{
+			if (LFPPIPOANDF.MJHNAKGINED(LDDPBBGKIPA))
+			{
+				GGLLFMDMPID = true;
+				LFPPIPOANDF.CIAEDPEJOJI("LargeAngleStop");
+				float iMBDBDFDNLH = GLOHNDDICHG.OEOEOIIONHD(JOPHHGNACBO.KEDKDBNFCJF, FAIIENDDDAB);
+				LFPPIPOANDF.MGHDDJJGMBG("_RotateAngle", iMBDBDFDNLH);
+				LFPPIPOANDF.CIAEDPEJOJI("Rotate");
+				MDCIBFIPOCF = JOPHHGNACBO.KEDKDBNFCJF;
+				EODBMLMOJAP = JOPHHGNACBO.BMPKMJAHGJB;
+			}
+			else if (LCKAMNFPNGG())
+			{
+				MANLMKFOFMD = true;
+			}
+		}
+		else if (LFPPIPOANDF.MJHNAKGINED(LDDPBBGKIPA))
+		{
+			if (LFPPIPOANDF.OIGOFJGGCIM())
+			{
+				float normalizedTime = LFPPIPOANDF.BANHLIMPBEM().normalizedTime;
+				JOPHHGNACBO.BMPKMJAHGJB = Vector3.Lerp(EODBMLMOJAP, EIKJBOCFHBH, normalizedTime);
+			}
+		}
+		else if (!FFJJJCHAPFI)
+		{
+			if (HLEIGDNEJGK != null)
+			{
+				CLOEALKFFOF.NHPOFICHDFB(HLEIGDNEJGK);
+				LFPPIPOANDF.CIAEDPEJOJI("IdleTransition");
+				JOPHHGNACBO.LHMFELNJBPH?.JLDODGDMNFG(0f);
+			}
+			FFJJJCHAPFI = true;
+			FFDFOADOEEF = JOPHHGNACBO.BMPKMJAHGJB;
+		}
+		else if (LFPPIPOANDF.MJHNAKGINED(LDLMCOOCDBP) && !MANLMKFOFMD)
+		{
+			AnimatorStateInfo animatorStateInfo = LFPPIPOANDF.KANFNBPGIFB();
+			JOPHHGNACBO.BMPKMJAHGJB = Vector3.Lerp(FFDFOADOEEF, EIKJBOCFHBH, animatorStateInfo.normalizedTime);
+		}
+		else if (!LFPPIPOANDF.MJHNAKGINED(LDLMCOOCDBP) && !MANLMKFOFMD)
+		{
+			JOPHHGNACBO.BMPKMJAHGJB = EIKJBOCFHBH;
+			MANLMKFOFMD = true;
+		}
+	}
+}

@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public struct CJIOMPGICEN(int CLCLPKCGMOD, float EILCJBCKGLE, Vector3 KOIOGLNOFPH, Vector3 OPADFCOKLIM)
+{
+	public int CLCLPKCGMOD = CLCLPKCGMOD;
+
+	public float EILCJBCKGLE = EILCJBCKGLE;
+
+	public Vector3 KOIOGLNOFPH = KOIOGLNOFPH;
+
+	public Vector3 OPADFCOKLIM = OPADFCOKLIM;
+}

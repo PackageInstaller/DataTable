@@ -1,0 +1,28 @@
+public sealed class GJMPMEGMIBK : LFOEDDOIEMJ
+{
+	private MLOPDAPGEGH OMIBKIAMMAN;
+
+	public override MLOPDAPGEGH HPJHGCMDJAB => OMIBKIAMMAN;
+
+	public override bool JMPMDLNJKKJ()
+	{
+		return ACJPPFCEAOC();
+	}
+
+	public override bool DEOLKPJOOIJ()
+	{
+		return EPDFEHMNOPF() | EDNJHOJNBKL();
+	}
+
+	public void FEMMJPGKDOA(MLOPDAPGEGH KAAFGNGLFGL)
+	{
+		if (!KKLCDLIJPOO.AFFJPPPMDLD(KAAFGNGLFGL))
+		{
+			OMIBKIAMMAN = MLOPDAPGEGH.None;
+		}
+		else
+		{
+			OMIBKIAMMAN = KAAFGNGLFGL;
+		}
+	}
+}

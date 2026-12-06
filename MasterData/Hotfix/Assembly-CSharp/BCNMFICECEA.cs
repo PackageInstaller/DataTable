@@ -1,0 +1,99 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class BCNMFICECEA
+{
+	public int JFDBEBMJNEE;
+
+	public bool OGLKPEKPCIA;
+
+	public uint EMOAEIIAJCD;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton EANPMCIINMM;
+
+	private Image GCLAMIDCKEG;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private RectTransform KJIBBCPODIJ;
+
+	public GFButton ALCHCJOGCJF => EANPMCIINMM;
+
+	public void PKBKGFGNFBL(string LOFOELMBDBM, int JFDBEBMJNEE, string PNGCMDKCJHK)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		DCLHIBHKHKB.text = LOFOELMBDBM;
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.LNACCOBCIAP("ActivityTour/ActivityTourOutside/" + PNGCMDKCJHK);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (IIOABMACGMK != null)
+		{
+			Object.Destroy(IIOABMACGMK.gameObject);
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MGGIGOAKGDD(string LOFOELMBDBM, int JFDBEBMJNEE)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		DCLHIBHKHKB.text = LOFOELMBDBM;
+		GCLAMIDCKEG.KJKHOEOBEPE(JLDANEKNAAH: false);
+		KJIBBCPODIJ.KJKHOEOBEPE(JLDANEKNAAH: false);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EANPMCIINMM = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ActivityTourIndexTabItem");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		KJIBBCPODIJ = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgFinishedIcon");
+	}
+
+	public void JLDCJPBHCEL(uint JDEJBDBHDCH, int GBFDGLCHEBG)
+	{
+		EMOAEIIAJCD = JDEJBDBHDCH;
+		JFDBEBMJNEE = GBFDGLCHEBG;
+		IIPNIKLEMEM dataById = LKPKEOCIFAI.JLMCEBIPGDF.GetDataById(EMOAEIIAJCD);
+		DCLHIBHKHKB.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+		KEBOPCBDEDP();
+	}
+
+	public BCNMFICECEA(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void KEBOPCBDEDP()
+	{
+		OGLKPEKPCIA = Singleton<HNODGCDADKL>.Instance.NDMNDIPCENJ(EMOAEIIAJCD);
+		KJIBBCPODIJ.KJKHOEOBEPE(OGLKPEKPCIA);
+	}
+
+	public void CHCPAPEHNOG(bool GFDABLKFBKG)
+	{
+		EANPMCIINMM.interactable = !GFDABLKFBKG;
+		KJIBBCPODIJ.KJKHOEOBEPE(!GFDABLKFBKG && OGLKPEKPCIA);
+	}
+
+	public void LDAEHIJLPDJ(bool GHLHDFGGCIP)
+	{
+		HDNOCBKKKCH.gameObject.JMHGAPHAOEO(GHLHDFGGCIP);
+	}
+}

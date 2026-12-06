@@ -1,0 +1,39 @@
+using Google.Protobuf.Reflection;
+
+public enum PJJEJNAMPAL
+{
+	[OriginalName("EsIobjCondition_none")]
+	None,
+	[OriginalName("check_item")]
+	CheckItem,
+	[OriginalName("check_attribute")]
+	CheckAttribute,
+	[OriginalName("check_class")]
+	CheckClass,
+	[OriginalName("check_talent")]
+	CheckTalent,
+	[OriginalName("check_oneway")]
+	CheckOneway,
+	[OriginalName("check_password")]
+	CheckPassword,
+	[OriginalName("check_time")]
+	CheckTime,
+	[OriginalName("check_interact_time")]
+	CheckInteractTime,
+	[OriginalName("check_camp")]
+	CheckCamp,
+	[OriginalName("greenball_item_check")]
+	GreenballItemCheck,
+	[OriginalName("greenball_weight_check")]
+	GreenballWeightCheck,
+	[OriginalName("check_out_of_combat")]
+	CheckOutOfCombat,
+	[OriginalName("check_character_id")]
+	CheckCharacterId,
+	[OriginalName("check_difficulty")]
+	CheckDifficulty,
+	[OriginalName("check_attack_time")]
+	CheckAttackTime,
+	[OriginalName("check_elevator_call")]
+	CheckElevatorCall
+}

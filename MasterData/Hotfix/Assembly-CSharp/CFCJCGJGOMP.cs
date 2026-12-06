@@ -1,0 +1,31 @@
+using DG.Tweening;
+
+public class CFCJCGJGOMP : DBNIBECPPNB
+{
+	private float PDKKNHPGPGE = 1.3f;
+
+	private float IKALFBEIPAJ = 1f;
+
+	protected override void FAGHHFMMNLH()
+	{
+		OGJIJAEAKOI = "UICommonFramework/UICommonTaskHintTipsItem.prefab";
+		base.FAGHHFMMNLH();
+	}
+
+	public override void BCHALHMDDGC()
+	{
+		NLJBOOFEOFO nLJBOOFEOFO = (NLJBOOFEOFO)(JHCEICKGPPH = new NLJBOOFEOFO(HKHNLOMKDMN));
+		nLJBOOFEOFO.ACFOOOIEFCO.text = JPCDKDEOKMG.ENMNKBIPHDM;
+		LCMOMCEOIIA = DOTween.Sequence();
+		LCMOMCEOIIA.AppendInterval(PDKKNHPGPGE);
+		Tween t = nLJBOOFEOFO.KPBFJPDCEGC.DOFade(0f, IKALFBEIPAJ);
+		LCMOMCEOIIA.Append(t);
+		LCMOMCEOIIA.AppendCallback(IGMJLLLLIGG);
+		CNDJBPBKEAH();
+	}
+
+	public CFCJCGJGOMP(IMPPAIPJKPA DMLAAAJAFLL)
+		: base(DMLAAAJAFLL)
+	{
+	}
+}

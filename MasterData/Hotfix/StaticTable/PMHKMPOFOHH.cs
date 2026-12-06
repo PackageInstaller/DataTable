@@ -1,0 +1,4 @@
+public interface PMHKMPOFOHH : IMMGBGDNGKH
+{
+	BOMJLJFMICM[] LGIKIMGJIHD { get; }
+}

@@ -1,0 +1,12 @@
+public struct GEELNBJNLAM
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int KKGEHCPMFDC;
+
+	public OGLGGHCHOLG MOLMKCBPIAH;
+
+	public PFOKKIECJCM EOKMEBKMKNC;
+
+	public int MOPHPBCLPIB;
+}

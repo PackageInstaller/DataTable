@@ -1,0 +1,6 @@
+public struct LOPFCJJOLNP
+{
+	public AGKIKOIKPEI NDLNINNCHLP;
+
+	public NIIBFAAPJBO MFNIMLPMJMJ;
+}

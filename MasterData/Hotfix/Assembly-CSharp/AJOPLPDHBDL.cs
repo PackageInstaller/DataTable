@@ -1,0 +1,16 @@
+using GF2.FixedMath;
+
+public interface AJOPLPDHBDL
+{
+	bool ODMLNAAPECJ(out fixV3 HIBJHKBGELE);
+
+	bool KCFNDKGBAIO(out fixV3 HIBJHKBGELE);
+
+	bool MDPLCCJIICM();
+
+	bool OGDJMPJHPDN(uint MJLGNMONAGI, out NEAAGALECHG IEELGIJIDAL);
+
+	bool OHGLMLLKAEC();
+
+	bool GFOCDOOIECE(out fixV3 HIBJHKBGELE);
+}

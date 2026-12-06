@@ -1,0 +1,50 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ONDMEPKKOKJ
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text BBNILMIPPND;
+
+	private Image DFANDAJCOFC;
+
+	private Text CEBCLCFDBDK;
+
+	public ONDMEPKKOKJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void DFEDDMOIDAH(MPCAEBJJGFD JAEDOOLNAIE)
+	{
+		OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(JAEDOOLNAIE.IMJMMNPMIEH);
+		if (dataById != null)
+		{
+			BBNILMIPPND.text = HOMJKCMHFCE.OEFJKLGKDEC(320116, dataById.LOFOELMBDBM.EFBNCCHMFCE);
+			DFANDAJCOFC.sprite = APCFNMEIDEM.NKNPPPJIJLH(dataById.IHCHOJFOAAJ);
+			CEBCLCFDBDK.text = JAEDOOLNAIE.INBEPFFJIJG.ToString();
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BBNILMIPPND = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_WeaponPartsTransTip");
+		DFANDAJCOFC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_WeaponPartsTrans");
+		CEBCLCFDBDK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_WeaponPartsTransNum");
+	}
+}

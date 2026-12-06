@@ -1,0 +1,52 @@
+using System;
+using System.Collections.Generic;
+using CommonFrameWork;
+
+public class ECBEDNOMCAB : global::LKIEDBJHDOG<JPEAOPCAEDK>
+{
+	private List<AJKNCHEJGEA> KBHENMAONGH;
+
+	protected global::HNKLHDJFJJL<JPEAOPCAEDK> FFFGAJGEOLP;
+
+	protected void MNPMFPGLKHA()
+	{
+		if (KBHENMAONGH == null)
+		{
+			return;
+		}
+		foreach (AJKNCHEJGEA item in KBHENMAONGH)
+		{
+			item.OFCHJEBIIKP();
+		}
+		KBHENMAONGH.Clear();
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<JPEAOPCAEDK> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		this.FFFGAJGEOLP = FFFGAJGEOLP;
+	}
+
+	protected AJKNCHEJGEA IGEEDENCGJL(float PBJNMIALFIJ, Action<object> PLMHMFLBDJA, object DMLAAAJAFLL = null, int JJPNBBMLPBG = 1)
+	{
+		if (KBHENMAONGH == null)
+		{
+			KBHENMAONGH = new List<AJKNCHEJGEA>();
+		}
+		AJKNCHEJGEA aJKNCHEJGEA = Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL(PBJNMIALFIJ, PLMHMFLBDJA, DMLAAAJAFLL, JJPNBBMLPBG);
+		KBHENMAONGH.Add(aJKNCHEJGEA);
+		return aJKNCHEJGEA;
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<JPEAOPCAEDK> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		JPEAOPCAEDK.EBPLGDHFGAM("enter state: " + FFFGAJGEOLP.LNIBOOHEIAD.GetType().FullName);
+	}
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<JPEAOPCAEDK> FFFGAJGEOLP, global::LKIEDBJHDOG<JPEAOPCAEDK> PPDCFMMNJGJ)
+	{
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+		MNPMFPGLKHA();
+	}
+}

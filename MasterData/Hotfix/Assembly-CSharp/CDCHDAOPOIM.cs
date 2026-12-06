@@ -1,0 +1,6 @@
+using GF2.FixedMath;
+
+public interface CDCHDAOPOIM
+{
+	fix64 BBIDCLOJABF(GHAGHDGKMPK LBAGFFMFJLC);
+}

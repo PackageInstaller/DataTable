@@ -1,0 +1,10 @@
+public struct KKKDCFMCPPO
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public uint CKOIJDCICBH;
+
+	public OGLGGHCHOLG CDLHEHEAPGP;
+
+	public bool BDMMJIDLNFC;
+}

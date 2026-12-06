@@ -1,0 +1,66 @@
+using Framework.Runtime;
+
+public class DNPPMBDEKAD : global::LKIEDBJHDOG<KKCKODPIGNM>
+{
+	protected EventComponent KKKFKGHONJE;
+
+	protected global::HNKLHDJFJJL<KKCKODPIGNM> JDMEEOAMAEI;
+
+	public override void LKOLLIOIEBI(global::HNKLHDJFJJL<KKCKODPIGNM> FFFGAJGEOLP, float LPEDLCHNPJK, float AANEOANGHGB)
+	{
+		base.LKOLLIOIEBI(FFFGAJGEOLP, LPEDLCHNPJK, AANEOANGHGB);
+		JDMEEOAMAEI.GIHKAGKCKEL.NBFHDABCPBK(HBBBADBKHDA.FHCAKBGNMBD.OnReconnectDisplayClose);
+	}
+
+	protected virtual void OLNIFKIPHBG(object KLEKEKBHFIK, FEJCEGEILEB ILCDDLDDHCM)
+	{
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<KKCKODPIGNM> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		JDMEEOAMAEI = FFFGAJGEOLP;
+	}
+
+	protected virtual void FNOOHJDLLME(object KLEKEKBHFIK, FEJCEGEILEB ILCDDLDDHCM)
+	{
+	}
+
+	public DNPPMBDEKAD()
+	{
+		//IL_0004: Invalid comparison between Unknown and F8
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		((sbyte[])/*Error near IL_0003: Stack underflow*/)[/*Error near IL_0003: Stack underflow*/] = (sbyte)/*Error near IL_0003: Stack underflow*/;
+		if ((double)/*Error near IL_0006: Stack underflow*/ > (double)/*Error near IL_0004: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<KKCKODPIGNM> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		JDMEEOAMAEI.GIHKAGKCKEL.NBFHDABCPBK(HBBBADBKHDA.FHCAKBGNMBD.None);
+		KKKFKGHONJE = EBCIGDFPNIH.HFDJAMHIMAA<EventComponent>();
+		KKKFKGHONJE.EEIPOPIDPGA(ALAEJLBAKAF.EGMMPPMFOHG, PNOLCFCCOBC);
+		KKKFKGHONJE.EEIPOPIDPGA(EEKHLLMLCPF.EGMMPPMFOHG, OLNIFKIPHBG);
+		KKKFKGHONJE.EEIPOPIDPGA(GCLEDLFPGDD.EGMMPPMFOHG, FNOOHJDLLME);
+	}
+
+	protected virtual void PNOLCFCCOBC(object KLEKEKBHFIK, FEJCEGEILEB ILCDDLDDHCM)
+	{
+	}
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<KKCKODPIGNM> FFFGAJGEOLP, global::LKIEDBJHDOG<KKCKODPIGNM> PPDCFMMNJGJ)
+	{
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+		KKKFKGHONJE.CIEOCHGBBEO(ALAEJLBAKAF.EGMMPPMFOHG, PNOLCFCCOBC);
+		KKKFKGHONJE.CIEOCHGBBEO(EEKHLLMLCPF.EGMMPPMFOHG, OLNIFKIPHBG);
+		KKKFKGHONJE.CIEOCHGBBEO(GCLEDLFPGDD.EGMMPPMFOHG, FNOOHJDLLME);
+	}
+}

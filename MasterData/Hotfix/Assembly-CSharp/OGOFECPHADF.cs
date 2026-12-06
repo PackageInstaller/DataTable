@@ -1,0 +1,95 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class OGOFECPHADF
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator IIELBLPBLKC;
+
+	private Text AEAEMNGPIFA;
+
+	private Text LKLGPPKDFGB;
+
+	private SmoothMask NPFNFEMDOEA;
+
+	public Text AMFPGGLMNAH;
+
+	public Text JDDHEAMBEAE;
+
+	public Text DNDFBPHKAFP;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void CAHHANAPPPC(string LMPKNNDBFFF)
+	{
+		AEAEMNGPIFA.text = LMPKNNDBFFF;
+		LKLGPPKDFGB.text = LMPKNNDBFFF;
+	}
+
+	public OGOFECPHADF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		AGAKLCLLJEN.MEGBENKDIPG(AMFPGGLMNAH, HOMJKCMHFCE.OEFJKLGKDEC(2004003));
+		AGAKLCLLJEN.MEGBENKDIPG(JDDHEAMBEAE, HOMJKCMHFCE.OEFJKLGKDEC(2004012));
+		AGAKLCLLJEN.MEGBENKDIPG(DNDFBPHKAFP, HOMJKCMHFCE.OEFJKLGKDEC(2004004));
+	}
+
+	public void EFNODPDPDBH(float DEFOAMHMDLH)
+	{
+		IIELBLPBLKC.SetFloat("Progress", DEFOAMHMDLH);
+	}
+
+	public void MHCBHMHCEJC(string IHIJNGMLPPK)
+	{
+		AGAKLCLLJEN.MEGBENKDIPG(AMFPGGLMNAH, IHIJNGMLPPK);
+		AGAKLCLLJEN.MEGBENKDIPG(JDDHEAMBEAE, IHIJNGMLPPK);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+		AEAEMNGPIFA = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Time");
+		LKLGPPKDFGB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TimeOne");
+		NPFNFEMDOEA = EBPOFLJGDIC.GMBACJEEACH<SmoothMask>("mSmooth_Bar");
+		AMFPGGLMNAH = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Progress");
+		JDDHEAMBEAE = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Success");
+		DNDFBPHKAFP = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Interrupt");
+	}
+
+	public void EKPALGJNNIE()
+	{
+		IIELBLPBLKC.ResetTrigger("StopOut");
+		IIELBLPBLKC.ResetTrigger("FadeOut");
+		IIELBLPBLKC.ResetTrigger("FadeIn");
+		IIELBLPBLKC.SetTrigger("FadeIn");
+	}
+
+	public void JFDGPGHLCKL()
+	{
+		IIELBLPBLKC.ResetTrigger("StopOut");
+		IIELBLPBLKC.ResetTrigger("FadeOut");
+		IIELBLPBLKC.ResetTrigger("FadeIn");
+		IIELBLPBLKC.SetTrigger("FadeOut");
+	}
+
+	public void HHGLDMIDGNI()
+	{
+		IIELBLPBLKC.ResetTrigger("StopOut");
+		IIELBLPBLKC.ResetTrigger("FadeOut");
+		IIELBLPBLKC.ResetTrigger("FadeIn");
+		IIELBLPBLKC.SetTrigger("StopOut");
+	}
+}

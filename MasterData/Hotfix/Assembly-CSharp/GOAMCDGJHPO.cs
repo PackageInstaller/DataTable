@@ -1,0 +1,65 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public abstract class GOAMCDGJHPO : IIHFENCJAGM
+{
+	public float FGCMPAFPBJP;
+
+	public float KLCPEBDGJAM;
+
+	public override void DILPHDJAIMG(float NEOOPPGEANC, DFFIGFFNPIC MFEGNJHOFCM, ref float MDLJCPCEJCM, ref uint LCPDOKBEDEK, List<NIHBKMJAKPI> CMEGDKFJNDL, float AIJEGINEDJP, float FFEENLBCEIF)
+	{
+		float num = IBBEGEDOOMP();
+		float height = FDHMBFCAHEK();
+		if (MDLJCPCEJCM + num > NEOOPPGEANC)
+		{
+			MDLJCPCEJCM = PGKEACMEAMM;
+			LCPDOKBEDEK++;
+		}
+		float num2 = IIHFENCJAGM.DPBGPKPCBOL(AGFOOEIJDHF, EBIMMICBLBA, NEOOPPGEANC, CMEGDKFJNDL.get_Item((int)LCPDOKBEDEK).MDLJCPCEJCM, 0f);
+		float num3 = FFEENLBCEIF;
+		for (int i = 0; i < LCPDOKBEDEK; i++)
+		{
+			num3 += CMEGDKFJNDL.get_Item(i).JNMGEKPDOCF;
+		}
+		Rect oDKMBEEDKME = new Rect(MDLJCPCEJCM + AIJEGINEDJP + num2, num3, num, height);
+		float LEDKBCLFLEL = 0f;
+		while (!AGFOOEIJDHF.OMGCMPMJPAC.LELAAMKKANP(oDKMBEEDKME, out LEDKBCLFLEL))
+		{
+			oDKMBEEDKME.x = LEDKBCLFLEL;
+			MDLJCPCEJCM = LEDKBCLFLEL - num2 - AIJEGINEDJP;
+			if (MDLJCPCEJCM + num > NEOOPPGEANC)
+			{
+				MDLJCPCEJCM = PGKEACMEAMM;
+				LCPDOKBEDEK++;
+				num3 += CMEGDKFJNDL.get_Item((int)LCPDOKBEDEK).JNMGEKPDOCF;
+				oDKMBEEDKME = new Rect(MDLJCPCEJCM + AIJEGINEDJP + num2, num3, num, height);
+			}
+		}
+		HLFEFAIDBKF(MFEGNJHOFCM, CMEGDKFJNDL.get_Item((int)LCPDOKBEDEK), oDKMBEEDKME);
+		MDLJCPCEJCM += num;
+		if (OOFPKAHMBLL)
+		{
+			MDLJCPCEJCM = 0f;
+			LCPDOKBEDEK++;
+		}
+	}
+
+	public override float FDHMBFCAHEK()
+	{
+		return KLCPEBDGJAM;
+	}
+
+	public override float IBBEGEDOOMP()
+	{
+		return FGCMPAFPBJP;
+	}
+
+	protected abstract void HLFEFAIDBKF(DFFIGFFNPIC MFEGNJHOFCM, NIHBKMJAKPI ODKPJDPIGOE, Rect ODKMBEEDKME);
+
+	protected override void MOFPHGPGKND()
+	{
+		FGCMPAFPBJP = 0f;
+		KLCPEBDGJAM = 0f;
+	}
+}

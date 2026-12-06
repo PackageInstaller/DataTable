@@ -1,0 +1,77 @@
+using System;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KCFBMHBNJNI
+{
+	private Action<INLPKIPKCJI> GDLFDPMPIDP;
+
+	private INLPKIPKCJI COCPLENIMBF;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton LJIEIMLOPEI;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private Image GCLAMIDCKEG;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void GHFBIPNAGJM(bool FMDHHEJLPML)
+	{
+		LJIEIMLOPEI.interactable = FMDHHEJLPML;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	[CompilerGenerated]
+	private void BDBJPOHAMNL(GameObject PJIBLJBPEAO)
+	{
+		GDLFDPMPIDP?.Invoke(COCPLENIMBF);
+	}
+
+	public void PKBKGFGNFBL(INLPKIPKCJI FCPDMCNAMEE, Action<INLPKIPKCJI> DALNIJFAHFB = null)
+	{
+		COCPLENIMBF = FCPDMCNAMEE;
+		GDLFDPMPIDP = DALNIJFAHFB;
+		if (FCPDMCNAMEE == INLPKIPKCJI.MODS)
+		{
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(2002048);
+		}
+		if (INLPKIPKCJI.ATTACHMENT == FCPDMCNAMEE)
+		{
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(2002049);
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		LJIEIMLOPEI = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ESPlayerDetailsTabItem");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	public KCFBMHBNJNI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(LJIEIMLOPEI).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			GDLFDPMPIDP?.Invoke(COCPLENIMBF);
+		};
+	}
+}

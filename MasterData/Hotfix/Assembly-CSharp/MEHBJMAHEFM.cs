@@ -1,0 +1,19 @@
+using CommonFrameWork;
+
+public class MEHBJMAHEFM : Singleton<MEHBJMAHEFM>
+{
+	public uint IBHMCIPOBGC(DHBLIJOFKJI MMFHDCPMJFO, uint FGBALLEPPIP)
+	{
+		return Singleton<BKOLMKMKCJA>.Instance.IBHMCIPOBGC(MMFHDCPMJFO, FGBALLEPPIP);
+	}
+
+	public bool ILHHHFJDEOA(DHBLIJOFKJI MMFHDCPMJFO, uint FGBALLEPPIP)
+	{
+		IOCMAIHBBPM dataById = LKPKEOCIFAI.FPJJNNELKBC.GetDataById(FGBALLEPPIP);
+		if (dataById == null)
+		{
+			return false;
+		}
+		return IBHMCIPOBGC(MMFHDCPMJFO, FGBALLEPPIP) >= dataById.HBKAGACFDJP;
+	}
+}

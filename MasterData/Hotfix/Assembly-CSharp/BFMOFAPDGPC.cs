@@ -1,0 +1,18 @@
+public interface BFMOFAPDGPC : EKMJIGDKJOE
+{
+	long AEBGIGLHENM { get; }
+
+	long EKOGLCCPAPK { get; }
+
+	bool DGOPIJBKFHA { get; }
+
+	bool LCGJNNIJAIP { get; }
+
+	void ICBLFGNLFFA();
+
+	void BBOBCHAHKDG(EPAPBEEJIPB LALKECOGIJA);
+
+	void NIJCKENBIHJ();
+
+	void DGABOOPACNF(LFFDHJPLGPD KGCGKNPFHGD);
+}

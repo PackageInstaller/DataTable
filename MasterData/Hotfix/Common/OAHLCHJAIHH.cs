@@ -1,0 +1,10 @@
+public struct OAHLCHJAIHH
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public uint MDAPKAJNEAM;
+
+	public int JAIJOLIODAF;
+
+	public OGLGGHCHOLG PLKCLLJJLJA;
+}

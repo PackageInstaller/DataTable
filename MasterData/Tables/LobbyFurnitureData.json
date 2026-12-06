@@ -1,0 +1,4726 @@
+[
+  {
+    "1": 10101,
+    "2": 101,
+    "6": 2,
+    "7": 1,
+    "8": {
+      "1": 25306
+    },
+    "9": "LobbyFurniture_Sketch_Dining_Sofa",
+    "10": "Lobby_Public_SofaAB",
+    "11": 2,
+    "12": "-36.941,18.032,-50.258",
+    "13": "0,90,0",
+    "14": 1,
+    "15": 10101,
+    "17": 1,
+    "18": "LobbyFurniture_Dining_Sofa_Default",
+    "19": "Public_SofaA_D_01",
+    "21": 10101,
+    "22": "Lobby_Public_SofaAB_Notunlocked",
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35978652362679885
+    ]
+  },
+  {
+    "1": 10102,
+    "2": 101,
+    "6": 2,
+    "8": {
+      "1": 25307
+    },
+    "9": "LobbyFurniture_Sketch_Dining_Lamp",
+    "10": "Lobby_Public_lampA",
+    "11": 2,
+    "12": "-36.623,21.93,-50.57",
+    "13": "0,280,0",
+    "17": 1,
+    "18": "LobbyFurniture_Dining_Lamp_Default",
+    "21": 10102
+  },
+  {
+    "1": 10103,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26737
+    },
+    "10": "Lobby_Public_ScheduleA",
+    "11": 2,
+    "12": "-33.564,19.76,-58.8",
+    "13": "0,28.5,0"
+  },
+  {
+    "1": 10104,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26738
+    },
+    "10": "Lobby_Public_DecorateE",
+    "11": 2,
+    "12": "-40.388,20.55,-57.89",
+    "13": "0,90,0",
+    "17": 1
+  },
+  {
+    "1": 10105,
+    "2": 101,
+    "6": 1,
+    "8": {
+      "1": 25308
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Ceiling",
+    "10": "Lobby_Public_WoodDecorateA",
+    "11": 1,
+    "14": 6,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Ceiling_Default",
+    "19": "Public_WoodDecorateA_D_01",
+    "21": 10105,
+    "24": "Lobby_Public_WoodDecoratelampA"
+  },
+  {
+    "1": 10106,
+    "2": 101,
+    "6": 2,
+    "8": {
+      "1": 25309
+    },
+    "9": "LobbyFurniture_Sketch_Dining_Table",
+    "10": "Lobby_Public_TableB",
+    "11": 2,
+    "12": "-35.953,18.047,-50.293",
+    "13": "0,0,0",
+    "14": 5,
+    "15": 10106,
+    "16": 10106,
+    "17": 1,
+    "18": "LobbyFurniture_Dining_Table_Default",
+    "19": "Public_TableB_D_01",
+    "21": 10106,
+    "22": "Lobby_Public_TableB_Notunlocked",
+    "24": "Lobby_Public_DecorateA"
+  },
+  {
+    "1": 10107,
+    "2": 101,
+    "6": 2,
+    "8": {
+      "1": 25310
+    },
+    "9": "LobbyFurniture_Sketch_Dining_Carpet",
+    "10": "Lobby_Public_CarpetC",
+    "11": 2,
+    "12": "-36.038,18.031,-50.247",
+    "13": "0,90,0",
+    "16": 10107,
+    "17": 1,
+    "18": "LobbyFurniture_Dining_Carpet_Default",
+    "19": "Public_CarpetC_D",
+    "21": 10107,
+    "23": [
+      10104,
+      10105,
+      10106
+    ]
+  },
+  {
+    "1": 10108,
+    "2": 101,
+    "6": 2,
+    "8": {
+      "1": 25311
+    },
+    "9": "LobbyFurniture_Sketch_Public_Plant2",
+    "10": "Lobby_Public_pedestalA",
+    "11": 2,
+    "12": "-39.92,18.428,-50.467",
+    "13": "0,90,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Public_Plant2_Default",
+    "21": 10108
+  },
+  {
+    "1": 10109,
+    "2": 101,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 25312
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Cabinet",
+    "10": "Lobby_Public_TableF",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Cabinet_Default",
+    "19": "Public_TableF_D_01",
+    "21": 10109
+  },
+  {
+    "1": 10501,
+    "2": 105,
+    "6": 99,
+    "8": {
+      "1": 4149
+    },
+    "10": "Lobby_Hanger_DroneA",
+    "11": 1,
+    "15": 10501
+  },
+  {
+    "1": 10502,
+    "2": 105,
+    "6": 99,
+    "8": {
+      "1": 26739
+    },
+    "10": "Lobby_Hanger_platformB",
+    "11": 1,
+    "15": 10502
+  },
+  {
+    "1": 10970,
+    "2": 109,
+    "3": 2,
+    "4": 1650110,
+    "8": {
+      "1": 26740
+    },
+    "10": "Lobby_Bedroom_PlatformF",
+    "18": "LobbyFurniture_Bedroom_PlatformF",
+    "33": 106188,
+    "34": 30
+  },
+  {
+    "1": 10971,
+    "2": 109,
+    "3": 2,
+    "4": 1650111,
+    "8": {
+      "1": 26741
+    },
+    "10": "Lobby_Bedroom_PlatformG",
+    "18": "LobbyFurniture_Bedroom_PlatformG",
+    "33": 106189,
+    "34": 30
+  },
+  {
+    "1": 10972,
+    "2": 109,
+    "3": 2,
+    "4": 1650112,
+    "8": {
+      "1": 26742
+    },
+    "10": "Lobby_Bedroom_PlatformH",
+    "18": "LobbyFurniture_Bedroom_PlatformH",
+    "33": 106190,
+    "34": 30
+  },
+  {
+    "1": 10973,
+    "2": 109,
+    "3": 2,
+    "4": 1650113,
+    "8": {
+      "1": 26743
+    },
+    "10": "Lobby_Bedroom_PlatformI",
+    "18": "LobbyFurniture_Bedroom_PlatformI",
+    "33": 106191,
+    "34": 30
+  },
+  {
+    "1": 10974,
+    "2": 109,
+    "3": 9,
+    "4": 1650119,
+    "8": {
+      "1": 26744
+    },
+    "10": "Lobby_Bedroom_RailingA",
+    "18": "LobbyFurniture_Bedroom_RailingA",
+    "33": 106197,
+    "34": 10
+  },
+  {
+    "1": 10975,
+    "2": 109,
+    "3": 9,
+    "4": 1650120,
+    "8": {
+      "1": 26745
+    },
+    "10": "Lobby_Bedroom_RailingB",
+    "18": "LobbyFurniture_Bedroom_RailingB",
+    "33": 106198,
+    "34": 20
+  },
+  {
+    "1": 10976,
+    "2": 109,
+    "3": 9,
+    "4": 1650121,
+    "8": {
+      "1": 26746
+    },
+    "10": "Lobby_Bedroom_RailingC",
+    "18": "LobbyFurniture_Bedroom_RailingC",
+    "33": 106199,
+    "34": 20
+  },
+  {
+    "1": 10977,
+    "2": 109,
+    "3": 9,
+    "4": 1650122,
+    "8": {
+      "1": 26747
+    },
+    "10": "Lobby_Bedroom_RailingD",
+    "18": "LobbyFurniture_Bedroom_RailingD",
+    "33": 106200,
+    "34": 30
+  },
+  {
+    "1": 10978,
+    "2": 109,
+    "3": 3,
+    "4": 1650118,
+    "8": {
+      "1": 26748
+    },
+    "10": "Lobby_Bedroom_StairsE",
+    "18": "LobbyFurniture_Bedroom_StairsE",
+    "33": 106196,
+    "34": 30
+  },
+  {
+    "1": 10979,
+    "2": 109,
+    "3": 3,
+    "4": 1650107,
+    "8": {
+      "1": 26749
+    },
+    "10": "Lobby_Bedroom_StairsF",
+    "18": "LobbyFurniture_Bedroom_StairsF",
+    "33": 106185,
+    "34": 30
+  },
+  {
+    "1": 10980,
+    "2": 109,
+    "3": 3,
+    "4": 1650106,
+    "8": {
+      "1": 26750
+    },
+    "10": "Lobby_Bedroom_StairsG",
+    "18": "LobbyFurniture_Bedroom_StairsG",
+    "33": 106184,
+    "34": 30
+  },
+  {
+    "1": 10981,
+    "2": 109,
+    "3": 14,
+    "4": 1650108,
+    "8": {
+      "1": 26751
+    },
+    "10": "Lobby_Bedroom_StairsH",
+    "18": "LobbyFurniture_Bedroom_StairsH",
+    "33": 106186,
+    "34": 30
+  },
+  {
+    "1": 10982,
+    "2": 109,
+    "3": 6,
+    "4": 1650048,
+    "8": {
+      "1": 26752
+    },
+    "10": "Lobby_Bedroom_Stool_01",
+    "15": 10982,
+    "18": "LobbyFurniture_Bedroom_Stool_01",
+    "33": 106128,
+    "34": 5
+  },
+  {
+    "1": 10983,
+    "2": 109,
+    "3": 6,
+    "4": 1650049,
+    "8": {
+      "1": 26753
+    },
+    "10": "Lobby_Bedroom_Stool_02",
+    "15": 10983,
+    "18": "LobbyFurniture_Bedroom_Stool_02",
+    "33": 106129,
+    "34": 5
+  },
+  {
+    "1": 10984,
+    "2": 109,
+    "3": 6,
+    "4": 1650050,
+    "8": {
+      "1": 26754
+    },
+    "10": "Lobby_Bedroom_Stool_03",
+    "15": 10984,
+    "18": "LobbyFurniture_Bedroom_Stool_03",
+    "33": 106130,
+    "34": 5
+  },
+  {
+    "1": 10985,
+    "2": 109,
+    "3": 6,
+    "4": 1650051,
+    "8": {
+      "1": 26755
+    },
+    "10": "Lobby_Bedroom_Stool_04",
+    "15": 10985,
+    "18": "LobbyFurniture_Bedroom_Stool_04",
+    "33": 106131,
+    "34": 5
+  },
+  {
+    "1": 10986,
+    "2": 109,
+    "3": 6,
+    "4": 1650052,
+    "8": {
+      "1": 26756
+    },
+    "10": "Lobby_Bedroom_Stool_05",
+    "15": 10986,
+    "18": "LobbyFurniture_Bedroom_Stool_05",
+    "33": 106132,
+    "34": 5
+  },
+  {
+    "1": 10987,
+    "2": 109,
+    "3": 6,
+    "4": 1650053,
+    "8": {
+      "1": 26757
+    },
+    "10": "Lobby_Bedroom_Stool_06",
+    "15": 10987,
+    "18": "LobbyFurniture_Bedroom_Stool_06",
+    "33": 106133,
+    "34": 5
+  },
+  {
+    "1": 10988,
+    "2": 109,
+    "3": 8,
+    "4": 1650056,
+    "8": {
+      "1": 26758
+    },
+    "10": "Lobby_bedroom_carpetD",
+    "18": "LobbyFurniture_Bedroom_carpetD",
+    "33": 106136,
+    "34": 10
+  },
+  {
+    "1": 10989,
+    "2": 109,
+    "3": 8,
+    "4": 1650057,
+    "8": {
+      "1": 26759
+    },
+    "10": "Lobby_bedroom_carpetC",
+    "18": "LobbyFurniture_Bedroom_carpetC",
+    "33": 106137,
+    "34": 10
+  },
+  {
+    "1": 10960,
+    "2": 109,
+    "8": {
+      "1": 26760
+    },
+    "10": "Lobby_Bedroom_DoorB",
+    "11": 1,
+    "12": "-18.572,18.459,-84.831",
+    "13": "0,270,0",
+    "26": 1007,
+    "28": 1
+  },
+  {
+    "1": 10961,
+    "2": 109,
+    "3": 14,
+    "4": 1650114,
+    "8": {
+      "1": 26761
+    },
+    "10": "Lobby_Bedroom_CombinationA",
+    "18": "LobbyFurniture_Bedroom_CombinationA",
+    "33": 106192,
+    "34": 40
+  },
+  {
+    "1": 10962,
+    "2": 109,
+    "3": 14,
+    "4": 1650115,
+    "8": {
+      "1": 26762
+    },
+    "10": "Lobby_Bedroom_CombinationB",
+    "18": "LobbyFurniture_Bedroom_CombinationB",
+    "33": 106193,
+    "34": 40
+  },
+  {
+    "1": 10963,
+    "2": 109,
+    "3": 14,
+    "4": 1650116,
+    "8": {
+      "1": 26763
+    },
+    "10": "Lobby_Bedroom_CombinationC",
+    "18": "LobbyFurniture_Bedroom_CombinationC",
+    "33": 106194,
+    "34": 40
+  },
+  {
+    "1": 10964,
+    "2": 109,
+    "3": 14,
+    "4": 1650117,
+    "8": {
+      "1": 26764
+    },
+    "10": "Lobby_Bedroom_CombinationD",
+    "18": "LobbyFurniture_Bedroom_CombinationD",
+    "33": 106195,
+    "34": 40
+  },
+  {
+    "1": 10965,
+    "2": 109,
+    "3": 9,
+    "4": 1650102,
+    "8": {
+      "1": 26765
+    },
+    "10": "Lobby_Bedroom_DividerA",
+    "18": "LobbyFurniture_Bedroom_DividerA",
+    "33": 106180,
+    "34": 40
+  },
+  {
+    "1": 10966,
+    "2": 109,
+    "3": 9,
+    "4": 1650103,
+    "8": {
+      "1": 26766
+    },
+    "10": "Lobby_Bedroom_DividerB",
+    "18": "LobbyFurniture_Bedroom_DividerB",
+    "33": 106181,
+    "34": 30
+  },
+  {
+    "1": 10967,
+    "2": 109,
+    "3": 9,
+    "4": 1650104,
+    "8": {
+      "1": 26767
+    },
+    "10": "Lobby_Bedroom_DividerC",
+    "18": "LobbyFurniture_Bedroom_DividerC",
+    "33": 106182,
+    "34": 20
+  },
+  {
+    "1": 10968,
+    "2": 109,
+    "3": 9,
+    "4": 1650105,
+    "8": {
+      "1": 26768
+    },
+    "10": "Lobby_Bedroom_DividerD",
+    "18": "LobbyFurniture_Bedroom_DividerD",
+    "33": 106183,
+    "34": 30
+  },
+  {
+    "1": 10969,
+    "2": 109,
+    "3": 14,
+    "4": 1650109,
+    "8": {
+      "1": 26769
+    },
+    "10": "Lobby_Bedroom_PlatformE",
+    "18": "LobbyFurniture_Bedroom_PlatformE",
+    "33": 106187,
+    "34": 20
+  },
+  {
+    "1": 20101,
+    "2": 201,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26770
+    },
+    "10": "Lobby_Corridor_screenC",
+    "11": 1,
+    "14": 3,
+    "15": 20101
+  },
+  {
+    "1": 20102,
+    "2": 201,
+    "6": 2,
+    "7": 1,
+    "8": {
+      "1": 26771
+    },
+    "10": "Lobby_Corridor_PillarA",
+    "11": 1,
+    "12": "-39.335,19.721,-39.363",
+    "13": "0,180,0",
+    "14": 3,
+    "15": 20102
+  },
+  {
+    "1": 20103,
+    "2": 201,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 26772
+    },
+    "10": "Lobby_Corridor_BillboardB",
+    "11": 1,
+    "14": 1,
+    "15": 20103,
+    "22": "Lobby_Corridor_BillboardA_FenceA"
+  },
+  {
+    "1": 20104,
+    "2": 201,
+    "6": 4,
+    "8": {
+      "1": 22255
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_chairA",
+    "10": "Lobby_Corridor_chairA",
+    "11": 1,
+    "15": 20104,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_chairA_Default",
+    "19": "Lobby_Corridor_ChairA",
+    "21": 20104,
+    "23": 20107
+  },
+  {
+    "1": 20105,
+    "2": 201,
+    "6": 99,
+    "8": {
+      "1": 22256
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_OutsideA",
+    "10": "Lobby_Corridor1_OutsideA",
+    "11": 3,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor1_OutsideA_Default",
+    "20": 1,
+    "21": 20105
+  },
+  {
+    "1": 20106,
+    "2": 201,
+    "6": 6,
+    "8": {
+      "1": 26773
+    },
+    "10": "Lobby_Corridor01_decorationA",
+    "11": 2,
+    "12": "0,0,0",
+    "13": "0,0,0"
+  },
+  {
+    "1": 20107,
+    "2": 201,
+    "6": 1,
+    "8": {
+      "1": 22257
+    },
+    "9": "LobbyFurniture_Sketch_ChrFurniture",
+    "10": "Lobby_Corridor01_exclusiveA",
+    "11": 2,
+    "12": "-37,18.61,-44.465",
+    "13": "0,0,0",
+    "17": 1,
+    "21": 20107,
+    "29": 1
+  },
+  {
+    "1": 20109,
+    "2": 201,
+    "5": 2,
+    "6": 999,
+    "8": {
+      "1": 26774
+    },
+    "10": "Lobby_Public_Planting_empty",
+    "11": 2,
+    "12": "-41.98,19.415,-42.843",
+    "13": "0,0,0",
+    "15": 20109,
+    "17": 2
+  },
+  {
+    "1": 109140,
+    "2": 109,
+    "7": 1,
+    "8": {
+      "1": 26775
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Bedroom_CustomWall",
+    "11": 1,
+    "15": 109140
+  },
+  {
+    "1": 109141,
+    "2": 109,
+    "7": 1,
+    "8": {
+      "1": 26776
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Bedroom_CustomWallA",
+    "11": 1,
+    "15": 109141
+  },
+  {
+    "1": 10150,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26777
+    },
+    "10": "Lobby_Public_Reflect_01",
+    "11": 1,
+    "19": "Lobby_Public_Reflect_01",
+    "21": 10150
+  },
+  {
+    "1": 10151,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26778
+    },
+    "10": "Lobby_Public_Reflect_02",
+    "11": 1,
+    "19": "Lobby_Public_Reflect_02",
+    "21": 10151
+  },
+  {
+    "1": 10153,
+    "2": 101,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 22161
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Public_DecorateE",
+    "11": 2,
+    "12": "-40.388,20.55,-57.89",
+    "13": "0,90,0",
+    "14": 1,
+    "15": 10153,
+    "16": 10153,
+    "19": "Lobby_Public_Customized_D_01",
+    "22": "Lobby_Public_DecorateE_Notunlocked"
+  },
+  {
+    "1": 10201,
+    "2": 102,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 25276
+    },
+    "9": "LobbyFurniture_Sketch_Game_Machine1",
+    "10": "Lobby_Playroom_GameMachineA",
+    "11": 1,
+    "14": 1,
+    "15": 10201,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Machine1_Default",
+    "19": "Playroom_GameMachineA_D_01,Playroom_GameMachineA_D_02",
+    "21": 10201,
+    "22": "Lobby_GameMachineAB_FenceA",
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8184
+    ]
+  },
+  {
+    "1": 10202,
+    "2": 102,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26779
+    },
+    "9": "LobbyFurniture_Sketch_Game_Machine2",
+    "10": "Lobby_Playroom_GameMachineB",
+    "11": 1,
+    "14": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Machine2_Default",
+    "19": "Playroom_GameMachineB_D_01",
+    "21": 10202
+  },
+  {
+    "1": 10203,
+    "2": 102,
+    "6": 1,
+    "8": {
+      "1": 25314
+    },
+    "9": "LobbyFurniture_Sketch_Game_Carpet",
+    "10": "Lobby_Playroom_CurtainA",
+    "11": 2,
+    "12": "-43.705,18.65,-75.546",
+    "13": "0,90,0",
+    "15": 10203,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Carpet_Default",
+    "19": "Playroom_CurtainA_D_01",
+    "21": 10203
+  },
+  {
+    "1": 10204,
+    "2": 102,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26780
+    },
+    "9": "LobbyFurniture_Sketch_Game_Stool1",
+    "10": "Lobby_Playroom_SofaD",
+    "11": 2,
+    "12": "-42.542,18.655,-74.358",
+    "13": "0,60,0",
+    "14": 2,
+    "15": 10204,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Stool_Default",
+    "19": "Playroom_SofaD_D_01",
+    "21": 10204
+  },
+  {
+    "1": 10205,
+    "2": 102,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26781
+    },
+    "10": "Lobby_Playroom_GachaA",
+    "11": 1,
+    "14": 3,
+    "15": 10205
+  },
+  {
+    "1": 10206,
+    "2": 102,
+    "6": 2,
+    "8": {
+      "1": 25315
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Deco2",
+    "10": "Lobby_Playroom_FoosballA",
+    "11": 2,
+    "12": "-37.97,18.654,-75.65",
+    "13": "0,0,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_Football_Default",
+    "21": 10206
+  },
+  {
+    "1": 10207,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26782
+    },
+    "10": "Lobby_Playroom_FoosballA",
+    "11": 1,
+    "19": "Lobby_Playroom_ceiling_D_01,Lobby_Playroom_ceiling_D_02,Lobby_Playroom_ceiling_D_03,Lobby_Corridor_glass_D_01",
+    "21": 10207
+  },
+  {
+    "1": 10208,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26783
+    },
+    "10": "Lobby_Playroom_FoosballA",
+    "11": 1,
+    "19": "Lobby_Playroom_staircaseA_D_01,Lobby_Playroom_staircaseA_D_02,Lobby_Playroom_staircaseA_D_03,Lobby_Playroom_ceiling_D_02,Lobby_Playroom_staircaseA_D_05,Lobby_Playroom_staircaseA_D_06,Lobby_Playroom_glass_D_02,Lobby_Playroom_staircaseA_D_07",
+    "21": 10208
+  },
+  {
+    "1": 10209,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 25316
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Lamp2",
+    "10": "Lobby_Playroom_lampA",
+    "11": 2,
+    "12": "-40.148,25.091,-63.659",
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_Lamp1_Default",
+    "21": 10209
+  },
+  {
+    "1": 10401,
+    "2": 104,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26784
+    },
+    "10": "Lobby_WeaponRoom_ShelfA_Module",
+    "11": 1,
+    "14": 3,
+    "15": 10401
+  },
+  {
+    "1": 10402,
+    "2": 104,
+    "6": 2,
+    "8": {
+      "1": 26785
+    },
+    "10": "Lobby_WeaponRoom_TableA",
+    "11": 1,
+    "14": 1
+  },
+  {
+    "1": 10403,
+    "2": 104,
+    "6": 3,
+    "8": {
+      "1": 26786
+    },
+    "10": "Lobby_WeaponRoom_SofaB",
+    "11": 1,
+    "14": 1,
+    "15": 10403,
+    "22": "Lobby_WeaponRoom_SofaB_FenceA"
+  },
+  {
+    "1": 10405,
+    "2": 104,
+    "6": 4,
+    "8": {
+      "1": 26787
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Cabinet",
+    "10": "Lobby_WeaponRoom_CabinetA",
+    "11": 1,
+    "14": 3,
+    "15": 10405,
+    "16": 10405
+  },
+  {
+    "1": 10406,
+    "2": 104,
+    "6": 5,
+    "8": {
+      "1": 26788
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Cabinet",
+    "10": "Lobby_WeaponRoom_CabinetA",
+    "11": 1,
+    "14": 3,
+    "15": 10406,
+    "16": 10406
+  },
+  {
+    "1": 10407,
+    "2": 104,
+    "6": 6,
+    "8": {
+      "1": 26789
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarA",
+    "11": 2,
+    "12": "-37.673,18.576,-92.829",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10407,
+    "16": 10407,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10407
+  },
+  {
+    "1": 10408,
+    "2": 104,
+    "6": 7,
+    "8": {
+      "1": 26790
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarA",
+    "11": 2,
+    "12": "-33.934,18.576,-92.829",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10408,
+    "16": 10408,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10408
+  },
+  {
+    "1": 10409,
+    "2": 104,
+    "6": 8,
+    "8": {
+      "1": 26791
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarA",
+    "11": 2,
+    "12": "-29.95,18.576,-92.829",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10409,
+    "16": 10409,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10409
+  },
+  {
+    "1": 10601,
+    "2": 106,
+    "6": 1,
+    "8": {
+      "1": 22245
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentA",
+    "10": "Lobby_Fitness_EquipmentA",
+    "11": 2,
+    "12": "-19.48,18.023,-51.772",
+    "13": "0,180,0",
+    "14": 1,
+    "15": 10601,
+    "17": 1,
+    "18": "LobbyFurniture_Fitness_EquipmentA_Default",
+    "19": "Lobby_Fitness_EquipmentA_01_D,Lobby_Fitness_CarpetA_01_D",
+    "21": 10601,
+    "22": "Lobby_Fitness_EquipmentA_01"
+  },
+  {
+    "1": 10602,
+    "2": 106,
+    "6": 2,
+    "8": {
+      "1": 22246
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentB",
+    "10": "Lobby_Fitness_EquipmentB",
+    "11": 2,
+    "12": "-13.45,17.955,-55.893",
+    "13": "0,0,0",
+    "14": 1,
+    "15": 10602,
+    "17": 1,
+    "18": "LobbyFurniture_Fitness_EquipmentB_Default",
+    "19": "Lobby_Fitness_EquipmentB_01_D,Lobby_Fitness_EquipmentB_02_D",
+    "21": 10602,
+    "22": "Lobby_Fitness_EquipmentB_01"
+  },
+  {
+    "1": 10603,
+    "2": 106,
+    "6": 3,
+    "8": {
+      "1": 22247
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentE",
+    "10": "Lobby_Fitness_EquipmentE",
+    "11": 2,
+    "12": "-19.48,18.023,-53.635",
+    "13": "0,0,0",
+    "14": 1,
+    "15": 10603,
+    "17": 1,
+    "18": "LobbyFurniture_Fitness_EquipmentE_Default",
+    "19": "Lobby_Fitness_EquipmentE_01_D,Lobby_Fitness_CarpetA_01_D",
+    "21": 10603,
+    "22": "Lobby_Fitness_EquipmentE_01"
+  },
+  {
+    "1": 10605,
+    "2": 106,
+    "6": 4,
+    "8": {
+      "1": 22248
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentC",
+    "10": "Lobby_Fitness_EquipmentC",
+    "11": 2,
+    "12": "-13.68,18.033,-50.1",
+    "13": "0,315,0",
+    "15": 10605,
+    "17": 1,
+    "18": "LobbyFurniture_Fitness_EquipmentC_Default",
+    "19": "Lobby_Fitness_EquipmentC_01_D,Lobby_Fitness_EquipmentC_01_D",
+    "21": 10605
+  },
+  {
+    "1": 10606,
+    "2": 106,
+    "6": 5,
+    "8": {
+      "1": 22249
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_CarpetB",
+    "10": "Lobby_Fitness_CarpetB",
+    "11": 2,
+    "12": "-13.364,18.015,-54.59",
+    "13": "0,0,0",
+    "15": 10606,
+    "17": 1,
+    "18": "LobbyFurniture_Fitness_CarpetB_Default",
+    "19": "Lobby_Fitness_CarpetB_01_D",
+    "21": 10606
+  },
+  {
+    "1": 10607,
+    "2": 106,
+    "6": 6,
+    "8": {
+      "1": 26792
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_partitionF",
+    "10": "Lobby_Changeroom_partitionF",
+    "11": 1,
+    "12": "-22.445,18.831,-54.339",
+    "13": "0,180,0",
+    "14": 3,
+    "15": 10607,
+    "16": 10607,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default"
+  },
+  {
+    "1": 10608,
+    "2": 106,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26793
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_BicycleA",
+    "10": "Lobby_Fitness_BicycleA",
+    "11": 1,
+    "12": "-13.299,18.04,-54.209",
+    "13": "0,345,0",
+    "15": 10608
+  },
+  {
+    "1": 10609,
+    "2": 106,
+    "6": 999,
+    "8": {
+      "1": 26794
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentG",
+    "10": "Lobby_Fitness_EquipmentG",
+    "11": 2,
+    "12": "-15.997,18.016,-48.85",
+    "13": "0,0,0",
+    "15": 10609
+  },
+  {
+    "1": 10950,
+    "2": 109,
+    "3": 3,
+    "4": 1650038,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_StairsB_Damage",
+    "12": "-9.646,19.428,-79.672",
+    "13": "0,-180,0",
+    "18": "LobbyFurniture_Bedroom_StairsB_Ruin",
+    "33": 106118
+  },
+  {
+    "1": 10951,
+    "2": 109,
+    "3": 5,
+    "4": 1650039,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_Workbench_Damage",
+    "12": "-10.615,21.632,-75.77",
+    "13": "0,90,0",
+    "15": 10951,
+    "18": "LobbyFurniture_Bedroom_Workbench_Ruin",
+    "33": 106119
+  },
+  {
+    "1": 10952,
+    "2": 109,
+    "3": 2,
+    "4": 1650040,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_PlatformB_Damage",
+    "12": "-10.453,18.439,-80.574",
+    "13": "0,0,0",
+    "18": "LobbyFurniture_Bedroom_PlatformB_Ruin",
+    "33": 106120
+  },
+  {
+    "1": 10953,
+    "2": 109,
+    "3": 2,
+    "4": 1650041,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_PlatformC_Damage",
+    "12": "-11.252,18.439,-85.373",
+    "13": "0,0,0",
+    "18": "LobbyFurniture_Bedroom_PlatformC_Ruin",
+    "33": 106121
+  },
+  {
+    "1": 10954,
+    "2": 109,
+    "3": 5,
+    "4": 1650042,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_DeskA_Damage",
+    "12": "-15.251,18.429,-85.571",
+    "13": "0,180,0",
+    "15": 10954,
+    "18": "LobbyFurniture_Bedroom_DeskA_Ruin",
+    "33": 106122
+  },
+  {
+    "1": 10955,
+    "2": 109,
+    "3": 5,
+    "4": 1650043,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_DeskB_Damage",
+    "12": "-17.6,18.443,-77",
+    "13": "0,0,0",
+    "15": 10955,
+    "18": "LobbyFurniture_Bedroom_DeskB_Ruin",
+    "33": 106123
+  },
+  {
+    "1": 10956,
+    "2": 109,
+    "3": 10,
+    "4": 1650044,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_DeskD_Damage",
+    "12": "-14.223,18.448,-79.412",
+    "13": "0,0,0",
+    "15": 10956,
+    "18": "LobbyFurniture_Bedroom_DeskD_Ruin",
+    "33": 106124
+  },
+  {
+    "1": 10957,
+    "2": 109,
+    "3": 7,
+    "4": 1650045,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_WardrobeA_Damage",
+    "12": "-9.238,19.407,-85.842",
+    "13": "0,180,0",
+    "18": "LobbyFurniture_Bedroom_WardrobeA_Ruin",
+    "33": 106125
+  },
+  {
+    "1": 10958,
+    "2": 109,
+    "3": 4,
+    "4": 1650046,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_CabinetA_Damage",
+    "12": "-14.231,18.433,-81.017",
+    "13": "0,-90,0",
+    "18": "LobbyFurniture_Bedroom_CabinetA_Ruin",
+    "33": 106126
+  },
+  {
+    "1": 10959,
+    "2": 109,
+    "3": 7,
+    "4": 1650047,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_CabinetB_Damage",
+    "12": "-12.654,18.448,-81.017",
+    "13": "0,180,0",
+    "18": "LobbyFurniture_Bedroom_CabinetB_Ruin",
+    "33": 106127
+  },
+  {
+    "1": 10120,
+    "2": 101,
+    "6": 3,
+    "8": {
+      "1": 25285
+    },
+    "9": "LobbyFurniture_Sketch_Bar_Stool",
+    "10": "Lobby_Public_ChairAB",
+    "11": 1,
+    "15": 10120,
+    "17": 1,
+    "18": "LobbyFurniture_Bar_Stool_Default",
+    "19": "Public_ChairA_D",
+    "21": 10120
+  },
+  {
+    "1": 10121,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26796
+    },
+    "10": "Lobby_Public_coffeemachineA",
+    "11": 1
+  },
+  {
+    "1": 10122,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 25286
+    },
+    "9": "LobbyFurniture_Sketch_Stairsofa_Sofa",
+    "10": "Lobby_Public_SofaC",
+    "11": 1,
+    "14": 1,
+    "15": 10122,
+    "16": 10122,
+    "17": 1,
+    "18": "LobbyFurniture_Stairsofa_Sofa_Default",
+    "19": "Public_SofaC_D",
+    "21": 10122,
+    "22": "Lobby_Public_SofaC_Notunlocked"
+  },
+  {
+    "1": 10123,
+    "2": 101,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 25287
+    },
+    "9": "LobbyFurniture_Sketch_Stairsofa_Teatable",
+    "10": "Lobby_Public_TableA",
+    "11": 1,
+    "14": 5,
+    "15": 10123,
+    "17": 1,
+    "18": "LobbyFurniture_Stairsofa_Teatable_Default",
+    "19": "Public_TableA_D_01,Public_TableA_D_02",
+    "21": 10123,
+    "22": "Lobby_Public_TableA_Notunlocked",
+    "24": "Lobby_Public_DecorateD"
+  },
+  {
+    "1": 10124,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 25288
+    },
+    "9": "LobbyFurniture_Sketch_Stairsofa_Lego",
+    "10": "Lobby_Public_LEGOwallA",
+    "11": 2,
+    "12": "-22.28,19.892,-73.47",
+    "13": "0,270,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Stairsofa_Lego_Default",
+    "21": 10124
+  },
+  {
+    "1": 10125,
+    "2": 101,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 26797
+    },
+    "10": "Lobby_Public_RecordPlayerA",
+    "11": 2,
+    "12": "-23.804,19.605,-76.631",
+    "13": "0,290,0",
+    "14": 4,
+    "15": 10125
+  },
+  {
+    "1": 10126,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 25289
+    },
+    "9": "LobbyFurniture_Sketch_Stairsofa_Carpet2",
+    "10": "Lobby_Public_CarpetB",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Stairsofa_Carpet2_Default",
+    "19": "Public_CarpetB_D",
+    "21": 10126
+  },
+  {
+    "1": 10127,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 25290
+    },
+    "9": "LobbyFurniture_Sketch_Stairsofa_Carpet1",
+    "10": "Lobby_Public_CarpetD",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Stairsofa_Carpet1_Default",
+    "19": "Public_CarpetB_D",
+    "21": 10127
+  },
+  {
+    "1": 10128,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 25291
+    },
+    "9": "LobbyFurniture_Sketch_Public_Deco",
+    "10": "Lobby_Public_OrnamentA",
+    "11": 2,
+    "12": "-27.03,18.64,-77.47",
+    "13": "0,0,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Public_Deco_Default",
+    "21": 10128
+  },
+  {
+    "1": 10129,
+    "2": 101,
+    "6": 5,
+    "7": 1,
+    "8": {
+      "1": 25292
+    },
+    "9": "LobbyFurniture_Sketch_Public_Parterre",
+    "10": "Lobby_Public_ParterreA",
+    "11": 1,
+    "15": 10129,
+    "16": 10129,
+    "17": 1,
+    "18": "LobbyFurniture_Public_Parterre_Default",
+    "19": "Public_ParterreA",
+    "21": 10129
+  },
+  {
+    "1": 10130,
+    "2": 101,
+    "6": 5,
+    "8": {
+      "1": 25313
+    },
+    "9": "LobbyFurniture_Sketch_Public_Plant1",
+    "10": "Lobby_Public_ParterreB",
+    "11": 2,
+    "12": "-31.8,19.015,-65.12",
+    "13": "0,90,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Public_Plant1_Default",
+    "21": 10130
+  },
+  {
+    "1": 10131,
+    "2": 101,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 26798
+    },
+    "10": "Lobby_Public_JumpdeviceB",
+    "11": 1,
+    "14": 3,
+    "15": 10131
+  },
+  {
+    "1": 10132,
+    "2": 101,
+    "6": 5,
+    "8": {
+      "1": 26799
+    },
+    "10": "Lobby_Corridor_BillboardA",
+    "11": 1,
+    "14": 3,
+    "15": 10132
+  },
+  {
+    "1": 10133,
+    "2": 101,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26800
+    },
+    "10": "Lobby_Public_MessageBoard",
+    "11": 1,
+    "12": "-24.845,19.2,-58.5",
+    "13": "0,270,0",
+    "14": 7,
+    "15": 10133,
+    "22": "Lobby_Public_MessageBoard",
+    "24": "Lobby_Public_MessageBoardA"
+  },
+  {
+    "1": 10134,
+    "2": 101,
+    "6": 2,
+    "8": {
+      "1": 26801
+    },
+    "9": "LobbyFurniture_Sketch_Public_Shelf",
+    "10": "Lobby_Public_shelfA",
+    "11": 1,
+    "16": 10134,
+    "19": "Lobby_Public_wall_D_02",
+    "21": 10134
+  },
+  {
+    "1": 10135,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26802
+    },
+    "10": "Lobby_Public_carpetE",
+    "11": 1
+  },
+  {
+    "1": 10136,
+    "2": 101,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 26803
+    },
+    "10": "Lobby_Public_tabletA",
+    "11": 2,
+    "12": "-37.529,19.758,-58.796",
+    "13": "0,45.092,0",
+    "14": 4,
+    "15": 10136
+  },
+  {
+    "1": 10137,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26804
+    },
+    "10": "Lobby_Public_InteractionB",
+    "11": 1,
+    "15": 10137
+  },
+  {
+    "1": 10138,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26805
+    },
+    "10": "Lobby_Public_wallA",
+    "11": 1,
+    "19": "Lobby_Public_wall_D_01,Lobby_Public_wall_D_02,Lobby_Public_floor_D_06,Lobby_Public_Light_D_01",
+    "21": 10138
+  },
+  {
+    "1": 10139,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26806
+    },
+    "10": "Lobby_Public_wallB",
+    "11": 1,
+    "19": "Lobby_Public_wall_D_01,Lobby_Public_wall_D_02",
+    "21": 10139
+  },
+  {
+    "1": 10410,
+    "2": 104,
+    "6": 10,
+    "8": {
+      "1": 26807
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarB",
+    "11": 2,
+    "12": "-33.934,18.576,-98.491",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10410,
+    "16": 10410,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10410
+  },
+  {
+    "1": 10411,
+    "2": 104,
+    "6": 11,
+    "8": {
+      "1": 26808
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarB",
+    "11": 2,
+    "12": "-37.673,18.576,-98.491",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10411,
+    "16": 10411,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10411
+  },
+  {
+    "1": 10412,
+    "2": 104,
+    "6": 9,
+    "8": {
+      "1": 26809
+    },
+    "9": "LobbyFurniture_Sketch_Weaponroom_Pillar",
+    "10": "Lobby_WeaponRoom_PillarB",
+    "11": 2,
+    "12": "-29.95,18.576,-98.491",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10412,
+    "16": 10412,
+    "17": 1,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "21": 10412
+  },
+  {
+    "1": 10413,
+    "2": 104,
+    "6": 12,
+    "7": 1,
+    "8": {
+      "1": 26810
+    },
+    "11": 1
+  },
+  {
+    "1": 10414,
+    "2": 104,
+    "6": 13,
+    "7": 1,
+    "8": {
+      "1": 26811
+    },
+    "10": "Lobby_WeaponRoom_blackboardA",
+    "11": 2,
+    "12": "-25.295,21.12,-89.124",
+    "13": "0,180,0",
+    "14": 2,
+    "15": 10414
+  },
+  {
+    "1": 10415,
+    "2": 104,
+    "6": 14,
+    "8": {
+      "1": 26812
+    },
+    "10": "Lobby_WeaponRoom_ChairA",
+    "11": 1,
+    "15": 10415
+  },
+  {
+    "1": 10416,
+    "2": 104,
+    "6": 15,
+    "8": {
+      "1": 26813
+    },
+    "10": "Lobby_WeaponRoom_decorationA",
+    "11": 2,
+    "12": "0,0,0",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10910,
+    "2": 109,
+    "3": 3,
+    "4": 1650005,
+    "8": {
+      "1": 26814
+    },
+    "10": "Lobby_Bedroom_StairsA_Base",
+    "18": "LobbyFurniture_Bedroom_StairsA_Default",
+    "32": 2
+  },
+  {
+    "1": 10911,
+    "2": 109,
+    "3": 2,
+    "4": 1650006,
+    "8": {
+      "1": 26815
+    },
+    "10": "Lobby_Bedroom_PlatformB_Base",
+    "18": "LobbyFurniture_Bedroom_PlatformB_Default",
+    "32": 2
+  },
+  {
+    "1": 10912,
+    "2": 109,
+    "3": 2,
+    "4": 1650007,
+    "8": {
+      "1": 26816
+    },
+    "10": "Lobby_Bedroom_PlatformA_Base",
+    "18": "LobbyFurniture_Bedroom_PlatformA_Default",
+    "32": 2,
+    "33": 106109,
+    "34": 25
+  },
+  {
+    "1": 10913,
+    "2": 109,
+    "3": 3,
+    "4": 1650008,
+    "8": {
+      "1": 26817
+    },
+    "10": "Lobby_Bedroom_StairsB_Base",
+    "18": "LobbyFurniture_Bedroom_StairsB_Default",
+    "32": 2
+  },
+  {
+    "1": 10914,
+    "2": 109,
+    "3": 5,
+    "4": 1650009,
+    "8": {
+      "1": 26818
+    },
+    "10": "Lobby_Bedroom_Workbench_Base",
+    "15": 10914,
+    "18": "LobbyFurniture_Bedroom_Workbench_Default",
+    "32": 2
+  },
+  {
+    "1": 10915,
+    "2": 109,
+    "3": 2,
+    "4": 1650010,
+    "8": {
+      "1": 26819
+    },
+    "10": "Lobby_Bedroom_PlatformC_Base",
+    "18": "LobbyFurniture_Bedroom_PlatformC_Default",
+    "32": 2
+  },
+  {
+    "1": 10916,
+    "2": 109,
+    "3": 2,
+    "4": 1650011,
+    "8": {
+      "1": 26820
+    },
+    "10": "Lobby_Bedroom_PlatformD_Base",
+    "18": "LobbyFurniture_Bedroom_PlatformD_Default",
+    "32": 2,
+    "33": 106112,
+    "34": 40
+  },
+  {
+    "1": 10917,
+    "2": 109,
+    "3": 5,
+    "4": 1650012,
+    "8": {
+      "1": 26821
+    },
+    "10": "Lobby_Bedroom_DeskA_Base",
+    "15": 10917,
+    "18": "LobbyFurniture_Bedroom_DeskA_Default",
+    "32": 2
+  },
+  {
+    "1": 10918,
+    "2": 109,
+    "3": 5,
+    "4": 1650013,
+    "8": {
+      "1": 26822
+    },
+    "10": "Lobby_Bedroom_DeskB_Base",
+    "15": 10918,
+    "18": "LobbyFurniture_Bedroom_DeskB_Default",
+    "32": 2
+  },
+  {
+    "1": 10919,
+    "2": 109,
+    "3": 5,
+    "4": 1650014,
+    "8": {
+      "1": 26823
+    },
+    "10": "Lobby_Bedroom_DeskC_Base",
+    "18": "LobbyFurniture_Bedroom_DeskC_Default",
+    "32": 2,
+    "33": 106113,
+    "34": 20
+  },
+  {
+    "1": 10301,
+    "2": 103,
+    "6": 1,
+    "8": {
+      "1": 26824
+    },
+    "9": "LobbyFurniture_Sketch_Pool_PoolumbrellaA",
+    "10": "Lobby_Pool_PoolloungeA",
+    "11": 1,
+    "14": 1,
+    "15": 10301,
+    "17": 1,
+    "18": "LobbyFurniture_Pool_PoolloungeA_Default",
+    "19": "Pool_PoolloungeA_D_01",
+    "21": 10301,
+    "22": "Lobby_PoolumbrellaA_FenceA"
+  },
+  {
+    "1": 10302,
+    "2": 103,
+    "6": 2,
+    "8": {
+      "1": 26825
+    },
+    "9": "LobbyFurniture_Sketch_Pool_PoolumbrellaA",
+    "10": "Lobby_Pool_PoolloungeA",
+    "11": 1,
+    "14": 1,
+    "15": 10302,
+    "17": 1,
+    "18": "LobbyFurniture_Pool_PoolloungeA_Default",
+    "19": "Pool_PoolloungeA_D_01",
+    "21": 10302,
+    "22": "Lobby_PoolumbrellaA_FenceB"
+  },
+  {
+    "1": 10303,
+    "2": 103,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 26826
+    },
+    "9": "LobbyFurniture_Sketch_Pool_PoolumbrellaA",
+    "10": "Lobby_Pool_PoolloungeB",
+    "11": 1,
+    "15": 10303,
+    "17": 1,
+    "18": "LobbyFurniture_Pool_PoolloungeA_Default",
+    "19": "Pool_PoolloungeA_D_01",
+    "21": 10303,
+    "22": "Lobby_PoolumbrellaA_FenceA"
+  },
+  {
+    "1": 10304,
+    "2": 103,
+    "6": 4,
+    "8": {
+      "1": 22241
+    },
+    "9": "LobbyFurniture_Sketch_Pool_outdoorpoolB",
+    "10": "Lobby_Pool_SofaA",
+    "11": 2,
+    "12": "-51.31,18.47,-76.49",
+    "13": "0,90,0",
+    "14": 3,
+    "15": 10304,
+    "17": 1,
+    "18": "LobbyFurniture_Pool_SofaA_Default",
+    "21": 10304
+  },
+  {
+    "1": 10306,
+    "2": 103,
+    "6": 6,
+    "8": {
+      "1": 26827
+    },
+    "10": "Lobby_Pool_InteractionB",
+    "11": 1,
+    "15": 10306,
+    "21": 10306
+  },
+  {
+    "1": 10307,
+    "2": 103,
+    "6": 7,
+    "8": {
+      "1": 22242
+    },
+    "9": "LobbyFurniture_Sketch_Pool_DecoA",
+    "10": "Lobby_Pool_parterreA",
+    "11": 2,
+    "12": "-48.359,18.622,-80.421",
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Pool_Deco1_Default",
+    "21": 10307
+  },
+  {
+    "1": 10308,
+    "2": 103,
+    "6": 8,
+    "8": {
+      "1": 22243
+    },
+    "9": "LobbyFurniture_Sketch_Pool_DecoC",
+    "10": "Lobby_Pool_BeachuUmbrellaA",
+    "11": 2,
+    "12": "-53.516,18.671,-63.038",
+    "13": "0,180,0",
+    "17": 1,
+    "18": "LobbyFurniture_Pool_Umbrella_Default",
+    "21": 10308
+  },
+  {
+    "1": 10309,
+    "2": 103,
+    "6": 9,
+    "8": {
+      "1": 22244
+    },
+    "9": "LobbyFurniture_Sketch_Pool_DecoB",
+    "10": "Lobby_Pool_parterreB",
+    "11": 2,
+    "12": "-47.598,18.667,-59.849",
+    "13": "0,180,0",
+    "17": 1,
+    "18": "LobbyFurniture_Pool_Deco2_Default",
+    "21": 10309,
+    "26": 1001,
+    "27": "TriggerGroup"
+  },
+  {
+    "1": 10920,
+    "2": 109,
+    "3": 10,
+    "4": 1650015,
+    "8": {
+      "1": 26828
+    },
+    "10": "Lobby_Bedroom_DeskD_Base",
+    "15": 10920,
+    "18": "LobbyFurniture_Bedroom_DeskD_Default",
+    "32": 2
+  },
+  {
+    "1": 10921,
+    "2": 109,
+    "3": 7,
+    "4": 1650016,
+    "8": {
+      "1": 26829
+    },
+    "10": "Lobby_Bedroom_WardrobeA_Base",
+    "18": "LobbyFurniture_Bedroom_WardrobeA_Default",
+    "32": 2
+  },
+  {
+    "1": 10922,
+    "2": 109,
+    "3": 4,
+    "4": 1650017,
+    "8": {
+      "1": 26830
+    },
+    "10": "Lobby_Bedroom_CabinetA_Base",
+    "18": "LobbyFurniture_Bedroom_CabinetA_Default",
+    "32": 2
+  },
+  {
+    "1": 10923,
+    "2": 109,
+    "3": 7,
+    "4": 1650018,
+    "8": {
+      "1": 26831
+    },
+    "10": "Lobby_Bedroom_CabinetB_Base",
+    "18": "LobbyFurniture_Bedroom_CabinetB_Default",
+    "32": 2
+  },
+  {
+    "1": 10924,
+    "2": 109,
+    "3": 3,
+    "4": 1650019,
+    "8": {
+      "1": 26832
+    },
+    "10": "Lobby_Bedroom_StairsC_Base",
+    "18": "LobbyFurniture_Bedroom_StairsC_Default",
+    "32": 2,
+    "33": 106111,
+    "34": 25
+  },
+  {
+    "1": 10927,
+    "2": 109,
+    "3": 12,
+    "4": 1650020,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_BedA_Coast",
+    "11": 2,
+    "15": 10927,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_BedA_Coast",
+    "19": "Bedroom_Coast_BedA_01,Bedroom_Coast_BedA_02,Bedroom_Coast_BedA_03,Bedroom_Coast_BedA_04,",
+    "21": 10927,
+    "33": 105009,
+    "34": 40
+  },
+  {
+    "1": 10928,
+    "2": 109,
+    "3": 11,
+    "4": 1650021,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_SofaA_Coast",
+    "11": 2,
+    "15": 10928,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_SofaA_Coast",
+    "19": "Bedroom_SofaA_Coast",
+    "21": 10928,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10929,
+    "2": 109,
+    "3": 6,
+    "4": 1650022,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_SofaB_Coast",
+    "11": 2,
+    "15": 10929,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_SofaB_Coast",
+    "19": "Bedroom_SofaC_Coast",
+    "21": 10929,
+    "33": 105009,
+    "34": 10
+  },
+  {
+    "1": 10940,
+    "2": 109,
+    "3": 4,
+    "4": 1650033,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_CabinetB_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_CabinetB_Coast",
+    "19": "Bedroom_Coast_CabinetA_01",
+    "21": 10940,
+    "33": 105009,
+    "34": 10
+  },
+  {
+    "1": 10941,
+    "2": 109,
+    "8": {
+      "1": 26834
+    },
+    "10": "Lobby_Corridor_ChairC",
+    "11": 1,
+    "12": "-21.483,18.631,-81.311",
+    "13": "0,180,0",
+    "15": 10941
+  },
+  {
+    "1": 10942,
+    "2": 109,
+    "8": {
+      "1": 26835
+    },
+    "10": "Lobby_Corridor_CarpetB",
+    "11": 1,
+    "12": "-21.48,18.625,-81.4",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10943,
+    "2": 109,
+    "8": {
+      "1": 26836
+    },
+    "10": "Lobby_Corridor_platformB",
+    "11": 2,
+    "12": "-19.686,18.432,-87.311",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10944,
+    "2": 109,
+    "8": {
+      "1": 26837
+    },
+    "10": "Lobby_Bedroom_decorationA",
+    "11": 2,
+    "12": "0,0,0",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10945,
+    "2": 109,
+    "8": {
+      "1": 26838
+    },
+    "10": "Lobby_Playroom_lampE_Base",
+    "11": 2,
+    "12": "-20.995,22.745,-84.792",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10946,
+    "2": 109,
+    "3": 12,
+    "4": 1650034,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_BedA_Damage",
+    "12": "-12.495,19.4444,-85.774",
+    "13": "0,0,0",
+    "15": 10946,
+    "18": "LobbyFurniture_Bedroom_BedA_Ruin",
+    "33": 106114
+  },
+  {
+    "1": 10947,
+    "2": 109,
+    "3": 11,
+    "4": 1650035,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_SofaB_Damage",
+    "12": "-12.642,18.418,-79.395",
+    "13": "0,180,0",
+    "15": 10947,
+    "18": "LobbyFurniture_Bedroom_SofaB_Ruin",
+    "22": "Lobby_Bedroom_SofaB_Damage01",
+    "33": 106115
+  },
+  {
+    "1": 10948,
+    "2": 109,
+    "3": 6,
+    "4": 1650036,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_SofaC_Damage",
+    "12": "-11.228,19.432,-80.555",
+    "13": "0,180,0",
+    "15": 10948,
+    "18": "LobbyFurniture_Bedroom_SofaC_Ruin",
+    "33": 106116
+  },
+  {
+    "1": 10949,
+    "2": 109,
+    "3": 3,
+    "4": 1650037,
+    "8": {
+      "1": 26795
+    },
+    "10": "Lobby_Bedroom_StairsA_Damage",
+    "12": "-12.821,18.441,-82.185",
+    "13": "0,180,0",
+    "18": "LobbyFurniture_Bedroom_StairsA_Ruin",
+    "33": 106117
+  },
+  {
+    "1": 10140,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26839
+    },
+    "10": "Lobby_Public_wallD",
+    "11": 1,
+    "19": "Lobby_Public_wall_D_01,Lobby_Public_wall_D_02,Lobby_Public_wall_D_03",
+    "21": 10140
+  },
+  {
+    "1": 10141,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26840
+    },
+    "10": "Lobby_Public_ceilingA",
+    "11": 1,
+    "19": "Lobby_Public_ceiling_D_01,Lobby_Public_ceiling_D_02,Lobby_Public_ceiling_D_03,Lobby_Public_Light_D_01,Lobby_Public_glass_D_02,Lobby_Public_ceiling_D_01",
+    "21": 10141
+  },
+  {
+    "1": 10142,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26841
+    },
+    "10": "Lobby_Public_ceilingB",
+    "11": 1,
+    "19": "Lobby_Public_ceiling_D_01,Lobby_Public_ceiling_D_02,Lobby_Public_ceiling_D_03,Lobby_Public_Light_D_01,Lobby_Public_wall_D_01,Lobby_Public_ceiling_D_04,Lobby_Public_ceiling_D_01",
+    "21": 10142
+  },
+  {
+    "1": 10143,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26842
+    },
+    "10": "Lobby_Public_floorA",
+    "11": 1,
+    "19": "Lobby_Public_floor_D_01,Lobby_Public_floor_D_02,Lobby_Public_floor_D_03,Lobby_Public_floor_D_04,Lobby_Public_floor_D_05,Lobby_Public_floor_D_06,Lobby_Public_glass_D_01,Lobby_Public_Light_D_01,Lobby_Public_floor_D_01,Lobby_Public_floor_D_01,Lobby_Public_floor_D_03,Lobby_Public_floor_D_03",
+    "21": 10143
+  },
+  {
+    "1": 10144,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26843
+    },
+    "10": "Lobby_Public_floorB",
+    "11": 1,
+    "19": "Lobby_Public_floor_D_01,Lobby_Public_floor_D_02,Lobby_Public_floor_D_03,Lobby_Public_floor_D_04,Lobby_Public_floor_D_05,Lobby_Public_Light_D_01",
+    "21": 10144
+  },
+  {
+    "1": 10145,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26844
+    },
+    "10": "Lobby_Public_InteractionA",
+    "11": 2,
+    "12": "-28.61,18.649,-61.12",
+    "13": "0,177.088,0",
+    "15": 10145
+  },
+  {
+    "1": 10146,
+    "2": 101,
+    "6": 4,
+    "8": {
+      "1": 26845
+    },
+    "9": "LobbyFurniture_Sketch_Game_Stool1",
+    "10": "Lobby_Public_SofaD",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Stool_Default",
+    "19": "Public_SofaD_D",
+    "21": 10146
+  },
+  {
+    "1": 10147,
+    "2": 101,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 26846
+    },
+    "9": "LobbyFurniture_Sketch_Game_Stool2",
+    "10": "Lobby_Public_SofaD",
+    "11": 1,
+    "14": 1,
+    "15": 10147,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Stool_Default",
+    "19": "Public_SofaD_D",
+    "21": 10147
+  },
+  {
+    "1": 10148,
+    "2": 101,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26847
+    },
+    "10": "Lobby_Public_coffeemachineB",
+    "11": 1,
+    "15": 10148
+  },
+  {
+    "1": 10149,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26848
+    },
+    "10": "Lobby_Public_InteractionA",
+    "11": 2,
+    "12": "-37.41,20.7572,-59.79",
+    "13": "0,-3.257,0",
+    "15": 10149
+  },
+  {
+    "1": 10210,
+    "2": 102,
+    "6": 2,
+    "8": {
+      "1": 22233
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Lamp1",
+    "10": "Lobby_Playroom_lampB",
+    "11": 2,
+    "12": "-37.409,25.846,-75.211",
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_Lamp2_Default",
+    "21": 10210
+  },
+  {
+    "1": 10211,
+    "2": 102,
+    "6": 2,
+    "7": 1,
+    "8": {
+      "1": 26849
+    },
+    "10": "Lobby_Public_ActionwallA_Module",
+    "11": 1,
+    "14": 3,
+    "15": 10211,
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8176
+    ]
+  },
+  {
+    "1": 10212,
+    "2": 102,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 22234
+    },
+    "9": "LobbyFurniture_Sketch_Video_Sofa",
+    "10": "Lobby_Playroom_SofaA",
+    "11": 2,
+    "12": "-35.966,18.3,-71.837",
+    "13": "0,0,0",
+    "14": 1,
+    "15": 10212,
+    "17": 1,
+    "18": "LobbyFurniture_Video_Sofa_Default",
+    "19": "Playroom_SofaA_D",
+    "21": 10212,
+    "22": "Lobby_Common_Cloth_09"
+  },
+  {
+    "1": 10213,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26850
+    },
+    "10": "Lobby_Playroom_wallA",
+    "11": 1,
+    "19": "Lobby_Public_floor_D_06,Lobby_Playroom_wall_D_03,Lobby_Playroom_staircaseA_D_05,Lobby_Corridor_glass_D_01,Lobby_Public_wall_D_02,Lobby_Playroom_ceiling_D_01,Lobby_Public_wall_D_02,Lobby_Public_ceiling_D_03",
+    "21": 10213
+  },
+  {
+    "1": 10214,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26851
+    },
+    "10": "Lobby_Playroom_wallB",
+    "11": 1,
+    "19": "Lobby_Public_floor_D_06,Lobby_Playroom_wall_D_02,Lobby_Playroom_staircaseA_D_05,Lobby_Playroom_wall_D_01",
+    "21": 10214
+  },
+  {
+    "1": 10215,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 5800
+    },
+    "10": "Lobby_Playroom_PicWallA",
+    "11": 2,
+    "12": "-39.9,22.91,-62.49",
+    "13": "0,180,0"
+  },
+  {
+    "1": 10216,
+    "2": 102,
+    "6": 3,
+    "8": {
+      "1": 22235
+    },
+    "9": "LobbyFurniture_Sketch_Video_Cabinet",
+    "10": "Lobby_Playroom_TvCabinetA",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Video_Cabinet_Default",
+    "19": "Playroom_TvCabinetA_D_01,Public_Glass02,Playroom_TvCabinetA_D_03",
+    "21": 10216
+  },
+  {
+    "1": 10217,
+    "2": 102,
+    "6": 3,
+    "8": {
+      "1": 22236
+    },
+    "9": "LobbyFurniture_Sketch_Video_Carpet",
+    "10": "Lobby_Playroom_CarpetA",
+    "11": 2,
+    "12": "-35.964,18.287,-70.545",
+    "13": "0,180,0",
+    "17": 1,
+    "18": "LobbyFurniture_Video_Carpet_Default",
+    "19": "Playroom_CarpetA_D",
+    "21": 10217
+  },
+  {
+    "1": 10218,
+    "2": 102,
+    "6": 3,
+    "8": {
+      "1": 22237
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Deco3",
+    "10": "Lobby_Playroom_barrierA",
+    "11": 2,
+    "12": "-35.47,18.66,-72.71",
+    "13": "0,180,0",
+    "14": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_Sofaback_Default",
+    "21": 10218,
+    "22": "Lobby_Common_Cloth_08"
+  },
+  {
+    "1": 10219,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26852
+    },
+    "10": "Lobby_Playroom_DecorationA",
+    "11": 2,
+    "12": "-38.044,18.655,-79.455",
+    "13": "0,180,0"
+  },
+  {
+    "1": 10701,
+    "2": 107,
+    "6": 1,
+    "8": {
+      "1": 26853
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_ChairA",
+    "10": "Lobby_Changeroom_ChairA",
+    "11": 2,
+    "12": "-14.3,18.424,-70.6",
+    "13": "0,270,0",
+    "14": 1,
+    "15": 10701,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "22": "Lobby_Changeroom_ChairA01"
+  },
+  {
+    "1": 10702,
+    "2": 107,
+    "6": 2,
+    "8": {
+      "1": 26854
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_ChairB",
+    "10": "Lobby_Changeroom_ChairB",
+    "11": 1,
+    "12": "-21.207,18.416,-61.726",
+    "13": "0,90,0",
+    "14": 1,
+    "15": 10702,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "22": "Lobby_Changeroom_ChairB01"
+  },
+  {
+    "1": 10703,
+    "2": 107,
+    "6": 3,
+    "8": {
+      "1": 26855
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_ChairC",
+    "10": "Lobby_Changeroom_ChairC",
+    "11": 1,
+    "12": "-21.823,18.43,-64.814",
+    "13": "0,90,0",
+    "14": 1,
+    "15": 10703,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "22": "Lobby_Changeroom_ChairC01"
+  },
+  {
+    "1": 10704,
+    "2": 107,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 26856
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_Sofa",
+    "10": "Lobby_Changeroom_SofaA",
+    "11": 1,
+    "12": "-11.506,18.208,-66.01",
+    "13": "0,270,0",
+    "14": 1,
+    "15": 10704,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default",
+    "22": "Lobby_Changeroom_Sundries01",
+    "24": "Lobby_Changeroom_SofaA_02"
+  },
+  {
+    "1": 10705,
+    "2": 107,
+    "6": 5,
+    "8": {
+      "1": 26857
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_partitionA",
+    "10": "Lobby_Changeroom_partitionA",
+    "11": 1,
+    "12": "-13.501,18.226,-68.659",
+    "13": "0,0,0",
+    "16": 10705,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default"
+  },
+  {
+    "1": 10706,
+    "2": 107,
+    "6": 6,
+    "8": {
+      "1": 26857
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_partitionB",
+    "10": "Lobby_Changeroom_partitionB",
+    "11": 1,
+    "12": "-10.762,18.834,-63.358",
+    "13": "0,270,0",
+    "16": 10706,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default"
+  },
+  {
+    "1": 10707,
+    "2": 107,
+    "6": 7,
+    "8": {
+      "1": 26858
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_partitionC",
+    "10": "Lobby_Changeroom_partitionC",
+    "11": 1,
+    "12": "-10.244,18.084,-66.049",
+    "13": "0,270,0",
+    "16": 10707,
+    "18": "LobbyFurniture_WeaponRoom_Pillar_Default"
+  },
+  {
+    "1": 10708,
+    "2": 107,
+    "6": 8,
+    "8": {
+      "1": 26858
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_partitionD",
+    "10": "Lobby_Changeroom_partitionD",
+    "11": 1,
+    "12": "-18.337,19.358,-71.981",
+    "13": "0,270,0",
+    "16": 10708
+  },
+  {
+    "1": 10709,
+    "2": 107,
+    "6": 9,
+    "8": {
+      "1": 26857
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_partitionE",
+    "10": "Lobby_Changeroom_partitionE",
+    "11": 1,
+    "12": "-18.575,20.327,-69.134",
+    "13": "0,90,0",
+    "16": 10709
+  },
+  {
+    "1": 109100,
+    "2": 109,
+    "3": 6,
+    "4": 1650068,
+    "8": {
+      "1": 26859
+    },
+    "10": "Lobby_Bedroom_Decor_SofaE",
+    "15": 109100,
+    "18": "LobbyFurniture_Bedroom_Decor_SofaE",
+    "33": 106148,
+    "34": 20
+  },
+  {
+    "1": 109101,
+    "2": 109,
+    "3": 6,
+    "4": 1650069,
+    "8": {
+      "1": 26860
+    },
+    "10": "Lobby_Bedroom_Leather_SofaE",
+    "15": 109101,
+    "18": "LobbyFurniture_Bedroom_Leather_SofaE",
+    "33": 106149,
+    "34": 20
+  },
+  {
+    "1": 109102,
+    "2": 109,
+    "3": 10,
+    "4": 1650070,
+    "8": {
+      "1": 26861
+    },
+    "10": "Lobby_Bedroom_Purple_SideTableA",
+    "18": "LobbyFurniture_Bedroom_Purple_SideTableA",
+    "33": 106150,
+    "34": 15
+  },
+  {
+    "1": 109103,
+    "2": 109,
+    "3": 10,
+    "4": 1650071,
+    "8": {
+      "1": 26862
+    },
+    "10": "Lobby_Bedroom_Green_SideTableA",
+    "18": "LobbyFurniture_Bedroom_Green_SideTableA",
+    "33": 106151,
+    "34": 15
+  },
+  {
+    "1": 109104,
+    "2": 109,
+    "3": 10,
+    "4": 1650072,
+    "8": {
+      "1": 26863
+    },
+    "10": "Lobby_Bedroom_PooltableA_01",
+    "18": "LobbyFurniture_Bedroom_PooltableA_01",
+    "33": 106152,
+    "34": 15
+  },
+  {
+    "1": 109105,
+    "2": 109,
+    "3": 10,
+    "4": 1650073,
+    "8": {
+      "1": 26864
+    },
+    "10": "Lobby_Bedroom_PooltableA_02",
+    "18": "LobbyFurniture_Bedroom_PooltableA_02",
+    "33": 106153,
+    "34": 15
+  },
+  {
+    "1": 109106,
+    "2": 109,
+    "3": 5,
+    "4": 1650074,
+    "8": {
+      "1": 26865
+    },
+    "10": "Lobby_Bedroom_island_PoolloungeA",
+    "15": 109106,
+    "18": "LobbyFurniture_Bedroom_island_PoolloungeA",
+    "33": 106154,
+    "34": 20
+  },
+  {
+    "1": 109107,
+    "2": 109,
+    "3": 10,
+    "4": 1650075,
+    "8": {
+      "1": 26866
+    },
+    "10": "Lobby_Bedroom_classical_TableA",
+    "18": "LobbyFurniture_Bedroom_classical_TableA",
+    "33": 106155,
+    "34": 15
+  },
+  {
+    "1": 109108,
+    "2": 109,
+    "3": 10,
+    "4": 1650076,
+    "8": {
+      "1": 26867
+    },
+    "10": "Lobby_Bedroom_modern_TableA",
+    "18": "LobbyFurniture_Bedroom_modern_TableA",
+    "33": 106156,
+    "34": 15
+  },
+  {
+    "1": 109109,
+    "2": 109,
+    "3": 13,
+    "4": 1650077,
+    "8": {
+      "1": 26868
+    },
+    "10": "Lobby_Bedroom_golden_FloorLampA",
+    "18": "LobbyFurniture_Bedroom_golden_FloorLampA",
+    "33": 106157,
+    "34": 15
+  },
+  {
+    "1": 109110,
+    "2": 109,
+    "3": 13,
+    "4": 1650078,
+    "8": {
+      "1": 26869
+    },
+    "10": "Lobby_Bedroom_Blue_FloorLampA",
+    "18": "LobbyFurniture_Bedroom_Blue_FloorLampA",
+    "33": 106158,
+    "34": 15
+  },
+  {
+    "1": 109111,
+    "2": 109,
+    "3": 8,
+    "4": 1650079,
+    "8": {
+      "1": 26870
+    },
+    "10": "Lobby_bedroom_gray_carpetE",
+    "18": "LobbyFurniture_Bedroom_gray_carpetE",
+    "33": 106159,
+    "34": 10
+  },
+  {
+    "1": 109112,
+    "2": 109,
+    "3": 8,
+    "4": 1650080,
+    "8": {
+      "1": 26871
+    },
+    "10": "Lobby_bedroom_pink_carpetE",
+    "18": "LobbyFurniture_Bedroom_pink_carpetE",
+    "33": 106160,
+    "34": 10
+  },
+  {
+    "1": 109113,
+    "2": 109,
+    "3": 8,
+    "4": 1650081,
+    "8": {
+      "1": 26872
+    },
+    "10": "Lobby_bedroom_green_carpetE",
+    "18": "LobbyFurniture_Bedroom_green_carpetE",
+    "33": 106161,
+    "34": 10
+  },
+  {
+    "1": 109114,
+    "2": 109,
+    "3": 8,
+    "4": 1650082,
+    "8": {
+      "1": 26873
+    },
+    "10": "Lobby_bedroom_wave_carpetE",
+    "18": "LobbyFurniture_Bedroom_wave_carpetE",
+    "33": 106162,
+    "34": 10
+  },
+  {
+    "1": 109115,
+    "2": 109,
+    "3": 7,
+    "4": 1650083,
+    "8": {
+      "1": 26874
+    },
+    "10": "Lobby_Bedroom_modern_cabinetC",
+    "18": "LobbyFurniture_Bedroom_modern_cabinetC",
+    "33": 106163,
+    "34": 10
+  },
+  {
+    "1": 109116,
+    "2": 109,
+    "3": 7,
+    "4": 1650084,
+    "8": {
+      "1": 26875
+    },
+    "10": "Lobby_Bedroom_tinplate_cabinetC",
+    "18": "LobbyFurniture_Bedroom_tinplate_cabinetC",
+    "33": 106164,
+    "34": 10
+  },
+  {
+    "1": 109117,
+    "2": 109,
+    "3": 7,
+    "4": 1650085,
+    "8": {
+      "1": 26876
+    },
+    "10": "Lobby_Bedroom_fresh_sideboard",
+    "18": "LobbyFurniture_Bedroom_fresh_sideboard",
+    "33": 106165,
+    "34": 30
+  },
+  {
+    "1": 109118,
+    "2": 109,
+    "3": 7,
+    "4": 1650086,
+    "8": {
+      "1": 26877
+    },
+    "10": "Lobby_Bedroom_modern_sideboard",
+    "18": "LobbyFurniture_Bedroom_modern_sideboard",
+    "33": 106166,
+    "34": 30
+  },
+  {
+    "1": 109119,
+    "2": 109,
+    "3": 7,
+    "4": 1650087,
+    "8": {
+      "1": 26878
+    },
+    "10": "Lobby_Bedroom_classical_sideboard",
+    "18": "LobbyFurniture_Bedroom_classical_sideboard",
+    "33": 106167,
+    "34": 30
+  },
+  {
+    "1": 109130,
+    "2": 109,
+    "3": 6,
+    "4": 1650098,
+    "8": {
+      "1": 26879
+    },
+    "10": "Lobby_Bedroom_pattern_ChairA_01",
+    "15": 109130,
+    "18": "LobbyFurniture_Bedroom_pattern_ChairA_01",
+    "33": 106178,
+    "34": 15
+  },
+  {
+    "1": 109131,
+    "2": 109,
+    "3": 6,
+    "4": 1650099,
+    "8": {
+      "1": 26880
+    },
+    "10": "Lobby_Bedroom_pattern_ChairA_02",
+    "15": 109131,
+    "18": "LobbyFurniture_Bedroom_pattern_ChairA_02",
+    "33": 106179,
+    "34": 15
+  },
+  {
+    "1": 109132,
+    "2": 109,
+    "3": 6,
+    "4": 1650054,
+    "8": {
+      "1": 26881
+    },
+    "10": "Lobby_Bedroom_Stool_07",
+    "15": 109132,
+    "18": "LobbyFurniture_Bedroom_Stool_07",
+    "33": 106134,
+    "34": 5
+  },
+  {
+    "1": 109133,
+    "2": 109,
+    "3": 6,
+    "4": 1650055,
+    "8": {
+      "1": 26882
+    },
+    "10": "Lobby_Bedroom_Stool_08",
+    "15": 109133,
+    "18": "LobbyFurniture_Bedroom_Stool_08",
+    "33": 106135,
+    "34": 5
+  },
+  {
+    "1": 109134,
+    "2": 109,
+    "3": 9,
+    "4": 1650123,
+    "8": {
+      "1": 16049
+    },
+    "10": "Lobby_Bedroom_Broadway_Stage_01",
+    "18": "LobbyFurniture_Broadway_Stage_01",
+    "33": 111001,
+    "34": 50
+  },
+  {
+    "1": 109135,
+    "2": 109,
+    "3": 4,
+    "4": 1650124,
+    "8": {
+      "1": 16050
+    },
+    "10": "Lobby_Bedroom_Broadway_Stage_02",
+    "15": 109135,
+    "18": "LobbyFurniture_Broadway_Stage_02",
+    "33": 111002,
+    "34": 30
+  },
+  {
+    "1": 109136,
+    "2": 109,
+    "3": 5,
+    "4": 1650125,
+    "8": {
+      "1": 16051
+    },
+    "10": "Lobby_Bedroom_Broadway_CageA",
+    "15": 109136,
+    "18": "LobbyFurniture_Broadway_CageA",
+    "33": 111003,
+    "34": 30
+  },
+  {
+    "1": 109137,
+    "2": 109,
+    "3": 13,
+    "4": 1650126,
+    "8": {
+      "1": 16052
+    },
+    "10": "Lobby_Bedroom_Broadway_Gramophone",
+    "18": "LobbyFurniture_Broadway_Gramophone",
+    "33": 111004,
+    "34": 20
+  },
+  {
+    "1": 109138,
+    "2": 109,
+    "3": 8,
+    "4": 1650127,
+    "8": {
+      "1": 16053
+    },
+    "10": "Lobby_Bedroom_Broadway_Stage_03",
+    "18": "LobbyFurniture_Broadway_Stage_03",
+    "33": 111005,
+    "34": 40
+  },
+  {
+    "1": 109139,
+    "2": 109,
+    "3": 11,
+    "4": 1650128,
+    "8": {
+      "1": 16054
+    },
+    "10": "Lobby_Bedroom_Broadway_SofaA",
+    "15": 109139,
+    "18": "LobbyFurniture_Broadway_SofaA",
+    "33": 111006,
+    "34": 40
+  },
+  {
+    "1": 10610,
+    "2": 106,
+    "6": 999,
+    "8": {
+      "1": 26883
+    },
+    "9": "LobbyFurniture_Sketch_Fitness_EquipmentH",
+    "10": "Lobby_Fitness_EquipmentH",
+    "11": 2,
+    "12": "-20.23,18.029,-50.055",
+    "13": "0,90,0",
+    "15": 10610
+  },
+  {
+    "1": 10801,
+    "2": 108,
+    "6": 1,
+    "8": {
+      "1": 22250
+    },
+    "9": "LobbyFurniture_Sketch_Bathroom_toiletA",
+    "10": "Lobby_Bathroom_toiletA",
+    "11": 2,
+    "12": "-8.983,18.425,-72.853",
+    "13": "0,270,0",
+    "14": 1,
+    "15": 10801,
+    "17": 1,
+    "18": "LobbyFurniture_Bathroom_toiletA_Default",
+    "19": "Lobby_Bathroom_toiletA",
+    "21": 10801,
+    "22": "Lobby_Bathroom_toiletA01"
+  },
+  {
+    "1": 10802,
+    "2": 108,
+    "6": 2,
+    "8": {
+      "1": 26884
+    },
+    "9": "LobbyFurniture_Sketch_Bathroom_bathtubA",
+    "10": "Lobby_Bathroom_bathtubA",
+    "11": 1,
+    "15": 10802,
+    "18": "LobbyFurniture_Bathroom_showerA_Default",
+    "21": 10802,
+    "22": "Lobby_Bathroom_showerA01"
+  },
+  {
+    "1": 10803,
+    "2": 108,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 26885
+    },
+    "9": "LobbyFurniture_Sketch_Bathroom_showerA",
+    "10": "Lobby_Bathroom_showerA",
+    "11": 1,
+    "14": 1,
+    "15": 10803,
+    "18": "LobbyFurniture_Bathroom_bathtubA_Default",
+    "25": "000000000000f83f0000000000000000000000000000f8bf"
+  },
+  {
+    "1": 10804,
+    "2": 108,
+    "8": {
+      "1": 26886
+    },
+    "9": "LobbyFurniture_Sketch_Bathroom_Core",
+    "10": "Lobby_Bathroom_HardDecorationA",
+    "11": 1,
+    "18": "LobbyFurniture_Bathroom_Core_Default",
+    "21": 10804
+  },
+  {
+    "1": 10990,
+    "2": 109,
+    "3": 8,
+    "4": 1650058,
+    "8": {
+      "1": 26887
+    },
+    "10": "Lobby_bedroom_carpetA",
+    "18": "LobbyFurniture_Bedroom_carpetA",
+    "33": 106138,
+    "34": 10
+  },
+  {
+    "1": 10991,
+    "2": 109,
+    "3": 11,
+    "4": 1650059,
+    "8": {
+      "1": 26888
+    },
+    "10": "Lobby_Bedroom_Blue_SofaD",
+    "15": 10991,
+    "18": "LobbyFurniture_Bedroom_Blue_SofaD",
+    "33": 106139,
+    "34": 20
+  },
+  {
+    "1": 10992,
+    "2": 109,
+    "3": 11,
+    "4": 1650060,
+    "8": {
+      "1": 26889
+    },
+    "10": "Lobby_Bedroom_Yellow_SofaD",
+    "15": 10992,
+    "18": "LobbyFurniture_Bedroom_Yellow_SofaD",
+    "33": 106140,
+    "34": 20
+  },
+  {
+    "1": 10993,
+    "2": 109,
+    "3": 11,
+    "4": 1650061,
+    "8": {
+      "1": 26890
+    },
+    "10": "Lobby_Bedroom_Red_SofaD",
+    "15": 10993,
+    "18": "LobbyFurniture_Bedroom_Red_SofaD",
+    "33": 106141,
+    "34": 20
+  },
+  {
+    "1": 10994,
+    "2": 109,
+    "3": 13,
+    "4": 1650062,
+    "8": {
+      "1": 26891
+    },
+    "10": "Lobby_Bedroom_Yellow_TelevisonA",
+    "18": "LobbyFurniture_Bedroom_Yellow_TelevisonA",
+    "33": 106142,
+    "34": 30
+  },
+  {
+    "1": 10995,
+    "2": 109,
+    "3": 13,
+    "4": 1650063,
+    "8": {
+      "1": 26892
+    },
+    "10": "Lobby_Bedroom_Pink_TelevisonA",
+    "18": "LobbyFurniture_Bedroom_Pink_TelevisonA",
+    "33": 106143,
+    "34": 30
+  },
+  {
+    "1": 10996,
+    "2": 109,
+    "3": 6,
+    "4": 1650064,
+    "8": {
+      "1": 26893
+    },
+    "10": "Lobby_Bedroom_Yellow_SofaF",
+    "15": 10996,
+    "18": "LobbyFurniture_Bedroom_Yellow_SofaF",
+    "33": 106144,
+    "34": 25
+  },
+  {
+    "1": 10997,
+    "2": 109,
+    "3": 6,
+    "4": 1650065,
+    "8": {
+      "1": 26894
+    },
+    "10": "Lobby_Bedroom_Decor_SofaF",
+    "15": 10997,
+    "18": "LobbyFurniture_Bedroom_Decor_SofaF",
+    "33": 106145,
+    "34": 25
+  },
+  {
+    "1": 10998,
+    "2": 109,
+    "3": 6,
+    "4": 1650066,
+    "8": {
+      "1": 26895
+    },
+    "10": "Lobby_Bedroom_Leather_SofaF",
+    "15": 10998,
+    "18": "LobbyFurniture_Bedroom_Leather_SofaF",
+    "33": 106146,
+    "34": 25
+  },
+  {
+    "1": 10999,
+    "2": 109,
+    "3": 6,
+    "4": 1650067,
+    "8": {
+      "1": 26896
+    },
+    "10": "Lobby_Bedroom_Blue_SofaE",
+    "15": 10999,
+    "18": "LobbyFurniture_Bedroom_Blue_SofaE",
+    "33": 106147,
+    "34": 20
+  },
+  {
+    "1": 20110,
+    "2": 201,
+    "6": 4,
+    "8": {
+      "1": 26897
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_CarpetA",
+    "10": "Lobby_Corridor_CarpetA",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_CarpetA_Default",
+    "19": "Lobby_Corridor_CarpetA",
+    "21": 20110,
+    "23": 20107
+  },
+  {
+    "1": 20111,
+    "2": 201,
+    "6": 4,
+    "8": {
+      "1": 26898
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_tableA",
+    "10": "Lobby_Corridor_tableA",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_tableA_Default",
+    "19": "Lobby_Corridor_ChairA",
+    "21": 20111,
+    "23": 20107
+  },
+  {
+    "1": 20112,
+    "2": 201,
+    "6": 4,
+    "8": {
+      "1": 26899
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_windowFrameB",
+    "10": "Lobby_Corridor_windowFrameB",
+    "11": 2,
+    "12": "-27.019,18.529,-45.87",
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_windowFrameB_Default",
+    "21": 20112,
+    "23": 20107
+  },
+  {
+    "1": 20113,
+    "2": 201,
+    "6": 4,
+    "8": {
+      "1": 26900
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_LightC",
+    "10": "Lobby_Corridor_LightC",
+    "11": 2,
+    "12": "-41.829,21.626,-42.841",
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_LightC_Default",
+    "21": 20113,
+    "23": 20107
+  },
+  {
+    "1": 20210,
+    "2": 202,
+    "5": 99,
+    "8": {
+      "1": 25321
+    },
+    "9": "LobbyFurniture_Sketch_Corridor2_OutsideA",
+    "10": "Lobby_Corridor2_OutsideA",
+    "11": 3,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor2_OutsideA_Default",
+    "20": 1,
+    "21": 20210
+  },
+  {
+    "1": 20212,
+    "2": 202,
+    "5": 2,
+    "6": 999,
+    "8": {
+      "1": 26774
+    },
+    "10": "Lobby_Public_Planting_empty",
+    "11": 2,
+    "12": "-48.959,19.497,-99.696",
+    "13": "0,0,0",
+    "15": 20212,
+    "17": 2
+  },
+  {
+    "1": 20213,
+    "2": 202,
+    "6": 999,
+    "8": {
+      "1": 26901
+    },
+    "9": "LobbyFurniture_Sketch_Corridor2_Window",
+    "10": "Lobby_Corridor_wallN_03",
+    "11": 1,
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Corridor2_wallN_03_Default",
+    "19": "Lobby_Corridor_wall_D_03",
+    "21": 20213
+  },
+  {
+    "1": 20214,
+    "2": 202,
+    "6": 999,
+    "8": {
+      "1": 26902
+    },
+    "9": "LobbyFurniture_Sketch_Corridor2_Roof",
+    "10": "Lobby_Corridor_wallN_04",
+    "11": 1,
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Corridor2_wallN_04_Default",
+    "19": "Lobby_Corridor_wall_D_04",
+    "21": 20214
+  },
+  {
+    "1": 20215,
+    "2": 202,
+    "6": 999,
+    "8": {
+      "1": 26903
+    },
+    "9": "LobbyFurniture_Sketch_Corridor2_Floor",
+    "10": "Lobby_Corridor_wallN_05",
+    "11": 1,
+    "13": "0,0,0",
+    "17": 1,
+    "18": "LobbyFurniture_Corridor2_wallN_05_Default",
+    "19": "Lobby_Corridor_wall_D_04",
+    "21": 20215
+  },
+  {
+    "1": 20216,
+    "2": 202,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26904
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Corridor_DecorateA",
+    "11": 2,
+    "12": "-39.165,21.051,-87.396",
+    "13": "0,0,0",
+    "14": 3,
+    "15": 20216,
+    "16": 20216,
+    "17": 1
+  },
+  {
+    "1": 10220,
+    "2": 102,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26905
+    },
+    "9": "LobbyFurniture_Sketch_Blockbusters",
+    "10": "Lobby_Playroom_videotapeA",
+    "11": 1,
+    "15": 10220
+  },
+  {
+    "1": 10221,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 25317
+    },
+    "9": "LobbyFurniture_Sketch_Playrest_Teatable",
+    "10": "Lobby_Playroom_TableA",
+    "11": 2,
+    "12": "-35.445,21.852,-71.089",
+    "13": "0,0,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Playrest_Table_Default",
+    "21": 10221
+  },
+  {
+    "1": 10222,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 25318
+    },
+    "9": "LobbyFurniture_Sketch_Playrest_Table",
+    "10": "Lobby_Playroom_SideTableA",
+    "11": 2,
+    "12": "-34.898,21.882,-68.467",
+    "13": "0,270,0",
+    "14": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Playrest_Teatable_Default",
+    "19": "Playroom_SideTableA_D",
+    "21": 10222
+  },
+  {
+    "1": 10223,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 25319
+    },
+    "9": "LobbyFurniture_Sketch_Playrest_Carpet",
+    "10": "Lobby_Playroom_CurtainB",
+    "11": 1,
+    "16": 10223,
+    "17": 1,
+    "18": "LobbyFurniture_Playrest_Carpet_Default",
+    "19": "Lobby_Playroom_staircaseA_D_04",
+    "21": 10223
+  },
+  {
+    "1": 10224,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 26906
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Closet",
+    "10": "Lobby_Playroom_WardrobeA",
+    "11": 1,
+    "15": 10224,
+    "16": 10224
+  },
+  {
+    "1": 10225,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 25320
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_FloorLamp",
+    "10": "Lobby_Playroom_FloorLampA",
+    "11": 2,
+    "12": "-33.869,21.883,-66.109",
+    "13": "0,-131.021,0",
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_FloorLamp_default",
+    "21": 10225
+  },
+  {
+    "1": 10226,
+    "2": 102,
+    "6": 4,
+    "8": {
+      "1": 26907
+    },
+    "10": "Lobby_Playroom_ASMRA",
+    "11": 2,
+    "12": "-34.937,22.482,-68.462",
+    "13": "0,270,0",
+    "14": 2
+  },
+  {
+    "1": 10227,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26908
+    },
+    "11": 2,
+    "12": "0,0,0",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10228,
+    "2": 102,
+    "6": 1,
+    "8": {
+      "1": 26909
+    },
+    "9": "LobbyFurniture_Sketch_Game_Stool2",
+    "10": "Lobby_Playroom_SofaD",
+    "11": 2,
+    "12": "-43.456,18.655,-73.173",
+    "13": "0,90,0",
+    "14": 2,
+    "15": 10228,
+    "17": 1,
+    "18": "LobbyFurniture_Game_Stool_Default",
+    "19": "Playroom_SofaD_D_01",
+    "21": 10228
+  },
+  {
+    "1": 10310,
+    "2": 103,
+    "6": 10,
+    "8": {
+      "1": 26910
+    },
+    "10": "Lobby_Pool_balconyA",
+    "11": 1,
+    "19": "Lobby_Pool_balcony_D_01,Lobby_Pool_balcony_D_02,Corridor_CeilingG_02",
+    "21": 10310
+  },
+  {
+    "1": 10311,
+    "2": 103,
+    "6": 11,
+    "8": {
+      "1": 26911
+    },
+    "10": "Lobby_Pool_outdoorpoolA",
+    "11": 1,
+    "14": 6,
+    "19": "Lobby_Pool_outdoorpool_D_01,Lobby_Pool_outdoorpool_D_02,Lobby_Pool_outdoorpool_D_03,Lobby_Pool_outdoorpool_D_08,Lobby_Pool_outdoorpool_D_07,Lobby_Playroom_glass_D_03,Lobby_Corridor_Light_D_02,Lobby_Pool_outdoorpool_D_02,Lobby_Pool_outdoorpool_D_02",
+    "21": 10311,
+    "24": "Lobby_Pool_DecorationA"
+  },
+  {
+    "1": 10312,
+    "2": 103,
+    "6": 999,
+    "8": {
+      "1": 25293
+    },
+    "9": "LobbyFurniture_Sketch_Pool_OutsideA",
+    "10": "Lobby_Pool_OutsideA",
+    "11": 3,
+    "17": 1,
+    "18": "LobbyFurniture_Pool_OutsideA_Default",
+    "20": 1,
+    "21": 10312
+  },
+  {
+    "1": 10710,
+    "2": 107,
+    "6": 10,
+    "7": 1,
+    "8": {
+      "1": 26912
+    },
+    "9": "LobbyFurniture_Sketch_Changeroom_WardrobeA",
+    "10": "Lobby_Changeroom_WardrobeA",
+    "11": 1,
+    "12": "-22.819,18.404,-61.846",
+    "13": "0,90,0",
+    "15": 10710,
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8184,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "30": "-22.122,18.435,-62.528",
+    "31": "0,-59.598,0"
+  },
+  {
+    "1": 10711,
+    "2": 107,
+    "6": 11,
+    "7": 1,
+    "8": {
+      "1": 26913
+    },
+    "9": "LobbyFurniture_Sketch_Public_RecordPlayerA01",
+    "10": "Lobby_Public_RecordPlayerA01",
+    "11": 2,
+    "12": "-10.773,18.913,-63.36",
+    "13": "0,270,0",
+    "15": 10711
+  },
+  {
+    "1": 10712,
+    "2": 107,
+    "8": {
+      "1": 26914
+    },
+    "10": "Lobby_Changeroom_CurtainA",
+    "11": 2,
+    "12": "-12.822,18.16,-65.71",
+    "13": "0,0,0",
+    "15": 10712
+  },
+  {
+    "1": 10713,
+    "2": 107,
+    "8": {
+      "1": 26915
+    },
+    "10": "Lobby_Changeroom_blinds",
+    "11": 2,
+    "12": "-12.109,18.654,-68.855",
+    "13": "0,0,0",
+    "15": 10713
+  },
+  {
+    "1": 10714,
+    "2": 107,
+    "8": {
+      "1": 26916
+    },
+    "10": "Lobby_Changeroom_SlidingDoorA",
+    "11": 2,
+    "12": "-19.885,18.425,-61.652",
+    "13": "0,270,0",
+    "15": 10714
+  },
+  {
+    "1": 10715,
+    "2": 107,
+    "6": 12,
+    "7": 1,
+    "8": {
+      "1": 26917
+    },
+    "10": "Lobby_Changeroom_Camera",
+    "11": 2,
+    "12": "-12.239,18.025,-62.315",
+    "13": "0,128,0",
+    "15": 10715
+  },
+  {
+    "1": 10716,
+    "2": 107,
+    "6": 13,
+    "7": 1,
+    "8": {
+      "1": 5800
+    },
+    "10": "Lobby_Changeroom_PhotoWallB",
+    "11": 2,
+    "12": "-11.74,20.095,-61.34",
+    "13": "0,270,0",
+    "14": 3,
+    "15": 10716
+  },
+  {
+    "1": 10717,
+    "2": 107,
+    "6": 1,
+    "8": {
+      "1": 25294
+    },
+    "9": "LobbyFurniture_Sketch_ChrFurniture",
+    "10": "Lobby_Changeroom_PendantA",
+    "11": 2,
+    "12": "-13.642,18.033,-57.982",
+    "13": "0,180,0",
+    "17": 1,
+    "18": "LobbyFurniture_Changeroom_PendantA_Default",
+    "21": 10717,
+    "29": 1
+  },
+  {
+    "1": 10930,
+    "2": 109,
+    "3": 3,
+    "4": 1650023,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_StairsA_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_StairsA_Coast",
+    "19": "Bedroom_StairsD_01",
+    "21": 10930,
+    "33": 105009,
+    "34": 15
+  },
+  {
+    "1": 10931,
+    "2": 109,
+    "3": 3,
+    "4": 1650024,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_StairsB_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_StairsB_Coast",
+    "19": "Bedroom_StairsA_Coast,Bedroom_Coast_DecorationsE_01,Bedroom_Coast_DecorationsE_02",
+    "21": 10931,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10932,
+    "2": 109,
+    "3": 2,
+    "4": 1650025,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_PlatformB_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_PlatformB_Coast",
+    "19": "bedroom_coast_wallA_02,bedroom_coast_floor",
+    "21": 10932,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10933,
+    "2": 109,
+    "3": 2,
+    "4": 1650026,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_PlatformC_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_PlatformC_Coast",
+    "19": "bedroom_coast_wallA_02,bedroom_coast_floor",
+    "21": 10933,
+    "33": 105009,
+    "34": 40
+  },
+  {
+    "1": 10934,
+    "2": 109,
+    "3": 4,
+    "4": 1650027,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_DecorationsB_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_DecorationsB_Coast",
+    "19": "Bedroom_Coast_DecorationsB_01,Lobby_Beeroom_summer_surfboardA",
+    "21": 10934,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10935,
+    "2": 109,
+    "3": 5,
+    "4": 1650028,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_DeskA_Coast",
+    "11": 2,
+    "15": 10935,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_DeskA_Coast",
+    "19": "Bedroom_Coast_ChairA_01",
+    "21": 10935,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10936,
+    "2": 109,
+    "3": 5,
+    "4": 1650029,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_DeskB_Coast",
+    "11": 2,
+    "15": 10936,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_DeskB_Coast",
+    "19": "Public_ChairA_Pink_01,Bedroom_DeskB_Coast",
+    "21": 10936,
+    "33": 105009,
+    "34": 30
+  },
+  {
+    "1": 10937,
+    "2": 109,
+    "3": 5,
+    "4": 1650030,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_DeskC_Coast",
+    "11": 2,
+    "15": 10937,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_DeskC_Coast",
+    "19": "Bedroom_Coast_ChairA_01",
+    "21": 10937,
+    "33": 105009,
+    "34": 20
+  },
+  {
+    "1": 10938,
+    "2": 109,
+    "3": 10,
+    "4": 1650031,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_DeskD_Coast",
+    "11": 2,
+    "15": 10938,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_DeskD_Coast",
+    "19": "Bedroom_Coast_SideTableA_01",
+    "21": 10938,
+    "33": 105009,
+    "34": 15
+  },
+  {
+    "1": 10939,
+    "2": 109,
+    "3": 4,
+    "4": 1650032,
+    "8": {
+      "1": 26833
+    },
+    "10": "Lobby_Bedroom_CabinetA_Coast",
+    "11": 2,
+    "17": 1,
+    "18": "LobbyFurniture_Bedroom_CabinetA_Coast",
+    "19": "Bedroom_Coast_CabinetA_01",
+    "21": 10939,
+    "33": 105009,
+    "34": 20
+  },
+  {
+    "1": 11001,
+    "2": 110,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26918
+    },
+    "9": "LobbyFurniture_Sketch_EcoGarden_DisplayrackB",
+    "10": "Lobby_EcoGarden_DisplayrackB",
+    "11": 2,
+    "12": "-43.563,18.656,-53.487",
+    "13": "0,180,0",
+    "14": 3,
+    "15": 11001,
+    "18": "LobbyFurniture_EcoGarden_DisplayrackB"
+  },
+  {
+    "1": 11002,
+    "2": 110,
+    "6": 999,
+    "8": {
+      "1": 26919
+    },
+    "9": "LobbyFurniture_Sketch_EcoGarden_Wall_01",
+    "10": "Lobby_EcoGarden_Wall_01",
+    "11": 1,
+    "18": "LobbyFurniture_EcoGarden_Wall_01"
+  },
+  {
+    "1": 11003,
+    "2": 110,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26920
+    },
+    "9": "LobbyFurniture_Sketch_EcoGarden_BoothC",
+    "10": "Lobby_EcoGarden_BoothB",
+    "11": 2,
+    "12": "-50.951,18.87,-56.145",
+    "13": "0,180,0",
+    "14": 3,
+    "15": 11003,
+    "18": "LobbyFurniture_EcoGarden_BoothC"
+  },
+  {
+    "1": 10110,
+    "2": 101,
+    "6": 1,
+    "8": {
+      "1": 25279
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Table",
+    "10": "Lobby_Public_TableE",
+    "11": 1,
+    "14": 6,
+    "16": 10110,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Table_Default",
+    "19": "Public_TableE_D_01,Lobby_Public_TablematA_D_01",
+    "21": 10110,
+    "24": "Lobby_Public_TrashcanA"
+  },
+  {
+    "1": 10111,
+    "2": 101,
+    "6": 1,
+    "8": {
+      "1": 25280
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Chair",
+    "10": "Lobby_Public_ChairB",
+    "11": 2,
+    "12": "-29.3,18.041,-50.1",
+    "13": "0,94.85,0",
+    "15": 10111,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Chair_Default",
+    "19": "Public_ChairB_D",
+    "21": 10111
+  },
+  {
+    "1": 10112,
+    "2": 101,
+    "6": 999,
+    "8": {
+      "1": 26921
+    },
+    "10": "Lobby_Public_DecorateB",
+    "11": 2,
+    "12": "-34.655,19.741,-58.755",
+    "13": "0,0,0"
+  },
+  {
+    "1": 10113,
+    "2": 101,
+    "6": 1,
+    "8": {
+      "1": 25281
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Carpet",
+    "10": "Lobby_Public_carpetFG",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Carpet_Default",
+    "19": "Lobby_Public_carpet_D_01",
+    "21": 10113,
+    "23": [
+      10109,
+      10110,
+      10111,
+      10114
+    ]
+  },
+  {
+    "1": 10114,
+    "2": 101,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 26922
+    },
+    "10": "Lobby_Public_menuA",
+    "11": 1,
+    "15": 10114
+  },
+  {
+    "1": 10115,
+    "2": 101,
+    "6": 1,
+    "8": {
+      "1": 22160
+    },
+    "9": "LobbyFurniture_Sketch_Kitchen_Fridge",
+    "10": "Lobby_Public_FridgeA",
+    "11": 2,
+    "12": "-25.34,18.03,-53.03",
+    "13": "0,270,0",
+    "14": 2,
+    "15": 10115,
+    "16": 10115,
+    "17": 1,
+    "18": "LobbyFurniture_Kitchen_Fridge_Default",
+    "19": "Public_FridgeA_D_01,Public_FridgeA_D_01,Public_FridgeA_D_03,Playroom_GateA_02,Public_FridgeA_D_01",
+    "21": 10115
+  },
+  {
+    "1": 10116,
+    "2": 101,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 5748
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Public_CustomizedA",
+    "11": 2,
+    "12": "-33.025,19.346,-71.569",
+    "14": 3,
+    "15": 10116,
+    "19": "Lobby_Public_Customized_D_01",
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8176,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "1": 10117,
+    "2": 101,
+    "6": 3,
+    "8": {
+      "1": 25282
+    },
+    "9": "LobbyFurniture_Sketch_Bar_Cabinet",
+    "10": "Lobby_Public_CoffeeTableA",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Bar_Cabinet_Default",
+    "19": "Public_CoffeeTableA_D_01,Public_CoffeeTableA_D_02,Public_CoffeeTableA_D_03",
+    "21": 10117
+  },
+  {
+    "1": 10118,
+    "2": 101,
+    "6": 3,
+    "8": {
+      "1": 25283
+    },
+    "9": "LobbyFurniture_Sketch_Bar_Carpet",
+    "10": "Lobby_Public_CarpetA",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Bar_Carpet_Default",
+    "19": "Public_CarpetA_D",
+    "21": 10118
+  },
+  {
+    "1": 10119,
+    "2": 101,
+    "6": 3,
+    "8": {
+      "1": 25284
+    },
+    "9": "LobbyFurniture_Sketch_Bar_Counter",
+    "10": "Lobby_Public_TableD",
+    "11": 1,
+    "17": 1,
+    "18": "LobbyFurniture_Bar_Counter_Default",
+    "19": "Public_TableC_D,Public_TableD_02",
+    "21": 10119,
+    "22": "Lobby_Public_TableD_Notunlocked",
+    "24": "Lobby_Public_DecorateB"
+  },
+  {
+    "1": 10230,
+    "2": 102,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 26923
+    },
+    "10": "Lobby_Playroom_ASMRbaseA",
+    "11": 2,
+    "12": "-34.937,22.482,-68.462",
+    "13": "0,270,0",
+    "14": 2,
+    "15": 10230
+  },
+  {
+    "1": 10231,
+    "2": 102,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 22238
+    },
+    "9": "LobbyFurniture_Sketch_Playrest_Sofa",
+    "10": "Lobby_Playroom_SofaB_SofaC",
+    "11": 2,
+    "12": "-34.911,21.884,-68.475",
+    "13": "0,270,0",
+    "14": 2,
+    "15": 10231,
+    "17": 1,
+    "18": "LobbyFurniture_Playrest_Sofa_Default",
+    "19": "Playroom_SofaB_D",
+    "21": 10231,
+    "25": "000000000000f0bf0000000000000000000000000000f0bf"
+  },
+  {
+    "1": 10232,
+    "2": 102,
+    "6": 3,
+    "8": {
+      "1": 22239
+    },
+    "9": "LobbyFurniture_Sketch_Video_TV",
+    "10": "Lobby_Playroom_TelevisonA_AudioAB",
+    "11": 1,
+    "16": 10232,
+    "17": 1,
+    "18": "LobbyFurniture_Video_TV_Default",
+    "19": "Playroom_AudioA_D_01,Public_Glass02,Playroom_AudioA_D_03,Playroom_AudioA_D_01,Public_Glass02,Playroom_AudioA_D_03,Playroom_AudioA_D_01,Playroom_AudioA_D_03",
+    "21": 10232
+  },
+  {
+    "1": 10233,
+    "2": 102,
+    "6": 2,
+    "8": {
+      "1": 22240
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Jumpmachien",
+    "10": "Lobby_Playroom_ShoppingCentreA_RecruitmentA",
+    "11": 2,
+    "12": "-34.86,18.651,-78.511",
+    "13": "0,0,0",
+    "14": 4,
+    "15": 10233,
+    "17": 1,
+    "18": "LobbyFurniture_Playroom_Jumpmachien_Default",
+    "21": 10233
+  },
+  {
+    "1": 10234,
+    "2": 102,
+    "6": 999,
+    "8": {
+      "1": 26924
+    },
+    "9": "LobbyFurniture_Sketch_Playroom_Carpet",
+    "10": "Lobby_Playroom_CarpetB",
+    "11": 2,
+    "12": "-33.88,18.287,-71.769",
+    "13": "0,0,0",
+    "16": 10234
+  },
+  {
+    "1": 10235,
+    "2": 102,
+    "6": 999,
+    "7": 1,
+    "8": {
+      "1": 22176
+    },
+    "9": "LobbyFurniture_Sketch_Customwall",
+    "10": "Lobby_Playroom_PicWallA",
+    "11": 2,
+    "12": "-38.183,22.67,-62.49",
+    "13": "0,180,0",
+    "14": 1,
+    "15": 10235,
+    "16": 10235,
+    "19": "Lobby_Public_Customized_D_01",
+    "22": "Lobby_Playroom_PicWallA_Notunlocked"
+  },
+  {
+    "1": 10901,
+    "2": 109,
+    "8": {
+      "1": 26925
+    },
+    "10": "Lobby_bedroom_wallA",
+    "11": 1,
+    "19": "Lobby_bedroom_wallA_01,Lobby_bedroom_wallA_01,Lobby_bedroom_wallA_01,Lobby_bedroom_wallA_01,Lobby_bedroom_wallA_02,Lobby_bedroom_wallA_02,Lobby_bedroom_wallA_02,Lobby_bedroom_wallA_02",
+    "21": 10901
+  },
+  {
+    "1": 10902,
+    "2": 109,
+    "8": {
+      "1": 26926
+    },
+    "10": "Lobby_bedroom_floor",
+    "11": 1,
+    "19": "Lobby_bedroom_floor",
+    "21": 10902
+  },
+  {
+    "1": 10903,
+    "2": 109,
+    "8": {
+      "1": 26927
+    },
+    "10": "Lobby_bedroom_CeilingA",
+    "11": 1,
+    "19": "Lobby_bedroom_CeilingA_01,Lobby_bedroom_CeilingA_02,Lobby_bedroom_CeilingA_03,Lobby_bedroom_CeilingA_04",
+    "21": 10903
+  },
+  {
+    "1": 10904,
+    "2": 109,
+    "8": {
+      "1": 26928
+    },
+    "10": "Lobby_bedroom_platformE",
+    "11": 1,
+    "19": "Lobby_bedroom_platformE",
+    "21": 10904
+  },
+  {
+    "1": 10905,
+    "2": 109,
+    "8": {
+      "1": 26929
+    },
+    "10": "Lobby_Bedroom_Diary_Base",
+    "11": 1,
+    "14": 3,
+    "15": 10905,
+    "21": 10905
+  },
+  {
+    "1": 10906,
+    "2": 109,
+    "3": 12,
+    "4": 1650001,
+    "8": {
+      "1": 26930
+    },
+    "10": "Lobby_Bedroom_BedA_Base",
+    "15": 10906,
+    "18": "LobbyFurniture_Bedroom_BedA_Default",
+    "32": 2
+  },
+  {
+    "1": 10907,
+    "2": 109,
+    "3": 11,
+    "4": 1650002,
+    "8": {
+      "1": 26931
+    },
+    "10": "Lobby_Bedroom_SofaA_Base",
+    "15": 10907,
+    "18": "LobbyFurniture_Bedroom_SofaA_Default",
+    "32": 2,
+    "33": 106110,
+    "34": 20
+  },
+  {
+    "1": 10908,
+    "2": 109,
+    "3": 11,
+    "4": 1650003,
+    "8": {
+      "1": 26932
+    },
+    "10": "Lobby_Bedroom_SofaB_Base",
+    "15": 10908,
+    "18": "LobbyFurniture_Bedroom_SofaB_Default",
+    "32": 2
+  },
+  {
+    "1": 10909,
+    "2": 109,
+    "3": 6,
+    "4": 1650004,
+    "8": {
+      "1": 26933
+    },
+    "10": "Lobby_Bedroom_SofaC_Base",
+    "15": 10909,
+    "18": "LobbyFurniture_Bedroom_SofaC_Default",
+    "32": 2
+  },
+  {
+    "1": 20201,
+    "2": 202,
+    "6": 1,
+    "7": 1,
+    "8": {
+      "1": 25303
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_Bench",
+    "10": "Lobby_Corridor_wallN",
+    "11": 1,
+    "15": 20201,
+    "16": 20201,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor2_wallN_Default",
+    "19": "Lobby_Corridor_wall_D_04,Lobby_Corridor_wall_D_01,Lobby_Corridor_wall_D_02,Lobby_Corridor_wall_D_01",
+    "21": 20201,
+    "25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8184
+    ]
+  },
+  {
+    "1": 20202,
+    "2": 202,
+    "6": 2,
+    "7": 1,
+    "8": {
+      "1": 26934
+    },
+    "10": "Lobby_Public_JumpdeviceA",
+    "11": 1,
+    "14": 3,
+    "15": 20202
+  },
+  {
+    "1": 20203,
+    "2": 202,
+    "6": 3,
+    "7": 1,
+    "8": {
+      "1": 5800
+    },
+    "10": "Lobby_Corridor_PhotoWallB",
+    "11": 2,
+    "12": "-30.68,20.77,-87.22",
+    "13": "0,0,0",
+    "14": 2,
+    "15": 20203
+  },
+  {
+    "1": 20204,
+    "2": 202,
+    "6": 4,
+    "7": 1,
+    "8": {
+      "1": 26772
+    },
+    "10": "Lobby_Corridor_BillboardB",
+    "11": 1,
+    "14": 1,
+    "15": 20204,
+    "22": "Lobby_Corridor_BillboardB_FenceA"
+  },
+  {
+    "1": 20205,
+    "2": 202,
+    "6": 5,
+    "7": 1,
+    "8": {
+      "1": 26935
+    },
+    "10": "Lobby_Corridor_HandbookA",
+    "11": 2,
+    "12": "-49.243,19.13,-92.752",
+    "13": "0,90,0",
+    "14": 4,
+    "15": 20205
+  },
+  {
+    "1": 20206,
+    "2": 202,
+    "6": 6,
+    "8": {
+      "1": 25304
+    },
+    "9": "LobbyFurniture_Sketch_Corridor_Deco1",
+    "10": "Lobby_Corridor_BushA",
+    "11": 2,
+    "12": "-46,18.64,-83.81",
+    "13": "0,135,0",
+    "14": 2,
+    "15": 20206,
+    "17": 1,
+    "18": "LobbyFurniture_Corridor_Deco1_Default",
+    "21": 20206
+  },
+  {
+    "1": 20207,
+    "2": 202,
+    "6": 7,
+    "7": 1,
+    "8": {
+      "1": 26936
+    },
+    "10": "Lobby_Corridor_HolographicA",
+    "11": 2,
+    "12": "-48.99,18.618,-95.738",
+    "13": "0,90,0",
+    "14": 4,
+    "15": 20207
+  },
+  {
+    "1": 20208,
+    "2": 202,
+    "6": 8,
+    "8": {
+      "1": 26937
+    },
+    "10": "Lobby_Corridor_PhotoWallA",
+    "11": 2,
+    "12": "-30.68,20.77,-87.22",
+    "13": "0,0,0",
+    "14": 2
+  },
+  {
+    "1": 20209,
+    "2": 202,
+    "6": 9,
+    "8": {
+      "1": 26773
+    },
+    "10": "Lobby_Corridor02_decorationA",
+    "11": 2,
+    "12": "0,0,0",
+    "13": "0,0,0"
+  },
+  {
+    "1": 109120,
+    "2": 109,
+    "3": 7,
+    "4": 1650088,
+    "8": {
+      "1": 26938
+    },
+    "10": "Lobby_bedroom_modern_WardrobeB",
+    "18": "LobbyFurniture_Bedroom_modern_WardrobeB",
+    "33": 106168,
+    "34": 40
+  },
+  {
+    "1": 109121,
+    "2": 109,
+    "3": 7,
+    "4": 1650089,
+    "8": {
+      "1": 26939
+    },
+    "10": "Lobby_bedroom_classical_WardrobeB",
+    "18": "LobbyFurniture_Bedroom_classical_WardrobeB",
+    "33": 106169,
+    "34": 40
+  },
+  {
+    "1": 109122,
+    "2": 109,
+    "3": 6,
+    "4": 1650090,
+    "8": {
+      "1": 26940
+    },
+    "10": "Lobby_Bedroom_ChairD",
+    "15": 109122,
+    "18": "LobbyFurniture_Bedroom_ChairD",
+    "33": 106170,
+    "34": 10
+  },
+  {
+    "1": 109123,
+    "2": 109,
+    "3": 6,
+    "4": 1650091,
+    "8": {
+      "1": 26941
+    },
+    "10": "Lobby_Bedroom_ChairE",
+    "15": 109123,
+    "18": "LobbyFurniture_Bedroom_ChairE",
+    "33": 106171,
+    "34": 20
+  },
+  {
+    "1": 109124,
+    "2": 109,
+    "3": 5,
+    "4": 1650092,
+    "8": {
+      "1": 26942
+    },
+    "10": "Lobby_Bedroom_Pink_computer_desk",
+    "15": 109124,
+    "18": "LobbyFurniture_Bedroom_Pink_computer_desk",
+    "33": 106172,
+    "34": 30
+  },
+  {
+    "1": 109125,
+    "2": 109,
+    "3": 5,
+    "4": 1650093,
+    "8": {
+      "1": 26943
+    },
+    "10": "Lobby_Bedroom_Gray_computer_desk",
+    "15": 109125,
+    "18": "LobbyFurniture_Bedroom_Gray_computer_desk",
+    "33": 106173,
+    "34": 30
+  },
+  {
+    "1": 109126,
+    "2": 109,
+    "3": 10,
+    "4": 1650094,
+    "8": {
+      "1": 26944
+    },
+    "10": "Lobby_Bedroom_Teapoy",
+    "18": "LobbyFurniture_Bedroom_Teapoy",
+    "33": 106174,
+    "34": 15
+  },
+  {
+    "1": 109127,
+    "2": 109,
+    "3": 12,
+    "4": 1650095,
+    "8": {
+      "1": 26945
+    },
+    "10": "Lobby_Bedroom_pattern_BedB_01",
+    "15": 109127,
+    "18": "LobbyFurniture_Bedroom_pattern_BedB_01",
+    "33": 106175,
+    "34": 40
+  },
+  {
+    "1": 109128,
+    "2": 109,
+    "3": 12,
+    "4": 1650096,
+    "8": {
+      "1": 26946
+    },
+    "10": "Lobby_Bedroom_pattern_BedB_02",
+    "15": 109128,
+    "18": "LobbyFurniture_Bedroom_pattern_BedB_02",
+    "33": 106176,
+    "34": 40
+  },
+  {
+    "1": 109129,
+    "2": 109,
+    "3": 12,
+    "4": 1650097,
+    "8": {
+      "1": 26947
+    },
+    "10": "Lobby_Bedroom_pattern_BedB_03",
+    "15": 109129,
+    "18": "LobbyFurniture_Bedroom_pattern_BedB_03",
+    "33": 106177,
+    "34": 40
+  }
+]

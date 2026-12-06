@@ -1,0 +1,42 @@
+using FireLineOut.Logic;
+
+public class JGHLGHFGFCL : ANKGNOJFCMD, JGJBDCBPIIK
+{
+	private string HHNMJHEJOGL;
+
+	private int GKBLKPPKDEK;
+
+	private float KHKEMDLALPD;
+
+	private float KFOAFEBBGMM;
+
+	public void OKLKJLAPMGP(float PBJNMIALFIJ, float AOBPMBEANDC)
+	{
+		KHKEMDLALPD += PBJNMIALFIJ;
+	}
+
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		if (!(EBMBKEMFICN is OCGAJBLMNAC oCGAJBLMNAC))
+		{
+			return false;
+		}
+		int num = oCGAJBLMNAC.PKJHANHHAPN();
+		if (KHKEMDLALPD >= KFOAFEBBGMM && num >= GKBLKPPKDEK)
+		{
+			KHKEMDLALPD = 0f;
+			oCGAJBLMNAC.BJCLEJHAHDB(-num);
+			return true;
+		}
+		return false;
+	}
+
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		base.DBLNKDNPLBF(LJMABNJLPNL);
+		HHNMJHEJOGL = LJMABNJLPNL.JMLFEOIBMOF;
+		int.TryParse(LJMABNJLPNL.BDBBDGIFGAD, out GKBLKPPKDEK);
+		TickManager.IMEHFOJFKKB.DKPIJOFJJNI(this);
+		float.TryParse(HHNMJHEJOGL, out KFOAFEBBGMM);
+	}
+}

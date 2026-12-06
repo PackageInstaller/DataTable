@@ -1,0 +1,23 @@
+using UnityEngine;
+
+public class OIMGJIKLIOP
+{
+	public Vector3 OPADFCOKLIM;
+
+	public float MKLGCENPBKL;
+
+	public Vector3 GDOFHAEIDGM;
+
+	public bool AMBCBKDMMPA;
+
+	public bool DEENEOOKPFM;
+
+	public OIMGJIKLIOP(Vector3 GOOONKDDAHE, Vector3 LBBKDEKNIKL, float MKLGCENPBKL, bool JJCDNPHLBPL = false, bool IEBPHBEAGDB = false)
+	{
+		OPADFCOKLIM = GOOONKDDAHE;
+		GDOFHAEIDGM = LBBKDEKNIKL;
+		this.MKLGCENPBKL = MKLGCENPBKL;
+		AMBCBKDMMPA = JJCDNPHLBPL;
+		DEENEOOKPFM = IEBPHBEAGDB;
+	}
+}

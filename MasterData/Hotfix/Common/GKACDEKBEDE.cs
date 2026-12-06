@@ -1,0 +1,8 @@
+public struct GKACDEKBEDE
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public int PANLHFBCLAK;
+
+	public OGLGGHCHOLG KMJFHKHIHJC;
+}

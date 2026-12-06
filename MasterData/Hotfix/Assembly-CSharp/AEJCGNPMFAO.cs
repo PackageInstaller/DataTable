@@ -1,0 +1,32 @@
+using System;
+using System.Collections.Generic;
+
+public class AEJCGNPMFAO
+{
+	public IMMMJMIOIGL BEGNADIHLDK;
+
+	public IJEMNMAAECG KPNGOLPJMBL;
+
+	public AEJCGNPMFAO FNPLJIJEDOE;
+
+	public AEJCGNPMFAO LHJLGKJHFND;
+
+	public AEJCGNPMFAO ODODDNDKJLJ;
+
+	public AEJCGNPMFAO MJKGBIBNEHC;
+
+	public Dictionary<uint, NAPKFPOOGCH> OCJPLHHBJCB = new Dictionary<uint, NAPKFPOOGCH>();
+
+	public List<Tuple<uint, bool>> HCGLBODMPMF = new List<Tuple<uint, bool>>();
+
+	public AEJCGNPMFAO()
+	{
+	}
+
+	public AEJCGNPMFAO(IJEMNMAAECG AHOBKMKLKAG, AEJCGNPMFAO NMMILDIJDLE, Action<AEJCGNPMFAO> JJKNCOLEFOO = null)
+	{
+		KPNGOLPJMBL = AHOBKMKLKAG;
+		MJKGBIBNEHC = NMMILDIJDLE;
+		JJKNCOLEFOO?.Invoke(this);
+	}
+}

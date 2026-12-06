@@ -1,0 +1,6 @@
+public interface BNNDDIGGOKA
+{
+	string GDFKCANJPHO { get; }
+
+	NGNLMMBMMLF.CHNCPNGBJIK NEEEBMNANPD { get; }
+}

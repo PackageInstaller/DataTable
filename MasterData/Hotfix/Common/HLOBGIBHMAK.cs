@@ -1,0 +1,4 @@
+public struct HLOBGIBHMAK
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

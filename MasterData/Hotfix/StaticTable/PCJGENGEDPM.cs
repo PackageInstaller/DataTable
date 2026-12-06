@@ -1,0 +1,6 @@
+public readonly struct PCJGENGEDPM(uint GBIDLLLDJGL, int IMBDBDFDNLH)
+{
+	public readonly HPGGMFHJMGJ DGLKPNPFLJJ = (HPGGMFHJMGJ)GBIDLLLDJGL;
+
+	public readonly int DNKINNAGKKE = IMBDBDFDNLH;
+}

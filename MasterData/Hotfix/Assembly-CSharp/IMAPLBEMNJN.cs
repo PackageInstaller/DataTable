@@ -1,0 +1,14 @@
+using UnityEngine;
+
+public interface IMAPLBEMNJN
+{
+	void AIJNCAPLLCJ();
+
+	void ACKHELIEMDB();
+
+	bool LPKLMNDLCLL(Vector3 GPAMMKPMLML, ulong EICKOKPLAJM);
+
+	void EOGHFFGOFGL(Vector3 GPAMMKPMLML, ulong EICKOKPLAJM);
+
+	void HJLOFIINCIN(Vector3 GPAMMKPMLML);
+}

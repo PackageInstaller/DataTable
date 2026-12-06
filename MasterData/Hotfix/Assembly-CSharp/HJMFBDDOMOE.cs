@@ -1,0 +1,91 @@
+using System;
+
+public abstract class HJMFBDDOMOE : IDisposable
+{
+	protected bool GEINPHBFHEO;
+
+	protected readonly int IOKCFEMFCDN;
+
+	protected readonly APNHOPGJGHN KHMOHFCNBGB;
+
+	public HJMFBDDOMOE(int GPOBGIEPJFC, APNHOPGJGHN GHMMHBPKEJA)
+	{
+		IOKCFEMFCDN = GPOBGIEPJFC;
+		KHMOHFCNBGB = GHMMHBPKEJA;
+	}
+
+	internal virtual void OIAODKAJCGJ(IntPtr KAMIBMCMPJA)
+	{
+		HPOICJENMAH.JKBLHGGOOME(KAMIBMCMPJA, IOKCFEMFCDN);
+	}
+
+	public virtual void FKBEHNIDJED(bool MDAOKOFCBGM)
+	{
+		if (GEINPHBFHEO)
+		{
+			return;
+		}
+		if (IOKCFEMFCDN != 0)
+		{
+			lock (KHMOHFCNBGB.PNPPKOFIMHE)
+			{
+				bool flag = this is ANJMFHIAKAJ;
+				if (MDAOKOFCBGM)
+				{
+					KHMOHFCNBGB.AMAAGLKOCEL.AACMDEJIFGM(KHMOHFCNBGB.KAMIBMCMPJA, IOKCFEMFCDN, flag);
+				}
+				else
+				{
+					KHMOHFCNBGB.BMHJNFCJFGM(new APNHOPGJGHN.CFOKANEPLEH
+					{
+						IJICLDFPBKN = IOKCFEMFCDN,
+						GAEDCLMKDGC = flag
+					});
+				}
+			}
+		}
+		GEINPHBFHEO = true;
+	}
+
+	public void Dispose()
+	{
+		FKBEHNIDJED(MDAOKOFCBGM: true);
+		GC.SuppressFinalize(this);
+	}
+
+	~HJMFBDDOMOE()
+	{
+		FKBEHNIDJED(MDAOKOFCBGM: false);
+	}
+
+	public override int GetHashCode()
+	{
+		HPOICJENMAH.JKBLHGGOOME(KHMOHFCNBGB.KAMIBMCMPJA, IOKCFEMFCDN);
+		IntPtr intPtr = HPOICJENMAH.KDKPHBOMHAA(KHMOHFCNBGB.KAMIBMCMPJA, -1);
+		HPOICJENMAH.FAAKKCPBKGO(KHMOHFCNBGB.KAMIBMCMPJA, 1);
+		return intPtr.ToInt32();
+	}
+
+	public override bool Equals(object BPHHALPPCME)
+	{
+		if (BPHHALPPCME != null && GetType() == BPHHALPPCME.GetType())
+		{
+			lock (KHMOHFCNBGB.PNPPKOFIMHE)
+			{
+				HJMFBDDOMOE hJMFBDDOMOE = (HJMFBDDOMOE)BPHHALPPCME;
+				IntPtr intPtr = KHMOHFCNBGB.KAMIBMCMPJA;
+				if (intPtr != hJMFBDDOMOE.KHMOHFCNBGB.KAMIBMCMPJA)
+				{
+					return false;
+				}
+				int kOGPPAADLEM = HPOICJENMAH.GCMKMKHKMMI(intPtr);
+				HPOICJENMAH.JKBLHGGOOME(intPtr, hJMFBDDOMOE.IOKCFEMFCDN);
+				HPOICJENMAH.JKBLHGGOOME(intPtr, IOKCFEMFCDN);
+				int num = HPOICJENMAH.DAHMPLJBFNO(intPtr, -1, -2);
+				HPOICJENMAH.OEIKCAOKJNI(intPtr, kOGPPAADLEM);
+				return num != 0;
+			}
+		}
+		return false;
+	}
+}

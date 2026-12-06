@@ -1,0 +1,83 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class BHGOBIIFBOM
+{
+	private int JFDBEBMJNEE;
+
+	private Action<int> DALNIJFAHFB;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private GFButton FFMKONOGMHJ;
+
+	public void BIAOPJMJOEO(int OGDJMLEPNMA, Action<int> JJKNCOLEFOO)
+	{
+		JFDBEBMJNEE = OGDJMLEPNMA;
+		DALNIJFAHFB = JJKNCOLEFOO;
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = LFOBCGNGCPB;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+	}
+
+	public BHGOBIIFBOM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void FDENLENAIDK()
+	{
+		UIRedPointWatcher.PHPOGLMNDIG(HDNOCBKKKCH);
+	}
+
+	private void LFOBCGNGCPB(GameObject ILBHDFODPJI)
+	{
+		DALNIJFAHFB?.Invoke(JFDBEBMJNEE);
+	}
+
+	public void OHCIPMJEGKO(bool KGLHBNLBMMA)
+	{
+		HDNOCBKKKCH.KJKHOEOBEPE(KGLHBNLBMMA);
+	}
+
+	public void MHCBHMHCEJC(string LOFOELMBDBM)
+	{
+		DCLHIBHKHKB.text = LOFOELMBDBM;
+	}
+
+	public void FDCCAGAIPBJ(bool GFDABLKFBKG)
+	{
+		FFMKONOGMHJ.interactable = !GFDABLKFBKG;
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+		DALNIJFAHFB = null;
+	}
+
+	public void FNHOIPPPNIL(string JOKMLKMJMFD)
+	{
+		UIRedPointWatcher.FNHOIPPPNIL(HDNOCBKKKCH, JOKMLKMJMFD);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

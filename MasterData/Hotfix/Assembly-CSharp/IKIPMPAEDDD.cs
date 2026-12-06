@@ -1,0 +1,36 @@
+using UnityEngine;
+
+public class IKIPMPAEDDD : GOAMCDGJHPO
+{
+	private LMGHDNDMFCE NMHIDLMLBHE;
+
+	public override float FDHMBFCAHEK()
+	{
+		return NMHIDLMLBHE.KLCPEBDGJAM;
+	}
+
+	protected override void HLFEFAIDBKF(DFFIGFFNPIC MFEGNJHOFCM, NIHBKMJAKPI ODKPJDPIGOE, Rect ODKMBEEDKME)
+	{
+		NMHIDLMLBHE.AANPNBJLCBI(AGFOOEIJDHF, ODKMBEEDKME);
+	}
+
+	protected override void MOFPHGPGKND()
+	{
+		base.MOFPHGPGKND();
+		if (NMHIDLMLBHE != null)
+		{
+			NMHIDLMLBHE.OONPKLNIDAK();
+		}
+		NMHIDLMLBHE = null;
+	}
+
+	public override float IBBEGEDOOMP()
+	{
+		return NMHIDLMLBHE.FGCMPAFPBJP;
+	}
+
+	public void FEFCMDCNIAL(LMGHDNDMFCE NMHIDLMLBHE)
+	{
+		this.NMHIDLMLBHE = NMHIDLMLBHE;
+	}
+}

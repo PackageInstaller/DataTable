@@ -1,0 +1,8 @@
+public interface NAJPGFAPCFK
+{
+	void Start(MLGCBFDMNPA LBAGFFMFJLC, GCENHIFKCIF NOKEFCCMOLA);
+
+	void Update();
+
+	bool CHBHOPHEGHL();
+}

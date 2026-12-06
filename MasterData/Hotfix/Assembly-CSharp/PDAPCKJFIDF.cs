@@ -1,0 +1,74 @@
+using System.Runtime.CompilerServices;
+
+public class PDAPCKJFIDF
+{
+	private bool LNJIBHAJNFB;
+
+	private BAICNJEFMEH DCNCKLOKFJM;
+
+	private int GPBFNMIBNGM = -1;
+
+	[CompilerGenerated]
+	private uint CEGAEEOBJEJ__BackingField;
+
+	public uint LHDLJFHBFHA
+	{
+		[CompilerGenerated]
+		get
+		{
+			return CEGAEEOBJEJ__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			CEGAEEOBJEJ__BackingField = value;
+		}
+	}
+
+	public bool HPFDLCNPOBG(GKCAJHOMOPH JBMFNALODFH)
+	{
+		LNJIBHAJNFB = true;
+		bool flag = false;
+		if (JBMFNALODFH.OMIBMHHMEMM.GPBFNMIBNGM != GPBFNMIBNGM)
+		{
+			GPBFNMIBNGM = JBMFNALODFH.OMIBMHHMEMM.GPBFNMIBNGM;
+			flag = true;
+		}
+		if (JBMFNALODFH.BFNMHCFDELN != DCNCKLOKFJM)
+		{
+			DCNCKLOKFJM = JBMFNALODFH.BFNMHCFDELN;
+			flag = true;
+		}
+		if (!flag)
+		{
+			LNJIBHAJNFB = false;
+		}
+		return LNJIBHAJNFB;
+	}
+
+	public static void AHLLKOBKEIA(PDAPCKJFIDF FEEFMPNHIOM)
+	{
+		BFCDEEPPOFC(FEEFMPNHIOM);
+	}
+
+	public static void BFCDEEPPOFC(PDAPCKJFIDF FEEFMPNHIOM)
+	{
+		FEEFMPNHIOM.LHDLJFHBFHA = 0u;
+		FEEFMPNHIOM.DCNCKLOKFJM = BAICNJEFMEH.None;
+		FEEFMPNHIOM.GPBFNMIBNGM = -1;
+		FEEFMPNHIOM.LNJIBHAJNFB = false;
+	}
+
+	public bool GLDJKHAENDF()
+	{
+		return LNJIBHAJNFB;
+	}
+
+	public void GJMCHIEMNBP(GKCAJHOMOPH JBMFNALODFH, bool JDEINOPIFLJ = false)
+	{
+		GPBFNMIBNGM = JBMFNALODFH.OMIBMHHMEMM.GPBFNMIBNGM;
+		DCNCKLOKFJM = JBMFNALODFH.BFNMHCFDELN;
+		LHDLJFHBFHA = JBMFNALODFH.ILPFBONJBCK;
+		LNJIBHAJNFB = JDEINOPIFLJ;
+	}
+}

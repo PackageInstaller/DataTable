@@ -1,0 +1,83 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MPENDCGOILA
+{
+	private KeyValuePair<uint, uint> APMMOFBNCPB;
+
+	private UIContainer MDDHHILDLHI;
+
+	private MJHJCPICCOD GLDNHPMNLLD;
+
+	private DDGLJAGIPOG JKFAANKGPAN;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Button ILIDECBHBMM;
+
+	private RectTransform GLJDCFJLCGO;
+
+	private void GELHBEBCCPG()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (!IIOABMACGMK.EJPJFEAICKE())
+		{
+			UnityEngine.Object.Destroy(IIOABMACGMK.gameObject);
+		}
+	}
+
+	public void PKBKGFGNFBL(KeyValuePair<uint, uint> MLJJANAHNGD, DDGLJAGIPOG BMHPOCMOHPH)
+	{
+		APMMOFBNCPB = MLJJANAHNGD;
+		JKFAANKGPAN = BMHPOCMOHPH;
+		uint num = JKFAANKGPAN.JKBFIAPPDKF.CDDHKLFMIPN;
+		List<uint> list = JKFAANKGPAN.HADNAMMMMMK();
+		uint key = APMMOFBNCPB.Key;
+		int value = (int)APMMOFBNCPB.Value;
+		OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(key);
+		MDDHHILDLHI = MHCKECCEIAH.KLMMJOECDIE(GLJDCFJLCGO);
+		ILIDECBHBMM = MDDHHILDLHI.BAELAHFIHKD();
+		ILIDECBHBMM.onClick.AddListener(GELHBEBCCPG);
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(dataById.MOLMKCBPIAH);
+		GLDNHPMNLLD = new MJHJCPICCOD(GLJDCFJLCGO, OCGOGGDCOFE: true);
+		Action gLJMANKBFFB = null;
+		GLDNHPMNLLD.AGBIEHDPONB(dataById, value, 0L, NNDHIEINDCA: false, DFCNLEAMKFG: false, null, gLJMANKBFFB, LOJFBLFMMMJ: true, GLHLJCMAEEH: false, EKLEMOKFHNL: true, 0L);
+		GLDNHPMNLLD.FPNPPHIPMGF(JMIBAFKJDJF: true);
+		if (num != 0 && num <= list.Count && JKFAANKGPAN.EDLALKJILIH)
+		{
+			GLDNHPMNLLD.OEHACFHOMIH(CEBFNMDHFAA: true);
+		}
+	}
+
+	public MPENDCGOILA(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		ILIDECBHBMM = EBPOFLJGDIC.GMBACJEEACH<Button>("mUIContainer_ImgItem");
+		GLJDCFJLCGO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgItem");
+	}
+}

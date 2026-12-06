@@ -1,0 +1,79 @@
+using System;
+using System.Runtime.CompilerServices;
+using UI.UIGizmos.uHyperTextExtensions;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GOAFOPNPJAD
+{
+	public uint OCDGPKNJCEN;
+
+	public KFFHFBDADEM EPHIOAOAMJF;
+
+	private Action<GOAFOPNPJAD> LJDPGCEFHCK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator KNLOEPNJDIK;
+
+	private Image GCLAMIDCKEG;
+
+	private Text DCLHIBHKHKB;
+
+	private UIRichText LLKDAGHDLCL;
+
+	private GFButton IBLKJPFNKJE;
+
+	[CompilerGenerated]
+	private void OGAPKIAGEHM(GameObject BPHHALPPCME)
+	{
+		LJDPGCEFHCK?.Invoke(this);
+	}
+
+	public GOAFOPNPJAD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(IBLKJPFNKJE).onClick = (GameObject BPHHALPPCME) =>
+		{
+			LJDPGCEFHCK?.Invoke(this);
+		};
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void PKBKGFGNFBL(uint CKAPODJLBBL, Action<GOAFOPNPJAD> JJKNCOLEFOO)
+	{
+		OCDGPKNJCEN = CKAPODJLBBL;
+		EPHIOAOAMJF = LKPKEOCIFAI.GEJHFGBDAHK.GetDataById(CKAPODJLBBL);
+		AIDOIOPOLOD dataById = LKPKEOCIFAI.FJHDBJPCAKL.GetDataById(EPHIOAOAMJF.LLKLNEIEIJE);
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.HKAOKHNKAIE(dataById.PAAGKCEAOCH);
+		DCLHIBHKHKB.text = dataById.EDNDKJEHOFC.EFBNCCHMFCE;
+		LLKDAGHDLCL.text = dataById.BFMLOLHOLPC.EFBNCCHMFCE;
+		LJDPGCEFHCK = JJKNCOLEFOO;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+		if (!IDJOLHPECMD)
+		{
+			LJDPGCEFHCK = null;
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		LLKDAGHDLCL = EBPOFLJGDIC.GMBACJEEACH<UIRichText>("mUIRichText_Text_Describe");
+		IBLKJPFNKJE = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Select");
+	}
+}

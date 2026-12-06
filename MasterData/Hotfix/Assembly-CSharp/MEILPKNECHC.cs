@@ -1,0 +1,25 @@
+using UnityEngine;
+
+public class MEILPKNECHC
+{
+	public Vector3 OPADFCOKLIM;
+
+	public Vector3 NHOLIFGCJGI;
+
+	public bool FNKJOCINKBI;
+
+	public bool AMCPGMLCHMJ;
+
+	public bool JNCGJIGLOCH;
+
+	public float LNCKHOIOCCK = 45f;
+
+	public MEILPKNECHC(Vector3 NOKKGPADENC, Vector3 KKJALPIDBAM, bool DEAJCGFKOEH = false, bool OOEHIOJKNBP = false, bool FJKFFLNMCMA = true)
+	{
+		OPADFCOKLIM = NOKKGPADENC;
+		NHOLIFGCJGI = KKJALPIDBAM;
+		FNKJOCINKBI = DEAJCGFKOEH;
+		AMCPGMLCHMJ = OOEHIOJKNBP;
+		JNCGJIGLOCH = FJKFFLNMCMA;
+	}
+}

@@ -1,0 +1,4 @@
+public class ABGBPOFKNJA
+{
+	public FNPCDMBDLHL GJPJBIGBCKM = FNPCDMBDLHL.eOther;
+}

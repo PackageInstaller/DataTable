@@ -1,0 +1,85 @@
+using System;
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class GAHOKFNCHNN : global::FKNEGCCBBKM<GAHOKFNCHNN>
+{
+	private OLEECLBMIHM NBBHJBCCKEL;
+
+	private Vector3 PCANEGMIMIJ;
+
+	public Camera NKAPEHMHMDB => NBBHJBCCKEL.NKAPEHMHMDB;
+
+	public Vector3 MLKFDNPCMLK => PCANEGMIMIJ;
+
+	public MJBKCICAJLL OBAJNFKKENH()
+	{
+		return NBBHJBCCKEL.OBAJNFKKENH() as MJBKCICAJLL;
+	}
+
+	public void OMIMENABECG(EKKKHKMDFCI BDCFAAKICFH, Action EMPFAKAJIFH = null, bool MIKODJNIDJE = false, float FFEENLBCEIF = 0f)
+	{
+		Singleton<MessageSystemEx>.Instance.SendMessage(LNMNGHLKAMN.SwitchCameraFollow, null, new LJPGJDCBBJL(BDCFAAKICFH, EMPFAKAJIFH, MIKODJNIDJE, FFEENLBCEIF));
+	}
+
+	public void JAGDAPNEEJO<T>(object LCHDHKPOFMB = null) where T : MJBKCICAJLL
+	{
+		NBBHJBCCKEL.JAGDAPNEEJO<T>(LCHDHKPOFMB);
+	}
+
+	public void OMIMENABECG(uint ADGAEJOCILH, Action EMPFAKAJIFH = null, bool MIKODJNIDJE = false)
+	{
+		EKKKHKMDFCI eKKKHKMDFCI = Singleton<KMLMIFNHHKP>.Instance.JOICIHLOJPC(ADGAEJOCILH);
+		if (eKKKHKMDFCI == null)
+		{
+			EMPFAKAJIFH.OIGDDKFNLFK();
+		}
+		else
+		{
+			OMIMENABECG(eKKKHKMDFCI, EMPFAKAJIFH, MIKODJNIDJE);
+		}
+	}
+
+	protected override void LKOLLIOIEBI()
+	{
+		if (NBBHJBCCKEL != null)
+		{
+			NBBHJBCCKEL.LKOLLIOIEBI();
+		}
+	}
+
+	public void JIMOHDHHHHO(HIKBIPGBMCJ CCLJEOGLOGC, bool MIKODJNIDJE = false, Action EMPFAKAJIFH = null, float FFEENLBCEIF = 0f)
+	{
+		Singleton<MessageSystemEx>.Instance.SendMessage(LNMNGHLKAMN.SwitchCameraFollow, null, new LJPGJDCBBJL(CCLJEOGLOGC, MIKODJNIDJE, EMPFAKAJIFH, FFEENLBCEIF));
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		NBBHJBCCKEL = new OLEECLBMIHM();
+		NBBHJBCCKEL.EJJEANEGLFD(AHKOGPKFJLF.AHECOIPJOEA, AHKOGPKFJLF.JPKHHMOHLHK);
+		PCANEGMIMIJ = NBBHJBCCKEL.NKAPEHMHMDB.transform.position;
+		MJBKCICAJLL[] bJFADKFHDDO = new MJBKCICAJLL[4]
+		{
+			new AGGNGLFNONB(),
+			new FOJGAHAEECE(),
+			new IHHDJLKCOIG(),
+			new ICLBCGJCPIB()
+		};
+		NBBHJBCCKEL.PNEHFIAFMOP<NMBNGJHBDEM>(bJFADKFHDDO);
+	}
+
+	public void OBOONDNMPED<T>(object LCHDHKPOFMB = null) where T : MJBKCICAJLL
+	{
+		NBBHJBCCKEL.OBOONDNMPED<T>(LCHDHKPOFMB);
+	}
+
+	protected override void MHEEICBDOEE()
+	{
+		if (NBBHJBCCKEL != null)
+		{
+			NBBHJBCCKEL.GCOIBHGFMOC();
+		}
+		NBBHJBCCKEL = null;
+	}
+}

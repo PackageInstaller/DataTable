@@ -1,0 +1,22 @@
+internal class NPAMGNIPCMH : FEFMLDCIBJL
+{
+	public readonly uint MOOMMOJDKHA;
+
+	public readonly uint BFNMHCFDELN;
+
+	public override bool BKOOEELFODE(object LDEKBANOCEF, params uint[] OJNHCEHPAFK)
+	{
+		if (MOOMMOJDKHA == OJNHCEHPAFK[0] && BFNMHCFDELN == OJNHCEHPAFK[1])
+		{
+			return base.BKOOEELFODE(LDEKBANOCEF);
+		}
+		return false;
+	}
+
+	public NPAMGNIPCMH(uint BKKFAHBKMGN, uint GLACAKKBJIA, uint DCNCKLOKFJM, uint JDCCNFNLBIP)
+		: base(BKKFAHBKMGN, JDCCNFNLBIP)
+	{
+		MOOMMOJDKHA = GLACAKKBJIA;
+		BFNMHCFDELN = DCNCKLOKFJM;
+	}
+}

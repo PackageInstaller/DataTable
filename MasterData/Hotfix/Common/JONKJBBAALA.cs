@@ -1,0 +1,8 @@
+public struct JONKJBBAALA
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public int OKDJILPKGKL;
+
+	public OGLGGHCHOLG IFHFAEKNBMK;
+}

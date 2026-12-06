@@ -1,0 +1,6 @@
+public struct APICFJDIKMF
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public FDPOJLAPBPB FEEIJKFPDKN;
+}

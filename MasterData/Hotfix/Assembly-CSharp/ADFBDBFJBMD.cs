@@ -1,0 +1,99 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ADFBDBFJBMD
+{
+	private LOJAADGAMAF OENHPMBDGMN;
+
+	private int JFDBEBMJNEE;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton BHMBNPHKLKN;
+
+	private Animator BDOHHLOOFPP;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		BDOHHLOOFPP = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Self");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CJCNLDHHCFA(GameObject PJIBLJBPEAO)
+	{
+		OENHPMBDGMN.LEBPNPGNHAL(JFDBEBMJNEE);
+	}
+
+	public void PKBKGFGNFBL(LOJAADGAMAF OENHPMBDGMN, int JFDBEBMJNEE)
+	{
+		this.OENHPMBDGMN = OENHPMBDGMN;
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		if (JFDBEBMJNEE == 3)
+		{
+			BDOHHLOOFPP.SetBool("Bool", OENHPMBDGMN.NIEFAACEEPN());
+		}
+		else
+		{
+			BDOHHLOOFPP.SetBool("Bool", value: true);
+		}
+		switch (JFDBEBMJNEE)
+		{
+		case 0:
+		{
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(530001);
+			bool jLDANEKNAAH3 = Singleton<GAIMAAJAEGN>.Instance.LIFMBOENCAO(LOJAADGAMAF.KDABBICNPDJ);
+			HDNOCBKKKCH.KJKHOEOBEPE(jLDANEKNAAH3);
+			break;
+		}
+		case 1:
+		{
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(530002);
+			bool jLDANEKNAAH2 = Singleton<GAIMAAJAEGN>.Instance.MMJAKCLEFKK(LOJAADGAMAF.KDABBICNPDJ);
+			HDNOCBKKKCH.KJKHOEOBEPE(jLDANEKNAAH2);
+			break;
+		}
+		case 2:
+		{
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(530003);
+			bool jLDANEKNAAH = Singleton<GAIMAAJAEGN>.Instance.KCNBAOONAFK(LOJAADGAMAF.KDABBICNPDJ);
+			HDNOCBKKKCH.KJKHOEOBEPE(jLDANEKNAAH);
+			break;
+		}
+		case 3:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(530004);
+			break;
+		}
+	}
+
+	public ADFBDBFJBMD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		ButtonEventTriggerListener.GMBACJEEACH(BHMBNPHKLKN).onClick = CJCNLDHHCFA;
+	}
+
+	public void KBHKCIHMBBK(bool GFDABLKFBKG)
+	{
+		BHMBNPHKLKN.interactable = !GFDABLKFBKG;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

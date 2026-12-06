@@ -1,0 +1,19 @@
+using System.Collections.Generic;
+
+public class GPHOKOAGIJD : LNMHJAHPIAE
+{
+	public override void JKKGALGKGDB(in List<IHOLFPCHAGL> OFFIIEPHGHO)
+	{
+		OFFIIEPHGHO.Add(new KDKMGKGJMEC(AMGPMBCLBIO.Interact, OAFLPPPGJKF.Down, DEOLKPJOOIJ));
+	}
+
+	private void DEOLKPJOOIJ()
+	{
+		BFALFNLKLDL.CIGAGECMLDK.KPOBJBNKLJP();
+	}
+
+	public GPHOKOAGIJD(GFFCHMAEOHN ACAPFEHHJGN)
+		: base(ACAPFEHHJGN)
+	{
+	}
+}

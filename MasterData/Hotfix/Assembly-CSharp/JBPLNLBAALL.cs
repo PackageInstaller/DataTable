@@ -1,0 +1,75 @@
+using System;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+
+internal class JBPLNLBAALL : global::IEHFMHJIOKH<MIPGMOJKKFA.GJLHJGOCJNJ>
+{
+	private readonly EDIICGIBCKP NGJEAFIPKPB;
+
+	private Action<JBPLNLBAALL> FMFHBKFJMFE;
+
+	private EDIICGIBCKP.JNOIBDOLKEE CNMMPAFFMMD;
+
+	public EDIICGIBCKP EDIICGIBCKP => NGJEAFIPKPB;
+
+	public void LCBKBBFDMCE()
+	{
+		NGJEAFIPKPB.LCBKBBFDMCE();
+	}
+
+	public void JOFDNLKLDNM()
+	{
+		NGJEAFIPKPB.IIOABMACGMK.transform.SetAsFirstSibling();
+	}
+
+	public void JIKNGEPLDOD(Action<JBPLNLBAALL> JJKNCOLEFOO)
+	{
+		FMFHBKFJMFE = JJKNCOLEFOO;
+	}
+
+	[CompilerGenerated]
+	private void JJNPBBLOONI()
+	{
+		OJMGBLDAAJA(this);
+	}
+
+	public void ACKGHGKFJDJ()
+	{
+		NGJEAFIPKPB.IIOABMACGMK.SetAsLastSibling();
+	}
+
+	public JBPLNLBAALL(RectTransform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA)
+	{
+		NGJEAFIPKPB = new EDIICGIBCKP();
+	}
+
+	protected override void JCIJBBHKLCP()
+	{
+		MIPGMOJKKFA.GJLHJGOCJNJ jPCDKDEOKMG = JPCDKDEOKMG;
+		NGJEAFIPKPB.PKBKGFGNFBL(jPCDKDEOKMG, CNMMPAFFMMD);
+	}
+
+	private void OJMGBLDAAJA(JBPLNLBAALL OIAPNLFMIFI)
+	{
+		FMFHBKFJMFE?.Invoke(OIAPNLFMIFI);
+	}
+
+	public void CDGBJPIFIIN(Transform NMMILDIJDLE, EDIICGIBCKP.JNOIBDOLKEE CNMMPAFFMMD)
+	{
+		NGJEAFIPKPB.BIPHEMFGAFD(NMMILDIJDLE, () =>
+		{
+			OJMGBLDAAJA(this);
+		}, CFMLCFCLMDO: true);
+		this.CNMMPAFFMMD = CNMMPAFFMMD;
+	}
+
+	public override void OOBMAFNFHCM()
+	{
+	}
+
+	protected override void IBFLLHDMMKE()
+	{
+		NGJEAFIPKPB.MHEEICBDOEE();
+	}
+}

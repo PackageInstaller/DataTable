@@ -1,0 +1,85 @@
+using UnityEngine;
+
+public class DLKDOBEDEFM : global::JKIGNGNOBFA<FAOFGILBEPF>
+{
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<FAOFGILBEPF> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		BCFJKBHDIBM();
+	}
+
+	public override void LFOBCGNGCPB(GameObject PJIBLJBPEAO)
+	{
+		MNEODOOAINF.OKHHPCNMIAC();
+	}
+
+	public DLKDOBEDEFM()
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0003: Stack underflow*/ << (int)/*Error near IL_0003: Stack underflow*/ == 0)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void IABMEGMKBPA(GameObject CEJGAEIIGFI)
+	{
+		OBOONDNMPED<ABBGOMIBBII>(KGDGBDKJEBD);
+	}
+
+	private void BCFJKBHDIBM()
+	{
+		KKDIJOBHDDC kKDIJOBHDDC = DMAIBPDOCDD.NCNAIGCOEIB.GFNAAIIAOCK.AGKLHECLKBL.GOOJKACKHMK.NBMIGHOOAMB;
+		bool jCKLKPMBLED = true;
+		if (kKDIJOBHDDC != null)
+		{
+			jCKLKPMBLED = kKDIJOBHDDC.NJDOHPDMNOG == 0;
+			MNEODOOAINF.CAKNNDEKJIL(jCKLKPMBLED);
+			if (!jCKLKPMBLED)
+			{
+				PAJJGBBFOKH dataById = LKPKEOCIFAI.DDDOJDMMGOJ.GetDataById(kKDIJOBHDDC.NJDOHPDMNOG);
+				MNEODOOAINF.FFFOHIHDJDN(string.Format(HOMJKCMHFCE.OEFJKLGKDEC(2003019), dataById.CBLHHMLLKCE));
+				MNEODOOAINF.KDIKMKCDOBL(kKDIJOBHDDC.EJDPDLJHBNN);
+			}
+		}
+		else
+		{
+			MNEODOOAINF.CAKNNDEKJIL(jCKLKPMBLED);
+		}
+	}
+
+	private void LJPJDPECAGI(uint NHLLDNKMFMG, uint GCJPMPHCKAN)
+	{
+		BCFJKBHDIBM();
+	}
+
+	public override void OONPKLNIDAK(global::HNKLHDJFJJL<FAOFGILBEPF> FFFGAJGEOLP)
+	{
+		base.OONPKLNIDAK(FFFGAJGEOLP);
+		PMNDGJJMIOH pMNDGJJMIOH = DMAIBPDOCDD.NCNAIGCOEIB.GFNAAIIAOCK;
+		pMNDGJJMIOH.AGKLHECLKBL.GOOJKACKHMK.MFNKCOEEIFH.MODICEEOPPK(MFNKCOEEIFH);
+		pMNDGJJMIOH.OOAMFGHCGLH.BMHOHLKEOAF.MODICEEOPPK(LJPJDPECAGI);
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<FAOFGILBEPF> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		PMNDGJJMIOH pMNDGJJMIOH = DMAIBPDOCDD.NCNAIGCOEIB.GFNAAIIAOCK;
+		pMNDGJJMIOH.AGKLHECLKBL.GOOJKACKHMK.MFNKCOEEIFH.BKLNOBHICGJ(MFNKCOEEIFH);
+		pMNDGJJMIOH.OOAMFGHCGLH.BMHOHLKEOAF.BKLNOBHICGJ(LJPJDPECAGI);
+		BCFJKBHDIBM();
+	}
+
+	private void MFNKCOEEIFH(GLMNOCAOGNG MOCNOCHBIGD)
+	{
+		BCFJKBHDIBM();
+	}
+}

@@ -1,0 +1,39 @@
+using System.Collections.Generic;
+
+public class DNFPJFIJJGL
+{
+	public static List<DNFPJFIJJGL> OPJDGKPPKPP = new List<DNFPJFIJJGL>
+	{
+		new DNFPJFIJJGL(PIODBEFPPLA.Drop, 1, 1000),
+		new DNFPJFIJJGL(PIODBEFPPLA.Monster_Spine, 1000, 2000),
+		new DNFPJFIJJGL(PIODBEFPPLA.Player_Bullet, 2000, 3000),
+		new DNFPJFIJJGL(PIODBEFPPLA.Player_Spine, 3000, 4000),
+		new DNFPJFIJJGL(PIODBEFPPLA.Monster_Bullet, 4000, 5000),
+		new DNFPJFIJJGL(PIODBEFPPLA.Effect, 1, 10000)
+	};
+
+	public PIODBEFPPLA HMEBBBGGIJI;
+
+	public int KHOOBNCKJEN;
+
+	public int NFMKJFIJOFL;
+
+	public static DNFPJFIJJGL CDIAMFCDOGC(PIODBEFPPLA ILCOFNCEADH)
+	{
+		for (int i = 0; i < OPJDGKPPKPP.Count; i++)
+		{
+			if (OPJDGKPPKPP.get_Item(i).HMEBBBGGIJI == ILCOFNCEADH)
+			{
+				return OPJDGKPPKPP.get_Item(i);
+			}
+		}
+		return null;
+	}
+
+	public DNFPJFIJJGL(PIODBEFPPLA ILCOFNCEADH, int ILIDOKABDBI, int FCGGDMHDDKF)
+	{
+		HMEBBBGGIJI = ILCOFNCEADH;
+		KHOOBNCKJEN = ILIDOKABDBI;
+		NFMKJFIJOFL = FCGGDMHDDKF;
+	}
+}

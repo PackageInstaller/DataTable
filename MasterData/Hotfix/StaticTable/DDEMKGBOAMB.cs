@@ -1,0 +1,26 @@
+public class DDEMKGBOAMB
+{
+	public byte HOGLEHGEDLB;
+
+	public int[] BLBAOLKJKLI;
+
+	public float JOIKHNBAOIA;
+
+	public int IAIDLNPOBDI;
+
+	public bool AFFJPPPMDLD;
+
+	public DDEMKGBOAMB(byte KODPHKIEEJA, string IMJEPJKHLDA)
+	{
+		BLBAOLKJKLI = CICBDNJLIBA.KPHHGDBFBEB(IMJEPJKHLDA);
+		HOGLEHGEDLB = KODPHKIEEJA;
+		AFFJPPPMDLD = true;
+		if (HOGLEHGEDLB > 1 && BLBAOLKJKLI.Length == 0)
+		{
+			AFFJPPPMDLD = false;
+			NKPCJIMOOLG.HCACLDKOOCC("设置了creation的type但并没有填写参数!");
+		}
+		IAIDLNPOBDI = ((BLBAOLKJKLI.Length != 0) ? BLBAOLKJKLI[0] : 0);
+		JOIKHNBAOIA = (float)IAIDLNPOBDI * 0.01f;
+	}
+}

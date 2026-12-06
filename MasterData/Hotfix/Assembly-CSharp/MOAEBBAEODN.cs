@@ -1,0 +1,78 @@
+using System.Runtime.CompilerServices;
+using UnityEngine;
+
+public sealed class MOAEBBAEODN : CCGPGODDNDF
+{
+	private DEADNLFFIOM NJIJGBIFJFI;
+
+	private LEECKNPICKI GCDFEDBCIFD;
+
+	[CompilerGenerated]
+	private readonly PFAIGEBGKDL LGEFEDECCEP__BackingField;
+
+	[CompilerGenerated]
+	private readonly GAKOOIKHJFL NDFCBMMADDB__BackingField;
+
+	public uint DECAHODEMEC => NJIJGBIFJFI.DECAHODEMEC;
+
+	public PFOODOBIPBM FEEBKCEFLHH => NJIJGBIFJFI.FEEBKCEFLHH;
+
+	public EFDNAHJHONK GMMDDKGEFAI => NJIJGBIFJFI.GMMDDKGEFAI;
+
+	public float JMAAMDIDFCM => NJIJGBIFJFI.JMAAMDIDFCM;
+
+	public Vector3 BMPKMJAHGJB
+	{
+		get
+		{
+			if (PKCANPEHEIM == null || !PKCANPEHEIM.KJHIOFMGJCJ())
+			{
+				return NJIJGBIFJFI.MICOJKOEJPG;
+			}
+			return PKCANPEHEIM.BPGCJEMCPKL();
+		}
+	}
+
+	public LEECKNPICKI LNIBOOHEIAD => GCDFEDBCIFD;
+
+	public PFAIGEBGKDL PKCANPEHEIM
+	{
+		[CompilerGenerated]
+		get
+		{
+			return LGEFEDECCEP__BackingField;
+		}
+	}
+
+	public GAKOOIKHJFL KDEPKECOCBC
+	{
+		[CompilerGenerated]
+		get
+		{
+			return NDFCBMMADDB__BackingField;
+		}
+	}
+
+	public void JFHNEMIAJJC(LEECKNPICKI DCNCKLOKFJM)
+	{
+		GCDFEDBCIFD = DCNCKLOKFJM;
+	}
+
+	public MOAEBBAEODN(DEADNLFFIOM HLABJKKJEDK, PFAIGEBGKDL JCANNLGHKLH = null, GAKOOIKHJFL HJMLAKIPANO = null)
+	{
+		NJIJGBIFJFI = HLABJKKJEDK;
+		GCDFEDBCIFD = LEECKNPICKI.Unloaded;
+		LGEFEDECCEP__BackingField = JCANNLGHKLH;
+		NDFCBMMADDB__BackingField = HJMLAKIPANO;
+	}
+
+	public DEADNLFFIOM HCDCJDDBPFN()
+	{
+		return NJIJGBIFJFI;
+	}
+
+	public void GOOBNADMLCI(DEADNLFFIOM HLABJKKJEDK)
+	{
+		NJIJGBIFJFI = HLABJKKJEDK;
+	}
+}

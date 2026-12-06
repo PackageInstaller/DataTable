@@ -1,0 +1,4 @@
+internal interface GPMPFGBLIFB
+{
+	DBCJAJJHMCP MMLBKJCAOIJ(uint FLAGOKDGNPL);
+}

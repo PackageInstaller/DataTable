@@ -1,0 +1,62 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ILCPDMAMJHA
+{
+	private Action<int, uint> GLNKIDPBGHO;
+
+	private int GBFDGLCHEBG;
+
+	private uint FFEKBIMOLKK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Button FFMKONOGMHJ;
+
+	public void PKBKGFGNFBL(int LMOJOLOLOCJ, uint IHCHOJFOAAJ, string LOFOELMBDBM, Action<int, uint> BDANPEJOIEN)
+	{
+		GBFDGLCHEBG = LMOJOLOLOCJ;
+		FFEKBIMOLKK = IHCHOJFOAAJ;
+		GLNKIDPBGHO = BDANPEJOIEN;
+		DCLHIBHKHKB.text = $"{IHCHOJFOAAJ} {LOFOELMBDBM}";
+	}
+
+	public ILCPDMAMJHA(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = EMEDFKPNLHK;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Root");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void CFFJJOLLPGB(bool NECKPKCEBJM)
+	{
+		FFMKONOGMHJ.interactable = NECKPKCEBJM;
+	}
+
+	private void EMEDFKPNLHK(GameObject PJIBLJBPEAO)
+	{
+		GLNKIDPBGHO?.Invoke(GBFDGLCHEBG, FFEKBIMOLKK);
+	}
+}

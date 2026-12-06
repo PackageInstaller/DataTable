@@ -1,0 +1,4 @@
+public struct MCMPOOBECAJ
+{
+	public BHENAJHEILP NDLNINNCHLP;
+}

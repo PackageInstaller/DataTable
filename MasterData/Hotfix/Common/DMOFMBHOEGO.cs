@@ -1,0 +1,48 @@
+using GF2.Battle.Meta;
+
+public struct DMOFMBHOEGO
+{
+	public Unique PNLNNEAOHFK;
+
+	public Unique MEJIJEAABKC;
+
+	public Unique BNIJLBFPBGO;
+
+	public OGLGGHCHOLG JNENHIICPIH;
+
+	public uint IMMLAELBCLA;
+
+	public OGLGGHCHOLG OHJJNCNJCCN;
+
+	public NKFIHJOJOEL MHPOBCKNJDL;
+
+	public NEKFAPCALHN GJONFKHDAMJ;
+
+	public uint GKBKKIDHNHP;
+
+	public uint GGDPAKGNCEN;
+
+	public MADPBOMAJEK EFCKECFGBJO;
+
+	public MADPBOMAJEK HALKACEDFEP;
+
+	public MADPBOMAJEK GGPAGOMCJAB;
+
+	public int DGCOGCGJDHF;
+
+	public int LNKHNPPIGJM;
+
+	public int MAHLCDNNBGM;
+
+	public int HOIIMFMCHOA;
+
+	public int BDNNEJLOCAH;
+
+	public OGLGGHCHOLG KDBBGHFFNCK;
+
+	public OGLGGHCHOLG FGIGLJIMMCN;
+
+	public OGLGGHCHOLG KNGBOHAKBJE;
+
+	public AKMOPIFGKBB PECLGGFMKME;
+}

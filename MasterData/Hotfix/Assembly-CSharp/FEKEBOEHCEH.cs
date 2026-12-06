@@ -1,0 +1,159 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class FEKEBOEHCEH
+{
+	private static FEKEBOEHCEH FJKAANNKHIK;
+
+	public bool EHCEDMALPBF;
+
+	private List<HNOIJIAPLAD> MCCALKHBCLF = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> GMIPBPAJOMG = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> LPIHEEEBCMB = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> HOOAGCAJJIJ = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> MFOBCALBEPJ = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> PKENHBGICLD = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> NMAGFLMBCIB = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> BHAFICBLLHL = new List<HNOIJIAPLAD>();
+
+	private List<HNOIJIAPLAD> DNMMENAALGB = new List<HNOIJIAPLAD>();
+
+	public List<HNOIJIAPLAD> GEMMGAOHNKD;
+
+	public int KPECFMDAACM;
+
+	public FPBBCHCFICF PFNJHIGPEEN;
+
+	public static FEKEBOEHCEH IMEHFOJFKKB
+	{
+		get
+		{
+			if (FJKAANNKHIK == null)
+			{
+				FJKAANNKHIK = new FEKEBOEHCEH();
+			}
+			return FJKAANNKHIK;
+		}
+	}
+
+	public void CPABKKAHHKM(FPBBCHCFICF HAEDHHEFILE)
+	{
+		switch (HAEDHHEFILE)
+		{
+		case FPBBCHCFICF.None:
+			GEMMGAOHNKD = null;
+			break;
+		case FPBBCHCFICF.Story:
+			GEMMGAOHNKD = MCCALKHBCLF;
+			break;
+		case FPBBCHCFICF.Hard:
+			GEMMGAOHNKD = GMIPBPAJOMG;
+			break;
+		case FPBBCHCFICF.Gold:
+			GEMMGAOHNKD = NMAGFLMBCIB;
+			break;
+		case FPBBCHCFICF.Exp:
+			GEMMGAOHNKD = MFOBCALBEPJ;
+			break;
+		case FPBBCHCFICF.Weapon:
+			GEMMGAOHNKD = PKENHBGICLD;
+			break;
+		case FPBBCHCFICF.Week:
+			GEMMGAOHNKD = BHAFICBLLHL;
+			break;
+		case FPBBCHCFICF.Daily:
+			GEMMGAOHNKD = LPIHEEEBCMB;
+			break;
+		case FPBBCHCFICF.Tower:
+			GEMMGAOHNKD = HOOAGCAJJIJ;
+			break;
+		case FPBBCHCFICF.All:
+			GEMMGAOHNKD = DNMMENAALGB;
+			break;
+		}
+	}
+
+	public void GLMCAEMBPPJ(uint JFDBEBMJNEE)
+	{
+		int num = 0;
+		foreach (HNOIJIAPLAD item in GEMMGAOHNKD)
+		{
+			if (item.IHCHOJFOAAJ == JFDBEBMJNEE)
+			{
+				KPECFMDAACM = num;
+				return;
+			}
+			num++;
+		}
+		Debug.LogError("未能在相应的测试模式中找到对应关卡，请进行检查");
+	}
+
+	public void FGCEFJACDMB()
+	{
+		if (DNMMENAALGB.Count > 0 || !EHCEDMALPBF)
+		{
+			return;
+		}
+		LKPKEOCIFAI.JFCAOAOGKMG.ForcePreLoadAll();
+		LKPKEOCIFAI.OAFJBGCDHOD.ForcePreLoadAll();
+		LKPKEOCIFAI.AGKIDEMPOCN.ForcePreLoadAll();
+		LKPKEOCIFAI.EPNJMNMIANA.ForcePreLoadAll();
+		LKPKEOCIFAI.AMODLBEBBLO.ForcePreLoadAll();
+		foreach (CNIHEGJDDHA item in LKPKEOCIFAI.JFCAOAOGKMG.GetList())
+		{
+			if (item.PAPJDGEPNMB != 2)
+			{
+				if (item.IHCHOJFOAAJ > 10000)
+				{
+					GMIPBPAJOMG.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item.AKLDKDNDKIP));
+				}
+				else
+				{
+					MCCALKHBCLF.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item.AKLDKDNDKIP));
+				}
+			}
+		}
+		foreach (OBNDPEFMLBD item2 in LKPKEOCIFAI.HJACKGNMAOD.GetList())
+		{
+			if (item2.ADJBNPIFEKD < 9)
+			{
+				LPIHEEEBCMB.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item2.IHCHOJFOAAJ));
+			}
+			else if (item2.ADJBNPIFEKD == 16)
+			{
+				MFOBCALBEPJ.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item2.IHCHOJFOAAJ));
+			}
+			else if (item2.ADJBNPIFEKD == 9)
+			{
+				PKENHBGICLD.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item2.IHCHOJFOAAJ));
+			}
+			else if (item2.ADJBNPIFEKD == 17)
+			{
+				NMAGFLMBCIB.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item2.IHCHOJFOAAJ));
+			}
+		}
+		foreach (CHJMLOONCMJ item3 in LKPKEOCIFAI.OAFJBGCDHOD.GetList())
+		{
+			HOOAGCAJJIJ.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item3.AKLDKDNDKIP));
+		}
+		foreach (IFDFNKDPLIN item4 in LKPKEOCIFAI.AMODLBEBBLO.GetList())
+		{
+			BHAFICBLLHL.Add(LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(item4.AKLDKDNDKIP));
+		}
+		DNMMENAALGB.AddRange(MCCALKHBCLF);
+		DNMMENAALGB.AddRange(GMIPBPAJOMG);
+		DNMMENAALGB.AddRange(NMAGFLMBCIB);
+		DNMMENAALGB.AddRange(MFOBCALBEPJ);
+		DNMMENAALGB.AddRange(PKENHBGICLD);
+		DNMMENAALGB.AddRange(LPIHEEEBCMB);
+		DNMMENAALGB.AddRange(HOOAGCAJJIJ);
+		DNMMENAALGB.AddRange(BHAFICBLLHL);
+	}
+}

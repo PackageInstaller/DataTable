@@ -1,0 +1,78 @@
+using UnityEngine;
+
+internal class NBFBMDJDDBC : CJJKPKIJCJF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public long HBLLANIANHO;
+
+	public Vector3 KEDKDBNFCJF;
+
+	public override FOFIHBIOCMH DPJMKGPJAKO => FOFIHBIOCMH.RotateEffectResult;
+
+	public ICDKOMALOMK IEJIBGOEOJP(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new ICDKOMALOMK
+		{
+			NDLNINNCHLP = JLOGPONEEAF(MLJAAIOBKGA),
+			HBLLANIANHO = HBLLANIANHO,
+			KEDKDBNFCJF = KEDKDBNFCJF
+		};
+	}
+
+	protected override void FJMPDHPGCLH()
+	{
+		HBLLANIANHO = 0L;
+		KEDKDBNFCJF = default;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<ICDKOMALOMK>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	protected void KDDHKNKGMEJ(in ICDKOMALOMK KNHPCDJMDIG, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in KNHPCDJMDIG.NDLNINNCHLP, MLJAAIOBKGA);
+		HBLLANIANHO = KNHPCDJMDIG.HBLLANIANHO;
+		KEDKDBNFCJF = KNHPCDJMDIG.KEDKDBNFCJF;
+	}
+
+	public override void OAIIEPEECLI()
+	{
+		NENNOIBJNHM();
+		OPGCMDDNGDC.KKPHANIKJLI(this);
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, IEJIBGOEOJP(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		HBLLANIANHO = 0L;
+		KEDKDBNFCJF = default;
+	}
+
+	public NBFBMDJDDBC()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = (byte)/*Error near IL_0003: Stack underflow*/;
+		/*Error near IL_0003: starg 53 (out-of-bounds)*/;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+}

@@ -1,0 +1,137 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using LogEngine;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KDKANLFBAIM
+{
+	public uint JBLJNNEPGBL;
+
+	public int COACHGFPJNP;
+
+	public string NNBOIDGFDBO;
+
+	public uint HNAELPHPOGE;
+
+	public uint JFHPPFDHIBO;
+
+	public List<uint> FABHDCLDLLE = new List<uint>();
+
+	private Action<KDKANLFBAIM> BBOLIGLOAOC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator BDOHHLOOFPP;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton BHMBNPHKLKN;
+
+	private RectTransform BLDJJFDKDJN;
+
+	public void KBHKCIHMBBK(int PLNDEKDFFBJ)
+	{
+		BLDJJFDKDJN.KJKHOEOBEPE(PLNDEKDFFBJ == JBLJNNEPGBL);
+	}
+
+	public void FFLMFPGPGGM(int PLNDEKDFFBJ)
+	{
+		BLDJJFDKDJN.KJKHOEOBEPE(PLNDEKDFFBJ == HNAELPHPOGE);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BDOHHLOOFPP = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Self");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		BLDJJFDKDJN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Sel");
+	}
+
+	public KDKANLFBAIM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		BHMBNPHKLKN.HNHNMLLJGOI((GameObject PJIBLJBPEAO) =>
+		{
+			BBOLIGLOAOC?.Invoke(this);
+		});
+	}
+
+	public void GHFBIPNAGJM(bool NGADOECMJMP)
+	{
+		BHMBNPHKLKN.interactable = NGADOECMJMP;
+	}
+
+	public void BGNJBNKOFKF(string DLKNFFECCEJ)
+	{
+		DCLHIBHKHKB.text = DLKNFFECCEJ;
+		NNBOIDGFDBO = DLKNFFECCEJ;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void OEHEAAEPNHH(uint INOOHKKLAAB, int JFDBEBMJNEE, uint CIAEAKJKGIJ, Action<KDKANLFBAIM> OBCBPFPFOEO = null)
+	{
+		HNAELPHPOGE = INOOHKKLAAB;
+		COACHGFPJNP = JFDBEBMJNEE;
+		BBOLIGLOAOC = OBCBPFPFOEO;
+		if (CIAEAKJKGIJ == 2)
+		{
+			MNBCNOONEKO dataById = LKPKEOCIFAI.NIGAIOEHJCM.GetDataById(HNAELPHPOGE);
+			if (dataById != null)
+			{
+				NNBOIDGFDBO = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+				DCLHIBHKHKB.text = NNBOIDGFDBO;
+				return;
+			}
+		}
+		PKHDEFPBLHN dataById2 = LKPKEOCIFAI.IGEIHBKLIHA.GetDataById(HNAELPHPOGE);
+		if (dataById2 != null)
+		{
+			FABHDCLDLLE.Clear();
+			FABHDCLDLLE.AddRange(dataById2.BJHIGAPDGBP);
+			if (dataById2.BJHIGAPDGBP.Count > 1)
+			{
+				LoggerHelper.Info($"{HNAELPHPOGE}配置了多个套装信息，找策划检查");
+			}
+			JFHPPFDHIBO = dataById2.BJHIGAPDGBP[0];
+			CENFLCBEMEH dataById3 = LKPKEOCIFAI.BHEBNFEPJCF.GetDataById(JFHPPFDHIBO);
+			MNBCNOONEKO dataById4 = LKPKEOCIFAI.NIGAIOEHJCM.GetDataById(dataById3.DGOKKNPPEGN);
+			NNBOIDGFDBO = dataById4.LOFOELMBDBM.EFBNCCHMFCE;
+			DCLHIBHKHKB.text = NNBOIDGFDBO;
+		}
+	}
+
+	[CompilerGenerated]
+	private void OJNDBEMDGIB(GameObject PJIBLJBPEAO)
+	{
+		BBOLIGLOAOC?.Invoke(this);
+	}
+
+	public void PKBKGFGNFBL(uint ADPMPMILPIF, int JFDBEBMJNEE, Action<KDKANLFBAIM> OBCBPFPFOEO = null)
+	{
+		JBLJNNEPGBL = ADPMPMILPIF;
+		COACHGFPJNP = JFDBEBMJNEE;
+		BBOLIGLOAOC = OBCBPFPFOEO;
+		NNBOIDGFDBO = "";
+		EPNHOJCKGEP dataById = LKPKEOCIFAI.DDJCIOEBNLP.GetDataById(JBLJNNEPGBL);
+		if (dataById != null)
+		{
+			NNBOIDGFDBO = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+		}
+		DCLHIBHKHKB.text = NNBOIDGFDBO;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

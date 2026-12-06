@@ -1,0 +1,1 @@
+public delegate bool MGFNPJDBBMA(EADFMPPKFAD AIEBAHMNNCD);

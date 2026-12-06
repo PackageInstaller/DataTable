@@ -1,0 +1,70 @@
+using UnityEngine;
+
+public class AGMFFAKGPNP : DBHLDKICCIL
+{
+	public AGMFFAKGPNP()
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		checked
+		{
+			_ = /*Error near IL_0003: Stack underflow*/* /*Error near IL_0003: Stack underflow*/;
+			/*Error near IL_0003: Unknown opcode: 0xF1*/;
+		}
+	}
+
+	protected virtual void BCJGEMGONAK()
+	{
+		Vector3 vector = GFKBKBMMPCO.HODHNIDGMKD.get_Item(GFKBKBMMPCO.HODHNIDGMKD.Count - 1);
+		Vector3 fEJNILNCPEL = vector - JOPHHGNACBO.BMPKMJAHGJB;
+		fEJNILNCPEL.y = 0f;
+		float magnitude = fEJNILNCPEL.magnitude;
+		float num = GLOHNDDICHG.LCLBDHIFHHC(fEJNILNCPEL, GFKBKBMMPCO.LOAMKFDBMPH);
+		if (JOPHHGNACBO.PPLFOJFOEFD.MJHNAKGINED(EGKLCIMIGDP.NCKJMBBKBOL.RunLoop.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.MJHNAKGINED(EGKLCIMIGDP.NCKJMBBKBOL.RunStart.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.KFIFKKDFINP(EGKLCIMIGDP.NCKJMBBKBOL.RunStart.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.MJHNAKGINED(EGKLCIMIGDP.NCKJMBBKBOL.HighCoverRunStart.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.KFIFKKDFINP(EGKLCIMIGDP.NCKJMBBKBOL.HighCoverRunStart.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.MJHNAKGINED(EGKLCIMIGDP.NCKJMBBKBOL.LowCoverRunStart.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.KFIFKKDFINP(EGKLCIMIGDP.NCKJMBBKBOL.LowCoverRunStart.ToString()))
+		{
+			float runStopDistance = JOPHHGNACBO.KHEOJPKDDPJ.RunStopDistance;
+			if (magnitude >= runStopDistance)
+			{
+				Vector3 oPADFCOKLIM = vector - GFKBKBMMPCO.LOAMKFDBMPH.normalized * runStopDistance;
+				BNKCLOJIPPL.Add(new CODODIBMABP(OGAHJJLDFAI, oPADFCOKLIM, GFKBKBMMPCO.LOAMKFDBMPH, GFKBKBMMPCO.IFNOJDHHMIP, GFKBKBMMPCO));
+			}
+			if (num > 45f)
+			{
+				BNKCLOJIPPL.Add(new PEMEKJOCHNG(OGAHJJLDFAI, vector, GFKBKBMMPCO.LOAMKFDBMPH, GFKBKBMMPCO.GLIINMBDFHA, GFKBKBMMPCO));
+			}
+			else
+			{
+				BNKCLOJIPPL.Add(new JABCNNBCDHJ(OGAHJJLDFAI, vector, GFKBKBMMPCO.LOAMKFDBMPH, null, PCFJAGKJMBH: false, GFKBKBMMPCO));
+			}
+		}
+		else if (JOPHHGNACBO.PPLFOJFOEFD.MJHNAKGINED(EGKLCIMIGDP.NCKJMBBKBOL.WalkLoop.ToString()) || JOPHHGNACBO.PPLFOJFOEFD.KFIFKKDFINP(EGKLCIMIGDP.NCKJMBBKBOL.WalkLoop.ToString()))
+		{
+			if (magnitude > JOPHHGNACBO.KHEOJPKDDPJ.WalkStopDistance)
+			{
+				Vector3 oPADFCOKLIM2 = vector - GFKBKBMMPCO.LOAMKFDBMPH.normalized * JOPHHGNACBO.KHEOJPKDDPJ.WalkStopDistance;
+				BNKCLOJIPPL.Add(new JFKBMLOOCDE(OGAHJJLDFAI, oPADFCOKLIM2, GFKBKBMMPCO.LOAMKFDBMPH, GFKBKBMMPCO.IFNOJDHHMIP, GFKBKBMMPCO));
+			}
+			if (num > 45f)
+			{
+				BNKCLOJIPPL.Add(new PIFJBLHJBGO(OGAHJJLDFAI, vector, GFKBKBMMPCO.LOAMKFDBMPH, GFKBKBMMPCO.GLIINMBDFHA, GFKBKBMMPCO));
+			}
+			else
+			{
+				BNKCLOJIPPL.Add(new JNJEOONEAPP(OGAHJJLDFAI, vector, GFKBKBMMPCO.LOAMKFDBMPH, null, GHKBODMCNCP: true, GFKBKBMMPCO));
+			}
+		}
+		else
+		{
+			NKPCJIMOOLG.HCACLDKOOCC("Animator is not in run or walk state !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!");
+		}
+	}
+
+	protected override void HEDCNIKFCDC()
+	{
+		base.HEDCNIKFCDC();
+		BCJGEMGONAK();
+	}
+}

@@ -1,0 +1,16 @@
+using UnityEngine;
+
+public static class EEFBPBJLFMH
+{
+	private static string GDHBNONGKNG = "UIRes/Atlas/CommanderInfo/";
+
+	public static Sprite ABLOEEDMKFI(this IKHLLNMKHGP DMLAAAJAFLL)
+	{
+		return APCFNMEIDEM.OOIALDOLBOF(GDHBNONGKNG + DMLAAAJAFLL.HJANMMINPGN);
+	}
+
+	public static Sprite JCECKOKCBHN(this IKHLLNMKHGP DMLAAAJAFLL)
+	{
+		return APCFNMEIDEM.OOIALDOLBOF(GDHBNONGKNG + DMLAAAJAFLL.GMMOMGEMNBG);
+	}
+}

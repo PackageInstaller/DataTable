@@ -1,0 +1,206 @@
+using CommonFrameWork;
+using Lobby.World;
+using LogEngine;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EHICFAOCJFK
+{
+	public uint FGGOFDJBDKM;
+
+	public LEHLFIHMDPK PGLMLJODELL;
+
+	public EKFEIILACBC HANDGIHEMJO;
+
+	public FKMNILKEKEL EEGHKBCCDIF;
+
+	public AGHCPJJAOJM DJIGDOEEPEB;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator BDOHHLOOFPP;
+
+	private Text DCLHIBHKHKB;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private RectTransform NDKDJMEBOGA;
+
+	private RectTransform OPMCAAFEACI;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private RectTransform KNGHIGABCKO;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BDOHHLOOFPP = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Self");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		NDKDJMEBOGA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_New");
+		OPMCAAFEACI = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Up");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		KNGHIGABCKO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_NameRoot");
+	}
+
+	public bool HIIEBPJCGFN()
+	{
+		if (!NDKDJMEBOGA.gameObject.activeSelf && !HDNOCBKKKCH.gameObject.activeSelf)
+		{
+			return OPMCAAFEACI.gameObject.activeSelf;
+		}
+		return true;
+	}
+
+	public void GJNEAEODGIF(bool JMIBAFKJDJF)
+	{
+		KNGHIGABCKO.KJKHOEOBEPE(JMIBAFKJDJF);
+	}
+
+	public string NFOHNMBCPAM()
+	{
+		if (DJIGDOEEPEB != null)
+		{
+			return JPKBLHJDOAI.MEKONCAOKFG(DJIGDOEEPEB.JIKLFKMPINJ);
+		}
+		if (HANDGIHEMJO != null)
+		{
+			return JPKBLHJDOAI.MEKONCAOKFG(LKPKEOCIFAI.CCIAMLCDBAA.GetDataById(HANDGIHEMJO.JDPLBAMGNAN).JIKLFKMPINJ);
+		}
+		return string.Empty;
+	}
+
+	public void PKBKGFGNFBL(EKFEIILACBC HANDGIHEMJO)
+	{
+		FGGOFDJBDKM = HANDGIHEMJO.DFIEAENAOEP;
+		this.HANDGIHEMJO = HANDGIHEMJO;
+		DJIGDOEEPEB = LKPKEOCIFAI.CCIAMLCDBAA.GetDataById(HANDGIHEMJO.JDPLBAMGNAN);
+		AGHCPJJAOJM dataById = LKPKEOCIFAI.CCIAMLCDBAA.GetDataById(HANDGIHEMJO.JDPLBAMGNAN);
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(dataById.JIKLFKMPINJ);
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.PLFANNNABBO(dataById.GKGCJCCEELN);
+		BDOHHLOOFPP.SetBool("Bool", IGEOKNILOCF());
+		bool flag = MonoSingleton<LobbyHelper>.IMEHFOJFKKB.RoomMgr.LHFLAOONEJC(HANDGIHEMJO.JDPLBAMGNAN);
+		bool flag2 = MonoSingleton<LobbyHelper>.IMEHFOJFKKB.RoomMgr.PCOOCOGAEDK(HANDGIHEMJO.JDPLBAMGNAN);
+		NDKDJMEBOGA.KJKHOEOBEPE(flag);
+		HDNOCBKKKCH.KJKHOEOBEPE(!flag & flag2);
+		OPMCAAFEACI.KJKHOEOBEPE(JLDANEKNAAH: false);
+		Vector3 localPosition = ENFOKJHHGFG.CDJLIEIAHHN(new Vector3((float)HANDGIHEMJO.CIFGCLAPDHI[0], (float)HANDGIHEMJO.CIFGCLAPDHI[1], (float)HANDGIHEMJO.CIFGCLAPDHI[2]));
+		IIOABMACGMK.gameObject.transform.localPosition = localPosition;
+	}
+
+	public void PKBKGFGNFBL(FKMNILKEKEL EEGHKBCCDIF, INDMBFPAEKH GLGCEFCAPBM, AGHCPJJAOJM DJIGDOEEPEB)
+	{
+		FGGOFDJBDKM = GLGCEFCAPBM.DFIEAENAOEP;
+		this.EEGHKBCCDIF = EEGHKBCCDIF;
+		this.DJIGDOEEPEB = DJIGDOEEPEB;
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(DJIGDOEEPEB.JIKLFKMPINJ);
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.PLFANNNABBO(DJIGDOEEPEB.GKGCJCCEELN);
+		BDOHHLOOFPP.SetBool("Bool", IGEOKNILOCF());
+		uint fCPGFIFHLFO = EEGHKBCCDIF.CEIHHNFIKJP * LDOHMAOADFM.ONPCFJLBFBD;
+		int num = MonoSingleton<LobbyHelper>.IMEHFOJFKKB.RoomMgr.LEFFGHLJIFD(DJIGDOEEPEB.ELICMKOKKFL, fCPGFIFHLFO, FGGOFDJBDKM);
+		NDKDJMEBOGA.KJKHOEOBEPE(num == 1);
+		HDNOCBKKKCH.KJKHOEOBEPE(num == 2);
+		OPMCAAFEACI.KJKHOEOBEPE(num == 3);
+		Vector3 localPosition = ENFOKJHHGFG.CDJLIEIAHHN(new Vector3((float)GLGCEFCAPBM.CIFGCLAPDHI[0], (float)GLGCEFCAPBM.CIFGCLAPDHI[1], (float)GLGCEFCAPBM.CIFGCLAPDHI[2]));
+		IIOABMACGMK.gameObject.transform.localPosition = localPosition;
+	}
+
+	public bool IGEOKNILOCF()
+	{
+		if (PGLMLJODELL != null)
+		{
+			if (DJIGDOEEPEB != null && DJIGDOEEPEB.ELICMKOKKFL == 638 && !LobbyHelper.DKMMAMJLFPG(FGGOFDJBDKM))
+			{
+				return false;
+			}
+			return Singleton<KCCEOAPFOEH>.Instance.FAKIDMEIPPK(PGLMLJODELL.ONFNKGIOIAH);
+		}
+		if (HANDGIHEMJO != null)
+		{
+			return true;
+		}
+		if (EEGHKBCCDIF != null)
+		{
+			return true;
+		}
+		return false;
+	}
+
+	public bool FODBJDFHHJC()
+	{
+		return NDKDJMEBOGA.gameObject.activeSelf;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public bool MBGBDDJIKJC()
+	{
+		return HDNOCBKKKCH.gameObject.activeSelf;
+	}
+
+	public void PKBKGFGNFBL(uint FGGOFDJBDKM, LEHLFIHMDPK PGLMLJODELL, AGHCPJJAOJM DJIGDOEEPEB)
+	{
+		this.FGGOFDJBDKM = FGGOFDJBDKM;
+		this.PGLMLJODELL = PGLMLJODELL;
+		this.DJIGDOEEPEB = DJIGDOEEPEB;
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(DJIGDOEEPEB.JIKLFKMPINJ);
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.PLFANNNABBO(DJIGDOEEPEB.GKGCJCCEELN);
+		BDOHHLOOFPP.SetBool("Bool", IGEOKNILOCF());
+		int num = MonoSingleton<LobbyHelper>.IMEHFOJFKKB.RoomMgr.LEFFGHLJIFD(DJIGDOEEPEB.ELICMKOKKFL, PGLMLJODELL.ONFNKGIOIAH, FGGOFDJBDKM);
+		NDKDJMEBOGA.KJKHOEOBEPE(num == 1);
+		HDNOCBKKKCH.KJKHOEOBEPE(num == 2);
+		OPMCAAFEACI.KJKHOEOBEPE(num == 3);
+		FBDPGDOINDK(PGLMLJODELL);
+	}
+
+	private void FBDPGDOINDK(LEHLFIHMDPK PGLMLJODELL)
+	{
+		Vector3 vector = Vector3.zero;
+		if (PGLMLJODELL.ABGFDLPPOAA != null && PGLMLJODELL.ABGFDLPPOAA.Count >= 3)
+		{
+			vector = new Vector3((float)PGLMLJODELL.ABGFDLPPOAA[0], (float)PGLMLJODELL.ABGFDLPPOAA[1], (float)PGLMLJODELL.ABGFDLPPOAA[2]);
+		}
+		if (PGLMLJODELL.JOFIAMOEKMI == 1)
+		{
+			if (MonoSingleton<LobbyHelper>.IMEHFOJFKKB.LobbySceneManager.AGNCCFGDBEO(PGLMLJODELL.ONFNKGIOIAH, out var OPADFCOKLIM, out var _, out var _))
+			{
+				Vector3 localPosition = ENFOKJHHGFG.CDJLIEIAHHN(OPADFCOKLIM + vector);
+				IIOABMACGMK.gameObject.transform.localPosition = localPosition;
+			}
+			else
+			{
+				IIOABMACGMK.gameObject.transform.localPosition = new Vector3(-10000f, 0f, 0f);
+				LoggerHelper.Error($"UILobbyMapMarkFurnitureItem.SetPos: furnitureData.load_type == 1, but can't find position.   furnitureId:{PGLMLJODELL.ONFNKGIOIAH}");
+			}
+		}
+		else if (PGLMLJODELL.JOFIAMOEKMI == 2)
+		{
+			Vector3 localPosition2 = ENFOKJHHGFG.CDJLIEIAHHN(PGLMLJODELL.KHIIAHDOGJN + vector);
+			IIOABMACGMK.gameObject.transform.localPosition = localPosition2;
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+		if (IDJOLHPECMD)
+		{
+			BDOHHLOOFPP.SetBool("Bool", IGEOKNILOCF());
+		}
+	}
+
+	public EHICFAOCJFK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

@@ -1,0 +1,4 @@
+public interface BJEOFGHJCEK
+{
+	bool DJLLEMPHECB(LBKKHNNMJKE DKJBMMPBHIL, out int PLOJGEPEHHL);
+}

@@ -1,0 +1,8 @@
+public struct NAHLGKKKDBC
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG NEIIOJNAIDB;
+
+	public bool IKDIMBFOGNN;
+}

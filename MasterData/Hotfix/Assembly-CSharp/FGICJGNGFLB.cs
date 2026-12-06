@@ -1,0 +1,10 @@
+public interface FGICJGNGFLB
+{
+	bool FEDNPAPIMFJ();
+
+	void GGMBBFPLMHH();
+
+	void HAPEFBNPIIL();
+
+	EAHFCLCHNPL.PDGBGJBODJB IBAJPAAAHLK();
+}

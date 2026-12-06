@@ -1,0 +1,14 @@
+public struct DFPFEMMGEKP
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int KBNKFGLPKGM;
+
+	public ulong NFFKJPBFJEF;
+
+	public bool KGNHMMBIPBI;
+
+	public OGLGGHCHOLG GGDCDLDLNBM;
+
+	public OGLGGHCHOLG HPHEGMDJAEG;
+}

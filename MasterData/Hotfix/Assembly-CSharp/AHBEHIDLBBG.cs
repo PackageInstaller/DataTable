@@ -1,0 +1,60 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AHBEHIDLBBG
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text JLANDIPLNBF;
+
+	private GFButton MFOACPGPPMN;
+
+	private RectTransform AKKAKMDIPAL;
+
+	private RectTransform BPANIINPJPH;
+
+	private Text AMHHMNFIFPI;
+
+	public void PKBKGFGNFBL(string CKDEHPPKOEB, bool MKGPFBGKACG)
+	{
+		JLANDIPLNBF.text = CKDEHPPKOEB;
+		AMHHMNFIFPI.text = CKDEHPPKOEB;
+		AKKAKMDIPAL.KJKHOEOBEPE(MKGPFBGKACG);
+		BPANIINPJPH.KJKHOEOBEPE(!MKGPFBGKACG);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public AHBEHIDLBBG(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(MFOACPGPPMN).onClick = DPPLMCHMJPC;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JLANDIPLNBF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Info");
+		MFOACPGPPMN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Goto");
+		AKKAKMDIPAL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_BtnGoto");
+		BPANIINPJPH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Unfinish");
+		AMHHMNFIFPI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_InfoUnfinish");
+	}
+
+	private void DPPLMCHMJPC(GameObject ILBHDFODPJI)
+	{
+		Singleton<LMAIIFAKIDH>.Instance.NMDAGHONNOA(LGNBOLHDHNC: false);
+	}
+}

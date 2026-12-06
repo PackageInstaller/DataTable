@@ -1,0 +1,23 @@
+public class JOFLICKAFED : LKKKBFECFAN
+{
+	public POBFEFOLLCG OJKMOLNEDOL;
+
+	public HFHNMKGMMKO DGMFPAGGODN;
+
+	public new uint GPNEDNDNELJ;
+
+	public uint OBABGIKACIM;
+
+	public string MICHINNMLPB()
+	{
+		if (CEGOMBCLFEM is MEEEMHEENFP mEEEMHEENFP)
+		{
+			return mEEEMHEENFP.GEPGONNMGBP;
+		}
+		if (CEGOMBCLFEM is MEOGIPNKJPL mEOGIPNKJPL)
+		{
+			return mEOGIPNKJPL.GEPGONNMGBP;
+		}
+		return null;
+	}
+}

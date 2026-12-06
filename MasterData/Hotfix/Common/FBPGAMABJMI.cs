@@ -1,0 +1,4 @@
+public struct FBPGAMABJMI
+{
+	public PEACGNJNGHH NDLNINNCHLP;
+}

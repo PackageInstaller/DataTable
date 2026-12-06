@@ -1,0 +1,47 @@
+using UnityEngine;
+
+public class KGMJOKIKPCF : global::JKIGNGNOBFA<FCIGPKCLNBF>
+{
+	public override void IABMEGMKBPA(GameObject CEJGAEIIGFI)
+	{
+		base.IABMEGMKBPA(CEJGAEIIGFI);
+		if (!MNEODOOAINF.JKJPIGNMGBG)
+		{
+			OBOONDNMPED<BANFLEDFJFA>(KGDGBDKJEBD);
+		}
+	}
+
+	public KGMJOKIKPCF()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Metadata token must be either a methoddef, memberref or methodspec*/;
+	}
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<FCIGPKCLNBF> FFFGAJGEOLP, global::LKIEDBJHDOG<FCIGPKCLNBF> PPDCFMMNJGJ)
+	{
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+		MNEODOOAINF.MPBOPJDLGDP(ECACABAAFDJ: false);
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<FCIGPKCLNBF> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		MNEODOOAINF.ANGCMEMJBKO(GJNDCOKIPLN: false);
+		Sprite iFECOKPIPNB = APCFNMEIDEM.COHKDDICLKA("Es_Attack_Throwing");
+		MNEODOOAINF.EGLJGOFGGEE(iFECOKPIPNB);
+		MNEODOOAINF.MPBOPJDLGDP(ECACABAAFDJ: true);
+		MNEODOOAINF.HAKNGKCHMOO(GOPNNFAAGIA.Throw);
+	}
+
+	public override void LFOBCGNGCPB(GameObject PJIBLJBPEAO)
+	{
+		base.LFOBCGNGCPB(PJIBLJBPEAO);
+		if (!MNEODOOAINF.JKJPIGNMGBG)
+		{
+			DMAIBPDOCDD.NCNAIGCOEIB.GFNAAIIAOCK.BLMJNLLLNMN.AKMPDFEDDDN.PNBKEKBEALL();
+		}
+	}
+}

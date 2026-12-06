@@ -1,0 +1,23 @@
+using System;
+using UnityEngine;
+
+public interface BBFBHIADINL
+{
+	GameObject LLJMDMEOLKJ { get; }
+
+	void DMAAPFIIJJJ(bool FJMLGHGOJAE);
+
+	void EPAEMFLAKDN();
+
+	void JMKFLBPPBNB(IBNILFHKEHK CMGLDOCGDEA, float FBCEBIKDDKE = 0f);
+
+	void BABMPDNKPJF(bool JLDANEKNAAH);
+
+	void JFDGPGHLCKL(Action JJKNCOLEFOO);
+
+	void FAGHHFMMNLH(JJCGKDIIFDG CJDHCHDNDEG);
+
+	void EKELMLFAEFL();
+
+	void FANBMNGPLKC();
+}

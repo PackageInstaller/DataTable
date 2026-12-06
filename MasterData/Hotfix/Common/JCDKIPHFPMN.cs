@@ -1,0 +1,4 @@
+internal interface JCDKIPHFPMN
+{
+	void DGFCIHCNDKP(LAEBHMIKPNN JMHLCEFOIAN);
+}

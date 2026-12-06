@@ -1,0 +1,75 @@
+using System;
+using System.Runtime.CompilerServices;
+
+internal class EBFALLIPJPL
+{
+	[AKKEFECJKHH]
+	private GPKIMAMMMGP ILDLFAHFCAK;
+
+	[AKKEFECJKHH]
+	private OACAOMJPMFG EPINECLLGOI;
+
+	[AKKEFECJKHH]
+	private object[] PGDBJCFMLML;
+
+	[AKKEFECJKHH]
+	private object[] BMCIKIHHDNF;
+
+	[CompilerGenerated]
+	private LHKFBABNPMG JADPOIBIFAB__BackingField;
+
+	public LHKFBABNPMG IACDBJHPKJD
+	{
+		[CompilerGenerated]
+		get
+		{
+			return JADPOIBIFAB__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			JADPOIBIFAB__BackingField = value;
+		}
+	}
+
+	internal void IIIMPDJCLFC(IBCGBHJGJNA.CDGFHJGMBCM.DANIDBDNDKB DCNCKLOKFJM)
+	{
+		if (EPINECLLGOI != null)
+		{
+			EPINECLLGOI.IIIMPDJCLFC(DCNCKLOKFJM, PGDBJCFMLML, BMCIKIHHDNF);
+			IACDBJHPKJD = EPINECLLGOI.IACDBJHPKJD;
+		}
+		if (IACDBJHPKJD == LHKFBABNPMG.State_None)
+		{
+			ILDLFAHFCAK.IIIMPDJCLFC(DCNCKLOKFJM, PGDBJCFMLML, BMCIKIHHDNF);
+			IACDBJHPKJD = ILDLFAHFCAK.IACDBJHPKJD;
+		}
+	}
+
+	public EBFALLIPJPL()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xAA*/;
+	}
+
+	public void JHDJLCKFCHP(DDHFNMNJJGP ENLGEOBCHGM, IBCGBHJGJNA.CDGFHJGMBCM HLIPHBIPNJE)
+	{
+		ILDLFAHFCAK = new GPKIMAMMMGP();
+		EPINECLLGOI = new OACAOMJPMFG();
+		PGDBJCFMLML = new object[1] { HLIPHBIPNJE.NJDAJFIOLKD };
+		BMCIKIHHDNF = new object[2] { HLIPHBIPNJE.NJDAJFIOLKD, 0 };
+		CNPFPMPDOAM dataById = LKPKEOCIFAI.PDDAFNFGDFP.GetDataById(ENLGEOBCHGM.PAPJDGEPNMB);
+		if (dataById != null)
+		{
+			Type typeFromHandle = typeof(IBCGBHJGJNA.CDGFHJGMBCM.PLJELMFFMNC);
+			ILDLFAHFCAK.JHDJLCKFCHP(dataById.FJPEDDJOIPP, ENLGEOBCHGM.JJJJFNFNCAI, dataById.PJEELIDHJJM, dataById.JHPDKJJONBK, typeFromHandle);
+			if (dataById.BKIJNPPAFJI != null)
+			{
+				EPINECLLGOI.JHDJLCKFCHP(dataById.BKIJNPPAFJI, ENLGEOBCHGM.DEMAMHKHAHJ, dataById.NGJHKKNDJKO, dataById.FNGFFCAAIPC, typeFromHandle);
+			}
+		}
+	}
+}

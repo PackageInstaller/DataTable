@@ -1,0 +1,12 @@
+public class OGEENFDMLCM
+{
+	public readonly int KKGEHCPMFDC;
+
+	public readonly int DKHBOGAMFFE;
+
+	public OGEENFDMLCM(int IEELGIJIDAL, int CPGODOAFLFF)
+	{
+		KKGEHCPMFDC = IEELGIJIDAL;
+		DKHBOGAMFFE = CPGODOAFLFF;
+	}
+}

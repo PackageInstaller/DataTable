@@ -1,0 +1,25 @@
+public enum PLKEMDLEAEJ
+{
+	All = 0,
+	GunUpgrade = 1,
+	GunClassUpdate = 2,
+	GunTalentLvUp = 3,
+	TalentSkillItemBelong = 4,
+	WeaponBelong = 5,
+	WeaponBreak = 6,
+	WeaponModBelong = 7,
+	WeaponModPolarization = 8,
+	GunClothes = 9,
+	WeaponSkin = 10,
+	PlayerInfo = 11,
+	GunSkinPart = 12,
+	ChatNewMsg = 13,
+	DormVow = 14,
+	DrinkNotice = 15,
+	DinnerNotice = 16,
+	SupportNew = 17,
+	SupportBaseChip = 18,
+	SupportCoreChip = 19,
+	SupportCoreChipBreak = 20,
+	Max = 63
+}

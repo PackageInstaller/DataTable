@@ -1,0 +1,8 @@
+public interface IPFJFMHMHID
+{
+	void OAEOOCICFFD(long EAFLHPHKJIA);
+
+	void CKHLBOMHBPH();
+
+	bool GNNGCDDHJEC(string JJHIEGJDPCP, long IMBDBDFDNLH);
+}

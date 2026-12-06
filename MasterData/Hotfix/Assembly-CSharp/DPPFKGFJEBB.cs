@@ -1,0 +1,12 @@
+public class DPPFKGFJEBB
+{
+	public uint DJNFMGONDPM;
+
+	public uint KDABBICNPDJ;
+
+	public DPPFKGFJEBB(uint ALGICAGLJKD, uint DNFIFPEJNHB)
+	{
+		DJNFMGONDPM = ALGICAGLJKD;
+		KDABBICNPDJ = DNFIFPEJNHB;
+	}
+}

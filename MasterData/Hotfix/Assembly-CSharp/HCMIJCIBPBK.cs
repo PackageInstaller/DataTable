@@ -1,0 +1,110 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class HCMIJCIBPBK
+{
+	private JLLONHJGFDF LIOHKJBACCJ;
+
+	private LEOPJOLBPGC FBBPJIHGFCC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image BKIONMAOIGH;
+
+	private RectTransform KNHCHBNEDKL;
+
+	private Image GBPKIOJKBPO;
+
+	public Color PKBKGFGNFBL(JLLONHJGFDF ACCPPFCJFKG)
+	{
+		LIOHKJBACCJ = ACCPPFCJFKG;
+		Color color = JAIIJHEMOBD.BEFNLPLJIAI;
+		float z = 0f;
+		switch (ACCPPFCJFKG)
+		{
+		case JLLONHJGFDF.Up:
+			color = JAIIJHEMOBD.OOMNGHLFLPB;
+			z = 90f;
+			break;
+		case JLLONHJGFDF.Down:
+			color = JAIIJHEMOBD.PEMGJJNEAMH;
+			z = 270f;
+			break;
+		case JLLONHJGFDF.Left:
+			color = JAIIJHEMOBD.JDKIBIIPHBE;
+			z = 180f;
+			break;
+		case JLLONHJGFDF.Right:
+			color = JAIIJHEMOBD.KLHNMMLDFIK;
+			z = 0f;
+			break;
+		}
+		BKIONMAOIGH.transform.localEulerAngles = new Vector3(0f, 0f, z);
+		JPCGHHNPHHB(color);
+		CLEAMLFENID(color);
+		KDGPLBMJDCD(NECKPKCEBJM: false);
+		return color;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+		FBBPJIHGFCC?.AGHHMENBCAK(IDJOLHPECMD);
+	}
+
+	private void JPCGHHNPHHB(Color DEMILDDLMBN)
+	{
+		GBPKIOJKBPO.color = DEMILDDLMBN;
+	}
+
+	private void CLEAMLFENID(Color DEMILDDLMBN)
+	{
+		FBBPJIHGFCC?.CLEAMLFENID(DEMILDDLMBN);
+	}
+
+	public void HHJFKIFEALP(bool FJLFIANPFOD = true)
+	{
+		Color bEFNLPLJIAI = JAIIJHEMOBD.BEFNLPLJIAI;
+		JPCGHHNPHHB(bEFNLPLJIAI);
+		if (FJLFIANPFOD)
+		{
+			KDGPLBMJDCD(NECKPKCEBJM: true);
+		}
+	}
+
+	public HCMIJCIBPBK(Transform IIHMKDNGOAA, Transform BMKNOJJDKFI = null)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		if ((bool)BMKNOJJDKFI)
+		{
+			FBBPJIHGFCC = new LEOPJOLBPGC(BMKNOJJDKFI);
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BKIONMAOIGH = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Arrow");
+		KNHCHBNEDKL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgHL");
+		GBPKIOJKBPO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Bg");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void KDGPLBMJDCD(bool NECKPKCEBJM)
+	{
+		KNHCHBNEDKL.gameObject.JMHGAPHAOEO(NECKPKCEBJM);
+		FBBPJIHGFCC?.GJJFNPMNKGG(NECKPKCEBJM);
+	}
+
+	public void GGMBBFPLMHH()
+	{
+		PKBKGFGNFBL(LIOHKJBACCJ);
+	}
+}

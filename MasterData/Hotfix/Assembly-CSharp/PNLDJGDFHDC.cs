@@ -1,0 +1,8 @@
+public interface PNLDJGDFHDC
+{
+	void KGMHJINBNED();
+
+	bool KIOGBHNNFGI(uint PAPNJOHELJJ);
+
+	void LFKFHDEHDAP(uint PAPNJOHELJJ);
+}

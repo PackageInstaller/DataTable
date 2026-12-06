@@ -1,0 +1,61 @@
+using System;
+using UnityEngine;
+
+public sealed class OJNPCODNKEE : GLADPLIGBDG
+{
+	private readonly float PLNBBDBPFCI;
+
+	private readonly float EEPPPJMDKMP;
+
+	private readonly int FEPHGAINBDK;
+
+	private readonly GKLICMGGPHN ECAEGDAEHMG;
+
+	private int NKECONKLHPB;
+
+	public override CNEANJAGBHH PGLFKGMIOIB
+	{
+		get
+		{
+			/*Error: Method body consists only of 'ret', but nothing is being returned. Decompiled assembly might be a reference assembly.*/;
+		}
+	}
+
+	protected override void NNHHLNDPHAK()
+	{
+		DMAIBPDOCDD.DDIEJIKCEEN?.ALBOEOKJPNL.MODICEEOPPK(KDAPEBLJJDP);
+	}
+
+	protected override void FLDFEHBAFLL()
+	{
+		DMAIBPDOCDD.DDIEJIKCEEN?.ALBOEOKJPNL.BKLNOBHICGJ(KDAPEBLJJDP);
+	}
+
+	public OJNPCODNKEE(float KKLLNAOJDIL, int GEHEJEKGCGI, GKLICMGGPHN EPNAJOFADGP, Action JJKNCOLEFOO)
+		: base(JJKNCOLEFOO)
+	{
+		PLNBBDBPFCI = Mathf.Max(0f, KKLLNAOJDIL);
+		EEPPPJMDKMP = PLNBBDBPFCI * PLNBBDBPFCI;
+		FEPHGAINBDK = Mathf.Max(1, GEHEJEKGCGI);
+		ECAEGDAEHMG = EPNAJOFADGP;
+	}
+
+	private void KDAPEBLJJDP(NOIBENINIII BDMJAHKAFJH)
+	{
+		if (!JLLNDKCPGDC || BDMJAHKAFJH == null || BDMJAHKAFJH == DNCPDCJEAIG || DNCPDCJEAIG == null || DNCPDCJEAIG.COAJIAIFHLN == null || BDMJAHKAFJH.COAJIAIFHLN == null || (BDMJAHKAFJH.COAJIAIFHLN.NNIKPDKALCI - DNCPDCJEAIG.COAJIAIFHLN.NNIKPDKALCI).sqrMagnitude > EEPPPJMDKMP)
+		{
+			return;
+		}
+		uint eOIDFOCBBEJ = DNCPDCJEAIG.GMFACDDDBBA?.PMNKNAAFMAO ?? 0;
+		uint kPBDHGCCCKP = BDMJAHKAFJH.GMFACDDDBBA?.PMNKNAAFMAO ?? 0;
+		if (DMAIBPDOCDD.GAFFGBIKDFN.KJEDELDAEMA(eOIDFOCBBEJ, kPBDHGCCCKP) == ECAEGDAEHMG)
+		{
+			NKECONKLHPB++;
+			if (NKECONKLHPB >= FEPHGAINBDK)
+			{
+				NKECONKLHPB = 0;
+				GCCONEJODBG();
+			}
+		}
+	}
+}

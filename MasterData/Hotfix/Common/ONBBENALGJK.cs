@@ -1,0 +1,28 @@
+public struct ONBBENALGJK
+{
+	public OGLGGHCHOLG EMELMHEJHPF;
+
+	public OGLGGHCHOLG HHCCPINIOMA;
+
+	public int EIJECAKIIIM;
+
+	public uint FHLLOFEAJDN;
+
+	public uint OIPFDKCAJGA;
+
+	public bool KEKHKGPBCIJ;
+
+	public uint IKFEJIEOGIP;
+
+	public uint CPCCPIAMHLK;
+
+	public uint BOFNDDFNGMD;
+
+	public OGLGGHCHOLG CHENDFHAIIL;
+
+	public OGLGGHCHOLG KHPLPJKICCD;
+
+	public OGLGGHCHOLG JKOHLEAJKCF;
+
+	public uint JIHLMKLGILI;
+}

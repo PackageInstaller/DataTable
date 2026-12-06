@@ -1,0 +1,55 @@
+using Google.Protobuf.Reflection;
+
+public enum AOHIDBHLLJC
+{
+	[OriginalName("SystemClickActionType_none")]
+	None,
+	[OriginalName("gun_level_up")]
+	GunLevelUp,
+	[OriginalName("gun_break_up")]
+	GunBreakUp,
+	[OriginalName("weapon_level_up")]
+	WeaponLevelUp,
+	[OriginalName("weapon_break_up")]
+	WeaponBreakUp,
+	[OriginalName("enter_story_stage")]
+	EnterStoryStage,
+	[OriginalName("click_play_avg")]
+	ClickPlayAvg,
+	[OriginalName("gacha")]
+	Gacha,
+	[OriginalName("get_newbie_reward")]
+	GetNewbieReward,
+	[OriginalName("weapon_fine_tuning")]
+	WeaponFineTuning,
+	[OriginalName("weapon_cus_tuning")]
+	WeaponCusTuning,
+	[OriginalName("gun_talent")]
+	GunTalent,
+	[OriginalName("make_carrier_card")]
+	MakeCarrierCard,
+	[OriginalName("click_UI")]
+	ClickUi,
+	[OriginalName("get_daily_reward")]
+	GetDailyReward,
+	[OriginalName("lobby_build")]
+	LobbyBuild,
+	[OriginalName("lobby_furniture_outfit_buy")]
+	LobbyFurnitureOutfitBuy,
+	[OriginalName("lobby_furniture_outfit_set")]
+	LobbyFurnitureOutfitSet,
+	[OriginalName("lobby_gun_edit")]
+	LobbyGunEdit,
+	[OriginalName("lobby_weekly_reward")]
+	LobbyWeeklyReward,
+	[OriginalName("click_blank_area")]
+	ClickBlankArea,
+	[OriginalName("close_UI")]
+	CloseUi,
+	[OriginalName("lobby_build_sp")]
+	LobbyBuildSp,
+	[OriginalName("es_item_get")]
+	EsItemGet,
+	[OriginalName("es_quest_complete")]
+	EsQuestComplete
+}

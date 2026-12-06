@@ -1,0 +1,6 @@
+internal readonly struct LECLJLKNHJI(GHCJGELIJML BBBCBJOMFIE, int OFEAMDIDEMG)
+{
+	public readonly GHCJGELIJML LDAEOACEHHM = BBBCBJOMFIE;
+
+	public readonly int GMMDDKGEFAI = OFEAMDIDEMG;
+}

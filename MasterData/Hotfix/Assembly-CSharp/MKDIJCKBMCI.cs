@@ -1,0 +1,79 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MKDIJCKBMCI
+{
+	private Action CLBLKEGJNCF;
+
+	public string HFDHDIBNAFI = "Assets/_UI/UIRes/Atlas/Lobby/Icon_Lobby_Enter_Bg.png";
+
+	public string BCACBNMIDEP = "Assets/_UI/UIRes/Atlas/Lobby/Icon_Lobby_Enter_Sticker.png";
+
+	public string AFIHAMLCCCN = "Assets/_UI/UIRes/Atlas/Lobby/Icon_Lobby_Enter_Ornament.png";
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text LDIMAGLOLCN;
+
+	private Image LMOJAIEHJMC;
+
+	private GFButton OOKNKAIMDGM;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		LDIMAGLOLCN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Text");
+		LMOJAIEHJMC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_ImgIcon");
+		OOKNKAIMDGM = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_LobbyEditFunctionEnterItem");
+	}
+
+	public void KAIHDIGCGBC(KMFKCCJAFAP.AKIJNCNPJOJ AFEAMMBONAC, Action FAPMMFAGJFE)
+	{
+		switch (AFEAMMBONAC)
+		{
+		case KMFKCCJAFAP.AKIJNCNPJOJ.Sticker:
+			LDIMAGLOLCN.text = HOMJKCMHFCE.OEFJKLGKDEC(801801);
+			LMOJAIEHJMC.NOKAKOLECDM(APCFNMEIDEM.FMDKIMCMDMB(BCACBNMIDEP));
+			break;
+		case KMFKCCJAFAP.AKIJNCNPJOJ.Ornament:
+			LDIMAGLOLCN.text = HOMJKCMHFCE.OEFJKLGKDEC(801803);
+			LMOJAIEHJMC.NOKAKOLECDM(APCFNMEIDEM.FMDKIMCMDMB(AFIHAMLCCCN));
+			break;
+		case KMFKCCJAFAP.AKIJNCNPJOJ.Bg:
+			LDIMAGLOLCN.text = HOMJKCMHFCE.OEFJKLGKDEC(801802);
+			LMOJAIEHJMC.NOKAKOLECDM(APCFNMEIDEM.FMDKIMCMDMB(HFDHDIBNAFI));
+			break;
+		}
+		CLBLKEGJNCF = FAPMMFAGJFE;
+		OOKNKAIMDGM.ABKMCKCGHPF(FDLJOFLLPCM);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void OnSelect(bool GFDABLKFBKG)
+	{
+		OOKNKAIMDGM.interactable = !GFDABLKFBKG;
+	}
+
+	private void FDLJOFLLPCM()
+	{
+		CLBLKEGJNCF?.Invoke();
+	}
+
+	public MKDIJCKBMCI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

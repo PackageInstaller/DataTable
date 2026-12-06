@@ -1,0 +1,267 @@
+using System.Collections.Generic;
+using GF2.Battle.Meta;
+using GF2.Data;
+
+public class JECKHIGNGIM : HLKACLLOALA
+{
+	private GEDOJPFMCMG CBIJMMCFJHF;
+
+	private PCODPEIDJAH MJIOEDAMNJH;
+
+	public override HHKDFLPHHAJ HHKDFLPHHAJ
+	{
+		get
+		{
+			if (CBIJMMCFJHF is HPHKNEEAIHA hPHKNEEAIHA)
+			{
+				return hPHKNEEAIHA.HHKDFLPHHAJ;
+			}
+			return null;
+		}
+	}
+
+	public override string MOLMKCBPIAH
+	{
+		get
+		{
+			if (CBIJMMCFJHF is MJDGGFCLNLM || CBIJMMCFJHF is JLHMKBPLDGB || CBIJMMCFJHF is OAPGPFCGHPA)
+			{
+				string text = HHKDFLPHHAJ.IAELMNIGCLG;
+				if (MFOJJCADFLK.FNGCCMMKDEK(text))
+				{
+					return "";
+				}
+				return text;
+			}
+			return CBIJMMCFJHF.BOJNNPENBGF.HEAKDELLBPK;
+		}
+	}
+
+	public override List<int> EFGPFIDHMIO
+	{
+		get
+		{
+			if (CBIJMMCFJHF is IMIPKEGHHMP)
+			{
+				return FKMFKJHEBJL.BPFEGBLBAOL(MJIOEDAMNJH.EFGPFIDHMIO);
+			}
+			if (CBIJMMCFJHF is MJDGGFCLNLM mJDGGFCLNLM)
+			{
+				DGAGCDIJHME.ONJMADNODMM fMJJCMPPEDI = new DGAGCDIJHME.ONJMADNODMM
+				{
+					CBLHHMLLKCE = mJDGGFCLNLM.CBLHHMLLKCE,
+					DEGIHLKPONG = mJDGGFCLNLM.DEGIHLKPONG,
+					MPNPDDJICHI = (int)LCJGEJKPIFD.BJHIGAPDGBP
+				};
+				int PHKIHNGFFMD = 0;
+				int DKEAKCEHBDF = 0;
+				DGAGCDIJHME.AOLHCJJKHBA(fMJJCMPPEDI, ref PHKIHNGFFMD, ref DKEAKCEHBDF, out var _);
+				return DGAGCDIJHME.EOKLMPJCMEM(DKEAKCEHBDF);
+			}
+			if (CBIJMMCFJHF is BALGKLDJEIK bALGKLDJEIK)
+			{
+				return FKMFKJHEBJL.BPFEGBLBAOL(bALGKLDJEIK.HNOBDDMAMNP.EFGPFIDHMIO);
+			}
+			if (CBIJMMCFJHF is JLHMKBPLDGB || CBIJMMCFJHF is OAPGPFCGHPA)
+			{
+				return FKMFKJHEBJL.BPFEGBLBAOL(HHKDFLPHHAJ.EFGPFIDHMIO);
+			}
+			return null;
+		}
+	}
+
+	public override List<int> JFNKIECOFIL
+	{
+		get
+		{
+			if (CBIJMMCFJHF is IMIPKEGHHMP)
+			{
+				return FKMFKJHEBJL.IPPGDILDPGC(MJIOEDAMNJH.PEMGFIPJFAB);
+			}
+			if (CBIJMMCFJHF is MJDGGFCLNLM mJDGGFCLNLM)
+			{
+				DGAGCDIJHME.ONJMADNODMM fMJJCMPPEDI = new DGAGCDIJHME.ONJMADNODMM
+				{
+					CBLHHMLLKCE = mJDGGFCLNLM.CBLHHMLLKCE,
+					DEGIHLKPONG = mJDGGFCLNLM.DEGIHLKPONG,
+					MPNPDDJICHI = (int)LCJGEJKPIFD.BJHIGAPDGBP
+				};
+				int PHKIHNGFFMD = 0;
+				int DKEAKCEHBDF = 0;
+				DGAGCDIJHME.AOLHCJJKHBA(fMJJCMPPEDI, ref PHKIHNGFFMD, ref DKEAKCEHBDF, out var _);
+				return FKMFKJHEBJL.IPPGDILDPGC(PHKIHNGFFMD);
+			}
+			if (CBIJMMCFJHF is BALGKLDJEIK bALGKLDJEIK)
+			{
+				return FKMFKJHEBJL.IPPGDILDPGC(bALGKLDJEIK.HNOBDDMAMNP.PEMGFIPJFAB);
+			}
+			if (CBIJMMCFJHF is JLHMKBPLDGB || CBIJMMCFJHF is OAPGPFCGHPA)
+			{
+				return FKMFKJHEBJL.IPPGDILDPGC(HHKDFLPHHAJ.JFNKIECOFIL);
+			}
+			return null;
+		}
+	}
+
+	public override long IEBJBCIMBDM => CBIJMMCFJHF.GPNEDNDNELJ;
+
+	public override bool OCHJKPFNNCA
+	{
+		get
+		{
+			if (CBIJMMCFJHF != null)
+			{
+				return CBIJMMCFJHF.OCHJKPFNNCA;
+			}
+			return false;
+		}
+	}
+
+	public override bool LADOMFNPHAO => CBIJMMCFJHF.LADOMFNPHAO;
+
+	public override int BOLNHJPCGLC => CBIJMMCFJHF.BOLNHJPCGLC;
+
+	public override int GDINNFLFIBD => CBIJMMCFJHF.MDOEPDEILIN.JOKJKBCBJAG(DevelopProperty.ShieldHp, false);
+
+	public override int OEOOIJHDHDH => CBIJMMCFJHF.OEOOIJHDHDH;
+
+	public override int BDILEKECPDO => CBIJMMCFJHF.MDOEPDEILIN.JOKJKBCBJAG(DevelopProperty.WillValue, false);
+
+	public override int IHJPDFHFHHD => CBIJMMCFJHF.MDOEPDEILIN.JOKJKBCBJAG(DevelopProperty.MaxWillValue, false);
+
+	public override uint BCGPELFIKIG => CBIJMMCFJHF.BGNGHDPGLFL;
+
+	public override KIGIFPPMDJM LCJGEJKPIFD
+	{
+		get
+		{
+			if (CBIJMMCFJHF is MJDGGFCLNLM)
+			{
+				return LKPKEOCIFAI.BFMCMPGPCLP.GetDataById(CBIJMMCFJHF.MCGAGLHLLPG, ignoreEmpty: true);
+			}
+			return null;
+		}
+	}
+
+	public LPFKNBIDLKJ DBAHPPGCFBH => LKPKEOCIFAI.ILMNCICGOFK.GetDataById(CBIJMMCFJHF.MCGAGLHLLPG, ignoreEmpty: true);
+
+	public override StageSide HPMLIOLJFFH
+	{
+		get
+		{
+			if (/*Error near IL_0002: Stack underflow*/ > /*Error near IL_0002: Stack underflow*/)
+			{
+				/*Error: Invalid branch target*/;
+			}
+			/*Error near IL_0002: Unknown opcode: 0xB1*/;
+		}
+	}
+
+	public override StageSide ECPLMNIMDGH
+	{
+		get
+		{
+			if (/*Error near IL_0002: Stack underflow*/ > /*Error near IL_0002: Stack underflow*/)
+			{
+				/*Error: Invalid branch target*/;
+			}
+			/*Error near IL_0002: Unknown opcode: 0xB1*/;
+		}
+	}
+
+	public override IReadOnlyList<HKGPJAKNMDP> EPBFGENJKFI
+	{
+		get
+		{
+			if (CBIJMMCFJHF is HCMEGELGGDA)
+			{
+				return CBIJMMCFJHF.OCJLCBGAEFH();
+			}
+			return null;
+		}
+	}
+
+	public override bool OHAAPMNAEPF => CBIJMMCFJHF.OHAAPMNAEPF;
+
+	public override IReadOnlyList<FPJOLKOMCBK> DIKIAIPKKEG => CBIJMMCFJHF?.DIKIAIPKKEG;
+
+	public override uint HOHEFNPLCLH
+	{
+		get
+		{
+			if (CBIJMMCFJHF is HCMEGELGGDA hCMEGELGGDA)
+			{
+				if (hCMEGELGGDA.GOOJKACKHMK != null)
+				{
+					return hCMEGELGGDA.GOOJKACKHMK.HOHEFNPLCLH;
+				}
+				return 0u;
+			}
+			return 0u;
+		}
+	}
+
+	public override bool EDJCCEJHMCG => CBIJMMCFJHF.BOJNNPENBGF.HGNGACCPDEC;
+
+	public override bool HJFDHKHFPJJ => CBIJMMCFJHF.IPNFGGCODCH != 0;
+
+	public JECKHIGNGIM(GEDOJPFMCMG MJCGECFOFLP)
+	{
+		CBIJMMCFJHF = MJCGECFOFLP;
+		if (MJCGECFOFLP is IMIPKEGHHMP iMIPKEGHHMP)
+		{
+			if (iMIPKEGHHMP.EIJECAKIIIM == JJEJBKMAGPH.Preset)
+			{
+				HAGAKAADOFL dataById = LKPKEOCIFAI.CAAJLOFAKAH.GetDataById(iMIPKEGHHMP.OEJKOIFFFEK);
+				MJIOEDAMNJH = LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(dataById.PLGPDIPMBIF);
+			}
+			else
+			{
+				MJIOEDAMNJH = LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(iMIPKEGHHMP.MCGAGLHLLPG);
+			}
+		}
+	}
+
+	public override void FDCHEKJPFDJ(object IOJPEFJHEJM)
+	{
+		if (IOJPEFJHEJM is GEDOJPFMCMG cBIJMMCFJHF)
+		{
+			CBIJMMCFJHF = cBIJMMCFJHF;
+		}
+	}
+
+	public override int FPLEFDCHOFI()
+	{
+		return CBIJMMCFJHF.LMBCPBEHLAE();
+	}
+
+	public override int OCADDOIJBGM(PFFAKNLBFMI PAOHFLALJNF)
+	{
+		int IMBDBDFDNLH = 0;
+		CBIJMMCFJHF.GPJCCEENAEL(PAOHFLALJNF, out IMBDBDFDNLH, Unique.MEKONCAOKFG(0L), Unique.MEKONCAOKFG(0L));
+		return IMBDBDFDNLH;
+	}
+
+	public override int JNNLNPJEGON(OFGOLGMIBEG JBCELGIHLDJ)
+	{
+		if (JBCELGIHLDJ.DLGPCKOHPFI == AMEELOFALDJ.Element)
+		{
+			return CBIJMMCFJHF.BLHBMMEGEDA(JBCELGIHLDJ.BJHIGAPDGBP);
+		}
+		if (JBCELGIHLDJ.DLGPCKOHPFI == AMEELOFALDJ.Weapon)
+		{
+			return CBIJMMCFJHF.NEIPNDLJPIC(JBCELGIHLDJ.BJHIGAPDGBP);
+		}
+		return 0;
+	}
+
+	public override int KCDNHHPGFJC(DevelopProperty ADDHGEFIMJO, bool GMBJCDEDILC = false)
+	{
+		return CBIJMMCFJHF.JMJGDAGECHD(ADDHGEFIMJO, GMBJCDEDILC);
+	}
+
+	public override int DBOBMAGBKFF()
+	{
+		return CBIJMMCFJHF.PCDAKFAEODG();
+	}
+}

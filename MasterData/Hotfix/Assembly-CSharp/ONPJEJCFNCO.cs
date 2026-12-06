@@ -1,0 +1,30 @@
+using LogEngine;
+
+public static class ONPJEJCFNCO
+{
+	public static void NDBFAJKKLHK(this CDLDCDKPEIL KDGDMMJAFJI, object PGJKIKKCAPJ)
+	{
+		if (DebugCenter.Instance.FMHDOCKNKHF(EBCNKEFEGNE.TestDzOperation))
+		{
+			LoggerHelper.Error($"【{PGJKIKKCAPJ}】 type = {KDGDMMJAFJI.GetType()} CachesState = {KDGDMMJAFJI.IFACBHJPAGH} Version = {KDGDMMJAFJI.IAFJDOGNNLM}  ");
+		}
+	}
+
+	public static void NDBFAJKKLHK(this PMHMCBAEMPA FFGMMGJLELC, object PGJKIKKCAPJ)
+	{
+		if (DebugCenter.Instance.FMHDOCKNKHF(EBCNKEFEGNE.TestDzOperation))
+		{
+			LoggerHelper.Error($"【{PGJKIKKCAPJ}】 type = {FFGMMGJLELC.GetType()} state = {FFGMMGJLELC.BFNMHCFDELN} Version = {FFGMMGJLELC.IAFJDOGNNLM}  ");
+		}
+	}
+
+	public static bool OJOJMGFBPDA(this CDLDCDKPEIL KDGDMMJAFJI, BINMPMKIDCG CIKJEHLNBCI)
+	{
+		return KDGDMMJAFJI.IAFJDOGNNLM.DMJLOACCBPO(CIKJEHLNBCI);
+	}
+
+	public static bool OJOJMGFBPDA(this CDLDCDKPEIL KDGDMMJAFJI, PMHMCBAEMPA FFGMMGJLELC)
+	{
+		return KDGDMMJAFJI.IAFJDOGNNLM.DMJLOACCBPO(FFGMMGJLELC.IAFJDOGNNLM);
+	}
+}

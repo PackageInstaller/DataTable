@@ -1,0 +1,18 @@
+public interface JGEFLPEOMLG
+{
+	T IDLBIJPGCDD<T>() where T : NNPGLAJLNAD;
+
+	void MJKIKNPGPOG(string BJJOMCGHLOM);
+
+	void MCDGJKBJGGO();
+
+	void Update(float PHLIBECGKMO);
+
+	void EEDHLDFBAIG(NNPGLAJLNAD EKKHGACDHMG);
+
+	void LMGCDCNJKDJ(string BJJOMCGHLOM);
+
+	void KBIEPEIGKDF();
+
+	void BGEOHDGJPOC();
+}

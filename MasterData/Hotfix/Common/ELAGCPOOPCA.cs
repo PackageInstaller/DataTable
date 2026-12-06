@@ -1,0 +1,22 @@
+public struct ELAGCPOOPCA
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public uint HOHEFNPLCLH;
+
+	public OGLGGHCHOLG ADPPJJDOMLF;
+
+	public OGLGGHCHOLG KFNGLLJEPHM;
+
+	public uint CMNLKANEFNO;
+
+	public bool KMNBBJDOEHN;
+
+	public OGLGGHCHOLG MILIOOPIBKJ;
+
+	public uint AJBKNKILCPL;
+
+	public uint HOCDBFJEJJO;
+
+	public uint OMPKIALFHKL;
+}

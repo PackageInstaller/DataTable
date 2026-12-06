@@ -1,0 +1,34 @@
+public class JBKDGLDPJMI : ANKGNOJFCMD
+{
+	private int DLHJJPEMGOH;
+
+	private int JIGHLGLBOBD;
+
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		if (!(EBMBKEMFICN is OCGAJBLMNAC))
+		{
+			return false;
+		}
+		if (EBMBKEMFICN.MLKOGLOMDBP == 1 && DLHJJPEMGOH == 0)
+		{
+			return false;
+		}
+		if (JIGHLGLBOBD == 0)
+		{
+			return true;
+		}
+		if (EBMBKEMFICN.IBNMGALKKCO == JIGHLGLBOBD)
+		{
+			return true;
+		}
+		return false;
+	}
+
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		base.DBLNKDNPLBF(LJMABNJLPNL);
+		DLHJJPEMGOH = LJMABNJLPNL.JMLFEOIBMOF.BGEHJPHGIKO();
+		JIGHLGLBOBD = LJMABNJLPNL.BDBBDGIFGAD.BGEHJPHGIKO();
+	}
+}

@@ -1,0 +1,8 @@
+public interface FHEHGENJBOA
+{
+	void PADJHECFOCO(bool BBFPEDOOKGC = false);
+
+	void NJKDEGHNFEJ(COGIONIMADL GMGPMCNGMBJ);
+
+	void FANGKENIJCK();
+}

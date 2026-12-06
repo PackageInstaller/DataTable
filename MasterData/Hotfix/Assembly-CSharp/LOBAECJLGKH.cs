@@ -1,0 +1,8 @@
+public interface LOBAECJLGKH
+{
+	bool IFCHGHOONKM(uint MOFINOEMDNB, uint DHIALHLNLFH);
+
+	void HLHCCPFOKEO(uint MOFINOEMDNB, uint DHIALHLNLFH);
+
+	void KGMHJINBNED();
+}

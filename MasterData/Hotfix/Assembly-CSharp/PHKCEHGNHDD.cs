@@ -1,0 +1,50 @@
+using UI.UIGizmos.uHyperTextExtensions;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PHKCEHGNHDD
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private ScrollListChild KEILFBCMOPK;
+
+	private UIRichText IKJBHMPEFEE;
+
+	public void PKBKGFGNFBL(uint CKAPODJLBBL)
+	{
+		KFFHFBDADEM dataById = LKPKEOCIFAI.GEJHFGBDAHK.GetDataById(CKAPODJLBBL);
+		AIDOIOPOLOD dataById2 = LKPKEOCIFAI.FJHDBJPCAKL.GetDataById(dataById.LLKLNEIEIJE);
+		DCLHIBHKHKB.text = dataById2.EDNDKJEHOFC.EFBNCCHMFCE;
+		IKJBHMPEFEE.text = dataById2.BFMLOLHOLPC.EFBNCCHMFCE;
+		KEILFBCMOPK.PNIJEOPHBEE();
+		new CEJMNIIBLGD(KEILFBCMOPK.JBJILGPFMHJ()).PKBKGFGNFBL(dataById);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		KEILFBCMOPK = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_BlessItem");
+		IKJBHMPEFEE = EBPOFLJGDIC.GMBACJEEACH<UIRichText>("mUIRichText_Text_Des");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public PHKCEHGNHDD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

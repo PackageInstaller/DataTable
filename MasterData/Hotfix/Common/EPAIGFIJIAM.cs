@@ -1,0 +1,6 @@
+public struct EPAIGFIJIAM
+{
+	public BMONOANPHPA NDLNINNCHLP;
+
+	public OGLGGHCHOLG AMJHBMLOHAO;
+}

@@ -1,0 +1,165 @@
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.AI;
+
+public sealed class MHACDLEBAIG
+{
+	private NavMeshPath BKHPAEGOJDF = new NavMeshPath();
+
+	private NavMeshPath HBKKIMOBBIG = new NavMeshPath();
+
+	private readonly EPGNJJAKPEI PKKMKBOPLHI = new EPGNJJAKPEI();
+
+	private int GLJCCEBHDLE;
+
+	[CompilerGenerated]
+	private int MPKMAFKELAH__BackingField;
+
+	public int GCNCLAOACGJ
+	{
+		[CompilerGenerated]
+		get
+		{
+			return MPKMAFKELAH__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			MPKMAFKELAH__BackingField = value;
+		}
+	}
+
+	public static bool DMJLPMDEEKI(NavMeshPathStatus PNOBDELEFLA, bool FGBDGKPKGMO)
+	{
+		return (PNOBDELEFLA == NavMeshPathStatus.PathComplete) | FGBDGKPKGMO;
+	}
+
+	public bool PHKHPEGALFL(EEPFACLAADJ PCINPFGPMMK, Vector3 GCFCLEFECKI, bool FGBDGKPKGMO, PKANBNGCLPO OMPIOBHIOPO, out LIIBHJENOMI OBEPKIONOOC, out NavMeshPathStatus KBGAABJIOLP)
+	{
+		Vector3 cONEILLICCH = PCINPFGPMMK?.MCHLOJKMMPI().FDFBPKHMIEE ?? Vector3.zero;
+		return PHKHPEGALFL(PCINPFGPMMK, cONEILLICCH, GCFCLEFECKI, FGBDGKPKGMO, OMPIOBHIOPO, out OBEPKIONOOC, out KBGAABJIOLP);
+	}
+
+	private Vector3? MMMJIBKOKLK(NavMeshPathStatus PKLHLHFFCLD)
+	{
+		if (PKLHLHFFCLD != NavMeshPathStatus.PathPartial)
+		{
+			return null;
+		}
+		Vector3[] corners = HBKKIMOBBIG.corners;
+		if (corners == null || corners.Length == 0)
+		{
+			return null;
+		}
+		return corners[corners.Length - 1];
+	}
+
+	public bool PHKHPEGALFL(AALDJFEKHMN BCEIOAPBEGC, Vector3 CONEILLICCH, Vector3 GCFCLEFECKI, bool FGBDGKPKGMO, PKANBNGCLPO OMPIOBHIOPO, out LIIBHJENOMI OBEPKIONOOC, out NavMeshPathStatus KBGAABJIOLP, CGPKHKENIJG DDFDNPNKPHO = null, bool EPFGMBGFDMK = true, int BEDCEBOLBLP = 128)
+	{
+		OBEPKIONOOC = default;
+		KBGAABJIOLP = NavMeshPathStatus.PathInvalid;
+		GCNCLAOACGJ = 0;
+		GLJCCEBHDLE = Mathf.Max(0, BEDCEBOLBLP);
+		if (BCEIOAPBEGC == null)
+		{
+			return false;
+		}
+		if (FMIPJKODAOK(BCEIOAPBEGC, CONEILLICCH, GCFCLEFECKI, out OBEPKIONOOC, out KBGAABJIOLP))
+		{
+			return true;
+		}
+		Vector3? vector = MMMJIBKOKLK(KBGAABJIOLP);
+		if (DDFDNPNKPHO != null)
+		{
+			bool flag = PKKMKBOPLHI.PKJOILKLOJA(BCEIOAPBEGC, DDFDNPNKPHO, CONEILLICCH, GCFCLEFECKI, out var LAPECPONGPF, out var JKGKBGCPPDN, GLJCCEBHDLE - GCNCLAOACGJ - ((!EPFGMBGFDMK) ? 1 : 3), vector);
+			GCNCLAOACGJ += PKKMKBOPLHI.PBOCHGGEOKP;
+			if (flag && FMIPJKODAOK(BCEIOAPBEGC, CONEILLICCH, LAPECPONGPF.KLEANFKHHMK, out OBEPKIONOOC, out KBGAABJIOLP))
+			{
+				OBEPKIONOOC = new LIIBHJENOMI(LAPECPONGPF.KLEANFKHHMK, HBKKIMOBBIG, AKDENKLNNNG: true, LAPECPONGPF, GCFCLEFECKI, JKGKBGCPPDN);
+				return true;
+			}
+		}
+		if (FGBDGKPKGMO && AKEIMNIEDNH(BCEIOAPBEGC, CONEILLICCH, GCFCLEFECKI, OMPIOBHIOPO, out OBEPKIONOOC, out KBGAABJIOLP))
+		{
+			return true;
+		}
+		if (EPFGMBGFDMK && BCEIOAPBEGC.HIJGNBEMEBJ(GCFCLEFECKI, out var GHOPEGKKGML))
+		{
+			if (FMIPJKODAOK(BCEIOAPBEGC, CONEILLICCH, GHOPEGKKGML, out OBEPKIONOOC, out KBGAABJIOLP))
+			{
+				return true;
+			}
+			vector = MMMJIBKOKLK(KBGAABJIOLP) ?? vector;
+		}
+		if (!EPFGMBGFDMK || !vector.HasValue)
+		{
+			return false;
+		}
+		Vector3 MOJBGNCBFKB = vector.Value;
+		if (BCEIOAPBEGC is EEPFACLAADJ eEPFACLAADJ && !eEPFACLAADJ.CDEMCGHJOPL(MOJBGNCBFKB, out MOJBGNCBFKB))
+		{
+			return false;
+		}
+		if ((MOJBGNCBFKB - CONEILLICCH).sqrMagnitude <= 0.010000001f)
+		{
+			return false;
+		}
+		if (!FMIPJKODAOK(BCEIOAPBEGC, CONEILLICCH, MOJBGNCBFKB, out OBEPKIONOOC, out KBGAABJIOLP))
+		{
+			return false;
+		}
+		OBEPKIONOOC = new LIIBHJENOMI(MOJBGNCBFKB, HBKKIMOBBIG, AKDENKLNNNG: false, default, MOJBGNCBFKB, OBEPKIONOOC.LBCNECCHECA, FOBIOOAMLPP: true);
+		return true;
+	}
+
+	public static bool CELHPJILHDD(NavMeshPathStatus PNOBDELEFLA, bool BNKMHFENLPG)
+	{
+		if (PNOBDELEFLA != NavMeshPathStatus.PathComplete)
+		{
+			return (PNOBDELEFLA == NavMeshPathStatus.PathPartial) & BNKMHFENLPG;
+		}
+		return true;
+	}
+
+	public void JDJBCAPECML(LIIBHJENOMI OBEPKIONOOC)
+	{
+		if (OBEPKIONOOC.LPKNPCOLKDJ == HBKKIMOBBIG)
+		{
+			NavMeshPath bKHPAEGOJDF = BKHPAEGOJDF;
+			BKHPAEGOJDF = HBKKIMOBBIG;
+			HBKKIMOBBIG = bKHPAEGOJDF;
+		}
+	}
+
+	private bool FMIPJKODAOK(AALDJFEKHMN BCEIOAPBEGC, Vector3 CONEILLICCH, Vector3 JAHKKHCNIIK, out LIIBHJENOMI OBEPKIONOOC, out NavMeshPathStatus PKLHLHFFCLD)
+	{
+		OBEPKIONOOC = default;
+		PKLHLHFFCLD = NavMeshPathStatus.PathInvalid;
+		if (GCNCLAOACGJ >= GLJCCEBHDLE)
+		{
+			return false;
+		}
+		GCNCLAOACGJ++;
+		if (!BCEIOAPBEGC.AMMHOPNKIPG(CONEILLICCH, JAHKKHCNIIK, HBKKIMOBBIG, out PKLHLHFFCLD) || PKLHLHFFCLD != NavMeshPathStatus.PathComplete)
+		{
+			return false;
+		}
+		OBEPKIONOOC = new LIIBHJENOMI(JAHKKHCNIIK, HBKKIMOBBIG, AKDENKLNNNG: false, default, JAHKKHCNIIK, EPGNJJAKPEI.HGKCMDNAMMK(HBKKIMOBBIG, CONEILLICCH, JAHKKHCNIIK));
+		return true;
+	}
+
+	private bool AKEIMNIEDNH(AALDJFEKHMN BCEIOAPBEGC, Vector3 CONEILLICCH, Vector3 MOBDJIKFIKA, PKANBNGCLPO HEHGOKEBIPF, out LIIBHJENOMI OBEPKIONOOC, out NavMeshPathStatus PKLHLHFFCLD)
+	{
+		if (!FMIPJKODAOK(BCEIOAPBEGC, HEHGOKEBIPF.NNFJBNCIEJP, MOBDJIKFIKA, out OBEPKIONOOC, out PKLHLHFFCLD))
+		{
+			return false;
+		}
+		float lBCNECCHECA = OBEPKIONOOC.LBCNECCHECA;
+		if (!FMIPJKODAOK(BCEIOAPBEGC, CONEILLICCH, HEHGOKEBIPF.KLEANFKHHMK, out OBEPKIONOOC, out PKLHLHFFCLD))
+		{
+			return false;
+		}
+		OBEPKIONOOC = new LIIBHJENOMI(HEHGOKEBIPF.KLEANFKHHMK, HBKKIMOBBIG, AKDENKLNNNG: true, HEHGOKEBIPF, MOBDJIKFIKA, OBEPKIONOOC.LBCNECCHECA + Vector3.Distance(HEHGOKEBIPF.KLEANFKHHMK, HEHGOKEBIPF.NNFJBNCIEJP) + lBCNECCHECA);
+		return true;
+	}
+}

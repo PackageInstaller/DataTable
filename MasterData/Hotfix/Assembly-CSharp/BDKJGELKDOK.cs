@@ -1,0 +1,61 @@
+using System.Text;
+
+public sealed class BDKJGELKDOK : PFOHOGPEOAD
+{
+	private readonly long IJOHCHLMNPM;
+
+	private readonly long PPGMMPBCBNG;
+
+	protected override KJDPLLNIBGE KAFJNIDDLCP(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		EECGILIAIAN oJMGDPAPKNL = OJMGDPAPKNL;
+		if (oJMGDPAPKNL == null || !oJMGDPAPKNL.EBBPBEEMODC(JDNMKPCKAOB, IJOHCHLMNPM, PPGMMPBCBNG))
+		{
+			return KJDPLLNIBGE.FAIL;
+		}
+		return KJDPLLNIBGE.SUCC;
+	}
+
+	private static void IOBDHPBLEIF(StringBuilder NLPHAFMBOPM, DDAGPFOHOGC NGONMIMEICC, string JJHIEGJDPCP)
+	{
+		if (MKMOBCJMKND.PJLPKNLMIEL<long>(NGONMIMEICC, JJHIEGJDPCP, out var IMBDBDFDNLH))
+		{
+			NLPHAFMBOPM.Append(IMBDBDFDNLH);
+		}
+		else
+		{
+			NLPHAFMBOPM.Append('-');
+		}
+	}
+
+	public BDKJGELKDOK(EECGILIAIAN FBDAJJHBKAD, long LEKBPCLLOJE, long MHDFPFCPGGM)
+		: base(FBDAJJHBKAD)
+	{
+		IJOHCHLMNPM = LEKBPCLLOJE;
+		PPGMMPBCBNG = MHDFPFCPGGM;
+	}
+
+	protected override void DBACIKCGNHB(StringBuilder NLPHAFMBOPM, ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		NLPHAFMBOPM.Append(" | omniscienceAddMs=").Append(IJOHCHLMNPM);
+		NLPHAFMBOPM.Append(" threatSwitchRatioAdd=").Append(PPGMMPBCBNG);
+		DDAGPFOHOGC dDAGPFOHOGC = JDNMKPCKAOB?.KMINPCPMAPL;
+		if (dDAGPFOHOGC == null)
+		{
+			NLPHAFMBOPM.Append(" | bb=null");
+			return;
+		}
+		NLPHAFMBOPM.Append(" | tls=");
+		IOBDHPBLEIF(NLPHAFMBOPM, dDAGPFOHOGC, "tls");
+		NLPHAFMBOPM.Append(" recTar=");
+		NLPHAFMBOPM.Append(MKMOBCJMKND.PJLPKNLMIEL<uint>(dDAGPFOHOGC, "rec_tar", out var IMBDBDFDNLH) ? IMBDBDFDNLH.ToString() : "-");
+		NLPHAFMBOPM.Append(" omniTill=");
+		IOBDHPBLEIF(NLPHAFMBOPM, dDAGPFOHOGC, "rec_tar_omni_time");
+		NLPHAFMBOPM.Append(" omniAddMs=");
+		IOBDHPBLEIF(NLPHAFMBOPM, dDAGPFOHOGC, "rec_tar_omni_add_ms");
+		NLPHAFMBOPM.Append(" lkp=");
+		NLPHAFMBOPM.Append((dDAGPFOHOGC.EJFKOLNJNDA("lkp", out var IMBDBDFDNLH2) && IMBDBDFDNLH2 != null) ? IMBDBDFDNLH2.ToString() : "-");
+		NLPHAFMBOPM.Append(" tarList=");
+		NLPHAFMBOPM.Append((dDAGPFOHOGC.EJFKOLNJNDA("tar_list", out var IMBDBDFDNLH3) && IMBDBDFDNLH3 is IICMEALJOAC { PLOJGEPEHHL: var num }) ? num.ToString() : "-");
+	}
+}

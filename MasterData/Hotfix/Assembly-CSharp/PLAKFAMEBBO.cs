@@ -1,0 +1,101 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PLAKFAMEBBO
+{
+	private OEDHFKOHAFO.GKEFFGMGNHM JAJDCPHMGPC;
+
+	private CCLIEPEBJPB ABNNBIGLEAF;
+
+	private Action HJJIGBPCBLF;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text LJCLCNBCPND;
+
+	private GFButton PELBLDDLJHA;
+
+	private Image EKOOKPDFGON;
+
+	private RectTransform GKLAPNBAHKJ;
+
+	private RectTransform FPIAGMCHEII;
+
+	private RectTransform ELFEFIOPCAD;
+
+	private Image PMEOOJGIODJ;
+
+	private RectTransform GOMBLFHPADI;
+
+	private Image NHJGJMOPEDA;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void LFOBCGNGCPB()
+	{
+		HJJIGBPCBLF?.Invoke();
+	}
+
+	public void MPCNKJNKGOL(OEDHFKOHAFO.GKEFFGMGNHM OAMIKBIBJNA, CCLIEPEBJPB JPEAMCBKFNF, Action FAPMMFAGJFE)
+	{
+		HJJIGBPCBLF = FAPMMFAGJFE;
+		JAJDCPHMGPC = OAMIKBIBJNA;
+		ABNNBIGLEAF = JPEAMCBKFNF;
+		HOOKCBGHHLC mDOEPDEILIN = OAMIKBIBJNA.MDOEPDEILIN;
+		EKOOKPDFGON.sprite = APCFNMEIDEM.CJBCCEIKJMB(mDOEPDEILIN.OOIALDOLBOF(new HOOKCBGHHLC.EFINDNGGCDC(0, 0)), 0u);
+		LJCLCNBCPND.text = string.Format(JPKBLHJDOAI.MEKONCAOKFG(LKPKEOCIFAI.FJHELPGOLFH(160039).NHIJNFCHPLL), mDOEPDEILIN.ELDHIKJAECJ(new HOOKCBGHHLC.EFINDNGGCDC(0, 0)));
+		int num = FKMFKJHEBJL.LHLJLJLLGLG(mDOEPDEILIN.IHCHOJFOAAJ);
+		ELFEFIOPCAD.gameObject.SetActive(num > 0);
+		if (num > 0)
+		{
+			MDMJDHJHNHF dataById = LKPKEOCIFAI.GJCANLMIECC.GetDataById(num);
+			PMEOOJGIODJ.sprite = APCFNMEIDEM.NBGFBKGKBJN(dataById.HJANMMINPGN + "_Weakpoint");
+		}
+		FPIAGMCHEII.gameObject.SetActive(!mDOEPDEILIN.MIPELPHMBBM);
+		GKLAPNBAHKJ.gameObject.SetActive(value: true);
+		GOMBLFHPADI.gameObject.SetActive(value: false);
+		if (JPEAMCBKFNF != null && JAJDCPHMGPC.MDOEPDEILIN != null)
+		{
+			List<OGPIJOIFLLB> list = HCMNLKAONJG.NOOMIIMJBDP((int)JPEAMCBKFNF.CMJCEJMNODO, (int)JAJDCPHMGPC.MDOEPDEILIN.IHCHOJFOAAJ);
+			if (list != null && list.Count > 0)
+			{
+				Sprite sprite = APCFNMEIDEM.NBGFBKGKBJN(list.get_Item(0).GPCAEFFCAME + "_Weakpoint");
+				NHJGJMOPEDA.sprite = sprite;
+				GOMBLFHPADI.gameObject.SetActive(value: true);
+			}
+		}
+	}
+
+	public PLAKFAMEBBO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		PELBLDDLJHA.onClick.AddListener(LFOBCGNGCPB);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		LJCLCNBCPND = EBPOFLJGDIC.GMBACJEEACH<Text>("m_SkillLV");
+		PELBLDDLJHA = EBPOFLJGDIC.GMBACJEEACH<GFButton>("m_RootBtn");
+		EKOOKPDFGON = EBPOFLJGDIC.GMBACJEEACH<Image>("m_SkillIcon");
+		GKLAPNBAHKJ = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("m_TransSkillLV");
+		FPIAGMCHEII = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgFrame");
+		ELFEFIOPCAD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Element");
+		PMEOOJGIODJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Element");
+		GOMBLFHPADI = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_WeaponWeak");
+		NHJGJMOPEDA = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_WeaponWeak");
+	}
+}

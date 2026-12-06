@@ -1,0 +1,58 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using SuperScrollView;
+using UnityEngine;
+
+public class DGDGFNIGIFK : GCEOPLFHINO
+{
+	public List<LJPIDECHBCG> HFEFEINFMKI = new List<LJPIDECHBCG>();
+
+	public override void FJCKNDEFDKB(bool PHHFOKDCGDA = true)
+	{
+		base.FJCKNDEFDKB();
+		OGFONMIDCEB.KJKHOEOBEPE(JLDANEKNAAH: false);
+		AJPFIKDNAHB.KJKHOEOBEPE(JLDANEKNAAH: true);
+		BBAHFHJFANH();
+		if (PHHFOKDCGDA)
+		{
+			GODNCLEMELJ(null);
+		}
+		ELEBEDJDPFN.interactable = false;
+		CODHDDNGIOD.interactable = true;
+	}
+
+	public override void LPGHBBNLIFA(Transform IIHMKDNGOAA)
+	{
+		base.LPGHBBNLIFA(IIHMKDNGOAA);
+		BKDJPFPLJKK.FNDPOPNPFMI = FNDPOPNPFMI;
+		BKDJPFPLJKK.PLPAJEHLGFB = PLPAJEHLGFB;
+		EKDGHKFEOKB.anchoredPosition = Vector2.zero;
+		List<LJPIDECHBCG> list = Singleton<KOOODOBOGBA>.Instance.AHNACJKKOOC<GCPKONMPCMM>(LODPNJFOIBN.UILobbyShootMainPanelV2).FHFDDPKAPMB();
+		for (int i = 0; i < list.Count; i++)
+		{
+			OBMCHEEFBLL dataById = LKPKEOCIFAI.GFCOCIHAIKB.GetDataById(list.get_Item(i).MCECGOJNAPA);
+			if (list.get_Item(i).AOJLKMGGJCD && dataById.GJJNKLPFNPA)
+			{
+				HFEFEINFMKI.Add(list.get_Item(i));
+			}
+		}
+	}
+
+	private void FNDPOPNPFMI(LoopListViewItem2ForChat BPNAMLNEDMJ)
+	{
+		POEMDECLLEJ iMBDBDFDNLH = new POEMDECLLEJ(BPNAMLNEDMJ.transform);
+		BPNAMLNEDMJ.DMLAAAJAFLL = iMBDBDFDNLH;
+	}
+
+	private void PLPAJEHLGFB(int JFDBEBMJNEE, LoopListViewItem2ForChat BPNAMLNEDMJ)
+	{
+		(BPNAMLNEDMJ.DMLAAAJAFLL as POEMDECLLEJ).PKBKGFGNFBL((uint)HFEFEINFMKI.get_Item(JFDBEBMJNEE).MCECGOJNAPA, HFEFEINFMKI.get_Item(JFDBEBMJNEE));
+	}
+
+	private void BBAHFHJFANH()
+	{
+		OGIJILPOGBA.KJKHOEOBEPE(HFEFEINFMKI.Count <= 0);
+		BKDJPFPLJKK.NDHGHLJMJKB = HFEFEINFMKI.Count;
+		BKDJPFPLJKK.OOBMAFNFHCM();
+	}
+}

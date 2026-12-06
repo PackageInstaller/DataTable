@@ -1,0 +1,26 @@
+public enum LJGMKDNDGDC
+{
+	None,
+	ContainerOpened,
+	ItemAcquired,
+	ItemUsed,
+	ItemEquipped,
+	AmmoLoaded,
+	BulletSwitched,
+	MoveDistance,
+	SprintEnter,
+	RollTriggered,
+	AimEnter,
+	EnemyHit,
+	EnemyKilled,
+	SkillEffect,
+	VitalChanged,
+	HealthChanged,
+	ArmorChanged,
+	ThrowableReady,
+	ThrowableHit,
+	InteractFinished,
+	ExtractFinished,
+	GuideKick,
+	AmmoAcquired
+}

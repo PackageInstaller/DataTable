@@ -1,0 +1,10 @@
+public struct KHHEDFEPKEJ
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public long MNEBILBABDA;
+
+	public long IFBEILFNIOC;
+}

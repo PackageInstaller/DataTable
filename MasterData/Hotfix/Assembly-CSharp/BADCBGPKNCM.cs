@@ -1,0 +1,65 @@
+using CommonFrameWork;
+using Google.Protobuf.Collections;
+using UnityEngine;
+
+public class BADCBGPKNCM
+{
+	public ALPALGELDNJ LIBJHDKCLGM;
+
+	public uint BJHIGAPDGBP => LIBJHDKCLGM.IHCHOJFOAAJ;
+
+	public string LOFOELMBDBM => LIBJHDKCLGM.LOFOELMBDBM.EFBNCCHMFCE;
+
+	public string JNKJGPLPKNN => LIBJHDKCLGM.JNKJGPLPKNN.EFBNCCHMFCE;
+
+	public uint PAPJDGEPNMB => LIBJHDKCLGM.PAPJDGEPNMB;
+
+	public uint JFGFCAEPGNK => LIBJHDKCLGM.HBKAGACFDJP;
+
+	public string HDJGHIGNODI => LIBJHDKCLGM.HDJGHIGNODI;
+
+	public uint NNKOAHKALBK => LIBJHDKCLGM.BLPCEFEAONF;
+
+	public uint MANAOIMKCFA => LIBJHDKCLGM.DECHMIMLPAC;
+
+	public MapField<uint, uint> MKEOLDGOINF => LIBJHDKCLGM.EMPMEEGDDMO;
+
+	public bool PNPKGJGDIMB => Singleton<MGPGAIFINMN>.Instance.ILHHHFJDEOA(this);
+
+	public bool CEBFNMDHFAA => Singleton<MGPGAIFINMN>.Instance.LGFOFLHBBGN(this);
+
+	public uint GMMDDKGEFAI => LIBJHDKCLGM.OFEAMDIDEMG;
+
+	public string GFMLNLHILGP()
+	{
+		return Mathf.FloorToInt(OIKKCBJGPPP() * 100f) + "%";
+	}
+
+	public float OIKKCBJGPPP()
+	{
+		return Singleton<MGPGAIFINMN>.Instance.OIKKCBJGPPP(BJHIGAPDGBP, JFGFCAEPGNK, PAPJDGEPNMB);
+	}
+
+	public string MIEBFNKDPDE()
+	{
+		return MHCKECCEIAH.GFMLNLHILGP(Singleton<MGPGAIFINMN>.Instance.DAPAANOBLBO(BJHIGAPDGBP, JFGFCAEPGNK, PAPJDGEPNMB), JFGFCAEPGNK);
+	}
+
+	public int JJJALFFELEN()
+	{
+		if (PNPKGJGDIMB)
+		{
+			if (CEBFNMDHFAA)
+			{
+				return 2;
+			}
+			return 0;
+		}
+		return 1;
+	}
+
+	public BADCBGPKNCM(ALPALGELDNJ DMLAAAJAFLL)
+	{
+		LIBJHDKCLGM = DMLAAAJAFLL;
+	}
+}

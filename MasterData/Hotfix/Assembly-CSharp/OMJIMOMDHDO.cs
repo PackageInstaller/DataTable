@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using XLua.LuaUiBind;
+
+public interface OMJIMOMDHDO : MMDCJJBDKNM
+{
+	void MPCNKJNKGOL(BDFKKLCPFGI CKAAEELGKDP);
+
+	void HPJINMPKBEM(bool NMBFAHLNFFF, HashSet<int> BCDLGENOHEG = null);
+
+	void CNOJEBGJKCK(BDFKKLCPFGI CKAAEELGKDP);
+
+	void KEPGFKPHOJO(PMGFNCDEIDC DOOKDDOEPED);
+
+	void GDCNKNLNPAN(LuaBindingNew JFECKPKINIC);
+}

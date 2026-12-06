@@ -1,0 +1,43 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class CKMBDMDOKCG
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image FDICMEEPPGO;
+
+	private Text DCLHIBHKHKB;
+
+	public CKMBDMDOKCG(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void FEFCMDCNIAL(string LOFOELMBDBM, bool PJJBGLNEGJJ)
+	{
+		AGAKLCLLJEN.FPNPPHIPMGF(FDICMEEPPGO, PJJBGLNEGJJ);
+		AGAKLCLLJEN.MEGBENKDIPG(DCLHIBHKHKB, LOFOELMBDBM);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		AGAKLCLLJEN.PNIDBDHIEIA(IIOABMACGMK.gameObject);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FDICMEEPPGO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_Bg");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+	}
+}

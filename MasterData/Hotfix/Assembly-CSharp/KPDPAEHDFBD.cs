@@ -1,0 +1,108 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class KPDPAEHDFBD
+{
+	public static KPDPAEHDFBD IMEHFOJFKKB;
+
+	private Dictionary<PNPHMCOCELJ, Queue<MENFPKLIBDM>> LPOHBDDEOFO = new Dictionary<PNPHMCOCELJ, Queue<MENFPKLIBDM>>();
+
+	private Dictionary<PNPHMCOCELJ, Type> ELDICFHHHGL = new Dictionary<PNPHMCOCELJ, Type>();
+
+	private Dictionary<Type, int> CPIMHFCAIPF = new Dictionary<Type, int>();
+
+	private void GINCJMPCOIK(PNPHMCOCELJ PAPJDGEPNMB, Type FJIJPJEHALB)
+	{
+		ELDICFHHHGL.Add(PAPJDGEPNMB, FJIJPJEHALB);
+		CPIMHFCAIPF.Add(FJIJPJEHALB, (int)PAPJDGEPNMB);
+	}
+
+	public T CPHAJOBJLKL<T>() where T : MENFPKLIBDM
+	{
+		if (CPIMHFCAIPF.TryGetValue(typeof(T), out var value))
+		{
+			return CPHAJOBJLKL((PNPHMCOCELJ)value) as T;
+		}
+		return null;
+	}
+
+	public void LPGHBBNLIFA()
+	{
+		IMEHFOJFKKB = this;
+		AGPGABOHPMO();
+	}
+
+	public void MGBABOEPEIH(MENFPKLIBDM EKKHGACDHMG)
+	{
+		if (EKKHGACDHMG != null)
+		{
+			EKKHGACDHMG.MFCLGMJEJIH();
+			LPOHBDDEOFO.get_Item(EKKHGACDHMG.NLCEOGLCJCH).Enqueue(EKKHGACDHMG);
+		}
+	}
+
+	private void AGPGABOHPMO()
+	{
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerShot, typeof(BLGFFBALIEP));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerTeleport, typeof(DLEPKJLPABH));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerReborn, typeof(ELBLOPACGEM));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerCameraSetup, typeof(GHMEMCOIBJM));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerWin, typeof(MMHMILJLMBF));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerChangeSkin, typeof(IEEHBFBHAKP));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerDoRebornEffect, typeof(PAMHINPCECB));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayerCameraSync, typeof(DBHKOJJELHM));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorFadeInOut, typeof(GGCJKBNEGDI));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorRotate, typeof(NJIOPAGMGMA));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorScale, typeof(JBPNAKOOIDC));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorCollisionStart, typeof(FHDHJEDOCJP));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorCollisionStay, typeof(EDMAAGFDAJF));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorCollisionEnd, typeof(NBLPPJBLNEL));
+		GINCJMPCOIK(PNPHMCOCELJ.TakeDamage, typeof(HDCKEOJNJHH));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorAddForce, typeof(EBKLCCCIFJI));
+		GINCJMPCOIK(PNPHMCOCELJ.OnTriggerEvent, typeof(NOMEOODFFHK));
+		GINCJMPCOIK(PNPHMCOCELJ.DoDie, typeof(CEDPELFCNLK));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorShow, typeof(NHPILNPDFGK));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorTranslation, typeof(IAFACANIDKF));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorStopMove, typeof(DNCCJACMEED));
+		GINCJMPCOIK(PNPHMCOCELJ.ActorEnableMoveController, typeof(GGPJACEHHPG));
+		GINCJMPCOIK(PNPHMCOCELJ.ChangeBulletDir, typeof(OKOKBDODDNM));
+		GINCJMPCOIK(PNPHMCOCELJ.PlayPortalEffect, typeof(GGPFOFJADIL));
+		GINCJMPCOIK(PNPHMCOCELJ.SetLazerSpeed, typeof(IMCGGBKNCMI));
+		GINCJMPCOIK(PNPHMCOCELJ.SetLazerLength, typeof(FHKCHKEMAPJ));
+		GINCJMPCOIK(PNPHMCOCELJ.SetLazerDirection, typeof(EKLFDNBICIB));
+		GINCJMPCOIK(PNPHMCOCELJ.SetBeltSpeed, typeof(CBBFMNPDMID));
+	}
+
+	private MENFPKLIBDM CPHAJOBJLKL(PNPHMCOCELJ PAPJDGEPNMB)
+	{
+		MENFPKLIBDM mENFPKLIBDM = null;
+		if (!LPOHBDDEOFO.ContainsKey(PAPJDGEPNMB))
+		{
+			LPOHBDDEOFO.set_Item(PAPJDGEPNMB, new Queue<MENFPKLIBDM>());
+		}
+		if (LPOHBDDEOFO.get_Item(PAPJDGEPNMB).Count > 0)
+		{
+			mENFPKLIBDM = LPOHBDDEOFO.get_Item(PAPJDGEPNMB).Dequeue();
+			if (mENFPKLIBDM == null)
+			{
+				Debug.LogError("放进来个啥???" + PAPJDGEPNMB.ToString() + " " + mENFPKLIBDM.ToString());
+			}
+			return mENFPKLIBDM;
+		}
+		if (ELDICFHHHGL.TryGetValue(PAPJDGEPNMB, out var value))
+		{
+			mENFPKLIBDM = Activator.CreateInstance(value) as MENFPKLIBDM;
+			if (mENFPKLIBDM != null)
+			{
+				mENFPKLIBDM.NLCEOGLCJCH = PAPJDGEPNMB;
+			}
+		}
+		return mENFPKLIBDM;
+	}
+
+	public void FKBEHNIDJED()
+	{
+		IMEHFOJFKKB = null;
+	}
+}

@@ -1,0 +1,26 @@
+using UnityEngine;
+
+public static class NDAHAEANEHN
+{
+	public static Transform HFGLPCNFDFP(this ENCNFDNCNNN FPGEFLMBLHH)
+	{
+		PNKNHPBGGFG pNKNHPBGGFG = FPGEFLMBLHH.MPJKALMKEDE(PIMILFHPNJI.ChestNode);
+		if (pNKNHPBGGFG == null)
+		{
+			Debug.LogError($"模型{FPGEFLMBLHH.JLJJLHALGAD} 上没有配置{PIMILFHPNJI.ChestNode}节点", FPGEFLMBLHH.JLJJLHALGAD);
+			return null;
+		}
+		return pNKNHPBGGFG.EEICGDNBCHC;
+	}
+
+	public static Transform LODICKAIKOM(this ENCNFDNCNNN FPGEFLMBLHH)
+	{
+		PNKNHPBGGFG pNKNHPBGGFG = FPGEFLMBLHH.MPJKALMKEDE(PIMILFHPNJI.HeadNode);
+		if (pNKNHPBGGFG == null)
+		{
+			Debug.LogError($"模型{FPGEFLMBLHH.JLJJLHALGAD} 上没有配置{PIMILFHPNJI.HeadNode}节点", FPGEFLMBLHH.JLJJLHALGAD);
+			return null;
+		}
+		return pNKNHPBGGFG.EEICGDNBCHC;
+	}
+}

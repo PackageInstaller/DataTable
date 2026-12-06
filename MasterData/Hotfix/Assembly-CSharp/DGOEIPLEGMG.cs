@@ -1,0 +1,16 @@
+public interface DGOEIPLEGMG
+{
+	GLMMPCMMOAN HJPMEOGPMFL { get; }
+
+	HFMLCKIBLND IAFJDOGNNLM { get; }
+
+	long PJIPLDBEADD { get; }
+
+	uint IFACBHJPAGH { get; }
+
+	void GCOIBHGFMOC();
+
+	void CGOEIOGJKDK();
+
+	CMPOAHIFIBA IBFNLPOKECA();
+}

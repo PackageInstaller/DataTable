@@ -1,0 +1,16 @@
+public interface MMDCJJBDKNM
+{
+	void FALCDMCOLAO(bool KOIOGLNOFPH);
+
+	void CBNHIAGIGNK();
+
+	void OHFINPJHGHO(bool LAPECPONGPF);
+
+	void OONPKLNIDAK();
+
+	void OIEOBHAPMEJ();
+
+	void OMPEBCLAFBA();
+
+	void IMMBAAMFMKB();
+}

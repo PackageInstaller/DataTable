@@ -1,0 +1,6 @@
+public struct EEGFOLHLMJM
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+}

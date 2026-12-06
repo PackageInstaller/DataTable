@@ -1,0 +1,8 @@
+public struct PHPEFGHNBMB(uint PAPJDGEPNMB, uint CCFNJIAIHMB, uint CFPDINLKEEA)
+{
+	public uint PAPJDGEPNMB = PAPJDGEPNMB;
+
+	public uint CCFNJIAIHMB = CCFNJIAIHMB;
+
+	public uint CFPDINLKEEA = CFPDINLKEEA;
+}

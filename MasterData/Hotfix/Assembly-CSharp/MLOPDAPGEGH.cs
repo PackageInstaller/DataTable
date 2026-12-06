@@ -1,0 +1,47 @@
+public enum MLOPDAPGEGH : byte
+{
+	[HBLEDPEGPKF("未识别")]
+	None,
+	[HBLEDPEGPKF("出生")]
+	Born,
+	[HBLEDPEGPKF("站立")]
+	Stand,
+	[HBLEDPEGPKF("行走")]
+	Move,
+	[HBLEDPEGPKF("奔跑")]
+	Run,
+	[HBLEDPEGPKF("翻滚")]
+	Roll,
+	[HBLEDPEGPKF("锯枪")]
+	Tac,
+	[HBLEDPEGPKF("射击")]
+	Shoot,
+	[HBLEDPEGPKF("换弹")]
+	Reload,
+	[HBLEDPEGPKF("投掷道具")]
+	Throw,
+	[HBLEDPEGPKF("恢复道具")]
+	UseESItem,
+	[HBLEDPEGPKF("半身技能")]
+	HalfSkill,
+	[HBLEDPEGPKF("全身技能")]
+	Skill,
+	[HBLEDPEGPKF("击飞/击退")]
+	KnockBack,
+	[HBLEDPEGPKF("眩晕")]
+	Stun,
+	[HBLEDPEGPKF("下落")]
+	Fall,
+	[HBLEDPEGPKF("交互")]
+	Interact,
+	[HBLEDPEGPKF("钩锁")]
+	Grapple,
+	[HBLEDPEGPKF("濒死")]
+	Dying,
+	[HBLEDPEGPKF("死亡")]
+	Death,
+	[HBLEDPEGPKF("精准转身")]
+	FullBodyTurn,
+	[HBLEDPEGPKF("瞄准")]
+	Aim
+}

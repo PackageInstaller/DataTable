@@ -1,0 +1,69 @@
+using System.Collections.Generic;
+
+public class MEFKCJFOFPJ : JCOLJOKIMOK
+{
+	private FDOHHJKKPMO BHDKJIDMDJB;
+
+	private ANMBJPNCFOB NJKOELJKOJL;
+
+	public MEFKCJFOFPJ(ANMBJPNCFOB IIHMKDNGOAA)
+	{
+		NJKOELJKOJL = IIHMKDNGOAA;
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		base.GCOIBHGFMOC();
+		if (BHDKJIDMDJB != null)
+		{
+			BHDKJIDMDJB.GCOIBHGFMOC();
+		}
+	}
+
+	public override void FLKHFKCODLD()
+	{
+		base.FLKHFKCODLD();
+	}
+
+	public override void Update()
+	{
+		base.Update();
+		if (BHDKJIDMDJB != null && BHDKJIDMDJB.EJDNGDNKGOK())
+		{
+			GMCLLBHDDGA();
+			NJGKICPJIHN = true;
+		}
+	}
+
+	public override void Start()
+	{
+		BHDKJIDMDJB = new FDOHHJKKPMO();
+		int iMBDBDFDNLH = 0;
+		if (NJKOELJKOJL is FIILMHHNJKP)
+		{
+			iMBDBDFDNLH = (NJKOELJKOJL as FIILMHHNJKP).BBHNAIEALAD;
+		}
+		else if (NJKOELJKOJL is KGDDHPAALHE)
+		{
+			iMBDBDFDNLH = (NJKOELJKOJL as KGDDHPAALHE).BBHNAIEALAD;
+		}
+		BHDKJIDMDJB.BBHNAIEALAD = iMBDBDFDNLH;
+		BHDKJIDMDJB.LPGHBBNLIFA();
+		BHDKJIDMDJB.Start();
+		base.Start();
+	}
+
+	private void GMCLLBHDDGA()
+	{
+		List<OBOJLHAINBO> pALAPFHOJCA = BHDKJIDMDJB.PALAPFHOJCA;
+		if (NJKOELJKOJL is KGDDHPAALHE)
+		{
+			(NJKOELJKOJL as KGDDHPAALHE).APHNLJJLBHN = new Queue<OBOJLHAINBO>(pALAPFHOJCA);
+		}
+		else
+		{
+			NJKOELJKOJL.EJMKLEDEAGM(new Queue<OBOJLHAINBO>(pALAPFHOJCA));
+		}
+		NJGKICPJIHN = true;
+	}
+}

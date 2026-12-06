@@ -1,0 +1,40 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class ECEMPIEMBNG : DPHJHNEALKH
+{
+	public int JFDBEBMJNEE;
+
+	private Action<int> DIKAJLMNINI;
+
+	protected GFButton BNBLBOJOHEG;
+
+	protected RectTransform DLKGNKNFGEA;
+
+	private void CIMIALCIFIL(GameObject PJIBLJBPEAO)
+	{
+		DIKAJLMNINI(JFDBEBMJNEE);
+	}
+
+	public void MACBMMFILFM(int LMOJOLOLOCJ, Action<int> DALNIJFAHFB)
+	{
+		JFDBEBMJNEE = LMOJOLOLOCJ;
+		DIKAJLMNINI = DALNIJFAHFB;
+		bool jLDANEKNAAH = true;
+		DLKGNKNFGEA.KJKHOEOBEPE(jLDANEKNAAH);
+	}
+
+	public void HOPDCOGJBBN(bool NMBFAHLNFFF)
+	{
+		BNBLBOJOHEG.interactable = NMBFAHLNFFF;
+	}
+
+	public ECEMPIEMBNG(Transform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA)
+	{
+		BNBLBOJOHEG = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Battle");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		MHCKECCEIAH.DCCGIKDBLPO(BNBLBOJOHEG).onClick = CIMIALCIFIL;
+	}
+}

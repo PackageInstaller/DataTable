@@ -1,0 +1,10 @@
+public struct NMNAFGKKIDF
+{
+	public int MCECGOJNAPA;
+
+	public int CLJEOAOEHIB;
+
+	public PFOKKIECJCM KIHBECLLEMO;
+
+	public PFOKKIECJCM HDGADKGGGCO;
+}

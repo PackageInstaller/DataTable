@@ -1,0 +1,90 @@
+public struct KEICGNCLGDO
+{
+	public int JOCFKPDAEEJ;
+
+	public uint DPKJJNNCKKH;
+
+	public KBALFOCDMDA NALFIDEGBKC;
+
+	public BHFKDBNDPFN FBCACFBEFPG;
+
+	public OGLGGHCHOLG GJPJLECLPHJ;
+
+	public OGLGGHCHOLG AANJCKHPLBH;
+
+	public OGLGGHCHOLG HOCFFBHDDPB;
+
+	public bool PLICGIHDNMN;
+
+	public OGLGGHCHOLG CMNKIBFPOHL;
+
+	public bool PHBHGKIKIIE;
+
+	public OGLGGHCHOLG GAAKCMENGGG;
+
+	public JKHNPKCDNHK OCCDHLIPHEG;
+
+	public OGLGGHCHOLG AKKIOHAPEMJ;
+
+	public bool FHPPALEPHFO;
+
+	public int GFCHIFCNDHF;
+
+	public bool OIFJCLCEMOH;
+
+	public int MABOLFFBJMD;
+
+	public bool IDPLLFLLBPN;
+
+	public OGLGGHCHOLG MDNOEKHCECD;
+
+	public uint AGNBDIOBOIB;
+
+	public uint MOBOAONGKPB;
+
+	public uint LKDMCCOBCAC;
+
+	public uint HMCBOLNKGCD;
+
+	public uint NCGJHBNBBIP;
+
+	public uint CKAPKBFAFDH;
+
+	public OGLGGHCHOLG HGLKFMHHMKL;
+
+	public OGLGGHCHOLG EPLOFHMNLLK;
+
+	public uint ONCPBMPOKDG;
+
+	public long BMOCIMONPJM;
+
+	public long KJOKAEAKJFK;
+
+	public int FIPEPLHJDBO;
+
+	public uint BEEEKLANFOG;
+
+	public int DHJIKMLPEON;
+
+	public bool AOGHDGCBPBD;
+
+	public bool KCCFOHENPMF;
+
+	public bool DBIFNEMGGMP;
+
+	public bool KPEJHNODDOA;
+
+	public OGLGGHCHOLG EFJOPOJAGNJ;
+
+	public OGLGGHCHOLG FEOMKPFFFAG;
+
+	public OGLGGHCHOLG LMNNHGIEGJM;
+
+	public OGLGGHCHOLG GDHLACLCICN;
+
+	public OGLGGHCHOLG BLCCPAMFPKB;
+
+	public OGLGGHCHOLG PGBNLHDBPMB;
+
+	public bool OGCHGEFJNFI;
+}

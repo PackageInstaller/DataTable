@@ -1,0 +1,18 @@
+public interface GDOFNOAKFPP
+{
+	float IMBDBDFDNLH { get; }
+
+	bool IDHNLKIIHLM { get; }
+
+	bool AOFGIMOJMBC<T>(T IMBDBDFDNLH);
+
+	void OFCHJEBIIKP();
+
+	void Update();
+
+	bool HPLEJNFMHJN<T>(out T IMBDBDFDNLH);
+
+	void GCOIBHGFMOC();
+
+	void GGMBBFPLMHH(KDEONMIHJCC PAPJDGEPNMB, object DMBANKANKKK, float GMLNMKJCLGK);
+}

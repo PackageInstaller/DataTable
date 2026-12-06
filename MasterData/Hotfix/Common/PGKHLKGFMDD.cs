@@ -1,0 +1,4 @@
+public struct PGKHLKGFMDD
+{
+	public BHENAJHEILP NDLNINNCHLP;
+}

@@ -1,0 +1,4 @@
+public struct DHDPLEBLNKI
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+}

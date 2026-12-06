@@ -1,0 +1,119 @@
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class JFKBMLOOCDE : BFBGKPLCHHB
+{
+	protected float GPHOCOICNAE;
+
+	protected Vector3 FEBEOGLHKPA;
+
+	protected Vector3 GJBOCGHPPGH;
+
+	protected float BPCCCGFNFEA = 1.25f;
+
+	protected float CJNCEFOEOIC = 0.4f;
+
+	protected float INMCPJEEHJI;
+
+	protected Vector3 NIAKMLFMAPG;
+
+	protected int AKEENILMFPA;
+
+	protected bool FMJFCIHFOKE;
+
+	protected MEAGPCLNDAH CHJCFMIJOBE;
+
+	public override void Start()
+	{
+		base.Start();
+		INMCPJEEHJI = 0f;
+		MDCIBFIPOCF = JOPHHGNACBO.KEDKDBNFCJF.normalized;
+		EODBMLMOJAP = JOPHHGNACBO.BMPKMJAHGJB;
+		GPHOCOICNAE = Vector3.Distance(EODBMLMOJAP, EIKJBOCFHBH);
+		FMJFCIHFOKE = GPHOCOICNAE < 0.45f;
+		FEBEOGLHKPA = EIKJBOCFHBH - EODBMLMOJAP;
+		GJBOCGHPPGH = FEBEOGLHKPA.normalized;
+		FEBEOGLHKPA.y = 0f;
+		FEBEOGLHKPA = FEBEOGLHKPA.normalized;
+		if (GPHOCOICNAE * CJNCEFOEOIC > BPCCCGFNFEA)
+		{
+			CJNCEFOEOIC = BPCCCGFNFEA / GPHOCOICNAE;
+		}
+		Debug.DrawLine(EODBMLMOJAP, EIKJBOCFHBH, Color.yellow, 30f);
+		DNJBEJGCEKM dNJBEJGCEKM = new DNJBEJGCEKM(221007u, CLOEALKFFOF, CHJCFMIJOBE);
+		dNJBEJGCEKM.HPBNKJPDKIC("SkillMoveDir", (object)FEBEOGLHKPA);
+		dNJBEJGCEKM.HPBNKJPDKIC("CameraArgs", (object)GFKBKBMMPCO.DGFKBOADKAA);
+		Singleton<MessageSystemEx>.Instance.SendMessage(dNJBEJGCEKM);
+	}
+
+	protected override bool Update()
+	{
+		FGBDJEOILHE++;
+		NIAKMLFMAPG = JOPHHGNACBO.BMPKMJAHGJB;
+		bool flag = INMCPJEEHJI >= GPHOCOICNAE;
+		if (flag && INMCPJEEHJI > GPHOCOICNAE + 0.3f)
+		{
+			JOPHHGNACBO.BMPKMJAHGJB = EIKJBOCFHBH;
+			JOPHHGNACBO.KEDKDBNFCJF = FAIIENDDDAB;
+		}
+		return flag;
+	}
+
+	protected override void KBIEPEIGKDF()
+	{
+		Vector3 vector = JCGOKOEGKKA() - NIAKMLFMAPG;
+		if (JOPHHGNACBO is HCHPLKAFICM hCHPLKAFICM)
+		{
+			vector = hCHPLKAFICM.OIMEGPGIPKD - NIAKMLFMAPG;
+		}
+		vector.y = 0f;
+		float magnitude = vector.magnitude;
+		if (magnitude <= Mathf.Epsilon && JOPHHGNACBO.JMPMDLNJKKJ())
+		{
+			AKEENILMFPA++;
+			if (AKEENILMFPA > DAGOOPKAJFH)
+			{
+				Debug.LogError($"frame-<color={DebugCenter.PCJGPPIKIKM(Time.frameCount)}>{Time.frameCount}</color> 模型{JOPHHGNACBO.JLJJLHALGAD.name} 的RunLoop动作没有位移！ {LFPPIPOANDF}");
+				INMCPJEEHJI = GPHOCOICNAE + 0.001f;
+			}
+		}
+		INMCPJEEHJI += magnitude;
+		if (INMCPJEEHJI >= GPHOCOICNAE)
+		{
+			if (INMCPJEEHJI - GPHOCOICNAE > 0.3f)
+			{
+				JOPHHGNACBO.BMPKMJAHGJB = EIKJBOCFHBH;
+				JOPHHGNACBO.KEDKDBNFCJF = FAIIENDDDAB;
+			}
+			return;
+		}
+		float num = INMCPJEEHJI / GPHOCOICNAE;
+		Vector3 vector2 = NIAKMLFMAPG + GJBOCGHPPGH * magnitude;
+		JOPHHGNACBO.BMPKMJAHGJB = vector2;
+		NIAKMLFMAPG = vector2;
+		if (FMJFCIHFOKE)
+		{
+			JOPHHGNACBO.KEDKDBNFCJF = Vector3.Slerp(JOPHHGNACBO.KEDKDBNFCJF, FAIIENDDDAB, num);
+		}
+		else if (num < CJNCEFOEOIC)
+		{
+			float t = num / CJNCEFOEOIC;
+			JOPHHGNACBO.KEDKDBNFCJF = Vector3.Slerp(MDCIBFIPOCF, FEBEOGLHKPA, t);
+		}
+		else if (num > 1f - CJNCEFOEOIC)
+		{
+			float t2 = (1f - num) / CJNCEFOEOIC;
+			JOPHHGNACBO.KEDKDBNFCJF = Vector3.Slerp(FAIIENDDDAB, FEBEOGLHKPA, t2);
+		}
+	}
+
+	public JFKBMLOOCDE(FOLIEOFGDCF ENIPNLNMCMH, Vector3 OPADFCOKLIM, Vector3 KJHBGFCCFCE, MEAGPCLNDAH LFNLGJMPDLO, AAONPFIMGLM MABCKMJCDCD)
+		: base(ENIPNLNMCMH, MABCKMJCDCD)
+	{
+		CHJCFMIJOBE = LFNLGJMPDLO;
+		FAIIENDDDAB = KJHBGFCCFCE.normalized;
+		EIKJBOCFHBH = OPADFCOKLIM;
+		AKEENILMFPA = 0;
+	}
+}

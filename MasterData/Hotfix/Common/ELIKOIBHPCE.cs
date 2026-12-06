@@ -1,0 +1,8 @@
+public struct ELIKOIBHPCE
+{
+	public OGLGGHCHOLG ICMHLHAMOJC;
+
+	public OGLGGHCHOLG MJDAEMLDAOM;
+
+	public bool HHFJHMDHIEF;
+}

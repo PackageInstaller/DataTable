@@ -1,0 +1,37 @@
+using System;
+using UnityEngine;
+
+public class EGEFJFMACGC : ACLOOMKNCEL
+{
+	private IKDBLFHJGFF DNCPDCJEAIG;
+
+	private CMHOPOPCEID NLECEJHHELB;
+
+	private Action<CMHOPOPCEID> EPCPOHKIGEJ;
+
+	protected override void CPEILANIBLM(GameObject LLJMDMEOLKJ)
+	{
+		NLECEJHHELB = new CMHOPOPCEID(LLJMDMEOLKJ);
+		EPCPOHKIGEJ?.Invoke(NLECEJHHELB);
+	}
+
+	public void JKJCPBBEJII(Action<CMHOPOPCEID> JJKNCOLEFOO)
+	{
+		EPCPOHKIGEJ = JJKNCOLEFOO;
+	}
+
+	protected override void MHEEICBDOEE()
+	{
+		if (NLECEJHHELB != null)
+		{
+			NLECEJHHELB.GGMBBFPLMHH();
+			NLECEJHHELB = null;
+		}
+	}
+
+	public EGEFJFMACGC(IKDBLFHJGFF PNAGOABKCNC)
+	{
+		DNCPDCJEAIG = PNAGOABKCNC;
+		JLKJNEGGAFK = false;
+	}
+}

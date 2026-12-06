@@ -1,0 +1,4 @@
+public struct KNLKACFCHNE
+{
+	public PPHBDDFAKDO NDLNINNCHLP;
+}

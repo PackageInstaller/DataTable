@@ -1,0 +1,6 @@
+using GF2.FixedMath;
+
+public interface OEJIHHFFANL
+{
+	int JNGBDALCJLD(NEAAGALECHG HEECKGALFKH, fix64 DIBPDOKAJCM, long LEKBPCLLOJE);
+}

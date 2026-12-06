@@ -1,0 +1,34 @@
+public struct DKMKPDPIDEA
+{
+	public int KFPMKCBJPFF;
+
+	public int APDEAGJFCDI;
+
+	public OGLGGHCHOLG ANINKIIDNDK;
+
+	public int FIEPLELLKAI;
+
+	public bool MHOOPNNFMDO;
+
+	public int OMNMBGLKBOL;
+
+	public int PLPMIMIMGCB;
+
+	public int PEMKBPECDED;
+
+	public int BOEOLFGOFCM;
+
+	public int NMHHFGKDNHM;
+
+	public OGLGGHCHOLG DIJNEGNMDGF;
+
+	public OGLGGHCHOLG MJDAEMLDAOM;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public OGLGGHCHOLG IOPMDMKCJOD;
+
+	public OGLGGHCHOLG HGEOMPMAIGI;
+
+	public uint JNAKCHGEFPD;
+}

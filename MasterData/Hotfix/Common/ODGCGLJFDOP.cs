@@ -1,0 +1,16 @@
+public struct ODGCGLJFDOP
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+
+	public int NLCEOGLCJCH;
+
+	public GCPNNCKMMCN PGGCPOBKFEG;
+
+	public uint CMKDIEIPNIF;
+
+	public AKMOPIFGKBB HBLOAPNMMHD;
+
+	public bool AEACLBMCOGB;
+
+	public OGLGGHCHOLG EIMEJCAGHIN;
+}

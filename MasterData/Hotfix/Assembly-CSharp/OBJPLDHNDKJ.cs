@@ -1,0 +1,4 @@
+public interface OBJPLDHNDKJ
+{
+	bool NNANHFAGKBI(NOIBENINIII DKCCIKDMMLJ);
+}

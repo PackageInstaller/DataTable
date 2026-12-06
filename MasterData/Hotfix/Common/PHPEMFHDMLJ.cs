@@ -1,0 +1,4 @@
+internal interface PHPEMFHDMLJ
+{
+	ADBGGKDAPEN MMLBKJCAOIJ(uint PIFMPJDAIEN);
+}

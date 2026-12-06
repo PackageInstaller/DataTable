@@ -1,0 +1,6 @@
+public struct BCBMILDPBKN
+{
+	public OGLGGHCHOLG HPFMFCHJBLG;
+
+	public OGLGGHCHOLG NDMCODKNCEC;
+}

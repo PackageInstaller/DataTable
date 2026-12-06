@@ -1,0 +1,14 @@
+public struct JDFNBFOEPND
+{
+	public NKFIHJOJOEL PHBOAGIBCKA;
+
+	public int MAGEJNCFCBP;
+
+	public OGLGGHCHOLG PBBBNALEKJE;
+
+	public OGLGGHCHOLG DONNNEAGKGD;
+
+	public int FMHHFEALGBD;
+
+	public int MPGLLPKDHEC;
+}

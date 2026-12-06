@@ -1,0 +1,99 @@
+using System;
+using CommonFrameWork;
+using LogEngine;
+using UnityEngine;
+using UnityEngine.Timeline;
+
+public class KCLELKKEMOH
+{
+	private AnimationPlayableAsset GLLCIHGCONF;
+
+	private uint IDNLBILLCHE;
+
+	private string JNLCPMJMNMO;
+
+	private string FHGGMJEPACA;
+
+	private KGHFHDLAKGI CEKDJPHNLFO;
+
+	private bool CMAHFJAIAFH;
+
+	public void KBGMEINNGHJ(Action<KCLELKKEMOH> JJKNCOLEFOO, bool NPFLLFEBMEJ, KGHFHDLAKGI HBPIDIGCCAA = null)
+	{
+		CEKDJPHNLFO = HBPIDIGCCAA;
+		if (NPFLLFEBMEJ)
+		{
+			Singleton<JIHMNDGPNMF>.Instance.CEFLMGJLLMM(FHGGMJEPACA, IDNLBILLCHE, JNLCPMJMNMO, HNGOIHHBEFL, JJKNCOLEFOO);
+		}
+		else
+		{
+			Singleton<JIHMNDGPNMF>.Instance.OPCOLFCDCPA(FHGGMJEPACA, JNLCPMJMNMO, HNGOIHHBEFL, JJKNCOLEFOO);
+		}
+	}
+
+	public static void HCNACLAIJAB(AnimationPlayableAsset PDPDNNHGBML, uint IHPGBEIMPGG, string EEOJANDGDGI, string MCIGEDGMPKK, CFBHFDKHMPL GMACHKFPFDG, KGHFHDLAKGI HBPIDIGCCAA = null)
+	{
+		switch (GMACHKFPFDG)
+		{
+		default:
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.PHPLBPIHNEF(EEOJANDGDGI, MCIGEDGMPKK);
+			break;
+		case CFBHFDKHMPL.DormTimeline:
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.EDBJGLPKIDD(EEOJANDGDGI, MCIGEDGMPKK);
+			break;
+		case CFBHFDKHMPL.AimoTimeline:
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.FNJBPNOHJJF(EEOJANDGDGI, MCIGEDGMPKK);
+			break;
+		case CFBHFDKHMPL.UltraSkillTimeline:
+		case CFBHFDKHMPL.PreUltraSkillTimeline:
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.AHGINPMENMH(EEOJANDGDGI, IHPGBEIMPGG, MCIGEDGMPKK);
+			break;
+		}
+		HBPIDIGCCAA?.HBADCEFODGB(PDPDNNHGBML, PDPDNNHGBML.clip);
+	}
+
+	public static void PPECPIKNACL(AnimationPlayableAsset PDPDNNHGBML, uint IHPGBEIMPGG, string EEOJANDGDGI, string MCIGEDGMPKK, bool NPFLLFEBMEJ, KGHFHDLAKGI HBPIDIGCCAA = null)
+	{
+		PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.EDBJGLPKIDD(EEOJANDGDGI, MCIGEDGMPKK);
+		HBPIDIGCCAA?.HBADCEFODGB(PDPDNNHGBML, PDPDNNHGBML.clip);
+		LoggerHelper.Info("[Lounge] 当前Timeline加载的人形Model: " + EEOJANDGDGI + ",动画Clip: " + MCIGEDGMPKK + ", ");
+	}
+
+	public KCLELKKEMOH(AnimationPlayableAsset PDPDNNHGBML, uint IHPGBEIMPGG, string EEOJANDGDGI, string MCIGEDGMPKK)
+	{
+		GLLCIHGCONF = PDPDNNHGBML;
+		IDNLBILLCHE = IHPGBEIMPGG;
+		FHGGMJEPACA = EEOJANDGDGI;
+		JNLCPMJMNMO = MCIGEDGMPKK;
+		CMAHFJAIAFH = false;
+	}
+
+	private void HNGOIHHBEFL(string LJOKKHADJFE, UnityEngine.Object BPNAMLNEDMJ, object LCHDHKPOFMB)
+	{
+		AnimationClip animationClip = BPNAMLNEDMJ as AnimationClip;
+		if (animationClip == null)
+		{
+			Debug.LogError("找不到对应的动画片段资源！！ path = " + LJOKKHADJFE);
+		}
+		else
+		{
+			GLLCIHGCONF.clip = animationClip;
+			CEKDJPHNLFO?.HBADCEFODGB(GLLCIHGCONF, GLLCIHGCONF.clip);
+		}
+		CMAHFJAIAFH = true;
+		((Action<KCLELKKEMOH>)LCHDHKPOFMB)?.Invoke(this);
+	}
+
+	public static void HCNACLAIJAB(AnimationPlayableAsset PDPDNNHGBML, uint IHPGBEIMPGG, string EEOJANDGDGI, string MCIGEDGMPKK, bool NPFLLFEBMEJ, KGHFHDLAKGI HBPIDIGCCAA = null)
+	{
+		if (NPFLLFEBMEJ)
+		{
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.AHGINPMENMH(EEOJANDGDGI, IHPGBEIMPGG, MCIGEDGMPKK);
+		}
+		else
+		{
+			PDPDNNHGBML.clip = Singleton<JIHMNDGPNMF>.Instance.PHPLBPIHNEF(EEOJANDGDGI, MCIGEDGMPKK);
+		}
+		HBPIDIGCCAA?.HBADCEFODGB(PDPDNNHGBML, PDPDNNHGBML.clip);
+	}
+}

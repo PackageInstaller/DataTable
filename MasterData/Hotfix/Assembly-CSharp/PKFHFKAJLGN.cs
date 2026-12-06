@@ -1,0 +1,38 @@
+using UnityEngine;
+
+public struct PKFHFKAJLGN : HAJKBPMKPKJ
+{
+	private int NAGOJOONPGD;
+
+	private Vector3 KGMKPMJLHDC;
+
+	public bool AGLNCOHJFDO(NOIBENINIII GEEIOAEFEIG)
+	{
+		return true;
+	}
+
+	public PKFHFKAJLGN(Vector3 AFEANGCIHIP)
+	{
+		NAGOJOONPGD = 0;
+		KGMKPMJLHDC = AFEANGCIHIP;
+	}
+
+	public void ANAKHIOHHFB(NOIBENINIII GEEIOAEFEIG)
+	{
+		IKGIAKKDHIC iKGIAKKDHIC = GEEIOAEFEIG.HPMHAMDGPII?.JMPFMEIHELG;
+		if (NAGOJOONPGD == 0)
+		{
+			iKGIAKKDHIC?.KJKLIJABDBG("SkillPoint", KGMKPMJLHDC);
+		}
+		else
+		{
+			iKGIAKKDHIC?.JLMFMPLFJFL("SkillTarget", NAGOJOONPGD);
+		}
+	}
+
+	public PKFHFKAJLGN(uint BELEJMIPJMO)
+	{
+		NAGOJOONPGD = (int)BELEJMIPJMO;
+		KGMKPMJLHDC = Vector3.zero;
+	}
+}

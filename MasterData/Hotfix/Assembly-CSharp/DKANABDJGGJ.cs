@@ -1,0 +1,21 @@
+using System;
+using System.Collections.Generic;
+
+internal interface DKANABDJGGJ
+{
+	IReadOnlyList<BPFHHIAFMNM> GNNBCLIKLFI { get; }
+
+	bool JHPFAGAFLAN { get; }
+
+	void AILEDGOKOBF(BDIKAMILMMF FKBHFFLLKGE);
+
+	void MNCDGGGKNPH(GKBMFOPHLIM DCNCKLOKFJM);
+
+	void PCKLMGILHJO(Action HNLPNIFPNNG);
+
+	void GCOIBHGFMOC();
+
+	OLGDMJNMKHL GPIJEPMACPH(FILBJFEGLHE BLBAOLKJKLI);
+
+	void ABJMOLEAPHG();
+}

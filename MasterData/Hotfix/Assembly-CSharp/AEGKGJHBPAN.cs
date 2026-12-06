@@ -1,0 +1,48 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AEGKGJHBPAN : POHHMJFNEAD
+{
+	public void PCLOCEKPHPK(uint JGCHJNDCACB, uint LLHOLOLDGHL, MBMALCLKELO CJPNAAFBGDN, uint BJBACMLLNMA, Action JJKNCOLEFOO)
+	{
+		KPGDDECJGOJ(CJPNAAFBGDN.IHCHOJFOAAJ, 0u);
+		MHCBHMHCEJC(CJPNAAFBGDN.LOFOELMBDBM.EFBNCCHMFCE);
+		BGDEGEFKNLC(LLHOLOLDGHL, (LLHOLOLDGHL <= 3) ? 1f : 0f, HFKAEGCLGKO.JHHGFFKLCLA(JGCHJNDCACB, LLHOLOLDGHL, OOIPGLBONGN().color));
+		LICJBMBNCIP(CJPNAAFBGDN.IHCHOJFOAAJ == BJBACMLLNMA);
+		ulong cFPDINLKEEA = Singleton<BNDNAEHHCIL>.Instance.JHJHPCLIPGN(CJPNAAFBGDN.IHCHOJFOAAJ);
+		LFNCHMAJOPH(cFPDINLKEEA);
+		OJLDJKKCFLB(JJKNCOLEFOO);
+	}
+
+	public AEGKGJHBPAN(Transform IIHMKDNGOAA, bool FMEFGIEMOLH = false)
+		: base(IIHMKDNGOAA, FMEFGIEMOLH)
+	{
+	}
+
+	protected override void KPGDDECJGOJ(uint GLMHFKJLMDP, uint GLMELCHINHI)
+	{
+		if (KFDJPHDMNGH == null)
+		{
+			if (NNDCDKIEFPP == null)
+			{
+				NNDCDKIEFPP = DMFDOLCFEKG().GHHMGPGKEBD();
+			}
+			KFDJPHDMNGH = new PJNPACGBAKN(NNDCDKIEFPP);
+			KFDJPHDMNGH.HCMAJEHCEGB(ECACABAAFDJ: false);
+		}
+		LuaBindingNew component = NNDCDKIEFPP.GetComponent<LuaBindingNew>();
+		NNDCDKIEFPP.GetComponent<GFButton>().enabled = false;
+		MBMALCLKELO dataById = LKPKEOCIFAI.FJGKDEHCBJB.GetDataById(GLMHFKJLMDP);
+		Image image = component.GMBACJEEACH<Image>("mImg_Color");
+		Image image2 = component.GMBACJEEACH<Image>("mImg_Avatar");
+		if (dataById != null)
+		{
+			image.color = HOMJKCMHFCE.BNKHNBLJLLJ((int)dataById.LLHOLOLDGHL);
+			image2.sprite = APCFNMEIDEM.OOIALDOLBOF("Assets/_UI/UIRes/Atlas/Icon/Avatar", dataById.AFMGAJCPLGL);
+		}
+		component.GMBACJEEACH<Text>("mText_Level").KJKHOEOBEPE(JLDANEKNAAH: false);
+	}
+}

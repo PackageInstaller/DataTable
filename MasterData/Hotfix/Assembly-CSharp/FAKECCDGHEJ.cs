@@ -1,0 +1,31 @@
+using LogEngine;
+
+public class FAKECCDGHEJ
+{
+	public string LOFOELMBDBM;
+
+	public uint LLHOLOLDGHL;
+
+	public string PAPJDGEPNMB;
+
+	public FAKECCDGHEJ(uint KFLKPOOCGCK)
+	{
+		JAJHFFPJOEK dataById = LKPKEOCIFAI.KBHMPIFNBBO.GetDataById(KFLKPOOCGCK);
+		if (dataById == null)
+		{
+			LoggerHelper.Error("Prize表中没有Id:" + KFLKPOOCGCK);
+			LOFOELMBDBM = "Unknown";
+			LLHOLOLDGHL = 6u;
+			PAPJDGEPNMB = "Unknown";
+			return;
+		}
+		OIJFLKHENML oIJFLKHENML = HOMJKCMHFCE.OMFPOKKFHHO(dataById.OCOHELOCBIG.get_Item(0).IMJMMNPMIEH);
+		LLHOLOLDGHL = (uint)oIJFLKHENML.LLHOLOLDGHL;
+		LOFOELMBDBM = JPKBLHJDOAI.MEKONCAOKFG(oIJFLKHENML.LOFOELMBDBM);
+		if (oIJFLKHENML.PAPJDGEPNMB == 4)
+		{
+			int num = oIJFLKHENML.FJOHFBDLKDH[0];
+			LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(num);
+		}
+	}
+}

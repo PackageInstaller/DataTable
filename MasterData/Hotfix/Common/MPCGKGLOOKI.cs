@@ -1,0 +1,4 @@
+public struct MPCGKGLOOKI
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

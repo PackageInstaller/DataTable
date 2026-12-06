@@ -1,0 +1,14 @@
+public struct JDODNPCGCBI
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public PFOKKIECJCM GHLCLPFAGOO;
+
+	public ulong NFFKJPBFJEF;
+
+	public long FHDFDOHJHPE;
+
+	public OGLGGHCHOLG MCECGOJNAPA;
+
+	public short EJGMPDHKDLH;
+}

@@ -1,0 +1,15 @@
+public static class JBDANAPLFIJ
+{
+	public static DHHHKJDMLED CPHAJOBJLKL(BCBDHOCPDPM PAPJDGEPNMB)
+	{
+		return PAPJDGEPNMB switch
+		{
+			BCBDHOCPDPM.Common => (DHHHKJDMLED)new ADIALGKJJMI(new IMPPAIPJKPA()), 
+			BCBDHOCPDPM.QuestFail => new DMLMJPMDEHP(new IMPPAIPJKPA()), 
+			BCBDHOCPDPM.QuestComplete => new NHMJJOLBHAN(new IMPPAIPJKPA()), 
+			BCBDHOCPDPM.OnHit => new OHKNCEMKGEE(), 
+			BCBDHOCPDPM.Receive => new KNHKAPENIGH(new IMPPAIPJKPA()), 
+			_ => null, 
+		};
+	}
+}

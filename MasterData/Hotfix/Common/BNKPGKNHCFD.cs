@@ -1,0 +1,8 @@
+public struct BNKPGKNHCFD
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public uint MANMOGNCGEF;
+
+	public PFOKKIECJCM DOFPCOEPPCL;
+}

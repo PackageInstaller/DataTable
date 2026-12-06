@@ -1,0 +1,142 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AIHNJIPMPAL
+{
+	private LBOIMNHJOBI NEEBPPIPBBP;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton FFMKONOGMHJ;
+
+	private RectTransform MPIJNJIAOMB;
+
+	private RectTransform OBOEPKHJEBJ;
+
+	private RectTransform HFGHFMJGDEH;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private Image MNBBBILNDFM;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		MPIJNJIAOMB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Add");
+		OBOEPKHJEBJ = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_None");
+		HFGHFMJGDEH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Content");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		MNBBBILNDFM = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Badge");
+	}
+
+	private void ACALMNNCOIP(GameObject ILBHDFODPJI)
+	{
+		if (NEEBPPIPBBP != null && NEEBPPIPBBP.DDNEBKNOAPK)
+		{
+			uint aEKPKNMDGKC = NEEBPPIPBBP.CKENMDODMMH;
+			Action<string> nJJGBKBEEOJ = (string medalIdStr) =>
+			{
+				Singleton<AccountNetCmdHandler>.Instance.BIJLLHAGPGP(uint.Parse(medalIdStr));
+				MHCKECCEIAH.MEHAAEBGLAJ(180014);
+			};
+			FPHIBFOFFFH.MGMOAIGJEJK mGMOAIGJEJK = new FPHIBFOFFFH.MGMOAIGJEJK();
+			mGMOAIGJEJK.NJJGBKBEEOJ = nJJGBKBEEOJ;
+			mGMOAIGJEJK.AEKPKNMDGKC = aEKPKNMDGKC;
+			Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UICommonMedalModifyPanel, mGMOAIGJEJK);
+		}
+	}
+
+	public AIHNJIPMPAL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = ACALMNNCOIP;
+	}
+
+	public void PKBKGFGNFBL(LBOIMNHJOBI DMLAAAJAFLL)
+	{
+		NEEBPPIPBBP = DMLAAAJAFLL;
+		FFMKONOGMHJ.interactable = NEEBPPIPBBP != null && NEEBPPIPBBP.DDNEBKNOAPK;
+		PPIKLOGCINN();
+		DKKNHEEOOKJ();
+	}
+
+	private void FNMAFAIJIIK()
+	{
+		MPIJNJIAOMB.KJKHOEOBEPE(JLDANEKNAAH: false);
+		OBOEPKHJEBJ.KJKHOEOBEPE(JLDANEKNAAH: true);
+		HFGHFMJGDEH.KJKHOEOBEPE(JLDANEKNAAH: false);
+	}
+
+	private void BEFNPFKLNNA()
+	{
+		if (NEEBPPIPBBP != null && NEEBPPIPBBP.DDNEBKNOAPK)
+		{
+			FDBBKMDOEHH();
+		}
+		else
+		{
+			FNMAFAIJIIK();
+		}
+	}
+
+	private void DKKNHEEOOKJ()
+	{
+		if (NEEBPPIPBBP == null || NEEBPPIPBBP.CKENMDODMMH == 0)
+		{
+			BEFNPFKLNNA();
+			return;
+		}
+		AOIKLDHDCKF dataById = LKPKEOCIFAI.DCJPLGCDMPG.GetDataById(NEEBPPIPBBP.CKENMDODMMH);
+		if (dataById == null || string.IsNullOrEmpty(dataById.HJANMMINPGN))
+		{
+			BEFNPFKLNNA();
+			return;
+		}
+		EJHDHLKKBKD();
+		MNBBBILNDFM.sprite = APCFNMEIDEM.IDCLFCHCJHK("Item", dataById.HJANMMINPGN);
+	}
+
+	private void EJHDHLKKBKD()
+	{
+		MPIJNJIAOMB.KJKHOEOBEPE(JLDANEKNAAH: false);
+		OBOEPKHJEBJ.KJKHOEOBEPE(JLDANEKNAAH: false);
+		HFGHFMJGDEH.KJKHOEOBEPE(JLDANEKNAAH: true);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void FDBBKMDOEHH()
+	{
+		MPIJNJIAOMB.KJKHOEOBEPE(JLDANEKNAAH: true);
+		OBOEPKHJEBJ.KJKHOEOBEPE(JLDANEKNAAH: false);
+		HFGHFMJGDEH.KJKHOEOBEPE(JLDANEKNAAH: false);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		UIRedPointWatcher.PHPOGLMNDIG(HDNOCBKKKCH);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+		NEEBPPIPBBP = null;
+	}
+
+	private void PPIKLOGCINN()
+	{
+		if (NEEBPPIPBBP != null && NEEBPPIPBBP.COLCLFFJDDI)
+		{
+			UIRedPointWatcher.FNHOIPPPNIL(HDNOCBKKKCH, "Main/NameCardDetail/PlayerRecordTab/Medal");
+			return;
+		}
+		UIRedPointWatcher.PHPOGLMNDIG(HDNOCBKKKCH);
+		HDNOCBKKKCH.gameObject.SetActive(value: false);
+	}
+}

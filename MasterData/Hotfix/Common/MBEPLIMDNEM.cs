@@ -1,0 +1,4 @@
+public struct MBEPLIMDNEM
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

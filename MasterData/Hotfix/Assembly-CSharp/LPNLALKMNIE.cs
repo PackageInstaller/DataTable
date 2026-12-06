@@ -1,0 +1,9 @@
+public class LPNLALKMNIE
+{
+	public uint HADLJHNHFNC;
+
+	public LPNLALKMNIE(uint BBADBPKMNDA)
+	{
+		HADLJHNHFNC = BBADBPKMNDA;
+	}
+}

@@ -1,0 +1,20 @@
+public enum PEJCAMCAJGM
+{
+	eNone,
+	eEmbattleDragEnd,
+	eEmbattleClickRole,
+	eBattleStart,
+	eClickRole,
+	eAutoSwitchRole,
+	eCancelClickRole,
+	eStartMove,
+	eHurtResult,
+	eBeHurted,
+	eNormalKill,
+	eCritKill,
+	eWin,
+	eLose,
+	eDead,
+	BreakWillValue,
+	eBeHurtedLow
+}

@@ -1,0 +1,10 @@
+public struct KBCBNMONHHK
+{
+	public int KMPCGEKKDIH;
+
+	public bool HNDHBANIPJJ;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public OGLGGHCHOLG MLIILGAIONG;
+}

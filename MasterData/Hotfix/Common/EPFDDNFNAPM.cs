@@ -1,0 +1,10 @@
+public struct EPFDDNFNAPM
+{
+	public IJJCDPKKPEP NDLNINNCHLP;
+
+	public uint NKADKGAMLLJ;
+
+	public uint EGMMPPMFOHG;
+
+	public OGLGGHCHOLG IAFGCNBFPMI;
+}

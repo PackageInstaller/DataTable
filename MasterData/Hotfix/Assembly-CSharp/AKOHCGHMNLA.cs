@@ -1,0 +1,133 @@
+using System.Runtime.CompilerServices;
+
+public class AKOHCGHMNLA
+{
+	public uint PAPNJOHELJJ;
+
+	public string IGCJFEMAFAG = "";
+
+	public uint GLMHFKJLMDP;
+
+	public uint[] PJBBFJBCHIC;
+
+	public bool PGOACOEGCIO = true;
+
+	public GBOPGKBJMFI.AFFGBMCACNC MPJMHBKHIKF;
+
+	public MLNLDKKCBGJ OGCBNKODAJE;
+
+	private bool JHGDBEKAAPE;
+
+	[CompilerGenerated]
+	private MCAEACHGLJG LEMOMBABAKB__BackingField;
+
+	public bool NDEIALFOPJI;
+
+	public bool MJDKBAOGCLE;
+
+	public bool HGDLMCMFDFH;
+
+	public int CNIAKPFKFJF;
+
+	public MCAEACHGLJG CFPAOLEHIPA
+	{
+		[CompilerGenerated]
+		get
+		{
+			return LEMOMBABAKB__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			LEMOMBABAKB__BackingField = value;
+		}
+	}
+
+	public EFFKFMJFMGB FGHGKIBKNKH => DMAIBPDOCDD.MHLBKMBMMJI.CEHFLNFNONE.FGHGKIBKNKH;
+
+	public GDMJGFANEAM BDFOCHGIHLA => DMAIBPDOCDD.MHLBKMBMMJI.CEHFLNFNONE.BDFOCHGIHLA;
+
+	public ulong NHBKJMMFOEO
+	{
+		get
+		{
+			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0008: Invalid comparison between Unknown and Obj
+			if (/*Error near IL_0007: Stack underflow*/ > (/*Error near IL_0002: Stack underflow*/ & 3))
+			{
+				/*Error: Invalid branch target*/;
+			}
+			if ((object)/*Error near IL_000a: Stack underflow*/ != ((object[])/*Error near IL_0008: Stack underflow*/)[/*Error near IL_0008: Stack underflow*/])
+			{
+				/*Error: Invalid branch target*/;
+			}
+			_ = 6;
+			/*Error: End of method reached without returning.*/;
+		}
+	}
+
+	public bool HHFGKKJDIEA()
+	{
+		return JHGDBEKAAPE;
+	}
+
+	public void GJAJGDDCHCJ(MCAEACHGLJG BNEDKBBMGFH)
+	{
+		CFPAOLEHIPA = BNEDKBBMGFH;
+	}
+
+	public void FAPLAIJNIIC(long KGIDKMOHCOG, uint CPNFNGANKLJ, GBOCGHBNNHK HFOEMPOCDHD, long GPGFAAGOEBA = 0L, uint GDPHJJMLJAD = 0u)
+	{
+		DMAIBPDOCDD.MHLBKMBMMJI.CEHFLNFNONE.FAPLAIJNIIC(KGIDKMOHCOG, CPNFNGANKLJ, HFOEMPOCDHD, GPGFAAGOEBA, GDPHJJMLJAD);
+	}
+
+	public void DPOLKCMDGBF(bool JLDANEKNAAH)
+	{
+		JHGDBEKAAPE = JLDANEKNAAH;
+	}
+
+	public void EHNMECKNNDO(GDMJGFANEAM CBJNHMPKKCN)
+	{
+		DMAIBPDOCDD.MHLBKMBMMJI.CEHFLNFNONE.MNAJGOGIHFO(CBJNHMPKKCN, "DarKovMatchContext.SetMatchRoom");
+	}
+
+	public void COOIPINJLOH(KFPFAEPCABK JIHJMHKAMHC)
+	{
+		if (JIHJMHKAMHC.LKFDNAABKHC != null)
+		{
+			EHNMECKNNDO(JIHJMHKAMHC.LKFDNAABKHC);
+		}
+		if (JIHJMHKAMHC.ACDBIDFPPPC != null)
+		{
+			LKIJOBODHDN(JIHJMHKAMHC.ACDBIDFPPPC);
+		}
+		FAPLAIJNIIC(JIHJMHKAMHC.PIGJIAOKACG, JIHJMHKAMHC.ABHHMJGPKNF, JIHJMHKAMHC.HHIHLEDDGOB, JIHJMHKAMHC.KIHDGBOJFAG, JIHJMHKAMHC.ENIPBCKKFFB);
+	}
+
+	public void LKIJOBODHDN(KLEEELOBOAA JDFOKFJODHB)
+	{
+		if (JDFOKFJODHB != null)
+		{
+			FGHGKIBKNKH.PKBKGFGNFBL(JDFOKFJODHB);
+		}
+	}
+
+	public void BENPNENLPBM()
+	{
+		DMAIBPDOCDD.MHLBKMBMMJI.CEHFLNFNONE.BENPNENLPBM();
+	}
+
+	public void OKGFGOJPDFB(MLNLDKKCBGJ OGCBNKODAJE)
+	{
+		PAPNJOHELJJ = OGCBNKODAJE.OBABGIKACIM;
+		GLMHFKJLMDP = OGCBNKODAJE.LHIPDFJONPK;
+		PJBBFJBCHIC = OGCBNKODAJE.PJBBFJBCHIC;
+		CNIAKPFKFJF = (int)OGCBNKODAJE.CNIAKPFKFJF;
+		DMAIBPDOCDD.MHLBKMBMMJI?.CEHFLNFNONE?.KOOLLECCACF(OGCBNKODAJE.NNFGAEPBBJK, OGCBNKODAJE.FBLDDIDCHFE);
+		HLFHJEOKGDE dataById = LKPKEOCIFAI.DJINGMJOLJH.GetDataById(PAPNJOHELJJ);
+		if (dataById != null)
+		{
+			IGCJFEMAFAG = dataById.IIJBODGJBOG;
+		}
+	}
+}

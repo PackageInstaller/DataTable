@@ -1,0 +1,22 @@
+public enum BLFLIPEJEAF
+{
+	None,
+	BoxOutPut,
+	MakeItem,
+	Door,
+	DropItem,
+	Ladder,
+	Beacon,
+	StormParticle,
+	HealPoint,
+	ElectricWire,
+	Switch,
+	PushRod,
+	Cover,
+	TimeBomb,
+	BePushedBox,
+	Stair,
+	ExploreGate,
+	EasterEgg,
+	EasterEggEnemy
+}

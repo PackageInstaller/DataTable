@@ -1,0 +1,4 @@
+internal interface CGEEEAEGONG
+{
+	KPBFDANOODK EOKMEBKMKNC(uint BKKFAHBKMGN);
+}

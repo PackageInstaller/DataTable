@@ -1,0 +1,4 @@
+public struct FAHOGMLIJHM
+{
+	public GLOEEGMMBOL NDLNINNCHLP;
+}

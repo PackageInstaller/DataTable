@@ -1,0 +1,123 @@
+using System;
+
+internal class NAFLLGAHLII : FBPDJGFLKBI, MHENBDMLMAE, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public int DFPICJBLGBN;
+
+	public uint JNIJENPAJPO;
+
+	public int AMIFEELGCLH;
+
+	public uint IPLEFPBPOLB;
+
+	public uint FJEGIIJKDDE;
+
+	public uint AFIGIANPFFD;
+
+	public uint PDHBMBNHGED;
+
+	public uint ADAMADEHEIE;
+
+	public AKMOPIFGKBB IKFMFCNICEE;
+
+	public int FOJAPDMNOAP;
+
+	public long FCHCMHMHPPJ;
+
+	public int BNFHECPHINJ;
+
+	public FOFIHBIOCMH DPJMKGPJAKO
+	{
+		get
+		{
+			/*Error: Unknown opcode: 0x24*/;
+		}
+	}
+
+	public virtual void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<LFMHJGEEPID>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public NAFLLGAHLII()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xAA*/;
+	}
+
+	public void OAIIEPEECLI()
+	{
+		OPGCMDDNGDC.KKPHANIKJLI(this);
+	}
+
+	public virtual void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, LENNCNFCLFJ(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public unsafe void Clear()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ == /*Error near IL_0002: Stack underflow*/)
+		{
+			_ = *(uint*)(nint)/*Error near IL_0003: Stack underflow*/;
+			/*Error near IL_0003: Invalid field token*/;
+		}
+		_ = *(IntPtr*)(nint)/*Error near IL_0026: Stack underflow*/;
+		/*Error near IL_0026: Invalid field token*/;
+	}
+
+	protected void KDDHKNKGMEJ(in LFMHJGEEPID MGONDALEHHG, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		DFPICJBLGBN = MGONDALEHHG.DFPICJBLGBN;
+		JNIJENPAJPO = MGONDALEHHG.JNIJENPAJPO;
+		AMIFEELGCLH = MGONDALEHHG.AMIFEELGCLH;
+		IPLEFPBPOLB = MGONDALEHHG.IPLEFPBPOLB;
+		FJEGIIJKDDE = MGONDALEHHG.FJEGIIJKDDE;
+		AFIGIANPFFD = MGONDALEHHG.AFIGIANPFFD;
+		PDHBMBNHGED = MGONDALEHHG.PDHBMBNHGED;
+		ADAMADEHEIE = MGONDALEHHG.ADAMADEHEIE;
+		IKFMFCNICEE = MGONDALEHHG.IKFMFCNICEE;
+		FOJAPDMNOAP = MGONDALEHHG.FOJAPDMNOAP;
+		FCHCMHMHPPJ = MGONDALEHHG.FCHCMHMHPPJ;
+		BNFHECPHINJ = MGONDALEHHG.BNFHECPHINJ;
+	}
+
+	public unsafe virtual void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ == /*Error near IL_0002: Stack underflow*/)
+		{
+			_ = *(uint*)(nint)/*Error near IL_0003: Stack underflow*/;
+			/*Error near IL_0003: Invalid field token*/;
+		}
+		_ = *(IntPtr*)(nint)/*Error near IL_0026: Stack underflow*/;
+		/*Error near IL_0026: Invalid field token*/;
+	}
+
+	public LFMHJGEEPID LENNCNFCLFJ(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new LFMHJGEEPID
+		{
+			DFPICJBLGBN = DFPICJBLGBN,
+			JNIJENPAJPO = JNIJENPAJPO,
+			AMIFEELGCLH = AMIFEELGCLH,
+			IPLEFPBPOLB = IPLEFPBPOLB,
+			FJEGIIJKDDE = FJEGIIJKDDE,
+			AFIGIANPFFD = AFIGIANPFFD,
+			PDHBMBNHGED = PDHBMBNHGED,
+			ADAMADEHEIE = ADAMADEHEIE,
+			IKFMFCNICEE = IKFMFCNICEE,
+			FOJAPDMNOAP = FOJAPDMNOAP,
+			FCHCMHMHPPJ = FCHCMHMHPPJ,
+			BNFHECPHINJ = BNFHECPHINJ
+		};
+	}
+}

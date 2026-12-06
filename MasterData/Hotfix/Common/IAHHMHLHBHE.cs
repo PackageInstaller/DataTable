@@ -1,0 +1,4 @@
+public struct IAHHMHLHBHE
+{
+	public PEACGNJNGHH NDLNINNCHLP;
+}

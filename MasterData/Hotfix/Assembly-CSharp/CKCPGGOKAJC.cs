@@ -1,0 +1,92 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class CKCPGGOKAJC
+{
+	private uint GLMHFKJLMDP;
+
+	private Action<uint> NLLCAOINJIC;
+
+	private static readonly int CJDBGAAANPA = Animator.StringToHash("Bool");
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image GDBNNFOBHFA;
+
+	private Text GHKFPDKJFFK;
+
+	private Text IOKACCFEDNC;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Animator IIELBLPBLKC;
+
+	public void PKBKGFGNFBL(uint GLMHFKJLMDP)
+	{
+		this.GLMHFKJLMDP = GLMHFKJLMDP;
+		PCODPEIDJAH dataById = LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(GLMHFKJLMDP);
+		if (dataById != null)
+		{
+			CLHFHGJABNF dataById2 = LKPKEOCIFAI.DBHBPOIKAPB.GetDataById(dataById.HFEHAIICHFN);
+			GDBNNFOBHFA.sprite = APCFNMEIDEM.LLABCDOFIJG("Avatar", dataById2.EIKDDGKKAMG);
+			GHKFPDKJFFK.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+			int num = Singleton<MNHIKANILBN>.Instance.ADIDBADOAFG(GLMHFKJLMDP);
+			IOKACCFEDNC.text = HOMJKCMHFCE.OEFJKLGKDEC(802117, num);
+		}
+	}
+
+	private void LFOBCGNGCPB(GameObject ILBHDFODPJI)
+	{
+		NLLCAOINJIC?.Invoke(GLMHFKJLMDP);
+	}
+
+	public void NEKENOLFAJM(bool OLNJLCGMCGL)
+	{
+		IIELBLPBLKC.SetBool(CJDBGAAANPA, OLNJLCGMCGL);
+	}
+
+	public CKCPGGOKAJC(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = LFOBCGNGCPB;
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GDBNNFOBHFA = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_GunCharacter");
+		GHKFPDKJFFK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_GunName");
+		IOKACCFEDNC = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_MessageSimpleInfo");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+	}
+
+	public void BIAOPJMJOEO(Action<uint> FAPMMFAGJFE)
+	{
+		NLLCAOINJIC = FAPMMFAGJFE;
+	}
+
+	public void LIECKMJFODD(bool HJAADDBHFJK)
+	{
+		HDNOCBKKKCH.KJKHOEOBEPE(HJAADDBHFJK);
+	}
+}

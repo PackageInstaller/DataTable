@@ -1,0 +1,4 @@
+public struct GMHLEACEMNN
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+}

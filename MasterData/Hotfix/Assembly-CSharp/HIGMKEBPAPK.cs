@@ -1,0 +1,48 @@
+using System.Collections.Generic;
+
+public class HIGMKEBPAPK : ECGDKMJNLOP
+{
+	private Dictionary<uint, bool> DJECHGEBFFH = new Dictionary<uint, bool>();
+
+	public global::CPFGEBAMIBM<NOIBENINIII, bool> MKLNJNKBMMD = new global::CPFGEBAMIBM<NOIBENINIII, bool>();
+
+	public global::CPFGEBAMIBM<NOIBENINIII, bool> CKDFDCBGAEM = new global::CPFGEBAMIBM<NOIBENINIII, bool>();
+
+	public HashSet<NOIBENINIII> JKMLBEBNMCC = new HashSet<NOIBENINIII>();
+
+	public NOIBENINIII MAMMIBKBPMA;
+
+	protected override void OONPKLNIDAK()
+	{
+	}
+
+	public HIGMKEBPAPK(PMNDGJJMIOH NMMILDIJDLE)
+		: base(NMMILDIJDLE)
+	{
+	}
+
+	public void NKKEJDKGIKJ(NOIBENINIII DKCCIKDMMLJ, bool BBIDFCCAKMM)
+	{
+		CKDFDCBGAEM.KPOBJBNKLJP(DKCCIKDMMLJ, BBIDFCCAKMM);
+	}
+
+	protected override void DNPIGGOHBAF()
+	{
+	}
+
+	public void MDHFFMJDCAJ(NOIBENINIII FBPJEFGHNCL)
+	{
+		if (JKMLBEBNMCC.Add(FBPJEFGHNCL))
+		{
+			MKLNJNKBMMD.KPOBJBNKLJP(FBPJEFGHNCL, NFHLFNJAIIO: true);
+		}
+	}
+
+	public void LOEFADCEKOI(NOIBENINIII FBPJEFGHNCL)
+	{
+		if (JKMLBEBNMCC.Remove(FBPJEFGHNCL))
+		{
+			MKLNJNKBMMD.KPOBJBNKLJP(FBPJEFGHNCL, NFHLFNJAIIO: false);
+		}
+	}
+}

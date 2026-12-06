@@ -1,0 +1,4 @@
+public struct EKFDIMAFCEI
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

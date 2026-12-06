@@ -1,0 +1,7 @@
+internal static class IAJDGBEAFHN
+{
+	public static int EPLOAAMPHBC(PHEEPCOGGGB FAPBHCGKGLH)
+	{
+		return PPKGBGNGKPG.CCMIHKDCKPG(FAPBHCGKGLH);
+	}
+}

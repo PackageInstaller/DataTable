@@ -1,0 +1,43 @@
+using System;
+
+public class LHPDMMOLGJK
+{
+	private LJPPBEKAOIL PMGIGIAJGIC;
+
+	private bool KMIKDNPNNHF;
+
+	public bool GECDKJDHLEN => KMIKDNPNNHF;
+
+	public uint GHCENHKAJGF => PMGIGIAJGIC.GHCENHKAJGF;
+
+	public uint DNBAJNPCNAC => PMGIGIAJGIC.DNBAJNPCNAC;
+
+	public bool NOPBNHFAIEK
+	{
+		get
+		{
+			return PMGIGIAJGIC.FGFLJALLNNH;
+		}
+		set
+		{
+			PMGIGIAJGIC.FGFLJALLNNH = value;
+		}
+	}
+
+	public LHPDMMOLGJK(LJPPBEKAOIL FJIJPJEHALB, bool KMIKDNPNNHF)
+	{
+		PMGIGIAJGIC = FJIJPJEHALB;
+		this.KMIKDNPNNHF = KMIKDNPNNHF;
+	}
+
+	public void FFGCBKGDJDD()
+	{
+		PMGIGIAJGIC.GHCENHKAJGF++;
+		PMGIGIAJGIC.FGFLJALLNNH = true;
+	}
+
+	private static DateTime ADPJKMALFBI(uint DJBGJECPPLA)
+	{
+		return new DateTime(1970, 1, 1, 0, 0, 0, 0).AddSeconds(DJBGJECPPLA).ToLocalTime();
+	}
+}

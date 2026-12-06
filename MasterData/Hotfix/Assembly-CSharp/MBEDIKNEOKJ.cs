@@ -1,0 +1,75 @@
+internal sealed class MBEDIKNEOKJ
+{
+	private readonly MNIPMAJMEDJ HDIKOLFDLGJ;
+
+	private bool FIMNOAONNNK(int MFKPKHGPOCK)
+	{
+		if (HDIKOLFDLGJ.BLLDDHKMOKE(MFKPKHGPOCK, out var OEDJAIAEONJ))
+		{
+			return OEDJAIAEONJ.AFFJPPPMDLD;
+		}
+		return false;
+	}
+
+	public MBEDIKNEOKJ(MNIPMAJMEDJ OOBAGENFGBB)
+	{
+		HDIKOLFDLGJ = OOBAGENFGBB;
+	}
+
+	public bool IMEEOHHHCKI(int FPMDDOFEMNJ, HIHIFAFGBPG HCHHAPOMAHK, out string ACDPFEEBAEG)
+	{
+		ACDPFEEBAEG = string.Empty;
+		if (!IKKKOHFPPKO(HCHHAPOMAHK, out var LPELCOCECFH))
+		{
+			ACDPFEEBAEG = "来源道具不是装备";
+			return false;
+		}
+		bool flag = LPELCOCECFH == FPMDDOFEMNJ;
+		if (!flag)
+		{
+			ACDPFEEBAEG = "装备类型与目标槽位不匹配";
+		}
+		return flag;
+	}
+
+	public bool IIFFMCGJPID(HIHIFAFGBPG HCHHAPOMAHK, bool ODDFNPNOMHE, out EKOFJMJNECE IEELGIJIDAL)
+	{
+		IEELGIJIDAL = EKOFJMJNECE.GBAGCEGMLIF;
+		IFKGKJIPCAB iFKGKJIPCAB = HDIKOLFDLGJ.NIPCPBBNHPI();
+		if (iFKGKJIPCAB == null)
+		{
+			return false;
+		}
+		for (int i = 0; i < iFKGKJIPCAB.HJNCMEELAJD.Count; i++)
+		{
+			IEELGIJIDAL = new EKOFJMJNECE
+			{
+				ENADOCEEBKN = AEMMAGNNCEO.Equipment,
+				DMPHBCMIKDG = i
+			};
+			if (!(FIMNOAONNNK(i) & ODDFNPNOMHE) && IMEEOHHHCKI(i, HCHHAPOMAHK, out var _))
+			{
+				return true;
+			}
+		}
+		IEELGIJIDAL = EKOFJMJNECE.GBAGCEGMLIF;
+		return false;
+	}
+
+	public bool IKKKOHFPPKO(HIHIFAFGBPG OEDJAIAEONJ, out int LPELCOCECFH)
+	{
+		LPELCOCECFH = 0;
+		if (!OEDJAIAEONJ.AFFJPPPMDLD || OOJHJOOEOGN.HLJCNGGINLH(OEDJAIAEONJ))
+		{
+			return false;
+		}
+		OIJFLKHENML oIJFLKHENML = HOMJKCMHFCE.OMFPOKKFHHO(OEDJAIAEONJ.KOKKEMABOMA);
+		KNAOGKHFFAI dataById = LKPKEOCIFAI.OHNOJKDECAP.GetDataById(OEDJAIAEONJ.KOKKEMABOMA, ignoreEmpty: true);
+		if (oIJFLKHENML == null || dataById == null || OOJHJOOEOGN.HNDMAGKNFAL(OEDJAIAEONJ))
+		{
+			return false;
+		}
+		LPELCOCECFH = (int)(dataById.PAPJDGEPNMB - 1);
+		return true;
+	}
+}

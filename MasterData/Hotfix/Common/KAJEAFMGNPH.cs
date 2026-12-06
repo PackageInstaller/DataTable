@@ -1,0 +1,82 @@
+internal class KAJEAFMGNPH : CJJKPKIJCJF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public uint LDNDNHCPMEG;
+
+	public long NNABKFKCLGO;
+
+	public uint JPEMOBGHGEJ;
+
+	public override FOFIHBIOCMH DPJMKGPJAKO => FOFIHBIOCMH.TransmitResult;
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, LBLIGKFMJDH(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<GNGEDFLOCBG>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		LDNDNHCPMEG = 0u;
+		NNABKFKCLGO = 0L;
+		JPEMOBGHGEJ = 0u;
+	}
+
+	protected override void FJMPDHPGCLH()
+	{
+		LDNDNHCPMEG = 0u;
+		NNABKFKCLGO = 0L;
+		JPEMOBGHGEJ = 0u;
+	}
+
+	public KAJEAFMGNPH()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = (byte)/*Error near IL_0003: Stack underflow*/;
+		/*Error near IL_0003: starg 53 (out-of-bounds)*/;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public GNGEDFLOCBG LBLIGKFMJDH(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new GNGEDFLOCBG
+		{
+			NDLNINNCHLP = JLOGPONEEAF(MLJAAIOBKGA),
+			LDNDNHCPMEG = LDNDNHCPMEG,
+			NNABKFKCLGO = NNABKFKCLGO,
+			JPEMOBGHGEJ = JPEMOBGHGEJ
+		};
+	}
+
+	public override void OAIIEPEECLI()
+	{
+		NENNOIBJNHM();
+		OPGCMDDNGDC.KKPHANIKJLI(this);
+	}
+
+	protected void KDDHKNKGMEJ(in GNGEDFLOCBG LKDDHAEILAL, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in LKDDHAEILAL.NDLNINNCHLP, MLJAAIOBKGA);
+		LDNDNHCPMEG = LKDDHAEILAL.LDNDNHCPMEG;
+		NNABKFKCLGO = LKDDHAEILAL.NNABKFKCLGO;
+		JPEMOBGHGEJ = LKDDHAEILAL.JPEMOBGHGEJ;
+	}
+}

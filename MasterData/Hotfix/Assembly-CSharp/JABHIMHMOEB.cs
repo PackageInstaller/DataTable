@@ -1,0 +1,12 @@
+using System.Collections.Generic;
+
+public interface JABHIMHMOEB
+{
+	void GPDDEIBDPBK();
+
+	void AABMIHAAPEP(List<string> PLDNADKNAIA);
+
+	bool LFCDCINBILJ(string MOFINOEMDNB);
+
+	void NKKGLCLNPLM(string MOFINOEMDNB, MJJBIPHHPEK MOCNOCHBIGD, PMMPJKFDOKF OPPEMAANBJG);
+}

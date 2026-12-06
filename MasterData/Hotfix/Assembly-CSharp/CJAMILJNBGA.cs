@@ -1,0 +1,97 @@
+using System;
+using System.Collections.Generic;
+
+internal sealed class CJAMILJNBGA
+{
+	private readonly ADJCDLBBFLM KKCJGKPOBEM;
+
+	private readonly DGAFOAFEAEH LFEPHKKBEAL;
+
+	public GLMABCPIIJK GGMBBFPLMHH()
+	{
+		return KKCJGKPOBEM.GGMBBFPLMHH();
+	}
+
+	public GLMABCPIIJK KAAFGDPOABD(ALMNMNOGBOG IJFEJPCDBKJ, uint HDNJPFBLHDG)
+	{
+		return KKCJGKPOBEM.EHGJGCALHOI(new ABHHGIOGEDA(HKEOPOAOJCC.Runtime, DIFLEPJDLGM.RuntimeAmmo, new ALMNMNOGBOG[1] { IJFEJPCDBKJ }, null, GOLFFOFAPNI: false, FHAHABNOBFJ: false, JNPCNHGCBOL: false, DDAMGKKKNAA: false, LFEPHKKBEAL.JPNHDNCGFAO(HDNJPFBLHDG, new ALMNMNOGBOG[1] { IJFEJPCDBKJ }, Array.Empty<int>()), EMJGCEBJMHD: true));
+	}
+
+	public CJAMILJNBGA(ADJCDLBBFLM FFFCACDBCMP, DGAFOAFEAEH PJANIOEBMFA)
+	{
+		KKCJGKPOBEM = FFFCACDBCMP ?? throw new ArgumentNullException("transactions");
+		LFEPHKKBEAL = PJANIOEBMFA ?? throw new ArgumentNullException("projection");
+	}
+
+	private static ALMNMNOGBOG MFHHEPJJHHL(FFIOJCLDDIG CJEEBPIAIHK)
+	{
+		switch (CJEEBPIAIHK.GAGKJCMBJHJ)
+		{
+		case IFMPPNOEGIK.SafeBox:
+			return new ALMNMNOGBOG(OEMMKKMNBFF.SafeBox, CJEEBPIAIHK.DMPHBCMIKDG);
+		case IFMPPNOEGIK.Equipment:
+			return new ALMNMNOGBOG(OEMMKKMNBFF.Equipment, CJEEBPIAIHK.DMPHBCMIKDG);
+		case IFMPPNOEGIK.Weapon:
+			if (CJEEBPIAIHK.MKFFCONPOEJ != LCBANOFJPJE.None)
+			{
+				return new ALMNMNOGBOG(OEMMKKMNBFF.WeaponPlugin, CJEEBPIAIHK.DMPHBCMIKDG, (int)CJEEBPIAIHK.MKFFCONPOEJ);
+			}
+			return new ALMNMNOGBOG(OEMMKKMNBFF.Weapon, CJEEBPIAIHK.DMPHBCMIKDG, (int)((CJEEBPIAIHK.BCMMAKBMAKL != MEIPFEEBMBE.None) ? CJEEBPIAIHK.BCMMAKBMAKL : MEIPFEEBMBE.GunWeapon));
+		default:
+			return new ALMNMNOGBOG(OEMMKKMNBFF.MainBag, CJEEBPIAIHK.DMPHBCMIKDG);
+		}
+	}
+
+	public GLMABCPIIJK KHHAIAPMDAF(PFCJEMJELLM GMOGFCAGFOH)
+	{
+		if (GMOGFCAGFOH == null)
+		{
+			throw new ArgumentNullException("patch");
+		}
+		if (GMOGFCAGFOH.CONIBBFHHBP)
+		{
+			return KKCJGKPOBEM.EHGJGCALHOI(new ABHHGIOGEDA(HKEOPOAOJCC.Server, DIFLEPJDLGM.FullSnapshot, null, null, GOLFFOFAPNI: true, FHAHABNOBFJ: true, GMOGFCAGFOH.GACGPBCKFGJ, DDAMGKKKNAA: true, LFEPHKKBEAL.HBDANBCIAJM(GMOGFCAGFOH.FDINEFJJAFO)));
+		}
+		List<ALMNMNOGBOG> list = new List<ALMNMNOGBOG>((GMOGFCAGFOH.AJOEDALGNEF?.Count ?? 0) + (GMOGFCAGFOH.KGEDJKBHMHO?.Count ?? 0));
+		if (GMOGFCAGFOH.AJOEDALGNEF != null)
+		{
+			for (int i = 0; i < GMOGFCAGFOH.AJOEDALGNEF.Count; i++)
+			{
+				list.Add(MFHHEPJJHHL(GMOGFCAGFOH.AJOEDALGNEF.get_Item(i)));
+			}
+		}
+		if (GMOGFCAGFOH.KGEDJKBHMHO != null)
+		{
+			for (int j = 0; j < GMOGFCAGFOH.KGEDJKBHMHO.Count; j++)
+			{
+				list.Add(new ALMNMNOGBOG(OEMMKKMNBFF.TempBag, GMOGFCAGFOH.KGEDJKBHMHO.get_Item(j)));
+			}
+		}
+		IReadOnlyList<int> readOnlyList = Array.Empty<int>();
+		if (GMOGFCAGFOH.JMLFDEMINEM)
+		{
+			int[] array = new int[LFEPHKKBEAL.BGHAEHKPPGM];
+			for (int k = 0; k < array.Length; k++)
+			{
+				array[k] = k;
+			}
+			readOnlyList = array;
+		}
+		bool flag = GMOGFCAGFOH.ILELJGNOPOL || (GMOGFCAGFOH.AJOEDALGNEF != null && GMOGFCAGFOH.AJOEDALGNEF.Count > 0);
+		if (list.Count == 0 && readOnlyList.Count == 0 && !GMOGFCAGFOH.PEOLNNHABGF && !flag && !GMOGFCAGFOH.GACGPBCKFGJ)
+		{
+			return KKCJGKPOBEM.EHGJGCALHOI(new ABHHGIOGEDA(HKEOPOAOJCC.Server, DIFLEPJDLGM.Delta));
+		}
+		bool flag2 = GMOGFCAGFOH.PEOLNNHABGF || GMOGFCAGFOH.GACGPBCKFGJ;
+		for (int l = 0; l < list.Count; l++)
+		{
+			if (flag2)
+			{
+				break;
+			}
+			flag2 = list.get_Item(l).MJIMGKGBCKN == OEMMKKMNBFF.WeaponPlugin || (list.get_Item(l).MJIMGKGBCKN == OEMMKKMNBFF.Weapon && list.get_Item(l).LMNHFLJFKBE != 5);
+		}
+		OMAMJJNBPBC pJANIOEBMFA = (flag2 ? LFEPHKKBEAL.HBDANBCIAJM(GMOGFCAGFOH.FDINEFJJAFO) : LFEPHKKBEAL.JPNHDNCGFAO(GMOGFCAGFOH.FDINEFJJAFO, list, readOnlyList));
+		return KKCJGKPOBEM.EHGJGCALHOI(new ABHHGIOGEDA(HKEOPOAOJCC.Server, DIFLEPJDLGM.Delta, list, readOnlyList, GMOGFCAGFOH.PEOLNNHABGF, flag, GMOGFCAGFOH.GACGPBCKFGJ, DDAMGKKKNAA: false, pJANIOEBMFA, !flag2));
+	}
+}

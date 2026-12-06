@@ -1,0 +1,3412 @@
+[
+  {
+    "1": 7001,
+    "2": "MISC_Explosive"
+  },
+  {
+    "1": 7002,
+    "2": "CF_Turret_Gatling",
+    "4": [
+      "EN_MISC_Turret",
+      "Gatling"
+    ]
+  },
+  {
+    "1": 7003,
+    "2": "MISC_TurretGrenade",
+    "4": "EN_MISC_Turret"
+  },
+  {
+    "1": 7004,
+    "2": "MISC_Jerrican"
+  },
+  {
+    "1": 7005,
+    "2": "MISC_GasCylinders"
+  },
+  {
+    "1": 7006,
+    "2": "MISC_TurretDefense"
+  },
+  {
+    "1": 7007,
+    "2": "MISC_TurretGrenade"
+  },
+  {
+    "1": 7008,
+    "2": "CF_MachineGun_orange"
+  },
+  {
+    "1": 7009,
+    "2": "CF_MachineGun_white"
+  },
+  {
+    "1": 7010,
+    "2": "MISC_JerricanWater"
+  },
+  {
+    "1": 7011,
+    "2": "MISC_EnemyTokenWarning"
+  },
+  {
+    "1": 7014,
+    "2": "ELID_Nemertea_Summon01"
+  },
+  {
+    "1": 7015,
+    "2": "MISC_Cargo_Box_01"
+  },
+  {
+    "1": 7016,
+    "2": "MISC_EnemyToken"
+  },
+  {
+    "1": 7017,
+    "2": "ELID_Thutoad_Summon01"
+  },
+  {
+    "1": 7018,
+    "2": "CF_Darture_evo_Summon01"
+  },
+  {
+    "1": 7021,
+    "2": "MISC_Landmine_01"
+  },
+  {
+    "1": 7022,
+    "2": "ELID_SpawnerLite",
+    "4": "EN_Elid_Spawner"
+  },
+  {
+    "1": 7023,
+    "2": "ELID_SpawnerStandard",
+    "4": "EN_Elid_Spawner"
+  },
+  {
+    "1": 7024,
+    "2": "ELID_MacrophageSpawner",
+    "4": "EN_Elid_Spawner"
+  },
+  {
+    "1": 100901,
+    "2": "ColphneSR0101",
+    "3": 1009,
+    "4": [
+      "C_SR01_Colphne",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 100903,
+    "2": "ColphneSR0103",
+    "3": 1009,
+    "4": [
+      "C_SR01_Colphne",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 100999,
+    "2": "ColphneDorm"
+  },
+  {
+    "1": 103401,
+    "2": "MacqiatoSSR0101",
+    "3": 1034,
+    "4": [
+      "C_SSR01_Macqiato",
+      "Gun_RF",
+      "C_MacqiatoSSR0101"
+    ],
+    "5": 204,
+    "6": 3
+  },
+  {
+    "1": 103402,
+    "2": "MacqiatoSSR0102",
+    "3": 1034,
+    "4": [
+      "C_SSR01_Macqiato",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 103403,
+    "2": "MacqiatoSSR0103",
+    "3": 1034,
+    "4": [
+      "C_SSR01_Macqiato",
+      "Gun_RF"
+    ],
+    "5": 205,
+    "6": 2
+  },
+  {
+    "1": 103499,
+    "2": "MacqiatoDorm"
+  },
+  {
+    "1": 103501,
+    "2": "JiangyuSSR0101",
+    "3": 1035,
+    "4": [
+      "C_SSR01_Jiangyu",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 103599,
+    "2": "JiangyuDorm"
+  },
+  {
+    "1": 105601,
+    "2": "LevaSSR0101",
+    "3": 1056,
+    "4": [
+      "C_SSR01_Leva",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 105602,
+    "2": "LevaSSR0102",
+    "3": 1056,
+    "4": [
+      "C_SSR0102_Leva",
+      "Gun_SMG"
+    ],
+    "5": 204,
+    "6": 3
+  },
+  {
+    "1": 105603,
+    "2": "LevaSSR0103",
+    "3": 1056,
+    "4": [
+      "C_SSR0102_Leva",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 96345,
+    "2": "ELID_Thutoad_Summon02"
+  },
+  {
+    "1": 96347,
+    "2": "Hole"
+  },
+  {
+    "1": 105001,
+    "2": "ZhaohuiSSR0101",
+    "3": 1050,
+    "4": [
+      "C_SSR01_ZhaoHui",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 105099,
+    "2": "ZhaohuiDorm"
+  },
+  {
+    "1": 105101,
+    "2": "MishtySSR0101",
+    "3": 1051,
+    "4": [
+      "C_SSR01_Mishty",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 105199,
+    "2": "MishtyDorm"
+  },
+  {
+    "1": 6201,
+    "2": "ELID_ThutoadIce",
+    "3": 16201,
+    "4": "EN_ELID_Thutoad"
+  },
+  {
+    "1": 6210,
+    "2": "ELID_HammerThorn",
+    "3": 16210,
+    "4": "EN_ELID_Thorn"
+  },
+  {
+    "1": 6211,
+    "2": "ELID_ThutoadPoison",
+    "3": 16201,
+    "4": [
+      "EN_ELID_Thutoad",
+      "EN_ELID_Crocodeer"
+    ]
+  },
+  {
+    "1": 6213,
+    "2": "ELID_Crismole",
+    "3": 16213,
+    "4": [
+      "EN_ELID_Crismole",
+      "EN_ELID_Pitsard"
+    ]
+  },
+  {
+    "1": 6214,
+    "2": "ELID_Crocodeer",
+    "3": 16214,
+    "4": [
+      "EN_ELID_Crocodeer",
+      "EN_ELID_Thutoad",
+      "C_SSR01_Vepley"
+    ]
+  },
+  {
+    "1": 6215,
+    "2": "ELID_BombBug",
+    "3": 16215,
+    "4": [
+      "EN_ELID_LycosaSingoriensis",
+      "EN_ELID_BombBug"
+    ]
+  },
+  {
+    "1": 6216,
+    "2": "ELID_Bat",
+    "3": 16216,
+    "4": "EN_ELID_Bat"
+  },
+  {
+    "1": 6217,
+    "2": "ELID_Obshare",
+    "4": "EN_ELID_Obshare"
+  },
+  {
+    "1": 6218,
+    "2": "ELID_PolylabrisSnail",
+    "4": "EN_ELID_PolylabrisSnail"
+  },
+  {
+    "1": 6220,
+    "2": "ELID_HammerThornWater",
+    "3": 16210,
+    "4": "EN_ELID_Thorn"
+  },
+  {
+    "1": 6224,
+    "2": "ELID_CrocodeerWater",
+    "3": 16214,
+    "4": [
+      "EN_ELID_Crocodeer",
+      "EN_ELID_Thutoad"
+    ]
+  },
+  {
+    "1": 6234,
+    "2": "ELID_CrocodeerPoison",
+    "3": 16214,
+    "4": [
+      "EN_ELID_Crocodeer",
+      "EN_ELID_Thutoad"
+    ]
+  },
+  {
+    "1": 6241,
+    "2": "ELID_ArrowThornElite",
+    "3": 16210,
+    "4": "EN_ELID_Thorn"
+  },
+  {
+    "1": 6242,
+    "2": "ELID_CrismoleElite",
+    "3": 16213,
+    "4": "EN_ELID_Crismole"
+  },
+  {
+    "1": 6243,
+    "2": "ELID_HammerThornElite",
+    "3": 16210,
+    "4": "EN_ELID_Thorn"
+  },
+  {
+    "1": 6244,
+    "2": "ELID_Spider",
+    "3": 16215,
+    "4": "EN_ELID_LycosaSingoriensis"
+  },
+  {
+    "1": 6245,
+    "2": "ELID_Spider_Little",
+    "3": 16215,
+    "4": "EN_ELID_LycosaSingoriensis"
+  },
+  {
+    "1": 6246,
+    "2": "ELID_Nemertea",
+    "3": 16246,
+    "4": [
+      "EN_ELID_Nemertea",
+      "EN_ELID_Crocodeer"
+    ]
+  },
+  {
+    "1": 6247,
+    "2": "Elid_ScophinxMoths",
+    "4": "EN_Elid_ScophinxMoths"
+  },
+  {
+    "1": 6248,
+    "2": "ELID_Nemertea",
+    "3": 16246,
+    "4": [
+      "EN_ELID_Nemertea",
+      "EN_ELID_Crocodeer"
+    ]
+  },
+  {
+    "1": 6250,
+    "2": "ELID_EliteButterfly",
+    "4": "EN_ELID_EliteButterfly"
+  },
+  {
+    "1": 6273,
+    "2": "ELID_CrismoleSummon"
+  },
+  {
+    "1": 6282,
+    "2": "ELID_Sheepshead_Dinosaur",
+    "4": "EN_ELID_Sheepsheas_Dinosaur"
+  },
+  {
+    "1": 9006,
+    "2": "CF_Sextans_Default_Summon01"
+  },
+  {
+    "1": 9008,
+    "2": "CF_Sextans_Default_Summon03"
+  },
+  {
+    "1": 96141,
+    "2": "FB_FeladeCaptain"
+  },
+  {
+    "1": 108901,
+    "2": "KuroSSR0101",
+    "3": 1089,
+    "4": [
+      "C_SSR01_Kuro",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 108101,
+    "2": "EaglettaSSR0101",
+    "3": 1081,
+    "4": [
+      "C_SSR01_Eagletta",
+      "Gun_HG"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 69641,
+    "2": "Eber_Summond06"
+  },
+  {
+    "1": 69642,
+    "2": "Eber_Summond07"
+  },
+  {
+    "1": 106401,
+    "2": "FlorenceSSR0101",
+    "3": 1064,
+    "4": [
+      "C_SSR01_Florence",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 5
+  },
+  {
+    "1": 106402,
+    "2": "FlorenceSSR0102",
+    "3": 1064,
+    "4": [
+      "C_SSR01_Florence",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 107801,
+    "2": "FaelynnSSR0101",
+    "3": 1078,
+    "4": [
+      "C_SSR01_Faelynn",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 5
+  },
+  {
+    "1": 694101,
+    "2": "Children/Transform_child_05/NONE_KoshmarSummon_Mishty"
+  },
+  {
+    "1": 694102,
+    "2": "Children/Transform_child_06/NONE_KoshmarSummon_Andoris"
+  },
+  {
+    "1": 694103,
+    "2": "Children/Transform_child_07/NONE_KoshmarSummon_Welrod"
+  },
+  {
+    "1": 6851,
+    "2": "CF_Darture",
+    "3": 16851,
+    "4": [
+      "EN_CF_Darture",
+      "EN_PLDS_Unitasion"
+    ]
+  },
+  {
+    "1": 6852,
+    "2": "CF_Darture_evo",
+    "3": 16852,
+    "4": [
+      "EN_CF_Darture",
+      "EN_PLDS_Unitasion"
+    ]
+  },
+  {
+    "1": 6853,
+    "2": "CF_Sextans",
+    "3": 16853,
+    "4": [
+      "EN_CF_Sextans",
+      "Gun_HG"
+    ]
+  },
+  {
+    "1": 6858,
+    "2": "CF_LoseSextans",
+    "3": 16858,
+    "4": "EN_CF_LoseSextans"
+  },
+  {
+    "1": 6863,
+    "2": "SFG_Blusphere02",
+    "3": 16863,
+    "4": "EN_SFG_Blusphere02"
+  },
+  {
+    "1": 6871,
+    "2": "Mecha_Support",
+    "4": [
+      "EN_Mecha",
+      "C_SR01_Groza",
+      "C_SR_Cheeta"
+    ]
+  },
+  {
+    "1": 6872,
+    "2": "Mecha_Supperess",
+    "4": "EN_Mecha"
+  },
+  {
+    "1": 6873,
+    "2": "Mecha_Guard",
+    "4": "EN_Mecha"
+  },
+  {
+    "1": 6874,
+    "2": "Mecha_Melee"
+  },
+  {
+    "1": 7201,
+    "2": "SK_TrainingBot"
+  },
+  {
+    "1": 7202,
+    "2": "SK_CheetaBot",
+    "3": 17202,
+    "4": "EN_NONE_CheetaBOSS"
+  },
+  {
+    "1": 10641,
+    "4": "EN_ELID_Thorn"
+  },
+  {
+    "1": 10651
+  },
+  {
+    "1": 68721,
+    "2": "Mecha_Device"
+  },
+  {
+    "1": 68731,
+    "2": "Mecha_Device2"
+  },
+  {
+    "1": 107201,
+    "2": "LiushihSSR0101",
+    "3": 1072,
+    "4": [
+      "C_SSR01_Liushih",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 105801,
+    "2": "LeneSSR0101",
+    "3": 1058,
+    "4": [
+      "C_SSR01_Lene",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 106701,
+    "2": "HelenSSR0101",
+    "3": 1067,
+    "4": [
+      "C_SSR01_Helen",
+      "C_SSR0101_Helen",
+      "Gun_SG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 106702,
+    "2": "HelenSSR0102",
+    "3": 1067,
+    "4": [
+      "C_SSR01_Helen",
+      "Gun_SG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 103301,
+    "2": "MosinnagantSSR0101",
+    "3": 1033,
+    "4": [
+      "C_SSR01_Mosinnagant",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 103399,
+    "2": "MosinnagantDorm"
+  },
+  {
+    "1": 103699,
+    "2": "KseniaDorm"
+  },
+  {
+    "1": 107601,
+    "2": "SoppoSSR0101",
+    "3": 1076,
+    "4": [
+      "C_SSR01_Soppo",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 107001,
+    "2": "CheyanneSSR0101",
+    "3": 1070,
+    "4": [
+      "C_SSR01_Cheyanne",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 107301,
+    "2": "SextansSSR0101",
+    "3": 1073,
+    "4": "C_SSR01_Sextans",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 107401,
+    "2": "OTs14SSR0101",
+    "3": 1074,
+    "4": [
+      "C_SSR0101_OTs14",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 107402,
+    "2": "OTs14SSR0102",
+    "3": 1074,
+    "4": [
+      "C_SSR01_OTs14",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 6501,
+    "2": "Bolidao_ProfFertilizer",
+    "4": "EN_Bolidao_ProfFertilizer"
+  },
+  {
+    "1": 6502,
+    "2": "Bolidao_DrWeeding",
+    "4": "EN_Bolidao_DrWeeding"
+  },
+  {
+    "1": 6503,
+    "2": "Bolidao_SCHSmoke",
+    "4": "EN_Bolidao_SCHSomke"
+  },
+  {
+    "1": 6504,
+    "2": "Bolidao_TtTargeting",
+    "4": "EN_Bolidao_TtTargerting"
+  },
+  {
+    "1": 6541,
+    "2": "Bolidao_HackerGurad",
+    "4": "EN_Bolidao_HackerGuard"
+  },
+  {
+    "1": 6542,
+    "2": "Bolidao_ReclamationExpertPhantomMix",
+    "4": "EN_Bolidao_ReclamationExpertPhantom"
+  },
+  {
+    "1": 6551,
+    "2": "Bolidao_StrangeDoll",
+    "4": "EN_Bolidao_StrangeDoll"
+  },
+  {
+    "1": 68631,
+    "2": "SFG_Blusphere_Summon",
+    "4": "EN_SFG_Blusphere02_Summon"
+  },
+  {
+    "1": 69011,
+    "2": "None_TankBaseSummond"
+  },
+  {
+    "1": 69012,
+    "2": "None_TankSummond"
+  },
+  {
+    "1": 104201,
+    "2": "AndorisSSR0101",
+    "3": 1042,
+    "4": [
+      "C_SSR01_Andoris",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 105301,
+    "2": "PeriSSR0101",
+    "3": 1053,
+    "4": [
+      "C_SSR01_Peri",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 66021,
+    "2": "None_MotorDrivenN2_Summond"
+  },
+  {
+    "1": 101301,
+    "2": "LennaSSR0101",
+    "3": 1013,
+    "4": [
+      "C_SSR01_Lenna",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 101305,
+    "2": "LennaSSR0105",
+    "3": 1013,
+    "4": [
+      "C_SSR01_Lenna",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 101399,
+    "2": "LennaDorm"
+  },
+  {
+    "1": 102901,
+    "2": "SabrinaSSR0101",
+    "3": 1029,
+    "4": [
+      "C_SSR0101_Sabrina",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 102999,
+    "2": "SabrinaDorm"
+  },
+  {
+    "1": 693101,
+    "2": "Children/Transform_child_03/MISC_deepWarshipCannon_y08_2"
+  },
+  {
+    "1": 693102,
+    "2": "Children/Transform_child_01/Bolidao_PhantomCannon_Poison"
+  },
+  {
+    "1": 693103,
+    "2": "Children/Transform_child_02/Bolidao_PhantomCannon_Water"
+  },
+  {
+    "1": 67031,
+    "2": "AELG_ExecutionSquadMachinist02",
+    "4": "EN_AELG_ExecutionSquadMachinist"
+  },
+  {
+    "1": 103899,
+    "2": "LittaraDorm"
+  },
+  {
+    "1": 108201,
+    "2": "CeciliaSSR0101",
+    "3": 1082,
+    "4": [
+      "C_SSR01_Cecilia",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 106301,
+    "2": "WelrodSSR0101",
+    "3": 1063,
+    "4": [
+      "C_SSR01_Welrod",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 108801,
+    "2": "DestroyerSSR0101",
+    "3": 1088,
+    "4": [
+      "C_SSR01_Destroyer",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 4
+  },
+  {
+    "1": 6410,
+    "2": "PLDS_U023Melee",
+    "4": "EN_PLDS_U023"
+  },
+  {
+    "1": 6411,
+    "2": "PLDS_U047SMG",
+    "4": "EN_PLDS_U047"
+  },
+  {
+    "1": 6412,
+    "2": "PLDS_U039Sniper",
+    "4": "EN_PLDS_U039"
+  },
+  {
+    "1": 6413,
+    "2": "PLDS_U015Support",
+    "4": "EN_PLDS_U015"
+  },
+  {
+    "1": 6414,
+    "2": "PLDS_U033Sniper",
+    "4": "EN_PLDS_U033"
+  },
+  {
+    "1": 6420,
+    "2": "PLDS_U023Melee_Fire",
+    "4": "EN_PLDS_U023"
+  },
+  {
+    "1": 6421,
+    "2": "PLDS_U047SMG_Fire",
+    "4": "EN_PLDS_U047"
+  },
+  {
+    "1": 6422,
+    "2": "PLDS_U039Sniper_Fire",
+    "4": "EN_PLDS_U039"
+  },
+  {
+    "1": 6423,
+    "2": "PLDS_U015Support_Fire",
+    "4": "EN_PLDS_U015"
+  },
+  {
+    "1": 6430,
+    "2": "PLDS_U023Melee_Poison",
+    "4": "EN_PLDS_U023"
+  },
+  {
+    "1": 6431,
+    "2": "PLDS_U047SMG_Poison",
+    "4": [
+      "EN_PLDS_U047",
+      "EN_PLDS_U023"
+    ]
+  },
+  {
+    "1": 6432,
+    "2": "PLDS_U039Sniper_Poison",
+    "4": [
+      "EN_PLDS_U039",
+      "EN_PLDS_U023"
+    ]
+  },
+  {
+    "1": 6433,
+    "2": "PLDS_U015Support_Poison",
+    "4": "EN_PLDS_U015"
+  },
+  {
+    "1": 6441,
+    "2": "PLDS_Niter249",
+    "3": 16441,
+    "4": "EN_PLDS_Niter"
+  },
+  {
+    "1": 6442,
+    "2": "PLDS_UnitasIon",
+    "3": 16442,
+    "4": "EN_PLDS_Unitasion"
+  },
+  {
+    "1": 6443,
+    "2": "PLDS_UnitasIonN2",
+    "3": 16442,
+    "4": "EN_PLDS_Unitasion"
+  },
+  {
+    "1": 6481,
+    "2": "PLDS_Bellator137",
+    "4": "EN_PLDS_Unitasion"
+  },
+  {
+    "1": 6482,
+    "2": "PLDS_Bellator212",
+    "4": "EN_PLDS_Unitasion"
+  },
+  {
+    "1": 7101,
+    "2": "MGDroneR01"
+  },
+  {
+    "1": 67714,
+    "2": "JLE_CompositeSentry_Summon"
+  },
+  {
+    "1": 70150,
+    "2": "MISC_Roadblock",
+    "4": "EN_ELID_Roadblock"
+  },
+  {
+    "1": 70160,
+    "2": "MISC_Bastion",
+    "4": "EN_Obj_Bastion"
+  },
+  {
+    "1": 106201,
+    "2": "LewisSSR0101",
+    "3": 1062,
+    "4": [
+      "C_SSR01_Lewis",
+      "Gun_MG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 106202,
+    "2": "LewisSSR0102",
+    "3": 1062,
+    "4": [
+      "C_SSR01_Lewis",
+      "Gun_MG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 6311,
+    "2": "TX_AegisFrontsight",
+    "4": "EN_TX_AegisFrontsight"
+  },
+  {
+    "1": 6312,
+    "2": "TX_GolyatBlack",
+    "4": "EN_TX_Golyat"
+  },
+  {
+    "1": 6313,
+    "2": "TX_Dinergate",
+    "4": [
+      "EN_TX_Dinergate",
+      "EN_TX_Golyat"
+    ]
+  },
+  {
+    "1": 6314,
+    "2": "TX_AegisWall",
+    "4": "EN_TX_AegisWall"
+  },
+  {
+    "1": 6315,
+    "2": "TX_AegisMelee",
+    "4": "EN_TX_AegisMelee"
+  },
+  {
+    "1": 6316,
+    "2": "TX_AegisSuppress",
+    "4": "EN_TX_AegisSuppress"
+  },
+  {
+    "1": 6317,
+    "2": "TX_MachineSpider",
+    "4": "EN_TX_MachineSpider"
+  },
+  {
+    "1": 6318,
+    "2": "TX_BallLightning",
+    "4": "EN_TX_BallLightning"
+  },
+  {
+    "1": 6321,
+    "2": "TX_AegisFrontsightElectric",
+    "4": "EN_TX_AegisFrontsight"
+  },
+  {
+    "1": 6322,
+    "2": "TX_GolyatElectric",
+    "4": "EN_TX_Golyat"
+  },
+  {
+    "1": 6332,
+    "2": "TX_GolyatIce",
+    "4": "EN_TX_Golyat"
+  },
+  {
+    "1": 6334,
+    "2": "TX_AegisWallIce",
+    "4": "EN_TX_AegisWall"
+  },
+  {
+    "1": 6340,
+    "2": "TX_AegisArtillery_SWAP",
+    "4": "EN_TX_AegisArtillery"
+  },
+  {
+    "1": 6341,
+    "2": "TX_AegisEdgeSWAP",
+    "4": "EN_TX_AegisMelee"
+  },
+  {
+    "1": 6342,
+    "2": "TX_ScoutBlack",
+    "4": [
+      "EN_TX_ScoutElite",
+      "EN_TX_Scout"
+    ]
+  },
+  {
+    "1": 6344,
+    "2": "TX_AegisWallSWAP",
+    "4": "EN_TX_AegisWall"
+  },
+  {
+    "1": 6345,
+    "2": "TX_AegisJetpack",
+    "4": [
+      "EN_TX_AegisWall",
+      "EN_TX_AegisJetpack"
+    ]
+  },
+  {
+    "1": 6347,
+    "2": "TX_AegisLeah",
+    "4": "EN_TX_AegisLeah"
+  },
+  {
+    "1": 6348,
+    "2": "TX_FlareCerberus",
+    "4": "EN_TX_FlareCerberus"
+  },
+  {
+    "1": 6351,
+    "2": "TX_FlareCerberus_Summond"
+  },
+  {
+    "1": 6352,
+    "2": "TX_FlareCerberus_Summond_Water"
+  },
+  {
+    "1": 6353,
+    "2": "TX_FlareCerberus_Summond_Poison"
+  },
+  {
+    "1": 7302,
+    "2": "SK_TrainingBot_Thief",
+    "3": 17302,
+    "4": "EN_SK_TrainingBot_Thief"
+  },
+  {
+    "1": 10501,
+    "2": "ZhaohuiSSR01_Summon",
+    "4": "C_SSR01_ZhaoHui"
+  },
+  {
+    "1": 106501,
+    "2": "AlvaSSR0101",
+    "3": 1065,
+    "4": [
+      "C_SSR01_Alva",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 106502,
+    "2": "AlvaSSR0102",
+    "3": 1065,
+    "4": [
+      "C_SSR01_Alva",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1000,
+    "2": "PlayerToken"
+  },
+  {
+    "1": 1001,
+    "2": "CharolicSR01",
+    "3": 1001,
+    "4": "C_SR01_Charolic",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1008,
+    "2": "NemesisSR01",
+    "3": 1008,
+    "4": [
+      "C_SR01_Nemesis",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1009,
+    "2": "ColphneSR01",
+    "3": 1009,
+    "4": [
+      "C_SR01_Colphne",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1013,
+    "2": "LennaSSR01",
+    "3": 1013,
+    "4": [
+      "C_SSR01_Lenna",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1015,
+    "2": "VepleySSR01",
+    "3": 1015,
+    "4": [
+      "C_SSR01_Vepley",
+      "Gun_SG",
+      "C_SR01_Groza"
+    ],
+    "5": 203,
+    "6": 3
+  },
+  {
+    "1": 1017,
+    "2": "GrozaSR01",
+    "3": 1017,
+    "4": [
+      "C_SR01_Groza",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1021,
+    "2": "PerityaSSR01",
+    "3": 1021,
+    "4": [
+      "C_SSR01_Peritya",
+      "Gun_MG"
+    ],
+    "5": 201,
+    "6": 1
+  },
+  {
+    "1": 1022,
+    "2": "SharkrySR01",
+    "3": 1022,
+    "4": [
+      "C_SSR01_Sharkry",
+      "Gun_AR"
+    ],
+    "5": 205,
+    "6": 2
+  },
+  {
+    "1": 1023,
+    "2": "DusevnyjSSR01",
+    "3": 1023,
+    "4": [
+      "C_SSR01_Dusevnyj",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 4
+  },
+  {
+    "1": 1024,
+    "2": "CheetaSR01",
+    "3": 1024,
+    "4": [
+      "C_SR01_Cheeta",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1025,
+    "2": "TololoSSR01",
+    "3": 1025,
+    "4": [
+      "C_SSR01_Tololo",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1026,
+    "2": "NagantSR01",
+    "3": 1026,
+    "4": [
+      "C_SR01_Nagant",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1027,
+    "2": "QiongjiuSSR01",
+    "3": 1027,
+    "4": [
+      "C_SSR01_Qiongjiu",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1028,
+    "2": "CentaureissiSSR01",
+    "3": 1028,
+    "4": [
+      "C_SSR01_Centaureissi",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1029,
+    "2": "SabrinaSSR01",
+    "3": 1029,
+    "4": [
+      "C_SSR01_Sabrina",
+      "Gun_SG"
+    ],
+    "5": 205,
+    "6": 3
+  },
+  {
+    "1": 1032,
+    "2": "DaiyanSSR01",
+    "3": 1032,
+    "4": [
+      "C_SSR01_Daiyan",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1033,
+    "2": "MosinnagantSSR01",
+    "3": 1033,
+    "4": [
+      "C_SSR01_Mosinnagant",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1034,
+    "2": "MacqiatoSSR01",
+    "3": 1034,
+    "4": [
+      "C_SSR01_Macqiato",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1035,
+    "2": "JiangyuSSR01",
+    "3": 1035,
+    "4": [
+      "C_SSR01_Jiangyu",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 1036,
+    "2": "KseniaSR01",
+    "3": 1036,
+    "4": [
+      "C_SR01_Kesina",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1037,
+    "2": "UllridSSR01",
+    "3": 1037,
+    "4": "C_SSR01_Ullrid",
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1038,
+    "2": "LittaraSR01",
+    "3": 1038,
+    "4": [
+      "C_SR01_Littara",
+      "Gun_MG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1039,
+    "2": "SuomiSSR01",
+    "3": 1039,
+    "4": [
+      "C_SSR01_Suomi",
+      "Gun_SMG"
+    ],
+    "5": 203,
+    "6": 3
+  },
+  {
+    "1": 1040,
+    "2": "PapashaSSR01",
+    "3": 1040,
+    "4": [
+      "C_SSR01_Papasha",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1041,
+    "2": "LottaSR01",
+    "3": 1041,
+    "4": [
+      "C_SR01_Lotta",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1042,
+    "2": "AndorisSSR01",
+    "3": 1042,
+    "4": [
+      "C_SSR01_Andoris",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 1043,
+    "2": "FayeeSR01",
+    "3": 1043,
+    "4": [
+      "C_SSR01_Faye",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1044,
+    "2": "VectorSSR01",
+    "3": 1044,
+    "4": [
+      "C_SSR01_Vector",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1045,
+    "2": "BiyocaSSR01",
+    "3": 1045,
+    "4": [
+      "C_SSR01_Biyoca",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1047,
+    "2": "SpringfieldSSR01",
+    "3": 1047,
+    "4": [
+      "C_SSR01_Springfield",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1048,
+    "2": "QiuhuaSSR01",
+    "3": 1048,
+    "4": [
+      "C_SSR01_Qiuhua",
+      "Gun_SG"
+    ],
+    "5": 203,
+    "6": 2
+  },
+  {
+    "1": 1049,
+    "2": "HarpsySSR01",
+    "3": 1049,
+    "4": [
+      "C_SSR01_Harpsy",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1050,
+    "2": "ZhaohuiSSR01",
+    "3": 1050,
+    "4": [
+      "C_SSR01_ZhaoHui",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1051,
+    "2": "MishtySSR01",
+    "3": 1051,
+    "4": [
+      "C_SSR01_Mishty",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1052,
+    "2": "ClukaySSR01",
+    "3": 1052,
+    "4": [
+      "C_SSR01_Clukay",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1053,
+    "2": "PeriSSR01",
+    "3": 1053,
+    "4": [
+      "C_SSR01_Peri",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1054,
+    "2": "YooHeeSSR01",
+    "3": 1054,
+    "4": [
+      "C_SSR01_YooHee",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1055,
+    "2": "NikketaSSR01",
+    "3": 1055,
+    "4": [
+      "C_SSR01_Nikketa",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1056,
+    "2": "LevaSSR01",
+    "3": 1056,
+    "4": [
+      "C_SSR01_Leva",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1057,
+    "2": "RobellaSSR01",
+    "3": 1057,
+    "4": [
+      "C_SSR01_Robella",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1058,
+    "2": "LeneSSR01",
+    "3": 1058,
+    "4": [
+      "C_SSR01_Lene",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1059,
+    "2": "LindSSR01",
+    "3": 1059,
+    "4": [
+      "C_SSR01_Lind",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1060,
+    "2": "PhaetusaSSR01",
+    "3": 1060,
+    "4": "C_SSR01_Phaetusa",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1061,
+    "2": "BalthildeSSR01",
+    "3": 1061,
+    "4": [
+      "C_SSR01_Balthilde",
+      "Gun_MG"
+    ],
+    "5": 203,
+    "6": 1
+  },
+  {
+    "1": 1062,
+    "2": "LewisSSR01",
+    "3": 1062,
+    "4": [
+      "C_SSR01_Lewis",
+      "Gun_MG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1063,
+    "2": "WelrodSSR01",
+    "3": 1063,
+    "4": [
+      "C_SSR01_Welrod",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1064,
+    "2": "FlorenceSSR01",
+    "3": 1064,
+    "4": [
+      "C_SSR01_Florence",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1065,
+    "2": "AlvaSSR01",
+    "3": 1065,
+    "4": [
+      "C_SSR01_Alva",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1066,
+    "2": "VoymastinaSSR01",
+    "3": 1066,
+    "4": [
+      "C_SSR01_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1067,
+    "2": "HelenSSR01",
+    "3": 1067,
+    "4": [
+      "C_SSR01_Helen",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1068,
+    "2": "SakuraSSR01",
+    "3": 1068,
+    "4": [
+      "C_SSR01_Sakura",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1069,
+    "2": "LoreleySSR01",
+    "3": 1069,
+    "4": [
+      "C_SSR01_Loreley",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 1070,
+    "2": "CheyanneSSR01",
+    "3": 1070,
+    "4": [
+      "C_SSR01_Cheyanne",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1071,
+    "2": "BastiSSR01",
+    "3": 1071,
+    "4": [
+      "C_SSR01_Basti",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1072,
+    "2": "LiushihSSR01",
+    "3": 1072,
+    "4": [
+      "C_SSR01_Liushih",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1073,
+    "2": "SextansSSR01",
+    "3": 1073,
+    "4": "C_SSR01_Sextans",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1074,
+    "2": "OTs14SSR01",
+    "3": 1074,
+    "4": [
+      "C_SSR01_OTs14",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1075,
+    "2": "NemesisGnosisSSR01",
+    "3": 1075,
+    "4": [
+      "C_SSR01_NemesisGnosis",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1076,
+    "2": "SoppoSSR01",
+    "3": 1076,
+    "4": [
+      "C_SSR01_Soppo",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1077,
+    "2": "MitylSSR01",
+    "3": 1077,
+    "4": [
+      "C_SSR01_Mityl",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1078,
+    "2": "FaelynnSSR01",
+    "3": 1078,
+    "4": [
+      "C_SSR01_Faelynn",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 1079,
+    "2": "KoledaSSR01",
+    "3": 1079,
+    "4": [
+      "C_SSR01_Koleda",
+      "C_SSR01_KoledaCar",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1080,
+    "2": "AsteriaSSR01",
+    "3": 1080,
+    "4": [
+      "C_SSR01_Asteria",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1081,
+    "2": "EaglettaSSR01",
+    "3": 1081,
+    "4": [
+      "C_SSR01_Eagletta",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 1082,
+    "2": "CeciliaSSR01",
+    "3": 1082,
+    "4": [
+      "C_SSR01_Cecilia",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1083,
+    "2": "AgentSSR01",
+    "3": 1083,
+    "4": [
+      "C_SSR01_Agent",
+      "Gun_MG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1084,
+    "2": "ColphneDoppelgangerSSR01",
+    "3": 1084,
+    "4": [
+      "C_SSR01_ColphneDoppelganger",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 1085,
+    "2": "IglaSSR01",
+    "3": 1085,
+    "4": "C_SSR01_Igla",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 1088,
+    "2": "DestroyerSSR01",
+    "3": 1088,
+    "4": [
+      "C_SSR01_Destroyer",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 4
+  },
+  {
+    "1": 1089,
+    "2": "KuroSSR01",
+    "3": 1089,
+    "4": [
+      "C_SSR01_Kuro",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 63121,
+    "2": "TX_GolyatRed"
+  },
+  {
+    "1": 102401,
+    "2": "CheetaSR0101",
+    "3": 1024,
+    "4": [
+      "C_SR01_Cheeta",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 1
+  },
+  {
+    "1": 102499,
+    "2": "CheetaDorm"
+  },
+  {
+    "1": 104801,
+    "2": "QiuhuaSSR0101",
+    "3": 1048,
+    "4": [
+      "C_SSR01_Qiuhua",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 104802,
+    "2": "QiuhuaSSR0102",
+    "3": 1048,
+    "4": [
+      "C_SSR01_Qiuhua",
+      "Gun_SG"
+    ],
+    "5": 203,
+    "6": 2
+  },
+  {
+    "1": 104803,
+    "2": "QiuhuaSSR0103",
+    "3": 1048,
+    "4": [
+      "C_SSR01_Qiuhua",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 107901,
+    "2": "KoledaSSR0101",
+    "3": 1079,
+    "4": [
+      "C_SSR0101_Koleda",
+      "C_SSR01_KoledaCar",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 5
+  },
+  {
+    "1": 2066,
+    "2": "BattleVoymastinaSSR01",
+    "3": 2066,
+    "4": [
+      "C_SSR01_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 6
+  },
+  {
+    "1": 6110,
+    "2": "FB_Felade",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_SMG"
+    ]
+  },
+  {
+    "1": 6111,
+    "2": "FB_Felaskju",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_RF"
+    ]
+  },
+  {
+    "1": 6112,
+    "2": "FB_Felaste",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_HG"
+    ]
+  },
+  {
+    "1": 6113,
+    "2": "FB_Svejk",
+    "4": [
+      "EN_FB_Svejk",
+      "Gun_MG"
+    ]
+  },
+  {
+    "1": 6114,
+    "2": "FB_Guard",
+    "3": 16100,
+    "4": "Gun_HG"
+  },
+  {
+    "1": 6115,
+    "2": "FB_Heal",
+    "3": 16100,
+    "4": [
+      "Gun_HG",
+      "EN_FB_Heal"
+    ]
+  },
+  {
+    "1": 6116,
+    "2": "FB_Pincer",
+    "3": 16100
+  },
+  {
+    "1": 6120,
+    "2": "FB_Felade_Fire",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_SMG"
+    ]
+  },
+  {
+    "1": 6121,
+    "2": "FB_Felaskju_Fire",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_RF"
+    ]
+  },
+  {
+    "1": 6122,
+    "2": "FB_Felaste_Fire",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_HG",
+      "EN_FB_Felaste"
+    ]
+  },
+  {
+    "1": 6130,
+    "2": "FB_Felade_Electric",
+    "3": 16100,
+    "4": "Gun_SMG"
+  },
+  {
+    "1": 6131,
+    "2": "FB_Felaskju_Electric",
+    "3": 16100,
+    "4": [
+      "EN_FB_ZY",
+      "Gun_RF"
+    ]
+  },
+  {
+    "1": 6141,
+    "2": "FB_FeladeCaptain",
+    "3": 16100,
+    "4": [
+      "Gun_SMG",
+      "EN_FB_Felaste",
+      "EN_FB_ZY"
+    ]
+  },
+  {
+    "1": 6143,
+    "2": "FB_Commander",
+    "3": 16100,
+    "4": "EN_FB_Commander"
+  },
+  {
+    "1": 6144,
+    "2": "FB_Hammer",
+    "4": "EN_FB_Hammer"
+  },
+  {
+    "1": 6145,
+    "2": "FB_Imbiber",
+    "3": 16100,
+    "4": "EN_FB_Imbiber"
+  },
+  {
+    "1": 6151,
+    "2": "Boss_Tosk",
+    "3": 16151,
+    "4": "EN_FB_Ravn"
+  },
+  {
+    "1": 6166,
+    "2": "FB_Ironside",
+    "4": "EN_FB_Ironside"
+  },
+  {
+    "1": 6169,
+    "2": "Boss_Ravn",
+    "3": 16151,
+    "4": "EN_FB_Ravn"
+  },
+  {
+    "1": 6171,
+    "2": "FB_Oljefat",
+    "3": 16171,
+    "4": "EN_FB_Oljefat"
+  },
+  {
+    "1": 6175,
+    "2": "FB_Berserker",
+    "4": "EN_FB_Berserker"
+  },
+  {
+    "1": 104401,
+    "2": "VectorSSR0101",
+    "3": 1044,
+    "4": [
+      "C_SSR01_Vector",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 104402,
+    "2": "VectorSSR0102",
+    "3": 1044,
+    "4": [
+      "C_SSR01_Vector",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 73011,
+    "2": "SK_TrainingBot_Ice",
+    "3": 17301
+  },
+  {
+    "1": 73012,
+    "2": "SK_TrainingBot_Water",
+    "3": 17301
+  },
+  {
+    "1": 73013,
+    "2": "SK_TrainingBot_Common",
+    "3": 17301
+  },
+  {
+    "1": 73014,
+    "2": "SK_TrainingBot_Fire",
+    "3": 17301
+  },
+  {
+    "1": 73015,
+    "2": "SK_TrainingBot_Posion",
+    "3": 17301
+  },
+  {
+    "1": 73016,
+    "2": "SK_TrainingBot_Electric",
+    "3": 17301
+  },
+  {
+    "1": 73017,
+    "2": "SK_TrainingBot_Physics",
+    "3": 17301
+  },
+  {
+    "1": 102601,
+    "2": "NagantSR0101",
+    "3": 1026,
+    "4": [
+      "C_SR01_Nagant",
+      "Gun_HG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 102699,
+    "2": "NagantDorm"
+  },
+  {
+    "1": 103799,
+    "2": "UllridDorm"
+  },
+  {
+    "1": 108001,
+    "2": "AsteriaSSR0101",
+    "3": 1080,
+    "4": [
+      "C_SSR01_Asteria",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 697101,
+    "2": "ELID_Crustacean_Summon01"
+  },
+  {
+    "1": 697102,
+    "2": "ELID_Crustacean_Summon02"
+  },
+  {
+    "1": 697103,
+    "2": "ELID_Crustacean_Summon03"
+  },
+  {
+    "1": 697104,
+    "2": "ELID_Crustacean_Summon04"
+  },
+  {
+    "1": 106001,
+    "2": "PhaetusaSSR0101",
+    "3": 1060,
+    "4": "C_SSR01_Phaetusa",
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 102101,
+    "2": "PerityaSSR0101",
+    "3": 1021,
+    "4": [
+      "C_SSR01_Peritya",
+      "Gun_MG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 102102,
+    "2": "PerityaSSR0102",
+    "3": 1021,
+    "4": [
+      "C_SSR01_Peritya",
+      "Gun_MG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 102199,
+    "2": "PerityaDorm"
+  },
+  {
+    "1": 102801,
+    "2": "CentaureissiSSR0101",
+    "3": 1028,
+    "4": [
+      "C_SSR01_Centaureissi",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 5
+  },
+  {
+    "1": 102802,
+    "2": "CentaureissiSSR0102",
+    "3": 1028,
+    "4": [
+      "C_SSR01_Centaureissi",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 102899,
+    "2": "CentaureissiDorm"
+  },
+  {
+    "1": 6701,
+    "2": "JF_SurveyingTeam",
+    "4": "EN_JF_Surveying"
+  },
+  {
+    "1": 6702,
+    "2": "AELG_ExecutionSquadLeader",
+    "4": "EN_AELG_ExecutionSquadLeader"
+  },
+  {
+    "1": 6703,
+    "2": "AELG_ExecutionSquadMachinist",
+    "4": "EN_AELG_ExecutionSquadMachinist"
+  },
+  {
+    "1": 6704,
+    "2": "AELG_ExecutionSquadBlaster",
+    "4": "EN_AELG_ExecutionSquadBlaster"
+  },
+  {
+    "1": 6705,
+    "2": "AELG_ExecutionSquadSpotter",
+    "4": "EN_AELG_ExecutionSquadspotter"
+  },
+  {
+    "1": 6706,
+    "2": "JF_Brontes",
+    "4": "EN_JF_Brontes"
+  },
+  {
+    "1": 6707,
+    "2": "JF_Steropes",
+    "4": "EN_JF_Steropes"
+  },
+  {
+    "1": 6708,
+    "2": "JF_Arges",
+    "4": "EN_JF_Arges"
+  },
+  {
+    "1": 6709,
+    "2": "JF_Doe",
+    "4": "EN_JF_Doe"
+  },
+  {
+    "1": 6710,
+    "2": "JF_Hydra",
+    "4": "EN_JF_Hydra"
+  },
+  {
+    "1": 6711,
+    "2": "SK_MopA",
+    "4": "EN_SK_MopA"
+  },
+  {
+    "1": 6712,
+    "2": "SK_MopB",
+    "4": "EN_SK_MopB"
+  },
+  {
+    "1": 6713,
+    "2": "SK_MopC",
+    "4": "EN_SK_MopC"
+  },
+  {
+    "1": 6714,
+    "2": "PMD_Patrol324",
+    "4": "EN_PMD_Patrol324"
+  },
+  {
+    "1": 6715,
+    "2": "PMD_Security307"
+  },
+  {
+    "1": 6716,
+    "2": "NONE_BlockBoy",
+    "4": "EN_NONE_BlockBoy"
+  },
+  {
+    "1": 6741,
+    "2": "PMD_Annihilate999",
+    "4": "EN_PMD_Annihilate999"
+  },
+  {
+    "1": 6742,
+    "2": "SK_Cooker666",
+    "4": "EN_SK_Cooker666"
+  },
+  {
+    "1": 6743,
+    "2": "SK_Firemen",
+    "4": "EN_SK_Firemen"
+  },
+  {
+    "1": 6761,
+    "2": "NONE_Lumi",
+    "3": 16761,
+    "4": "EN_NONE_Lumi"
+  },
+  {
+    "1": 6762,
+    "2": "SK_Mopro_ProcessorMix",
+    "4": "EN_SK_Mopro_ProcessorMix"
+  },
+  {
+    "1": 6771,
+    "2": "JLE_CompositeSentry",
+    "4": "EN_JLE_CompositeSentry"
+  },
+  {
+    "1": 6772,
+    "2": "JLE_Mammoth",
+    "4": "EN_JLE_Mammoth"
+  },
+  {
+    "1": 6773,
+    "2": "AELG_Chaos",
+    "4": "EN_AELG_Chaos"
+  },
+  {
+    "1": 6776,
+    "2": "CF_GrozaSR0102",
+    "3": 16776,
+    "4": "EN_CF_GrozaSR0102"
+  },
+  {
+    "1": 6779,
+    "2": "NONE_DisorderGhost",
+    "4": "EN_NONE_DisorderGhost"
+  },
+  {
+    "1": 6780,
+    "2": "NONE_SequenceGhost",
+    "4": "EN_NONE_SequenceGhost"
+  },
+  {
+    "1": 6781,
+    "2": "NONE_UnsearchableGirl",
+    "3": 16781,
+    "4": "EN_NONE_UnsearchableGirl"
+  },
+  {
+    "1": 6784,
+    "2": "JLE_NeedleGalaxy01",
+    "4": "EN_JLE_NeedleGalaxy01"
+  },
+  {
+    "1": 6790,
+    "2": "JLE_StormHunter",
+    "4": "EN_JLE_StormHunter"
+  },
+  {
+    "1": 6791,
+    "2": "JLE_PrecisionPulse",
+    "4": "EN_JLE_PrecisionPulse"
+  },
+  {
+    "1": 6792,
+    "2": "JLE_BladeRunner",
+    "4": "EN_JLE_BladeRunner"
+  },
+  {
+    "1": 6794,
+    "2": "NONE_GreenMew",
+    "4": "EN_NONE_GreenMew"
+  },
+  {
+    "1": 6795,
+    "2": "NONE_MrPizza",
+    "4": "EN_NONE_MrPizza"
+  },
+  {
+    "1": 6796,
+    "2": "NONE_MuppetEagle",
+    "4": "EN_NONE_MuppetEagle"
+  },
+  {
+    "1": 6797,
+    "2": "NONE_ClukayBlock",
+    "4": "EN_NONE_ClukayBlock"
+  },
+  {
+    "1": 62019,
+    "2": "FB_TargetMachineKing",
+    "4": [
+      "EN_TargetMachineKing",
+      "EN_FB_Ravn",
+      "Common_EN_Gold"
+    ]
+  },
+  {
+    "1": 62020,
+    "2": "FB_TargetMachineN1",
+    "4": "Common_EN_Gold"
+  },
+  {
+    "1": 62021,
+    "2": "FB_TargetMachineN2",
+    "4": "Common_EN_Gold"
+  },
+  {
+    "1": 62051,
+    "2": "TX_GolyatTankBase"
+  },
+  {
+    "1": 105201,
+    "2": "ClukaySSR0101",
+    "3": 1052,
+    "4": [
+      "C_SSR01_Clukay",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 105202,
+    "2": "ClukaySSR0102",
+    "3": 1052,
+    "4": [
+      "C_SSR01_Clukay",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 105203,
+    "2": "ClukaySSR0103",
+    "3": 1052,
+    "4": [
+      "C_SSR01_Clukay",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 105204,
+    "2": "ClukaySSR0104",
+    "3": 1052,
+    "4": [
+      "C_SSR0104_Clukay",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 105205,
+    "2": "ClukaySSR0105",
+    "3": 1052,
+    "4": [
+      "C_SSR0105_Clukay",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 105299,
+    "2": "ClukayDorm"
+  },
+  {
+    "1": 66347,
+    "2": "TX_SmallGoliath",
+    "4": "EN_TX_Golyat"
+  },
+  {
+    "1": 105901,
+    "2": "LindSSR0101",
+    "3": 1059,
+    "4": [
+      "C_SSR01_Lind",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 696301,
+    "2": "Children/Transform_child_01/NONE_KoshmarSummon_Clukay"
+  },
+  {
+    "1": 696302,
+    "2": "Children/Transform_child_02/NONE_KoshmarSummon_Biyoca"
+  },
+  {
+    "1": 696303,
+    "2": "Children/Transform_child_03/NONE_KoshmarSummon_Uchii"
+  },
+  {
+    "1": 696304,
+    "2": "Children/Transform_child_04/NONE_KoshmarSummon_Vector"
+  },
+  {
+    "1": 696305,
+    "2": "Children/Transform_child_05/NONE_KoshmarSummon_Mishty"
+  },
+  {
+    "1": 696306,
+    "2": "Children/Transform_child_06/NONE_KoshmarSummon_Andoris"
+  },
+  {
+    "1": 696307,
+    "2": "Children/Transform_child_07/NONE_KoshmarSummon_Welrod"
+  },
+  {
+    "1": 696308,
+    "2": "Children/Transform_child_08/NONE_KoshmarSummon_Harpsy"
+  },
+  {
+    "1": 5015,
+    "2": "RX_VepleySSR01"
+  },
+  {
+    "1": 5031,
+    "2": "RX_CharolicSR01"
+  },
+  {
+    "1": 5032,
+    "2": "RX_NemesisSR01"
+  },
+  {
+    "1": 5033,
+    "2": "RX_ColphneSR01"
+  },
+  {
+    "1": 5035,
+    "2": "RX_GrozaSR01"
+  },
+  {
+    "1": 5036,
+    "2": "RX_PerityaSSR01"
+  },
+  {
+    "1": 5039,
+    "2": "RX_SharkrySR01"
+  },
+  {
+    "1": 5040,
+    "2": "RX_CheetaSR01"
+  },
+  {
+    "1": 5041,
+    "2": "RX_TololoSSR01"
+  },
+  {
+    "1": 5042,
+    "2": "RX_NagantSR01"
+  },
+  {
+    "1": 5043,
+    "2": "RX_QiongjiuSSR01"
+  },
+  {
+    "1": 5044,
+    "2": "RX_CentaureissiSSR01"
+  },
+  {
+    "1": 5045,
+    "2": "RX_SabrinaSSR01"
+  },
+  {
+    "1": 5046,
+    "2": "RX_DaiyanSSR01"
+  },
+  {
+    "1": 5047,
+    "2": "RX_JiangyuSSR01"
+  },
+  {
+    "1": 5048,
+    "2": "RX_LittaraSR01"
+  },
+  {
+    "1": 5049,
+    "2": "RX_MosinnagantSSR01"
+  },
+  {
+    "1": 5050,
+    "2": "RX_KseniaSR01"
+  },
+  {
+    "1": 5051,
+    "2": "RX_LennaSSR01"
+  },
+  {
+    "1": 5053,
+    "2": "RX_MacqiatoSSR01"
+  },
+  {
+    "1": 5054,
+    "2": "RX_SuomiSSR01"
+  },
+  {
+    "1": 5055,
+    "2": "RX_UllridSSR01"
+  },
+  {
+    "1": 5056,
+    "2": "RX_LottaSR01"
+  },
+  {
+    "1": 5057,
+    "2": "RX_MishtySSR01"
+  },
+  {
+    "1": 101701,
+    "2": "VepleySSR0102",
+    "3": 1017,
+    "4": [
+      "C_SR01_Groza",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 101703,
+    "2": "GrozaSR0103",
+    "3": 1017,
+    "4": [
+      "C_SR01_Groza",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 101705,
+    "2": "GrozaSR0105",
+    "3": 1017,
+    "4": [
+      "C_SR01_Groza",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 101799,
+    "2": "GrozaDorm"
+  },
+  {
+    "1": 104101,
+    "2": "LottaSR0101",
+    "3": 1041,
+    "4": [
+      "C_SR01_Lotta",
+      "Gun_SG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 104199,
+    "2": "LottaDorm"
+  },
+  {
+    "1": 106801,
+    "2": "SakuraSSR0101",
+    "3": 1068,
+    "4": [
+      "C_SSR01_Sakura",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 206601,
+    "2": "BattleVoymastinaSSR0101",
+    "3": 2066,
+    "4": [
+      "C_SSR01_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 6
+  },
+  {
+    "1": 206602,
+    "2": "BattleVoymastinaSSR0102",
+    "3": 2066,
+    "4": [
+      "C_SSR0102_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 6
+  },
+  {
+    "1": 693601,
+    "2": "Children/Transform_child_01/NONE_KoshmarSummon_Clukay"
+  },
+  {
+    "1": 693602,
+    "2": "Children/Transform_child_02/NONE_KoshmarSummon_Biyoca"
+  },
+  {
+    "1": 693603,
+    "2": "Children/Transform_child_03/NONE_KoshmarSummon_Uchii"
+  },
+  {
+    "1": 693604,
+    "2": "Children/Transform_child_04/NONE_KoshmarSummon_Vector"
+  },
+  {
+    "1": 102301,
+    "2": "DusevnyjSSR0101",
+    "3": 1023,
+    "4": [
+      "C_SSR01_Dusevnyj",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 102399,
+    "2": "DusevnyjDorm"
+  },
+  {
+    "1": 102701,
+    "2": "QiongjiuSSR0101",
+    "3": 1027,
+    "4": [
+      "C_SSR01_Qiongjiu",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 102799,
+    "2": "QiongjiuDorm"
+  },
+  {
+    "1": 103203,
+    "2": "DaiyanSSR0103",
+    "3": 1032,
+    "4": [
+      "C_SSR01_Daiyan",
+      "Gun_AR"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 103299,
+    "2": "DaiyanDorm"
+  },
+  {
+    "1": 103901,
+    "2": "SuomiSSR0101",
+    "3": 1039,
+    "4": [
+      "C_SuomiSSR0101",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 103902,
+    "2": "SuomiSSR0102",
+    "3": 1039,
+    "4": [
+      "C_SSR01_Suomi",
+      "Gun_SMG"
+    ],
+    "5": 203,
+    "6": 1
+  },
+  {
+    "1": 103999,
+    "2": "SuomiDorm"
+  },
+  {
+    "1": 108501,
+    "2": "IglaSSR0101",
+    "3": 1085,
+    "4": "C_SSR01_Igla",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 69511,
+    "2": "Eber_Summond01"
+  },
+  {
+    "1": 69531,
+    "2": "Eber_Summond02"
+  },
+  {
+    "1": 69532,
+    "2": "Eber_Summond03"
+  },
+  {
+    "1": 69533,
+    "2": "Eber_Summond04"
+  },
+  {
+    "1": 69534,
+    "2": "Eber_Summond05"
+  },
+  {
+    "1": 102501,
+    "2": "TololoSSR0101",
+    "3": 1025,
+    "4": [
+      "C_SSR01_Tololo",
+      "C_TololoSSR0101",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 102502,
+    "2": "TololoSSR0102",
+    "3": 1025,
+    "4": [
+      "C_SSR01_Tololo",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 1
+  },
+  {
+    "1": 102599,
+    "2": "TololoDorm"
+  },
+  {
+    "1": 107101,
+    "2": "BastiSSR0101",
+    "3": 1071,
+    "4": [
+      "C_SSR01_Basti",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 654201,
+    "2": "Children/Transform_child_08/NONE_KoshmarSummon_Harpsy"
+  },
+  {
+    "1": 654202,
+    "2": "Children/Transform_child_02/Bolidao_PhantomCannon_Water"
+  },
+  {
+    "1": 676201,
+    "2": "Children/Transform_child_01/c_SK_Mopro_Processor_Forewing_Left"
+  },
+  {
+    "1": 676202,
+    "2": "Children/Transform_child_02/c_SK_Mopro_Processor_Forewing_Right"
+  },
+  {
+    "1": 676203,
+    "2": "Children/Transform_child_03/c_SK_Mopro_Processor_Hindwing_Left"
+  },
+  {
+    "1": 676204,
+    "2": "Children/Transform_child_04/c_SK_Mopro_Processor_Hindwing_Right"
+  },
+  {
+    "1": 68521,
+    "2": "MISC_EnemyBeTokenWarning"
+  },
+  {
+    "1": 101501,
+    "2": "VepleySSR0101",
+    "3": 1015,
+    "4": [
+      "C_SSR01_Vepley",
+      "Gun_SG",
+      "C_SR01_Groza"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 101502,
+    "2": "VepleySSR0102",
+    "3": 1015,
+    "4": [
+      "C_SSR01_Vepley",
+      "Gun_SG",
+      "C_SR01_Groza"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 101599,
+    "2": "VepleyDorm"
+  },
+  {
+    "1": 108301,
+    "2": "AgentSSR0101",
+    "3": 1083,
+    "4": [
+      "C_SSR01_Agent",
+      "Gun_MG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 104701,
+    "2": "SpringfieldSSR0101",
+    "3": 1047,
+    "4": [
+      "C_SSR01_Springfield",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 104702,
+    "2": "SpringfieldSSR0102",
+    "3": 1047,
+    "4": [
+      "C_SSR01_Springfield",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 104703,
+    "2": "SpringfieldSSR0103",
+    "3": 1047,
+    "4": [
+      "C_SSR0103_Springfield",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 106601,
+    "2": "VoymastinaSSR0101",
+    "3": 1066,
+    "4": [
+      "C_SSR01_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 106602,
+    "2": "VoymastinaSSR0102",
+    "3": 1066,
+    "4": [
+      "C_SSR0102_Voymastina",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 6601,
+    "2": "None_MotorDrivenN1",
+    "4": "EN_MotorDrivenN1"
+  },
+  {
+    "1": 6602,
+    "2": "None_MotorDrivenN2",
+    "4": "EN_MotorDrivenN2"
+  },
+  {
+    "1": 6603,
+    "2": "None_MotorDrivenN3",
+    "4": [
+      "EN_MotorDrivenN3",
+      "EN_MotorDrivenN2"
+    ]
+  },
+  {
+    "1": 6604,
+    "2": "None_MotorDrivenN4",
+    "4": [
+      "EN_MotorDrivenN4",
+      "EN_MotorDrivenN2"
+    ]
+  },
+  {
+    "1": 6641,
+    "2": "None_MotorDrivenLightning",
+    "4": [
+      "EN_None_MotorDrivenLightning",
+      "EN_MotorDrivenN2"
+    ]
+  },
+  {
+    "1": 100101,
+    "2": "CharolicSR0101",
+    "3": 1001,
+    "4": "C_SR01_Charolic",
+    "5": 206,
+    "6": 2
+  },
+  {
+    "1": 100103,
+    "2": "CharolicSR0103",
+    "3": 1001,
+    "4": "C_SR01_Charolic",
+    "5": 206,
+    "6": 2
+  },
+  {
+    "1": 100199,
+    "2": "CharolicDorm"
+  },
+  {
+    "1": 105701,
+    "2": "RobellaSSR0101",
+    "3": 1057,
+    "4": [
+      "C_SSR01_Robella",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 105702,
+    "2": "RobellaSSR0102",
+    "3": 1057,
+    "4": [
+      "C_SSR01_Robella",
+      "Gun_SMG"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 104099,
+    "2": "PapashaDorm"
+  },
+  {
+    "1": 6901,
+    "2": "None_TankBase",
+    "4": [
+      "EN_TankBase",
+      "EN_Tank"
+    ]
+  },
+  {
+    "1": 6902,
+    "2": "None_Tank",
+    "4": [
+      "EN_TankBase",
+      "EN_Tank"
+    ]
+  },
+  {
+    "1": 6903,
+    "2": "None_TankEvo",
+    "4": [
+      "EN_TankBase",
+      "EN_Tank"
+    ]
+  },
+  {
+    "1": 6931,
+    "2": "MISC_deepWarship01",
+    "4": "EN_MISC_DeepWarship"
+  },
+  {
+    "1": 6936,
+    "2": "MISC_deepWarship02",
+    "4": "EN_MISC_DeepWarship"
+  },
+  {
+    "1": 6941,
+    "2": "MISC_deepWarship03",
+    "4": "EN_MISC_DeepWarship"
+  },
+  {
+    "1": 6951,
+    "2": "EberEvents",
+    "4": "EN_Eber"
+  },
+  {
+    "1": 6952,
+    "2": "EberPig",
+    "4": "EN_Eber"
+  },
+  {
+    "1": 6953,
+    "2": "EberBird",
+    "4": "EN_Eber"
+  },
+  {
+    "1": 6954,
+    "2": "EberRhino",
+    "4": "EN_Eber"
+  },
+  {
+    "1": 6955,
+    "2": "Dz_dio_machinery_01"
+  },
+  {
+    "1": 6963,
+    "2": "NONE_KoshmarMix",
+    "4": "NONE_Koshmar"
+  },
+  {
+    "1": 6971,
+    "2": "ELID_Crustacean01",
+    "4": "EN_ELID_Crustacean01"
+  },
+  {
+    "1": 6973,
+    "2": "ELID_Crustacean03",
+    "4": "EN_ELID_Crustacean03"
+  },
+  {
+    "1": 6974,
+    "2": "ELID_Crustacean04",
+    "4": "EN_ELID_Crustacean03"
+  },
+  {
+    "1": 6976,
+    "2": "ELID_Crustacean02",
+    "4": "EN_ELID_Crustacean02"
+  },
+  {
+    "1": 6990,
+    "2": "AELG_Juno",
+    "3": 16990,
+    "4": "EN_AELG_Juno",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 6991,
+    "2": "AELG_JunoAlter",
+    "3": 16991,
+    "4": "EN_AELG_JunoAlter",
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 100803,
+    "2": "NemesisSR0103",
+    "3": 1008,
+    "4": [
+      "C_SR01_Nemesis",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 100804,
+    "2": "NemesisSR0104",
+    "3": 1008,
+    "4": [
+      "C_SR01_Nemesis",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 100805,
+    "2": "NemesisSR0105",
+    "3": 1008,
+    "4": [
+      "C_SR01_Nemesis",
+      "Gun_RF"
+    ],
+    "5": 202,
+    "6": 2
+  },
+  {
+    "1": 100899,
+    "2": "NemesisDorm"
+  },
+  {
+    "1": 104301,
+    "2": "FayeeSR0101",
+    "3": 1043,
+    "4": [
+      "C_SSR01_Faye",
+      "Gun_HG"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 20241,
+    "2": "Boss_Ravn_Stun",
+    "3": 16151,
+    "4": "EN_FB_Ravn"
+  },
+  {
+    "1": 102201,
+    "2": "SharkrySR01",
+    "3": 1022,
+    "4": [
+      "C_SSR01_Sharkry",
+      "Gun_AR"
+    ],
+    "5": 205,
+    "6": 2
+  },
+  {
+    "1": 102202,
+    "2": "SharkrySR01",
+    "3": 1022,
+    "4": [
+      "C_SSR01_Sharkry",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 102299,
+    "2": "SharkryDorm"
+  },
+  {
+    "1": 107701,
+    "2": "MitylSSR0101",
+    "3": 1077,
+    "4": [
+      "C_SSR01_Mityl",
+      "Gun_SMG"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 10401,
+    "2": "PapashaSSR01_Summon",
+    "4": "C_SSR01_Papasha"
+  },
+  {
+    "1": 104501,
+    "2": "BiyocaSSR0101",
+    "3": 1045,
+    "4": [
+      "C_SSR01_Biyoca",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  },
+  {
+    "1": 105501,
+    "2": "NikketaSSR0101",
+    "3": 1055,
+    "4": [
+      "C_SSR01_Nikketa",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 105502,
+    "2": "NikketaSSR0102",
+    "3": 1055,
+    "4": [
+      "C_SSR01_Nikketa",
+      "Gun_RF"
+    ],
+    "5": 204,
+    "6": 2
+  },
+  {
+    "1": 105503,
+    "2": "NikketaSSR0103",
+    "3": 1055,
+    "4": [
+      "C_SSR01_Nikketa",
+      "Gun_RF"
+    ],
+    "5": 201,
+    "6": 2
+  },
+  {
+    "1": 106111
+  },
+  {
+    "1": 105401,
+    "2": "YooHeeSSR0101",
+    "3": 1054,
+    "4": [
+      "C_SSR01_YooHee",
+      "Gun_AR"
+    ],
+    "5": 201,
+    "6": 3
+  },
+  {
+    "1": 106901,
+    "2": "LoreleySSR0101",
+    "3": 1069,
+    "4": [
+      "C_SSR01_Loreley",
+      "Gun_AR"
+    ],
+    "5": 202,
+    "6": 3
+  }
+]

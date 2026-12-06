@@ -1,0 +1,67 @@
+using CommonFrameWork;
+using UI.UIGizmos.uHyperTextExtensions;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LHJICLGGLLM
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text GAPBBEOBNKF;
+
+	private RectTransform OHAIHHHMKEA;
+
+	private RectTransform FEPNNFHEHDF;
+
+	private UIRichText DMGGIIHJJJB;
+
+	private UIRichTextCustomFunc MAJDKFNPLAP;
+
+	public LHJICLGGLLM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	internal void PKBKGFGNFBL(PBABGDFGAPJ EANMONEKEFL, int JJDBINEHHEK)
+	{
+		NDODIDCKCDK dataById = LKPKEOCIFAI.CLCFGMBMCLP.GetDataById(EANMONEKEFL.KOKKEMABOMA);
+		uint num = Singleton<IPOOJMGOLIE>.Instance.ENLAACBENCG(dataById.KOPEKKOAHAD[0], 0L);
+		uint cMIJCFHPPEM = ((JJDBINEHHEK != 1) ? (Singleton<IPOOJMGOLIE>.Instance.KJAPCBIJKHP(EANMONEKEFL.KOKKEMABOMA, (uint)JJDBINEHHEK)?.OOOMLDFDAFD ?? 0) : dataById.OOOMLDFDAFD);
+		string text = Singleton<JPNCPBHPNLA>.Instance.CIOKFKJDEMB(dataById.KOPEKKOAHAD[0]).DDMOCHKDFJL(cMIJCFHPPEM, EANMONEKEFL.KOKKEMABOMA);
+		DMGGIIHJJJB.text = text;
+		GAPBBEOBNKF.text = HOMJKCMHFCE.OEFJKLGKDEC(592001, JJDBINEHHEK);
+		if (JJDBINEHHEK <= num)
+		{
+			OHAIHHHMKEA.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			FEPNNFHEHDF.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+		}
+		else
+		{
+			OHAIHHHMKEA.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+			FEPNNFHEHDF.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GAPBBEOBNKF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Lv");
+		OHAIHHHMKEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_No");
+		FEPNNFHEHDF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Activation");
+		DMGGIIHJJJB = EBPOFLJGDIC.GMBACJEEACH<UIRichText>("mUIRichText_Text_Info");
+		MAJDKFNPLAP = EBPOFLJGDIC.GMBACJEEACH<UIRichTextCustomFunc>("mUIRichTextCustomFunc_Text_Info");
+	}
+}

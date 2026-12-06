@@ -1,0 +1,13 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.OwnerRoundEnd)]
+internal class APHJEMGAKCB : ENBCHGELAGL
+{
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.OwnerRoundEnd;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = KLEKEKBHFIK;
+	}
+}

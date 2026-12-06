@@ -1,0 +1,34 @@
+using System.Collections.Generic;
+using System.Globalization;
+
+internal sealed class EKKKBDNOFGI : LGCEHGHCDHK
+{
+	private readonly Dictionary<string, EKBHOIHCBHH> IHHLFEFLNHK = new Dictionary<string, EKBHOIHCBHH>();
+
+	private static string MDMDEEPPIJM(ulong OOBKKGPNJOK, uint PAPNJOHELJJ, BJGJCOHLBAE JJHIEGJDPCP)
+	{
+		return OOBKKGPNJOK.ToString(CultureInfo.InvariantCulture) + "." + $"{PAPNJOHELJJ.ToString(CultureInfo.InvariantCulture)}.{JJHIEGJDPCP}";
+	}
+
+	public BIHEDENGHGF JLMICOGNMBA(ulong OOBKKGPNJOK, uint PAPNJOHELJJ, BJGJCOHLBAE JJHIEGJDPCP, out EKBHOIHCBHH IEELGIJIDAL)
+	{
+		IEELGIJIDAL = default;
+		if (JJHIEGJDPCP.DKGIBBBELLD != LCMMKKCAJMI.CustomMarker)
+		{
+			return BIHEDENGHGF.Unsupported;
+		}
+		if (!IHHLFEFLNHK.TryGetValue(MDMDEEPPIJM(OOBKKGPNJOK, PAPNJOHELJJ, JJHIEGJDPCP), out IEELGIJIDAL))
+		{
+			return BIHEDENGHGF.Missing;
+		}
+		return BIHEDENGHGF.Resolved;
+	}
+
+	public void FEFCMDCNIAL(ulong OOBKKGPNJOK, uint PAPNJOHELJJ, EKBHOIHCBHH IEELGIJIDAL)
+	{
+		if (PAPNJOHELJJ != 0 && IEELGIJIDAL.ABDKPCKMDAI.AFFJPPPMDLD)
+		{
+			IHHLFEFLNHK.set_Item(MDMDEEPPIJM(OOBKKGPNJOK, PAPNJOHELJJ, IEELGIJIDAL.ABDKPCKMDAI), IEELGIJIDAL);
+		}
+	}
+}

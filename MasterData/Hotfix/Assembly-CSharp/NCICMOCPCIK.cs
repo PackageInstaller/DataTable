@@ -1,0 +1,53 @@
+using System.Threading.Tasks;
+using LogEngine;
+
+public class NCICMOCPCIK : CKDBPNGOEDK
+{
+	private readonly EDABJLJPCOI AINKDMNLIOA;
+
+	private readonly FPMEMJGMAJF JJKNCOLEFOO;
+
+	private async Task<JIOHDAJHPIN> GBLFAHEGHMF()
+	{
+		DOGIIFOGEPL dOGIIFOGEPL = JCFBEKBMEJI.OOLHEJBIILA;
+		if (dOGIIFOGEPL == null)
+		{
+			DOGIIFOGEPL.MMBKPADCBAL();
+			JJKNCOLEFOO?.Invoke(-1);
+			return JIOHDAJHPIN.Success;
+		}
+		GBOPGKBJMFI gBOPGKBJMFI = DMAIBPDOCDD.MHLBKMBMMJI;
+		if (gBOPGKBJMFI == null || gBOPGKBJMFI.JLKAOBMDGLP != GBOPGKBJMFI.AFFGBMCACNC.Online)
+		{
+			dOGIIFOGEPL.OIMLHLOBELD(AINKDMNLIOA, JJKNCOLEFOO);
+			return JIOHDAJHPIN.Success;
+		}
+		if (IAFIIOHONGP.FMHDOCKNKHF(PHKAHFNPBKO.Match))
+		{
+			LoggerHelper.Info($"[DarKovExit] 发送 CS_DarkovExit type={AINKDMNLIOA},等待 SC_DarkovExit 推送");
+		}
+		dOGIIFOGEPL.OIMLHLOBELD(AINKDMNLIOA);
+		(ILMJJJOKEAL, ADACNNHIHMJ) tuple = await CNOMHCCAMCC<ILMJJJOKEAL>(AFKDMDMGOAJ.MsgScDarkovExit, 10f);
+		if (tuple.Item2 == ADACNNHIHMJ.Break)
+		{
+			return JIOHDAJHPIN.Break;
+		}
+		if (tuple.Item2 != ADACNNHIHMJ.Success)
+		{
+			DOGIIFOGEPL.MMBKPADCBAL();
+		}
+		JJKNCOLEFOO?.Invoke(-1000001);
+		return JIOHDAJHPIN.Success;
+	}
+
+	protected override async void IAEAODFINFO()
+	{
+		KJFBKFFEHOJ(await GBLFAHEGHMF());
+	}
+
+	public NCICMOCPCIK(EDABJLJPCOI PAPJDGEPNMB, FPMEMJGMAJF FDHFBBACMKA = null)
+	{
+		AINKDMNLIOA = PAPJDGEPNMB;
+		JJKNCOLEFOO = FDHFBBACMKA;
+	}
+}

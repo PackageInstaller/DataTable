@@ -1,0 +1,18 @@
+public struct KPJIFABIDHF
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int MCECGOJNAPA;
+
+	public int NGPABPFGPOL;
+
+	public int KMJMJPJHCIG;
+
+	public uint HBHKMDAIGDL;
+
+	public GPEGGGIODMC? NELOIDKHNHJ;
+
+	public DIBBIGLBHMG? IJEEGCJNLEL;
+
+	public PFOKKIECJCM IOGJLIMPGJD;
+}

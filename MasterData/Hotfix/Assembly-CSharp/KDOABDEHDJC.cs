@@ -1,0 +1,52 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KDOABDEHDJC : EJFAGBGLCJM
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text HFNPHAELKID;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public KDOABDEHDJC(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.ResourceComp);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.GuildReward);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.ControlRoom);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.DailyQuest);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.FriendReward);
+		DNFPOEHOKEL.Add(OCIEHHIFJED.Lobby);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		HFNPHAELKID = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TextTitle");
+	}
+
+	public override void DBBPPHOCLEC()
+	{
+		AGHHMENBCAK(DNFPOEHOKEL.Contains(HJPAABGGOED));
+		if (HJPAABGGOED == OCIEHHIFJED.ResourceComp)
+		{
+			HFNPHAELKID.text = HOMJKCMHFCE.OEFJKLGKDEC(360078);
+		}
+		else
+		{
+			HFNPHAELKID.text = HOMJKCMHFCE.OEFJKLGKDEC(360064);
+		}
+	}
+
+	public new void MHEEICBDOEE()
+	{
+	}
+}

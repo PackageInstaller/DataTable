@@ -1,0 +1,18 @@
+using System;
+
+public interface DDAGPFOHOGC
+{
+	void FEFCMDCNIAL(Type JJHIEGJDPCP, object IMBDBDFDNLH);
+
+	bool EJFKOLNJNDA(string JJHIEGJDPCP, out object IMBDBDFDNLH);
+
+	bool BPHECINOEEH(string JJHIEGJDPCP);
+
+	object GMBACJEEACH(string JJHIEGJDPCP);
+
+	object GMBACJEEACH(Type JJHIEGJDPCP);
+
+	bool EJFKOLNJNDA(Type JJHIEGJDPCP, out object IMBDBDFDNLH);
+
+	void FEFCMDCNIAL(string JJHIEGJDPCP, object IMBDBDFDNLH);
+}

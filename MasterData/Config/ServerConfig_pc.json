@@ -1,0 +1,109 @@
+{
+  "code": 0,
+  "msg": "OK",
+  "data": {
+    "game_control": {
+      "is_audit": 0,
+      "gate_list": "https://gf2-zoneinfo.sunborngame.com/zone/gatelist?version=4.0.5171.0.0&type_id=3&game_channel_id=5",
+      "client_res_v1": "https://gf2-zoneinfo.sunborngame.com/zone/client_res_v1?type_id=3&version=4.0.5171.0.0&game_channel_id=5"
+    },
+    "game_resource": {
+      "banner_url": "https://gf2-zoneinfo.sunborngame.com/banner",
+      "bbs_web_url": "https://gf2-bbs.exiliumgf.com/release",
+      "commander_can_fly_api_url": "https://gf2-h5commandercanfly-api.sunborngame.com/client/lottery/remain_cnt",
+      "commander_can_fly_web_url": "https://gf2.sunborngame.com/zhgnf",
+      "flexible_config_url": "https://gf2-zoneinfo.sunborngame.com/flexible_config",
+      "gacha_record_url": "https://gf2-gacha-record.sunborngame.com/list",
+      "game_weather_api": "https://gf2-gameweather-api.sunborngame.com/weather",
+      "h5levasitup_api_url": "https://gf2-h5levasitup-api.sunborngame.com/client/remain_cnt",
+      "h5levasitup_web_url": "https://gf2.sunborngame.com/lydrlyd/",
+      "lottery_h5_web_url": "https://gf2.sunborngame.com/HHZZRaffle/",
+      "mica_h5_duo_bp_api_ur": "https://gf2-h5pairbp-api.sunborngame.com/bp_party/status",
+      "mica_h5_duo_bp_api_url": "https://gf2-h5pairbp-api.sunborngame.com/bp_party/status",
+      "mica_h5_duo_bp_web_url": "https://gf2.sunborngame.com/mxgz/cn",
+      "mica_h5_elmo_rebuild_api_url": "https://gf2-h5elmorebuild-api.sunborngame.com/client/lottery/remain_cnt",
+      "mica_h5_elmo_rebuild_web_url": "https://gf2.sunborngame.com/amhfbdzz/cn/",
+      "notice_addr": "https://gf2-zoneinfo.sunborngame.com/gf2/game_notice_list",
+      "notice_html_addr": "",
+      "notice_web_url": "https://gf2-gamenotice.sunborngame.com",
+      "poster_addr": "https://gf2-zoneinfo.sunborngame.com/gf2/poster",
+      "raffle_api_url": "https://gf2-h52ndanngacha-api.sunborngame.com",
+      "raffle_web_url": "https://gf2.sunborngame.com/yearendharvest",
+      "reflow_api_url": "https://gf2-h5back-api.sunborngame.com/game_get_info",
+      "reflow_web_url": "https://gf2.sunborngame.com/hgbsjlr/cn/",
+      "report_data_url": "https://gf2-report-data.sunborngame.com/upload_file",
+      "review_web_url": "https://gf2.sunborngame.com/amhfyj/",
+      "skin_bargain_web_url": "https://gf2.sunborngame.com/npzdjq/",
+      "world_rank_url": "https://gf2-gameworldrank-api.sunborngame.com/activity/rank",
+      "wxg_retention_web_url": "https://gf2.sunborngame.com/zfxzs/"
+    },
+    "init_param": {
+      "advertisement_report_url": "https://ad.com",
+      "customer_service_url": "https://gf2-css.sunborngame.com",
+      "fcm_url": "https://gf2-cn-fcm.sunborngame.com",
+      "game_name": "少女前线2：追放",
+      "login_url": "https://gf2-zoneinfo.sunborngame.com",
+      "oss_url": "https://gf2.oss-cn-beijing.aliyuncs.com",
+      "pay_url": "https://gf2-zonepay.sunborngame.com",
+      "register_url": "https://gf2-cn-plateuser.sunborngame.com"
+    },
+    "origin_config": [
+      {
+        "k": "real_switch",
+        "v": "1",
+        "update_time": 1634124083
+      },
+      {
+        "k": "pay_qq",
+        "v": "若支付遇到问题，指挥官可联系工作人员QQ：2885857717。",
+        "update_time": 1715676588
+      },
+      {
+        "k": "anti_addiction_switch",
+        "v": "1",
+        "update_time": 1634125987
+      },
+      {
+        "k": "graphic_verify_html_url",
+        "v": "https://gf2-cn.cdn.sunborngame.com/website/sdk_slide/index.html",
+        "update_time": 0
+      },
+      {
+        "k": "agreement_version",
+        "v": "0",
+        "update_time": 0
+      },
+      {
+        "k": "third_party_info_share_list",
+        "v": "https://gf2-cn.cdn.sunborngame.com/website/user_agreement/prod_third_party_info_share_list.html",
+        "update_time": 1788157371
+      },
+      {
+        "k": "personal_info_collection_list",
+        "v": "https://gf2-cn.cdn.sunborngame.com/website/user_agreement/prod_personal_info_collection_list.html",
+        "update_time": 1788157351
+      },
+      {
+        "k": "children_privacy",
+        "v": "https://gf2-cn.cdn.sunborngame.com/website/user_agreement/userChildCon.html",
+        "update_time": 0
+      },
+      {
+        "k": "notice",
+        "v": "",
+        "update_time": 0
+      },
+      {
+        "k": "delete_protocol",
+        "v": "https://plateuser.sunborngame.com/agreement/delete_protocol",
+        "update_time": 0
+      },
+      {
+        "k": "delete_notice",
+        "v": "<p class=MsoNormal><span lang=EN-US>1.</span><span style='font-family:宋体'>请在安全和常用的网络、设备环境下操作。</span></p><p class=MsoNormal><span lang=EN-US>2.</span><span style='font-family:宋体'>如果账号下有未使用的虚拟货币或付费服务，注销成功后将随账号一同被清空，且您在散爆网络下的所有游戏账号信息均会注销，请谨慎操作。</span></p><p class=MsoNormal><span lang=EN-US>3.</span><span style='font-family:宋体'>请您仔细阅读《<b>注销协议</b>》，注销完成后账号将无法恢复，请谨慎选择并操作。</span></p>",
+        "update_time": 0
+      }
+    ],
+    "trace_id": "1796480759728451245_cfjbam"
+  }
+}

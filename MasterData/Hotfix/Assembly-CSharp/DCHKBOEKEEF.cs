@@ -1,0 +1,142 @@
+using System;
+using System.Collections.Generic;
+
+internal static class DCHKBOEKEEF
+{
+	internal static bool MBHBBHCFGLB(MNIPMAJMEDJ OOBAGENFGBB, int BGDOLMNJGOA, out uint AFGIIBLMMGI, out int LMLEKCDDHDC)
+	{
+		AFGIIBLMMGI = 0u;
+		LMLEKCDDHDC = 0;
+		if (OOBAGENFGBB == null || BGDOLMNJGOA < 0 || !OOBAGENFGBB.MNHLJHAFPFC(BGDOLMNJGOA, MEIPFEEBMBE.GunWeapon, out var OEDJAIAEONJ) || !OEDJAIAEONJ.AFFJPPPMDLD)
+		{
+			return false;
+		}
+		BIIDHNMIEIL(OOBAGENFGBB, BGDOLMNJGOA, out AFGIIBLMMGI, out LMLEKCDDHDC);
+		if (AFGIIBLMMGI == 0 && OOBAGENFGBB.MNHLJHAFPFC(BGDOLMNJGOA, MEIPFEEBMBE.Ammo, out var OEDJAIAEONJ2))
+		{
+			AFGIIBLMMGI = OEDJAIAEONJ2.KOKKEMABOMA;
+		}
+		return AFGIIBLMMGI != 0;
+	}
+
+	internal static int JPONPKIOMFI(MNIPMAJMEDJ OOBAGENFGBB, uint AFGIIBLMMGI)
+	{
+		List<AIKPJLGPDMI> list = OOBAGENFGBB?.NIPCPBBNHPI()?.EDCLJKGNOLE;
+		if (AFGIIBLMMGI == 0 || list == null)
+		{
+			return 0;
+		}
+		long num = 0L;
+		for (int i = 0; i < list.Count; i++)
+		{
+			HIHIFAFGBPG hLBEMDFFEFE = list.get_Item(i).HLBEMDFFEFE;
+			if (hLBEMDFFEFE.KOKKEMABOMA == AFGIIBLMMGI && hLBEMDFFEFE.INBEPFFJIJG > 0)
+			{
+				num += hLBEMDFFEFE.INBEPFFJIJG;
+			}
+		}
+		return (int)Math.Min(2147483647L, num);
+	}
+
+	internal static int KMFOGFIMAOB(uint INJCHNFONDA, HIHIFAFGBPG EFBMAMEHICN)
+	{
+		AFNLIALJFKH dataById = LKPKEOCIFAI.DKDJNIMAIJM.GetDataById(INJCHNFONDA);
+		if (dataById == null)
+		{
+			return 0;
+		}
+		long num = dataById.OBIBGGDMMFK;
+		if (ONHFNCNBLFE(EFBMAMEHICN, out var DAKKHPHIBPH))
+		{
+			num += DAKKHPHIBPH;
+		}
+		return (int)Math.Max(0L, Math.Min(2147483647L, num));
+	}
+
+	internal static bool BIIDHNMIEIL(MNIPMAJMEDJ OOBAGENFGBB, int BGDOLMNJGOA, out uint AFGIIBLMMGI, out int LMLEKCDDHDC)
+	{
+		AFGIIBLMMGI = 0u;
+		LMLEKCDDHDC = 0;
+		if (OOBAGENFGBB == null || BGDOLMNJGOA < 0)
+		{
+			return false;
+		}
+		if (NBIGHOPNEMG.HJDOGMMOIGF != null && OOBAGENFGBB.OIFPMANIPGG(BGDOLMNJGOA, out var DFJAEEODCFH) && DFJAEEODCFH?.GOIGHHDIENL?.CAPOIBMIJAF?.EOAHDAGOFCK != null)
+		{
+			FOADDLDEPIB fOADDLDEPIB = DFJAEEODCFH.GOIGHHDIENL.CAPOIBMIJAF.EOAHDAGOFCK;
+			AFGIIBLMMGI = fOADDLDEPIB.JPMADBNFNEF;
+			LMLEKCDDHDC = (int)((fOADDLDEPIB.GEAAHJFFIMG > int.MaxValue) ? int.MaxValue : fOADDLDEPIB.GEAAHJFFIMG);
+			return true;
+		}
+		IFKGKJIPCAB iFKGKJIPCAB = OOBAGENFGBB.NIPCPBBNHPI();
+		if (iFKGKJIPCAB == null || BGDOLMNJGOA >= iFKGKJIPCAB.FJHJBJLCIOC.Count)
+		{
+			return false;
+		}
+		HIHIFAFGBPG iJGIEEEELKA = iFKGKJIPCAB.FJHJBJLCIOC.get_Item(BGDOLMNJGOA).IJGIEEEELKA;
+		if (iJGIEEEELKA.KOKKEMABOMA == 0)
+		{
+			return false;
+		}
+		AFGIIBLMMGI = iJGIEEEELKA.KOKKEMABOMA;
+		LMLEKCDDHDC = Math.Max(0, iJGIEEEELKA.INBEPFFJIJG);
+		return true;
+	}
+
+	internal static bool PJECJPGKKCL(MNIPMAJMEDJ OOBAGENFGBB, uint AFGIIBLMMGI)
+	{
+		List<IOKBEPFEKPN> list = OOBAGENFGBB?.NIPCPBBNHPI()?.FJHJBJLCIOC;
+		if (AFGIIBLMMGI == 0 || list == null)
+		{
+			return false;
+		}
+		for (int i = 0; i < list.Count; i++)
+		{
+			if (MBHBBHCFGLB(OOBAGENFGBB, i, out var AFGIIBLMMGI2, out var _) && AFGIIBLMMGI2 == AFGIIBLMMGI)
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
+	internal static bool ONHFNCNBLFE(HIHIFAFGBPG EFBMAMEHICN, out int DAKKHPHIBPH)
+	{
+		DAKKHPHIBPH = 0;
+		if (!EFBMAMEHICN.AFFJPPPMDLD)
+		{
+			return false;
+		}
+		IJJCGHOAMOD dataById = LKPKEOCIFAI.KFODGFEEHBF.GetDataById(EFBMAMEHICN.KOKKEMABOMA);
+		BNCGODHBJKK bNCGODHBJKK = ((dataById == null || dataById.CBFPNKJJKLB == 0) ? null : LKPKEOCIFAI.DFHEMHCEMCP.GetDataById(dataById.CBFPNKJJKLB)?.NOMENHIKNNL);
+		if (bNCGODHBJKK?.OMLJOLDNBOE == null || bNCGODHBJKK.DNKINNAGKKE == null)
+		{
+			return false;
+		}
+		bool result = false;
+		long num = 0L;
+		int num2 = Math.Min(bNCGODHBJKK.OMLJOLDNBOE.Count, bNCGODHBJKK.DNKINNAGKKE.Count);
+		for (int i = 0; i < num2; i++)
+		{
+			if (bNCGODHBJKK.OMLJOLDNBOE[i] == 7004)
+			{
+				result = true;
+				num += bNCGODHBJKK.DNKINNAGKKE[i];
+			}
+		}
+		DAKKHPHIBPH = (int)Math.Max(-2147483648L, Math.Min(2147483647L, num));
+		return result;
+	}
+
+	internal static bool PLEBBJMIJHN(MNIPMAJMEDJ OOBAGENFGBB, int BGDOLMNJGOA, out int HGBFLAPDKOG)
+	{
+		HGBFLAPDKOG = 0;
+		if (OOBAGENFGBB == null || BGDOLMNJGOA < 0 || !OOBAGENFGBB.MNHLJHAFPFC(BGDOLMNJGOA, MEIPFEEBMBE.GunWeapon, out var OEDJAIAEONJ) || !OEDJAIAEONJ.AFFJPPPMDLD)
+		{
+			return false;
+		}
+		OOBAGENFGBB.MNHLJHAFPFC(BGDOLMNJGOA, MEIPFEEBMBE.Magazine, out var OEDJAIAEONJ2);
+		HGBFLAPDKOG = KMFOGFIMAOB(OEDJAIAEONJ.KOKKEMABOMA, OEDJAIAEONJ2);
+		return HGBFLAPDKOG > 0;
+	}
+}

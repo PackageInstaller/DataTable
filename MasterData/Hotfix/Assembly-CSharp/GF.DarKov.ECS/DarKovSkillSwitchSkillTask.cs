@@ -1,0 +1,83 @@
+namespace GF.DarKov.ECS;
+
+public class DarKovSkillSwitchSkillTask : GKAIIDMNPMN
+{
+	public uint OLAAFOAGENB;
+
+	public uint NKADKGAMLLJ;
+
+	public bool NNLLAHMAFNN;
+
+	private PEKJCKICBOP AFMKDCDOCCH;
+
+	private bool NEGEFEIPLJC;
+
+	protected override void GHNPBJBDBLI()
+	{
+		base.GHNPBJBDBLI();
+		LKOJFDABECN();
+	}
+
+	private void GCCONEJODBG()
+	{
+		DFDDDLCKHNH();
+		LKOJFDABECN();
+	}
+
+	private void DFDDDLCKHNH()
+	{
+		if (!NEGEFEIPLJC)
+		{
+			NEGEFEIPLJC = true;
+			if (NLFNBOJHDLP(out var EEPGILDJNCD))
+			{
+				EEPGILDJNCD.GLOELPLOALC(OLAAFOAGENB);
+			}
+		}
+	}
+
+	private void LKOJFDABECN()
+	{
+		if (AFMKDCDOCCH.AFFJPPPMDLD)
+		{
+			HPEIKBOCHAI.MFNJDMDKFLP?.IMDADOEHFMG?.MODICEEOPPK(AFMKDCDOCCH);
+			AFMKDCDOCCH = PEKJCKICBOP.FMGDOJANIPK;
+		}
+	}
+
+	protected override void MGLMFCAKBCJ(string[] DMLAAAJAFLL)
+	{
+		OLAAFOAGENB = FFLEAKKDJEJ(DMLAAAJAFLL, 0);
+		NKADKGAMLLJ = FFLEAKKDJEJ(DMLAAAJAFLL, 1);
+		NNLLAHMAFNN = LOPEPAPAFGM(DMLAAAJAFLL, 2);
+	}
+
+	protected override void HEDCNIKFCDC()
+	{
+		base.HEDCNIKFCDC();
+		if (NKADKGAMLLJ != 0)
+		{
+			AFMKDCDOCCH = HPEIKBOCHAI.MFNJDMDKFLP?.IMDADOEHFMG?.BKLNOBHICGJ(NKADKGAMLLJ, GCCONEJODBG, HPEIKBOCHAI.CAPOIBMIJAF) ?? PEKJCKICBOP.FMGDOJANIPK;
+		}
+		else if (!NNLLAHMAFNN)
+		{
+			DFDDDLCKHNH();
+		}
+	}
+
+	protected override void LCJPHCHEHGO()
+	{
+		base.LCJPHCHEHGO();
+		if (NNLLAHMAFNN)
+		{
+			DFDDDLCKHNH();
+		}
+		LKOJFDABECN();
+	}
+
+	protected override void MHEEICBDOEE()
+	{
+		base.MHEEICBDOEE();
+		LKOJFDABECN();
+	}
+}

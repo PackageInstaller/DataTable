@@ -1,0 +1,54 @@
+public class DDOKDGKBLFL : DMLBPMDHABO
+{
+	private JMJIHBDNBHF.OOABBEOAMIP.ECDGNHPHMDP AJDOOFHLNLM;
+
+	private uint LPBKAHLKMEL;
+
+	private string IELMFHBLJPM;
+
+	private string LHKBGLLHPHO;
+
+	private uint OCHMOFIDGMG;
+
+	private JHCFGJPMEPJ JHDGFPINPLC;
+
+	protected override JMJIHBDNBHF.OOABBEOAMIP.ECDGNHPHMDP MAJIMJMGEIE()
+	{
+		return AJDOOFHLNLM;
+	}
+
+	protected override uint OHCDBKPFEDF()
+	{
+		return OCHMOFIDGMG;
+	}
+
+	protected override string FKBBDGBBCCD()
+	{
+		return IELMFHBLJPM;
+	}
+
+	protected override JHCFGJPMEPJ NMIJFLECIPP()
+	{
+		return JHDGFPINPLC;
+	}
+
+	protected override string FGMAKBHGIJH()
+	{
+		return LHKBGLLHPHO;
+	}
+
+	public DDOKDGKBLFL(JMJIHBDNBHF.OOABBEOAMIP.ECDGNHPHMDP JDHFDOCGBMJ, uint FGBALLEPPIP, uint FKDGPJPAIAP, string LOFOELMBDBM, string CKDEHPPKOEB = "", JHCFGJPMEPJ MJBEIBBKNIN = null)
+	{
+		AJDOOFHLNLM = JDHFDOCGBMJ;
+		LPBKAHLKMEL = FGBALLEPPIP;
+		IELMFHBLJPM = LOFOELMBDBM;
+		LHKBGLLHPHO = CKDEHPPKOEB;
+		OCHMOFIDGMG = FKDGPJPAIAP;
+		JHDGFPINPLC = MJBEIBBKNIN;
+	}
+
+	protected override uint EIPLMDGPOJH()
+	{
+		return LPBKAHLKMEL;
+	}
+}

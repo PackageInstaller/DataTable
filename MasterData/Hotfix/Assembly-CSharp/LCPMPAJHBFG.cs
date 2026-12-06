@@ -1,0 +1,66 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using GF2.UI;
+using SuperScrollView;
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class LCPMPAJHBFG : global::ONKMKGKDLOA<object>
+{
+	private List<BCGKPPADEFF> EOFDKDJDMBP = new List<BCGKPPADEFF>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private SuperChatScrollerController AHPFHELNOOI;
+
+	private void LONFKADMIAH(int JFDBEBMJNEE, LoopListViewItem2ForChat OIAPNLFMIFI)
+	{
+		if (OIAPNLFMIFI.DMLAAAJAFLL is ADODMJKFAAM aDODMJKFAAM)
+		{
+			aDODMJKFAAM.NNAHCGMEIFP(EOFDKDJDMBP.get_Item(JFDBEBMJNEE));
+		}
+	}
+
+	public LCPMPAJHBFG(RectTransform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA, (KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF)null)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		AHPFHELNOOI.FNDPOPNPFMI = GMEFNBIMCGK;
+		AHPFHELNOOI.PLPAJEHLGFB = LONFKADMIAH;
+		EOFDKDJDMBP.Clear();
+		FFCBECIPFNG dataById = LKPKEOCIFAI.MCPMLCHIBPL.GetDataById(Singleton<KILCFJOMFKF>.Instance.PCIEIPDLPGP());
+		uint num = Singleton<KILCFJOMFKF>.Instance.PBJFGJPGCJN();
+		for (int i = 0; i < dataById.BJHIGAPDGBP.Count; i++)
+		{
+			BCGKPPADEFF dataById2 = LKPKEOCIFAI.IMPCBCFLMIB.GetDataById(dataById.BJHIGAPDGBP[i]);
+			if (dataById2.MEABEPELKID == 0 && dataById2.OLHFFECDNFK <= num)
+			{
+				EOFDKDJDMBP.Add(dataById2);
+			}
+		}
+		EOFDKDJDMBP.Sort((BCGKPPADEFF l, BCGKPPADEFF r) => l.OLHFFECDNFK.CompareTo(r.OLHFFECDNFK));
+		AHPFHELNOOI.FHFAPLPACHG(EOFDKDJDMBP.Count);
+	}
+
+	private void GMEFNBIMCGK(LoopListViewItem2ForChat OIAPNLFMIFI)
+	{
+		ADODMJKFAAM iMBDBDFDNLH = new ADODMJKFAAM(OIAPNLFMIFI.HEBBAPGFALO);
+		OIAPNLFMIFI.DMLAAAJAFLL = iMBDBDFDNLH;
+	}
+
+	protected override void IBFLLHDMMKE()
+	{
+		AHPFHELNOOI.PLPAJEHLGFB = null;
+		AHPFHELNOOI.FNDPOPNPFMI = null;
+		base.IBFLLHDMMKE();
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		AHPFHELNOOI = EBPOFLJGDIC.GMBACJEEACH<SuperChatScrollerController>("mScroll_List");
+	}
+}

@@ -1,0 +1,132 @@
+using System.Runtime.CompilerServices;
+
+public class CDEMELDJFOM
+{
+	private uint EAMIIIMDADH;
+
+	private uint JJDBINEHHEK;
+
+	private uint GOLBJICPKEE;
+
+	private uint KMNFLHLIGPO;
+
+	private uint BEKHKBDFLPE;
+
+	private uint KAEAHBEDMKB;
+
+	private uint EPDFEFCAKCL;
+
+	private uint BCLONOJDJDB;
+
+	private uint CACCANFGIPE = 100u;
+
+	private uint JLKIFHBNIDP;
+
+	[CompilerGenerated]
+	private uint GOODMNDPJAI__BackingField;
+
+	public uint EIMLIGLDJLD => EAMIIIMDADH;
+
+	public uint CBLHHMLLKCE => JJDBINEHHEK;
+
+	public uint LDGIGHCJCIM => GOLBJICPKEE;
+
+	public uint GMJOBBMGFDD
+	{
+		[CompilerGenerated]
+		get
+		{
+			return GOODMNDPJAI__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			GOODMNDPJAI__BackingField = value;
+		}
+	}
+
+	public uint MPNBCOBMMEA => KMNFLHLIGPO;
+
+	public uint NMELLIJPABM => BEKHKBDFLPE;
+
+	public uint ANMPBPODGNI => EPDFEFCAKCL;
+
+	public uint KKAEEPDLJCM => MPNBCOBMMEA;
+
+	public uint LJBLINDLCEF
+	{
+		get
+		{
+			if (NMELLIJPABM == 0)
+			{
+				return 0u;
+			}
+			return KAEAHBEDMKB;
+		}
+	}
+
+	public uint NBNGIHKLJDP
+	{
+		get
+		{
+			if (ANMPBPODGNI == 0)
+			{
+				return 0u;
+			}
+			return BCLONOJDJDB;
+		}
+	}
+
+	public uint AHGGPDMJHIJ => 100 - LJBLINDLCEF - NBNGIHKLJDP;
+
+	public uint BNMDCENJGEG => CACCANFGIPE;
+
+	public uint NBEAHBICIIH => JLKIFHBNIDP;
+
+	public bool EACBPDPMJHK(uint BCKJAFJBHIA)
+	{
+		return BCKJAFJBHIA <= JJDBINEHHEK;
+	}
+
+	public void PKBKGFGNFBL(uint IHCHOJFOAAJ)
+	{
+		EAMIIIMDADH = IHCHOJFOAAJ;
+		JJDBINEHHEK = 1u;
+		GOLBJICPKEE = 0u;
+		EGLEOHBBJNP();
+		BLJHJLPELFJ();
+	}
+
+	private void BLJHJLPELFJ()
+	{
+		LKPKEOCIFAI.IPNMHKGEHHO.GetDataById(EAMIIIMDADH);
+		KMNFLHLIGPO = LKPKEOCIFAI.POPKBLDKFOI.PAJMCKKPJHD;
+		BEKHKBDFLPE = LKPKEOCIFAI.POPKBLDKFOI.BMMDBICJJMG;
+		KAEAHBEDMKB = LKPKEOCIFAI.POPKBLDKFOI.JDKAFKKPCBI;
+		EPDFEFCAKCL = LKPKEOCIFAI.POPKBLDKFOI.NIHLFAAFCIJ;
+		BCLONOJDJDB = LKPKEOCIFAI.POPKBLDKFOI.MJAMMAHFKAM;
+	}
+
+	public void PKBKGFGNFBL(uint IHCHOJFOAAJ, LAKMNJLMEML GLJCEGGBFHC)
+	{
+		EAMIIIMDADH = IHCHOJFOAAJ;
+		JJDBINEHHEK = GLJCEGGBFHC.CBLHHMLLKCE;
+		GOLBJICPKEE = GLJCEGGBFHC.LDGIGHCJCIM;
+		EGLEOHBBJNP();
+		BLJHJLPELFJ();
+	}
+
+	private void EGLEOHBBJNP()
+	{
+		INMIEANCBOC dataById = LKPKEOCIFAI.IPNMHKGEHHO.GetDataById(EAMIIIMDADH);
+		if (JJDBINEHHEK < dataById.BJHIGAPDGBP.Count)
+		{
+			PAANJAKFGPN dataById2 = LKPKEOCIFAI.HDONELDMGAF.GetDataById(dataById.BJHIGAPDGBP[(int)JJDBINEHHEK]);
+			GMJOBBMGFDD = dataById2.LDKEEPCMIEO;
+		}
+		else
+		{
+			GMJOBBMGFDD = 0u;
+		}
+	}
+}

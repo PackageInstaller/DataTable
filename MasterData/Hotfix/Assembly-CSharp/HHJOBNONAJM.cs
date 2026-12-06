@@ -1,0 +1,6 @@
+public class HHJOBNONAJM : NIDNNLOIEEE
+{
+	public void CJINIBIHACP(uint AGPOBHPNDFI, int LMPKNNDBFFF)
+	{
+	}
+}

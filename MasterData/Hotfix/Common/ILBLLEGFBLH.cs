@@ -1,0 +1,111 @@
+using System.Collections.Generic;
+using GF2.Battle.Meta;
+
+[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+internal class ILBLLEGFBLH : ICKMNCJKPAF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	private List<Unique> PFFEBDGFOBP = new List<Unique>();
+
+	public void BPHGAMHEJJB(uint NBLKKEKGAGC)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public void BBOCBDPCNCO(Unique IHCHOJFOAAJ)
+	{
+		if (PFFEBDGFOBP.Contains(IHCHOJFOAAJ))
+		{
+			PFFEBDGFOBP.Remove(IHCHOJFOAAJ);
+			NPOMEHBMLJF.ODFFAAKPHIO(MLIILGAIONG.NGKGFIJBBBO, Unique.MEKONCAOKFG(IHCHOJFOAAJ));
+		}
+	}
+
+	public HLOPHCHMMOH JBABJGEGIEK(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new HLOPHCHMMOH
+		{
+			NDLNINNCHLP = EECHIOJHMKA(MLJAAIOBKGA),
+			PFFEBDGFOBP = MLJAAIOBKGA.JFMHLCOKBOA(PFFEBDGFOBP)
+		};
+	}
+
+	public void HEAEAFPADOG(Unique FHPEIBHNCNJ)
+	{
+		PFFEBDGFOBP.Add(FHPEIBHNCNJ);
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<HLOPHCHMMOH>(ICHKEFEMKFB), MLJAAIOBKGA);
+		NABDBLKPDDI();
+	}
+
+	public new void Init(INNEPKDCCGK LBAGFFMFJLC)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		HNHBCCDGDDP.CNCPCIANMPM<List<Unique>, Unique>(PFFEBDGFOBP);
+		PFFEBDGFOBP = null;
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, JBABJGEGIEK(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected override void GAPOBKFFBGF()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected override void IMPKHLNDLBK()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public void NJLMNKEHCDM(uint NBLKKEKGAGC, List<Unique> CEAEALKNCLM)
+	{
+		CEAEALKNCLM.Clear();
+		foreach (Unique item in PFFEBDGFOBP)
+		{
+			if (LOEGHLHEDFJ<BDPMCNGCMAM>(item, out var AAKDAINNPBB) && AAKDAINNPBB.OHILHEBKFLI(NBLKKEKGAGC))
+			{
+				CEAEALKNCLM.Add(item);
+			}
+		}
+	}
+
+	public new void Release()
+	{
+		foreach (Unique item in PFFEBDGFOBP)
+		{
+			if (LOEGHLHEDFJ<BDPMCNGCMAM>(item, out var AAKDAINNPBB))
+			{
+				AAKDAINNPBB.GCOIBHGFMOC();
+			}
+		}
+		PFFEBDGFOBP.Clear();
+	}
+
+	protected void KDDHKNKGMEJ(in HLOPHCHMMOH KMKEEGFEPCH, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in KMKEEGFEPCH.NDLNINNCHLP, MLJAAIOBKGA);
+		List<Unique> pFFEBDGFOBP = MLJAAIOBKGA.HMAHCAJJIFG<List<Unique>, Unique>(KMKEEGFEPCH.PFFEBDGFOBP);
+		PFFEBDGFOBP = pFFEBDGFOBP;
+	}
+}

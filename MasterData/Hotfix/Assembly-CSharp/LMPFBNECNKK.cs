@@ -1,0 +1,90 @@
+using System;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LMPFBNECNKK
+{
+	private Action AEDGDFPEGLM;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton JGNHHDEJPNB;
+
+	private RectTransform MPIJNJIAOMB;
+
+	private RectTransform NGAHDLCHJLE;
+
+	private RectTransform AEJCMJJBGIM;
+
+	private Text ALECGJNLLNK;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private Image PJFCCGEFBIJ;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JGNHHDEJPNB = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChrSupportChipPartsSlotItem");
+		MPIJNJIAOMB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Add");
+		NGAHDLCHJLE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Locked");
+		AEJCMJJBGIM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Equip");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		PJFCCGEFBIJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Chips");
+	}
+
+	public void PKBKGFGNFBL(int CBJNDIILHBB, uint GNJBJFIDANB, bool HDNDPBNGFDI, bool BBIDFCCAKMM, Action PJOEPJLIBJB)
+	{
+		JGNHHDEJPNB.interactable = !BBIDFCCAKMM;
+		AEDGDFPEGLM = PJOEPJLIBJB;
+		PGGOGJLNCOD dataById = LKPKEOCIFAI.BBMLAIOMPGN.GetDataById(CBJNDIILHBB);
+		AGHHMENBCAK(dataById.KJBIJECCEMK != 0);
+		bool flag = dataById.DOOMPPCCIDO > Singleton<CHBCOICEBKF>.Instance.HKCFDGJBEHK;
+		HCCCMKBBEIF.KJKHOEOBEPE(HDNDPBNGFDI);
+		ALECGJNLLNK.text = CBJNDIILHBB.ToString();
+		NGAHDLCHJLE.KJKHOEOBEPE(flag);
+		if (flag)
+		{
+			MPIJNJIAOMB.KJKHOEOBEPE(JLDANEKNAAH: false);
+			AEJCMJJBGIM.KJKHOEOBEPE(JLDANEKNAAH: false);
+			return;
+		}
+		MPIJNJIAOMB.KJKHOEOBEPE(GNJBJFIDANB == 0);
+		AEJCMJJBGIM.KJKHOEOBEPE(GNJBJFIDANB != 0);
+		if (GNJBJFIDANB != 0)
+		{
+			APCFNMEIDEM.KCDPEBICDPI((int)Singleton<CDKEAIBCBLG>.Instance.HOELKAKAAKO(GNJBJFIDANB).MCGAGLHLLPG, PJFCCGEFBIJ);
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public LMPFBNECNKK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(JGNHHDEJPNB).onClick = (GameObject BPHHALPPCME) =>
+		{
+			AEDGDFPEGLM?.Invoke();
+		};
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	[CompilerGenerated]
+	private void BDBJPOHAMNL(GameObject BPHHALPPCME)
+	{
+		AEDGDFPEGLM?.Invoke();
+	}
+}

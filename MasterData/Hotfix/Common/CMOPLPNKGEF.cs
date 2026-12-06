@@ -1,0 +1,16 @@
+public struct CMOPLPNKGEF
+{
+	public uint BOEJKPDMCBH;
+
+	public int HCJPPENCLFB;
+
+	public AKMOPIFGKBB KCLAIKHOOAH;
+
+	public OGLGGHCHOLG CPKAEMIMMKK;
+
+	public long OLGAMPAGFCE;
+
+	public int BFNMHCFDELN;
+
+	public OGLGGHCHOLG FIDOCBBFNEL;
+}

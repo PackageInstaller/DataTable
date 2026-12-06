@@ -1,0 +1,4 @@
+public struct GHLILBEFMPL
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

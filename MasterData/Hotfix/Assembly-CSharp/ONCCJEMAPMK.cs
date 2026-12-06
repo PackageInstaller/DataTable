@@ -1,0 +1,46 @@
+using System;
+using GF.DarKov.Cutscene;
+using UnityEngine;
+
+internal interface ONCCJEMAPMK
+{
+	int MNKMFFOAJKA { get; }
+
+	OPJFGALNKKG LLKPMNHPHGD { get; }
+
+	INAFPMBCJEN MPGDGALNHOB { get; }
+
+	LJEDEACNLEH OBOBKOCLOLG { get; }
+
+	bool CBMHAIPELEG { get; }
+
+	bool BFKBGKHGFCM { get; }
+
+	Transform MEEDMDMIPFM { get; }
+
+	Vector3 BMPKMJAHGJB { get; }
+
+	Vector3 KEDKDBNFCJF { get; }
+
+	NOIBENINIII AIFIAHFDKEC { get; }
+
+	bool JLMICOGNMBA(IHONKHPGNMB JDNMKPCKAOB, DarKovCutsceneCastData CPKFOMPAIPO, out string PGJKIKKCAPJ);
+
+	bool BDMJIKFEPGI(Vector3 KJHBGFCCFCE, float MKLGCENPBKL);
+
+	bool JCAGGFOAOOJ(string MCIGEDGMPKK, int DBCJOJGIAGB, float JGKPMLJCJDL, Action AAFICHJBFAP);
+
+	bool PDPOEGBNICF(Vector3 IEELGIJIDAL, float GMLNMKJCLGK, int AAJMLJNPOFE, Action MNPGOAFAJIL);
+
+	void FCHGPGONDMM(bool KGLHBNLBMMA);
+
+	void OOAKAOGIKNM();
+
+	void GMJCHGAKBMG(Vector3 OPADFCOKLIM, Vector3 KJHBGFCCFCE);
+
+	void GHLECOCMHFL();
+
+	void GCOIBHGFMOC();
+
+	bool EFOFNHDAKPN(IHONKHPGNMB JDNMKPCKAOB, DarKovCutsceneCastData CPKFOMPAIPO, out string PGJKIKKCAPJ);
+}

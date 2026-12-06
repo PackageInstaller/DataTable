@@ -1,0 +1,6 @@
+public struct IMHJGIGBFPO
+{
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public OGLGGHCHOLG HEBGBEABEMI;
+}

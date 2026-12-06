@@ -1,0 +1,39 @@
+public struct AMCMNJCGLDM
+{
+	public int KGCGLABEPOH;
+
+	public int JMBBBCHNPIM;
+
+	public OBINOKFIDEO IBAFLKEFLEH;
+
+	public uint DOIGOCDGIPI;
+
+	public uint PCLAANFNHBN;
+
+	public bool PMFMFHHHBGC;
+
+	public static AMCMNJCGLDM MBJEKCKOAJM(JGPJCNIDCEF JCHFKGHKDAF)
+	{
+		AMCMNJCGLDM result = new AMCMNJCGLDM
+		{
+			PMFMFHHHBGC = (JCHFKGHKDAF.OCBMHPLNEGK != 0),
+			IBAFLKEFLEH = (OBINOKFIDEO)JCHFKGHKDAF.IMIELNBDNDD
+		};
+		if (JCHFKGHKDAF.DGOEGEPCMFB.Length != 0)
+		{
+			result.DOIGOCDGIPI = (uint)JCHFKGHKDAF.DGOEGEPCMFB[0];
+		}
+		if (JCHFKGHKDAF.CNMPHLKGHHP.Length != 0)
+		{
+			result.PCLAANFNHBN = (uint)JCHFKGHKDAF.CNMPHLKGHHP[0];
+		}
+		int num = 2;
+		if (JCHFKGHKDAF.LMBBLPAAPGG.Length < num)
+		{
+			NKPCJIMOOLG.HCACLDKOOCC($" 交互物宝箱数据错误 :Cd 数组长度错误 length = {JCHFKGHKDAF.LMBBLPAAPGG.Length} need {num} ");
+		}
+		result.KGCGLABEPOH = JCHFKGHKDAF.LMBBLPAAPGG[0];
+		result.JMBBBCHNPIM = JCHFKGHKDAF.LMBBLPAAPGG[1];
+		return result;
+	}
+}

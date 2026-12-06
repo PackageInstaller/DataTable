@@ -1,0 +1,8 @@
+public interface NAJENGDNOEI : CCMLNAPHMMN, FCNPHAAAHFG
+{
+	ulong JHMIBOOBGDB { get; }
+
+	void FJHOBBDJDBP(ulong ABCJGHDNICE);
+
+	ulong PHJIPMKGLOB(ulong ABCJGHDNICE);
+}

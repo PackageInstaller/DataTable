@@ -1,0 +1,141 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using LogEngine;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KFHBBABMAGP
+{
+	private Dictionary<int, string> HGHOOJHPGFB;
+
+	private int KIHNCGNBDHO;
+
+	private int GBFDGLCHEBG;
+
+	private EHAPLDGKHJE FCCAIMEGIKH;
+
+	private Button OJAAPIFPFOH;
+
+	private Button BMJIEFINFDM;
+
+	private Button MBGMHOLKPKH;
+
+	private Text BFLIIHBNPMM;
+
+	private LuaBindingNew JEPKAEDIDIF;
+
+	private List<int> EGCGEEFFCIK = new List<int>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton KEPGBCAEIPP;
+
+	private ScrollListChild LLIJNAIJGND;
+
+	private Text HHJKPOBCPKI;
+
+	private LFCOCHEGOEO OOELLLOFDHN => FCCAIMEGIKH.NENGOOHEDMN.NCLDLBPIJCC;
+
+	public void PFCMEJCNCJO(EHAPLDGKHJE NMMILDIJDLE, int JFDBEBMJNEE)
+	{
+		FCCAIMEGIKH = NMMILDIJDLE;
+		GBFDGLCHEBG = JFDBEBMJNEE;
+	}
+
+	public void OHNCJKEEIKK(GameObject PJIBLJBPEAO)
+	{
+		FCCAIMEGIKH.FOLKDAPDNON(GBFDGLCHEBG);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void FNEGBIKLBFC(int IHCHOJFOAAJ)
+	{
+		OOELLLOFDHN.IFAJMPHCJPN(null);
+		OOELLLOFDHN.AKKFHGCDFIO();
+		FCCAIMEGIKH.JNBLPODKANF(GBFDGLCHEBG, IHCHOJFOAAJ);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		KEPGBCAEIPP = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Setting");
+		LLIJNAIJGND = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mSLC_BtnDrop");
+		HHJKPOBCPKI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SettingName");
+	}
+
+	private void BIPBIKEJPEM(GameObject PJIBLJBPEAO)
+	{
+		OOELLLOFDHN.LBLDLGMGLDM();
+		Sprite sprite = APCFNMEIDEM.CBCCOEEJCOB("Assets/_UI/UIRes/Sprites/GeneralUI/Icon_ChrRecommend_1.png");
+		foreach (KeyValuePair<int, string> item in HGHOOJHPGFB)
+		{
+			OOELLLOFDHN.JHMMIDOEIAM(item.Key, item.Value, EGCGEEFFCIK.Contains(item.Key) ? sprite : null, OGHFECDKBND.JPDCCPKBBJJ("cdcdcd"), OGHFECDKBND.JPDCCPKBBJJ("323232"));
+		}
+		OOELLLOFDHN.OACFIDFCHHH(Singleton<KOOODOBOGBA>.Instance.LLBFHOCCPKL().MJNHLHOIFMD);
+		RectTransform kMEGHNNMAPJ = FCCAIMEGIKH.NENGOOHEDMN.KMEGHNNMAPJ;
+		RectTransform rectTransform = LLIJNAIJGND.GetComponent<RectTransform>();
+		Vector3 zero = Vector3.zero;
+		while (rectTransform != null && rectTransform != kMEGHNNMAPJ)
+		{
+			zero += rectTransform.localPosition;
+			rectTransform = rectTransform.parent?.GetComponent<RectTransform>();
+		}
+		LoggerHelper.Info("显示drop定位" + zero);
+		FCCAIMEGIKH.NENGOOHEDMN.HOMHLAIGOBG.GetComponent<RectTransform>().localPosition = zero;
+		OOELLLOFDHN.ONGJLKNNCJL();
+		OOELLLOFDHN.EJMLENENKKI(KIHNCGNBDHO);
+		OOELLLOFDHN.IFAJMPHCJPN(FNEGBIKLBFC);
+	}
+
+	public void ANFGKPAMOPH(string GKLHMFMBJBG, Dictionary<int, string> OODNDJLEFAD, int EKPOIBLAHKO, List<int> GPOPOBOKJLF = null)
+	{
+		DCLHIBHKHKB.text = GKLHMFMBJBG;
+		HGHOOJHPGFB = OODNDJLEFAD;
+		KIHNCGNBDHO = EKPOIBLAHKO;
+		BFLIIHBNPMM.text = OODNDJLEFAD.get_Item(EKPOIBLAHKO);
+		KEPGBCAEIPP.KJKHOEOBEPE(JLDANEKNAAH: false);
+		LLIJNAIJGND.KJKHOEOBEPE(JLDANEKNAAH: true);
+		EGCGEEFFCIK.Clear();
+		if (GPOPOBOKJLF != null)
+		{
+			EGCGEEFFCIK.AddRange(GPOPOBOKJLF);
+		}
+	}
+
+	public KFHBBABMAGP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		JEPKAEDIDIF = LLIJNAIJGND.GHHMGPGKEBD().GetComponent<LuaBindingNew>();
+		JEPKAEDIDIF.DEEGNNPPAOH<Button>("mBtn_TypeScreen", out OJAAPIFPFOH);
+		JEPKAEDIDIF.DEEGNNPPAOH<Button>("mBtn_Sort", out BMJIEFINFDM);
+		JEPKAEDIDIF.DEEGNNPPAOH<Button>("mBtn_Ascend", out MBGMHOLKPKH);
+		JEPKAEDIDIF.DEEGNNPPAOH<Text>("mText_SortName", out BFLIIHBNPMM);
+		OJAAPIFPFOH.KJKHOEOBEPE(JLDANEKNAAH: false);
+		MBGMHOLKPKH.KJKHOEOBEPE(JLDANEKNAAH: false);
+		MHCKECCEIAH.DCCGIKDBLPO(BMJIEFINFDM).onClick = BIPBIKEJPEM;
+		MHCKECCEIAH.DCCGIKDBLPO(KEPGBCAEIPP).onClick = OHNCJKEEIKK;
+	}
+
+	public void DDEMMBLFBPB(string GKLHMFMBJBG, string LKMNBCLNBCF)
+	{
+		DCLHIBHKHKB.text = GKLHMFMBJBG;
+		KEPGBCAEIPP.KJKHOEOBEPE(JLDANEKNAAH: true);
+		LLIJNAIJGND.KJKHOEOBEPE(JLDANEKNAAH: false);
+		HHJKPOBCPKI.text = LKMNBCLNBCF;
+	}
+}

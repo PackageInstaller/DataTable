@@ -1,0 +1,24 @@
+public struct LALMHNHJCEH
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public int AOKNINFOOHN;
+
+	public bool AOJBOKJONLP;
+
+	public int HDIFGJEOLNK;
+
+	public int EHCEJOBBNPF;
+
+	public int GANGLENLCIJ;
+
+	public int JPMNAACBGIM;
+
+	public OGLGGHCHOLG DPNOOAKNGAM;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public OGLGGHCHOLG DMBPGNNCOLA;
+
+	public OGLGGHCHOLG OPEIBJLGPHE;
+}

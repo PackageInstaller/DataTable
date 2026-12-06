@@ -1,0 +1,17 @@
+using System;
+using GF2.FixedMath;
+
+public interface CNDDGIHAIKA : GBGKODMIKAO, IComparable<JNJPOCJPKJH>
+{
+	bool HOPEDACLCCN { get; }
+
+	int COBCBEOGBPE { get; }
+
+	JNJPOCJPKJH CFAGEAGKLIM(int DAPIOCLEOCA);
+
+	fix64 MCHDLFOLIFB(float AHODKMPDNEP, float HIDMHKCBMGC);
+
+	void JEKKLONAJKK(bool NMBFAHLNFFF);
+
+	int MCHDLFOLIFB(int AHODKMPDNEP, int HIDMHKCBMGC);
+}

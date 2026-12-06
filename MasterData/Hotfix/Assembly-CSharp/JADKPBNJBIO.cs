@@ -1,0 +1,225 @@
+public sealed class JADKPBNJBIO
+{
+	private static bool BHMNLFMPAIH(CMJBPEFDOOH OIAPNLFMIFI)
+	{
+		if (OIAPNLFMIFI != null)
+		{
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.WeaponAttachment && OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.WeaponPlugin)
+			{
+				return OIAPNLFMIFI.HPJHGCMDJAB == NENAPOBBMCO.EquipmentAttachment;
+			}
+			return true;
+		}
+		return false;
+	}
+
+	public static bool HKLAMKPPBON(ALMNMNOGBOG IMJEPJKHLDA, ALMNMNOGBOG IEELGIJIDAL, out HMHABPDEHMH FEIMEFLPJGM)
+	{
+		FEIMEFLPJGM = HMHABPDEHMH.None;
+		if (IMJEPJKHLDA.MJIMGKGBCKN != OEMMKKMNBFF.MainBag && IMJEPJKHLDA.MJIMGKGBCKN != OEMMKKMNBFF.TempBag)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TaskItemRestricted;
+			return false;
+		}
+		if (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.MainBag || (IMJEPJKHLDA.MJIMGKGBCKN == OEMMKKMNBFF.TempBag && IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.TempBag))
+		{
+			return true;
+		}
+		if (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.Discard)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TaskItemCannotDiscard;
+		}
+		else if ((IMJEPJKHLDA.MJIMGKGBCKN == OEMMKKMNBFF.MainBag && (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.TempBag || IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.SafeBox)) || (IMJEPJKHLDA.MJIMGKGBCKN == OEMMKKMNBFF.TempBag && (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.QuickBar || (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.Weapon && IEELGIJIDAL.LMNHFLJFKBE == 5))))
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TaskItemCannotMove;
+		}
+		else
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TargetSlotIncompatible;
+		}
+		return false;
+	}
+
+	private static bool KDJKCEPEEGO(OMAMJJNBPBC MJCKAFAFJCH, CMJBPEFDOOH OIAPNLFMIFI, ALMNMNOGBOG IEELGIJIDAL, out HMHABPDEHMH FEIMEFLPJGM)
+	{
+		FEIMEFLPJGM = HMHABPDEHMH.None;
+		switch (IEELGIJIDAL.LMNHFLJFKBE)
+		{
+		case 0:
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.Weapon)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.WeaponSlotIncompatible;
+				return false;
+			}
+			return true;
+		case 5:
+		{
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.Ammo)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.AmmoIncompatible;
+				return false;
+			}
+			if (!MJCKAFAFJCH.GCJLLKLOLJH(IEELGIJIDAL.DMPHBCMIKDG, out var JFAPFGPBLIB2) || JFAPFGPBLIB2.KCLMOINCNJF == 0 || JFAPFGPBLIB2.KCLMOINCNJF != OIAPNLFMIFI.KCLMOINCNJF)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.AmmoIncompatible;
+				return false;
+			}
+			return true;
+		}
+		case 1:
+		case 2:
+		case 3:
+		case 4:
+		{
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.WeaponAttachment || OIAPNLFMIFI.MDHPCIIEODL != IEELGIJIDAL.LMNHFLJFKBE)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.WeaponSlotIncompatible;
+				return false;
+			}
+			if (!MJCKAFAFJCH.GCJLLKLOLJH(IEELGIJIDAL.DMPHBCMIKDG, out var JFAPFGPBLIB) || !OIAPNLFMIFI.NKPOKLPCCJF(JFAPFGPBLIB.AGOJPOMBPDK))
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.WeaponAttachmentIncompatible;
+				return false;
+			}
+			return true;
+		}
+		default:
+			FEIMEFLPJGM = HMHABPDEHMH.WeaponSlotIncompatible;
+			return false;
+		}
+	}
+
+	public bool AKDGPIDJFHN(OMAMJJNBPBC MJCKAFAFJCH, CMJBPEFDOOH OIAPNLFMIFI, ALMNMNOGBOG IEELGIJIDAL, out HMHABPDEHMH FEIMEFLPJGM)
+	{
+		FEIMEFLPJGM = HMHABPDEHMH.None;
+		if (MJCKAFAFJCH == null || OIAPNLFMIFI == null || !OIAPNLFMIFI.EOJFIBDOMOI || IEELGIJIDAL.KHIFOHEADAK || IEELGIJIDAL.IAHBOAKDDCK)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.InvalidRequest;
+			return false;
+		}
+		if (!MJCKAFAFJCH.NGHAKBKGOLE(IEELGIJIDAL, out var LIIAEDJDEMG) || !LIIAEDJDEMG.LHAPGCHAHPP)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TargetNotFound;
+			return false;
+		}
+		if (OIAPNLFMIFI.HPJHGCMDJAB == NENAPOBBMCO.Task && IEELGIJIDAL.MJIMGKGBCKN != OEMMKKMNBFF.MainBag && IEELGIJIDAL.MJIMGKGBCKN != OEMMKKMNBFF.TempBag)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TaskItemRestricted;
+			return false;
+		}
+		if (IEELGIJIDAL.MJIMGKGBCKN == OEMMKKMNBFF.WeaponPlugin && LIIAEDJDEMG.OCPCPAPOHFG)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.TargetSlotLocked;
+			return false;
+		}
+		switch (IEELGIJIDAL.MJIMGKGBCKN)
+		{
+		case OEMMKKMNBFF.SafeBox:
+		case OEMMKKMNBFF.MainBag:
+			return true;
+		case OEMMKKMNBFF.TempBag:
+			if (!MJCKAFAFJCH.COEJDPICPHN)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.TempBagClosed;
+				return false;
+			}
+			return true;
+		case OEMMKKMNBFF.QuickBar:
+			if (!OIAPNLFMIFI.BGJFEMAPPFF)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.QuickBarItemNotBindable;
+				return false;
+			}
+			return true;
+		case OEMMKKMNBFF.Equipment:
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.Equipment || OIAPNLFMIFI.AIKOLHJLJDL != IEELGIJIDAL.DMPHBCMIKDG)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.TargetSlotIncompatible;
+				return false;
+			}
+			return true;
+		case OEMMKKMNBFF.Weapon:
+			return KDJKCEPEEGO(MJCKAFAFJCH, OIAPNLFMIFI, IEELGIJIDAL, out FEIMEFLPJGM);
+		case OEMMKKMNBFF.WeaponPlugin:
+			if (OIAPNLFMIFI.HPJHGCMDJAB != NENAPOBBMCO.WeaponPlugin || OIAPNLFMIFI.KKGAKDJHPFF == 0 || OIAPNLFMIFI.KKGAKDJHPFF != LIIAEDJDEMG.KKGAKDJHPFF)
+			{
+				FEIMEFLPJGM = HMHABPDEHMH.PluginSlotIncompatible;
+				return false;
+			}
+			return true;
+		default:
+			FEIMEFLPJGM = HMHABPDEHMH.TargetSlotIncompatible;
+			return false;
+		}
+	}
+
+	public bool EEHHHEGCGAC(CMJBPEFDOOH IMJEPJKHLDA, CMJBPEFDOOH IEELGIJIDAL, out int HGBFLAPDKOG)
+	{
+		HGBFLAPDKOG = 0;
+		if (IMJEPJKHLDA == null || IEELGIJIDAL == null || !IMJEPJKHLDA.EOJFIBDOMOI || !IEELGIJIDAL.EOJFIBDOMOI || IMJEPJKHLDA.EEIHHPDOLBF != IEELGIJIDAL.EEIHHPDOLBF || IEELGIJIDAL.JFDOOOPJLKG < 0)
+		{
+			return false;
+		}
+		HGBFLAPDKOG = ((IEELGIJIDAL.HFCCPGLIOKM == int.MaxValue) ? int.MaxValue : (IEELGIJIDAL.HFCCPGLIOKM - IEELGIJIDAL.JFDOOOPJLKG));
+		return HGBFLAPDKOG > 0;
+	}
+
+	public JADKPBNJBIO()
+	{
+		//IL_0003: Invalid comparison between Unknown and I
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if ((nint)/*Error near IL_0005: Stack underflow*/ < checked((nint)/*Error near IL_0003: Stack underflow*/))
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public bool OPOBDLCHKFN(OMAMJJNBPBC MJCKAFAFJCH, ALMNMNOGBOG NDOJMFHDICC, CMJBPEFDOOH HCHHAPOMAHK, ALMNMNOGBOG HLHBJFIACBC, CMJBPEFDOOH OICOHDOLLEI, out HMHABPDEHMH FEIMEFLPJGM)
+	{
+		FEIMEFLPJGM = HMHABPDEHMH.None;
+		if (HCHHAPOMAHK != null && HCHHAPOMAHK.HPJHGCMDJAB == NENAPOBBMCO.Task && !HKLAMKPPBON(NDOJMFHDICC, HLHBJFIACBC, out FEIMEFLPJGM))
+		{
+			return false;
+		}
+		if (OICOHDOLLEI == null || !OICOHDOLLEI.EOJFIBDOMOI)
+		{
+			return AKDGPIDJFHN(MJCKAFAFJCH, HCHHAPOMAHK, HLHBJFIACBC, out FEIMEFLPJGM);
+		}
+		if (OICOHDOLLEI.HPJHGCMDJAB == NENAPOBBMCO.Task && !HKLAMKPPBON(HLHBJFIACBC, NDOJMFHDICC, out FEIMEFLPJGM))
+		{
+			return false;
+		}
+		if (OICOHDOLLEI.HPJHGCMDJAB == NENAPOBBMCO.Task && HLHBJFIACBC.MJIMGKGBCKN == OEMMKKMNBFF.TempBag && !OICOHDOLLEI.JBGNPIIMCGA)
+		{
+			FEIMEFLPJGM = HMHABPDEHMH.SourceNotRevealed;
+			return false;
+		}
+		if (!AKDGPIDJFHN(MJCKAFAFJCH, HCHHAPOMAHK, HLHBJFIACBC, out FEIMEFLPJGM))
+		{
+			return false;
+		}
+		if (!AKDGPIDJFHN(MJCKAFAFJCH, OICOHDOLLEI, NDOJMFHDICC, out var FEIMEFLPJGM2))
+		{
+			int num;
+			if (FEIMEFLPJGM2 == HMHABPDEHMH.WeaponAttachmentIncompatible)
+			{
+				num = (int)FEIMEFLPJGM2;
+			}
+			else
+			{
+				num = ((BHMNLFMPAIH(HCHHAPOMAHK) || BHMNLFMPAIH(OICOHDOLLEI)) ? 30 : 12);
+			}
+			FEIMEFLPJGM = (HMHABPDEHMH)num;
+			return false;
+		}
+		return true;
+	}
+}

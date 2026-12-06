@@ -1,0 +1,14 @@
+using CommonFrameWork;
+
+public class BLEAJLDFPDF : MJBKCICAJLL
+{
+	protected void GEMNPCKGAIA(string GILEJMNNJDD, int CCFNJIAIHMB = 1)
+	{
+		GEMNPCKGAIA(GILEJMNNJDD, AHKOGPKFJLF.LIHLPJEPNBA + GILEJMNNJDD, CCFNJIAIHMB);
+	}
+
+	protected bool BKALHKIEALP()
+	{
+		return Singleton<CKLDCNIBFAG>.Instance.BKALHKIEALP();
+	}
+}

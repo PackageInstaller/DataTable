@@ -1,0 +1,55 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class JOOEKACNCKL
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image NAIBMBBMOOF;
+
+	private Text DCLHIBHKHKB;
+
+	private Image GCLAMIDCKEG;
+
+	private Text ABPELBDGDDL;
+
+	public void AGBIEHDPONB(HIHIFAFGBPG OEDJAIAEONJ)
+	{
+		OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(OEDJAIAEONJ.KOKKEMABOMA);
+		CMEANPILAEG dataById2 = LKPKEOCIFAI.AAADHKPKHFM.GetDataById(OEDJAIAEONJ.KOKKEMABOMA);
+		uint num = ((dataById2 != null) ? ((uint)(Mathf.Max(0, (int)dataById2.NBCBPAOLOCN) * Mathf.Max(0, OEDJAIAEONJ.INBEPFFJIJG))) : 0u);
+		DCLHIBHKHKB.IADCEMBKBHK(dataById?.MOLMKCBPIAH?.EFBNCCHMFCE ?? string.Empty);
+		GCLAMIDCKEG.NOKAKOLECDM(APCFNMEIDEM.OOIALDOLBOF(dataById2?.HJANMMINPGN));
+		GCLAMIDCKEG.KJKHOEOBEPE(!string.IsNullOrEmpty(dataById2?.HJANMMINPGN));
+		NAIBMBBMOOF.NOKAKOLECDM(APCFNMEIDEM.CBCCOEEJCOB($"Assets/_UI/UIRes/Atlas/ES/PlayerDetails/Img_ESPlayerDetails_ItemInfoColor_{dataById?.IILPPJKCLIO}.png"));
+		ABPELBDGDDL.transform.parent.KJKHOEOBEPE(num != 0);
+		ABPELBDGDDL.IADCEMBKBHK((num != 0) ? num.ToString() : string.Empty);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		NAIBMBBMOOF = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityBg");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_IconTag");
+		ABPELBDGDDL = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Money");
+	}
+
+	public JOOEKACNCKL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

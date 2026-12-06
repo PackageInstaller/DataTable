@@ -1,0 +1,25 @@
+public class GJOHJOKHDNC : BPDDNAGDHJB
+{
+	public GJOHJOKHDNC()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Metadata token must be either a methoddef, memberref or methodspec*/;
+	}
+
+	protected override void LHEFLJGNIKL()
+	{
+		KKNCJOINMJC.BAKFHMJIJCA(new EEABLGFJIFP(KKNCJOINMJC.CHOJAILHNIJ, KKNCJOINMJC.KOKFKPDAKID, IIPHKLPEIKF.PGBPKIDOLAC, KKNCJOINMJC.CHOJAILHNIJ.BHHDFGNPJGE.DNDDFBCEICN));
+	}
+
+	protected override void LLIIFEFLALF(GLIINMBDFHA ONNELPALJIH, bool OCKICCFJCAK)
+	{
+		if (KKNCJOINMJC.CHOJAILHNIJ is HCMEGELGGDA iOJPEFJHEJM)
+		{
+			CBECIGCMOBD eKKHGACDHMG = new CBECIGCMOBD(iOJPEFJHEJM, KKNCJOINMJC, DOFLPEKGPAH, null, OCKICCFJCAK, AJEKLODNOCB);
+			KKNCJOINMJC.BAKFHMJIJCA(eKKHGACDHMG);
+		}
+	}
+}

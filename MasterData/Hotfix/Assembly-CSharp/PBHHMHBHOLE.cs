@@ -1,0 +1,19 @@
+using UnityEngine;
+
+public class PBHHMHBHOLE : global::JKIGNGNOBFA<PLDDPIBLMPD>
+{
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<PLDDPIBLMPD> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		MNEODOOAINF.BGBLOJJIMBM(ECACABAAFDJ: false);
+	}
+
+	public override void IABMEGMKBPA(GameObject CEJGAEIIGFI)
+	{
+		OBOONDNMPED<PJAKHBJDNML>(KGDGBDKJEBD);
+	}
+
+	public override void LFOBCGNGCPB(GameObject PJIBLJBPEAO)
+	{
+	}
+}

@@ -1,0 +1,62 @@
+public struct KCGMNBEOBDN
+{
+	public string IHFIAKGLGHE;
+
+	public string PJBMCCAJMML;
+
+	public string ECHPONAECLP;
+
+	public string CMGBAOEMMLA;
+
+	public string EJEAFLAIJLG;
+
+	public string AGKLFPHALGP;
+
+	public string PEGOBOLOJCG;
+
+	public string OAOGAHNGDLC;
+
+	public float OHMEFHJBHCG;
+
+	public int MOEMMKLPPFA;
+
+	public int PFDPKLODJDA;
+
+	public int HOPGLKDFBHC;
+
+	public int FJDLDJKEAGP;
+
+	public int JPPPEIODNNN;
+
+	public int MENGKOPFOBM;
+
+	public int AJPNBJOHFLO;
+
+	public int HBFNOFKGLKA;
+
+	public int PEPFGENFDNL;
+
+	public int CMGHFAHINMN;
+
+	public string KNILEHGIFOO;
+
+	public float JFBKJFJGFGC;
+
+	public float FAIIIEOBPNA;
+
+	public float AFFGHHGGHHG;
+
+	public float BBPEGPMGEMN;
+
+	public float CNFLMOIOKIF;
+
+	public object[] CBPPBBIJIFP()
+	{
+		return new object[25]
+		{
+			IHFIAKGLGHE, PJBMCCAJMML, ECHPONAECLP, CMGBAOEMMLA, EJEAFLAIJLG, AGKLFPHALGP, PEGOBOLOJCG, OAOGAHNGDLC, OHMEFHJBHCG, MOEMMKLPPFA,
+			PFDPKLODJDA, HOPGLKDFBHC, FJDLDJKEAGP, JPPPEIODNNN, MENGKOPFOBM, AJPNBJOHFLO, HBFNOFKGLKA, PEPFGENFDNL, CMGHFAHINMN, KNILEHGIFOO,
+			JFBKJFJGFGC, FAIIIEOBPNA, AFFGHHGGHHG, BBPEGPMGEMN, CNFLMOIOKIF
+		};
+	}
+}

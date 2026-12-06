@@ -1,0 +1,4 @@
+public struct BPLCEBOIPAH
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

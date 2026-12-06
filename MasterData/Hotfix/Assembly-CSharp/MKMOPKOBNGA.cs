@@ -1,0 +1,34 @@
+public class MKMOPKOBNGA : GFPKAOMCCAD
+{
+	private uint FFEKBIMOLKK;
+
+	public void HNPHHMPJNLA(uint IHCHOJFOAAJ)
+	{
+		FFEKBIMOLKK = IHCHOJFOAAJ;
+	}
+
+	public override void CGOLMBEAJIA(NOIBENINIII DKCCIKDMMLJ, bool PCDINILOOJJ)
+	{
+		if (PCDINILOOJJ)
+		{
+			CGOLMBEAJIA(DKCCIKDMMLJ);
+		}
+	}
+
+	public MKMOPKOBNGA()
+	{
+		FFEKBIMOLKK = 0u;
+	}
+
+	public sealed override void CGOLMBEAJIA(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (FFEKBIMOLKK == 0)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("配置了打开信息面板，没有配置信息id");
+		}
+		else
+		{
+			EIHHPPAADKL.MOEEIJKEIHH(LODPNJFOIBN.UIESMainPuzzleTipDialog, FFEKBIMOLKK);
+		}
+	}
+}

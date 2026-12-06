@@ -1,0 +1,9 @@
+public class CPAOPEBMFMG
+{
+	public uint HADLJHNHFNC;
+
+	public CPAOPEBMFMG(uint BBADBPKMNDA)
+	{
+		HADLJHNHFNC = BBADBPKMNDA;
+	}
+}

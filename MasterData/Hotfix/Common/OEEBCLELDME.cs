@@ -1,0 +1,12 @@
+public struct OEEBCLELDME
+{
+	public bool PHFOFABHLKD;
+
+	public OGLGGHCHOLG OIKLLKMBKCM;
+
+	public int LKPENLGIKCI;
+
+	public OGLGGHCHOLG NPEPJGCDKBA;
+
+	public OGLGGHCHOLG GAOBGLGFFDG;
+}

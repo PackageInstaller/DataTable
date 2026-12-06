@@ -1,0 +1,87 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PODNAICEHFL
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton MPDJMDIHPFE;
+
+	private Image PIHHNALLFAB;
+
+	private Image DEAACEKKILK;
+
+	private Text DOAJLEEHMAH;
+
+	private RectTransform NIJKCOOEHPG;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private RectTransform PDHBFCALDGD;
+
+	private Text EIDAODCEPNO;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		MPDJMDIHPFE = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChrWeaponItemV3");
+		PIHHNALLFAB = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_WeaponIcon");
+		DEAACEKKILK = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityColor");
+		DOAJLEEHMAH = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TextDes");
+		NIJKCOOEHPG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Equiped");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		PDHBFCALDGD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_AdvanceGun1");
+		EIDAODCEPNO = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_AdvanceName");
+	}
+
+	public PODNAICEHFL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void IJHMDPLPOKG(NJEDNGHNLKB ILMCECBLKEC)
+	{
+		uint num = ILMCECBLKEC.LPPNHNIELOA;
+		EJNIMGOPKGL dataById = LKPKEOCIFAI.DGINJBPBGEM.GetDataById(num);
+		if (dataById != null)
+		{
+			OIJFLKHENML dataById2 = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(num);
+			if (dataById2 != null)
+			{
+				DOAJLEEHMAH.text = dataById2.MOLMKCBPIAH.EFBNCCHMFCE;
+				PDHBFCALDGD.KJKHOEOBEPE(JLDANEKNAAH: true);
+				EIDAODCEPNO.text = dataById2.MOLMKCBPIAH.EFBNCCHMFCE;
+			}
+			else
+			{
+				DOAJLEEHMAH.text = dataById.MOLMKCBPIAH.EFBNCCHMFCE;
+				PDHBFCALDGD.KJKHOEOBEPE(JLDANEKNAAH: false);
+			}
+			DEAACEKKILK.color = APCFNMEIDEM.DIEPFFBDJAJ(dataById2.LLHOLOLDGHL);
+			if (ILMCECBLKEC != null && ILMCECBLKEC.PEHCALJNMGF != null)
+			{
+				PIHHNALLFAB.sprite = APCFNMEIDEM.DFDJADKKMKI(MHJIIPMGNOD.POGBFONKPDI(num));
+			}
+			else
+			{
+				PIHHNALLFAB.sprite = APCFNMEIDEM.DFDJADKKMKI(dataById.NOAHFPNCGBI);
+			}
+			MPDJMDIHPFE.interactable = false;
+			NIJKCOOEHPG.KJKHOEOBEPE(JLDANEKNAAH: false);
+			DLKGNKNFGEA.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

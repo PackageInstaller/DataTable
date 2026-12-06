@@ -1,0 +1,6 @@
+public struct FFHOBFOFMCB
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public OGLGGHCHOLG CMDILIHKGDB;
+}

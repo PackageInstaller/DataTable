@@ -1,0 +1,8 @@
+public struct FCLBACDCFDN
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+
+	public CIMBKNEIJFD BNMEMEAKFGG;
+
+	public bool PGOHDBEKHPI;
+}

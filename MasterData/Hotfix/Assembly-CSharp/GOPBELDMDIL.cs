@@ -1,0 +1,13 @@
+public class GOPBELDMDIL : global::AHAAAPDFHHJ<HABGINIGALC>
+{
+	protected override void HPEMFOAJBLD()
+	{
+		PEIMNEINELE.DBKDFKOEEIF.SendMessage(647u, IAMNDCLKDIB);
+		KIKIGOOBEJP();
+	}
+
+	public GOPBELDMDIL(MLGCBFDMNPA LBAGFFMFJLC)
+		: base(LBAGFFMFJLC)
+	{
+	}
+}

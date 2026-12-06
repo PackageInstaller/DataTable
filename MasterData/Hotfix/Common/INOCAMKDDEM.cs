@@ -1,0 +1,97 @@
+using System.Runtime.CompilerServices;
+
+internal class INOCAMKDDEM : NDNCLKONPHL, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	[CompilerGenerated]
+	private StageSide IIONIPNCIKA__BackingField;
+
+	[CompilerGenerated]
+	private uint BDECIEBABMM__BackingField;
+
+	public StageSide ABJMHMEFHOE
+	{
+		[CompilerGenerated]
+		get
+		{
+			return IIONIPNCIKA__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			IIONIPNCIKA__BackingField = value;
+		}
+	}
+
+	public uint ILPBKBJOJJO
+	{
+		[CompilerGenerated]
+		get
+		{
+			return BDECIEBABMM__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			BDECIEBABMM__BackingField = value;
+		}
+	}
+
+	public override void Clear()
+	{
+		ABJMHMEFHOE = StageSide.NAN;
+		ILPBKBJOJJO = 0u;
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		ABJMHMEFHOE = StageSide.NAN;
+		ILPBKBJOJJO = 0u;
+		base.GCOIBHGFMOC();
+	}
+
+	public void COBGEMNABPH(StageSide ECPLMNIMDGH, uint GHOANJEJADK)
+	{
+		ABJMHMEFHOE = ECPLMNIMDGH;
+		ILPBKBJOJJO = GHOANJEJADK;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<DILIMLBNAFA>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, BAAKMGAFKMB(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		ABJMHMEFHOE = StageSide.NAN;
+		ILPBKBJOJJO = 0u;
+	}
+
+	public DILIMLBNAFA BAAKMGAFKMB(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new DILIMLBNAFA
+		{
+			NDLNINNCHLP = JFIALBFINIP(MLJAAIOBKGA),
+			ABJMHMEFHOE = (int)ABJMHMEFHOE,
+			ILPBKBJOJJO = ILPBKBJOJJO
+		};
+	}
+
+	protected void KDDHKNKGMEJ(in DILIMLBNAFA BNHLNOELCJI, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in BNHLNOELCJI.NDLNINNCHLP, MLJAAIOBKGA);
+		ABJMHMEFHOE = (StageSide)BNHLNOELCJI.ABJMHMEFHOE;
+		ILPBKBJOJJO = BNHLNOELCJI.ILPBKBJOJJO;
+	}
+}

@@ -1,0 +1,70 @@
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GPDPBGHACDI
+{
+	private JJAAHPHAONG KKAFPAHGAEO;
+
+	private NDNLLENIPOA FCCAIMEGIKH;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton GAMOAANHCFP;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform KCLJHJBGHGG;
+
+	private RectTransform LBJAMBJGDIO;
+
+	public void HIBKCJLJIOC(bool IDJOLHPECMD)
+	{
+		LBJAMBJGDIO.KJKHOEOBEPE(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GAMOAANHCFP = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Tab");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		KCLJHJBGHGG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpSel");
+		LBJAMBJGDIO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgLine");
+	}
+
+	public GPDPBGHACDI(Transform IIHMKDNGOAA, NDNLLENIPOA FILLKDKDDBE)
+	{
+		FCCAIMEGIKH = FILLKDKDDBE;
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(GAMOAANHCFP).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			FCCAIMEGIKH.HNFDMIENHJF(KKAFPAHGAEO);
+		};
+	}
+
+	[CompilerGenerated]
+	private void MEMKGJNDNJP(GameObject PJIBLJBPEAO)
+	{
+		FCCAIMEGIKH.HNFDMIENHJF(KKAFPAHGAEO);
+	}
+
+	public void PKBKGFGNFBL(JJAAHPHAONG EPCMFJADIGC, bool GFDABLKFBKG)
+	{
+		KKAFPAHGAEO = EPCMFJADIGC;
+		GAMOAANHCFP.interactable = !GFDABLKFBKG;
+		DCLHIBHKHKB.text = MHJIIPMGNOD.DFJOIDMBNGL(EPCMFJADIGC);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

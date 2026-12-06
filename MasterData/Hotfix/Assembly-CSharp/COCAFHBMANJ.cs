@@ -1,0 +1,105 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class COCAFHBMANJ
+{
+	private int GBFDGLCHEBG;
+
+	private Action<int> IKJJBMAODLH;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton HCOJAEPBFJG;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform PIOIGFGGEJD;
+
+	private Text ALECGJNLLNK;
+
+	private Image MFKJAPBBBAB;
+
+	private Image LOJNJMLIKGI;
+
+	public void BBHKCMPPLOE(int JFDBEBMJNEE, Action<int> LFPKAMKDNLC)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		IKJJBMAODLH = LFPKAMKDNLC;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		HCOJAEPBFJG = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_GuildWarComCollectionItem");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		PIOIGFGGEJD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ExtraInfo");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		MFKJAPBBBAB = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityLine");
+		LOJNJMLIKGI = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon_Num");
+	}
+
+	public COCAFHBMANJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(HCOJAEPBFJG).onClick = JCAGNDEHCPD;
+	}
+
+	public void PBGMGGFDEEJ(uint IHCHOJFOAAJ)
+	{
+		FEJHIIBMOMM dataById = LKPKEOCIFAI.MJKMPFOLMJK.GetDataById(IHCHOJFOAAJ);
+		if (dataById != null)
+		{
+			GCLAMIDCKEG.sprite = dataById.KICCBINFFAG();
+			Color color = MFKJAPBBBAB.color;
+			MFKJAPBBBAB.color = HOMJKCMHFCE.BNKHNBLJLLJ((int)dataById.MFMILBNKCPM, color.a);
+		}
+	}
+
+	public void GHFBIPNAGJM(bool FMDHHEJLPML)
+	{
+		HCOJAEPBFJG.interactable = FMDHHEJLPML;
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(HCOJAEPBFJG).onClick = null;
+	}
+
+	public void GGHHALOKJPF(bool IDJOLHPECMD)
+	{
+		LOJNJMLIKGI.KJKHOEOBEPE(IDJOLHPECMD);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void LKOFIPCLDFP(string INBEPFFJIJG)
+	{
+		PIOIGFGGEJD.KJKHOEOBEPE(JLDANEKNAAH: true);
+		ALECGJNLLNK.text = INBEPFFJIJG;
+	}
+
+	public void HDMHBMDFMPL(uint MGGAMAAKFEI)
+	{
+		PIOIGFGGEJD.KJKHOEOBEPE(JLDANEKNAAH: true);
+		ALECGJNLLNK.text = MGGAMAAKFEI.ToString();
+	}
+
+	public void CBHNBBGNINH(uint INBEPFFJIJG)
+	{
+		PIOIGFGGEJD.KJKHOEOBEPE(INBEPFFJIJG > 1);
+		ALECGJNLLNK.text = INBEPFFJIJG.ToString();
+	}
+
+	private void JCAGNDEHCPD(GameObject PJIBLJBPEAO)
+	{
+		IKJJBMAODLH?.Invoke(GBFDGLCHEBG);
+	}
+}

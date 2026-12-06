@@ -1,0 +1,6 @@
+public struct JOAELPHKOEA
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG PBDPMGGFNDL;
+}

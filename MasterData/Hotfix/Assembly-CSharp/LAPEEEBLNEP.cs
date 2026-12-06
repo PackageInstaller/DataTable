@@ -1,0 +1,21 @@
+public enum LAPEEEBLNEP
+{
+	None,
+	Round,
+	StayGrid,
+	BasicScore,
+	GameEventScore,
+	LuckyEventScore,
+	LootScore,
+	TakeCard,
+	BuildEvent,
+	TakeOverBuild,
+	ChangeBuild,
+	UseCard,
+	TriggerCard,
+	TriggerBuildScore,
+	TriggerBuildExtra,
+	TriggerBuildLost,
+	PunishScore,
+	HiddenMap
+}

@@ -1,0 +1,12 @@
+public class CDNHGOKLPKE
+{
+	public int KFHKDLHKMLC;
+
+	public int CHLOOJCBMLD;
+
+	public CDNHGOKLPKE(int KFHKDLHKMLC, int CHLOOJCBMLD)
+	{
+		this.KFHKDLHKMLC = KFHKDLHKMLC;
+		this.CHLOOJCBMLD = CHLOOJCBMLD;
+	}
+}

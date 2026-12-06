@@ -1,0 +1,9 @@
+public class OPGFOPIMOPF
+{
+	public uint HADLJHNHFNC;
+
+	public OPGFOPIMOPF(uint BBADBPKMNDA)
+	{
+		HADLJHNHFNC = BBADBPKMNDA;
+	}
+}

@@ -1,0 +1,4 @@
+public struct HMMBBEIEPLE
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

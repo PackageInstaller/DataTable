@@ -1,0 +1,50 @@
+using Google.Protobuf.Collections;
+
+public interface NNNPPKCAMKG
+{
+	uint KJCIKGFCDEP { get; }
+
+	long NILKLGIPNMI { get; }
+
+	long DFENLGALDEA { get; }
+
+	uint CEGLOOFCBEG { get; }
+
+	uint IJKNACONFHL { get; }
+
+	uint LKKEHFDPNAB { get; }
+
+	MapField<uint, uint> IHIKKOIIIHP { get; }
+
+	uint KKPOBJNOGGM { get; set; }
+
+	uint GPCIMFOKOFB { get; set; }
+
+	uint BMBODCKIEAK { get; set; }
+
+	uint OAJELPMBKNK { get; set; }
+
+	OPOLPPIFEGE CICKLNEGFNH { get; }
+
+	KDPCGKHFFJC EAGGKBDCMPL { get; }
+
+	uint ODHDPKPNOLO();
+
+	HODKCDNNKCG.EHECJJMPJFI.MCMMDCGIIAP PGCLMIMIHDE(uint IHCHOJFOAAJ);
+
+	void NIJCKENBIHJ();
+
+	void EJFPBJBDOGK(FPMEMJGMAJF JJKNCOLEFOO, uint NNEEMIEKLOO = 0u);
+
+	void KHKBLAPHDOF(uint LCHBIFICKIB, uint BBADBPKMNDA);
+
+	void BADFOAMAPOA(uint JJDBINEHHEK);
+
+	void NOOJCJOBACN(FPMEMJGMAJF JJKNCOLEFOO);
+
+	void FGHLBJLODNA(FPMEMJGMAJF JJKNCOLEFOO);
+
+	void EMCHLGBDLPF();
+
+	bool MKACKCMFDDN(uint PAPNJOHELJJ);
+}

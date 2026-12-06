@@ -1,0 +1,3 @@
+public interface GFEGCDEFGFI : global::GNDLAPHMIFJ<KNKNEEEJJCL>, GBGKODMIKAO
+{
+}

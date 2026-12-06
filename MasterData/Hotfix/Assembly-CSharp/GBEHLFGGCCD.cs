@@ -1,0 +1,10 @@
+[LCKEAHJOPBF(ONHPIAFNBKA.No)]
+public class GBEHLFGGCCD
+{
+	public int GLDGLGAHGKL;
+
+	public GBEHLFGGCCD(int GLDGLGAHGKL)
+	{
+		this.GLDGLGAHGKL = GLDGLGAHGKL;
+	}
+}

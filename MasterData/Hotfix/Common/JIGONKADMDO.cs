@@ -1,0 +1,6 @@
+public struct JIGONKADMDO
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+
+	public OGLGGHCHOLG ADCNMDOHGGM;
+}

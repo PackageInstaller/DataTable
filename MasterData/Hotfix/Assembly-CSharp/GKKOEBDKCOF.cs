@@ -1,0 +1,9 @@
+using UnityEngine;
+
+public class GKKOEBDKCOF : KBKAGNHHHOB
+{
+	public GKKOEBDKCOF(Vector3 PLBJLNMMDCI, Vector3 MKEMAJFGGCH, Vector3 BMIAACKDMFK)
+		: base(PLBJLNMMDCI, MKEMAJFGGCH, BMIAACKDMFK)
+	{
+	}
+}

@@ -1,0 +1,4 @@
+public struct MFFPGAEIANF
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+}

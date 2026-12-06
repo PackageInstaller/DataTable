@@ -1,0 +1,84 @@
+using System;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+
+public class BAIINIMIFJF
+{
+	private readonly RectTransform IIOABMACGMK;
+
+	private readonly PJNPACGBAKN INBPDFMKKHA;
+
+	private Action GPIPHCCKPAL;
+
+	[CompilerGenerated]
+	private JNGHCLDEGDI FJJKFPMCIMB__BackingField;
+
+	public JNGHCLDEGDI BNPFPFMGHMC
+	{
+		[CompilerGenerated]
+		get
+		{
+			return FJJKFPMCIMB__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			FJJKFPMCIMB__BackingField = value;
+		}
+	}
+
+	public void OFGHPEHAJFA(Action JJKNCOLEFOO)
+	{
+		GPIPHCCKPAL = JJKNCOLEFOO;
+	}
+
+	[CompilerGenerated]
+	private void OJNDBEMDGIB()
+	{
+		GPIPHCCKPAL?.Invoke();
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		INBPDFMKKHA.MHEEICBDOEE();
+	}
+
+	public void OOBMAFNFHCM()
+	{
+		if (BNPFPFMGHMC == null || BNPFPFMGHMC.LKOCAJICBBD == null)
+		{
+			INBPDFMKKHA.ODFPNIBMLGC(JCKLKPMBLED: true);
+			return;
+		}
+		uint gLMHFKJLMDP = BNPFPFMGHMC.LKOCAJICBBD.BJHIGAPDGBP;
+		uint jJDBINEHHEK = BNPFPFMGHMC.LKOCAJICBBD.CBLHHMLLKCE;
+		uint gLMELCHINHI = BNPFPFMGHMC.LKOCAJICBBD.OKKOOLHAJIJ;
+		INBPDFMKKHA.ODFPNIBMLGC(JCKLKPMBLED: false);
+		INBPDFMKKHA.PKBKGFGNFBL(gLMHFKJLMDP, jJDBINEHHEK, gLMELCHINHI);
+	}
+
+	public void PKBKGFGNFBL(JNGHCLDEGDI JJFCCPGGFEN)
+	{
+		BNPFPFMGHMC = JJFCCPGGFEN;
+	}
+
+	public void AMHNIEDCMCM(bool NGADOECMJMP)
+	{
+		INBPDFMKKHA.LIFGEAPPCNK(NGADOECMJMP);
+	}
+
+	public void FCHGPGONDMM(bool KGLHBNLBMMA)
+	{
+		IIOABMACGMK.KJKHOEOBEPE(KGLHBNLBMMA);
+	}
+
+	public BAIINIMIFJF(RectTransform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		INBPDFMKKHA = new PJNPACGBAKN(IIHMKDNGOAA);
+		INBPDFMKKHA.FKMOPLFDHKC(() =>
+		{
+			GPIPHCCKPAL?.Invoke();
+		});
+	}
+}

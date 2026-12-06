@@ -1,0 +1,26 @@
+public class GBFOMDCGBMH : GFPKAOMCCAD
+{
+	private uint FFEKBIMOLKK;
+
+	public sealed override void CGOLMBEAJIA(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (FFEKBIMOLKK == 0)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC($"交互物depot:{DKCCIKDMMLJ.EECLMFDFDOC.KDILAFCPNBE}配置了激活兴趣点, 但没有关联兴趣点depotId");
+		}
+		else
+		{
+			DMAIBPDOCDD.HCMDFLJMPGE.OBEJPKLNMAM(FFEKBIMOLKK);
+		}
+	}
+
+	public GBFOMDCGBMH()
+	{
+		FFEKBIMOLKK = 0u;
+	}
+
+	public void NJGBCKNOOCA(uint IHCHOJFOAAJ)
+	{
+		FFEKBIMOLKK = IHCHOJFOAAJ;
+	}
+}

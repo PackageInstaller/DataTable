@@ -1,0 +1,22 @@
+public struct DKPLKPCJPHO
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int MCECGOJNAPA;
+
+	public OGLGGHCHOLG ELFIHOBGPCB;
+
+	public OGLGGHCHOLG PBODOMMENHN;
+
+	public int NPLNOLIGKHA;
+
+	public int FGAEFBEHAEF;
+
+	public int PDJJJGHGOPL;
+
+	public int KKGEHCPMFDC;
+
+	public OGLGGHCHOLG GLHNBEBFIHD;
+
+	public int GGBLLALDNEN;
+}

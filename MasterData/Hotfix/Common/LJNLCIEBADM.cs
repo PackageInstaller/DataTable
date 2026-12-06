@@ -1,0 +1,4 @@
+public struct LJNLCIEBADM
+{
+	public BHENAJHEILP NDLNINNCHLP;
+}

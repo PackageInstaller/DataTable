@@ -1,0 +1,88 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public sealed class LGNCCELJDJA<T> : JCDOPHPIGMC
+{
+	private global::NDDPGCFEFNN<T> PLEPICGALBK;
+
+	private global::IOJJCKLMGLH<T> ALCKFLMJKAL;
+
+	private Action ABNBACBAIBK;
+
+	public void NAFGAOGMPCM(global::IOJJCKLMGLH<T> DBDOBHCALGN)
+	{
+		ALCKFLMJKAL = DBDOBHCALGN;
+		List<global::PBICOGFMMKG<T>> list = ALCKFLMJKAL.OANJOCKGOHH();
+		List<int> list2 = ALCKFLMJKAL.BKMNPBABOOM();
+		HMKGMIEDMII.OKOAGANPNFL();
+		for (int i = 0; i < list.Count; i++)
+		{
+			global::PBICOGFMMKG<T> pBICOGFMMKG = list.get_Item(i);
+			int dBHOOKNCEJO = 0;
+			if (i < list2.Count)
+			{
+				dBHOOKNCEJO = list2.get_Item(i);
+			}
+			FMMKMOHCHAA kDPGOCPPOPO = new FMMKMOHCHAA
+			{
+				LOFOELMBDBM = pBICOGFMMKG.MHCLLDKNEPE,
+				GDCDOFLOFHB = new List<string>(),
+				EOGDJKJPEKN = pBICOGFMMKG.EOGDJKJPEKN,
+				DBHOOKNCEJO = dBHOOKNCEJO
+			};
+			for (int j = 0; j < pBICOGFMMKG.KDNAHLLNEFB.Count; j++)
+			{
+				kDPGOCPPOPO.GDCDOFLOFHB.Add(pBICOGFMMKG.KDNAHLLNEFB.get_Item(j).MOLMKCBPIAH);
+			}
+			HMKGMIEDMII.HMPMAJCDNJF(kDPGOCPPOPO);
+		}
+		HMKGMIEDMII.GFCCAJMPICO();
+	}
+
+	public void NKLIGFJCJCC(Action JJKNCOLEFOO)
+	{
+		ABNBACBAIBK = JJKNCOLEFOO;
+	}
+
+	public void HHDHEEPJKHB()
+	{
+		MHEEICBDOEE();
+		UnityEngine.Object.Destroy(IIOABMACGMK.gameObject);
+	}
+
+	protected override void HFLBHNNOGCC(List<int> GLKDMCJBHII)
+	{
+		ALCKFLMJKAL.PACHJMGDFBE(GLKDMCJBHII);
+		ABNBACBAIBK?.Invoke();
+	}
+
+	public LGNCCELJDJA(Transform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA)
+	{
+	}
+
+	protected override void FNPNJLKCAKF(int GHODHJDJGFC, bool JOOGCPECIOF)
+	{
+		PLEPICGALBK.JLJGBFMEMMH(GHODHJDJGFC, JOOGCPECIOF);
+		ABNBACBAIBK?.Invoke();
+	}
+
+	public void EFJIODBJOIO(bool ENKHOOOFNMP)
+	{
+		HMKGMIEDMII.AJEIMIGNHDP(ENKHOOOFNMP);
+	}
+
+	public void PJPEGLDDFMD(global::NDDPGCFEFNN<T> AOOLAJLLMPO)
+	{
+		PLEPICGALBK = AOOLAJLLMPO;
+		List<global::EDELCGCIDME<T>> list = PLEPICGALBK.FCMKOPGAECE();
+		DDBFFCJNNIK.KOEAGHIFMNA();
+		for (int i = 0; i < list.Count; i++)
+		{
+			global::EDELCGCIDME<T> eDELCGCIDME = list.get_Item(i);
+			DDBFFCJNNIK.NIAFNJMOLPM(i, eDELCGCIDME.MOLMKCBPIAH);
+		}
+		DDBFFCJNNIK.PIMGOLIGHOJ(PLEPICGALBK.DMLFBNPNBOD, PLEPICGALBK.LBJCPAOEDLO);
+	}
+}

@@ -1,0 +1,73 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ALGLEMGKJKP
+{
+	private int GBFDGLCHEBG;
+
+	private EBECLEDOBAH MFLCIENDIMN;
+
+	private List<LLHALNDGIIB> CLIPAMNLGFH = new List<LLHALNDGIIB>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text MDPHBEDHNFI;
+
+	private ScrollListChild NLKLHGOOPHG;
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, EBECLEDOBAH JGPJAKLLANJ)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		MFLCIENDIMN = JGPJAKLLANJ;
+		MDPHBEDHNFI.text = JGPJAKLLANJ.GOLAOIABNFD;
+		IPPHGLHMOEI();
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public ALGLEMGKJKP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+		NLKLHGOOPHG = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mContent");
+	}
+
+	private void ONMPGGJMEPE(HANBDHEDOIM GIBLFBDAPGF)
+	{
+		AEHEKFDGHAJ.CONMJOFBEAC(GIBLFBDAPGF);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void IPPHGLHMOEI()
+	{
+		int num = 0;
+		for (int i = 0; i < MFLCIENDIMN.LKBAJNMAFDE.Count; i++)
+		{
+			if (AEHEKFDGHAJ.GKDLGIDEOJD(MFLCIENDIMN.LKBAJNMAFDE.get_Item(i).CMCBGNBKMDB))
+			{
+				if (CLIPAMNLGFH.Count <= num)
+				{
+					CLIPAMNLGFH.Add(new LLHALNDGIIB(NLKLHGOOPHG.GHHMGPGKEBD()));
+				}
+				CLIPAMNLGFH.get_Item(num).PKBKGFGNFBL(num, MFLCIENDIMN.LKBAJNMAFDE.get_Item(i), ONMPGGJMEPE);
+				num++;
+			}
+		}
+	}
+}

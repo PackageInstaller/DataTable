@@ -1,0 +1,4 @@
+public struct DHOJIEABGEA
+{
+	public JNINDJDFDJA NDLNINNCHLP;
+}

@@ -1,0 +1,86 @@
+using System;
+using CommonFrameWork;
+using Google.Protobuf.Collections;
+using UnityEngine;
+
+public class PLDIEMHMMEP : Singleton<PLDIEMHMMEP>
+{
+	private readonly GNLLEEKNALJ BCLHOEEIHEF = new GNLLEEKNALJ();
+
+	public RepeatedField<uint> AMCFDINFLLL
+	{
+		get
+		{
+			return BCLHOEEIHEF.AMCFDINFLLL;
+		}
+		set
+		{
+			BCLHOEEIHEF.AMCFDINFLLL = value;
+		}
+	}
+
+	public Transform AHDLPALCBHK
+	{
+		get
+		{
+			return BCLHOEEIHEF.AHDLPALCBHK;
+		}
+		set
+		{
+			BCLHOEEIHEF.AHDLPALCBHK = value;
+		}
+	}
+
+	public Transform GGFFAOOEBIO => BCLHOEEIHEF.GGFFAOOEBIO;
+
+	public void GPCBOPEEPIM()
+	{
+		BCLHOEEIHEF.GPCBOPEEPIM();
+	}
+
+	public void NAFFEFNHLIC(APNNAJEBNFO BPNAMLNEDMJ)
+	{
+		BCLHOEEIHEF.NAFFEFNHLIC(BPNAMLNEDMJ);
+	}
+
+	public void CNNDFBJMMFH(EOICOPLMKAL HFFBNOLPGEK, int COACHGFPJNP, bool BFANDOFGJBP = true, Action<PAKFDMOIIFN> JJKNCOLEFOO = null, Action<GameObject> ODODIBLBEKF = null)
+	{
+		BCLHOEEIHEF.CNNDFBJMMFH(HFFBNOLPGEK, COACHGFPJNP, BFANDOFGJBP, JJKNCOLEFOO, ODODIBLBEKF);
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		BCLHOEEIHEF.GCOIBHGFMOC();
+	}
+
+	public int GINKHNAMKNG(uint IHCHOJFOAAJ)
+	{
+		return BCLHOEEIHEF.GINKHNAMKNG(IHCHOJFOAAJ);
+	}
+
+	public APNNAJEBNFO JHKPHGIPHAL(uint IHCHOJFOAAJ)
+	{
+		return BCLHOEEIHEF.JHKPHGIPHAL(IHCHOJFOAAJ);
+	}
+
+	public void IBGGGPBMOGH(APNNAJEBNFO BPNAMLNEDMJ)
+	{
+		BCLHOEEIHEF.IBGGGPBMOGH(BPNAMLNEDMJ);
+	}
+
+	public int NNOKJELELHD(uint IHCHOJFOAAJ)
+	{
+		return BCLHOEEIHEF.NNOKJELELHD(IHCHOJFOAAJ);
+	}
+
+	public void NFAHIIFNOLK(bool ECACABAAFDJ)
+	{
+		BCLHOEEIHEF.NFAHIIFNOLK(ECACABAAFDJ);
+	}
+
+	protected override void PPDFDNHBAIB()
+	{
+		BCLHOEEIHEF.GCOIBHGFMOC();
+		base.PPDFDNHBAIB();
+	}
+}

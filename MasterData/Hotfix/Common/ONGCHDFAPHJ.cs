@@ -1,0 +1,4 @@
+public struct ONGCHDFAPHJ
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

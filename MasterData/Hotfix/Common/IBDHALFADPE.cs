@@ -1,0 +1,4 @@
+public struct IBDHALFADPE
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

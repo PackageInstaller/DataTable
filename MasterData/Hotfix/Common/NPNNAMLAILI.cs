@@ -1,0 +1,4 @@
+public struct NPNNAMLAILI
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

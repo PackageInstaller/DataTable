@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public class IPMOBFOCHFH : global::OPNHILNJIEI<CABAFFAJMLH>
+{
+	private Vector3 EDOEICGJEHK;
+
+	protected override void CPBMNOHGBKN()
+	{
+	}
+
+	protected override void HEDCNIKFCDC()
+	{
+		EDOEICGJEHK = JOPHHGNACBO.BMPKMJAHGJB;
+		if (JOPHHGNACBO.CIENNEBFEHB.IOFEFLCDKNN == 1 || JOPHHGNACBO.CIENNEBFEHB.IOFEFLCDKNN == 2)
+		{
+			LFPPIPOANDF.HOFNHGOGACB("IsRun", IMBDBDFDNLH: true);
+			LFPPIPOANDF.CIAEDPEJOJI("StartRotate");
+		}
+		else
+		{
+			LFPPIPOANDF.HOFNHGOGACB("IsRun", IMBDBDFDNLH: true);
+			LFPPIPOANDF.CIAEDPEJOJI("RunStart");
+		}
+	}
+
+	public override void KBIEPEIGKDF()
+	{
+		JOPHHGNACBO.BMPKMJAHGJB = EDOEICGJEHK;
+	}
+}

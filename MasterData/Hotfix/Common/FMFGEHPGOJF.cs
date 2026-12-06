@@ -1,0 +1,10 @@
+public struct FMFGEHPGOJF
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public uint CMHPGGFLALD;
+
+	public uint PAMIDKFGBJO;
+
+	public AKMOPIFGKBB MNBGBMNGAIG;
+}

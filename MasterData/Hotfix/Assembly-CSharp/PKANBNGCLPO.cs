@@ -1,0 +1,24 @@
+using UnityEngine;
+using UnityEngine.AI;
+
+public readonly struct PKANBNGCLPO(uint DHJFDJKHNPJ, uint FGNMHFNMHCJ, Bounds IHLDFIOGANB, Vector3 EJLGCJIEIKK, Vector3 OAOPMHKBPMF, float FGCMPAFPBJP, NavMeshLink HDJGHIGNODI)
+{
+	public readonly uint IPJBJMLHOOF = DHJFDJKHNPJ;
+
+	public readonly uint FPBKHFHPBFI = FGNMHFNMHCJ;
+
+	public readonly Bounds OGMACFEDJHG = IHLDFIOGANB;
+
+	public readonly Vector3 KLEANFKHHMK = EJLGCJIEIKK;
+
+	public readonly Vector3 NNFJBNCIEJP = OAOPMHKBPMF;
+
+	public readonly float HBGMFPIEBEO = FGCMPAFPBJP;
+
+	public readonly NavMeshLink CGLOBFDDGLJ = HDJGHIGNODI;
+
+	public PKANBNGCLPO LHCMHMIBDIF()
+	{
+		return new PKANBNGCLPO(FPBKHFHPBFI, IPJBJMLHOOF, OGMACFEDJHG, NNFJBNCIEJP, KLEANFKHHMK, HBGMFPIEBEO, CGLOBFDDGLJ);
+	}
+}

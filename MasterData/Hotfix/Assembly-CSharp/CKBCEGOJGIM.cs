@@ -1,0 +1,162 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using DarkSpace.UI;
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class CKBCEGOJGIM : global::LJMJMLDBAMD<MMLABGLJCKD.EHPCHIKEFPL, DMICAOEKELO>
+{
+	private bool PBAOIGLGPJG;
+
+	private bool GOJJADMHIFC;
+
+	private NodeTree.Node HGPODEEDBEF;
+
+	private BNAJOHABKEA BLFOEJILJML;
+
+	private Dictionary<uint, int> ICBHLCBFNBM = new Dictionary<uint, int>(2);
+
+	private bool PKHEJOMKKDI;
+
+	private string HDMCKKDJDGD;
+
+	private AJKNCHEJGEA DAJCDMAMFBD;
+
+	private bool NCAAHOAFGOM;
+
+	private void HLLBDJJOOKD()
+	{
+		if (!PBAOIGLGPJG || HGPODEEDBEF == null)
+		{
+			return;
+		}
+		if (ICBHLCBFNBM.Count > 0)
+		{
+			foreach (uint key in ICBHLCBFNBM.Keys)
+			{
+				if (Singleton<EEDEOLNDCFF>.Instance.LEMMOOEPCDK(key, 0L) < ICBHLCBFNBM.get_Item(key))
+				{
+					int iPHIGCPAMGO = 240409;
+					if (GOJJADMHIFC)
+					{
+						iPHIGCPAMGO = 540036;
+					}
+					PDOCNHDPILG.DLPJCGHFIBL(string.Format(HOMJKCMHFCE.OEFJKLGKDEC(iPHIGCPAMGO), HOMJKCMHFCE.OMFPOKKFHHO(key).LOFOELMBDBM.EFBNCCHMFCE));
+					return;
+				}
+			}
+		}
+		if (!NCAAHOAFGOM)
+		{
+			LPODCIIGHID.PJJDODHEOAJ(new HHMICBEGJHN
+			{
+				FFEKGHBPMJC = HGPODEEDBEF.Id
+			}, null, FPDPCLKGMJF.Main);
+			DAJCDMAMFBD = Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL(15f, LGDHHIKONKA);
+			NCAAHOAFGOM = true;
+		}
+	}
+
+	public void OOBMAFNFHCM()
+	{
+		if (HGPODEEDBEF != null)
+		{
+			AJEIKDPGGEK.Update(PBAOIGLGPJG, HGPODEEDBEF.State, HGPODEEDBEF.RequireLevel);
+		}
+	}
+
+	public override void KHKKOIACPJF(MMLABGLJCKD.EHPCHIKEFPL DMLAAAJAFLL)
+	{
+		PBAOIGLGPJG = !DMLAAAJAFLL.BCDLIDLDECB;
+		GOJJADMHIFC = DMLAAAJAFLL.NPDNCDLMJMG;
+	}
+
+	public override void FALCDMCOLAO(bool KOIOGLNOFPH)
+	{
+		AGAKLCLLJEN.IHDPIKDLLLP(AJEIKDPGGEK.LKJNBLOJKOK, HLLBDJJOOKD);
+		base.FALCDMCOLAO(KOIOGLNOFPH);
+	}
+
+	public void HCNACLAIJAB(NodeTree.Node NMHIDLMLBHE)
+	{
+		if (HGPODEEDBEF == NMHIDLMLBHE)
+		{
+			return;
+		}
+		if (DAJCDMAMFBD != null && !DAJCDMAMFBD.LLLONELJNAG)
+		{
+			DAJCDMAMFBD.OFCHJEBIIKP();
+		}
+		NCAAHOAFGOM = false;
+		HGPODEEDBEF = NMHIDLMLBHE;
+		BLFOEJILJML = LKPKEOCIFAI.BDHPLKNKBMB.GetDataById(HGPODEEDBEF.Id);
+		AJEIKDPGGEK.AMPKHCHKIHF.sprite = APCFNMEIDEM.DJPIJMGCPPB("DarkzoneExplore/" + BLFOEJILJML.HJANMMINPGN);
+		AJEIKDPGGEK.NKNPLCAILPH.text = BLFOEJILJML.LOFOELMBDBM.EFBNCCHMFCE;
+		AJEIKDPGGEK.HAFLNGAJAFK.gameObject.SetActive(GOJJADMHIFC && BLFOEJILJML.PJLOEAEJMFH == 0);
+		if (string.IsNullOrEmpty(BLFOEJILJML.MEAPJJCNAMJ))
+		{
+			AJEIKDPGGEK.MEAPJJCNAMJ.OFCHJEBIIKP();
+			AJEIKDPGGEK.IJIPAIJFHEB.gameObject.SetActive(value: false);
+		}
+		else
+		{
+			AJEIKDPGGEK.IJIPAIJFHEB.gameObject.SetActive(value: true);
+			if (HDMCKKDJDGD != BLFOEJILJML.MEAPJJCNAMJ)
+			{
+				HDMCKKDJDGD = BLFOEJILJML.MEAPJJCNAMJ;
+				AJEIKDPGGEK.MEAPJJCNAMJ.PDHKMCGAFGI(BLFOEJILJML.MEAPJJCNAMJ);
+			}
+		}
+		AJEIKDPGGEK.BJOPCHLECBO.text = BLFOEJILJML.CKDEHPPKOEB.EFBNCCHMFCE;
+		ICBHLCBFNBM.Clear();
+		AJEIKDPGGEK.BDKEAIONPNI.PNIJEOPHBEE();
+		foreach (KeyValuePair<uint, int> item in BLFOEJILJML.JINKPHMFNAN)
+		{
+			ICBHLCBFNBM.Add(item.Key, item.Value);
+			Transform transform = AJEIKDPGGEK.BDKEAIONPNI.JBJILGPFMHJ();
+			DzConsumeItem dzConsumeItem = transform.GetComponent<DzConsumeItem>();
+			if (dzConsumeItem == null)
+			{
+				dzConsumeItem = transform.gameObject.AddComponent<DzConsumeItem>();
+				dzConsumeItem.LPGHBBNLIFA();
+			}
+			dzConsumeItem.FEFCMDCNIAL(item.Key, item.Value);
+		}
+		OOBMAFNFHCM();
+		if (PKHEJOMKKDI)
+		{
+			PKHEJOMKKDI = false;
+			AJEIKDPGGEK.FJCKNDEFDKB(JMIBAFKJDJF: true);
+		}
+	}
+
+	public override void OONPKLNIDAK()
+	{
+		PKHEJOMKKDI = false;
+		if (DAJCDMAMFBD != null && !DAJCDMAMFBD.LLLONELJNAG)
+		{
+			DAJCDMAMFBD.OFCHJEBIIKP();
+		}
+	}
+
+	public void BNMIMODLHDJ()
+	{
+		HGPODEEDBEF = null;
+		if (!PKHEJOMKKDI)
+		{
+			PKHEJOMKKDI = true;
+			AJEIKDPGGEK.FJCKNDEFDKB(JMIBAFKJDJF: false);
+		}
+	}
+
+	public override void GDCNKNLNPAN(LuaBindingNew JFECKPKINIC)
+	{
+		base.GDCNKNLNPAN(JFECKPKINIC);
+		AGAKLCLLJEN.IBMAIAPBOFM(AJEIKDPGGEK.LKJNBLOJKOK, HLLBDJJOOKD);
+	}
+
+	private void LGDHHIKONKA(object BPHHALPPCME)
+	{
+		NCAAHOAFGOM = false;
+	}
+}

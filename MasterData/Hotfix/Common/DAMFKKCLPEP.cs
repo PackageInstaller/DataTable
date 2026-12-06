@@ -1,0 +1,8 @@
+public struct DAMFKKCLPEP
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG EAANNGBAKFG;
+
+	public int CCCNPNCHKPO;
+}

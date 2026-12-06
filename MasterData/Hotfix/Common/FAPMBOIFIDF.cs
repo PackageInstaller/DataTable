@@ -1,0 +1,10 @@
+public struct FAPMBOIFIDF
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int PICJJNDIPCL;
+
+	public CEDEECGPBPA CAPFFCAAGPE;
+
+	public int ABJMHMEFHOE;
+}

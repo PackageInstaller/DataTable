@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public interface FLJEKFHPFPE
+{
+	GameObject MKJAGHBNNEC(string LPDEJPJJGNE, int KLJHBFBJJOE = 3);
+
+	void GEMNPCKGAIA(string LPDEJPJJGNE, int CCFNJIAIHMB);
+
+	void JPHJMIGCFAM(APGPNMKLKHB PGNGAOJMPEF, uint NLCJHAFHLMG);
+
+	void MKPIHHGMKLH(GameObject BPNAMLNEDMJ);
+}

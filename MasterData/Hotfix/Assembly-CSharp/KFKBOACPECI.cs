@@ -1,0 +1,166 @@
+using UI.UIGizmos.uHyperTextExtensions;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KFKBOACPECI
+{
+	private enum MHOFDCDFMOI
+	{
+		isActivated,
+		curActive,
+		unActive
+	}
+
+	private EOICOPLMKAL EPKCNLCKBAA;
+
+	private HOOKCBGHHLC KFJFOAFFLML;
+
+	private bool LMHMGENDKLI;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private RectTransform EJMEFCCOIKD;
+
+	private Image CAFICHEALHB;
+
+	private Text GAPBBEOBNKF;
+
+	private UIRichText DCMBJCNLOPN;
+
+	private TextImgColorList GJFEGDJDJON;
+
+	private TextImgColorList MPCLPLKPDGE;
+
+	private TextImgColorList HDHCLAHMPLB;
+
+	private void IJMHCHOCEMH(int JJDBINEHHEK, int JNBGDIEACLI)
+	{
+		if (GJFEGDJDJON == null || MPCLPLKPDGE == null)
+		{
+			ADDKEFPBMFL(JJDBINEHHEK <= JNBGDIEACLI);
+			return;
+		}
+		int index = ((JJDBINEHHEK <= JNBGDIEACLI) ? 1 : 2);
+		CAFICHEALHB.color = GJFEGDJDJON.ImageColor.get_Item(index);
+		GAPBBEOBNKF.color = MPCLPLKPDGE.ImageColor.get_Item(index);
+		DCMBJCNLOPN.color = HDHCLAHMPLB.ImageColor.get_Item(index);
+	}
+
+	public void NINHDNAKCKK(OFILAKCDFLK FDPCHJCKLLL, uint ENGBDFFLKKI, AIDEPNELMKP FAPLBCPHFHL)
+	{
+		LMHMGENDKLI = true;
+		uint num = FDPCHJCKLLL.IFICJHIFNCH;
+		if (FAPLBCPHFHL.PAPJDGEPNMB == 1)
+		{
+			num = FDPCHJCKLLL.NOBCKOBEGNG;
+		}
+		AIDEPNELMKP dataById = LKPKEOCIFAI.NCGIKCIFDFP.GetDataById(num);
+		GAPBBEOBNKF.text = string.Format(HOMJKCMHFCE.OEFJKLGKDEC(102111), dataById.JJDBINEHHEK);
+		DCMBJCNLOPN.IPFGMDLKIFA(FDPCHJCKLLL.DJJINIEEFMB.EFBNCCHMFCE);
+		IJMHCHOCEMH((int)dataById.JJDBINEHHEK, (int)ENGBDFFLKKI);
+		FJCKNDEFDKB();
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (IIOABMACGMK != null)
+		{
+			Object.Destroy(IIOABMACGMK.gameObject);
+		}
+	}
+
+	public KFKBOACPECI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void PKBKGFGNFBL(int LKALAAJENMF, bool EHHCAIPCEMO)
+	{
+		LMHMGENDKLI = EHHCAIPCEMO;
+		DCMBJCNLOPN.text = HOMJKCMHFCE.OEFJKLGKDEC(LKALAAJENMF);
+		FJCKNDEFDKB();
+	}
+
+	public void NHICBKADMAO(EOICOPLMKAL HFFBNOLPGEK)
+	{
+		EPKCNLCKBAA = HFFBNOLPGEK;
+	}
+
+	public void PKBKGFGNFBL(HOOKCBGHHLC LKALAAJENMF, int JNBGDIEACLI, bool HLLDBBJBIHN = false, bool EHHCAIPCEMO = false)
+	{
+		LMHMGENDKLI = EHHCAIPCEMO;
+		if (!HLLDBBJBIHN)
+		{
+			_ = OGHFECDKBND.PKJAFLNHDMA;
+		}
+		else
+		{
+			_ = OGHFECDKBND.IMGCEMFKKDC;
+		}
+		KFJFOAFFLML = LKALAAJENMF;
+		if (LKALAAJENMF != null)
+		{
+			GAPBBEOBNKF.KJKHOEOBEPE(JLDANEKNAAH: true);
+			GAPBBEOBNKF.text = string.Format(HOMJKCMHFCE.OEFJKLGKDEC(102111), LKALAAJENMF.JJDBINEHHEK);
+			if (EPKCNLCKBAA != null)
+			{
+				EEEDIEHKNPC hEPFGNFKAMD = EPKCNLCKBAA.BCCLFDEEDJE(LKALAAJENMF.IHCHOJFOAAJ);
+				DCMBJCNLOPN.text = EPKCNLCKBAA.AGIJELEGHFM(LKALAAJENMF.IHCHOJFOAAJ, LKALAAJENMF.OLCEPMPOFGP.EFBNCCHMFCE, hEPFGNFKAMD);
+			}
+			else
+			{
+				DCMBJCNLOPN.text = LKALAAJENMF.OLCEPMPOFGP.EFBNCCHMFCE;
+			}
+			IJMHCHOCEMH((int)LKALAAJENMF.JJDBINEHHEK, JNBGDIEACLI);
+			FJCKNDEFDKB();
+		}
+		else
+		{
+			BNMIMODLHDJ();
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EJMEFCCOIKD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Level");
+		CAFICHEALHB = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_Statue");
+		GAPBBEOBNKF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Lv");
+		DCMBJCNLOPN = EBPOFLJGDIC.GMBACJEEACH<UIRichText>("mText_Desc");
+		GJFEGDJDJON = EBPOFLJGDIC.GMBACJEEACH<TextImgColorList>("mTextImgColorList_Statue");
+		MPCLPLKPDGE = EBPOFLJGDIC.GMBACJEEACH<TextImgColorList>("mTextImgColorList_Level");
+		HDHCLAHMPLB = EBPOFLJGDIC.GMBACJEEACH<TextImgColorList>("mTextImgColorList_Desc");
+	}
+
+	public void FJCKNDEFDKB()
+	{
+		IIOABMACGMK.KJKHOEOBEPE(JLDANEKNAAH: true);
+	}
+
+	public void BNMIMODLHDJ()
+	{
+		IIOABMACGMK.KJKHOEOBEPE(JLDANEKNAAH: false);
+	}
+
+	private void ADDKEFPBMFL(bool NMBFAHLNFFF)
+	{
+		float a = (NMBFAHLNFFF ? 1f : 0.47f);
+		Color color = CAFICHEALHB.color;
+		color.a = a;
+		CAFICHEALHB.color = color;
+		color = DCMBJCNLOPN.color;
+		color.a = a;
+		DCMBJCNLOPN.color = color;
+	}
+
+	public void PKBKGFGNFBL(string LKALAAJENMF, bool EHHCAIPCEMO)
+	{
+		LMHMGENDKLI = EHHCAIPCEMO;
+		DCMBJCNLOPN.text = LKALAAJENMF;
+		FJCKNDEFDKB();
+	}
+}

@@ -1,0 +1,44 @@
+public class DIOACDAKBMG : KJHCBGLKHPJ, JFFCBHPKHEL
+{
+	private bool FNGNCMOPFOB;
+
+	public void DKHNCKMDAOI(DMKIJJNKNLA MOOIAKONNFG, BDMBBEEBBJP LHNLBNABPBD)
+	{
+		if (MOOIAKONNFG == DMKIJJNKNLA.InteractiveBeAim)
+		{
+			FNGNCMOPFOB = false;
+			DIMLPEDMIBI.MAOHHLJACDI.IKGMFACKCPA(JHBBJCFBLBE.NBEIDALGGAH(GNGCBBDALLC.TriggerInteractiveCanBeAim, KBCCFPEPHBO.MEKONCAOKFG(IMBDBDFDNLH: false)));
+		}
+	}
+
+	public override void Destroy()
+	{
+		if (FNGNCMOPFOB)
+		{
+			FNGNCMOPFOB = false;
+			DIMLPEDMIBI.MAOHHLJACDI.IKGMFACKCPA(JHBBJCFBLBE.NBEIDALGGAH(GNGCBBDALLC.TriggerInteractiveCanBeAim, KBCCFPEPHBO.MEKONCAOKFG(IMBDBDFDNLH: false)));
+		}
+	}
+
+	public override void Init()
+	{
+	}
+
+	public DIOACDAKBMG()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0x24*/;
+	}
+
+	public void OMPIIGHOHFL(DMKIJJNKNLA MOOIAKONNFG, BDMBBEEBBJP LHNLBNABPBD)
+	{
+		if (MOOIAKONNFG == DMKIJJNKNLA.InteractiveBeAim)
+		{
+			FNGNCMOPFOB = true;
+			DIMLPEDMIBI.MAOHHLJACDI.IKGMFACKCPA(JHBBJCFBLBE.NBEIDALGGAH(GNGCBBDALLC.TriggerInteractiveCanBeAim, KBCCFPEPHBO.MEKONCAOKFG(IMBDBDFDNLH: true)));
+		}
+	}
+}

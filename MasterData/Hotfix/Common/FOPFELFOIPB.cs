@@ -1,0 +1,6 @@
+public interface FOPFELFOIPB<in T> where T : FNJHANHCLNB
+{
+	void AJDJGIBPJBJ(T EFKLPICPEEE);
+
+	void LNKGGAMBIDN(T EFKLPICPEEE);
+}

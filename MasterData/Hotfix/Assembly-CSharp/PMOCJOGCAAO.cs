@@ -1,0 +1,64 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PMOCJOGCAAO : global::ILIPKMFINDP<FMOJNKEKDHD.JPKMNOOGNAA>
+{
+	public Transform IIOABMACGMK;
+
+	public LuaBindingNew EBPOFLJGDIC;
+
+	public GFButton PKGGHELKPNM;
+
+	public Text DCLHIBHKHKB;
+
+	public RectTransform NGAHDLCHJLE;
+
+	public GFButton BHMBNPHKLKN;
+
+	public GFButton GAMOAANHCFP;
+
+	public RectTransform HDNOCBKKKCH;
+
+	public RectTransform JLGDKALFCCE;
+
+	public void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		PKGGHELKPNM = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ComTab1ItemV2");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		NGAHDLCHJLE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Locked");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		GAMOAANHCFP = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Tab");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		JLGDKALFCCE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Check");
+	}
+
+	public void OHCIPMJEGKO(bool KGLHBNLBMMA)
+	{
+		HDNOCBKKKCH.KJKHOEOBEPE(KGLHBNLBMMA);
+	}
+
+	public PMOCJOGCAAO(RectTransform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	protected override void OHDNOGJGOEC(FMOJNKEKDHD.JPKMNOOGNAA IEILGMKCPBD)
+	{
+		switch (IEILGMKCPBD)
+		{
+		case FMOJNKEKDHD.JPKMNOOGNAA.Head:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(104062);
+			break;
+		case FMOJNKEKDHD.JPKMNOOGNAA.HeadFrame:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(104063);
+			break;
+		case FMOJNKEKDHD.JPKMNOOGNAA.Reputation:
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(100206);
+			break;
+		}
+	}
+}

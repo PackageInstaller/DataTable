@@ -1,0 +1,4 @@
+public struct APGPDMKENEP
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

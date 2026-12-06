@@ -1,0 +1,3 @@
+public class PKAONPIFHMA : global::ABGCCGFOAND<LKAOEPKCLFO>
+{
+}

@@ -1,0 +1,20 @@
+public enum IDNKDAHDCBA
+{
+	None,
+	GlobalEvent,
+	UnlockNew,
+	UnlockAll,
+	EnterNewRoom,
+	GlobalVigilantLevelChange,
+	AirLevelReduce,
+	OpenBoxAddGlobalVigi,
+	FarFromDzCar,
+	BattleAgainSuccess,
+	DarkCarEscortEnd,
+	Common,
+	DarkCarReachSavePoint,
+	DarkCarNearEndPoint,
+	LongDisplay,
+	TeleportOrRevivePointActive,
+	QuestCompleted
+}

@@ -1,0 +1,13 @@
+public class BOOFCJCLPDB : OJGDKOKJOID
+{
+	public readonly bool DOPNDNCHIAB;
+
+	public readonly bool CEKCFEEBNHC;
+
+	public BOOFCJCLPDB(FOLIEOFGDCF EHOLHANNPBI, bool DOPNDNCHIAB, bool CEKCFEEBNHC = true)
+		: base(EHOLHANNPBI, 0L)
+	{
+		this.DOPNDNCHIAB = DOPNDNCHIAB;
+		this.CEKCFEEBNHC = CEKCFEEBNHC;
+	}
+}

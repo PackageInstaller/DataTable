@@ -1,0 +1,42 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DPJCAMOOOIO
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ACHMCPDFFNM;
+
+	private Image JMHEOGEBNHM;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ACHMCPDFFNM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Tittle");
+		JMHEOGEBNHM = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Mark");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public DPJCAMOOOIO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void PKBKGFGNFBL(GEEKPBFKGGO NJAHOFLAPBN)
+	{
+		ACHMCPDFFNM.text = JPKBLHJDOAI.MEKONCAOKFG(NJAHOFLAPBN.FNKJKEODKKP);
+		JMHEOGEBNHM.sprite = APCFNMEIDEM.PLFANNNABBO(NJAHOFLAPBN.MKKMBADFMAG);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

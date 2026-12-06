@@ -1,0 +1,22 @@
+public enum ACKOOLJKGCD
+{
+	OnStartMove,
+	OnEndMove,
+	OnDragEntityBegin,
+	OnDragEntity,
+	OnDragEntityEnd,
+	OnSkillAdd,
+	OnStartSkill,
+	OnEndSkill,
+	OnDie,
+	Died,
+	OnTakeDamage,
+	OnAttrChanged,
+	OnBuffChanged,
+	OnStun,
+	OnStunRecover,
+	OnStartDash,
+	OnDash,
+	OnDashToTarget,
+	OnEndDash
+}

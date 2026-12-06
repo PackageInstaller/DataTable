@@ -1,0 +1,35 @@
+using CommonFrameWork;
+
+public class HEAICBMAIDH : EJDKIBBPBNF, AANBDOODFMI
+{
+	public void KOLGOMADMEO()
+	{
+		KDGOCAMCMAE(Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.NAGCHEHLIDE);
+	}
+
+	public void JAFFGPMFOJE(HHJNOAIMJDL EBGFBIEOANH, bool GFBNOHJEAOF)
+	{
+		if (LNAFAGGEGEA != null)
+		{
+			LBNDGBCOIGI[] lNAFAGGEGEA = LNAFAGGEGEA;
+			for (int i = 0; i < lNAFAGGEGEA.Length; i++)
+			{
+				lNAFAGGEGEA[i]?.JAFFGPMFOJE(EBGFBIEOANH, GFBNOHJEAOF);
+			}
+		}
+	}
+
+	public HEAICBMAIDH(OEAKONFIJEA IMJEPJKHLDA)
+		: base(IMJEPJKHLDA)
+	{
+	}
+
+	public override string ToString()
+	{
+		return $"StageMapID:{GJKAKFHGPHO.CJHPCLMLDBA.IHCHOJFOAAJ}(minX:{OCOKJBLDFFD}, minY:{BEMNKOPKJAG}, maxX:{KCEBGBAJOJJ}, maxY{KCEBGBAJOJJ})";
+	}
+
+	public HEAICBMAIDH()
+	{
+	}
+}

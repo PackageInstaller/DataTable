@@ -1,0 +1,4 @@
+public struct LEAFAGABKLJ
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

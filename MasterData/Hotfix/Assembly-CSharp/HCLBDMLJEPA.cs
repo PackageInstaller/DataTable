@@ -1,0 +1,37 @@
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class HCLBDMLJEPA
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private ScrollListChild KAJIADBBMCL;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KAJIADBBMCL = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_GrpList");
+	}
+
+	public void AKHINCPIMIJ(uint JJDBINEHHEK, string EFAOABPGIJN, string INBEPFFJIJG, bool ENJDBDCCOEE)
+	{
+		new NLDKHGDBEMP(KAJIADBBMCL.GHHMGPGKEBD()).PKBKGFGNFBL(JJDBINEHHEK, EFAOABPGIJN, INBEPFFJIJG, ENJDBDCCOEE);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public HCLBDMLJEPA(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

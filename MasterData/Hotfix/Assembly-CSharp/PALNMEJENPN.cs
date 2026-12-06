@@ -1,0 +1,171 @@
+using System.Threading.Tasks;
+using CommonFrameWork;
+using LogEngine;
+
+public class PALNMEJENPN : GMGHLOGLJHG
+{
+	protected async Task<JBPOEBBEHFG> CCMMMIODKAI()
+	{
+		ulong iMBDBDFDNLH = LBAGFFMFJLC.BDFOCHGIHLA.GIHJMENPCML();
+		JBKEENIHKOK jBKEENIHKOK = new JBKEENIHKOK
+		{
+			IDCDOBMGOKG = iMBDBDFDNLH
+		};
+		DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.DDFFPKBKAHM(JDHFEOIGKOI.ReadyDzMapServerReceive);
+		jBKEENIHKOK.INANMDHAABI = LBAGFFMFJLC.CFPAOLEHIPA;
+		global::NBJLOGKMIIH<NMPBACJCKGI> nBJLOGKMIIH = await OGFHOPDKPGI<NMPBACJCKGI, JBKEENIHKOK>(jBKEENIHKOK, FPDPCLKGMJF.DarkZone);
+		if (!nBJLOGKMIIH.MBMAABPMKGO())
+		{
+			LoggerHelper.Error($"SC_DarkZoneStart enter fail = {nBJLOGKMIIH.CLPIBAHMDDP}");
+			return JBPOEBBEHFG.FailedBack;
+		}
+		NMPBACJCKGI scDarkZoneStart = nBJLOGKMIIH.DCAPJGFNDFA;
+		if (scDarkZoneStart == null)
+		{
+			LoggerHelper.Error("SC_DarkZoneStart enter fail 战场已结束");
+			return JBPOEBBEHFG.FailedBack;
+		}
+		if (scDarkZoneStart.LKFDNAABKHC != null)
+		{
+			LBAGFFMFJLC.EHNMECKNNDO(scDarkZoneStart.LKFDNAABKHC);
+		}
+		else
+		{
+			LoggerHelper.Error("SC_DarkZoneStart RoomBrief is null");
+		}
+		LBAGFFMFJLC.ABFDBJEKBEH();
+		if (DMAIBPDOCDD.BNNAOFANOEO.HOEMBIBGEPF != NODFEJPDEFA.DzRogue)
+		{
+			DMAIBPDOCDD.BNNAOFANOEO.CEHFLNFNONE.MHAJPKNBKAF(scDarkZoneStart.NEPGIDBICHN);
+			DMAIBPDOCDD.BNNAOFANOEO.CEHFLNFNONE.IIMPCIIPOKF(scDarkZoneStart.NEPGIDBICHN.DPFEACHMAFD.AILLJFKNAEJ, scDarkZoneStart.NEPGIDBICHN.DPFEACHMAFD.NNLNCDFHMCM);
+			return JBPOEBBEHFG.Success;
+		}
+		CAANMHKIMGF cAANMHKIMGF = new CAANMHKIMGF();
+		cAANMHKIMGF.EAHGOMDHCEI = true;
+		global::NBJLOGKMIIH<OHJEPEBECBN> nBJLOGKMIIH2 = await OGFHOPDKPGI<OHJEPEBECBN, CAANMHKIMGF>(cAANMHKIMGF, FPDPCLKGMJF.DarkZone);
+		if (!nBJLOGKMIIH2.MBMAABPMKGO())
+		{
+			return JBPOEBBEHFG.FailedBack;
+		}
+		if (nBJLOGKMIIH2.DCAPJGFNDFA.CFAGEAGKLIM != null)
+		{
+			scDarkZoneStart.NEPGIDBICHN.GMGEDDECHJL = nBJLOGKMIIH2.DCAPJGFNDFA.CFAGEAGKLIM.GMGEDDECHJL;
+		}
+		DMAIBPDOCDD.BNNAOFANOEO.CEHFLNFNONE.MHAJPKNBKAF(scDarkZoneStart.NEPGIDBICHN);
+		DMAIBPDOCDD.BNNAOFANOEO.CEHFLNFNONE.AILPLOFMECN(nBJLOGKMIIH2.DCAPJGFNDFA);
+		return JBPOEBBEHFG.Success;
+	}
+
+	protected async Task<JBPOEBBEHFG> OGGIEBCLAJB()
+	{
+		DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.DDFFPKBKAHM(JDHFEOIGKOI.DzMapChange);
+		Singleton<GBCMAJFDKEH>.Instance.CPMOFHDOHHN();
+		JCFBEKBMEJI.FHOBGFIKJAG.EDOHKALMIDH(LBAGFFMFJLC.BDFOCHGIHLA.GIHJMENPCML(), 100u);
+		(AJFOEEFBADG, ADACNNHIHMJ) tuple = await LNLCLNHFGMF<AJFOEEFBADG>(AFKDMDMGOAJ.MsgScDarkZoneRunning);
+		(Singleton<FBMILMFLJFI>.Instance.LOADBBADNNB as IIOGOAAHIJH)?.CKPLAPNHCJK();
+		if (tuple.Item2 != ADACNNHIHMJ.Success)
+		{
+			return JBPOEBBEHFG.FailedBack;
+		}
+		var (aJFOEEFBADG, _) = tuple;
+		DMAIBPDOCDD.DBHMFICPLEC.HHLBIMBMJAP("收到 SC_DarkZoneRunning");
+		DMAIBPDOCDD.LIIIFJKJDEC.KIAOPHLNECC(aJFOEEFBADG.LJDLEPMJMDL.OLFFCCHBKAN.ToDateTimeOffset().ToUnixTimeMilliseconds(), aJFOEEFBADG.LJDLEPMJMDL.CJPHGLAOCEM.ToDateTimeOffset().ToUnixTimeMilliseconds());
+		ICGIBJMKKJL.IIKAEJAGLLB(aJFOEEFBADG.LJDLEPMJMDL.JOGLHHDALBE != null, "cmd.RoomInfo.CreateTime is NULL ...");
+		ICGIBJMKKJL.IIKAEJAGLLB(DMAIBPDOCDD.CNEGNMJOJDI != null, "SysMgr.dzGameMapMgr is NULL ...");
+		DMAIBPDOCDD.CNEGNMJOJDI.DPKIFEBIKEK(aJFOEEFBADG.LJDLEPMJMDL.JOGLHHDALBE.ToDateTimeOffset().ToUnixTimeMilliseconds());
+		DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.HHMAJHLPDKB(JDHFEOIGKOI.InDzGameServer);
+		DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.HHMAJHLPDKB(JDHFEOIGKOI.ReadyDzMapServerReceive);
+		if (LBAGFFMFJLC.MJDKBAOGCLE)
+		{
+			Singleton<KOOODOBOGBA>.Instance.CCCAGDFBFGD(GMAAODLDPNI: false);
+			KNOHAFAPDHF.AKANNKFBMOI(903732u);
+		}
+		return JBPOEBBEHFG.Success;
+	}
+
+	public PALNMEJENPN()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0004: Stack underflow*/ == /*Error near IL_0004: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0006: Stack underflow*/ > /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected override async void IAEAODFINFO()
+	{
+		JBPOEBBEHFG jBPOEBBEHFG = await CCMMMIODKAI();
+		if (jBPOEBBEHFG != JBPOEBBEHFG.Success)
+		{
+			KJFBKFFEHOJ(jBPOEBBEHFG);
+			return;
+		}
+		jBPOEBBEHFG = await DCBDEANDBPM();
+		if (jBPOEBBEHFG != JBPOEBBEHFG.Success)
+		{
+			KJFBKFFEHOJ(jBPOEBBEHFG);
+			return;
+		}
+		jBPOEBBEHFG = await OGGIEBCLAJB();
+		if (jBPOEBBEHFG != JBPOEBBEHFG.Success)
+		{
+			KJFBKFFEHOJ(jBPOEBBEHFG);
+		}
+		else
+		{
+			KJFBKFFEHOJ(JBPOEBBEHFG.Success);
+		}
+	}
+
+	private async Task<JBPOEBBEHFG> MPMPFEEPNCJ()
+	{
+		IIOGOAAHIJH iIOGOAAHIJH = Singleton<FBMILMFLJFI>.Instance.LOADBBADNNB as IIOGOAAHIJH;
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(85, iIOGOAAHIJH.JAJMEIBNDNP);
+		if ((await IFIDGDOMIML(1000009u, 300f)).Item2 != ADACNNHIHMJ.Success)
+		{
+			return JBPOEBBEHFG.FailedBack;
+		}
+		return JBPOEBBEHFG.Success;
+	}
+
+	protected async Task<JBPOEBBEHFG> DCBDEANDBPM()
+	{
+		bool flag = LBAGFFMFJLC.HHFGKKJDIEA();
+		if (flag || DMAIBPDOCDD.BNNAOFANOEO.CEHFLNFNONE.DKFAICOFPLN)
+		{
+			if (!flag)
+			{
+				DMAIBPDOCDD.DBHMFICPLEC.HHLBIMBMJAP("战斗重连  等待  SC_DarkZoneRunning");
+				DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.HHMAJHLPDKB(JDHFEOIGKOI.IsReconnectDzGame);
+			}
+			if (flag && !Singleton<IIPIBFFGLKH>.Instance.BABAMACGMOD)
+			{
+				LoggerHelper.Error("SC_DarkZoneStart IsMatchSuccess = false");
+				return JBPOEBBEHFG.FailedBack;
+			}
+			DMAIBPDOCDD.BNNAOFANOEO.IIKAEOHBFFD(LBAGFFMFJLC.NDEIALFOPJI, LBAGFFMFJLC.MJDKBAOGCLE);
+			if ((await IFIDGDOMIML(1000021u, 300f)).Item2 != ADACNNHIHMJ.Success)
+			{
+				return JBPOEBBEHFG.FailedBack;
+			}
+			return await MPMPFEEPNCJ();
+		}
+		if (!LBAGFFMFJLC.BDFOCHGIHLA.AFFJPPPMDLD())
+		{
+			LoggerHelper.Error("重进地图数据无效");
+			return JBPOEBBEHFG.Failed;
+		}
+		DMAIBPDOCDD.DBHMFICPLEC.HHLBIMBMJAP("战斗重连  等待  SC_DarkZoneRunning");
+		DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.HHMAJHLPDKB(JDHFEOIGKOI.IsReconnectDzGame);
+		return JBPOEBBEHFG.Success;
+	}
+}

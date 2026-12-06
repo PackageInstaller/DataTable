@@ -1,0 +1,180 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+
+[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+internal sealed class BDPMCNGCMAM : NDNCLKONPHL, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	[CompilerGenerated]
+	private Dictionary<uint, int> PJLCDCBMEPM__BackingField;
+
+	[CompilerGenerated]
+	private PBJEEHCPPDJ INGIJGMDJJI__BackingField;
+
+	[CompilerGenerated]
+	private AFPCDFBNIMF KNNELPPLJPB__BackingField;
+
+	[CompilerGenerated]
+	private ILMNBOKEIIO KMNFGHLOBDN__BackingField;
+
+	[CompilerGenerated]
+	private uint IHNFAONCPDF__BackingField;
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public Dictionary<uint, int> EBDKAGFKOIL
+	{
+		[CompilerGenerated]
+		get
+		{
+			return PJLCDCBMEPM__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			PJLCDCBMEPM__BackingField = value;
+		}
+	}
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public PBJEEHCPPDJ PBJEEHCPPDJ
+	{
+		[CompilerGenerated]
+		get
+		{
+			return INGIJGMDJJI__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			INGIJGMDJJI__BackingField = value;
+		}
+	}
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public AFPCDFBNIMF AFPCDFBNIMF
+	{
+		[CompilerGenerated]
+		get
+		{
+			return KNNELPPLJPB__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			KNNELPPLJPB__BackingField = value;
+		}
+	}
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public ILMNBOKEIIO ILMNBOKEIIO
+	{
+		[CompilerGenerated]
+		get
+		{
+			return KMNFGHLOBDN__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			KMNFGHLOBDN__BackingField = value;
+		}
+	}
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public uint CBECDDGNJBP
+	{
+		[CompilerGenerated]
+		get
+		{
+			return IHNFAONCPDF__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			IHNFAONCPDF__BackingField = value;
+		}
+	}
+
+	public new void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, int>, uint, int>(EBDKAGFKOIL);
+		EBDKAGFKOIL = null;
+		PBJEEHCPPDJ = (PBJEEHCPPDJ)0;
+		AFPCDFBNIMF = AFPCDFBNIMF.None;
+		ILMNBOKEIIO = (ILMNBOKEIIO)0;
+		CBECDDGNJBP = 0u;
+	}
+
+	public new void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<LLBDBFBNJMG>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void Clear()
+	{
+		GCOIBHGFMOC();
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		EBDKAGFKOIL = null;
+		PBJEEHCPPDJ = (PBJEEHCPPDJ)0;
+		AFPCDFBNIMF = AFPCDFBNIMF.None;
+		ILMNBOKEIIO = (ILMNBOKEIIO)0;
+		CBECDDGNJBP = 0u;
+		base.GCOIBHGFMOC();
+	}
+
+	public new void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, DGOKHLDMEIO(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected void KDDHKNKGMEJ(in LLBDBFBNJMG HELGCDDCNKD, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in HELGCDDCNKD.NDLNINNCHLP, MLJAAIOBKGA);
+		Dictionary<uint, int> iMBDBDFDNLH = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, int>, uint, int>(HELGCDDCNKD.EBDKAGFKOIL);
+		EBDKAGFKOIL = iMBDBDFDNLH;
+		PBJEEHCPPDJ = (PBJEEHCPPDJ)HELGCDDCNKD.PBJEEHCPPDJ;
+		AFPCDFBNIMF = (AFPCDFBNIMF)HELGCDDCNKD.AFPCDFBNIMF;
+		ILMNBOKEIIO = (ILMNBOKEIIO)HELGCDDCNKD.ILMNBOKEIIO;
+		CBECDDGNJBP = HELGCDDCNKD.CBECDDGNJBP;
+	}
+
+	public bool OHILHEBKFLI(uint EBIKBKEKOHI)
+	{
+		if (ILMNBOKEIIO == ILMNBOKEIIO.Event)
+		{
+			return CBECDDGNJBP == EBIKBKEKOHI;
+		}
+		return false;
+	}
+
+	public LLBDBFBNJMG DGOKHLDMEIO(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new LLBDBFBNJMG
+		{
+			NDLNINNCHLP = JFIALBFINIP(MLJAAIOBKGA),
+			EBDKAGFKOIL = MLJAAIOBKGA.LCFLIKEAFNJ(EBDKAGFKOIL),
+			PBJEEHCPPDJ = (int)PBJEEHCPPDJ,
+			AFPCDFBNIMF = (int)AFPCDFBNIMF,
+			ILMNBOKEIIO = (int)ILMNBOKEIIO,
+			CBECDDGNJBP = CBECDDGNJBP
+		};
+	}
+
+	public void GHLGOHAFBLD(PNFHEFMAEBN FGIBNGCGJBF)
+	{
+		EBDKAGFKOIL = FGIBNGCGJBF.EBDKAGFKOIL;
+		PBJEEHCPPDJ = FGIBNGCGJBF.PBJEEHCPPDJ;
+		AFPCDFBNIMF = FGIBNGCGJBF.AFPCDFBNIMF;
+		ILMNBOKEIIO = FGIBNGCGJBF.ILMNBOKEIIO;
+		CBECDDGNJBP = FGIBNGCGJBF.CBECDDGNJBP;
+	}
+}

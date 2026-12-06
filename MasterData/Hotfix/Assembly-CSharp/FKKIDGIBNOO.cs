@@ -1,0 +1,65 @@
+using AVG3D.Common;
+using AVG3DSystem;
+
+public class FKKIDGIBNOO : MHBKGGJEDMD
+{
+	public enum PPECPEMGGDA
+	{
+		[EIIEDFOBHKE("黑屏")]
+		Black,
+		[EIIEDFOBHKE("白屏")]
+		White
+	}
+
+	public enum CAOFOBAGHMB
+	{
+		[EIIEDFOBHKE("淡入")]
+		FadeIn,
+		[EIIEDFOBHKE("淡出")]
+		FadeOut
+	}
+
+	public enum BBKLMKPBBCA
+	{
+		[EIIEDFOBHKE("默认")]
+		Default
+	}
+
+	private AVG3DCommand_BlackWhiteScreen BPIDCOBGEBO;
+
+	public PPECPEMGGDA AJJDJEOFIEL;
+
+	public CAOFOBAGHMB PMKMHMOLIID;
+
+	public BBKLMKPBBCA CFENMKLABLE;
+
+	public float IKALFBEIPAJ;
+
+	internal override void IDELALHLBFE(AVG3DEngine KABEFJGNOMD)
+	{
+		base.IDELALHLBFE(KABEFJGNOMD);
+		KABEFJGNOMD.BAECKMHJHKB.HJMAHEDMJIC.ALPIAKLPHMI(new MJNFGHDICHC.PKHKJEKKGME(AJJDJEOFIEL, PMKMHMOLIID, CFENMKLABLE, IKALFBEIPAJ));
+	}
+
+	public override bool KOKDAPHLDLA(AVG3DEngine KABEFJGNOMD)
+	{
+		if (base.KOKDAPHLDLA(KABEFJGNOMD))
+		{
+			return true;
+		}
+		return !KABEFJGNOMD.BAECKMHJHKB.HJMAHEDMJIC.CHBHOPHEGHL;
+	}
+
+	public FKKIDGIBNOO(AVG3DCommandBase KILDIENPFIK)
+		: base(KILDIENPFIK)
+	{
+		if (KILDIENPFIK != null)
+		{
+			BPIDCOBGEBO = KILDIENPFIK as AVG3DCommand_BlackWhiteScreen;
+			AJJDJEOFIEL = BPIDCOBGEBO.screenType;
+			PMKMHMOLIID = BPIDCOBGEBO.fadeType;
+			CFENMKLABLE = BPIDCOBGEBO.fadeMode;
+			IKALFBEIPAJ = BPIDCOBGEBO.duration;
+		}
+	}
+}

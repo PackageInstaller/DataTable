@@ -1,0 +1,12 @@
+public class HIOHMPNOIFO
+{
+	public float KMJMJPJHCIG;
+
+	public float GIOLPCHAHKE;
+
+	public HIOHMPNOIFO(float MFBGMGGKKGI, float EDDAIBOLHFH)
+	{
+		KMJMJPJHCIG = MFBGMGGKKGI;
+		GIOLPCHAHKE = EDDAIBOLHFH;
+	}
+}

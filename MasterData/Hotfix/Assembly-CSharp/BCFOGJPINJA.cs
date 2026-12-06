@@ -1,0 +1,48 @@
+using CommonFrameWork;
+using LogEngine;
+
+public class BCFOGJPINJA : FCLKCDJPPHF
+{
+	private KBDBFHEEPIL OMHKNCEOJCI;
+
+	private BCBCGBMKDHJ ACABPCJEMGN;
+
+	private MIJGPIOECCC LEBGHLNENGK;
+
+	private NJJIFINPNME NHOFIIGBPBN;
+
+	public override void DGFCIHCNDKP()
+	{
+		ACABPCJEMGN = DOOKDDOEPED.MGGFPGCCHNP(OMHKNCEOJCI.PIIFNEGIGBD);
+		if (ACABPCJEMGN == null)
+		{
+			HHJFKIFEALP();
+			return;
+		}
+		LEBGHLNENGK = Singleton<EJNANJKMKOA>.Instance.MKFFJFGCEEI(OMHKNCEOJCI.PIIFNEGIGBD);
+		NHOFIIGBPBN = LEBGHLNENGK.AEDEGIPMMPG;
+		if (NHOFIIGBPBN.IHAAMANEKNM != 20)
+		{
+			LoggerHelper.Error($"[GuildWar]此任务用于处理资源采集相关操作，资源点类型必须是Resource, 当前类型为{(FNMJHICJPND)NHOFIIGBPBN.IHAAMANEKNM}");
+			HHJFKIFEALP();
+		}
+		else
+		{
+			DOOKDDOEPED.OENCANLENMN(NHOFIIGBPBN);
+			HHJFKIFEALP();
+		}
+	}
+
+	public override void Update(float PHLIBECGKMO)
+	{
+	}
+
+	protected override void LFKEJNDEGJI(NHBONKELLDN DMLAAAJAFLL)
+	{
+		OMHKNCEOJCI = DMLAAAJAFLL as KBDBFHEEPIL;
+	}
+
+	public override void MHEEICBDOEE()
+	{
+	}
+}

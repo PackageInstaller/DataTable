@@ -1,0 +1,6 @@
+public interface PBPFMACGKLH
+{
+	MLGCBFDMNPA IMGJCKONECM { get; }
+
+	DMPJIOODMKO IEDPHCGHNPO { get; }
+}

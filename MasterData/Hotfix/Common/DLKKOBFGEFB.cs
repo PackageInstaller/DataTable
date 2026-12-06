@@ -1,0 +1,8 @@
+public struct DLKKOBFGEFB
+{
+	public JJHGMIPGMLH NDLNINNCHLP;
+
+	public long NNABKFKCLGO;
+
+	public OGLGGHCHOLG HDAICFGFOKB;
+}

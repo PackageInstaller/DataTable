@@ -1,0 +1,36 @@
+using System.Collections.Generic;
+
+public static class FKIGOLJFLKC
+{
+	private static List<JGPNLMDIHPE> CHKLBPEMAAL;
+
+	public static IReadOnlyList<JGPNLMDIHPE> MJBDNLBMIKG()
+	{
+		List<JGPNLMDIHPE> list = new List<JGPNLMDIHPE>();
+		LKPKEOCIFAI.PAIPFDPLGBM.ForcePreLoadAll();
+		foreach (OIFHFMNFNNJ item in LKPKEOCIFAI.PAIPFDPLGBM.GetList())
+		{
+			list.Add(new JGPNLMDIHPE
+			{
+				BJHIGAPDGBP = item.IHCHOJFOAAJ,
+				IJIHFAIJOJO = (KGDNKGCFDBP)item.ADACDMBEEBH,
+				KDJCJGALJNF = item.OEFMDGGFIAA,
+				IEHIOEDNFAH = item.HDLBLNMJEIF,
+				DFDGMMHKHGI = (ILOAJNHMIAF)item.BGKLMAGPOJP,
+				EIJHCFIFEOE = item.OPHLDGPACDB,
+				MOMDNMIEKKE = item.HIFGDGIJEIG,
+				ODABMLGKIBL = JPKBLHJDOAI.MEKONCAOKFG(item.EFAOABPGIJN),
+				GPCAEFFCAME = item.HJANMMINPGN,
+				JMINAJFPGHL = item.DEEOIDMIMBD,
+				NAKFAGCFHAK = item.GPMGIGHBOID,
+				BKFHMGGFCPB = item.AKEBAKCOFIB
+			});
+		}
+		return CHKLBPEMAAL = list;
+	}
+
+	public static void GEHJGFDABCI()
+	{
+		CHKLBPEMAAL = null;
+	}
+}

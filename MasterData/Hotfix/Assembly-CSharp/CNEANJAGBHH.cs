@@ -1,0 +1,26 @@
+public enum CNEANJAGBHH
+{
+	DelayOnce = 1,
+	Interval,
+	OnBulletHit,
+	OnHitByBullet,
+	OnBuffStack,
+	OnTriggerCollision,
+	OnElementProgressMax,
+	OnUseRecoverItem,
+	OnKill,
+	OnAttributeChange,
+	OnFatalDamage,
+	OnUseActiveSkill,
+	OnAimStateChange,
+	OnEncounteredObstacle,
+	OnBuffRemove,
+	OnTakeDamage,
+	OnCure,
+	OnAnyElementProgressIncrease,
+	OnNearbyDeathCount,
+	OnMoveDistance,
+	OnUseProjectileItem,
+	OnShoot,
+	OnBeforeDealDamage
+}

@@ -1,0 +1,20 @@
+internal class KDMCGPPIOLI : FEFMLDCIBJL
+{
+	public readonly uint OFDHGCNOHGB;
+
+	public KDMCGPPIOLI(uint BKKFAHBKMGN, uint CNDJMIHIFJM, uint JDCCNFNLBIP)
+		: base(BKKFAHBKMGN, JDCCNFNLBIP)
+	{
+		OFDHGCNOHGB = CNDJMIHIFJM;
+	}
+
+	public override bool BKOOEELFODE(object LDEKBANOCEF, params uint[] OJNHCEHPAFK)
+	{
+		DGKGADOHDMJ dGKGADOHDMJ = (DGKGADOHDMJ)LDEKBANOCEF;
+		if (OFDHGCNOHGB == (uint)dGKGADOHDMJ.OFDHGCNOHGB)
+		{
+			return base.BKOOEELFODE(LDEKBANOCEF);
+		}
+		return false;
+	}
+}

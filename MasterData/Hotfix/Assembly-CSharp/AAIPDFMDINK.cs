@@ -1,0 +1,51 @@
+using System;
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class AAIPDFMDINK
+{
+	public MNFOJCIAPDF OIAPNLFMIFI;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private ScrollListChild FMIGPFCBAIL;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FMIGPFCBAIL = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_LobbyPartyPlotItemL");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void EAHNHAFKGJD()
+	{
+		OIAPNLFMIFI.EAHNHAFKGJD();
+	}
+
+	public void Update()
+	{
+		OIAPNLFMIFI?.Update();
+	}
+
+	public AAIPDFMDINK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void PKBKGFGNFBL(DNHBOFKLGFI DOOKDDOEPED, uint PKKBGPMCCOA, uint OFJABDAKEHP, int JFDBEBMJNEE, bool HPACDJGFHPC, Action<MNFOJCIAPDF> DALNIJFAHFB)
+	{
+		OIAPNLFMIFI = new MNFOJCIAPDF(FMIGPFCBAIL.GHHMGPGKEBD());
+		OIAPNLFMIFI.PKBKGFGNFBL(DOOKDDOEPED, PKKBGPMCCOA, OFJABDAKEHP, JFDBEBMJNEE, HPACDJGFHPC, DALNIJFAHFB);
+	}
+}

@@ -1,0 +1,4 @@
+public struct KECDGOEIGAL
+{
+	public DKMKPDPIDEA NDLNINNCHLP;
+}

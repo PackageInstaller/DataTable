@@ -1,0 +1,4 @@
+public struct KBLFOGPEFLC
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+}

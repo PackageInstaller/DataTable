@@ -1,0 +1,200 @@
+using System;
+using System.Collections.Generic;
+using CommonFrameWork;
+
+public class NLMJDPDDGON
+{
+	public static bool IEFADOKCOLH;
+
+	public static string DIEJOIAAFMB;
+
+	public static string LFKINFMJNMJ;
+
+	public static string ELMKFMDNDHJ;
+
+	public static int HHGOCKMFEHJ;
+
+	public static KHLHEMECDPM JCDBDPNBFFN;
+
+	public static OIJFLKHENML OEDJAIAEONJ;
+
+	public static int INBEPFFJIJG;
+
+	public static bool NIIFDJDJMNP;
+
+	public static ulong FLHJHNHEODB;
+
+	public static Action IKGMMPEPKPB;
+
+	public static bool DFCNLEAMKFG;
+
+	public static bool CLGBCIEGNPN;
+
+	public static bool EBGCBIFPHNE;
+
+	public static bool AHDAJKEDIKM;
+
+	public static bool LOJFBLFMMMJ;
+
+	public static bool CHEKMPBOPHL;
+
+	public static bool NEKLDPPKGEA;
+
+	public static List<object> LJAHILCBMNL;
+
+	public static bool AECDIFBMHEC = false;
+
+	public static int MPCFBEMACJA;
+
+	public static bool PKKEJNNMCCI;
+
+	public static FKLGDKPLALF EANMONEKEFL;
+
+	public static CCACJCMPLPE GBECNMFGNEG;
+
+	public static KOOODOBOGBA.OFPKOLFGBEM NCIOMIIICEK = KOOODOBOGBA.OFPKOLFGBEM.Default;
+
+	public static void AGEIDALCLMF(OIJFLKHENML DMLAAAJAFLL, int CFPDINLKEEA, bool BOAPNOPEKNH)
+	{
+		AECDIFBMHEC = true;
+		OEDJAIAEONJ = DMLAAAJAFLL;
+		INBEPFFJIJG = 0;
+		NIIFDJDJMNP = false;
+		FLHJHNHEODB = 0uL;
+		IKGMMPEPKPB = null;
+		DFCNLEAMKFG = false;
+		CLGBCIEGNPN = false;
+		EBGCBIFPHNE = false;
+		AHDAJKEDIKM = false;
+		LOJFBLFMMMJ = false;
+		CHEKMPBOPHL = false;
+		NEKLDPPKGEA = false;
+		LJAHILCBMNL = null;
+		MPCFBEMACJA = CFPDINLKEEA;
+		PKKEJNNMCCI = BOAPNOPEKNH;
+		NCIOMIIICEK = KOOODOBOGBA.OFPKOLFGBEM.Default;
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2);
+	}
+
+	public static void KKHPDLHPCMD(string LOFOELMBDBM, string HJANMMINPGN, string BFMLOLHOLPC, int LLHOLOLDGHL, OIJFLKHENML DMLAAAJAFLL)
+	{
+		IEFADOKCOLH = false;
+		DIEJOIAAFMB = LOFOELMBDBM;
+		LFKINFMJNMJ = HJANMMINPGN;
+		ELMKFMDNDHJ = BFMLOLHOLPC;
+		HHGOCKMFEHJ = LLHOLOLDGHL;
+		JCDBDPNBFFN = null;
+		OEDJAIAEONJ = DMLAAAJAFLL;
+		NCIOMIIICEK = KOOODOBOGBA.OFPKOLFGBEM.Default;
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2);
+	}
+
+	public static void DKHPDKOECKH(FKLGDKPLALF JGFLCECCBDD, List<FKLGDKPLALF> JPFCMHEDDEJ = null)
+	{
+		EANMONEKEFL = JGFLCECCBDD;
+		if (JPFCMHEDDEJ != null)
+		{
+			LJAHILCBMNL = new List<object>(JPFCMHEDDEJ);
+		}
+		JGFLCECCBDD.FBFCHIFCLBO();
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2);
+	}
+
+	public static void JLKLAKGIIAK(OIJFLKHENML DEEKNPGFHKF = null, int GGOKBDOGFJP = 0, bool BIOLIGKLMKG = false, bool NHFOLONOJIO = false, ulong OLIMKAOJJDO = 0uL, Action LLMEGKMMNLB = null, bool LEOJMAMPPDH = false, bool FIODDCNPDGO = false, bool OEAHHPPIFJI = false, bool DMOHOGKAKJN = false, bool JDIODECMHMG = false, bool HIMDDBBNIBJ = false, bool MNFKNAJENPP = false, List<object> JAGKLINNDEK = null)
+	{
+		IEFADOKCOLH = true;
+		AECDIFBMHEC = false;
+		OEDJAIAEONJ = DEEKNPGFHKF;
+		INBEPFFJIJG = GGOKBDOGFJP;
+		NIIFDJDJMNP = NHFOLONOJIO;
+		FLHJHNHEODB = OLIMKAOJJDO;
+		IKGMMPEPKPB = LLMEGKMMNLB;
+		DFCNLEAMKFG = BIOLIGKLMKG;
+		CLGBCIEGNPN = LEOJMAMPPDH;
+		EBGCBIFPHNE = FIODDCNPDGO;
+		AHDAJKEDIKM = OEAHHPPIFJI;
+		LOJFBLFMMMJ = HIMDDBBNIBJ;
+		CHEKMPBOPHL = JDIODECMHMG;
+		NEKLDPPKGEA = MNFKNAJENPP;
+		LJAHILCBMNL = JAGKLINNDEK;
+		NCIOMIIICEK = ((!(Singleton<FBMILMFLJFI>.Instance.IILJAEKLDOK() & DMOHOGKAKJN)) ? KOOODOBOGBA.OFPKOLFGBEM.Default : KOOODOBOGBA.OFPKOLFGBEM.BattleUI);
+		if (OEDJAIAEONJ.PAPJDGEPNMB == LGKMAACCKOO.Gun.GetHashCode())
+		{
+			Singleton<BAOMMGKLFOI>.Instance.NFGAIENEODE(OEDJAIAEONJ.IHCHOJFOAAJ);
+		}
+		else
+		{
+			Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2, null, 0u, NCIOMIIICEK);
+		}
+	}
+
+	public NLMJDPDDGON()
+	{
+		//IL_0003: Invalid comparison between Unknown and I
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if ((nint)/*Error near IL_0005: Stack underflow*/ < checked((nint)/*Error near IL_0003: Stack underflow*/))
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public static void HPFLJPDNFOK(string LOFOELMBDBM, string HJANMMINPGN, string BFMLOLHOLPC, int LLHOLOLDGHL, KHLHEMECDPM JCNFKDGGHPA)
+	{
+		IEFADOKCOLH = false;
+		DIEJOIAAFMB = LOFOELMBDBM;
+		LFKINFMJNMJ = HJANMMINPGN;
+		ELMKFMDNDHJ = BFMLOLHOLPC;
+		HHGOCKMFEHJ = LLHOLOLDGHL;
+		JCDBDPNBFFN = JCNFKDGGHPA;
+		OEDJAIAEONJ = BPODLOAHMLB(JCDBDPNBFFN);
+		NCIOMIIICEK = KOOODOBOGBA.OFPKOLFGBEM.Default;
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2);
+	}
+
+	public static void IPEDJMHLAML(OIJFLKHENML DEEKNPGFHKF, int GGOKBDOGFJP = 0, bool BIOLIGKLMKG = false, bool NHFOLONOJIO = false, ulong OLIMKAOJJDO = 0uL, Action LLMEGKMMNLB = null, bool LEOJMAMPPDH = false, bool FIODDCNPDGO = false, bool OEAHHPPIFJI = false, bool JDIODECMHMG = false, bool HIMDDBBNIBJ = false, bool MNFKNAJENPP = false, List<object> JAGKLINNDEK = null)
+	{
+		IEFADOKCOLH = true;
+		AECDIFBMHEC = false;
+		OEDJAIAEONJ = DEEKNPGFHKF;
+		INBEPFFJIJG = GGOKBDOGFJP;
+		NIIFDJDJMNP = NHFOLONOJIO;
+		FLHJHNHEODB = OLIMKAOJJDO;
+		IKGMMPEPKPB = LLMEGKMMNLB;
+		DFCNLEAMKFG = BIOLIGKLMKG;
+		CLGBCIEGNPN = LEOJMAMPPDH;
+		EBGCBIFPHNE = FIODDCNPDGO;
+		AHDAJKEDIKM = OEAHHPPIFJI;
+		LOJFBLFMMMJ = HIMDDBBNIBJ;
+		CHEKMPBOPHL = JDIODECMHMG;
+		NEKLDPPKGEA = MNFKNAJENPP;
+		LJAHILCBMNL = JAGKLINNDEK;
+		NCIOMIIICEK = KOOODOBOGBA.OFPKOLFGBEM.BattleUI;
+		if (OEDJAIAEONJ.PAPJDGEPNMB == LGKMAACCKOO.Gun.GetHashCode())
+		{
+			Singleton<BAOMMGKLFOI>.Instance.NFGAIENEODE(OEDJAIAEONJ.IHCHOJFOAAJ);
+		}
+		else
+		{
+			Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2, null, 0u, NCIOMIIICEK);
+		}
+	}
+
+	public static OIJFLKHENML BPODLOAHMLB(KHLHEMECDPM JCDBDPNBFFN)
+	{
+		return new OIJFLKHENML();
+	}
+
+	public static void ICIBCFEDLAD(CCACJCMPLPE AMHNIIGKHFH)
+	{
+		GBECNMFGNEG = AMHNIIGKHFH;
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIComItemDetailsPanelV2);
+	}
+}

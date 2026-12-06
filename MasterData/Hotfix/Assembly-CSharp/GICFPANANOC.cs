@@ -1,0 +1,10 @@
+public class GICFPANANOC : AEMIODFJKKJ
+{
+	public readonly string KGCABGMIPPL;
+
+	public GICFPANANOC(string OJLIPKDNEJE, long IHCHOJFOAAJ)
+		: base(IHCHOJFOAAJ)
+	{
+		KGCABGMIPPL = OJLIPKDNEJE;
+	}
+}

@@ -1,0 +1,4 @@
+public struct FJCJGHHFEPM
+{
+	public CONAGLMFNML NDLNINNCHLP;
+}

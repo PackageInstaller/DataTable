@@ -1,0 +1,3 @@
+public class JIOMODPIPFG : global::BPFEJBKFNEL<KEMJEMBJEKO>
+{
+}

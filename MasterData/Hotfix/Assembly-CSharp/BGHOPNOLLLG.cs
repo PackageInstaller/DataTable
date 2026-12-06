@@ -1,0 +1,7 @@
+internal class BGHOPNOLLLG : FEFMLDCIBJL
+{
+	public BGHOPNOLLLG(uint BKKFAHBKMGN, uint JDCCNFNLBIP)
+		: base(BKKFAHBKMGN, JDCCNFNLBIP)
+	{
+	}
+}

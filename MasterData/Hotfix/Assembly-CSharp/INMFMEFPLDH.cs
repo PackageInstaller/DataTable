@@ -1,0 +1,4 @@
+public interface INMFMEFPLDH
+{
+	void LCDPGLOIAGK(PDKKCMKOBFH ILNNHDBMNMF);
+}

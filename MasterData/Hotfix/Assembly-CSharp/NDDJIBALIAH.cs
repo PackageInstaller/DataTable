@@ -1,0 +1,28 @@
+public interface NDDJIBALIAH
+{
+	string JCMFDADMGFG();
+
+	void PDMONGPIPCG();
+
+	void HIEEPMPIBJD();
+
+	void FCJANODCMOJ();
+
+	bool MNDOCNPDAIJ(uint BBADBPKMNDA);
+
+	uint FIHBBJAHPIM(uint BBADBPKMNDA);
+
+	void PLHFJANIKPL();
+
+	NKBNNLJBDCN BBEDDENLMAH();
+
+	void AFKBACPDFDO();
+
+	bool EAHDCDDPDIF(uint BBADBPKMNDA);
+
+	void NNMHNLKPCHP();
+
+	void COOBIHKCEOJ(uint BBADBPKMNDA);
+
+	bool KKEACBCCELD(uint BBADBPKMNDA);
+}

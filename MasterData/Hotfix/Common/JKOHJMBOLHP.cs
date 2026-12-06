@@ -1,0 +1,13 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.AfterPlayerStandy)]
+internal class JKOHJMBOLHP : ENBCHGELAGL
+{
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.AfterPlayerStandy;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = KLEKEKBHFIK;
+	}
+}

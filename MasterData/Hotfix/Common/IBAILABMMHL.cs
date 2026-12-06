@@ -1,0 +1,58 @@
+internal class IBAILABMMHL : ICKMNCJKPAF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	protected override void GAPOBKFFBGF()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, GFIIAKJAODC(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected override void IMPKHLNDLBK()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+	}
+
+	public IBAILABMMHL()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Invalid field token*/;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<AAFODGOFJEF>(ICHKEFEMKFB), MLJAAIOBKGA);
+		NABDBLKPDDI();
+	}
+
+	protected void KDDHKNKGMEJ(in AAFODGOFJEF JMOLGKFCLGP, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in JMOLGKFCLGP.NDLNINNCHLP, MLJAAIOBKGA);
+	}
+
+	public AAFODGOFJEF GFIIAKJAODC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new AAFODGOFJEF
+		{
+			NDLNINNCHLP = EECHIOJHMKA(MLJAAIOBKGA)
+		};
+	}
+}

@@ -1,0 +1,94 @@
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class DMKEHEEKOPG : FDGOFKOFJFF
+{
+	private HCMIJCIBPBK LMANJJDFNHP;
+
+	private float GPODLGPMLAP;
+
+	private EDKGAAOPDMA FCCAIMEGIKH;
+
+	private bool OJLEIAEELEK;
+
+	private JLLONHJGFDF LIOHKJBACCJ;
+
+	private Color JANIHFBDKLH;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private ScrollListChild KHONDPMABNB;
+
+	public override void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KHONDPMABNB = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Arrow");
+	}
+
+	public override void PKBKGFGNFBL(JLLONHJGFDF ACCPPFCJFKG, float LMPKNNDBFFF, float GMLNMKJCLGK, float FIKGBNBAOAI = 0f, uint HPDKOOAIGMC = 0u)
+	{
+		GPODLGPMLAP = LMPKNNDBFFF;
+		LIOHKJBACCJ = ACCPPFCJFKG;
+		JANIHFBDKLH = LMANJJDFNHP.PKBKGFGNFBL(ACCPPFCJFKG);
+		IIOABMACGMK.GetComponent<RectTransform>().anchoredPosition = new Vector3(LMPKNNDBFFF * GMLNMKJCLGK, 0f);
+		IIOABMACGMK.SetAsFirstSibling();
+		OJLEIAEELEK = false;
+	}
+
+	public override bool OAOGPANPFKE(float MODBLCHGDBL, JLLONHJGFDF NLKEHCHECCM, JLLONHJGFDF FNAPNAKIOLP)
+	{
+		if (OJLEIAEELEK)
+		{
+			return true;
+		}
+		float num = FCCAIMEGIKH.IAFKLLPAHCM(IIOABMACGMK.GetComponent<RectTransform>().anchoredPosition.x);
+		if (num <= 0f)
+		{
+			FCCAIMEGIKH.AGADOIAMDBP(FOLBOJMDAHA.Miss, JANIHFBDKLH);
+			OJLEIAEELEK = true;
+			LMANJJDFNHP.HHJFKIFEALP(FJLFIANPFOD: false);
+			return true;
+		}
+		if (NLKEHCHECCM != JLLONHJGFDF.None)
+		{
+			FOLBOJMDAHA fOLBOJMDAHA = FCCAIMEGIKH.PJAGBDBADIN(num);
+			if (fOLBOJMDAHA != FOLBOJMDAHA.None)
+			{
+				if (NLKEHCHECCM != LIOHKJBACCJ)
+				{
+					fOLBOJMDAHA = FOLBOJMDAHA.Miss;
+				}
+				FCCAIMEGIKH.AGADOIAMDBP(fOLBOJMDAHA, JANIHFBDKLH);
+				OJLEIAEELEK = true;
+				if (fOLBOJMDAHA != FOLBOJMDAHA.Miss)
+				{
+					AGHHMENBCAK(false);
+				}
+				else
+				{
+					LMANJJDFNHP.HHJFKIFEALP(FJLFIANPFOD: false);
+				}
+			}
+		}
+		return OJLEIAEELEK;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public DMKEHEEKOPG(Transform IIHMKDNGOAA, EDKGAAOPDMA NMMILDIJDLE)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		FCCAIMEGIKH = NMMILDIJDLE;
+		LMANJJDFNHP = new HCMIJCIBPBK(KHONDPMABNB.GHHMGPGKEBD());
+	}
+}

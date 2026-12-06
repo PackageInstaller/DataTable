@@ -1,0 +1,91 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ANLICBIHLBP
+{
+	public class LPBKBBGGBDF
+	{
+		public int NDOEMGDEDKM;
+
+		public uint OJFHDCIPLDE;
+
+		public uint BHGKAMBEHEH;
+
+		public string MHLOMNOAICF;
+
+		public Dictionary<uint, int> DMOJOOPEHGG = new Dictionary<uint, int>();
+
+		public uint KCIDMLFNMGL;
+
+		public uint BDDCAHCDMID;
+
+		public LPBKBBGGBDF(int ALIGLNCNFDA, uint PCHAGOEKBJC, uint ECNNNCPGHBK, string GBDDFPLBLIH, Dictionary<uint, int> KNNDEFFCPJM, uint KHDDEOMFCGO, uint JDDKGCIKGPE)
+		{
+			NDOEMGDEDKM = ALIGLNCNFDA;
+			OJFHDCIPLDE = PCHAGOEKBJC;
+			BHGKAMBEHEH = ECNNNCPGHBK;
+			MHLOMNOAICF = GBDDFPLBLIH;
+			DMOJOOPEHGG = KNNDEFFCPJM;
+			KCIDMLFNMGL = KHDDEOMFCGO;
+			BDDCAHCDMID = JDDKGCIKGPE;
+		}
+	}
+
+	private LPBKBBGGBDF AJPEPFHABLL;
+
+	private int JPDEPHGECAF;
+
+	private string GBDDFPLBLIH;
+
+	private Dictionary<uint, int> KNNDEFFCPJM = new Dictionary<uint, int>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text PIBJCJNBECP;
+
+	private Text ALECGJNLLNK;
+
+	private Image GCLAMIDCKEG;
+
+	public void GGMBBFPLMHH()
+	{
+	}
+
+	public ANLICBIHLBP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		PIBJCJNBECP = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_AttributeName");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	public void PKBKGFGNFBL(LPBKBBGGBDF HDACPPEHJPP)
+	{
+		AJPEPFHABLL = HDACPPEHJPP;
+		JPDEPHGECAF = HDACPPEHJPP.NDOEMGDEDKM;
+		GBDDFPLBLIH = HDACPPEHJPP.MHLOMNOAICF;
+		KNNDEFFCPJM = HDACPPEHJPP.DMOJOOPEHGG;
+		PIBJCJNBECP.text = GBDDFPLBLIH;
+		ALECGJNLLNK.text = $"<color=#f07c3f>{HDACPPEHJPP.BDDCAHCDMID}</color>/{HDACPPEHJPP.KCIDMLFNMGL}";
+		GCLAMIDCKEG.DMDCAAIMKDO(LJCLNCFCLFE.PAFHINJCBPE.get_Item(HDACPPEHJPP.OJFHDCIPLDE * 100 + HDACPPEHJPP.BHGKAMBEHEH));
+	}
+}

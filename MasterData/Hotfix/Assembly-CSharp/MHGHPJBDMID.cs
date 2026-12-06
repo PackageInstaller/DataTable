@@ -1,0 +1,55 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MHGHPJBDMID
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Text ALECGJNLLNK;
+
+	private Image GCLAMIDCKEG;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void EFNODPDPDBH(int INBEPFFJIJG, int CCFNJIAIHMB)
+	{
+		string empty = string.Empty;
+		AGAKLCLLJEN.MEGBENKDIPG(IHIJNGMLPPK: (INBEPFFJIJG != CCFNJIAIHMB) ? $"{INBEPFFJIJG}/{CCFNJIAIHMB}" : $"<color=#ff5e41>{INBEPFFJIJG}</color>/{CCFNJIAIHMB}", EFAOABPGIJN: ALECGJNLLNK);
+	}
+
+	public void MHCBHMHCEJC(string LOFOELMBDBM)
+	{
+		AGAKLCLLJEN.MEGBENKDIPG(DCLHIBHKHKB, LOFOELMBDBM);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public MHGHPJBDMID(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void HACMGHNIMIE(Sprite HJANMMINPGN)
+	{
+		AGAKLCLLJEN.JCDBOJLIDBB(GCLAMIDCKEG, HJANMMINPGN);
+	}
+}

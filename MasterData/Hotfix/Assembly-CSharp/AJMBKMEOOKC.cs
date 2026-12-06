@@ -1,0 +1,84 @@
+using Live2D.Cubism.Core;
+using Live2D.Cubism.Framework.Json;
+using UnityEngine;
+
+public static class AJMBKMEOOKC
+{
+	public static Material OEIHADPIEGK(CubismModel3Json KLEKEKBHFIK, CubismDrawable HIGILGAGLBC)
+	{
+		if (HIGILGAGLBC.NFIBKKDNIBK)
+		{
+			if (HIGILGAGLBC.IEFGMODBAAD)
+			{
+				if (!HIGILGAGLBC.MCJBFOBBBLL)
+				{
+					return IPNENNFONDO.GLDOFMJMKDC;
+				}
+				if (!HIGILGAGLBC.LNAODKMBPJD)
+				{
+					return IPNENNFONDO.DLMFDBNKIGC;
+				}
+				return IPNENNFONDO.ALGBDIKABMI;
+			}
+			if (HIGILGAGLBC.NJDCIEIIACL)
+			{
+				if (!HIGILGAGLBC.MCJBFOBBBLL)
+				{
+					return IPNENNFONDO.EDFIGLBKFBO;
+				}
+				if (!HIGILGAGLBC.LNAODKMBPJD)
+				{
+					return IPNENNFONDO.JCIMOOFGDII;
+				}
+				return IPNENNFONDO.OKAFENKCMBK;
+			}
+			if (!HIGILGAGLBC.MCJBFOBBBLL)
+			{
+				return IPNENNFONDO.PHCEFMIBFLL;
+			}
+			if (!HIGILGAGLBC.LNAODKMBPJD)
+			{
+				return IPNENNFONDO.PGNFJHNJKCE;
+			}
+			return IPNENNFONDO.GJGDAABOLKA;
+		}
+		if (HIGILGAGLBC.IEFGMODBAAD)
+		{
+			if (!HIGILGAGLBC.MCJBFOBBBLL)
+			{
+				return IPNENNFONDO.NAHMEBGNEND;
+			}
+			if (!HIGILGAGLBC.LNAODKMBPJD)
+			{
+				return IPNENNFONDO.HNGKNLEPJDJ;
+			}
+			return IPNENNFONDO.KHFFHJMHAIO;
+		}
+		if (HIGILGAGLBC.NJDCIEIIACL)
+		{
+			if (!HIGILGAGLBC.MCJBFOBBBLL)
+			{
+				return IPNENNFONDO.CMPCEMKFFOG;
+			}
+			if (!HIGILGAGLBC.LNAODKMBPJD)
+			{
+				return IPNENNFONDO.GFKKCDADCIM;
+			}
+			return IPNENNFONDO.MMHHBJGIPIO;
+		}
+		if (!HIGILGAGLBC.MCJBFOBBBLL)
+		{
+			return IPNENNFONDO.HEHPADMAJNL;
+		}
+		if (!HIGILGAGLBC.LNAODKMBPJD)
+		{
+			return IPNENNFONDO.DKNEMONPOIG;
+		}
+		return IPNENNFONDO.ECEBLPEDOPE;
+	}
+
+	public static Texture2D KEJCIPPHBGK(CubismModel3Json KLEKEKBHFIK, CubismDrawable HIGILGAGLBC)
+	{
+		return KLEKEKBHFIK.Textures[HIGILGAGLBC.JAOMCICNOFC];
+	}
+}

@@ -1,0 +1,41 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class KOGHJNPFIIN
+{
+	private KAKHFLBJHIJ NKCJINPHBMI;
+
+	private int GBFDGLCHEBG;
+
+	private Text HKALECDKCIC;
+
+	private GFButton GKALHOKINIG;
+
+	private Action<KOGHJNPFIIN> DHNFEGMMLJC;
+
+	public KAKHFLBJHIJ DDNBCPJIDHG => NKCJINPHBMI;
+
+	public int JGHOMMNALCB => GBFDGLCHEBG;
+
+	public void FDLJOFLLPCM(GameObject BPNAMLNEDMJ)
+	{
+		DHNFEGMMLJC(this);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, KAKHFLBJHIJ OBEHNOOLDJK, Action<KOGHJNPFIIN> FAPMMFAGJFE)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		NKCJINPHBMI = OBEHNOOLDJK;
+		DateTime dateTime = new DateTime(OBEHNOOLDJK.LMPKNNDBFFF, DateTimeKind.Local);
+		HKALECDKCIC.text = $"{dateTime:HH:mm:ss.fff} - {OBEHNOOLDJK.EMMOGKMBEIP}\n{OBEHNOOLDJK.IPOOHDCBDBG}";
+		DHNFEGMMLJC = FAPMMFAGJFE;
+		MHCKECCEIAH.DCCGIKDBLPO(GKALHOKINIG).onClick = FDLJOFLLPCM;
+	}
+
+	public KOGHJNPFIIN(Transform IIHMKDNGOAA)
+	{
+		HKALECDKCIC = IIHMKDNGOAA.Find("GrpName/Text_Name").GetComponent<Text>();
+		GKALHOKINIG = IIHMKDNGOAA.GetComponent<GFButton>();
+	}
+}

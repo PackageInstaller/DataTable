@@ -1,0 +1,40 @@
+public class KPCCOEEHFNO : GEJDDAMFEIB
+{
+	public override bool PEGOFJHGEBN(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN GEEIOAEFEIG)
+	{
+		base.PEGOFJHGEBN(EBMBKEMFICN, GEEIOAEFEIG);
+		if (GEEIOAEFEIG is OCGAJBLMNAC)
+		{
+			(GEEIOAEFEIG as OCGAJBLMNAC).GHJAMLFPGLG = false;
+		}
+		else if (GEEIOAEFEIG is GBKHJPLILON)
+		{
+			(GEEIOAEFEIG as GBKHJPLILON).POADHODGPFC(ALOICNOIAHL.Buff_Imprison, JADBCDLKNMM: true);
+		}
+		return true;
+	}
+
+	public override void EKAPGCHIKMP(bool OAOGNLALFOE)
+	{
+		base.EKAPGCHIKMP(OAOGNLALFOE);
+		for (int i = 0; i < LAFFMDPCCGF.Count; i++)
+		{
+			if (!LAFFMDPCCGF.get_Item(i).LNNLPNAHFGH && LAFFMDPCCGF.get_Item(i).LADEFIDHCGF(this))
+			{
+				JMKLFMHKNJN jMKLFMHKNJN = LAFFMDPCCGF.get_Item(i);
+				if (jMKLFMHKNJN is OCGAJBLMNAC)
+				{
+					(jMKLFMHKNJN as OCGAJBLMNAC).GHJAMLFPGLG = true;
+				}
+				else if (jMKLFMHKNJN is GBKHJPLILON)
+				{
+					(jMKLFMHKNJN as GBKHJPLILON).POADHODGPFC(ALOICNOIAHL.Buff_Imprison, JADBCDLKNMM: false);
+				}
+			}
+		}
+	}
+
+	public override void DBLNKDNPLBF(GECFJGCHJLE JOFKDJEAKKC)
+	{
+	}
+}

@@ -1,0 +1,129 @@
+using System.Collections.Generic;
+using GF2.FixedMath;
+using UnityEngine;
+
+public class JBALOJOONLL : NCNLJOAEJGK
+{
+	public new List<uint> FELNGFMLFCE
+	{
+		get
+		{
+			return GHDOAFABHDG;
+		}
+		set
+		{
+			GHDOAFABHDG = value;
+		}
+	}
+
+	public new uint GPNEDNDNELJ
+	{
+		get
+		{
+			return LFHFFAFCOHB.BJHIGAPDGBP;
+		}
+		set
+		{
+			LFHFFAFCOHB.BJHIGAPDGBP = value;
+		}
+	}
+
+	public override AADCAMIDAFA AADCAMIDAFA
+	{
+		get
+		{
+			return (AADCAMIDAFA)LFHFFAFCOHB.NLCEOGLCJCH;
+		}
+		set
+		{
+			LFHFFAFCOHB.NLCEOGLCJCH = (uint)value;
+		}
+	}
+
+	public new fix64 KLCPEBDGJAM
+	{
+		get
+		{
+			return fix64.MEKONCAOKFG(LFHFFAFCOHB.EIDIBPDDAPG);
+		}
+		set
+		{
+			LFHFFAFCOHB.EIDIBPDDAPG = value.CBIDEENJCIP();
+			BEKHOLNEJPB = MJCJKMEGBBC(KLCPEBDGJAM);
+			IKFEKJOELCN(new Vector3(DNDDFBCEICN.x, value.AEGDKGKFIEC(), DNDDFBCEICN.z));
+		}
+	}
+
+	public new FHOACECHAHK KFKPMFCHDHE => LFHFFAFCOHB;
+
+	public JBALOJOONLL(uint IHCHOJFOAAJ)
+		: base(new FHOACECHAHK
+		{
+			BJHIGAPDGBP = IHCHOJFOAAJ
+		})
+	{
+	}
+
+	public void OMMHKEEBHKC(AADCAMIDAFA PAPJDGEPNMB)
+	{
+		AADCAMIDAFA = AADCAMIDAFA.eNone;
+		CNEGCKGENOM = null;
+	}
+
+	public JBALOJOONLL(ushort OPLDBJMKKKN, ushort FKJKDCHMGEI, float KLCPEBDGJAM)
+		: base(new FHOACECHAHK
+		{
+			BJHIGAPDGBP = OEOECJDKKGM.OOMJHFMKNCA(OPLDBJMKKKN, FKJKDCHMGEI),
+			EIDIBPDDAPG = KLCPEBDGJAM
+		})
+	{
+	}
+
+	public void DDAMACDEMBF(AADCAMIDAFA PAPJDGEPNMB)
+	{
+		AADCAMIDAFA = PAPJDGEPNMB;
+		CNEGCKGENOM = LKPKEOCIFAI.PEIHABGCPJB.GetDataById(LFHFFAFCOHB.NLCEOGLCJCH);
+	}
+
+	public bool LMMAJIHKCJA(AADCAMIDAFA PAPJDGEPNMB)
+	{
+		return (AADCAMIDAFA & PAPJDGEPNMB) != 0;
+	}
+
+	public void DHBJMFAEJDK(JBALOJOONLL JCMPGFFGENB)
+	{
+		if (FELNGFMLFCE != null)
+		{
+			FELNGFMLFCE.Remove(JCMPGFFGENB.GPNEDNDNELJ);
+		}
+		if (JCMPGFFGENB.FELNGFMLFCE != null)
+		{
+			JCMPGFFGENB.FELNGFMLFCE.Remove(GPNEDNDNELJ);
+		}
+	}
+
+	public JBALOJOONLL(FHOACECHAHK KHOENFHDIMN)
+		: base(KHOENFHDIMN.Clone())
+	{
+	}
+
+	public void IJOBAJIJHBL(JBALOJOONLL JCMPGFFGENB)
+	{
+		if (GHDOAFABHDG == null)
+		{
+			GHDOAFABHDG = new List<uint>();
+		}
+		if (!GHDOAFABHDG.Contains(JCMPGFFGENB.GPNEDNDNELJ))
+		{
+			GHDOAFABHDG.Add(JCMPGFFGENB.GPNEDNDNELJ);
+		}
+		if (JCMPGFFGENB.GHDOAFABHDG == null)
+		{
+			JCMPGFFGENB.FELNGFMLFCE = new List<uint>();
+		}
+		if (!JCMPGFFGENB.FELNGFMLFCE.Contains(GPNEDNDNELJ))
+		{
+			JCMPGFFGENB.FELNGFMLFCE.Add(GPNEDNDNELJ);
+		}
+	}
+}

@@ -1,0 +1,84 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class BFIJDBIMNKG
+{
+	private int GBFDGLCHEBG;
+
+	private Action<int> NJGONCHEOBL;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton FFMKONOGMHJ;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private Animator EOBHELMIIEL;
+
+	private Image CKGMOEGALKN;
+
+	private RectTransform GNKBEFFADIE;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void CFHCDPHLFGL(bool IDJOLHPECMD)
+	{
+		GNKBEFFADIE.KJKHOEOBEPE(IDJOLHPECMD);
+	}
+
+	public void LIECKMJFODD(bool FMDHHEJLPML)
+	{
+		HCCCMKBBEIF.KJKHOEOBEPE(FMDHHEJLPML);
+	}
+
+	public void AMMIGFJMANB(bool FMDHHEJLPML)
+	{
+		FFMKONOGMHJ.interactable = FMDHHEJLPML;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		EOBHELMIIEL = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator");
+		CKGMOEGALKN = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_Icon");
+		GNKBEFFADIE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Finish");
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, uint PDFAFCMDPPF, Action<int> PMAGDKFOOJG)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		NJGONCHEOBL = PMAGDKFOOJG;
+		AGGEMAPOHCO dataById = LKPKEOCIFAI.OJCNIEEJMPM.GetDataById(PDFAFCMDPPF);
+		DCLHIBHKHKB.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+		MDMJDHJHNHF dataById2 = LKPKEOCIFAI.GJCANLMIECC.GetDataById(dataById.FEEFMPNHIOM);
+		CKGMOEGALKN.sprite = APCFNMEIDEM.NBGFBKGKBJN(dataById2.HJANMMINPGN + "_S");
+	}
+
+	public BFIJDBIMNKG(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = EMEDFKPNLHK;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void EMEDFKPNLHK(GameObject PJIBLJBPEAO)
+	{
+		NJGONCHEOBL?.Invoke(GBFDGLCHEBG);
+	}
+}

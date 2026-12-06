@@ -1,0 +1,6 @@
+public interface KHFBEKOEODF
+{
+	uint NLCEOGLCJCH { get; }
+
+	void DGFCIHCNDKP(FNJFJGIKAEC CKALBFGLGDL, uint JGCALJFDFKO);
+}

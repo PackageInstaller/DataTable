@@ -1,0 +1,28 @@
+public sealed class OHMJMDBOOPB
+{
+	public readonly EKLDBCMGOCA LJGBNPFFJDM;
+
+	public readonly string LPKNPCOLKDJ;
+
+	public readonly string FDGEILFLDCM;
+
+	public readonly bool OGNFNGDKPNI;
+
+	public OHMJMDBOOPB(EKLDBCMGOCA KDIAENFNHGN, string LJOKKHADJFE, string DKMPBDOFJNA)
+		: this(KDIAENFNHGN, LJOKKHADJFE, DKMPBDOFJNA, LEMELAIJBEP: false)
+	{
+	}
+
+	public OHMJMDBOOPB(EKLDBCMGOCA KDIAENFNHGN, string LJOKKHADJFE, string DKMPBDOFJNA, bool LEMELAIJBEP)
+	{
+		LJGBNPFFJDM = KDIAENFNHGN;
+		LPKNPCOLKDJ = LJOKKHADJFE ?? string.Empty;
+		FDGEILFLDCM = DKMPBDOFJNA ?? string.Empty;
+		OGNFNGDKPNI = LEMELAIJBEP;
+	}
+
+	public override string ToString()
+	{
+		return $"[{LJGBNPFFJDM}] {LPKNPCOLKDJ}: {FDGEILFLDCM}";
+	}
+}

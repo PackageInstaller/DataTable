@@ -1,0 +1,10 @@
+public struct POHNHCACHAN
+{
+	public PEJFKKHLDJH NDLNINNCHLP;
+
+	public int DJHEBHLKHIE;
+
+	public int PNFHGFAJOBE;
+
+	public OGLGGHCHOLG GLDMCENFFDD;
+}

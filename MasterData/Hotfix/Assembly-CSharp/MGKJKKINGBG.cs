@@ -1,0 +1,47 @@
+using System.Runtime.CompilerServices;
+
+[NLAINGLDMNF]
+public sealed class MGKJKKINGBG
+{
+	[CompilerGenerated]
+	private JFDBAGBNMJG AAPILNJNBDH__BackingField;
+
+	private JFDBAGBNMJG FNDODFGGIBN
+	{
+		[CompilerGenerated]
+		get
+		{
+			return AAPILNJNBDH__BackingField;
+		}
+		[CompilerGenerated]
+		set
+		{
+			AAPILNJNBDH__BackingField = value;
+		}
+	}
+
+	public float NCHEFFOMKFH => FNDODFGGIBN.NCHEFFOMKFH;
+
+	public float JGPDBMAKINA => FNDODFGGIBN.JGPDBMAKINA;
+
+	public float EFEBJJFDBAE => FNDODFGGIBN.EFEBJJFDBAE;
+
+	public float BPJDPLNGPMN => FNDODFGGIBN.BPJDPLNGPMN;
+
+	public float PPMMJDNBLCM => FNDODFGGIBN.PPMMJDNBLCM;
+
+	private void GGMBBFPLMHH(JJJEONFDBOC MNIJCHDOADL)
+	{
+		CFJCDKOALEN(MNIJCHDOADL);
+	}
+
+	public MGKJKKINGBG(JJJEONFDBOC MNIJCHDOADL)
+	{
+		GGMBBFPLMHH(MNIJCHDOADL);
+	}
+
+	internal void CFJCDKOALEN(JJJEONFDBOC MNIJCHDOADL)
+	{
+		FNDODFGGIBN = MNIJCHDOADL.BKKHEHABGDE;
+	}
+}

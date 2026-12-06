@@ -1,0 +1,57 @@
+using System;
+
+public sealed class MIOFECPAKJO
+{
+	private readonly KBCLJHDKIED PIDHGGOMHGJ;
+
+	private readonly Func<DEADNLFFIOM, DEADNLFFIOM> EEDKLIACOOG;
+
+	public MIOFECPAKJO(KBCLJHDKIED DCJFJOAAIHB, Func<DEADNLFFIOM, DEADNLFFIOM> CDAPOPBOBJD)
+	{
+		PIDHGGOMHGJ = DCJFJOAAIHB;
+		EEDKLIACOOG = CDAPOPBOBJD;
+	}
+
+	public DEADNLFFIOM HJCKBFPMAIA(JODOAFIJDNH.NCNPNDHFIFO.JHDGAIGLBCA CBJNHMPKKCN)
+	{
+		if (PIDHGGOMHGJ == null || EEDKLIACOOG == null || CBJNHMPKKCN == null)
+		{
+			AEPOKFJNPED.IICDOJCGMGG("coordinator-not-ready", CBJNHMPKKCN?.HDEKOGOEOCI ?? 0, 0u, 0u, 0u);
+			return default;
+		}
+		DEADNLFFIOM arg = PIDHGGOMHGJ.PDCAJCBDDCF(CBJNHMPKKCN);
+		if (arg.DECAHODEMEC == 0)
+		{
+			return default;
+		}
+		return EEDKLIACOOG(arg);
+	}
+
+	public DEADNLFFIOM LEIKLFHEBHM(LHCJKDJHBAK LKLPMOHMOJM)
+	{
+		if (PIDHGGOMHGJ == null || EEDKLIACOOG == null || LKLPMOHMOJM == null)
+		{
+			return default;
+		}
+		DEADNLFFIOM arg = PIDHGGOMHGJ.JFMAPGICGJO(LKLPMOHMOJM);
+		if (arg.DECAHODEMEC == 0)
+		{
+			return default;
+		}
+		return EEDKLIACOOG(arg);
+	}
+
+	public DEADNLFFIOM HPMPLCIELMA(BDFDGNJJJBG BPNAMLNEDMJ)
+	{
+		if (PIDHGGOMHGJ == null || EEDKLIACOOG == null || BPNAMLNEDMJ == null)
+		{
+			return default;
+		}
+		DEADNLFFIOM arg = PIDHGGOMHGJ.LFOMGJEEDMB(BPNAMLNEDMJ);
+		if (arg.DECAHODEMEC == 0)
+		{
+			return default;
+		}
+		return EEDKLIACOOG(arg);
+	}
+}

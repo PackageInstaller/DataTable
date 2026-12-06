@@ -1,0 +1,93 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class CIIKCFODJOA
+{
+	public uint CLJKOPMDEHI;
+
+	private Action<uint> HIOBIEBDPIH;
+
+	public bool GFDABLKFBKG;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton MNLLDDHNFKE;
+
+	private Image JLAOPHIJGLJ;
+
+	private Image MCLCEDOAKLC;
+
+	private Animator LNGJHLAEDEG;
+
+	public void MBKJMCHIMMD(uint CLJKOPMDEHI, List<GDFEHAAFFIP> KLCBNCGKNPH)
+	{
+		this.CLJKOPMDEHI = CLJKOPMDEHI;
+		string dODKGCADFJN = LKPKEOCIFAI.AEICMOJFLEH.GetDataById(CLJKOPMDEHI).GPCAEFFCAME;
+		JLAOPHIJGLJ.sprite = APCFNMEIDEM.FMDKIMCMDMB(dODKGCADFJN);
+		Sprite sprite = GDFEHAAFFIP.AECBCEFGCJB(KLCBNCGKNPH);
+		if (sprite == null)
+		{
+			MCLCEDOAKLC.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+		else
+		{
+			MCLCEDOAKLC.KJKHOEOBEPE(JLDANEKNAAH: true);
+			MCLCEDOAKLC.sprite = sprite;
+		}
+		MHCKECCEIAH.DCCGIKDBLPO(MNLLDDHNFKE).onClick = LFOBCGNGCPB;
+		NKKEJDKGIKJ(BBIDFCCAKMM: false);
+	}
+
+	public void AICCGIJDKBF()
+	{
+		CLJKOPMDEHI = 0u;
+		MHCKECCEIAH.DCCGIKDBLPO(MNLLDDHNFKE).onClick = LFOBCGNGCPB;
+		NKKEJDKGIKJ(BBIDFCCAKMM: false);
+	}
+
+	public void NKKEJDKGIKJ(bool BBIDFCCAKMM)
+	{
+		GFDABLKFBKG = BBIDFCCAKMM;
+		MNLLDDHNFKE.interactable = !BBIDFCCAKMM;
+	}
+
+	public CIIKCFODJOA(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void BBMFFFNGJKJ(Action<uint> FAPMMFAGJFE)
+	{
+		HIOBIEBDPIH = FAPMMFAGJFE;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void LFOBCGNGCPB(GameObject PJIBLJBPEAO)
+	{
+		HIOBIEBDPIH?.Invoke(CLJKOPMDEHI);
+		NKKEJDKGIKJ(BBIDFCCAKMM: true);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		MNLLDDHNFKE = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ESOutsideLeftNPCTabItem");
+		JLAOPHIJGLJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Avatar");
+		MCLCEDOAKLC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_State");
+		LNGJHLAEDEG = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_ESOutsideLeftNPCTabItem");
+	}
+}

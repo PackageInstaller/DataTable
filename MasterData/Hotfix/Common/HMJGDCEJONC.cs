@@ -1,0 +1,41 @@
+using System.ComponentModel;
+
+public enum HMJGDCEJONC
+{
+	[Description("未指定")]
+	Nothing,
+	[Description("BuffTrigger,移动*前*")]
+	Buff_MoveStart,
+	[Description("BuffTrigger,移动*后*")]
+	Buff_MoveEnd,
+	[Description("BuffTrigger,属性变化")]
+	Buff_AttributeChange,
+	[Description("BuffTrigger,位移后")]
+	Buff_DisplacementOver,
+	[Description("BuffTrigger,通用判定")]
+	Buff_StandardResultTrigger,
+	[Description("BuffTrigger,Lifetime判定")]
+	Buff_LifetimeTrigger,
+	[Description("BuffTrigger,清除法术场")]
+	Buff_MagicFieldClear,
+	[Description("BuffTrigger,技能前")]
+	Buff_BeforeAbility,
+	[Description("BuffTrigger,技能后")]
+	Buff_AfterAbility,
+	[Description("光环,目标检测")]
+	Buff_Aura_TargetCheck,
+	[Description("技能,主动技能索敌-目标检测")]
+	Ability_TargetSeekManual,
+	[Description("技能,被动技能索敌-目标检测")]
+	Ability_TargetSeekPassive,
+	[Description("技能,释放检测")]
+	Ability_ReleaseCheck,
+	[Description("技能,群体传送检测")]
+	Ability_MassTransmitCheck,
+	[Description("技能,子技能索敌检测")]
+	Ability_SubTargetCheck,
+	[Description("技能,拆分子技能重新索敌检测")]
+	Ability_SubReseekCheck,
+	[Description("技能,元素抵抗检测")]
+	Ability_ElementRestraintCheck
+}

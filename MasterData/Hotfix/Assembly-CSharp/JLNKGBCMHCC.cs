@@ -1,0 +1,24 @@
+public class JLNKGBCMHCC : NIDNNLOIEEE
+{
+	private JEHKGONBNID PJJNOGMNMOP;
+
+	private bool GGPCNLGBNII;
+
+	internal NOIBENINIII GIHKAGKCKEL => DNCPDCJEAIG;
+
+	public override void LPGHBBNLIFA()
+	{
+		GGPCNLGBNII = true;
+		PJJNOGMNMOP = PMOPOAMOAHO.KKEFBKJAOGA<JEHKGONBNID>();
+		PJJNOGMNMOP.KDKIIMDDIBM(this);
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		if (GGPCNLGBNII)
+		{
+			PJJNOGMNMOP.BBLFBNKGGFJ(this);
+			GGPCNLGBNII = false;
+		}
+	}
+}

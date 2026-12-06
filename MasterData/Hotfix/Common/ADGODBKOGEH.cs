@@ -1,0 +1,4 @@
+public struct ADGODBKOGEH
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+}

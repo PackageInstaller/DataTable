@@ -1,0 +1,8 @@
+public class MCJIKBHLHAG : global::MFLGONJEEMC<MCJIKBHLHAG>
+{
+	public int GDLNKFFCNBG;
+
+	public MNJLKHBHPEM KFBBKDNAHNC;
+
+	public string CPKOGBNCJDD;
+}

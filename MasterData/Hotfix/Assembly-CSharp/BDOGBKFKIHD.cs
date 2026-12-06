@@ -1,0 +1,6 @@
+public interface BDOGBKFKIHD
+{
+	void EIFBGCJNDIM();
+
+	void JNEBBBIFBPC(IKCHAJCEOOO IEELGIJIDAL);
+}

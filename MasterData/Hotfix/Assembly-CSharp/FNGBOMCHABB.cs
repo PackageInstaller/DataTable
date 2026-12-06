@@ -1,0 +1,15 @@
+using UnityEngine;
+
+public class FNGBOMCHABB : OJGDKOKJOID
+{
+	public Vector3 IEELGIJIDAL;
+
+	public float DAGHOHFIBLA;
+
+	public FNGBOMCHABB(FOLIEOFGDCF EHOLHANNPBI, Vector3 IEELGIJIDAL, float DAGHOHFIBLA)
+		: base(EHOLHANNPBI, 0L)
+	{
+		this.IEELGIJIDAL = IEELGIJIDAL;
+		this.DAGHOHFIBLA = DAGHOHFIBLA;
+	}
+}

@@ -1,0 +1,4 @@
+public interface FFCCGHAGEKC
+{
+	FPFBJGCLBPG CDGGDJDCKMG();
+}

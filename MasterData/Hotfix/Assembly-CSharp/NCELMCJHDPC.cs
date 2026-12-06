@@ -1,0 +1,100 @@
+using UnityEngine;
+
+public class NCELMCJHDPC : GFPKAOMCCAD
+{
+	private const uint GMCFAAIPCJA = 300u;
+
+	private const float DENAHLBAGDJ = 0.01f;
+
+	private readonly uint GCAIIMGBMON;
+
+	private NOIBENINIII IHNKOAFPCKP;
+
+	private uint DHDNPNICODJ;
+
+	private bool EGJLELJDHGG;
+
+	private void IPEPGACBKIL()
+	{
+		NOIBENINIII iHNKOAFPCKP = IHNKOAFPCKP;
+		BECJHPDJKJM();
+		IHNKOAFPCKP = null;
+		DHDNPNICODJ = 0u;
+		MFEEOGCJDIG.PDGGADDEDAF(iHNKOAFPCKP);
+	}
+
+	private void CMJIPPFFOHB(uint JJHIEGJDPCP, bool DMABCFMOFHP)
+	{
+		if (EGJLELJDHGG && JJHIEGJDPCP == DHDNPNICODJ)
+		{
+			IPEPGACBKIL();
+		}
+	}
+
+	public NCELMCJHDPC(uint PGPFCHNMCGD)
+	{
+		GCAIIMGBMON = PGPFCHNMCGD;
+	}
+
+	public override void FIGBNJFFPAI(NOIBENINIII NOIDFEFDALM, NOIBENINIII OLIOHPIGCIM)
+	{
+		if (NOIDFEFDALM == null || NOIDFEFDALM != IHNKOAFPCKP)
+		{
+			return;
+		}
+		if (MFEEOGCJDIG.HBLBGNMHDND(DHDNPNICODJ))
+		{
+			if (!EGJLELJDHGG)
+			{
+				MFEEOGCJDIG.PBPDEONDEFH += CMJIPPFFOHB;
+				EGJLELJDHGG = true;
+			}
+		}
+		else
+		{
+			IPEPGACBKIL();
+		}
+	}
+
+	public override void HLJJBFMFKNL(NOIBENINIII NOIDFEFDALM, NOIBENINIII OLIOHPIGCIM)
+	{
+		if (NOIDFEFDALM != null && NOIDFEFDALM == IHNKOAFPCKP && MFEEOGCJDIG.HBLBGNMHDND(DHDNPNICODJ))
+		{
+			return;
+		}
+		BECJHPDJKJM();
+		if (NOIDFEFDALM == null)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("[Softwall] Cannot register: interaction entity is null");
+			return;
+		}
+		if (OLIOHPIGCIM == null)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC($"[Softwall] Cannot register entity={NOIDFEFDALM.DECAHODEMEC}: holder is null");
+			return;
+		}
+		BNLDIHEGMIB bNLDIHEGMIB = NOIDFEFDALM.CAOAEDFGECI?.FJABCJPEOOM();
+		if (!(bNLDIHEGMIB is KBKAGNHHHOB kBKAGNHHHOB))
+		{
+			string text = ((bNLDIHEGMIB == null) ? "null" : bNLDIHEGMIB.GetType().Name);
+			ICGIBJMKKJL.HCACLDKOOCC($"[Softwall] Cannot register entity={NOIDFEFDALM.DECAHODEMEC}: " + "auto trigger shape must be Box, actual=" + text);
+			return;
+		}
+		uint num = ((GCAIIMGBMON == 0) ? 300u : GCAIIMGBMON);
+		if (MFEEOGCJDIG.OHABDMHGPGM(NOIDFEFDALM, NOIDFEFDALM.DECAHODEMEC, kBKAGNHHHOB.LLNFIDOBHCG, kBKAGNHHHOB.MBBACMGANGM, kBKAGNHHHOB.KBMNHHOBIIA, kBKAGNHHHOB.MBBACMGANGM * Vector3.back, (float)num * 0.01f))
+		{
+			PDOCNHDPILG.JNOJPPPBCKA(HOMJKCMHFCE.OEFJKLGKDEC(2009049));
+			IHNKOAFPCKP = NOIDFEFDALM;
+			DHDNPNICODJ = NOIDFEFDALM.DECAHODEMEC;
+		}
+	}
+
+	private void BECJHPDJKJM()
+	{
+		if (EGJLELJDHGG)
+		{
+			MFEEOGCJDIG.PBPDEONDEFH -= CMJIPPFFOHB;
+			EGJLELJDHGG = false;
+		}
+	}
+}

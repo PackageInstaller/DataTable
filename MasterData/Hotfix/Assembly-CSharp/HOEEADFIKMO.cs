@@ -1,0 +1,90 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class HOEEADFIKMO
+{
+	public int COACHGFPJNP;
+
+	public MHJIIPMGNOD.NJCKIIOFOJA JPCDKDEOKMG;
+
+	private List<MJHJCPICCOD> FFFBGLPLHOB = new List<MJHJCPICCOD>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text AMFPGGLMNAH;
+
+	private RectTransform GMJGMENDLDL;
+
+	private RectTransform KKMMGECEJFO;
+
+	private ScrollListChild FAALMOIFKAC;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		AMFPGGLMNAH = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Progress");
+		GMJGMENDLDL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Finished");
+		KKMMGECEJFO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_NotFinished");
+		FAALMOIFKAC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Content");
+	}
+
+	private void CGIKDAHDDOK()
+	{
+		if (JPCDKDEOKMG == null)
+		{
+			return;
+		}
+		int num = 0;
+		for (int i = 0; i < JPCDKDEOKMG.POCKFCPFDKL.Count; i++)
+		{
+			MJHJCPICCOD mJHJCPICCOD;
+			if (num < FFFBGLPLHOB.Count)
+			{
+				mJHJCPICCOD = FFFBGLPLHOB.get_Item(num);
+			}
+			else
+			{
+				mJHJCPICCOD = new MJHJCPICCOD(FAALMOIFKAC.GHHMGPGKEBD());
+				FFFBGLPLHOB.Add(mJHJCPICCOD);
+			}
+			mJHJCPICCOD.HOODHEPCCMM.KJKHOEOBEPE(JLDANEKNAAH: true);
+			mJHJCPICCOD.OEFDOBHINHI(JPCDKDEOKMG.POCKFCPFDKL.get_Item(i).Item1, (int)JPCDKDEOKMG.POCKFCPFDKL.get_Item(i).Item2, 0L);
+			mJHJCPICCOD.FJMNGEOGJKF(JPCDKDEOKMG.DCNCKLOKFJM == PNJFNFMIEAA.Received);
+			num++;
+		}
+		for (int j = num; j < FFFBGLPLHOB.Count; j++)
+		{
+			FFFBGLPLHOB.get_Item(j).HOODHEPCCMM.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	public void PKBKGFGNFBL(MHJIIPMGNOD.NJCKIIOFOJA DMLAAAJAFLL, int JFDBEBMJNEE)
+	{
+		JPCDKDEOKMG = DMLAAAJAFLL;
+		COACHGFPJNP = JFDBEBMJNEE;
+		AMFPGGLMNAH.text = DMLAAAJAFLL.FFJNBOFAEKN.ToString();
+		CGIKDAHDDOK();
+		GMJGMENDLDL.KJKHOEOBEPE(DMLAAAJAFLL.DCNCKLOKFJM == PNJFNFMIEAA.Received);
+		KKMMGECEJFO.KJKHOEOBEPE(DMLAAAJAFLL.DCNCKLOKFJM != PNJFNFMIEAA.Received);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		FFFBGLPLHOB.Clear();
+	}
+
+	public HOEEADFIKMO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

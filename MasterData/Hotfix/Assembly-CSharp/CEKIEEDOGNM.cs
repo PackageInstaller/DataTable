@@ -1,0 +1,12 @@
+public class CEKIEEDOGNM
+{
+	public uint FIPHOADBMOM;
+
+	public uint LBLMIEAAGLH;
+
+	public CEKIEEDOGNM(uint FIPHOADBMOM, uint LBLMIEAAGLH = 0u)
+	{
+		this.FIPHOADBMOM = FIPHOADBMOM;
+		this.LBLMIEAAGLH = LBLMIEAAGLH;
+	}
+}

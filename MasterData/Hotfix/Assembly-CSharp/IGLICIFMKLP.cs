@@ -1,0 +1,51 @@
+using System.Collections.Generic;
+
+public abstract class IGLICIFMKLP : FMABEJIKOKB
+{
+	private Queue<JHBBJCFBLBE> DILHLAJGMPK = new Queue<JHBBJCFBLBE>(10);
+
+	private BDMBBEEBBJP AGFOOEIJDHF;
+
+	protected abstract void HPEMFOAJBLD(in JHBBJCFBLBE BECKALBDEEP);
+
+	public override void Destroy()
+	{
+	}
+
+	public void IBFNLPOKECA()
+	{
+		if (PHNLOGKCBPB(AGFOOEIJDHF))
+		{
+			while (DILHLAJGMPK.Count > 0)
+			{
+				EMIKGICIHGB(DILHLAJGMPK.Dequeue());
+			}
+		}
+	}
+
+	protected abstract bool PHNLOGKCBPB(BDMBBEEBBJP LHNLBNABPBD);
+
+	private void EMIKGICIHGB(in JHBBJCFBLBE IPGDKGJKDNO)
+	{
+		AGFOOEIJDHF?.IKGMFACKCPA(IPGDKGJKDNO);
+		HPEMFOAJBLD(in IPGDKGJKDNO);
+	}
+
+	public void DGFCIHCNDKP(JHBBJCFBLBE BECKALBDEEP)
+	{
+		if (!PHNLOGKCBPB(AGFOOEIJDHF))
+		{
+			DILHLAJGMPK.Enqueue(BECKALBDEEP);
+		}
+		else
+		{
+			EMIKGICIHGB(in BECKALBDEEP);
+		}
+	}
+
+	public IGLICIFMKLP(BDMBBEEBBJP AGFOOEIJDHF)
+		: base(AGFOOEIJDHF)
+	{
+		this.AGFOOEIJDHF = AGFOOEIJDHF;
+	}
+}

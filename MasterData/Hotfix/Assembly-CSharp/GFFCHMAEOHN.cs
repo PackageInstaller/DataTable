@@ -1,0 +1,101 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using DarKov.UI;
+
+public class GFFCHMAEOHN
+{
+	private List<HAJKBPMKPKJ> EDFKFPJJBOJ = new List<HAJKBPMKPKJ>();
+
+	[CompilerGenerated]
+	private JBODJLHCNFH DEKIGMMHGHL__BackingField;
+
+	public HLOHGNEAHAE PEAIGMPFDGG = new HLOHGNEAHAE();
+
+	public HLOHGNEAHAE OODCCLHLLDB = new HLOHGNEAHAE();
+
+	public HLOHGNEAHAE HCLBICOLKMD = new HLOHGNEAHAE();
+
+	public HLOHGNEAHAE PNOFHEFECGJ = new HLOHGNEAHAE();
+
+	public HLOHGNEAHAE GBHFGKAMBBJ = new HLOHGNEAHAE();
+
+	public global::OCKAAAOJGID<bool> KEDDPOHKGFM = new global::OCKAAAOJGID<bool>();
+
+	public global::OCKAAAOJGID<int> OKGMJMEAHMA = new global::OCKAAAOJGID<int>();
+
+	public global::OCKAAAOJGID<int> NIFLFOPOOHJ = new global::OCKAAAOJGID<int>();
+
+	public HLOHGNEAHAE CIGAGECMLDK = new HLOHGNEAHAE();
+
+	public HLOHGNEAHAE CEHJBDPDJEI = new HLOHGNEAHAE();
+
+	public JBODJLHCNFH BPBACJBNDOC
+	{
+		[CompilerGenerated]
+		get
+		{
+			return DEKIGMMHGHL__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			DEKIGMMHGHL__BackingField = value;
+		}
+	}
+
+	public GFFCHMAEOHN(JBODJLHCNFH AEFCCAMELOB)
+	{
+		BPBACJBNDOC = AEFCCAMELOB;
+	}
+
+	public void DEOLKPJOOIJ()
+	{
+		NOMDIEAKHHJ();
+		PHLALMOHEID.NJDAHKKCOKB.AGKLHECLKBL.IANCPPGHFHE.LMKMNBDLBCD();
+	}
+
+	public void IDMAGCDBKKM(HAJKBPMKPKJ GHPPLLDMHCB)
+	{
+		EDFKFPJJBOJ.Add(GHPPLLDMHCB);
+	}
+
+	public void NOMDIEAKHHJ()
+	{
+		DarKovCursor.DPFEIGDGFFM(GKOADLMBFME.NOPFLPNGAED);
+	}
+
+	public void DOENLBCANNI()
+	{
+		DarKovCursor.DPFEIGDGFFM(GKOADLMBFME.GNLLPPJPLIH);
+	}
+
+	public void LNCDEKOHHLL()
+	{
+		PHLALMOHEID.NJDAHKKCOKB?.BLMJNLLLNMN?.AELOGIDHABA?.FNFLFEOBEIH();
+		DarKovCursor.OCFCFLOIGBC(GKOADLMBFME.NOPFLPNGAED, HKELMGOHKCH.Projectile);
+	}
+
+	public void FMCMKNOCGBK()
+	{
+		foreach (HAJKBPMKPKJ item in EDFKFPJJBOJ)
+		{
+			BPBACJBNDOC.LMLJCKHHONP(item);
+		}
+		EDFKFPJJBOJ.Clear();
+	}
+
+	public void KAJIBKDNBIH()
+	{
+		DarKovCursor.OCFCFLOIGBC(GKOADLMBFME.GNLLPPJPLIH, HKELMGOHKCH.Skill);
+		PMNDGJJMIOH pMNDGJJMIOH = PHLALMOHEID.NJDAHKKCOKB;
+		if (pMNDGJJMIOH != null && pMNDGJJMIOH.AGKLHECLKBL.HPMHAMDGPII.JMPFMEIHELG.HMJGALHBBFB("Throwing"))
+		{
+			NBIPMHACBMG<JKEHMLGBPME>();
+		}
+	}
+
+	public void NBIPMHACBMG<T>() where T : LNMHJAHPIAE
+	{
+		PHLALMOHEID.NJDAHKKCOKB.BLMJNLLLNMN.FFOCAOLDBKN<T>();
+	}
+}

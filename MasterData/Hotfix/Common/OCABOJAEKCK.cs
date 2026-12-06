@@ -1,0 +1,4 @@
+public struct OCABOJAEKCK
+{
+	public AGIBMIDMDIN NDLNINNCHLP;
+}

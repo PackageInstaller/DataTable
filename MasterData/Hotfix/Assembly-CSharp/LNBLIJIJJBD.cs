@@ -1,0 +1,38 @@
+using System;
+
+public sealed class LNBLIJIJJBD : GLADPLIGBDG
+{
+	private readonly uint IFIAOCGNNBN;
+
+	public override CNEANJAGBHH PGLFKGMIOIB => CNEANJAGBHH.OnUseActiveSkill;
+
+	protected override void FLDFEHBAFLL()
+	{
+		if (DNCPDCJEAIG.GPOLBJDHLIF != null)
+		{
+			DNCPDCJEAIG.GPOLBJDHLIF.OCMHLGIACHH.BKLNOBHICGJ(ANJGKMPLKFM);
+		}
+	}
+
+	private void ANJGKMPLKFM(uint CMIJCFHPPEM)
+	{
+		if (IFIAOCGNNBN == 0 || CMIJCFHPPEM == IFIAOCGNNBN)
+		{
+			GCCONEJODBG();
+		}
+	}
+
+	protected override void NNHHLNDPHAK()
+	{
+		if (DNCPDCJEAIG != null && DNCPDCJEAIG.GPOLBJDHLIF != null)
+		{
+			DNCPDCJEAIG.GPOLBJDHLIF.OCMHLGIACHH.MODICEEOPPK(ANJGKMPLKFM);
+		}
+	}
+
+	public LNBLIJIJJBD(uint CMIJCFHPPEM, Action JJKNCOLEFOO)
+		: base(JJKNCOLEFOO)
+	{
+		IFIAOCGNNBN = CMIJCFHPPEM;
+	}
+}

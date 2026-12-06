@@ -1,0 +1,14 @@
+public struct ILNONPNIBLJ
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public FDJMDPPFKLB CKMOOEIOOKK;
+
+	public OGLGGHCHOLG AMJHBMLOHAO;
+
+	public int GMBPJCHPLHC;
+
+	public int CDCHFHACGEO;
+
+	public bool IMKDPPKBDJM;
+}

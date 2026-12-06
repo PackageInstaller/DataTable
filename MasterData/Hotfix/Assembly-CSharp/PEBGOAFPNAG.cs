@@ -1,0 +1,52 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PEBGOAFPNAG
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ALECGJNLLNK;
+
+	private GFButton EGHPJGJPDNN;
+
+	private Image GCLAMIDCKEG;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		EGHPJGJPDNN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ESFormationMainChrAttributeItem");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	private void MMMGBALJILN(GameObject PJIBLJBPEAO)
+	{
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIESOutsideChrStateDialog);
+	}
+
+	public PEBGOAFPNAG(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(EGHPJGJPDNN).onClick = MMMGBALJILN;
+	}
+
+	public void PKBKGFGNFBL(IDJMPNOMEDE EFKLPICPEEE)
+	{
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.GPGMEIDMOBK(EFKLPICPEEE.HJANMMINPGN);
+		ALECGJNLLNK.text = Singleton<MHJIIPMGNOD>.Instance.JIFIKPFAHFG((KPNIDJECOML)EFKLPICPEEE.IHCHOJFOAAJ);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

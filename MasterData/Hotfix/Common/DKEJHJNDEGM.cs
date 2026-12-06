@@ -1,0 +1,35 @@
+public static class DKEJHJNDEGM
+{
+	public static bool BBAGJIDGKCG(this NBMLPMNPIMG NDPIFLALGMI, out FPLPDJEAEKI JEKCOIINPOA)
+	{
+		if (NDPIFLALGMI.BMNIEEOHEIA == NBMLPMNPIMG.CAMKOECMOKG.NPCEnemyGroupTarget)
+		{
+			JEKCOIINPOA = NDPIFLALGMI.ODFENAKCOAF;
+			return true;
+		}
+		JEKCOIINPOA = null;
+		return false;
+	}
+
+	public static bool BBAGJIDGKCG(this NBMLPMNPIMG NDPIFLALGMI, out MBEGCDDEMGL KGDAFAKLEBI)
+	{
+		if (NDPIFLALGMI.BMNIEEOHEIA == NBMLPMNPIMG.CAMKOECMOKG.GridGroupSpecialTarget)
+		{
+			KGDAFAKLEBI = NDPIFLALGMI.OONDDKPCABO;
+			return true;
+		}
+		KGDAFAKLEBI = null;
+		return false;
+	}
+
+	public static bool BBAGJIDGKCG(this NBMLPMNPIMG NDPIFLALGMI, out NPMMDLALJLL AAONILLNMLB)
+	{
+		if (NDPIFLALGMI.BMNIEEOHEIA == NBMLPMNPIMG.CAMKOECMOKG.BattleGridAITagSpecialTarget)
+		{
+			AAONILLNMLB = NDPIFLALGMI.JGEOMIMFECF;
+			return true;
+		}
+		AAONILLNMLB = null;
+		return false;
+	}
+}

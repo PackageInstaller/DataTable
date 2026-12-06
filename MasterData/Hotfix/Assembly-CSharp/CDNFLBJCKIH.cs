@@ -1,0 +1,64 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class CDNFLBJCKIH
+{
+	private DOJMNCEFIOO AHIJDPKOADO;
+
+	private double IMBDBDFDNLH;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Text ALECGJNLLNK;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void EDLBKDIJAIJ(DOJMNCEFIOO DMLAAAJAFLL, double IMBDBDFDNLH, int MLIFPOFBLAD)
+	{
+		if (DMLAAAJAFLL != null && IMBDBDFDNLH > 0.0)
+		{
+			AHIJDPKOADO = DMLAAAJAFLL;
+			this.IMBDBDFDNLH = IMBDBDFDNLH;
+			DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(MLIFPOFBLAD);
+			string empty = string.Empty;
+			empty = ((AHIJDPKOADO.PEHPKKFOKGN != 2) ? $"{IMBDBDFDNLH:F2}" : MHCKECCEIAH.BJCPODKDEGO((int)IMBDBDFDNLH, 2));
+			if (AHIJDPKOADO.MGAHHAMNLIM == "max_ap")
+			{
+				float num = DHCBOKOAOOE.GLGLPCFINIF((int)IMBDBDFDNLH);
+				empty = $"{num:F0}";
+			}
+			ALECGJNLLNK.text = empty;
+			IIOABMACGMK.KJKHOEOBEPE(JLDANEKNAAH: true);
+		}
+		else
+		{
+			AHIJDPKOADO = null;
+			IIOABMACGMK.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	public CDNFLBJCKIH(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

@@ -1,0 +1,21 @@
+internal enum IDCAHBEHAJO : byte
+{
+	Const,
+	Add,
+	Sub,
+	Mul,
+	Div,
+	Call0,
+	Call1,
+	Call2,
+	Call3,
+	Neg,
+	Gt,
+	Ge,
+	Lt,
+	Le,
+	Eq,
+	And,
+	Or,
+	Ret
+}

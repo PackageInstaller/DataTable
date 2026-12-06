@@ -1,0 +1,118 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LAPLDLINECG
+{
+	private GameObject BPNAMLNEDMJ;
+
+	public bool KJGDJCAJPIL;
+
+	private FPPBKMKHCGN HBFHKNDGEBD;
+
+	private KMNDPCDJMGO CPBNHCPFLKH;
+
+	private float CCFNJIAIHMB;
+
+	private int EBNJMDDGBAN = -1;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator KNLOEPNJDIK;
+
+	private Text ALECGJNLLNK;
+
+	private Image HBIICEPNCLH;
+
+	private DZUpdateTipsPos AGKNLCJJPDD;
+
+	public LAPLDLINECG()
+	{
+		CPBNHCPFLKH = new KMNDPCDJMGO(CMMIDOMAAOA, MGFJHNBEONN, JHFEEBBFFAK);
+	}
+
+	public void BIPHEMFGAFD(GameObject FPCBBCBABEO, Transform NMMILDIJDLE)
+	{
+		BPNAMLNEDMJ = Object.Instantiate(FPCBBCBABEO, NMMILDIJDLE);
+		CABFAEFNFJI(BPNAMLNEDMJ.transform);
+	}
+
+	public void PIHKNKOGBBH(FPPBKMKHCGN EIPIMJNNHOG)
+	{
+		HBFHKNDGEBD = EIPIMJNNHOG;
+		KJGDJCAJPIL = true;
+		FCHGPGONDMM(KGLHBNLBMMA: true);
+		CCFNJIAIHMB = HBFHKNDGEBD.PIGHEIJEGCP();
+		ALECGJNLLNK.text = HBFHKNDGEBD.PIGHEIJEGCP().ToString();
+		AGKNLCJJPDD.PIHKNKOGBBH(HBFHKNDGEBD.MAOHHLJACDI, 2);
+	}
+
+	public void ICIIPEMJMDK()
+	{
+		FCHGPGONDMM(KGLHBNLBMMA: false);
+		KJGDJCAJPIL = false;
+		HBFHKNDGEBD = null;
+		EBNJMDDGBAN = -1;
+		CCFNJIAIHMB = 0f;
+		AGKNLCJJPDD.PIHKNKOGBBH(null);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		AGKNLCJJPDD.PIHKNKOGBBH(null);
+		HBFHKNDGEBD = null;
+		KJGDJCAJPIL = false;
+	}
+
+	public void FADKNEGGNHE()
+	{
+		if (HBFHKNDGEBD == null)
+		{
+			ICIIPEMJMDK();
+			return;
+		}
+		float num = HBFHKNDGEBD.PIGHEIJEGCP();
+		int num2 = (int)num;
+		if (num2 != EBNJMDDGBAN)
+		{
+			KNLOEPNJDIK.SetTrigger("CountDown");
+			EBNJMDDGBAN = num2;
+		}
+		ALECGJNLLNK.text = (num2 + 1).ToString();
+		HBIICEPNCLH.fillAmount = num / CCFNJIAIHMB;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		HBIICEPNCLH = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Bar");
+		AGKNLCJJPDD = EBPOFLJGDIC.GMBACJEEACH<DZUpdateTipsPos>("mHelpPos");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CMMIDOMAAOA(float BPNAMLNEDMJ)
+	{
+	}
+
+	public void FCHGPGONDMM(bool KGLHBNLBMMA)
+	{
+		AGHHMENBCAK(KGLHBNLBMMA);
+	}
+
+	private void MGFJHNBEONN(bool BPNAMLNEDMJ)
+	{
+	}
+
+	private void JHFEEBBFFAK(float BPNAMLNEDMJ)
+	{
+	}
+}

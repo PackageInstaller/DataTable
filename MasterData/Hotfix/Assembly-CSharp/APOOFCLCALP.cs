@@ -1,0 +1,7 @@
+public static class APOOFCLCALP
+{
+	public static void MGBABOEPEIH(this KEACCMCJOOH GPOBGIEPJFC)
+	{
+		BFBOFABHFJK.GCOIBHGFMOC(GPOBGIEPJFC);
+	}
+}

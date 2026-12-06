@@ -1,0 +1,6 @@
+public struct FBCAOBEPAJM
+{
+	public OGLGGHCHOLG DLKHDPHKFON;
+
+	public OGLGGHCHOLG IKLBJFDLLON;
+}

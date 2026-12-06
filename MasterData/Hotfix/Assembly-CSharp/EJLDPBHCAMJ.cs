@@ -1,0 +1,82 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EJLDPBHCAMJ
+{
+	public bool KELAGKMBLLE;
+
+	private GJGNLALBAMG CAPJCNDIKEP;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private SmoothMask BLPMPHFNJLN;
+
+	private RectTransform GNKBEFFADIE;
+
+	private RectTransform MPCBDCCJHCP;
+
+	private RectTransform MJLKMGDOPKG;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BLPMPHFNJLN = EBPOFLJGDIC.GMBACJEEACH<SmoothMask>("mGrpBar");
+		GNKBEFFADIE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Finish");
+		MPCBDCCJHCP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mRunning01");
+		MJLKMGDOPKG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mRunning02");
+	}
+
+	public void PKBKGFGNFBL(GJGNLALBAMG DMLAAAJAFLL)
+	{
+		CAPJCNDIKEP = DMLAAAJAFLL;
+		NAECGOCNPGL();
+	}
+
+	public void MHEEICBDOEE()
+	{
+		CAPJCNDIKEP = null;
+	}
+
+	public EJLDPBHCAMJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void NAECGOCNPGL()
+	{
+		if (CAPJCNDIKEP == null || CAPJCNDIKEP.AJIKNEKEDEB == null)
+		{
+			GNKBEFFADIE.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			BLPMPHFNJLN.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			MPCBDCCJHCP.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			MJLKMGDOPKG.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			BLPMPHFNJLN.FillAmount = 0f;
+			KELAGKMBLLE = false;
+			return;
+		}
+		BLPMPHFNJLN.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+		MPCBDCCJHCP.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+		MJLKMGDOPKG.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+		if (CAPJCNDIKEP.ANCLLGMIGPE)
+		{
+			BLPMPHFNJLN.FillAmount = 1f;
+			GNKBEFFADIE.gameObject.JMHGAPHAOEO(ECACABAAFDJ: true);
+			KELAGKMBLLE = true;
+		}
+		else
+		{
+			BLPMPHFNJLN.FillAmount = 1f - (float)CAPJCNDIKEP.MJECGMHCBJB * 1f / (float)CAPJCNDIKEP.FHGFCABIMMN;
+			GNKBEFFADIE.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+			KELAGKMBLLE = false;
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

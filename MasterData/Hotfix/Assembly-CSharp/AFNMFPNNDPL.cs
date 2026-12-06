@@ -1,0 +1,123 @@
+using System;
+using LogEngine;
+
+public class AFNMFPNNDPL
+{
+	private LLLAEFENGBB DOOKDDOEPED;
+
+	private global::AIBPPOHFBDG<FCLKCDJPPHF> BLPPMOENDDC = new global::AIBPPOHFBDG<FCLKCDJPPHF>();
+
+	private FCLKCDJPPHF PNEKBBLPNCO;
+
+	private int KOBJIFICOJP;
+
+	private FHKMEAKOLMH IAMOBGCNPGI;
+
+	public void LPGHBBNLIFA(LLLAEFENGBB DOOKDDOEPED, FHKMEAKOLMH BKBECJGLENL)
+	{
+		this.DOOKDDOEPED = DOOKDDOEPED;
+		KOBJIFICOJP = 0;
+		IAMOBGCNPGI = BKBECJGLENL;
+	}
+
+	public FHKMEAKOLMH JFLHDOOOPHJ()
+	{
+		return IAMOBGCNPGI;
+	}
+
+	private void OKOECLDFFEF(FCLKCDJPPHF CALAGKJPPDG)
+	{
+		IAMOBGCNPGI.NDJJMMKBONO(CALAGKJPPDG);
+	}
+
+	public bool KELAGKMBLLE()
+	{
+		if (PNEKBBLPNCO == null)
+		{
+			return BLPPMOENDDC.PLOJGEPEHHL <= 0;
+		}
+		return false;
+	}
+
+	private void GJBFFOOHMPK()
+	{
+		while (PNEKBBLPNCO == null && BLPPMOENDDC.PLOJGEPEHHL > 0)
+		{
+			PNEKBBLPNCO = BLPPMOENDDC.CFKOBCFICMC();
+			BLPPMOENDDC.OEAKDHDOBMI();
+			if (PNEKBBLPNCO == null)
+			{
+				continue;
+			}
+			try
+			{
+				PNEKBBLPNCO.DGFCIHCNDKP();
+				if (PNEKBBLPNCO.KELAGKMBLLE())
+				{
+					OKOECLDFFEF(PNEKBBLPNCO);
+					PNEKBBLPNCO = null;
+				}
+			}
+			catch (Exception ex)
+			{
+				LoggerHelper.Error(ex.ToString());
+				OKOECLDFFEF(PNEKBBLPNCO);
+				PNEKBBLPNCO = null;
+			}
+		}
+	}
+
+	public void HELKFDBANBP(NHBONKELLDN OMHKNCEOJCI)
+	{
+		FCLKCDJPPHF fCLKCDJPPHF = IAMOBGCNPGI.IKMNEAFHKNE(OMHKNCEOJCI);
+		if (fCLKCDJPPHF != null)
+		{
+			fCLKCDJPPHF.LPGHBBNLIFA(DOOKDDOEPED, this, KOBJIFICOJP++);
+			fCLKCDJPPHF.PKBKGFGNFBL(OMHKNCEOJCI);
+			BLPPMOENDDC.DKFGGMGIDHM(fCLKCDJPPHF);
+		}
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		if (PNEKBBLPNCO != null)
+		{
+			OKOECLDFFEF(PNEKBBLPNCO);
+			PNEKBBLPNCO = null;
+		}
+		while (BLPPMOENDDC.PLOJGEPEHHL > 0)
+		{
+			FCLKCDJPPHF cALAGKJPPDG = BLPPMOENDDC.CFKOBCFICMC();
+			BLPPMOENDDC.OEAKDHDOBMI();
+			IAMOBGCNPGI.NDJJMMKBONO(cALAGKJPPDG);
+		}
+		BLPPMOENDDC.NIJCKENBIHJ();
+		KOBJIFICOJP = 0;
+	}
+
+	public void Update(float PHLIBECGKMO, bool AGEDNIIFLJM = false)
+	{
+		if (PNEKBBLPNCO != null)
+		{
+			try
+			{
+				PNEKBBLPNCO.OLJACLNGNHB(PHLIBECGKMO);
+				if (PNEKBBLPNCO.KELAGKMBLLE())
+				{
+					OKOECLDFFEF(PNEKBBLPNCO);
+					PNEKBBLPNCO = null;
+				}
+			}
+			catch (Exception ex)
+			{
+				LoggerHelper.Error(ex.ToString());
+				OKOECLDFFEF(PNEKBBLPNCO);
+				PNEKBBLPNCO = null;
+			}
+		}
+		if (!((PNEKBBLPNCO == null) & AGEDNIIFLJM))
+		{
+			GJBFFOOHMPK();
+		}
+	}
+}

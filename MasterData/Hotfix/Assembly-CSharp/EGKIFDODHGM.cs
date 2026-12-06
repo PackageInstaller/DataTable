@@ -1,0 +1,1 @@
+public delegate void EGKIFDODHGM<T1, T2>(T1 AJHOHMNKFJH, T2 MHKAFCPGLBK);

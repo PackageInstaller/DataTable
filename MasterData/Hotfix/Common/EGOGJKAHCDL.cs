@@ -1,0 +1,109 @@
+using System.Collections.Generic;
+
+internal class EGOGJKAHCDL : ICKMNCJKPAF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public PJNCOFJLLIL OPMAGIONDHO(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new PJNCOFJLLIL
+		{
+			NDLNINNCHLP = EECHIOJHMKA(MLJAAIOBKGA)
+		};
+	}
+
+	protected override void IMPKHLNDLBK()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	private void LJOEDMANFIA(PBJAJBIMAAO OHMNONABAEI, List<AKMOPIFGKBB> KGNMBIOBCLO)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected void KDDHKNKGMEJ(in PJNCOFJLLIL FFNNPKGCIKA, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in FFNNPKGCIKA.NDLNINNCHLP, MLJAAIOBKGA);
+	}
+
+	public EGOGJKAHCDL()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Invalid field token*/;
+	}
+
+	private void AHCNNOFCHJA(FJBMFBOHJKF LDJMAJHOKFL)
+	{
+		List<AKMOPIFGKBB> list = global::CBJBMMNFNCJ<List<AKMOPIFGKBB>>.BPNNBLKPKGL();
+		LJOEDMANFIA(LDJMAJHOKFL, list);
+		foreach (AKMOPIFGKBB item in list)
+		{
+			ICMHLHAMOJC.OAFGKAMJDGN.AGPDMHOLDNP.FCPLDFNGDIF(LDJMAJHOKFL.DKHBOGAMFFE, ICMHLHAMOJC.NMHHFGKDNHM, item);
+		}
+		global::CBJBMMNFNCJ<List<AKMOPIFGKBB>>.ReleaseGlobal(list);
+	}
+
+	public override void Init(INNEPKDCCGK LBAGFFMFJLC)
+	{
+		base.Init(LBAGFFMFJLC);
+	}
+
+	public void LNHKCNGHAHL(PBJAJBIMAAO OHMNONABAEI)
+	{
+		if (OHMNONABAEI == null)
+		{
+			return;
+		}
+		if (!(OHMNONABAEI is FJBMFBOHJKF fJBMFBOHJKF))
+		{
+			if (OHMNONABAEI is CIMAAOEKIAA cIMAAOEKIAA)
+			{
+				CIMAAOEKIAA lOAELAAMBOH = cIMAAOEKIAA;
+				DJFBPGAKANE(lOAELAAMBOH);
+			}
+		}
+		else
+		{
+			FJBMFBOHJKF lDJMAJHOKFL = fJBMFBOHJKF;
+			AHCNNOFCHJA(lDJMAJHOKFL);
+		}
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, OPMAGIONDHO(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	private void DJFBPGAKANE(CIMAAOEKIAA LOAELAAMBOH)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<PJNCOFJLLIL>(ICHKEFEMKFB), MLJAAIOBKGA);
+		NABDBLKPDDI();
+	}
+
+	protected override void GAPOBKFFBGF()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+	}
+}

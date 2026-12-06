@@ -1,0 +1,14 @@
+using GF2.FixedMath;
+
+public interface LPGJJHJMCIK
+{
+	fixV3 KGJOBHKIAIN();
+
+	fixV3 IHEHGNBKOMH();
+
+	JCJMHEMIFHC NNFNCNGPHEF();
+
+	bool HGHAGIMDKJH();
+
+	fixV3 NLNJHCABLKN();
+}

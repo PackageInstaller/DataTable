@@ -1,0 +1,6 @@
+public struct KABIJILIJEB
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public ABGCCOOADNP JINKPHMFNAN;
+}

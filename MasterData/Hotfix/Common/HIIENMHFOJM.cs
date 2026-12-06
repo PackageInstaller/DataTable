@@ -1,0 +1,4 @@
+internal interface HIIENMHFOJM
+{
+	BBLCPFOAICF MMLBKJCAOIJ(uint NDJODELPCEN);
+}

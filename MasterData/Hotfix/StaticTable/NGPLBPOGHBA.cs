@@ -1,0 +1,41 @@
+using Google.Protobuf.Reflection;
+
+public enum NGPLBPOGHBA
+{
+	[OriginalName("DungeonEntryType_none")]
+	None,
+	[OriginalName("stamina_cost")]
+	StaminaCost,
+	[OriginalName("stamina_max")]
+	StaminaMax,
+	[OriginalName("hp_change")]
+	HpChange,
+	[OriginalName("hp_cost")]
+	HpCost,
+	[OriginalName("item_effecet")]
+	ItemEffecet,
+	[OriginalName("long_cost")]
+	LongCost,
+	[OriginalName("layer_cost")]
+	LayerCost,
+	[OriginalName("stamina_ex")]
+	StaminaEx,
+	[OriginalName("hp_ex")]
+	HpEx,
+	[OriginalName("cost_change")]
+	CostChange,
+	[OriginalName("stamina_save")]
+	StaminaSave,
+	[OriginalName("stamina_maxup")]
+	StaminaMaxup,
+	[OriginalName("hp_save")]
+	HpSave,
+	[OriginalName("item_effecetup")]
+	ItemEffecetup,
+	[OriginalName("cost_recovery")]
+	CostRecovery,
+	[OriginalName("stamina_itemrecovery")]
+	StaminaItemrecovery,
+	[OriginalName("hp_itemrecovery")]
+	HpItemrecovery
+}

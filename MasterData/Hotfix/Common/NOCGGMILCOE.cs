@@ -1,0 +1,4 @@
+public struct NOCGGMILCOE
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+}

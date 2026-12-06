@@ -1,0 +1,24 @@
+public interface JMONJFCHFJH : MHENBDMLMAE
+{
+	void OGFBBIAJFJN(long DKKABLOAFPE);
+
+	long IKGLCCPIDLH();
+
+	void OFCHJEBIIKP();
+
+	void Update();
+
+	bool CHBHOPHEGHL();
+
+	void IGLHALBFJMC();
+
+	void DGFCIHCNDKP();
+
+	void CNBIGEOONOG(JMONJFCHFJH PBOKJDDBOJO);
+
+	bool AFFJPPPMDLD();
+
+	void HHJFKIFEALP();
+
+	bool MGINOGEMPHH();
+}

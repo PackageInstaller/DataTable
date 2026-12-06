@@ -1,0 +1,80 @@
+using UnityEngine;
+
+public class DMOAFCPPOJN : FPMCGHHDJCP
+{
+	private BDMBBEEBBJP JFBOPDPJMIN;
+
+	private AMIDLGNGHOB INMCGGKAALA;
+
+	private int OFEAMDIDEMG;
+
+	private LCGMAOLJIFG JKNKDBHOIDE;
+
+	public override string AKGAKMDGDOC()
+	{
+		if (JKNKDBHOIDE.FLIEPILFIGO(out var IMBDBDFDNLH))
+		{
+			return $"{INMCGGKAALA.LOFOELMBDBM.EFBNCCHMFCE} <color=#A1A1A6>{IMBDBDFDNLH.Item1}/</color>{IMBDBDFDNLH.Item2}";
+		}
+		return INMCGGKAALA.LOFOELMBDBM.EFBNCCHMFCE;
+	}
+
+	public sealed override void GGHJDMHBNOE()
+	{
+	}
+
+	public override int OIHOGHDOJED()
+	{
+		return OFEAMDIDEMG;
+	}
+
+	public sealed override void OJGGEIBIOOG()
+	{
+	}
+
+	public sealed override void ABBBNCGFAON()
+	{
+		if (JFBOPDPJMIN.EECLMFDFDOC.JKHMLMIAGKA == PMGDNBGNODK.PreStair)
+		{
+			BADMHDJFNBB.NJDAHKKCOKB.BLMJNLLLNMN.MMFOJPGINHO(11u, GOKOMKKHIMB.OMOFACEIJFB(JFBOPDPJMIN));
+		}
+		else
+		{
+			JCFBEKBMEJI.MJPCBDEJIBN.MMFDCCBKDFE(JFBOPDPJMIN.EJNJEKKMDMC);
+		}
+	}
+
+	public override Sprite HMFEOHIHKHC()
+	{
+		return APCFNMEIDEM.GAAKIGODILO(INMCGGKAALA.EHMICFAPOKH);
+	}
+
+	public DMOAFCPPOJN(CLPBLLKJCIG PHGOECNEHKM, LCGMAOLJIFG JKNKDBHOIDE, int OFEAMDIDEMG)
+		: base(PHGOECNEHKM)
+	{
+		JFBOPDPJMIN = PHGOECNEHKM.MCJPFDOOONA;
+		this.JKNKDBHOIDE = JKNKDBHOIDE;
+		INMCGGKAALA = JKNKDBHOIDE.INMCGGKAALA;
+		this.OFEAMDIDEMG = OFEAMDIDEMG;
+	}
+
+	public sealed override bool EKCAGFBKGCJ()
+	{
+		bool flag = JKNKDBHOIDE.GGGBDIJMKJM();
+		if (!flag)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("交互条件不满足");
+		}
+		return flag;
+	}
+
+	public sealed override float HAAMHFDLLGF()
+	{
+		return (float)INMCGGKAALA.DPNPCDGPMBL / 1000f;
+	}
+
+	public override bool MKLHIFDIEGK()
+	{
+		return INMCGGKAALA.GJEENBMFIHK != 0;
+	}
+}

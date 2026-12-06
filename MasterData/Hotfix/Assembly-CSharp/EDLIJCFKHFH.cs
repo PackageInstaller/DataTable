@@ -1,0 +1,4 @@
+public interface EDLIJCFKHFH<T> : IPKDBKJBABP
+{
+	void CJINIBIHACP(T BLBAOLKJKLI);
+}

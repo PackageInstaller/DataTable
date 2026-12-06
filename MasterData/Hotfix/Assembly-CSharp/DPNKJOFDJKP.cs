@@ -1,0 +1,4 @@
+public interface DPNKJOFDJKP<TFsm> where TFsm : OILJBHGCHPF
+{
+	void GADGPIKLDGC(TFsm FFFGAJGEOLP, object KLEKEKBHFIK, int EBIKBKEKOHI, object LCHDHKPOFMB);
+}

@@ -1,0 +1,6 @@
+internal interface FBPDJGFLKBI : MHENBDMLMAE
+{
+	FOFIHBIOCMH DPJMKGPJAKO { get; }
+
+	void OAIIEPEECLI();
+}

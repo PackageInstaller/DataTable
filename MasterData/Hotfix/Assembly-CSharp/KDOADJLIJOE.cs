@@ -1,0 +1,25 @@
+public class KDOADJLIJOE : global::FDBLBEFFIAP<HPFLMPOKJEN, IINHPHINKEF>
+{
+	public HPFLMPOKJEN AMIMBJODCHH
+	{
+		get
+		{
+			if (FJCKKPPFOEF.Count <= 0)
+			{
+				return null;
+			}
+			return FJCKKPPFOEF.get_Item(0);
+		}
+	}
+
+	public KDOADJLIJOE(NOIBENINIII EIPIMJNNHOG, int HGBFLAPDKOG)
+		: base(HGBFLAPDKOG)
+	{
+		NGPEIPDJFHH.MCJPFDOOONA = EIPIMJNNHOG;
+	}
+
+	public void NPKJLHNEHAC()
+	{
+		FJCKKPPFOEF.Sort(NGPEIPDJFHH);
+	}
+}

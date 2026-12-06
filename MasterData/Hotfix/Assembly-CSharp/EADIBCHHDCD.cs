@@ -1,0 +1,209 @@
+using System;
+using CommonFrameWork;
+
+public class EADIBCHHDCD : NIDNNLOIEEE, KHGLMFEDMKD, MLOCLDHOPAO, IHHDDGOALON
+{
+	private enum JNBKMPAIJII
+	{
+		None,
+		FadeIn,
+		Mask,
+		FadeOut
+	}
+
+	private float NIIFDJDJMNP;
+
+	private float GHPNFLGBKDD = 0.5f;
+
+	private float MFCLEBPAKIJ = 1f;
+
+	private float MKNABCFNJPM = 0.5f;
+
+	private JNBKMPAIJII BFNJBIIGEFI;
+
+	private Action KBEGHMKLOHG;
+
+	private Action HILEOCKMIBB;
+
+	private PDKKBBLDBKI JACGOCILLEE;
+
+	private IEFEMBDAAII EHLMPGLKKPG;
+
+	private uint IHODDPOJIDN;
+
+	private bool DHNCNABPKPH;
+
+	public bool MKEJOEOHKNA => JACGOCILLEE != null;
+
+	public bool KOOGAIKFNBN
+	{
+		get
+		{
+			if (BFNJBIIGEFI == JNBKMPAIJII.None)
+			{
+				return JACGOCILLEE == null;
+			}
+			return false;
+		}
+	}
+
+	private void JFDGPGHLCKL()
+	{
+		if (BFNJBIIGEFI == JNBKMPAIJII.FadeOut && !(NIIFDJDJMNP > 0f))
+		{
+			BFNJBIIGEFI = JNBKMPAIJII.None;
+			KBEGHMKLOHG?.Invoke();
+			KBEGHMKLOHG = null;
+			DMAIBPDOCDD.GOCAFCKIFMO.EGLEBKIEJDO();
+		}
+	}
+
+	public void HIIHJLINEFP()
+	{
+		PDKKBBLDBKI jACGOCILLEE = JACGOCILLEE;
+		jACGOCILLEE?.IFEOEGOLKAI();
+		if (jACGOCILLEE != null && jACGOCILLEE == JACGOCILLEE && jACGOCILLEE.LFCDCINBILJ)
+		{
+			DNDOEOEJHMI();
+		}
+	}
+
+	private void OFEIFPEDEIF()
+	{
+		if (BFNJBIIGEFI == JNBKMPAIJII.Mask && !(NIIFDJDJMNP > 0f))
+		{
+			HILEOCKMIBB?.Invoke();
+			HILEOCKMIBB = null;
+			BFNJBIIGEFI = JNBKMPAIJII.FadeOut;
+			NIIFDJDJMNP = MKNABCFNJPM;
+			DMAIBPDOCDD.GOCAFCKIFMO.EGLEBKIEJDO();
+			Singleton<KOOODOBOGBA>.Instance.CCCAGDFBFGD(GMAAODLDPNI: false, MKNABCFNJPM);
+		}
+	}
+
+	public void Start(Action FHEOLDLKIPE = null, Action MPKADOCJKHE = null)
+	{
+		KBEGHMKLOHG = MPKADOCJKHE;
+		HILEOCKMIBB = FHEOLDLKIPE;
+		BFNJBIIGEFI = JNBKMPAIJII.FadeIn;
+		NIIFDJDJMNP = GHPNFLGBKDD + 0.2f;
+		Singleton<KOOODOBOGBA>.Instance.KHMPKLBOKIJ(GMAAODLDPNI: true, GHPNFLGBKDD);
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		DNDOEOEJHMI();
+		DHNCNABPKPH = false;
+		base.GCOIBHGFMOC();
+		KBEGHMKLOHG = null;
+	}
+
+	private void DNDOEOEJHMI()
+	{
+		PDKKBBLDBKI jACGOCILLEE = JACGOCILLEE;
+		if (jACGOCILLEE == null)
+		{
+			return;
+		}
+		JACGOCILLEE = null;
+		try
+		{
+			jACGOCILLEE.CMDIPCEEPHO();
+		}
+		finally
+		{
+			DNCPDCJEAIG.MNBPAODDDJG?.EDAPCAOIBNC(ACLFMBOGKNM: false);
+			IEFEMBDAAII eHLMPGLKKPG = EHLMPGLKKPG;
+			EHLMPGLKKPG = null;
+			eHLMPGLKKPG?.CBMFHHABKAD(this);
+		}
+	}
+
+	private void PNBCFHFLOIB(float PHLIBECGKMO)
+	{
+		PDKKBBLDBKI jACGOCILLEE = JACGOCILLEE;
+		if (jACGOCILLEE == null)
+		{
+			return;
+		}
+		if (DNCPDCJEAIG.PCEENLDJAOB || !DNCPDCJEAIG.BINOPALHLCI)
+		{
+			DNDOEOEJHMI();
+			return;
+		}
+		try
+		{
+			if (jACGOCILLEE.BFNMHCFDELN == JOJHJILBGOG.Wait)
+			{
+				if (!DNCPDCJEAIG.HPMHAMDGPII.KOOGAIKFNBN)
+				{
+					return;
+				}
+				jACGOCILLEE.DPKIFEBIKEK(DNCPDCJEAIG);
+			}
+			jACGOCILLEE.Update(PHLIBECGKMO);
+		}
+		catch (Exception arg)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC($"[Reborn] Presentation failed: {arg}");
+			if (jACGOCILLEE == JACGOCILLEE)
+			{
+				DNDOEOEJHMI();
+			}
+			return;
+		}
+		if (jACGOCILLEE == JACGOCILLEE && jACGOCILLEE.LFCDCINBILJ)
+		{
+			DNDOEOEJHMI();
+		}
+	}
+
+	private void EKPALGJNNIE()
+	{
+		if (BFNJBIIGEFI == JNBKMPAIJII.FadeIn && !(NIIFDJDJMNP > 0f))
+		{
+			BFNJBIIGEFI = JNBKMPAIJII.Mask;
+			NIIFDJDJMNP = MFCLEBPAKIJ;
+		}
+	}
+
+	public override void LPGHBBNLIFA()
+	{
+	}
+
+	public bool CILHNPADKLL(PDKKBBLDBKI OKCLHHKMOPA, uint MAGNOBPIFHH)
+	{
+		if (DHNCNABPKPH && MAGNOBPIFHH != 0 && !ACICDLHOIDK.MGKENBOMABJ(IHODDPOJIDN, MAGNOBPIFHH))
+		{
+			return true;
+		}
+		if (JACGOCILLEE != null && !JACGOCILLEE.ALCINBIPNLH)
+		{
+			ICGIBJMKKJL.JDBICMFCDPD("[Reborn] A player snapshot is already pending");
+			return false;
+		}
+		DNDOEOEJHMI();
+		DNCPDCJEAIG.FEFHBDAHJNK?.OFCHJEBIIKP();
+		DNCPDCJEAIG.LMJEJKGJHHI();
+		DNCPDCJEAIG.HPMHAMDGPII.MLNNMAKANOF();
+		JACGOCILLEE = OKCLHHKMOPA;
+		IHODDPOJIDN = MAGNOBPIFHH;
+		DHNCNABPKPH = MAGNOBPIFHH != 0;
+		EHLMPGLKKPG = DMAIBPDOCDD.LCCKJLDEKND;
+		EHLMPGLKKPG?.DJJNDACEMIM(this);
+		DNCPDCJEAIG.MNBPAODDDJG?.EDAPCAOIBNC(ACLFMBOGKNM: true);
+		return true;
+	}
+
+	public void FGEMEAAKNNJ(float PHLIBECGKMO)
+	{
+		PNBCFHFLOIB(PHLIBECGKMO);
+		if (BFNJBIIGEFI != JNBKMPAIJII.None)
+		{
+			NIIFDJDJMNP -= PHLIBECGKMO;
+			EKPALGJNNIE();
+			OFEIFPEDEIF();
+			JFDGPGHLCKL();
+		}
+	}
+}

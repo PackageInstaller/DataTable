@@ -1,0 +1,4 @@
+public struct INAMMNMPJLL
+{
+	public OGLGGHCHOLG IBPJOFEFHLC;
+}

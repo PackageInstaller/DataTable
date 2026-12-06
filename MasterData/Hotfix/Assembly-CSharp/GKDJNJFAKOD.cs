@@ -1,0 +1,4 @@
+public interface GKDJNJFAKOD
+{
+	bool DNGEPHKMIFF(AJJHPCKPHJO NJLELAOLJLP);
+}

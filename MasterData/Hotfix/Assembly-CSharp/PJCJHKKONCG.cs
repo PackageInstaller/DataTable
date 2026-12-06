@@ -1,0 +1,32 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+
+public class PJCJHKKONCG : ANKGNOJFCMD
+{
+	private uint IAEFDHKAMBJ;
+
+	private int DOEILOHNAAG;
+
+	private int KELOCJMAPMK;
+
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		base.DBLNKDNPLBF(LJMABNJLPNL);
+		IAEFDHKAMBJ = LJMABNJLPNL.JMLFEOIBMOF.KBPCOLMMOPB();
+		DOEILOHNAAG = LJMABNJLPNL.BDBBDGIFGAD.BGEHJPHGIKO();
+		Singleton<LLDABKLNGOM>.Instance.GECNIGDFLJL().LPDJFDAAJIK.KDMHANFCLJC.TryGetValue(IAEFDHKAMBJ, out KELOCJMAPMK);
+	}
+
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		Dictionary<uint, int> kDMHANFCLJC = Singleton<LLDABKLNGOM>.Instance.GECNIGDFLJL().LPDJFDAAJIK.KDMHANFCLJC;
+		int value = 0;
+		kDMHANFCLJC.TryGetValue(IAEFDHKAMBJ, out value);
+		if (value - KELOCJMAPMK >= DOEILOHNAAG)
+		{
+			KELOCJMAPMK = value;
+			return true;
+		}
+		return false;
+	}
+}

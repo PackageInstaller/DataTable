@@ -1,0 +1,22 @@
+public class PMOHOAOLMEM : ANKGNOJFCMD
+{
+	private int EBFDCEIMNKM;
+
+	private int BAFAFCDIPND;
+
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		EBFDCEIMNKM = LJMABNJLPNL.JMLFEOIBMOF.BGEHJPHGIKO();
+	}
+
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		BAFAFCDIPND++;
+		if (BAFAFCDIPND >= EBFDCEIMNKM)
+		{
+			BAFAFCDIPND = 0;
+			return true;
+		}
+		return false;
+	}
+}

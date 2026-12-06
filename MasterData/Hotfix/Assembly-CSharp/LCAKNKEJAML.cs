@@ -1,0 +1,22 @@
+using CommonFrameWork;
+using UnityEngine;
+
+public class LCAKNKEJAML : DBDLPOGKNHK
+{
+	private long MKACNPLHNEP;
+
+	protected override void NCKDOOGFGHJ()
+	{
+		IBNMKMMAJFP.KKEEFOJFHGD kKEEFOJFHGD = LKPKEOCIFAI.PIOKPAOAMHC.GetDataById(MKACNPLHNEP).FJGFLPCCFOA;
+		if (DebugCenter.Instance.FMHDOCKNKHF(EBCNKEFEGNE.EnableDirectorLog))
+		{
+			AHIHNDPHAFC.ONGEBMFMDIK.BNPBOAHPEJA(false, "[BattleDirector] {0} Start TimelineAddress = {1} frameCount = {2}", GetType(), kKEEFOJFHGD.KEANBCBPLPL, Time.frameCount);
+		}
+		Singleton<HAMNFKMOPPG>.Instance.MOFOHEMNGDK(HHJFKIFEALP, kKEEFOJFHGD.KEANBCBPLPL, kKEEFOJFHGD.IFNKLPDPKEG);
+	}
+
+	public LCAKNKEJAML(JPMCKLGCGJI GFOEDMDCOFD)
+	{
+		MKACNPLHNEP = GFOEDMDCOFD.FDGBMNHFJAL;
+	}
+}

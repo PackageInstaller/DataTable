@@ -1,0 +1,1304 @@
+[
+  {
+    "1": 10420,
+    "2": "Effect_sum/scene_darkzone/dz_YellowDuck_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10421,
+    "2": "Effect_sum/scene_darkzone/dz_VepleyBag_idle",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10422,
+    "2": "Effect_sum/scene_darkzone/dz_VepleyBag_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10423,
+    "2": "Effect_sum/scene_darkzone/dz_lamp_idle",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10424,
+    "2": "Effect_sum/scene_darkzone/dz_lamp_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10425,
+    "2": "Effect_sum/scene_darkzone/dz_Dinergate_idle",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10426,
+    "2": "Effect_sum/scene_darkzone/dz_Dinergate_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10427,
+    "2": "Effect_sum/scene_darkzone/dz_Yoga_Ball_idle",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10428,
+    "2": "Effect_sum/scene_darkzone/dz_Yoga_Ball_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10429,
+    "2": "Effect_sum/scene_darkzone/dz_haibao_idle",
+    "6": 1,
+    "10": 200
+  },
+  {
+    "1": 40201,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation2_idle",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40202,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation2_enable",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40203,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation2_del",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40204,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation2_start",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 40205,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation2_end",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 910040101,
+    "2": "Effect_sum/Weapon/AR_ATK01_ShotFire_Physical_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 180
+  },
+  {
+    "1": 30010,
+    "2": "Effect_sum/Buff/dz_buff_will_up",
+    "3": 104,
+    "4": 1,
+    "5": 60,
+    "7": 3500,
+    "10": 75
+  },
+  {
+    "1": 30011,
+    "2": "Effect_sum/Buff/dz_buff_will_up1",
+    "3": 109,
+    "4": 1,
+    "5": 60,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 30012,
+    "2": "Effect_sum/Scene/dz_escape_01",
+    "3": 104,
+    "4": 1,
+    "5": 300,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 30013,
+    "2": "Effect_sum/scene_darkzone/dz_buff_teleport",
+    "3": 109,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 30014,
+    "2": "Effect_sum/scene_darkzone/dz_buff_revive",
+    "3": 109,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90020,
+    "2": "Effect_sum/scene_darkzone/dz_dio_switch_close",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90021,
+    "2": "Effect_sum/scene_darkzone/dz_dio_switch_open",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90022,
+    "2": "Effect_sum/scene_darkzone/DZ_invisible",
+    "3": 109,
+    "4": 1,
+    "5": 20,
+    "6": 1,
+    "10": 100,
+    "12": 1
+  },
+  {
+    "1": 90023,
+    "2": "Effect_sum/scene_darkzone/DZ_up_invisible",
+    "3": 109,
+    "4": 1,
+    "5": 20,
+    "6": 1,
+    "7": 5000,
+    "10": 100
+  },
+  {
+    "1": 90024,
+    "2": "Effect_sum/scene_darkzone/DZ_invisible_2",
+    "3": 109,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90025,
+    "2": "Effect_sum/scene_darkzone/DZ_up_invisible_2",
+    "3": 109,
+    "4": 1,
+    "6": 1,
+    "7": 5000,
+    "10": 100
+  },
+  {
+    "1": 90026,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_highpower_icon",
+    "3": 109,
+    "4": 1,
+    "6": 1,
+    "10": 100,
+    "11": 400
+  },
+  {
+    "1": 90027,
+    "2": "Effect_sum/Skill/Explosion_1",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "7": 5000,
+    "10": 100
+  },
+  {
+    "1": 90028,
+    "2": "Effect_sum/Skill/7007101_WaterDie",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "7": 5000,
+    "10": 100
+  },
+  {
+    "1": 90029,
+    "2": "Effect_sum/Scene/sfx_obj_damageGroupH_y04",
+    "3": 104,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 963101011,
+    "2": "Effect_sum/Weapon/SMG_ATK01_ShotFire_TX_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 400
+  },
+  {
+    "1": 20,
+    "2": "Effect_sum/Scene/Dz_dio_eff_Laser_on",
+    "10": 100
+  },
+  {
+    "1": 21,
+    "2": "Effect_sum/Scene/dz_factor_finish_vfx",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 22,
+    "2": "Effect_sum/Scene/dz_factor_running_vfx",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 23,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_01",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 24,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_02",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 25,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_03",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 26,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_04",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 27,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_05",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 28,
+    "2": "Effect_sum/scene_darkzone/sfx_darkzone_roleSwitch",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 90011,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_low",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90012,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_mid",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90013,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_high",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90014,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_open2close_1",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90015,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_open2close_2",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90016,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_open2close_3",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90017,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_green",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90018,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_red",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90019,
+    "2": "Effect_sum/scene_darkzone/dz_powergrid_interference",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 621001,
+    "2": "Effect_sum/Skill/Elid_HammerThorn_darkzone_bunkeridle",
+    "3": 109,
+    "6": 1,
+    "7": 2000,
+    "8": 13,
+    "10": 100
+  },
+  {
+    "1": 910010101,
+    "2": "Effect_sum/Weapon/HC_ATK01_ShotFire_Heat_Fake",
+    "7": 1500,
+    "8": 7,
+    "9": 5,
+    "10": 130
+  },
+  {
+    "1": 10000,
+    "2": "Effect_sum/Weapon/Common_Bullet_ker_Physical",
+    "8": 15,
+    "10": 230
+  },
+  {
+    "1": 10001,
+    "2": "Effect_sum/Weapon/Common_Bullet_test",
+    "7": 2000,
+    "8": 7,
+    "9": 5,
+    "10": 230
+  },
+  {
+    "1": 10002,
+    "2": "Effect_sum/Weapon/Common_Bullet",
+    "7": 2000,
+    "8": 15,
+    "9": 5,
+    "10": 110
+  },
+  {
+    "1": 10003,
+    "2": "Effect_sum/Weapon/Common_Bullet_test_weak",
+    "7": 2000,
+    "8": 7,
+    "9": 5,
+    "10": 230
+  },
+  {
+    "1": 10004,
+    "2": "Effect_sum/Weapon/Common_Bullet_ker_Magical",
+    "8": 15,
+    "10": 230
+  },
+  {
+    "1": 10005,
+    "2": "Effect_sum/Weapon/Common_Bullet_test_weak",
+    "8": 47,
+    "10": 230
+  },
+  {
+    "1": 10006,
+    "2": "Effect_sum/Skill/Common_Bullet_Shield_Blue",
+    "8": 15,
+    "10": 230
+  },
+  {
+    "1": 10007,
+    "2": "Effect_sum/Skill/Common_Bullet_Shield_Red",
+    "8": 15,
+    "10": 230
+  },
+  {
+    "1": 10008,
+    "2": "Effect_sum/Buff/10090401_Recover",
+    "3": 109,
+    "4": 1,
+    "5": 90,
+    "7": 3000,
+    "10": 60
+  },
+  {
+    "1": 10009,
+    "2": "Effect_sum/Buff/Debuff_unheal",
+    "3": 114,
+    "4": 1,
+    "5": 95,
+    "10": 20
+  },
+  {
+    "1": 10410,
+    "2": "Effect_sum/scene_darkzone/dz_itemland_04",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10411,
+    "2": "Effect_sum/scene_darkzone/dz_itemland_05",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10412,
+    "2": "Effect_sum/scene_darkzone/dz_itemget_01",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10413,
+    "2": "Effect_sum/scene_darkzone/dz_itemget_02",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10414,
+    "2": "Effect_sum/scene_darkzone/dz_itemget_03",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10415,
+    "2": "Effect_sum/scene_darkzone/dz_itemget_04",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10416,
+    "2": "Effect_sum/scene_darkzone/dz_itemget_05",
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 10417,
+    "2": "Effect_sum/scene_darkzone/dz_kuma_idle",
+    "6": 1,
+    "10": 200
+  },
+  {
+    "1": 10418,
+    "2": "Effect_sum/scene_darkzone/dz_kuma_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 200
+  },
+  {
+    "1": 10419,
+    "2": "Effect_sum/scene_darkzone/dz_YellowDuck_idle",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10440,
+    "2": "Effect_sum/scene_darkzone/FX_Bolidao_SCHSmoke_habit_idle",
+    "3": 103,
+    "4": 1,
+    "6": 1,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 10441,
+    "2": "Effect_sum/scene_darkzone/FX_Bolidao_SCHSmoke_habit_shock",
+    "3": 103,
+    "4": 1,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10442,
+    "2": "Effect_sum/scene_darkzone/FX_Bolidao_ProfFertilizer_habit_idle",
+    "3": 112,
+    "4": 1,
+    "6": 1,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 10443,
+    "2": "Effect_sum/scene_darkzone/FX_Bolidao_ProfFertilizer_habit_shock",
+    "3": 112,
+    "4": 1,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10000001,
+    "2": "Effect_sum/Weapon/SMG_ATK01_BulletShell",
+    "7": 2000,
+    "8": 31,
+    "9": 5,
+    "10": 130
+  },
+  {
+    "1": 910040404,
+    "2": "Effect_sum/Skill/10040401_Explosion",
+    "7": 1500,
+    "8": 9,
+    "10": 40
+  },
+  {
+    "1": 910060101,
+    "2": "Effect_sum/Weapon/RF_ATK01_ShotFire_Physical_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 180
+  },
+  {
+    "1": 1,
+    "2": "Effect_sum/Buff/sfx_darkzone_buff_revive",
+    "3": 104,
+    "4": 1,
+    "5": 100,
+    "10": 100
+  },
+  {
+    "1": 2,
+    "2": "Effect_sum/Buff/sfx_darkzone_buff_burn",
+    "3": 104,
+    "10": 100
+  },
+  {
+    "1": 3,
+    "2": "Effect_sum/Buff/sfx_darkzone_buff_revive",
+    "3": 104,
+    "4": 1,
+    "5": 100,
+    "10": 100
+  },
+  {
+    "1": 4,
+    "2": "Effect_sum/Buff/sfx_darkzone_buff_burn",
+    "3": 104,
+    "10": 100
+  },
+  {
+    "1": 5,
+    "2": "Effect_sum/Buff/sfx_darkzone_buff_speedup",
+    "3": 109,
+    "4": 1,
+    "5": 100,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 6,
+    "2": "Effect_sum/Scene/Darkzone_Battle_invincible",
+    "3": 109,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 7,
+    "2": "Effect_sum/Scene/Darkzone_escapeshow",
+    "3": 109,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 8,
+    "2": "Effect_sum/Scene/Darkzone_aimenemy1",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 9,
+    "2": "Effect_sum/Scene/Darkzone_aimenemy2",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 104,
+    "2": "Effect_sum/Buff/AtkU",
+    "7": 1000,
+    "8": 8,
+    "10": 130
+  },
+  {
+    "1": 10010,
+    "2": "Effect_sum/Buff/DebuffPlate",
+    "3": 114,
+    "4": 1,
+    "5": 95,
+    "10": 50
+  },
+  {
+    "1": 10011,
+    "2": "Effect_sum/Buff/debuff_speeddown",
+    "3": 114,
+    "4": 1,
+    "5": 80,
+    "10": 100
+  },
+  {
+    "1": 10012,
+    "2": "Effect_sum/Buff/Debuff_coverless",
+    "3": 114,
+    "4": 1,
+    "5": 80,
+    "10": 100
+  },
+  {
+    "1": 10013,
+    "2": "Effect_sum/Buff/explosive",
+    "3": 109,
+    "4": 1,
+    "5": 80,
+    "10": 100
+  },
+  {
+    "1": 10014,
+    "2": "Effect_sum/Buff/EliteFog_05",
+    "3": 114,
+    "4": 1,
+    "5": 80,
+    "10": 100
+  },
+  {
+    "1": 10015,
+    "2": "Effect_sum/Buff/explosive",
+    "3": 109,
+    "4": 1,
+    "5": 80,
+    "10": 50
+  },
+  {
+    "1": 10016,
+    "2": "Effect_sum/Skill/6116201_Light",
+    "3": 104,
+    "4": 1,
+    "5": 80,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10401,
+    "2": "Effect_sum/scene_darkzone/dz_itemdrop_01",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10402,
+    "2": "Effect_sum/scene_darkzone/dz_itemdrop_02",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10403,
+    "2": "Effect_sum/scene_darkzone/dz_itemdrop_03",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10404,
+    "2": "Effect_sum/scene_darkzone/dz_itemdrop_04",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10405,
+    "2": "Effect_sum/scene_darkzone/dz_itemdrop_05",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10406,
+    "2": "Effect_sum/scene_darkzone/dz_boxopen_01",
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10407,
+    "2": "Effect_sum/scene_darkzone/dz_itemland_01",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10408,
+    "2": "Effect_sum/scene_darkzone/dz_itemland_02",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10409,
+    "2": "Effect_sum/scene_darkzone/dz_itemland_03",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 910110101,
+    "2": "Effect_sum/Weapon/SG_ATK01_ShotFire_Heat_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 180
+  },
+  {
+    "1": 910190101,
+    "2": "Effect_sum/Weapon/MG_ATK01_ShotFire_Physical_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 110
+  },
+  {
+    "1": 10,
+    "2": "Effect_sum/Scene/Darkzone_recover",
+    "3": 104,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 11,
+    "2": "Effect_sum/Scene/Darkzone_Battle_CharacterAppear",
+    "3": 109,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 12,
+    "2": "Effect_sum/Scene/Darkzone_Battle_CharacterDisappear",
+    "3": 109,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 13,
+    "2": "Effect_sum/Scene/Dz_dio_Oiler_onfire",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 14,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_01",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 15,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_02",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 16,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_03",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 17,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_04",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 18,
+    "2": "Effect_sum/Scene/dz_dio_eff_Dropbox_rare_05",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 19,
+    "2": "Effect_sum/Scene/Dz_dio_eff_Laser_off",
+    "10": 100
+  },
+  {
+    "1": 1000,
+    "2": "Effect_sum/Buff/empty",
+    "7": 1000,
+    "8": 34,
+    "9": 1,
+    "10": 130
+  },
+  {
+    "1": 1001,
+    "2": "Effect_sum/Buff/empty",
+    "8": 9,
+    "9": 1,
+    "10": 130
+  },
+  {
+    "1": 1002,
+    "2": "Effect_sum/Buff/empty",
+    "8": 4,
+    "9": 1,
+    "10": 100
+  },
+  {
+    "1": 10430,
+    "2": "Effect_sum/scene_darkzone/dz_haibao_touch",
+    "6": 1,
+    "7": 1000,
+    "10": 200
+  },
+  {
+    "1": 10431,
+    "2": "Effect_sum/scene_darkzone/dz_easteregg_shine",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10432,
+    "2": "Effect_sum/scene_darkzone/dz_box_lock",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10433,
+    "2": "Effect_sum/scene_darkzone/dz_box_block",
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10434,
+    "2": "Effect_sum/scene_darkzone/dz_box_lock_blue",
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 10435,
+    "2": "Effect_sum/scene_darkzone/dz_box_block_blue",
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10436,
+    "2": "Effect_sum/scene_darkzone/FX_ELID_Obshare_habit_idle",
+    "4": 1,
+    "6": 1,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 10437,
+    "2": "Effect_sum/scene_darkzone/FX_ELID_Obshare_habit_shock",
+    "4": 1,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 10438,
+    "2": "Effect_sum/scene_darkzone/FX_ELID_Bat_habit_idle",
+    "4": 1,
+    "6": 1,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 10439,
+    "2": "Effect_sum/scene_darkzone/FX_ELID_Bat_habit_shock",
+    "4": 1,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 40301,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation3_idle",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40302,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation3_enable",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40303,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation3_del",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40304,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation3_start",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 40305,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation3_end",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 40306,
+    "2": "Effect_sum/scene_darkzone/dz_preladder_idle",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40307,
+    "2": "Effect_sum/scene_darkzone/dz_preladder_enable",
+    "3": 104,
+    "6": 1,
+    "7": 1500,
+    "10": 100
+  },
+  {
+    "1": 90030,
+    "2": "Effect_sum/Scene/sfx_obj_break_y00_03_b",
+    "3": 104,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90031,
+    "2": "Effect_sum/Skill/Roadblock_die",
+    "3": 104,
+    "6": 1,
+    "7": 1000,
+    "10": 100
+  },
+  {
+    "1": 90032,
+    "2": "Effect_sum/scene_darkzone/Dz_dio_barrier_die",
+    "3": 104,
+    "6": 1,
+    "7": 1900,
+    "10": 100
+  },
+  {
+    "1": 90033,
+    "2": "Effect_sum/scene_darkzone/dz_room_not_unlockable",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90034,
+    "2": "Effect_sum/scene_darkzone/dz_room_unlockable",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90035,
+    "2": "Effect_sum/scene_darkzone/dz_room_unlock",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 90036,
+    "2": "Effect_sum/scene_darkzone/dz_preGrass",
+    "3": 104,
+    "6": 1,
+    "7": 3000,
+    "10": 100
+  },
+  {
+    "1": 30001,
+    "2": "Effect_sum/Buff/dz_buff_bleeding1",
+    "3": 104,
+    "4": 1,
+    "5": 75,
+    "10": 100
+  },
+  {
+    "1": 30002,
+    "2": "Effect_sum/Buff/dz_buff_bleeding2",
+    "3": 104,
+    "4": 1,
+    "5": 75,
+    "10": 100
+  },
+  {
+    "1": 30003,
+    "2": "Effect_sum/Buff/dz_buff_blind",
+    "3": 114,
+    "4": 1,
+    "5": 60,
+    "10": 100
+  },
+  {
+    "1": 30004,
+    "2": "Effect_sum/Buff/dz_buff_filter_down2",
+    "3": 109,
+    "4": 1,
+    "5": 60,
+    "10": 100
+  },
+  {
+    "1": 30005,
+    "2": "Effect_sum/Buff/dz_buff_filter_up1_1",
+    "3": 104,
+    "4": 1,
+    "5": 300,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 30006,
+    "2": "Effect_sum/Buff/dz_buff_filter_up2",
+    "3": 114,
+    "4": 1,
+    "5": 300,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 30007,
+    "2": "Effect_sum/Buff/dz_buff_filter_up2_1",
+    "3": 104,
+    "4": 1,
+    "5": 300,
+    "7": 3500,
+    "10": 100
+  },
+  {
+    "1": 30008,
+    "2": "Effect_sum/Buff/dz_buff_hide_banned",
+    "3": 114,
+    "4": 1,
+    "5": 60,
+    "10": 100
+  },
+  {
+    "1": 30009,
+    "2": "Effect_sum/Buff/dz_buff_strengthen",
+    "3": 104,
+    "4": 1,
+    "5": 60,
+    "10": 100
+  },
+  {
+    "1": 961161011,
+    "2": "Effect_sum/Weapon/HG_ATK01_ShotFire_FB_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 160
+  },
+  {
+    "1": 201,
+    "2": "Effect_sum/Other/sfx_darkzone_playerMark_beenChase",
+    "3": 109,
+    "10": 100
+  },
+  {
+    "1": 202,
+    "2": "Effect_sum/Other/sfx_darkzone_monsMark_Chase",
+    "3": 114,
+    "10": 100,
+    "11": 800
+  },
+  {
+    "1": 203,
+    "2": "Effect_sum/Other/sfx_darkzone_monsMark_Gaze",
+    "3": 114,
+    "10": 100,
+    "11": 800
+  },
+  {
+    "1": 204,
+    "2": "Effect_sum/ViewCone/P_ViewCone",
+    "3": 109,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 20000,
+    "2": "Effect_sum/Buff/Dot_burn",
+    "3": 104,
+    "4": 1,
+    "5": 90,
+    "10": 50
+  },
+  {
+    "1": 20002,
+    "2": "Effect_sum/Buff/buff_Frozen",
+    "3": 109,
+    "4": 1,
+    "5": 90,
+    "10": 35
+  },
+  {
+    "1": 20003,
+    "2": "Effect_sum/Buff/Paralysis",
+    "3": 114,
+    "4": 1,
+    "5": 90,
+    "10": 100
+  },
+  {
+    "1": 20004,
+    "2": "Effect_sum/Buff/damp",
+    "3": 104,
+    "4": 1,
+    "5": 90,
+    "10": 100
+  },
+  {
+    "1": 20008,
+    "2": "Effect_sum/Buff/Dot_poison",
+    "3": 104,
+    "4": 1,
+    "5": 90,
+    "10": 100
+  },
+  {
+    "1": 40101,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation1_idle",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40102,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation1_enable",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40103,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation1_del",
+    "3": 104,
+    "6": 1,
+    "10": 100
+  },
+  {
+    "1": 40104,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation1_start",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 40105,
+    "2": "Effect_sum/scene_darkzone/dz_teleportation1_end",
+    "3": 104,
+    "6": 1,
+    "7": 2000,
+    "10": 100
+  },
+  {
+    "1": 90001,
+    "2": "Effect_sum/Scene/dz_loot_A_class01",
+    "3": 104,
+    "4": 1,
+    "10": 100
+  },
+  {
+    "1": 90002,
+    "2": "Effect_sum/Scene/dz_beacon_idle",
+    "3": 104,
+    "4": 1,
+    "10": 100
+  },
+  {
+    "1": 90003,
+    "2": "Effect_sum/Scene/dz_eff_Manholer_active",
+    "3": 104,
+    "4": 1,
+    "10": 100
+  },
+  {
+    "1": 90004,
+    "2": "Effect_sum/Skill/dz_event_air_drop_born",
+    "3": 104,
+    "4": 1,
+    "10": 100
+  },
+  {
+    "1": 90005,
+    "2": "Effect_sum/Scene/dz_eff_booster_will",
+    "3": 104,
+    "4": 1,
+    "10": 100
+  },
+  {
+    "1": 90006,
+    "2": "Effect_sum/Scene/scene_SimCombatBsae_warning07",
+    "3": 104,
+    "4": 1,
+    "6": 1,
+    "10": 300,
+    "11": 900
+  },
+  {
+    "1": 910020101,
+    "2": "Effect_sum/Weapon/HG_ATK01_ShotFire_Physical_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 180
+  },
+  {
+    "1": 961101011,
+    "2": "Effect_sum/Weapon/AR_ATK01_ShotFire_FB_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 160
+  },
+  {
+    "1": 961111011,
+    "2": "Effect_sum/Weapon/RF_ATK01_ShotFire_FB_Fake",
+    "7": 1000,
+    "8": 7,
+    "9": 5,
+    "10": 160
+  }
+]

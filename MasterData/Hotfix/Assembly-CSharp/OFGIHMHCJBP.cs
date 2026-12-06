@@ -1,0 +1,12 @@
+public sealed class OFGIHMHCJBP
+{
+	internal readonly NMBBELBIHEO AMAINBNGKAK;
+
+	internal readonly string KKGEHCPMFDC;
+
+	internal OFGIHMHCJBP(NMBBELBIHEO FJPEDDJOIPP, string IEELGIJIDAL)
+	{
+		AMAINBNGKAK = FJPEDDJOIPP;
+		KKGEHCPMFDC = IEELGIJIDAL;
+	}
+}

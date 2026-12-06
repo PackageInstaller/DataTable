@@ -1,0 +1,90 @@
+using System.Collections.Generic;
+using Activities.ActivityKittyCafe;
+using LogEngine;
+
+public class PAFEDLGIIMO : EEMKIBJFPHI
+{
+	public enum FMBGICEMFMI
+	{
+		Loop = 1,
+		Once
+	}
+
+	private KeyValuePair<uint, double>[] GCACIOFLLGF;
+
+	private int KPICJEKJFHE;
+
+	public override MMFACILJIJO CCIFEBJNJCJ
+	{
+		get
+		{
+			/*Error: Read out of bounds.*/;
+		}
+	}
+
+	public override object AGGDPKJDGKM()
+	{
+		return KPICJEKJFHE;
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<ActivityKittyCafeModel> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		GCACIOFLLGF = INEKKKBCCKI.GIHKAGKCKEL.AADEPINFCCI;
+		CKLFGEBMNDN(KPICJEKJFHE = (int)LCHDHKPOFMB);
+	}
+
+	private void CKLFGEBMNDN(int JFDBEBMJNEE)
+	{
+		if (GCACIOFLLGF == null || GCACIOFLLGF.Length == 0 || JFDBEBMJNEE >= GCACIOFLLGF.Length)
+		{
+			COGBCHDNIFL(GHHHLLODBEN: false);
+			return;
+		}
+		KeyValuePair<uint, double> keyValuePair = GCACIOFLLGF[JFDBEBMJNEE];
+		KAPLDNKJLPK.CLHJCHMOMGK();
+		if (KAPLDNKJLPK.AIACIGEOBAP != null && KAPLDNKJLPK.AIACIGEOBAP.KGPAJGNMILN != 2)
+		{
+			LoggerHelper.Error($"[ActivityKittyCafeModel] : 错误的移动 ConfigID: {KAPLDNKJLPK.FFBPLOIDHDG}");
+			KAPLDNKJLPK.PDFOKDFAHMD();
+		}
+		KAPLDNKJLPK.ENAOHNBNLNG(keyValuePair.Key, CAIHPBAGPOP: true, FDPIINDGELB);
+	}
+
+	private void COGBCHDNIFL(bool GHHHLLODBEN)
+	{
+		INEKKKBCCKI.OBOONDNMPED<HKNLLIDLJPN>(GHHHLLODBEN);
+	}
+
+	private void FDPIINDGELB(bool OLAOFIFOENJ)
+	{
+		if (!OLAOFIFOENJ)
+		{
+			COGBCHDNIFL(GHHHLLODBEN: false);
+			return;
+		}
+		uint key = GCACIOFLLGF[INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP].Key;
+		INEKKKBCCKI.GIHKAGKCKEL.GLIHPOHOHHD(key);
+		if (INEKKKBCCKI.GIHKAGKCKEL.HAIGEJJLNOH == FMBGICEMFMI.Once)
+		{
+			if (INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP >= GCACIOFLLGF.Length - 1)
+			{
+				COGBCHDNIFL(GHHHLLODBEN: true);
+				return;
+			}
+			INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP++;
+		}
+		if (INEKKKBCCKI.GIHKAGKCKEL.HAIGEJJLNOH == FMBGICEMFMI.Loop)
+		{
+			if (INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP == GCACIOFLLGF.Length - 1)
+			{
+				INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP = 0;
+			}
+			else
+			{
+				INEKKKBCCKI.GIHKAGKCKEL.JCKHINODFKP++;
+			}
+		}
+		INEKKKBCCKI.OBOONDNMPED<OLIFFJEBDCC>();
+	}
+}

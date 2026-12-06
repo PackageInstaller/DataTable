@@ -1,0 +1,14 @@
+using CommonFrameWork;
+using Google.Protobuf.Collections;
+
+public class FANFPNGGKOB
+{
+	public RepeatedField<uint> JBGAPMEEFPB;
+
+	public FANFPNGGKOB(uint IHCHOJFOAAJ, JMKLFMHKNJN HLENOEFFOKD)
+	{
+		FMAJOMGLFGL dataById = LKPKEOCIFAI.HNNIHDEPNOJ.GetDataById(IHCHOJFOAAJ);
+		JBGAPMEEFPB = dataById.JBGAPMEEFPB;
+		Singleton<OPBJLPKHLLO>.Instance.CDJJFMAHDBO(IHCHOJFOAAJ, HLENOEFFOKD);
+	}
+}

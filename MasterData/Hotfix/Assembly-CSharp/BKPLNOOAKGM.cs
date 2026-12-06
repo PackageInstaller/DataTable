@@ -1,0 +1,8 @@
+public enum BKPLNOOAKGM
+{
+	CLICK,
+	DOWN,
+	UP,
+	LONGPRESS,
+	NONE
+}

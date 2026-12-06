@@ -1,0 +1,389 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class KW_MeshGenerator : MonoBehaviour
+{
+	private enum FCNJFPOGKCH
+	{
+		Down,
+		Right,
+		Up,
+		Left,
+		Fringe
+	}
+
+	private static List<int> IGAIOFCCAMM = new List<int>();
+
+	private static List<Vector3> JDEPPHKMMHG = new List<Vector3>();
+
+	private static List<Color> FCCBAOGFLFI = new List<Color>();
+
+	private static bool PHNINHPAJBA;
+
+	private static bool IEMHBPHDJLA;
+
+	private static float DDGPKHKOFJK;
+
+	private static float CKBEDIPCBPE;
+
+	private static Vector3 HLKMMMLGCLG;
+
+	private static int JLJEPMBGHOD(Vector3 OPADFCOKLIM, Color DEMILDDLMBN)
+	{
+		JDEPPHKMMHG.Add(OPADFCOKLIM);
+		FCCBAOGFLFI.Add(DEMILDDLMBN);
+		return JDEPPHKMMHG.Count - 1;
+	}
+
+	private static float IGAADLNFBDO(float FEMBMDOABIM, int GKMFFKPJDFD, bool NLKPBCIDGHO = false)
+	{
+		int num = GKMFFKPJDFD / 2;
+		float num2 = FEMBMDOABIM / (float)GKMFFKPJDFD;
+		for (int i = 0; i < num; i++)
+		{
+			KKCANELJIPN(GKMFFKPJDFD - i * 2, FEMBMDOABIM * 0.5f - num2 * (float)i, PKCOMLLKNJA: false, NLKPBCIDGHO);
+		}
+		float num3 = num2 * 2f;
+		KKCANELJIPN(num + 2, FEMBMDOABIM * 0.5f + num3, PKCOMLLKNJA: true, NLKPBCIDGHO);
+		return num3;
+	}
+
+	private static void KKCANELJIPN(int MICLJJNHJEA, float NLEPJEHDPIN, bool PKCOMLLKNJA = false, bool NLKPBCIDGHO = false)
+	{
+		if (!PHNINHPAJBA)
+		{
+			if (!PHNINHPAJBA && NLEPJEHDPIN * 0.5f > DDGPKHKOFJK)
+			{
+				PHNINHPAJBA = true;
+			}
+			if (!IEMHBPHDJLA && NLEPJEHDPIN > (NLKPBCIDGHO ? 1f : DDGPKHKOFJK))
+			{
+				IEMHBPHDJLA = true;
+				DCPEIIKBOHC(MICLJJNHJEA, NLEPJEHDPIN, Color.white);
+			}
+			int jNMGEKPDOCF = 0;
+			int i;
+			for (i = 0; i < MICLJJNHJEA; i++)
+			{
+				IFOBBFMCHLF(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Down, PKCOMLLKNJA, Color.black);
+			}
+			i = MICLJJNHJEA - 1;
+			for (jNMGEKPDOCF = 1; jNMGEKPDOCF < MICLJJNHJEA; jNMGEKPDOCF++)
+			{
+				IFOBBFMCHLF(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Right, PKCOMLLKNJA, Color.black);
+			}
+			jNMGEKPDOCF = MICLJJNHJEA - 1;
+			for (i = MICLJJNHJEA - 2; i >= 0; i--)
+			{
+				IFOBBFMCHLF(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Up, PKCOMLLKNJA, Color.black);
+			}
+			i = 0;
+			for (jNMGEKPDOCF = MICLJJNHJEA - 2; jNMGEKPDOCF > 0; jNMGEKPDOCF--)
+			{
+				IFOBBFMCHLF(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Left, PKCOMLLKNJA, Color.black);
+			}
+		}
+	}
+
+	private static void MFNPOKABAPC(int MICLJJNHJEA, float NLEPJEHDPIN, int MDLJCPCEJCM, int JNMGEKPDOCF, FCNJFPOGKCH JHFANBOIACB, Color DEMILDDLMBN)
+	{
+		Vector3 vector = 1f / (float)MICLJJNHJEA * HLKMMMLGCLG * NLEPJEHDPIN;
+		Vector3 vector2 = new Vector3(((float)MDLJCPCEJCM / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.x, 0f, ((float)JNMGEKPDOCF / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.z) * NLEPJEHDPIN;
+		Vector3 oPADFCOKLIM = vector2 + new Vector3(0f, 0f - CKBEDIPCBPE, 0f);
+		Vector3 oPADFCOKLIM2 = vector2 + new Vector3(vector.x, 0f - CKBEDIPCBPE, 0f);
+		Vector3 oPADFCOKLIM3 = vector2 + new Vector3(0f, 0f - CKBEDIPCBPE, vector.z);
+		Vector3 oPADFCOKLIM4 = vector2 + new Vector3(vector.x, 0f - CKBEDIPCBPE, vector.z);
+		if (JHFANBOIACB == FCNJFPOGKCH.Down)
+		{
+			oPADFCOKLIM3 = new Vector3(vector2.x, 0f - CKBEDIPCBPE, 0f - vector2.z);
+			oPADFCOKLIM4 = new Vector3(vector2.x + vector.x, 0f - CKBEDIPCBPE, 0f - vector2.z);
+		}
+		int hDKLGMDAHAF = JLJEPMBGHOD(oPADFCOKLIM, DEMILDDLMBN);
+		int bPHCLKPIEIK = JLJEPMBGHOD(oPADFCOKLIM2, DEMILDDLMBN);
+		int jEDBOLJAIGH = JLJEPMBGHOD(oPADFCOKLIM3, DEMILDDLMBN);
+		int gDHHEFJJINI = JLJEPMBGHOD(oPADFCOKLIM4, DEMILDDLMBN);
+		DBAIECKDIJB(bPHCLKPIEIK, hDKLGMDAHAF, gDHHEFJJINI, jEDBOLJAIGH);
+	}
+
+	private static void DBAIECKDIJB(int BPHCLKPIEIK, int HDKLGMDAHAF, int GDHHEFJJINI, int JEDBOLJAIGH)
+	{
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+	}
+
+	private static void BJBCKJIBCEJ(FCNJFPOGKCH JHFANBOIACB, int BPELJJFBGGB, int ECFGEDDFKPG, int AOGKEPGKELL, int KFOJFNIIEBB, Vector3 OPADFCOKLIM, Vector3 MKEMAJFGGCH, Color DEMILDDLMBN)
+	{
+		switch (JHFANBOIACB)
+		{
+		case FCNJFPOGKCH.Fringe:
+			DBAIECKDIJB(BPELJJFBGGB, ECFGEDDFKPG, AOGKEPGKELL, KFOJFNIIEBB);
+			return;
+		case FCNJFPOGKCH.Down:
+		{
+			int nABKFFBIAHF = JLJEPMBGHOD(OPADFCOKLIM + new Vector3(MKEMAJFGGCH.x / 2f, 0f, MKEMAJFGGCH.z), DEMILDDLMBN);
+			FBLNFKKJMBI(BPELJJFBGGB, ECFGEDDFKPG, AOGKEPGKELL, KFOJFNIIEBB, nABKFFBIAHF);
+			break;
+		}
+		}
+		if (JHFANBOIACB == FCNJFPOGKCH.Right)
+		{
+			int nABKFFBIAHF = JLJEPMBGHOD(OPADFCOKLIM + new Vector3(0f, 0f, MKEMAJFGGCH.z / 2f), DEMILDDLMBN);
+			NPDEAEOKDID(BPELJJFBGGB, ECFGEDDFKPG, AOGKEPGKELL, KFOJFNIIEBB, nABKFFBIAHF);
+		}
+		if (JHFANBOIACB == FCNJFPOGKCH.Up)
+		{
+			int nABKFFBIAHF = JLJEPMBGHOD(OPADFCOKLIM + new Vector3(MKEMAJFGGCH.x / 2f, 0f, 0f), DEMILDDLMBN);
+			HECBGHAKIDG(BPELJJFBGGB, ECFGEDDFKPG, AOGKEPGKELL, KFOJFNIIEBB, nABKFFBIAHF);
+		}
+		if (JHFANBOIACB == FCNJFPOGKCH.Left)
+		{
+			int nABKFFBIAHF = JLJEPMBGHOD(OPADFCOKLIM + new Vector3(MKEMAJFGGCH.x, 0f, MKEMAJFGGCH.z / 2f), DEMILDDLMBN);
+			LGIGEFJLFFB(BPELJJFBGGB, ECFGEDDFKPG, AOGKEPGKELL, KFOJFNIIEBB, nABKFFBIAHF);
+		}
+	}
+
+	public static Mesh BILGIPOJLEN(float FEMBMDOABIM, int GKMFFKPJDFD, float NMCONIBHJBE)
+	{
+		PHNINHPAJBA = false;
+		IEMHBPHDJLA = false;
+		DDGPKHKOFJK = NMCONIBHJBE;
+		CKBEDIPCBPE = NMCONIBHJBE * 0.5f;
+		HLKMMMLGCLG = Vector3.one;
+		JDEPPHKMMHG.Clear();
+		IGAIOFCCAMM.Clear();
+		FCCBAOGFLFI.Clear();
+		float num = IGAADLNFBDO(FEMBMDOABIM, GKMFFKPJDFD);
+		int num2 = GKMFFKPJDFD / 2 + 4;
+		int num3 = (int)((float)GKMFFKPJDFD / 4f);
+		int JCIPIHIIBNL = num2 - 2;
+		do
+		{
+			int cCFNJIAIHMB = num3;
+			num += AECKANKKGEB(JCIPIHIIBNL + 2, FEMBMDOABIM * 0.5f + num, cCFNJIAIHMB, out JCIPIHIIBNL);
+		}
+		while (num * 0.5f < NMCONIBHJBE);
+		return new Mesh
+		{
+			vertices = JDEPPHKMMHG.ToArray(),
+			triangles = IGAIOFCCAMM.ToArray(),
+			colors = FCCBAOGFLFI.ToArray()
+		};
+	}
+
+	public KW_MeshGenerator()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		((short[])/*Error near IL_0003: Stack underflow*/)[/*Error near IL_0003: Stack underflow*/] = (short)/*Error near IL_0003: Stack underflow*/;
+		if (/*Error near IL_0005: Stack underflow*/ < /*Error near IL_0005: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	private static float AECKANKKGEB(int MICLJJNHJEA, float BOGBNBGFOMG, int CCFNJIAIHMB, out int JCIPIHIIBNL)
+	{
+		float num = 0f;
+		for (int i = 0; i < CCFNJIAIHMB; i++)
+		{
+			if (i < CCFNJIAIHMB - 1)
+			{
+				int mICLJJNHJEA = MICLJJNHJEA + 2 * i;
+				num += 1f / (float)(MICLJJNHJEA - 2) * BOGBNBGFOMG * 2f;
+				KKCANELJIPN(mICLJJNHJEA, BOGBNBGFOMG + num);
+			}
+			else
+			{
+				int mICLJJNHJEA2 = (MICLJJNHJEA + 2 * i) / 2 + 1;
+				num += 1f / (float)(MICLJJNHJEA - 2) * BOGBNBGFOMG * 4f;
+				KKCANELJIPN(mICLJJNHJEA2, BOGBNBGFOMG + num, PKCOMLLKNJA: true);
+			}
+		}
+		JCIPIHIIBNL = (MICLJJNHJEA + 2 * (CCFNJIAIHMB - 1)) / 2 + 1;
+		return num;
+	}
+
+	public static Mesh PKJOFDJENHG(int GKMFFKPJDFD, Vector3 NLEPJEHDPIN)
+	{
+		PHNINHPAJBA = false;
+		IEMHBPHDJLA = false;
+		DDGPKHKOFJK = NLEPJEHDPIN.y;
+		CKBEDIPCBPE = DDGPKHKOFJK;
+		HLKMMMLGCLG = NLEPJEHDPIN;
+		JDEPPHKMMHG.Clear();
+		IGAIOFCCAMM.Clear();
+		FCCBAOGFLFI.Clear();
+		IGAADLNFBDO(2f, GKMFFKPJDFD, NLKPBCIDGHO: true);
+		return new Mesh
+		{
+			vertices = JDEPPHKMMHG.ToArray(),
+			triangles = IGAIOFCCAMM.ToArray(),
+			colors = FCCBAOGFLFI.ToArray()
+		};
+	}
+
+	private static void HECBGHAKIDG(int BPHCLKPIEIK, int HDKLGMDAHAF, int GDHHEFJJINI, int JEDBOLJAIGH, int NABKFFBIAHF)
+	{
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+	}
+
+	private static void LGIGEFJLFFB(int BPHCLKPIEIK, int HDKLGMDAHAF, int GDHHEFJJINI, int JEDBOLJAIGH, int NABKFFBIAHF)
+	{
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+	}
+
+	private static void NPDEAEOKDID(int BPHCLKPIEIK, int HDKLGMDAHAF, int GDHHEFJJINI, int JEDBOLJAIGH, int NABKFFBIAHF)
+	{
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+	}
+
+	private static void AODMPNPHMGA(int MICLJJNHJEA, float NLEPJEHDPIN, int MDLJCPCEJCM, int JNMGEKPDOCF, FCNJFPOGKCH JHFANBOIACB, Color DEMILDDLMBN)
+	{
+		Vector3 vector = 1f / (float)MICLJJNHJEA * HLKMMMLGCLG * NLEPJEHDPIN;
+		Vector3 vector2 = new Vector3(((float)MDLJCPCEJCM / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.x, 0f, ((float)JNMGEKPDOCF / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.z) * NLEPJEHDPIN;
+		Vector3 vector3 = Vector3.zero;
+		Vector3 vector4 = new Vector3(vector.x, 0f, 0f);
+		Vector3 vector5 = new Vector3(0f, 0f, vector.z);
+		Vector3 vector6 = new Vector3(vector.x, 0f, vector.z);
+		switch (JHFANBOIACB)
+		{
+		case FCNJFPOGKCH.Down:
+			vector5 = new Vector3(0f, 0f - DDGPKHKOFJK, 0f);
+			vector6 = new Vector3(vector.x, 0f - DDGPKHKOFJK, 0f);
+			break;
+		case FCNJFPOGKCH.Right:
+			vector3 = new Vector3(vector.x, 0f - DDGPKHKOFJK, 0f);
+			vector5 = new Vector3(vector.x, 0f - DDGPKHKOFJK, vector.z);
+			break;
+		case FCNJFPOGKCH.Up:
+			vector3 = new Vector3(0f, 0f - DDGPKHKOFJK, vector.z);
+			vector4 = new Vector3(vector.x, 0f - DDGPKHKOFJK, vector.z);
+			break;
+		case FCNJFPOGKCH.Left:
+			vector4 = new Vector3(0f, 0f - DDGPKHKOFJK, 0f);
+			vector6 = new Vector3(0f, 0f - DDGPKHKOFJK, vector.z);
+			break;
+		}
+		int hDKLGMDAHAF = JLJEPMBGHOD(vector2 + vector3, DEMILDDLMBN);
+		int bPHCLKPIEIK = JLJEPMBGHOD(vector2 + vector4, DEMILDDLMBN);
+		int jEDBOLJAIGH = JLJEPMBGHOD(vector2 + vector5, DEMILDDLMBN);
+		int gDHHEFJJINI = JLJEPMBGHOD(vector2 + vector6, DEMILDDLMBN);
+		DBAIECKDIJB(bPHCLKPIEIK, hDKLGMDAHAF, gDHHEFJJINI, jEDBOLJAIGH);
+	}
+
+	private static void IFOBBFMCHLF(int MICLJJNHJEA, float NLEPJEHDPIN, int MDLJCPCEJCM, int JNMGEKPDOCF, FCNJFPOGKCH JHFANBOIACB, bool PKCOMLLKNJA, Color DEMILDDLMBN)
+	{
+		Vector3 mKEMAJFGGCH = 1f / (float)MICLJJNHJEA * HLKMMMLGCLG * NLEPJEHDPIN;
+		Vector3 vector = new Vector3(((float)MDLJCPCEJCM / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.x, 0f, ((float)JNMGEKPDOCF / (float)MICLJJNHJEA - 0.5f) * HLKMMMLGCLG.z) * NLEPJEHDPIN;
+		int num = JLJEPMBGHOD(vector, DEMILDDLMBN);
+		int num2 = JLJEPMBGHOD(vector + new Vector3(mKEMAJFGGCH.x, 0f, 0f), DEMILDDLMBN);
+		int num3 = JLJEPMBGHOD(vector + new Vector3(0f, 0f, mKEMAJFGGCH.z), DEMILDDLMBN);
+		int num4 = JLJEPMBGHOD(vector + new Vector3(mKEMAJFGGCH.x, 0f, mKEMAJFGGCH.z), DEMILDDLMBN);
+		if (PKCOMLLKNJA)
+		{
+			if (Mathf.Abs(MDLJCPCEJCM - JNMGEKPDOCF) == MICLJJNHJEA - 1 || Mathf.Abs(MDLJCPCEJCM - JNMGEKPDOCF) == 0)
+			{
+				JHFANBOIACB = FCNJFPOGKCH.Fringe;
+			}
+			BJBCKJIBCEJ(JHFANBOIACB, num, num2, num3, num4, vector, mKEMAJFGGCH, DEMILDDLMBN);
+		}
+		else
+		{
+			DBAIECKDIJB(num, num2, num3, num4);
+		}
+	}
+
+	private static void FBLNFKKJMBI(int BPHCLKPIEIK, int HDKLGMDAHAF, int GDHHEFJJINI, int JEDBOLJAIGH, int NABKFFBIAHF)
+	{
+		IGAIOFCCAMM.Add(GDHHEFJJINI);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(BPHCLKPIEIK);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+		IGAIOFCCAMM.Add(NABKFFBIAHF);
+		IGAIOFCCAMM.Add(JEDBOLJAIGH);
+		IGAIOFCCAMM.Add(HDKLGMDAHAF);
+	}
+
+	private static void DCPEIIKBOHC(int MICLJJNHJEA, float NLEPJEHDPIN, Color DEMILDDLMBN)
+	{
+		int jNMGEKPDOCF = 0;
+		int i;
+		for (i = 0; i < MICLJJNHJEA; i++)
+		{
+			AODMPNPHMGA(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Down, DEMILDDLMBN);
+		}
+		i = MICLJJNHJEA - 1;
+		for (jNMGEKPDOCF = 0; jNMGEKPDOCF < MICLJJNHJEA; jNMGEKPDOCF++)
+		{
+			AODMPNPHMGA(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Right, DEMILDDLMBN);
+		}
+		jNMGEKPDOCF = MICLJJNHJEA - 1;
+		for (i = MICLJJNHJEA - 1; i >= 0; i--)
+		{
+			AODMPNPHMGA(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Up, DEMILDDLMBN);
+		}
+		i = 0;
+		for (jNMGEKPDOCF = MICLJJNHJEA - 1; jNMGEKPDOCF >= 0; jNMGEKPDOCF--)
+		{
+			AODMPNPHMGA(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Left, DEMILDDLMBN);
+		}
+		i = 0;
+		jNMGEKPDOCF = 0;
+		for (i = 0; i < MICLJJNHJEA; i++)
+		{
+			MFNPOKABAPC(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Down, DEMILDDLMBN);
+		}
+		i = MICLJJNHJEA - 1;
+		for (jNMGEKPDOCF = 0; jNMGEKPDOCF < MICLJJNHJEA; jNMGEKPDOCF++)
+		{
+			MFNPOKABAPC(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Right, DEMILDDLMBN);
+		}
+		jNMGEKPDOCF = MICLJJNHJEA - 1;
+		for (i = MICLJJNHJEA - 1; i >= 0; i--)
+		{
+			MFNPOKABAPC(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Up, DEMILDDLMBN);
+		}
+		i = 0;
+		for (jNMGEKPDOCF = MICLJJNHJEA - 1; jNMGEKPDOCF >= 0; jNMGEKPDOCF--)
+		{
+			MFNPOKABAPC(MICLJJNHJEA, NLEPJEHDPIN, i, jNMGEKPDOCF, FCNJFPOGKCH.Left, DEMILDDLMBN);
+		}
+	}
+}

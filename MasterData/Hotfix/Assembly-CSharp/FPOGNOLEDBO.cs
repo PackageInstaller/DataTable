@@ -1,0 +1,7 @@
+public class FPOGNOLEDBO : ANKGNOJFCMD
+{
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		return true;
+	}
+}

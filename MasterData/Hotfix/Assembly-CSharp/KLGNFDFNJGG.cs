@@ -1,0 +1,56 @@
+using System.Collections.Generic;
+using Darkov.Common;
+using UnityEngine;
+
+public class KLGNFDFNJGG : BFJMDODNFDK
+{
+	public BJDKAJNLCPA HNMAKIIFAMF;
+
+	public uint OIOGIAAKIGN;
+
+	public uint JPLPGLAMCNK;
+
+	public uint EMLFJCGBGBP;
+
+	public uint JMMBCAFFMFE;
+
+	public uint ONACGFGNJJF;
+
+	public uint NIGNAOPNOIE;
+
+	public OAJMNCFBCPF JPKOJNKLDOP;
+
+	public uint CBLHHMLLKCE;
+
+	public List<Vector3> LPKNPCOLKDJ = new List<Vector3>();
+
+	public DarkovMonsterPatrolPathConfig.CAKKCKNAOND FMEDOOBLOFB;
+
+	public List<uint> OPBOGMHCCMA = new List<uint>();
+
+	public bool ABKLPGIFGGF;
+
+	public bool HAECHIDIMKE;
+
+	public bool HBLADKPFDDG;
+
+	public JCKMLKBLMDJ MPALIJCANMO()
+	{
+		return new JCKMLKBLMDJ
+		{
+			HNMAKIIFAMF = HNMAKIIFAMF,
+			JMMBCAFFMFE = ((JMMBCAFFMFE != 0) ? JMMBCAFFMFE : OIOGIAAKIGN),
+			ONACGFGNJJF = ONACGFGNJJF,
+			CAPFJNDIMAF = CAPFJNDIMAF,
+			NIGNAOPNOIE = NIGNAOPNOIE,
+			JPKOJNKLDOP = JPKOJNKLDOP,
+			CBLHHMLLKCE = CBLHHMLLKCE,
+			IJDOCFBBHPN = IJDOCFBBHPN,
+			LPKNPCOLKDJ = LPKNPCOLKDJ,
+			DIHCNFDOPII = DIHCNFDOPII.eulerAngles,
+			FMEDOOBLOFB = FMEDOOBLOFB,
+			DECAHODEMEC = DECAHODEMEC,
+			EJNJEKKMDMC = EJNJEKKMDMC
+		};
+	}
+}

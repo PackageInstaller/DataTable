@@ -1,0 +1,25 @@
+using System.Text;
+using GF2.Battle.Meta;
+
+internal interface HBOPLFDHFOB : GBGKODMIKAO
+{
+	bool JEKKLONAJKK { get; }
+
+	StringBuilder NOADEBEKHEE { get; }
+
+	void CBICOFMOKKM(long MCECGOJNAPA, Unique GFOOCHEGJGC, Unique KAJHGBLAHPJ, FIEGMODNALK KNAMEIBOJNI);
+
+	void NDDFGLEDKHH();
+
+	void GNFCOGGNDKE(string GFNKLLBLKLK);
+
+	void ELLBIIJJDIN(string GFNKLLBLKLK);
+
+	void MKGDOIJFOND(EAEGOBPPEJE OOFNHKBPKHK, long MCECGOJNAPA, Unique GFOOCHEGJGC, Unique EINHMLNLKGM, FIEGMODNALK KNAMEIBOJNI);
+
+	void HOPCCPICEGI(string GFNKLLBLKLK, Unique PGLIFEADPLM = default(Unique), Unique CJFMKBOELMI = default(Unique), bool OGIKBKDOLDH = false, long JDIOPLGDMBD = 0L);
+
+	void AJADABBMMPE();
+
+	void MNEIOJEIFPB(string GFNKLLBLKLK, bool GBDIEGOIIHH = true);
+}

@@ -1,0 +1,34 @@
+public struct IACBLKFBCJM
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public uint KMNKMNIONNC;
+
+	public uint FJBHLDKGPEO;
+
+	public uint JKCOINKIILJ;
+
+	public bool KAGAPBMHEEC;
+
+	public uint DOJKALABIOL;
+
+	public int LHDBHFGNLEJ;
+
+	public bool GCHCBHBKPML;
+
+	public bool BABHEEHEJPD;
+
+	public OGLGGHCHOLG MMMFCHIGGKC;
+
+	public OGLGGHCHOLG GHLIMAJPBNN;
+
+	public uint PNCHGAGGEMC;
+
+	public OGLGGHCHOLG HIFDMFAAIOK;
+
+	public OGLGGHCHOLG FCJFFAGCHHA;
+
+	public OGLGGHCHOLG CMGJNJLAALB;
+
+	public bool CNLDHFJMBID;
+}

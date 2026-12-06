@@ -1,0 +1,4 @@
+public struct GDBEDEKLNDG
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

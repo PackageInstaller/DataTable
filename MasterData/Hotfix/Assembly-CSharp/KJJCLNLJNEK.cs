@@ -1,0 +1,198 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class KJJCLNLJNEK
+{
+	public int FABHKIENPEK;
+
+	public int FLEKCGFLJIA;
+
+	public int PCBGAALPLEI = -1;
+
+	public LKLOCECGHBK[] FPNKNEHAJGN;
+
+	public DGKGADOHDMJ FHPEIBHNCNJ;
+
+	public Vector3 HIBJHKBGELE;
+
+	public FHJOGHNACHG PCNDKPGGBLK;
+
+	public NCNLJOAEJGK AHPBDLGGLLM;
+
+	private Dictionary<uint, NBDLHAPGODH> OCBOLEJKANA = new Dictionary<uint, NBDLHAPGODH>(3);
+
+	public void BGEOHDGJPOC()
+	{
+		for (int i = 0; i < FPNKNEHAJGN.Length; i++)
+		{
+			if (FPNKNEHAJGN[i] != null)
+			{
+				FPNKNEHAJGN[i].BGEOHDGJPOC();
+			}
+		}
+		FPNKNEHAJGN = null;
+	}
+
+	public bool IGOCBAFKDBF(in NBDLHAPGODH POAAELKFHKN)
+	{
+		if (OCBOLEJKANA.ContainsKey(POAAELKFHKN.FGBALLEPPIP))
+		{
+			return false;
+		}
+		OCBOLEJKANA.Add(POAAELKFHKN.FGBALLEPPIP, POAAELKFHKN);
+		return true;
+	}
+
+	public KJJCLNLJNEK(int FABHKIENPEK, int FLEKCGFLJIA)
+	{
+		PCNDKPGGBLK = new FHJOGHNACHG();
+		this.FABHKIENPEK = FABHKIENPEK;
+		this.FLEKCGFLJIA = FLEKCGFLJIA;
+		if (DMAIBPDOCDD.JOFCDBFLMNO.PLOMCILFBBK.GHHCCNIPHCO((ushort)this.FABHKIENPEK, (ushort)this.FLEKCGFLJIA, out FHPEIBHNCNJ))
+		{
+			PCBGAALPLEI = FHPEIBHNCNJ.DNFLJBBMKBJ;
+		}
+		HIBJHKBGELE = DKJAJHIHMBN.OHHFMIKLOGE((short)this.FABHKIENPEK, (short)this.FLEKCGFLJIA);
+		FPNKNEHAJGN = new LKLOCECGHBK[4];
+	}
+
+	public bool FHJNPLNAIJF(NCNLJOAEJGK PLBJLNMMDCI)
+	{
+		if (!this.DOCBOFOGKMJ(PLBJLNMMDCI, out var PAPJDGEPNMB))
+		{
+			return false;
+		}
+		return PCNDKPGGBLK.FHJNPLNAIJF(PAPJDGEPNMB);
+	}
+
+	public bool IALGILAOCFN(NCNLJOAEJGK PLBJLNMMDCI)
+	{
+		if (!this.DOCBOFOGKMJ(PLBJLNMMDCI, out var PAPJDGEPNMB))
+		{
+			return false;
+		}
+		return PCNDKPGGBLK.IALGILAOCFN(PAPJDGEPNMB);
+	}
+
+	public bool AMDEDIGNPIL()
+	{
+		return PCNDKPGGBLK.AMDEDIGNPIL();
+	}
+
+	public void HKHMHPMFGFO(uint FGBALLEPPIP)
+	{
+		int num = 4;
+		for (int i = 0; i < num; i++)
+		{
+			LKLOCECGHBK lKLOCECGHBK = FPNKNEHAJGN[i];
+			if (lKLOCECGHBK != null && lKLOCECGHBK.MIKILPPDFAO && lKLOCECGHBK.HCJPPENCLFB == FGBALLEPPIP)
+			{
+				lKLOCECGHBK.BGEOHDGJPOC();
+				FPNKNEHAJGN[i] = null;
+			}
+		}
+	}
+
+	public bool JJMJPJLAOHN(uint CEMGPJBDIIN)
+	{
+		if (CEMGPJBDIIN == 0)
+		{
+			return OCBOLEJKANA.Count > 0;
+		}
+		foreach (NBDLHAPGODH value in OCBOLEJKANA.Values)
+		{
+			if (CEMGPJBDIIN != value.FGBALLEPPIP)
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
+	public bool FHJNPLNAIJF(MAJHKFJDPAL PAPJDGEPNMB)
+	{
+		return PCNDKPGGBLK.FHJNPLNAIJF(PAPJDGEPNMB);
+	}
+
+	public bool CMNOKDEMJBL(MAJHKFJDPAL OPADFCOKLIM, out LKLOCECGHBK PDDNCBMGJHJ)
+	{
+		PHIKKEPADGA iKEGEMHHBDA = PHIKKEPADGA.eNum;
+		switch (OPADFCOKLIM)
+		{
+		case MAJHKFJDPAL.UP:
+			iKEGEMHHBDA = PHIKKEPADGA.eUp;
+			break;
+		case MAJHKFJDPAL.Right:
+			iKEGEMHHBDA = PHIKKEPADGA.eRight;
+			break;
+		case MAJHKFJDPAL.Down:
+			iKEGEMHHBDA = PHIKKEPADGA.eDown;
+			break;
+		case MAJHKFJDPAL.Left:
+			iKEGEMHHBDA = PHIKKEPADGA.eLeft;
+			break;
+		}
+		return CMNOKDEMJBL(iKEGEMHHBDA, out PDDNCBMGJHJ);
+	}
+
+	public bool IALGILAOCFN(MAJHKFJDPAL PAPJDGEPNMB)
+	{
+		return PCNDKPGGBLK.IALGILAOCFN(PAPJDGEPNMB);
+	}
+
+	public void GPIDCAHIEJN(OIKCBELPCGK BLBAOLKJKLI)
+	{
+		LKLOCECGHBK lKLOCECGHBK = new LKLOCECGHBK(this, BLBAOLKJKLI, PCBGAALPLEI);
+		FPNKNEHAJGN[(int)BLBAOLKJKLI.LLHCLCEKFBD] = lKLOCECGHBK;
+	}
+
+	public bool JCECCIICLJL(in NBDLHAPGODH POAAELKFHKN)
+	{
+		if (!OCBOLEJKANA.ContainsKey(POAAELKFHKN.FGBALLEPPIP))
+		{
+			return false;
+		}
+		OCBOLEJKANA.Remove(POAAELKFHKN.FGBALLEPPIP);
+		return true;
+	}
+
+	public void KGAFPGFKEAP(in CPDLPDKHNJD FLNACJHPFDF, MAJHKFJDPAL PAPJDGEPNMB)
+	{
+		PCNDKPGGBLK.KGAFPGFKEAP(in FLNACJHPFDF, PAPJDGEPNMB);
+	}
+
+	public bool CMNOKDEMJBL(PHIKKEPADGA IKEGEMHHBDA, out LKLOCECGHBK PDDNCBMGJHJ)
+	{
+		if (IKEGEMHHBDA < PHIKKEPADGA.eLeft || IKEGEMHHBDA == PHIKKEPADGA.eNum)
+		{
+			PDDNCBMGJHJ = null;
+			return false;
+		}
+		PDDNCBMGJHJ = FPNKNEHAJGN[(int)IKEGEMHHBDA];
+		return PDDNCBMGJHJ != null;
+	}
+
+	public void NNOGEEDJIGN(in CPDLPDKHNJD FLNACJHPFDF, MAJHKFJDPAL PAPJDGEPNMB)
+	{
+		PCNDKPGGBLK.NNOGEEDJIGN(in FLNACJHPFDF, PAPJDGEPNMB);
+	}
+
+	public bool GEKOEEOIEFH(NCNLJOAEJGK PLBJLNMMDCI)
+	{
+		int num = FABHKIENPEK - PLBJLNMMDCI.HMAFMFPMMAA;
+		int num2 = FLEKCGFLJIA - PLBJLNMMDCI.PDJKLHDPGMC;
+		if (num != 0 || (num2 != 1 && num2 != -1))
+		{
+			if (num2 == 0)
+			{
+				if (num != 1)
+				{
+					return num == -1;
+				}
+				return true;
+			}
+			return false;
+		}
+		return true;
+	}
+}

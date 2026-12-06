@@ -1,0 +1,16 @@
+public class PDEGFKAKLKC : ANKGNOJFCMD
+{
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		base.DBLNKDNPLBF(LJMABNJLPNL);
+	}
+
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		if (CADAAEOBODM is GBKHJPLILON)
+		{
+			return true;
+		}
+		return false;
+	}
+}

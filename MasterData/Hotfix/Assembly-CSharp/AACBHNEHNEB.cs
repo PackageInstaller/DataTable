@@ -1,0 +1,177 @@
+using CommonFrameWork;
+using UnityEngine;
+
+public class AACBHNEHNEB
+{
+	[GFFHCFGPBIM]
+	public delegate bool EDMJFOGIDPO(NCNLJOAEJGK JCMPGFFGENB, Vector3 OKEJNPGHLKM);
+
+	[GFFHCFGPBIM]
+	public delegate void NPOPIJCKIIE(NCNLJOAEJGK JCMPGFFGENB, Vector3 OKEJNPGHLKM);
+
+	[GFFHCFGPBIM]
+	public delegate void DMJMFAPAHHG(NCNLJOAEJGK JCMPGFFGENB, Vector3 OKEJNPGHLKM, Vector2 IBJMGFFGNOP, int CKBONDGEPOG);
+
+	[GFFHCFGPBIM]
+	public delegate void JLODLAPHDAP();
+
+	public EDMJFOGIDPO KCBJEEABHAM;
+
+	public NPOPIJCKIIE HOIFFIIGKMB;
+
+	public NPOPIJCKIIE HNHGEIBBBEJ;
+
+	public JLODLAPHDAP LELMKDENPFA;
+
+	public DMJMFAPAHHG FAPMMFAGJFE;
+
+	private bool KAKLDOEMKAD;
+
+	private NCNLJOAEJGK DCONDKJNOEE;
+
+	private EmbattleCameraController PFLODPMFMDA;
+
+	private bool DEPFLIOHNHC;
+
+	public Camera NKAPEHMHMDB;
+
+	public void ILICHNBPGEC(Vector2 IBJMGFFGNOP, int CKBONDGEPOG)
+	{
+		if (FAPMMFAGJFE != null)
+		{
+			NCNLJOAEJGK jCMPGFFGENB = EBENBDHIDGB(IBJMGFFGNOP.x, IBJMGFFGNOP.y, out var OPADFCOKLIM);
+			FAPMMFAGJFE(jCMPGFFGENB, OPADFCOKLIM, IBJMGFFGNOP, CKBONDGEPOG);
+		}
+	}
+
+	public void LPGHBBNLIFA()
+	{
+		NKAPEHMHMDB = Camera.main;
+		PFLODPMFMDA = MonoSingleton<EmbattleCameraController>.IMEHFOJFKKB;
+		DEPFLIOHNHC = PFLODPMFMDA != null;
+		Singleton<KCKFAOPPOGK>.Instance.IJCBFELFGGC += PJCNNLLCHBP;
+		Singleton<KCKFAOPPOGK>.Instance.FDMKNGNFHJC += HEBBNGPIBOG;
+		Singleton<KCKFAOPPOGK>.Instance.NHFANPHGCOD += PFLCKOBBODG;
+		Singleton<KCKFAOPPOGK>.Instance.BOJPFIKEOBN += NPDMHKPIFGA;
+		Singleton<KCKFAOPPOGK>.Instance.NPIJFDHBCOF += ILICHNBPGEC;
+		Singleton<KCKFAOPPOGK>.Instance.DJPDMKNDLEI += NPDMHKPIFGA;
+	}
+
+	public Vector3 KDLJBOAALLO(float EBOIDJCFPPC, float PGMNEDAHJNO)
+	{
+		EBENBDHIDGB(EBOIDJCFPPC, PGMNEDAHJNO, out var OPADFCOKLIM);
+		return OPADFCOKLIM;
+	}
+
+	public AACBHNEHNEB()
+	{
+		//IL_0003: Invalid comparison between Unknown and I
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if ((nint)/*Error near IL_0005: Stack underflow*/ < checked((nint)/*Error near IL_0003: Stack underflow*/))
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public void DACBMJGCAPK()
+	{
+		NKAPEHMHMDB = null;
+		PFLODPMFMDA = null;
+		KCBJEEABHAM = null;
+		HOIFFIIGKMB = null;
+		HNHGEIBBBEJ = null;
+		FAPMMFAGJFE = null;
+		LELMKDENPFA = null;
+		Singleton<KCKFAOPPOGK>.Instance.IJCBFELFGGC -= PJCNNLLCHBP;
+		Singleton<KCKFAOPPOGK>.Instance.FDMKNGNFHJC -= HEBBNGPIBOG;
+		Singleton<KCKFAOPPOGK>.Instance.NHFANPHGCOD -= PFLCKOBBODG;
+		Singleton<KCKFAOPPOGK>.Instance.BOJPFIKEOBN -= NPDMHKPIFGA;
+		Singleton<KCKFAOPPOGK>.Instance.NPIJFDHBCOF -= ILICHNBPGEC;
+		Singleton<KCKFAOPPOGK>.Instance.DJPDMKNDLEI -= NPDMHKPIFGA;
+	}
+
+	private void HEBBNGPIBOG(Vector2 LBHAONMAHKF, Vector2 MKEMAJFGGCH)
+	{
+		if (KAKLDOEMKAD)
+		{
+			if (HOIFFIIGKMB != null)
+			{
+				NCNLJOAEJGK nCNLJOAEJGK = EBENBDHIDGB(LBHAONMAHKF.x, LBHAONMAHKF.y, out var OPADFCOKLIM);
+				if (!Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.NAGCHEHLIDE.IELDPCDONIK(nCNLJOAEJGK.GPNEDNDNELJ))
+				{
+					DCONDKJNOEE = nCNLJOAEJGK;
+				}
+				HOIFFIIGKMB(DCONDKJNOEE, OPADFCOKLIM);
+			}
+		}
+		else if (DEPFLIOHNHC)
+		{
+			PFLODPMFMDA.HFAKDIONNPM(LBHAONMAHKF, MKEMAJFGGCH);
+		}
+	}
+
+	public NCNLJOAEJGK EBENBDHIDGB(float EBOIDJCFPPC, float PGMNEDAHJNO)
+	{
+		Vector3 OPADFCOKLIM;
+		return EBENBDHIDGB(EBOIDJCFPPC, PGMNEDAHJNO, out OPADFCOKLIM);
+	}
+
+	private void PFLCKOBBODG(Vector2 LBHAONMAHKF)
+	{
+		if (KAKLDOEMKAD)
+		{
+			if (HNHGEIBBBEJ != null)
+			{
+				NCNLJOAEJGK nCNLJOAEJGK = EBENBDHIDGB(LBHAONMAHKF.x, LBHAONMAHKF.y, out var OPADFCOKLIM);
+				if (!Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.NAGCHEHLIDE.IELDPCDONIK(nCNLJOAEJGK.GPNEDNDNELJ))
+				{
+					DCONDKJNOEE = nCNLJOAEJGK;
+				}
+				HNHGEIBBBEJ(DCONDKJNOEE, OPADFCOKLIM);
+			}
+		}
+		else if (DEPFLIOHNHC)
+		{
+			PFLODPMFMDA.IFCJOCBBOOK(LBHAONMAHKF);
+		}
+	}
+
+	private void PJCNNLLCHBP(Vector2 LBHAONMAHKF)
+	{
+		if (KCBJEEABHAM != null)
+		{
+			DCONDKJNOEE = EBENBDHIDGB(LBHAONMAHKF.x, LBHAONMAHKF.y, out var OPADFCOKLIM);
+			KAKLDOEMKAD = KCBJEEABHAM(DCONDKJNOEE, OPADFCOKLIM);
+		}
+		else
+		{
+			KAKLDOEMKAD = false;
+		}
+		if (!KAKLDOEMKAD && DEPFLIOHNHC)
+		{
+			PFLODPMFMDA.BJBFLKCMOIG(LBHAONMAHKF);
+		}
+	}
+
+	public NCNLJOAEJGK EBENBDHIDGB(float EBOIDJCFPPC, float PGMNEDAHJNO, out Vector3 OPADFCOKLIM)
+	{
+		return LAPHFPGPNCG.EBENBDHIDGB(NKAPEHMHMDB, Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.JINMJKMEGOE.CPOBJFOOOEL, EBOIDJCFPPC, PGMNEDAHJNO, out OPADFCOKLIM);
+	}
+
+	private void NPDMHKPIFGA()
+	{
+		if (KAKLDOEMKAD && LELMKDENPFA != null)
+		{
+			LELMKDENPFA();
+		}
+		KAKLDOEMKAD = false;
+	}
+}

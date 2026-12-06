@@ -1,0 +1,4 @@
+public struct CAKPAIOAPAN
+{
+	public GEHCMLJCOAI NDLNINNCHLP;
+}

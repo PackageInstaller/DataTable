@@ -1,0 +1,57 @@
+using System.Text;
+
+public sealed class ABLDJNFECOA : PFOHOGPEOAD
+{
+	private readonly DEBFDIKGINP DPHKIJKNJMH;
+
+	private readonly BNPDONAFMPI CLBLKEGJNCF;
+
+	public ABLDJNFECOA(EECGILIAIAN FBDAJJHBKAD, DEBFDIKGINP PAPJDGEPNMB, BNPDONAFMPI EKKHGACDHMG)
+		: base(FBDAJJHBKAD)
+	{
+		DPHKIJKNJMH = PAPJDGEPNMB;
+		CLBLKEGJNCF = EKKHGACDHMG;
+	}
+
+	protected override KJDPLLNIBGE KAFJNIDDLCP(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		EECGILIAIAN oJMGDPAPKNL = OJMGDPAPKNL;
+		if (oJMGDPAPKNL == null)
+		{
+			return KJDPLLNIBGE.FAIL;
+		}
+		switch (DPHKIJKNJMH)
+		{
+		case DEBFDIKGINP.Move:
+			if (CLBLKEGJNCF == BNPDONAFMPI.Start)
+			{
+				oJMGDPAPKNL.PDBCBCBBNDP();
+			}
+			else
+			{
+				oJMGDPAPKNL.COGBCHDNIFL();
+			}
+			return KJDPLLNIBGE.SUCC;
+		case DEBFDIKGINP.Run:
+			oJMGDPAPKNL.IJFFIBJDNFK(CLBLKEGJNCF == BNPDONAFMPI.Start);
+			return KJDPLLNIBGE.SUCC;
+		case DEBFDIKGINP.Sprint:
+			if (CLBLKEGJNCF == BNPDONAFMPI.Start)
+			{
+				oJMGDPAPKNL.DALGFFBNBCC();
+				return KJDPLLNIBGE.SUCC;
+			}
+			ICGIBJMKKJL.HCACLDKOOCC($"[DarkovAiSys] [EsLocomotionNode] [实例={oJMGDPAPKNL.DECAHODEMEC}] 不支持 type=Sprint、action=End：缺少 SprintEnd 输入");
+			return KJDPLLNIBGE.FAIL;
+		default:
+			ICGIBJMKKJL.HCACLDKOOCC($"[DarkovAiSys] [EsLocomotionNode] [实例={oJMGDPAPKNL.DECAHODEMEC}] 未匹配位移类型 type={DPHKIJKNJMH}（action={CLBLKEGJNCF}）");
+			return KJDPLLNIBGE.FAIL;
+		}
+	}
+
+	protected override void DBACIKCGNHB(StringBuilder NLPHAFMBOPM, ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		NLPHAFMBOPM.Append(" | type=").Append(DPHKIJKNJMH).Append(" action=")
+			.Append(CLBLKEGJNCF);
+	}
+}

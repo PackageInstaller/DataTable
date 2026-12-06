@@ -1,0 +1,10 @@
+using System.Collections.Generic;
+
+internal interface DGAFOAFEAEH
+{
+	int BGHAEHKPPGM { get; }
+
+	OMAMJJNBPBC HBDANBCIAJM(uint HDNJPFBLHDG);
+
+	OMAMJJNBPBC JPNHDNCGFAO(uint HDNJPFBLHDG, IReadOnlyList<ALMNMNOGBOG> JHBGLPFIHHB, IReadOnlyList<int> IJAJEOIJMMN);
+}

@@ -1,0 +1,4 @@
+public struct DNAPJAAONFN
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

@@ -1,0 +1,4 @@
+public interface ADBLGNPIBCJ
+{
+	void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP);
+}

@@ -1,0 +1,58 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class NNNCBNGBPAI
+{
+	private LFJLAIMELKE IGEIGOHEFMF;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton JKJMDLAEJAH;
+
+	private RectTransform DBENMDHELEP;
+
+	private Text LPOEOHNLLAB;
+
+	public void IHHACOKBHHE(uint AIJFCOCOIDE)
+	{
+		IGEIGOHEFMF.BMIFFDJFELM(AIJFCOCOIDE);
+		LPOEOHNLLAB.text = BJMENJHCOMK.CMBKIFDPJOJ(AIJFCOCOIDE);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(JKJMDLAEJAH).onClick = null;
+		IGEIGOHEFMF.MHEEICBDOEE();
+	}
+
+	public NNNCBNGBPAI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		IGEIGOHEFMF = new LFJLAIMELKE(DBENMDHELEP);
+		IGEIGOHEFMF.HPEJOCHBAFM();
+		MHCKECCEIAH.DCCGIKDBLPO(JKJMDLAEJAH).onClick = HEICCHPCANJ;
+	}
+
+	private void HEICCHPCANJ(GameObject ILBHDFODPJI)
+	{
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIGuildWarMainSuppressionRateInfoDialog);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JKJMDLAEJAH = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Suppression");
+		DBENMDHELEP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_SuppressionProgress");
+		LPOEOHNLLAB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Suppression");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

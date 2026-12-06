@@ -1,0 +1,4 @@
+public struct GFMOBPHPEMC
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

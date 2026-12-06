@@ -1,0 +1,17 @@
+public struct LLKHNJCLGHL
+{
+	public int AMNBOCAFBLE;
+
+	public int OJHKIPMFAPD;
+
+	public bool OCGIIHIBNEN => OJHKIPMFAPD > 0;
+
+	public bool EFCMENNDHPI(LLKHNJCLGHL FAGMGGJEEDO)
+	{
+		if (AMNBOCAFBLE == FAGMGGJEEDO.AMNBOCAFBLE)
+		{
+			return OJHKIPMFAPD == FAGMGGJEEDO.OJHKIPMFAPD;
+		}
+		return false;
+	}
+}

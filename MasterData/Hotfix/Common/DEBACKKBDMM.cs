@@ -1,0 +1,4 @@
+internal enum DEBACKKBDMM
+{
+	Weather
+}

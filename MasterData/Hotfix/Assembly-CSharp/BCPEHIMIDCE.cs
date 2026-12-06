@@ -1,0 +1,21 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public interface BCPEHIMIDCE
+{
+	string MOLMKCBPIAH { get; }
+
+	bool CJMIODAMPAK { get; }
+
+	void KDJGOAOGOLM();
+
+	bool IMHBIDPMKNF(Vector3 FEJNILNCPEL, Vector3 BHPNAHLMIHE, int JPGMGGBEMJG, out Vector3 KDOGBLGEPFJ, out Vector3 AOAIDJBOEHA);
+
+	bool OFBICPGPCLK(Vector3 HIBJHKBGELE, float FLFFOBIOCPG, int JPGMGGBEMJG, out Vector3 HCAMKFEPJJI);
+
+	bool MIELPGNNDKD(Vector3 CONEILLICCH, Vector3 JCECOLIPJCB, int JPGMGGBEMJG, List<Vector3> PLDNADKNAIA);
+
+	bool IMHBIDPMKNF(Vector3 FEJNILNCPEL, Vector3 BHPNAHLMIHE, int JPGMGGBEMJG);
+
+	bool OFCDBIPLNDJ(Vector3 HIBJHKBGELE, int JPGMGGBEMJG, out Vector3 HCAMKFEPJJI);
+}

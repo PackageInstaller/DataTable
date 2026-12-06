@@ -1,0 +1,66 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class BMMGGFBGDNK : MKHILKMJPMJ
+{
+	public struct HGCIOOMLKMD
+	{
+		public Vector2 GFHFCBKAKOG;
+
+		public float FGCMPAFPBJP;
+
+		public float KLCPEBDGJAM;
+
+		public Vector2 GOKNMDIDKNB;
+
+		public Color DEMILDDLMBN;
+
+		public int PACCBFMJEAA;
+
+		public MJMJMNBGDBI NMHIDLMLBHE;
+
+		public void MNCDGGGKNPH(VertexHelper IMKMEEMFBJP, ref float OBONEFPIPOH)
+		{
+			int currentIndexCount = IMKMEEMFBJP.currentIndexCount;
+			Color dEMILDDLMBN = DEMILDDLMBN;
+			if (!(dEMILDDLMBN.a <= 0.01f))
+			{
+				if (OBONEFPIPOH >= FGCMPAFPBJP)
+				{
+					CKPHOEBPNLN.CPAPCLOMCNF(IMKMEEMFBJP, GFHFCBKAKOG, GOKNMDIDKNB, FGCMPAFPBJP, KLCPEBDGJAM, dEMILDDLMBN);
+				}
+				else
+				{
+					CKPHOEBPNLN.CPAPCLOMCNF(IMKMEEMFBJP, GFHFCBKAKOG, GOKNMDIDKNB, OBONEFPIPOH, KLCPEBDGJAM, dEMILDDLMBN);
+				}
+				switch (NMHIDLMLBHE.OMDPMFDBGBO)
+				{
+				case CLGGIBJLNAJ.Outline:
+					dEMILDDLMBN = NMHIDLMLBHE.HCCFOHFCGHI;
+					JAMGMAMHGEE.CDMJDHGJKLE(IMKMEEMFBJP, currentIndexCount, dEMILDDLMBN, NMHIDLMLBHE.KOGNPAGPIFG);
+					break;
+				case CLGGIBJLNAJ.Shadow:
+					dEMILDDLMBN = NMHIDLMLBHE.HCCFOHFCGHI;
+					JAMGMAMHGEE.MFFBFJGEHEB(IMKMEEMFBJP, currentIndexCount, dEMILDDLMBN, NMHIDLMLBHE.KOGNPAGPIFG);
+					break;
+				}
+				OBONEFPIPOH -= FGCMPAFPBJP;
+			}
+		}
+	}
+
+	public List<HGCIOOMLKMD> CMEGDKFJNDL = new List<HGCIOOMLKMD>();
+
+	public void MNCDGGGKNPH(float FGCMPAFPBJP, VertexHelper IMKMEEMFBJP)
+	{
+		for (int i = 0; i < CMEGDKFJNDL.Count; i++)
+		{
+			CMEGDKFJNDL.get_Item(i).MNCDGGGKNPH(IMKMEEMFBJP, ref FGCMPAFPBJP);
+			if (FGCMPAFPBJP <= 0f)
+			{
+				break;
+			}
+		}
+	}
+}

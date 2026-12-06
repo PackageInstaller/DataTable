@@ -1,0 +1,72 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GJLLMFOKHPM
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private ScrollListChild BAMBFKHDJBE;
+
+	private Text MDPHBEDHNFI;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BAMBFKHDJBE = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_GrpLayout");
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+	}
+
+	public void PKBKGFGNFBL(JPBNMLAOJGJ.JIGIJNGKFIJ PAPJDGEPNMB, List<MHJIIPMGNOD.JEAMNEOFEDK> JPFCMHEDDEJ)
+	{
+		switch (PAPJDGEPNMB)
+		{
+		case JPBNMLAOJGJ.JIGIJNGKFIJ.Gun:
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(2005002);
+			break;
+		case JPBNMLAOJGJ.JIGIJNGKFIJ.Equip:
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(2005003);
+			break;
+		case JPBNMLAOJGJ.JIGIJNGKFIJ.Bag:
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(2005004);
+			break;
+		case JPBNMLAOJGJ.JIGIJNGKFIJ.Storage:
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(2005005);
+			break;
+		case JPBNMLAOJGJ.JIGIJNGKFIJ.OtherWeapon:
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(2005070);
+			break;
+		}
+		if (JPFCMHEDDEJ == null || JPFCMHEDDEJ.Count == 0)
+		{
+			return;
+		}
+		foreach (MHJIIPMGNOD.JEAMNEOFEDK item in JPFCMHEDDEJ)
+		{
+			if (item != null && item.BBIPLPPPFFN != null)
+			{
+				JDKBHNGDMJJ jDKBHNGDMJJ = new JDKBHNGDMJJ(BAMBFKHDJBE.GHHMGPGKEBD());
+				jDKBHNGDMJJ.AGHHMENBCAK(IDJOLHPECMD: true);
+				jDKBHNGDMJJ.PKBKGFGNFBL(item.BBIPLPPPFFN);
+			}
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public GJLLMFOKHPM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

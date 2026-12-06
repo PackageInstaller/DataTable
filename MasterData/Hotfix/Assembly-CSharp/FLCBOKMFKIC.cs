@@ -1,0 +1,25 @@
+public class FLCBOKMFKIC : FCLKCDJPPHF
+{
+	private KBJJBAEHOBJ OMHKNCEOJCI;
+
+	public override void MHEEICBDOEE()
+	{
+	}
+
+	public override void DGFCIHCNDKP()
+	{
+		DOOKDDOEPED.BJFMANJLLFO();
+		DOOKDDOEPED.BDBNIAAMMHC(OMHKNCEOJCI.GOBBPPNDMLM);
+		DOOKDDOEPED.ONAGDBAFIAL();
+		HHJFKIFEALP();
+	}
+
+	public override void Update(float PHLIBECGKMO)
+	{
+	}
+
+	protected override void LFKEJNDEGJI(NHBONKELLDN DMLAAAJAFLL)
+	{
+		OMHKNCEOJCI = DMLAAAJAFLL as KBJJBAEHOBJ;
+	}
+}

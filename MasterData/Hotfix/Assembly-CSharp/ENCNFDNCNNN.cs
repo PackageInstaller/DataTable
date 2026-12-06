@@ -1,0 +1,47 @@
+using GF2.Physics;
+using UnityEngine;
+
+public interface ENCNFDNCNNN
+{
+	Object JLJJLHALGAD { get; }
+
+	Vector3 BMPKMJAHGJB { get; set; }
+
+	Vector3 KEDKDBNFCJF { get; set; }
+
+	AnimConfig KHEOJPKDDPJ { get; }
+
+	RagdollMonitor PJHLADMGOIM { get; }
+
+	DFGCIEMFOOG PPLFOJFOEFD { get; }
+
+	HHJDAHGOEAP ACPDBHOHOEF { get; }
+
+	FKMFCFOHBLN LHMFELNJBPH { get; }
+
+	HGDAPNHKOBM CIENNEBFEHB { get; }
+
+	LHKHIPOIJKD KGKLBBJNEKO { get; }
+
+	IMMHBFHMCNC ONIDKPLJLLL { get; }
+
+	float BBKECHPMGFP { get; set; }
+
+	bool PMMBBFKOCED { get; }
+
+	bool JAODIHNOHNI { get; }
+
+	void BNGCAIEBDAE(Color DEMILDDLMBN);
+
+	void KDOLFPLKILA(float LDFDKFBCNIF, float MKLGCENPBKL);
+
+	void FPNPPHIPMGF(bool IMBDBDFDNLH);
+
+	PNKNHPBGGFG MPJKALMKEDE(PIMILFHPNJI PAPJDGEPNMB);
+
+	void PFCMPBFODBB(float LDFDKFBCNIF, float MKLGCENPBKL, uint BNNEPNCJAHK, uint PAPJDGEPNMB, bool IEKENHGJGHD);
+
+	bool JMPMDLNJKKJ();
+
+	void BAAPGCDOJJP();
+}

@@ -1,0 +1,31 @@
+using AVG3DSystem;
+using CommonFrameWork;
+using GF2.Message;
+
+public class LBGCDADEOOH
+{
+	private AVG3DEngine KABEFJGNOMD;
+
+	public AVG3DEngine AFCNKFAELJK => KABEFJGNOMD;
+
+	public LBGCDADEOOH(AVG3DEngine KABEFJGNOMD)
+	{
+		this.KABEFJGNOMD = KABEFJGNOMD;
+	}
+
+	public void BKCKMHPEKJI(uint KANBFHACCCK, uint BLGMNNPMGCB, uint FGMANOEIBJL, uint PMJDFCEAICB)
+	{
+		GIFMAPGCIGE gIFMAPGCIGE = new GIFMAPGCIGE
+		{
+			DMHCKOJOPNN = KANBFHACCCK,
+			CANLHBDBIBC = BLGMNNPMGCB,
+			FOOAJHAKAPD = FGMANOEIBJL,
+			MILILHIEJNJ = PMJDFCEAICB
+		};
+		Singleton<MessageSystemEx>.Instance.SendMessage(LPHEALCCDFF.Avg3dPlotLog, null, gIFMAPGCIGE);
+	}
+
+	internal void NIJCKENBIHJ()
+	{
+	}
+}

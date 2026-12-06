@@ -1,0 +1,78 @@
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class FIKEIAGFHKJ : DDGJKDGNNNK
+{
+	private LFALJOKFAAA DCOENKMOBEM;
+
+	private AIFHJFOPFIN OCPDFDDANLC;
+
+	private int KDEGLMCLHJP;
+
+	protected override void FEOCDAPELPG()
+	{
+		NKKIJGDCLGA.PGPEKBDFAJF(MNMDFEKCDNE.transform, PLIAKPIMEOB, IDMBFMDOMAH: true);
+		base.FEOCDAPELPG();
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		DCOENKMOBEM?.GCOIBHGFMOC();
+		base.GCOIBHGFMOC();
+		BFNMHCFDELN = JNPLIJFMHMB.eNone;
+		LEADNIFHFPD.GCOIBHGFMOC();
+	}
+
+	public override void OGOCLLGKOKB()
+	{
+		base.OGOCLLGKOKB();
+		BFNMHCFDELN = JNPLIJFMHMB.eEmbattle;
+		DCOENKMOBEM.FIPCMNMDGAD(PLIAKPIMEOB, GGOAFPJADHM, GGOAFPJADHM.OMCIMOPLPBL, OCPDFDDANLC.ANDCNHLIADE, OCPDFDDANLC.DOKEHGGFDAJ, OCPDFDDANLC.HDMBMMMJEOP);
+		Singleton<MessageSystemEx>.Instance.SendMessage(301066u, null, PLIAKPIMEOB.BJHIGAPDGBP);
+	}
+
+	public FIKEIAGFHKJ(Camera NKAPEHMHMDB, HNOIJIAPLAD DMLAAAJAFLL, OEOEHHODOMN IAFDJEGAPCB)
+		: base(NKAPEHMHMDB, DMLAAAJAFLL, IAFDJEGAPCB)
+	{
+		DCOENKMOBEM = new LFALJOKFAAA();
+		LEADNIFHFPD = CEKBLCKNGPI(LHENFEFLINE: false);
+		INNEPKDCCGK lBAGFFMFJLC = LEADNIFHFPD.EMLACPILNKI();
+		JDMEAEJNFII(lBAGFFMFJLC);
+		BFNMHCFDELN = JNPLIJFMHMB.eLoading;
+		OCPDFDDANLC = IAFDJEGAPCB.JOKJKBCBJAG("PvpStageParam") as AIFHJFOPFIN;
+	}
+
+	public override void KBIEPEIGKDF()
+	{
+	}
+
+	public override int CNPBKPOBKKB()
+	{
+		KDEGLMCLHJP++;
+		int kDEGLMCLHJP = KDEGLMCLHJP;
+		if (kDEGLMCLHJP == 1)
+		{
+			return 50;
+		}
+		return 100;
+	}
+
+	public override void HOKBKJCEMDF()
+	{
+	}
+
+	public override void Update()
+	{
+	}
+
+	public override void HPKAAMFOCCB()
+	{
+	}
+
+	public override void KOFOEHPFELD()
+	{
+		base.KOFOEHPFELD();
+		Singleton<OGNDAJIEOHA>.Instance.FIPCMNMDGAD(LEADNIFHFPD, this);
+	}
+}

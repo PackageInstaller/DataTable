@@ -1,0 +1,28 @@
+using System.Collections.Generic;
+
+public class BKPKBGGBMFC : IPIFBFAEOOO
+{
+	private int CFNCLHGIEAG;
+
+	public override void DBLNKDNPLBF(NIGLDFLIHPB JOFKDJEAKKC)
+	{
+		CFNCLHGIEAG = JOFKDJEAKKC.CIEHMLIOPDK.BGEHJPHGIKO();
+	}
+
+	public override void PEGOFJHGEBN(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN GEEIOAEFEIG)
+	{
+		base.PEGOFJHGEBN(EBMBKEMFICN, GEEIOAEFEIG);
+		List<EABFGOFLDAK> list = GEEIOAEFEIG.DIKKGLMDMIN();
+		for (int i = 0; i < list.Count; i++)
+		{
+			if (list.get_Item(i).JNJMGPMMKMM == PJAIJCGIBEH.SkillResult)
+			{
+				IPIFBFAEOOO iPIFBFAEOOO = list.get_Item(i) as IPIFBFAEOOO;
+				if (iPIFBFAEOOO.LEMNENGFMGC.BJHIGAPDGBP == CFNCLHGIEAG)
+				{
+					iPIFBFAEOOO.EKAPGCHIKMP(NECKPKCEBJM: true);
+				}
+			}
+		}
+	}
+}

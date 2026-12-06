@@ -1,0 +1,275 @@
+using System;
+using System.Collections.Generic;
+using Cinemachine;
+using CommonFrameWork;
+using UnityEngine;
+
+public abstract class PLOFNIJHEBO : JEDDCELOEPH.CLFPKNOMCEK
+{
+	private const string FJIOMMKMKFD = "TrackCamera";
+
+	private GameObject LKELDLJLAKJ = new GameObject("AreaAroundStateLookAtGridPoint");
+
+	private CinemachineTargetGroup NEIMCBBCLDJ;
+
+	private CinemachinePath JMKBAONMJBF;
+
+	private string KEEFGBNONOG;
+
+	private bool ODPCOCPMBHE;
+
+	protected GameObject JAIEJFFGAKB;
+
+	private HLCPJCPAECL KMAAFIGHNDE;
+
+	private Vector4 DJEPGLPNADA;
+
+	private float OJPMBANFCLA;
+
+	private float JCLABGCKKOD;
+
+	private bool MKEAFHKCNOO;
+
+	private Vector3 KJDPGMPLABI;
+
+	protected override bool NGEJGKENPEA
+	{
+		get
+		{
+			/*Error: Stack underflow*/;
+			_ = 8;
+			/*Error: End of method reached without returning.*/;
+		}
+	}
+
+	private void INMPNCNIABK()
+	{
+		PJMCJFAEDFP pJMCJFAEDFP = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.JINMJKMEGOE.KEAOCKHLLPJ();
+		ushort num = pJMCJFAEDFP.OCOKJBLDFFD;
+		ushort num2 = pJMCJFAEDFP.KCEBGBAJOJJ;
+		ushort num3 = pJMCJFAEDFP.BEMNKOPKJAG;
+		ushort num4 = pJMCJFAEDFP.AFLNLPINBHC;
+		NCNLJOAEJGK nCNLJOAEJGK = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num - 3), (ushort)(num3 - 3));
+		NCNLJOAEJGK nCNLJOAEJGK2 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num - 5), (ushort)((num3 + num4) / 2));
+		NCNLJOAEJGK nCNLJOAEJGK3 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num - 3), (ushort)(num4 + 3));
+		NCNLJOAEJGK nCNLJOAEJGK4 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)((num + num2) / 2), (ushort)(num4 + 5));
+		NCNLJOAEJGK nCNLJOAEJGK5 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num2 + 3), (ushort)(num4 + 3));
+		NCNLJOAEJGK nCNLJOAEJGK6 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num2 + 5), (ushort)((num3 + num4) / 2));
+		NCNLJOAEJGK nCNLJOAEJGK7 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)(num2 + 3), (ushort)(num3 - 3));
+		NCNLJOAEJGK nCNLJOAEJGK8 = pJMCJFAEDFP.KOABAJHAPNJ((ushort)((num + num2) / 2), (ushort)(num3 - 5));
+		JMKBAONMJBF.m_Waypoints[0].position = new Vector3(nCNLJOAEJGK.DNDDFBCEICN.x, 30f, nCNLJOAEJGK.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[1].position = new Vector3(nCNLJOAEJGK2.DNDDFBCEICN.x, 30f, nCNLJOAEJGK2.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[2].position = new Vector3(nCNLJOAEJGK3.DNDDFBCEICN.x, 30f, nCNLJOAEJGK3.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[3].position = new Vector3(nCNLJOAEJGK4.DNDDFBCEICN.x, 30f, nCNLJOAEJGK4.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[4].position = new Vector3(nCNLJOAEJGK5.DNDDFBCEICN.x, 30f, nCNLJOAEJGK5.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[5].position = new Vector3(nCNLJOAEJGK6.DNDDFBCEICN.x, 30f, nCNLJOAEJGK6.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[6].position = new Vector3(nCNLJOAEJGK7.DNDDFBCEICN.x, 30f, nCNLJOAEJGK7.DNDDFBCEICN.z);
+		JMKBAONMJBF.m_Waypoints[7].position = new Vector3(nCNLJOAEJGK8.DNDDFBCEICN.x, 30f, nCNLJOAEJGK8.DNDDFBCEICN.z);
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		KMAAFIGHNDE = new HLCPJCPAECL();
+		PJMCJFAEDFP pJMCJFAEDFP = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.JINMJKMEGOE.KEAOCKHLLPJ();
+		DJEPGLPNADA = pJMCJFAEDFP.LNAAEFDMLEO;
+		if (OGAHJJLDFAI.DMBKHOAOEOP)
+		{
+			OJPMBANFCLA = (float)LKPKEOCIFAI.CAHFMCNKGKL.EDHMKNFGPFB[0];
+			JCLABGCKKOD = (float)LKPKEOCIFAI.CAHFMCNKGKL.EDHMKNFGPFB[1];
+		}
+		else
+		{
+			OJPMBANFCLA = (float)LKPKEOCIFAI.CAHFMCNKGKL.GAOCKMLHAKP[0];
+			JCLABGCKKOD = (float)LKPKEOCIFAI.CAHFMCNKGKL.GAOCKMLHAKP[1];
+		}
+		POKNMPLHGLK(221020u, LIEMEGAPGOK);
+		POKNMPLHGLK(221021u, CFDPBBLEMHO);
+		POKNMPLHGLK(621u, CHJNAMPICKH);
+		POKNMPLHGLK(101142u, BAIFECMFIPN);
+		POKNMPLHGLK(101143u, AFNEOJLFKFC);
+	}
+
+	private bool AFNEOJLFKFC(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		MKEAFHKCNOO = false;
+		return true;
+	}
+
+	protected abstract void CHJNAMPICKH(Transform IEELGIJIDAL);
+
+	public override void CKJMPBMDOBD(FLJEKFHPFPE IAGHNCKEIFD)
+	{
+		IAGHNCKEIFD.GEMNPCKGAIA("TrackCamera", JEDDCELOEPH.LLNNCAOGNGA);
+	}
+
+	public override void OONPKLNIDAK(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP)
+	{
+		base.OONPKLNIDAK(FFFGAJGEOLP);
+		if (JAIEJFFGAKB != null)
+		{
+			Singleton<AHLDGDCHIPA>.Instance.GCCMABMJBBD(JAIEJFFGAKB);
+			JAIEJFFGAKB = null;
+		}
+	}
+
+	private bool CFDPBBLEMHO(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		CFDPBBLEMHO(NEIMCBBCLDJ.Transform.position);
+		return true;
+	}
+
+	private void MLBGHKAGLOI()
+	{
+		List<HCMEGELGGDA> list = global::CBJBMMNFNCJ<List<HCMEGELGGDA>>.BPNNBLKPKGL();
+		Singleton<OGNDAJIEOHA>.Instance.DKOAFMOOAJI.DBGMCFJCLMG(list, Singleton<OGNDAJIEOHA>.Instance.OEOKGIFEJKG);
+		NEIMCBBCLDJ.m_Targets = Array.Empty<CinemachineTargetGroup.Target>();
+		foreach (HCMEGELGGDA item in list)
+		{
+			if (!item.LADOMFNPHAO && item.JEMOHMDKCNI != null && !item.JEMOHMDKCNI.OGBAHCALEMB && item.JEMOHMDKCNI.JLJJLHALGAD is GameObject gameObject)
+			{
+				NEIMCBBCLDJ.AddMember(gameObject.transform, 1f, 0f);
+			}
+		}
+		NEIMCBBCLDJ.AGDMHCHGDGN();
+		JGPKILCIBIG(NEIMCBBCLDJ.transform.position);
+		NEIMCBBCLDJ.m_Targets = Array.Empty<CinemachineTargetGroup.Target>();
+		NEIMCBBCLDJ.AddMember(LKELDLJLAKJ.transform, 1f, 0f);
+		list.Clear();
+		global::CBJBMMNFNCJ<List<HCMEGELGGDA>>.ReleaseGlobal(list);
+	}
+
+	protected abstract void CFDPBBLEMHO(Vector3 HIBJHKBGELE);
+
+	private void GELHCKHFBNI(float EIKCADFNADP)
+	{
+		if (!MKEAFHKCNOO)
+		{
+			LensSettings lens = AIMBMNHBDAE.m_Lens;
+			lens.FieldOfView = Mathf.Clamp(lens.FieldOfView - EIKCADFNADP * 20f, OJPMBANFCLA, JCLABGCKKOD);
+			AIMBMNHBDAE.m_Lens = lens;
+		}
+	}
+
+	public override void LKOLLIOIEBI(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, float LPEDLCHNPJK, float AANEOANGHGB)
+	{
+		base.LKOLLIOIEBI(FFFGAJGEOLP, LPEDLCHNPJK, AANEOANGHGB);
+		if (!DOOKJHKEONF.ECACABAAFDJ || OGAHJJLDFAI.MFKCCCJIMFF.IsBlending)
+		{
+			return;
+		}
+		if (OGAHJJLDFAI.MFKCCCJIMFF.ActiveVirtualCamera == AIMBMNHBDAE)
+		{
+			if (!ODPCOCPMBHE)
+			{
+				ODPCOCPMBHE = true;
+				MonoSingleton<CameraPostEffect>.IMEHFOJFKKB.LKCIAJFGPGA(this, KEEFGBNONOG);
+			}
+		}
+		else if (ODPCOCPMBHE)
+		{
+			MonoSingleton<CameraPostEffect>.IMEHFOJFKKB.ACBMGBAHNJD(this, KEEFGBNONOG);
+			ODPCOCPMBHE = false;
+		}
+	}
+
+	private void BJBFLKCMOIG(Vector2 IGMLPMEPABC)
+	{
+		KMAAFIGHNDE.BJBFLKCMOIG(OGAHJJLDFAI.NKAPEHMHMDB, IGMLPMEPABC, LKELDLJLAKJ.transform.position);
+		KJDPGMPLABI = OGAHJJLDFAI.NKAPEHMHMDB.transform.position;
+	}
+
+	private bool LIEMEGAPGOK(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		AGNBECMEBFF((Vector3)KLEKEKBHFIK);
+		return true;
+	}
+
+	private bool BAIFECMFIPN(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		MKEAFHKCNOO = true;
+		return true;
+	}
+
+	private void AGNBECMEBFF(Vector3 HIBJHKBGELE)
+	{
+		PJMCJFAEDFP pJMCJFAEDFP = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM.JINMJKMEGOE.KEAOCKHLLPJ();
+		NCNLJOAEJGK nCNLJOAEJGK = pJMCJFAEDFP.HENIFNGPLIL(HIBJHKBGELE);
+		if (nCNLJOAEJGK != null && pJMCJFAEDFP.BJLHJLFKMMM(nCNLJOAEJGK))
+		{
+			LKELDLJLAKJ.transform.position = nCNLJOAEJGK.DNDDFBCEICN;
+		}
+	}
+
+	private bool CHJNAMPICKH(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		CHJNAMPICKH(KLEKEKBHFIK as Transform);
+		return true;
+	}
+
+	private void HFAKDIONNPM(Vector2 IGMLPMEPABC, Vector2 CMHNBBFFCJL)
+	{
+		Vector3 iEELGIJIDAL = KMAAFIGHNDE.JHHKBEGIHCL(IGMLPMEPABC);
+		JGPKILCIBIG(iEELGIJIDAL);
+		if (Vector3.Distance(KJDPGMPLABI, OGAHJJLDFAI.NKAPEHMHMDB.transform.position) > 1f)
+		{
+			BJBFLKCMOIG(IGMLPMEPABC);
+		}
+	}
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, global::LKIEDBJHDOG<HGIFCJABNKJ> PPDCFMMNJGJ)
+	{
+		if (DOOKJHKEONF.ECACABAAFDJ && ODPCOCPMBHE)
+		{
+			MonoSingleton<CameraPostEffect>.IMEHFOJFKKB.ACBMGBAHNJD(this, KEEFGBNONOG);
+			ODPCOCPMBHE = false;
+		}
+		if (HPNEGFGKGCA != null)
+		{
+			HPNEGFGKGCA.SetActive(value: false);
+			HPNEGFGKGCA = null;
+		}
+		Singleton<KCKFAOPPOGK>.Instance.IJCBFELFGGC -= BJBFLKCMOIG;
+		Singleton<KCKFAOPPOGK>.Instance.FDMKNGNFHJC -= HFAKDIONNPM;
+		Singleton<KCKFAOPPOGK>.Instance.NEJDFHJHFGB -= GELHCKHFBNI;
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+	}
+
+	private void JGPKILCIBIG(Vector3 IEELGIJIDAL)
+	{
+		IEELGIJIDAL.x = Mathf.Clamp(IEELGIJIDAL.x, DJEPGLPNADA.x, DJEPGLPNADA.y);
+		IEELGIJIDAL.z = Mathf.Clamp(IEELGIJIDAL.z, DJEPGLPNADA.z, DJEPGLPNADA.w);
+		LKELDLJLAKJ.transform.position = IEELGIJIDAL;
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<HGIFCJABNKJ> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		bool flag = LCHDHKPOFMB != null;
+		Vector3 hIBJHKBGELE = Vector3.zero;
+		if (flag)
+		{
+			DNJBEJGCEKM dNJBEJGCEKM = LCHDHKPOFMB as DNJBEJGCEKM;
+			KEEFGBNONOG = (string)dNJBEJGCEKM.PGLIFEADPLM;
+			hIBJHKBGELE = (Vector3)dNJBEJGCEKM.NGKDJOAJPGD;
+			FFFGAJGEOLP.PKBKGFGNFBL("volumeProfileName", (string)dNJBEJGCEKM.PGLIFEADPLM);
+		}
+		if (JAIEJFFGAKB == null)
+		{
+			JAIEJFFGAKB = MKJAGHBNNEC("TrackCamera", 0);
+		}
+		CFKGNJFCCFB(JAIEJFFGAKB);
+		NEIMCBBCLDJ = HPNEGFGKGCA.GetComponentInChildren<CinemachineTargetGroup>();
+		JMKBAONMJBF = HPNEGFGKGCA.GetComponentInChildren<CinemachinePath>();
+		ODPCOCPMBHE = false;
+		if (flag)
+		{
+			INMPNCNIABK();
+			MLBGHKAGLOI();
+			AGNBECMEBFF(hIBJHKBGELE);
+		}
+		Singleton<KCKFAOPPOGK>.Instance.IJCBFELFGGC += BJBFLKCMOIG;
+		Singleton<KCKFAOPPOGK>.Instance.FDMKNGNFHJC += HFAKDIONNPM;
+		Singleton<KCKFAOPPOGK>.Instance.NEJDFHJHFGB += GELHCKHFBNI;
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+	}
+}

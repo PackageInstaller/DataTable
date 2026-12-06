@@ -1,0 +1,194 @@
+using System.Runtime.CompilerServices;
+
+public abstract class ABGCCGFOAND<T> : DCOAIPPDPGB, JCMIIHNGEBA where T : LKBDKDBONLE
+{
+	[CompilerGenerated]
+	private NOIBENINIII HIJLKJFFFJM__BackingField;
+
+	private T LOCOPFKAMLB;
+
+	protected NOIBENINIII DNCPDCJEAIG
+	{
+		[CompilerGenerated]
+		get
+		{
+			return HIJLKJFFFJM__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			HIJLKJFFFJM__BackingField = value;
+		}
+	}
+
+	protected T DDFILLABJKL => LOCOPFKAMLB;
+
+	public virtual bool IOFNGIJONHA(uint DCNCKLOKFJM)
+	{
+		/*Error: Stack underflow*/;
+		_ = 8;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public void JAKNHPNGNPO(GNJOLCEGFNA CEBECONMNOC)
+	{
+		CEBECONMNOC?.PAPBEMBLBMO(JHBDCDDEEDL);
+	}
+
+	public void EGCFDFFABCF(FHKMCLOJIBG CBJNHMPKKCN)
+	{
+		NDNCBJFDINA(CBJNHMPKKCN);
+		if (CBJNHMPKKCN.KELBPMLGAHE)
+		{
+			DHMFJANJBLF(CBJNHMPKKCN.PMELBFHPIOP);
+		}
+		if (CBJNHMPKKCN.MBPPEJKHOEG)
+		{
+			DHMFJANJBLF(CBJNHMPKKCN.GGEJCJKPBNP);
+		}
+		if (CBJNHMPKKCN.PHFOFABHLKD)
+		{
+			DHMFJANJBLF(CBJNHMPKKCN.DDIALIBMIKC);
+		}
+	}
+
+	public virtual void GCOIBHGFMOC()
+	{
+	}
+
+	public virtual void DAICJNFOHJJ()
+	{
+	}
+
+	public virtual void LGBGDMJNNGL(JFKCECHCMMP ADKOJCBHAGK)
+	{
+	}
+
+	public void JHBDCDDEEDL(GFPKAOMCCAD BMBCCIFFPIA)
+	{
+		if (BMBCCIFFPIA is IGLMEPAIJFM iGLMEPAIJFM)
+		{
+			iGLMEPAIJFM.INDFBLHBOEI((int)DNCPDCJEAIG.EECLMFDFDOC.AKFBPHIKGDJ.OHIMBCFJCKK);
+		}
+		else if (BMBCCIFFPIA is FHJMOLMPODB fHJMOLMPODB)
+		{
+			fHJMOLMPODB.IEPPECHLFCD(DNCPDCJEAIG.EECLMFDFDOC.AKFBPHIKGDJ.LACJBJMACNO);
+		}
+		uint oPKGGMEDAML = DNCPDCJEAIG.EECLMFDFDOC.KDILAFCPNBE;
+		if (DMAIBPDOCDD.HCMDFLJMPGE.FCFLCOJEDCL(oPKGGMEDAML, out var BMGPIGCIBHL) && BMBCCIFFPIA is GBFOMDCGBMH gBFOMDCGBMH)
+		{
+			gBFOMDCGBMH.NJGBCKNOOCA(BMGPIGCIBHL);
+		}
+		CPOOIFKGBHA(BMBCCIFFPIA);
+	}
+
+	protected virtual void BDMKGIBHDEE()
+	{
+	}
+
+	public virtual void HKNEPIEJNNK(KLEJAKJNEKA IMKMEEMFBJP)
+	{
+	}
+
+	public void EGPHFEGMGOC(JFKCECHCMMP ADKOJCBHAGK)
+	{
+		if (ADKOJCBHAGK != null)
+		{
+			if (ADKOJCBHAGK is AGIDMJMDBGA aGIDMJMDBGA)
+			{
+				aGIDMJMDBGA.LMFDIBCAOKH(HNOCGILEMOE);
+			}
+			else
+			{
+				HNOCGILEMOE(ADKOJCBHAGK);
+			}
+		}
+	}
+
+	public void HABMCHPHLKJ(KPNIDJECOML DDGNMKAKPDI, int IMBDBDFDNLH)
+	{
+		if (NOPECNBKLGJ.IMEHFOJFKKB != null && FLMECONOJPA.PIMNMKFKLGB(DDGNMKAKPDI))
+		{
+			DNCPDCJEAIG.CCGEDCMGLCK.JAIJAOGNCNJ(DDGNMKAKPDI, IMBDBDFDNLH * 1000, GBCCFMNBJAG.Self);
+		}
+		else
+		{
+			DNCPDCJEAIG.CCGEDCMGLCK.JAIJAOGNCNJ(DDGNMKAKPDI, IMBDBDFDNLH, GBCCFMNBJAG.Self);
+		}
+	}
+
+	protected ABGCCGFOAND()
+	{
+		//IL_0003: Invalid comparison between Unknown and I
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if ((nint)/*Error near IL_0005: Stack underflow*/ < checked((nint)/*Error near IL_0003: Stack underflow*/))
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0007: Stack underflow*/ != /*Error near IL_0007: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public virtual void LCCOLCACNIM(uint AGJFLBMADJA, uint DCNCKLOKFJM)
+	{
+	}
+
+	public virtual void CPOOIFKGBHA(GFPKAOMCCAD BMBCCIFFPIA)
+	{
+	}
+
+	protected virtual void NDNCBJFDINA(FHKMCLOJIBG CBJNHMPKKCN)
+	{
+	}
+
+	public void DBLNKDNPLBF(string BLBAOLKJKLI)
+	{
+		LOCOPFKAMLB.MCJIKJFDIIN(BLBAOLKJKLI);
+		BDMKGIBHDEE();
+	}
+
+	private void HNOCGILEMOE(JFKCECHCMMP ADKOJCBHAGK)
+	{
+		if (ADKOJCBHAGK is CFHKLIAJCDN cFHKLIAJCDN)
+		{
+			cFHKLIAJCDN.AKMAADKCEHE(DNCPDCJEAIG.EECLMFDFDOC.PKAELGHNPLD);
+		}
+		LGBGDMJNNGL(ADKOJCBHAGK);
+	}
+
+	private void DHMFJANJBLF(MELNGAHFKKB CBJNHMPKKCN)
+	{
+		if (CBJNHMPKKCN != null)
+		{
+			if (CBJNHMPKKCN.DFDGMMHKHGI != null)
+			{
+				EGPHFEGMGOC(CBJNHMPKKCN.DFDGMMHKHGI);
+			}
+			if (CBJNHMPKKCN.KMJFHKHIHJC != null)
+			{
+				JAKNHPNGNPO(CBJNHMPKKCN.KMJFHKHIHJC);
+			}
+		}
+	}
+
+	public virtual void LBDLCCAFBDM(KLEJAKJNEKA IMKMEEMFBJP)
+	{
+	}
+
+	public void DDPPCKBJBHN(NOIBENINIII AGFOOEIJDHF)
+	{
+		DNCPDCJEAIG = AGFOOEIJDHF;
+		CGKHNJMOKCF cGKHNJMOKCF = AGFOOEIJDHF.ENJLGCDCFFB<CGKHNJMOKCF>();
+		DBLNKDNPLBF(cGKHNJMOKCF.DDFILLABJKL);
+	}
+
+	public virtual void OKGJPLHBPJC(KLEJAKJNEKA IMKMEEMFBJP)
+	{
+	}
+}

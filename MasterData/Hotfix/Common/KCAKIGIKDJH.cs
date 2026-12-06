@@ -1,0 +1,8 @@
+public struct KCAKIGIKDJH
+{
+	public OGLGGHCHOLG FGBDLHJFMAC;
+
+	public int AGOJPOMBPDK;
+
+	public OGLGGHCHOLG FGBOPPNCOKL;
+}

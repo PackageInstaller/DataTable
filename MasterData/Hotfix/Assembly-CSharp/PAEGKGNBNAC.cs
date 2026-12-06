@@ -1,0 +1,6 @@
+public interface PAEGKGNBNAC
+{
+	IIPNIKLEMEM GGOAFPJADHM { get; }
+
+	EGFPNOOBJKL GGPFGKMLBBL { get; }
+}

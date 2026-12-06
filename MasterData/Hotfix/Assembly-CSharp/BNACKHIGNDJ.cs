@@ -1,0 +1,4 @@
+internal interface BNACKHIGNDJ
+{
+	CJGDGOGJDFI EOKMEBKMKNC(string LBAGFFMFJLC);
+}

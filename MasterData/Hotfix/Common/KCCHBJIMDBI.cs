@@ -1,0 +1,4 @@
+public struct KCCHBJIMDBI
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

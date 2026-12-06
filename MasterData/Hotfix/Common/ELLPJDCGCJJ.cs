@@ -1,0 +1,32 @@
+public struct ELLPJDCGCJJ
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public int GNLPPDELMEM;
+
+	public OGLGGHCHOLG AKBEAFLOJCC;
+
+	public OGLGGHCHOLG MMMHMHBADAA;
+
+	public OGLGGHCHOLG HNEKMJFGHIK;
+
+	public OGLGGHCHOLG DMLAAAJAFLL;
+
+	public int CHMCKJIMIAG;
+
+	public bool NHEBNGCICDO;
+
+	public bool LCCPFONKOAD;
+
+	public bool AGNLFIHFENA;
+
+	public int IFPLJNDACAN;
+
+	public bool HOEHFGHIEOO;
+
+	public bool AEICEFFJCMP;
+
+	public int PGLFKGMIOIB;
+
+	public OGLGGHCHOLG PLEBFMIJEPB;
+}

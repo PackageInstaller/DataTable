@@ -1,0 +1,109 @@
+using CommonFrameWork;
+using GF2.Message;
+
+public class OMLINPOIFFF : Singleton<OMLINPOIFFF>
+{
+	private sbyte BMJEGPKJKFE = 1;
+
+	public uint DBKMIBCBHDC;
+
+	private ushort HOMAPGMLMGE;
+
+	private ushort NEKEAHOJOHJ;
+
+	private DNJBEJGCEKM PALDDGOALNF;
+
+	public sbyte AALFCMPGGDJ => BMJEGPKJKFE;
+
+	public void AKLCOFPJALB(OAAGKCFAPHD FJIJPJEHALB)
+	{
+		Singleton<JPNCPBHPNLA>.Instance.BHDEFBFLKPE(FJIJPJEHALB);
+		Singleton<MessageSystemEx>.Instance.SendMessage(101108u, null);
+	}
+
+	private void JELBJONPGEB()
+	{
+		Singleton<OLOPEGPBALI>.Instance.GGBAEPMBPOH<CEKIDEMFAKK>(AFKDMDMGOAJ.MsgScNewGun, NGGFKJLKOIO);
+		Singleton<OLOPEGPBALI>.Instance.GGBAEPMBPOH<HLAFHLOABAD>(AFKDMDMGOAJ.MsgScGuns, LELNLLDIGKA);
+		Singleton<OLOPEGPBALI>.Instance.GGBAEPMBPOH<JGHGOHIBBDL>(AFKDMDMGOAJ.MsgScStageUsableGuns, OBIHPLPCJHG);
+		Singleton<OLOPEGPBALI>.Instance.GGBAEPMBPOH<OAAGKCFAPHD>(AFKDMDMGOAJ.MsgScStageAssistantRandom, AKLCOFPJALB);
+	}
+
+	public void GLADMJJCLAO()
+	{
+	}
+
+	public void DOLDCKEDDGI(uint NDPDLEEFKFJ)
+	{
+		NAJHLCFFHDA nAJHLCFFHDA = new NAJHLCFFHDA();
+		nAJHLCFFHDA.GICFPAGICGE = NDPDLEEFKFJ;
+		Singleton<OLOPEGPBALI>.Instance.PJJDODHEOAJ(nAJHLCFFHDA);
+	}
+
+	public void LPGHBBNLIFA()
+	{
+		DNMBGNEOJPI();
+		Singleton<MessageSystemEx>.Instance.AddListener(4003u, KOKGHMCONCA);
+		PALDDGOALNF = new DNJBEJGCEKM(9007u, this);
+	}
+
+	private void LELNLLDIGKA(HLAFHLOABAD IHIJNGMLPPK)
+	{
+		Singleton<JPNCPBHPNLA>.Instance.LLFGGLAPJBI(IHIJNGMLPPK);
+	}
+
+	public void HHMNKFEPGGO(FPMEMJGMAJF JJKNCOLEFOO = null)
+	{
+	}
+
+	public void FPPLCIDHFHO(uint PAPNJOHELJJ, ulong FJLPDJOIEAI, uint GLMHFKJLMDP, FPMEMJGMAJF JJKNCOLEFOO = null)
+	{
+	}
+
+	public void OBIHPLPCJHG(JGHGOHIBBDL FJIJPJEHALB)
+	{
+		Singleton<JPNCPBHPNLA>.Instance.HOKKEMAGKLP(FJIJPJEHALB);
+	}
+
+	private void LEOLKLLNNAK(byte[] IHIJNGMLPPK)
+	{
+	}
+
+	public void FFCOGEKJJOL(byte[] IHIJNGMLPPK)
+	{
+	}
+
+	private void LKGFCDDLGFI(byte[] IHIJNGMLPPK)
+	{
+	}
+
+	private void DNMBGNEOJPI()
+	{
+		Singleton<OLOPEGPBALI>.Instance.LAJFHCIHOJL<CEKIDEMFAKK>(AFKDMDMGOAJ.MsgScNewGun, NGGFKJLKOIO);
+		Singleton<OLOPEGPBALI>.Instance.LAJFHCIHOJL<HLAFHLOABAD>(AFKDMDMGOAJ.MsgScGuns, LELNLLDIGKA);
+		Singleton<OLOPEGPBALI>.Instance.LAJFHCIHOJL<JGHGOHIBBDL>(AFKDMDMGOAJ.MsgScStageUsableGuns, OBIHPLPCJHG);
+		Singleton<OLOPEGPBALI>.Instance.LAJFHCIHOJL<OAAGKCFAPHD>(AFKDMDMGOAJ.MsgScStageAssistantRandom, AKLCOFPJALB);
+	}
+
+	private void NGGFKJLKOIO(CEKIDEMFAKK FJIJPJEHALB)
+	{
+		Singleton<JPNCPBHPNLA>.Instance.CIECLOPKJCE(FJIJPJEHALB.AFALBEJNOGK);
+	}
+
+	private void KOKGHMCONCA(DNJBEJGCEKM IHIJNGMLPPK)
+	{
+		Singleton<AccountNetCmdHandler>.Instance.IsLogin();
+	}
+
+	public void DACBMJGCAPK()
+	{
+		JELBJONPGEB();
+		Singleton<MessageSystemEx>.Instance.RemoveListener(4003u, KOKGHMCONCA);
+	}
+
+	public void OCNAKPBPGKK(FPMEMJGMAJF JJKNCOLEFOO = null)
+	{
+		JEHBJFDPKFB dKMPBDOFJNA = new JEHBJFDPKFB();
+		Singleton<OLOPEGPBALI>.Instance.PJJDODHEOAJ(dKMPBDOFJNA, JJKNCOLEFOO);
+	}
+}

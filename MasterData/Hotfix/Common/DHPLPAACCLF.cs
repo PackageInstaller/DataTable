@@ -1,0 +1,26 @@
+using GF2.Battle.Meta;
+
+public struct DHPLPAACCLF
+{
+	public Unique FGHIOHCPJCF;
+
+	public uint GKAJGGPDEPI;
+
+	public uint OFCHJEBIIKP;
+
+	public uint CIHOBLAFLGL;
+
+	public int GFLCENKGFJM;
+
+	public int CBMMNJHIOLH;
+
+	public OGLGGHCHOLG LKGECJMHGEJ;
+
+	public OGLGGHCHOLG IPLPAMFNKJP;
+
+	public HFGBBNPPEDI JIKDBNPFCFJ;
+
+	public OGLGGHCHOLG MMPIIKPPKLB;
+
+	public OGLGGHCHOLG HMEEGFCNDNF;
+}

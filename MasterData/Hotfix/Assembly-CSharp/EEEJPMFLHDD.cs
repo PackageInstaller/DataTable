@@ -1,0 +1,80 @@
+using UI.UIGizmos.uHyperTextExtensions;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EEEJPMFLHDD
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Image GCLAMIDCKEG;
+
+	private UIRichText JNIFLDMOINM;
+
+	private RectTransform AAKIOFOJJFN;
+
+	public void OCJHPGDFPFE(bool GFDABLKFBKG)
+	{
+		AAKIOFOJJFN.KJKHOEOBEPE(GFDABLKFBKG);
+	}
+
+	public EEEJPMFLHDD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		JNIFLDMOINM = EBPOFLJGDIC.GMBACJEEACH<UIRichText>("mText_Description");
+		AAKIOFOJJFN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTran_Selected");
+	}
+
+	public void MOKJDJEMCMH(int JCPFEHMMEEJ, bool KMGLFKCHAII)
+	{
+		NJEACMNLNFB dataById = LKPKEOCIFAI.POFLOCECNIK.GetDataById(JCPFEHMMEEJ);
+		if (dataById != null)
+		{
+			DCLHIBHKHKB.text = dataById.MOLMKCBPIAH.EFBNCCHMFCE;
+			if (KMGLFKCHAII)
+			{
+				JNIFLDMOINM.text = dataById.AKKOBOCKJLJ.EFBNCCHMFCE;
+			}
+			else
+			{
+				JNIFLDMOINM.text = dataById.CBKAMNBKFLA.EFBNCCHMFCE;
+			}
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.EHPGOAAHIPF(dataById.HJANMMINPGN);
+		}
+	}
+
+	public void CBJBPFGBMCH(int NAMCNIHPEPF, bool KMGLFKCHAII)
+	{
+		MDMJDHJHNHF dataById = LKPKEOCIFAI.GJCANLMIECC.GetDataById(NAMCNIHPEPF);
+		if (dataById != null)
+		{
+			DCLHIBHKHKB.text = dataById.MOLMKCBPIAH.EFBNCCHMFCE;
+			if (KMGLFKCHAII)
+			{
+				JNIFLDMOINM.text = HOMJKCMHFCE.OEFJKLGKDEC((int)dataById.IHKPBHFKCIN);
+			}
+			else
+			{
+				JNIFLDMOINM.text = HOMJKCMHFCE.OEFJKLGKDEC((int)dataById.GNFCOGGNDKE);
+			}
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.NBGFBKGKBJN(dataById.HJANMMINPGN);
+		}
+	}
+}

@@ -1,0 +1,69 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KFJPONFHOGB
+{
+	private JKONJJNGBKD IMFFJMENLKH;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text EGGFMCMCMOK;
+
+	private Text ALECGJNLLNK;
+
+	private Button MPKOHBAKKFK;
+
+	private RectTransform PEKEAIPHPEN;
+
+	private RectTransform GMJGMENDLDL;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public KFJPONFHOGB(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		ButtonEventTriggerListener.GMBACJEEACH(MPKOHBAKKFK).onClick = CCPGOCFMCMO;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EGGFMCMCMOK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Content");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		MPKOHBAKKFK = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Go");
+		PEKEAIPHPEN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Progressing");
+		GMJGMENDLDL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Finished");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(uint HNPMAKOFEGO)
+	{
+		IMFFJMENLKH = LKPKEOCIFAI.MIAJPKCFEAJ.GetDataById(HNPMAKOFEGO);
+		int num = IMFFJMENLKH.HBKAGACFDJP;
+		uint num2 = Singleton<BKOLMKMKCJA>.Instance.IBHMCIPOBGC(DHBLIJOFKJI.CounterSystemLottery, HNPMAKOFEGO);
+		EGGFMCMCMOK.text = string.Format(JPKBLHJDOAI.MEKONCAOKFG(IMFFJMENLKH.BFMLOLHOLPC) + " (<color=#f26c1c>{0}</color>/{1})", Mathf.Min(num2, num), num);
+		ALECGJNLLNK.text = "+" + IMFFJMENLKH.AMAKAMGKBGM;
+		GMJGMENDLDL.KJKHOEOBEPE(num2 >= num);
+		PEKEAIPHPEN.KJKHOEOBEPE(num2 < num && IMFFJMENLKH.HDJGHIGNODI == 0);
+		MPKOHBAKKFK.KJKHOEOBEPE(num2 < num && IMFFJMENLKH.HDJGHIGNODI > 0);
+	}
+
+	private void CCPGOCFMCMO(GameObject PJIBLJBPEAO)
+	{
+		if (IMFFJMENLKH.HDJGHIGNODI > 0)
+		{
+			Singleton<KOOODOBOGBA>.Instance.NJFOFENMJHP(IMFFJMENLKH.HDJGHIGNODI);
+		}
+	}
+}

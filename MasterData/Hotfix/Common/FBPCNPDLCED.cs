@@ -1,0 +1,6 @@
+public struct FBPCNPDLCED
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG EKFLJFHEKNB;
+}

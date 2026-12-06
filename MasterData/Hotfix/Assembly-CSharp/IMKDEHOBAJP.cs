@@ -1,0 +1,10 @@
+public struct IMKDEHOBAJP
+{
+	public bool OMLNPAOMJBO;
+
+	public PABHHEEENIF KAAFGNGLFGL;
+
+	public uint HOLICCINOFK;
+
+	public EGLFEHPMGPN DHCCAJIOBCG;
+}

@@ -1,0 +1,112 @@
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class FDCHDLKGPDI
+{
+	public DLKJKMKGOIC BCADLMFNHCL;
+
+	private Action DALNIJFAHFB;
+
+	private readonly List<MJHJCPICCOD> OEBGDILGMMH = new List<MJHJCPICCOD>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text EGGFMCMCMOK;
+
+	private Button NMLEDDFACCG;
+
+	private ScrollListChild FAALMOIFKAC;
+
+	private RectTransform KKMMGECEJFO;
+
+	private RectTransform GMJGMENDLDL;
+
+	private RectTransform OLOGEPBAGOD;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void OOBMAFNFHCM()
+	{
+		MOFNJMHMBDL.FEOPNALCPEM fEOPNALCPEM = MOFNJMHMBDL.LEALLLBDBLN(JMJIHBDNBHF.OOABBEOAMIP.ECDGNHPHMDP.ActivityItemTask, BCADLMFNHCL.IHCHOJFOAAJ);
+		KKMMGECEJFO.KJKHOEOBEPE(fEOPNALCPEM == MOFNJMHMBDL.FEOPNALCPEM.Incomplete);
+		OLOGEPBAGOD.KJKHOEOBEPE(fEOPNALCPEM == MOFNJMHMBDL.FEOPNALCPEM.CanReceive);
+		GMJGMENDLDL.KJKHOEOBEPE(fEOPNALCPEM == MOFNJMHMBDL.FEOPNALCPEM.Received);
+		CNMMCKAONNL();
+	}
+
+	public FDCHDLKGPDI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		ButtonEventTriggerListener.GMBACJEEACH(NMLEDDFACCG).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			DALNIJFAHFB?.Invoke();
+		};
+	}
+
+	public void PKBKGFGNFBL(DLKJKMKGOIC OMHKNCEOJCI, Action GDLFDPMPIDP)
+	{
+		BCADLMFNHCL = OMHKNCEOJCI;
+		DALNIJFAHFB = GDLFDPMPIDP;
+		EGGFMCMCMOK.text = BCADLMFNHCL.BFMLOLHOLPC.EFBNCCHMFCE;
+	}
+
+	private void CNMMCKAONNL()
+	{
+		foreach (MJHJCPICCOD item2 in OEBGDILGMMH)
+		{
+			item2.FPNPPHIPMGF(JMIBAFKJDJF: false);
+		}
+		int num = BCADLMFNHCL.EMPMEEGDDMO.OMLJOLDNBOE.Count - OEBGDILGMMH.Count;
+		for (int i = 0; i < num; i++)
+		{
+			MJHJCPICCOD item = new MJHJCPICCOD(FAALMOIFKAC.GHHMGPGKEBD().GetComponent<RectTransform>());
+			OEBGDILGMMH.Add(item);
+		}
+		for (int j = 0; j < BCADLMFNHCL.EMPMEEGDDMO.OMLJOLDNBOE.Count; j++)
+		{
+			MJHJCPICCOD mJHJCPICCOD = OEBGDILGMMH.get_Item(j);
+			uint num2 = BCADLMFNHCL.EMPMEEGDDMO.OMLJOLDNBOE[j];
+			uint iNBEPFFJIJG = BCADLMFNHCL.EMPMEEGDDMO.DNKINNAGKKE[j];
+			OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(num2);
+			mJHJCPICCOD.FPNPPHIPMGF(JMIBAFKJDJF: true);
+			mJHJCPICCOD.AGBIEHDPONB(dataById, (int)iNBEPFFJIJG, 0L, NNDHIEINDCA: false, DFCNLEAMKFG: false, null, null, LOJFBLFMMMJ: false, GLHLJCMAEEH: false, EKLEMOKFHNL: true, 0L);
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EGGFMCMCMOK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Content");
+		NMLEDDFACCG = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_BtnReceive");
+		FAALMOIFKAC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Content");
+		KKMMGECEJFO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_NotFinished");
+		GMJGMENDLDL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Finished");
+		OLOGEPBAGOD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_BtnReceive");
+	}
+
+	[CompilerGenerated]
+	private void OGAPKIAGEHM(GameObject PJIBLJBPEAO)
+	{
+		DALNIJFAHFB?.Invoke();
+	}
+
+	public void MHEEICBDOEE()
+	{
+		foreach (MJHJCPICCOD item in OEBGDILGMMH)
+		{
+			item.MHEEICBDOEE();
+		}
+		OEBGDILGMMH.Clear();
+		UnityEngine.Object.Destroy(IIOABMACGMK.gameObject);
+	}
+}

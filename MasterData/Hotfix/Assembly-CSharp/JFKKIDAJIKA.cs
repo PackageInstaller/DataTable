@@ -1,0 +1,20 @@
+using System.Runtime.InteropServices;
+
+[StructLayout(LayoutKind.Sequential, Size = 1)]
+public struct JFKKIDAJIKA : HAJKBPMKPKJ
+{
+	public bool AGLNCOHJFDO(NOIBENINIII GEEIOAEFEIG)
+	{
+		return true;
+	}
+
+	public void ANAKHIOHHFB(NOIBENINIII GEEIOAEFEIG)
+	{
+		GEEIOAEFEIG.HPMHAMDGPII.JMPFMEIHELG.HOFNHGOGACB("DoThrow", IMBDBDFDNLH: false);
+		OICLOEOFAIC iANCPPGHFHE = GEEIOAEFEIG.IANCPPGHFHE;
+		if (iANCPPGHFHE != null && iANCPPGHFHE.NFEMJMOJIEP is MCANLJOHDIM)
+		{
+			iANCPPGHFHE.LMKMNBDLBCD();
+		}
+	}
+}

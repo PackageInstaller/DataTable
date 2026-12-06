@@ -1,0 +1,62 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class IABMDIDOHEP
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image KHEMPDKECFE;
+
+	private Text DGCPFDCNFFD;
+
+	private Text CFPMKPNEMOC;
+
+	private Image PECOHJBOCGA;
+
+	private Text FPEEIBOAPIJ;
+
+	public IABMDIDOHEP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void CPFPFNEPIHC(string LOFOELMBDBM, Sprite HJANMMINPGN)
+	{
+		DGCPFDCNFFD.text = LOFOELMBDBM;
+		KHEMPDKECFE.sprite = HJANMMINPGN;
+	}
+
+	public void GFNKJEILEMG(uint CFPDINLKEEA)
+	{
+		CFPMKPNEMOC.text = CFPDINLKEEA.ToString();
+	}
+
+	public void GGOCFLDOGHF(uint KOKKEMABOMA, uint INBEPFFJIJG)
+	{
+		FPEEIBOAPIJ.text = INBEPFFJIJG.ToString();
+		PECOHJBOCGA.sprite = APCFNMEIDEM.NKNPPPJIJLH(KOKKEMABOMA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KHEMPDKECFE = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_GradeIcon");
+		DGCPFDCNFFD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_GradeName");
+		CFPMKPNEMOC = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_GradeScore");
+		PECOHJBOCGA = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_RewardIcon");
+		FPEEIBOAPIJ = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_RewardNum");
+	}
+}

@@ -1,0 +1,6 @@
+using System.Collections.Generic;
+
+internal interface NNENINICKCJ
+{
+	void DGFCIHCNDKP(INNEPKDCCGK LBAGFFMFJLC, IReadOnlyList<KPMGCBPIFBH> FCCLKAPJDNH, MHPFNCHNKOP MKMGGDNGDAH);
+}

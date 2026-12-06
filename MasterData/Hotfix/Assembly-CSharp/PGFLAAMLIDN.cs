@@ -1,0 +1,4 @@
+public interface PGFLAAMLIDN
+{
+	bool DABMJBLFMIA(PGFLAAMLIDN FAGMGGJEEDO);
+}

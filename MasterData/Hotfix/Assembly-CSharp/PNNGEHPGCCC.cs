@@ -1,0 +1,21 @@
+public enum PNNGEHPGCCC
+{
+	None,
+	Default,
+	LongIdle,
+	Sit,
+	Kneel,
+	Lie,
+	Pose1,
+	Pose2,
+	Pose3,
+	Pose4,
+	Pose5,
+	Pose6,
+	Pose7,
+	Pose8,
+	Pose9,
+	Pose10,
+	Pose11,
+	Pose12
+}

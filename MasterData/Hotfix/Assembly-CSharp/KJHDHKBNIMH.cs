@@ -1,0 +1,31 @@
+using System.Collections.Generic;
+
+public class KJHDHKBNIMH : KJHCBGLKHPJ, IAOOPEPOJDO
+{
+	public Dictionary<(uint, uint), uint> MFLKJENGMHD = new Dictionary<(uint, uint), uint>();
+
+	public override void Init()
+	{
+	}
+
+	public void PMJGEMOPFGI(ref JHBBJCFBLBE IPGDKGJKDNO)
+	{
+		switch (IPGDKGJKDNO.FJLCJIEGCKC)
+		{
+		case GNGCBBDALLC.AddBuffEffect:
+			CIANHAIJEJK(KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC), KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.MLFAICGELIL));
+			break;
+		case GNGCBBDALLC.RemoveBuffEffect:
+			OPGJOKJOPNI(KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC), KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.MLFAICGELIL));
+			break;
+		}
+	}
+
+	private void CIANHAIJEJK(uint JDIOPLGDMBD, uint NDJODELPCEN)
+	{
+	}
+
+	private void OPGJOKJOPNI(uint JDIOPLGDMBD, uint NDJODELPCEN)
+	{
+	}
+}

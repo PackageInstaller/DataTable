@@ -1,0 +1,271 @@
+using System.Collections.Generic;
+using System.Linq;
+using GF2.Battle.Meta;
+
+internal sealed class HCJIFGGJODM : ICKMNCJKPAF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	private Dictionary<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>> GOIBFLLHPOO = new Dictionary<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>>();
+
+	protected override void GAPOBKFFBGF()
+	{
+		FDEDCICJEHF.BPPPLLEIOLJ<PHFDIKEIGAG>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AbilityCastAfter), DBKFDLEPDAE);
+		FDEDCICJEHF.BPPPLLEIOLJ<StageSide>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.BeforeCampEnd), MOMLFPOGOLF);
+		FDEDCICJEHF.BPPPLLEIOLJ(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.BiggestCampEnd), LALJPKJEPCN);
+		FDEDCICJEHF.BPPPLLEIOLJ<uint>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AfterAddWeather), HJJOOICLHLJ);
+		FDEDCICJEHF.BPPPLLEIOLJ<uint>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AfterRemoveWeather), OPPDIPLAKPI);
+	}
+
+	private void HJJOOICLHLJ(uint PBOAPBOOKLK)
+	{
+		PLJBBOPMNNL dataById = LKPKEOCIFAI.PKAOIBDKECJ.GetDataById(PBOAPBOOKLK);
+		if (dataById != null)
+		{
+			if (!GOIBFLLHPOO.TryGetValue(DEBACKKBDMM.Weather, out var value))
+			{
+				value = new Dictionary<uint, FFJBNEEDEFL>();
+				GOIBFLLHPOO.Add(DEBACKKBDMM.Weather, value);
+			}
+			if (!value.TryGetValue(PBOAPBOOKLK, out var value2))
+			{
+				value2 = new FFJBNEEDEFL();
+				value2.LPGHBBNLIFA(IMGJCKONECM);
+				value.Add(PBOAPBOOKLK, value2);
+			}
+			value2.EGCMFNMOBFH(dataById.LEDPFFCHBGP);
+		}
+	}
+
+	private void MOMLFPOGOLF(StageSide ECPLMNIMDGH)
+	{
+		if (ECPLMNIMDGH == StageSide.Player1 || ECPLMNIMDGH == StageSide.Player2)
+		{
+			MHPFNCHNKOP mHPFNCHNKOP = global::CBJBMMNFNCJ<MHPFNCHNKOP>.BPNNBLKPKGL();
+			mHPFNCHNKOP.MOMDNMIEKKE = (uint)ECPLMNIMDGH;
+			KJPCBCAFECK(DPFGJCBFJKE.OnEndOfCampTurn, mHPFNCHNKOP);
+			global::CBJBMMNFNCJ<MHPFNCHNKOP>.ReleaseGlobal(mHPFNCHNKOP);
+		}
+	}
+
+	private void LALJPKJEPCN()
+	{
+		MHPFNCHNKOP mHPFNCHNKOP = global::CBJBMMNFNCJ<MHPFNCHNKOP>.BPNNBLKPKGL();
+		KJPCBCAFECK(DPFGJCBFJKE.OnEndOfFullTurn, mHPFNCHNKOP);
+		global::CBJBMMNFNCJ<MHPFNCHNKOP>.ReleaseGlobal(mHPFNCHNKOP);
+	}
+
+	private static void JDGFHDDFMLI()
+	{
+		FFJBNEEDEFL.JDGFHDDFMLI(MPFNOAPONOK.BigCamp, new PPDLDIOLLID());
+		FFJBNEEDEFL.JDGFHDDFMLI(MPFNOAPONOK.RecieverPropertyCompare, new EBLMJPLMHBF());
+		FFJBNEEDEFL.JDGFHDDFMLI(MPFNOAPONOK.HurtTarget, new NFIANIFPAMP());
+	}
+
+	private static void EFEALMIDKAA()
+	{
+		FFJBNEEDEFL.EFEALMIDKAA(DCAFFNFGOLA.Displacement, new ECKBONJJFFH());
+		FFJBNEEDEFL.EFEALMIDKAA(DCAFFNFGOLA.UseSkill, new ALOBIJCMCFE());
+	}
+
+	public new void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, NFIBFPDMCCB(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected void KDDHKNKGMEJ(in GKKGJGMOHGC GHFDKNHFHPF, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in GHFDKNHFHPF.NDLNINNCHLP, MLJAAIOBKGA);
+		Dictionary<DEBACKKBDMM, OGLGGHCHOLG> dictionary = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<DEBACKKBDMM, OGLGGHCHOLG>, DEBACKKBDMM, OGLGGHCHOLG>(GHFDKNHFHPF.GOIBFLLHPOO, DNHLBKCLKLM: true);
+		Dictionary<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>> dictionary2 = null;
+		if (dictionary != null)
+		{
+			dictionary2 = new Dictionary<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>>();
+			foreach (KeyValuePair<DEBACKKBDMM, OGLGGHCHOLG> item in dictionary)
+			{
+				Dictionary<uint, FFJBNEEDEFL> value = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, FFJBNEEDEFL>, uint, FFJBNEEDEFL>(item.Value);
+				dictionary2.Add(item.Key, value);
+			}
+		}
+		GOIBFLLHPOO = dictionary2;
+	}
+
+	public new void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>>, DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>>(GOIBFLLHPOO);
+		GOIBFLLHPOO = null;
+	}
+
+	public override void Init(INNEPKDCCGK LBAGFFMFJLC)
+	{
+		base.Init(LBAGFFMFJLC);
+		NFLBJKPEMJM();
+		JDGFHDDFMLI();
+		EFEALMIDKAA();
+	}
+
+	public override void Release()
+	{
+		foreach (KeyValuePair<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>> item in GOIBFLLHPOO)
+		{
+			foreach (KeyValuePair<uint, FFJBNEEDEFL> item2 in item.Value)
+			{
+				item2.Value.GCOIBHGFMOC();
+			}
+		}
+		GOIBFLLHPOO.Clear();
+		base.Release();
+	}
+
+	private void DBKFDLEPDAE(PHFDIKEIGAG LOEHBICNKLO)
+	{
+		if (LOEHBICNKLO == null)
+		{
+			return;
+		}
+		KJPCBCAFECK(LOEHBICNKLO.NKFBKHOICID, LOEHBICNKLO.FGHDDNNGKNK, LOEHBICNKLO.HDNOFLPMLOE, LOEHBICNKLO.FNNMJEHOMDN.FANONNGJEPP);
+		foreach (KeyValuePair<uint, List<AKMOPIFGKBB>> item in LOEHBICNKLO.FNNMJEHOMDN.JCIGIJMDBLA)
+		{
+			uint key = item.Key;
+			List<AKMOPIFGKBB> value = item.Value;
+			KJPCBCAFECK(key, LOEHBICNKLO.FGHDDNNGKNK, LOEHBICNKLO.HDNOFLPMLOE, value);
+		}
+	}
+
+	private void CMAMCMJHMNL(Dictionary<DEBACKKBDMM, Dictionary<uint, List<uint>>> DOLPKHLPPLC)
+	{
+		foreach (KeyValuePair<DEBACKKBDMM, Dictionary<uint, List<uint>>> item in DOLPKHLPPLC)
+		{
+			if (item.Key != DEBACKKBDMM.Weather)
+			{
+				continue;
+			}
+			foreach (KeyValuePair<uint, List<uint>> item2 in item.Value)
+			{
+				MLIILGAIONG.EOIENIKJIGN.LCLMKFOHPNP(DIMCINGJAFG.WeatherEffectTrigger, new FGFPNBLJKEB
+				{
+					JBFFFHKHABL = item2.Key,
+					EBAMIKKGLGE = item2.Value
+				});
+			}
+		}
+	}
+
+	public GKKGJGMOHGC NFIBFPDMCCB(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		GKKGJGMOHGC result = new GKKGJGMOHGC
+		{
+			NDLNINNCHLP = EECHIOJHMKA(MLJAAIOBKGA),
+			GOIBFLLHPOO = MLJAAIOBKGA.LCFLIKEAFNJ(GOIBFLLHPOO)
+		};
+		if (GOIBFLLHPOO != null)
+		{
+			foreach (KeyValuePair<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>> item in GOIBFLLHPOO)
+			{
+				MLJAAIOBKGA.LCFLIKEAFNJ(item.Value);
+			}
+		}
+		return result;
+	}
+
+	private void KJPCBCAFECK(uint CPGODOAFLFF, uint EIHLGIONIPK, Unique DPFJAFFAOPC, List<AKMOPIFGKBB> JEELMPFMKLO)
+	{
+		HOOKCBGHHLC dataById = LKPKEOCIFAI.LIHJCAMGELB.GetDataById(CPGODOAFLFF);
+		if (dataById == null || !dataById.JJJJFNFNCAI.AJLIMIOCPGD(out FONOIPNMBCA _))
+		{
+			return;
+		}
+		NMMLEKNMOPP nMMLEKNMOPP = PEIMNEINELE.NKGFNBPBCGI<NMMLEKNMOPP>();
+		if (nMMLEKNMOPP == null)
+		{
+			return;
+		}
+		KPMGCBPIFBH kPMGCBPIFBH = nMMLEKNMOPP.DNBBMBFIJIP(DPFJAFFAOPC);
+		if (kPMGCBPIFBH == null || JEELMPFMKLO == null)
+		{
+			return;
+		}
+		foreach (AKMOPIFGKBB item in JEELMPFMKLO)
+		{
+			Unique dOGCJFDKLOB = item.LHDLJFHBFHA;
+			KPMGCBPIFBH kPMGCBPIFBH2 = nMMLEKNMOPP.DNBBMBFIJIP(dOGCJFDKLOB);
+			if (kPMGCBPIFBH2 == null)
+			{
+				break;
+			}
+			MHPFNCHNKOP mHPFNCHNKOP = global::CBJBMMNFNCJ<MHPFNCHNKOP>.BPNNBLKPKGL();
+			mHPFNCHNKOP.JGJGJKEGABI = kPMGCBPIFBH;
+			mHPFNCHNKOP.MPJCPDMCCAB = EIHLGIONIPK;
+			mHPFNCHNKOP.EOGGNHHJCKB = kPMGCBPIFBH2;
+			KJPCBCAFECK(DPFGJCBFJKE.OnAttacksFromDirection, mHPFNCHNKOP);
+			global::CBJBMMNFNCJ<MHPFNCHNKOP>.ReleaseGlobal(mHPFNCHNKOP);
+		}
+	}
+
+	private bool KJPCBCAFECK(DPFGJCBFJKE DHFKMBNCLCI, MHPFNCHNKOP OIPNMIIEPGM, Dictionary<DEBACKKBDMM, Dictionary<uint, List<uint>>> PLDNADKNAIA)
+	{
+		foreach (KeyValuePair<DEBACKKBDMM, Dictionary<uint, FFJBNEEDEFL>> item in GOIBFLLHPOO)
+		{
+			DEBACKKBDMM key = item.Key;
+			foreach (KeyValuePair<uint, FFJBNEEDEFL> item2 in item.Value)
+			{
+				uint key2 = item2.Key;
+				FFJBNEEDEFL value = item2.Value;
+				List<uint> BDAGDHEHDEM = global::CBJBMMNFNCJ<List<uint>>.BPNNBLKPKGL();
+				if (value.KJPCBCAFECK(DHFKMBNCLCI, OIPNMIIEPGM, ref BDAGDHEHDEM))
+				{
+					Dictionary<uint, List<uint>> dictionary = new Dictionary<uint, List<uint>>();
+					dictionary.Add(key2, BDAGDHEHDEM.ToList());
+					PLDNADKNAIA.Add(key, dictionary);
+					global::CBJBMMNFNCJ<List<uint>>.ReleaseGlobal(BDAGDHEHDEM);
+				}
+			}
+		}
+		return PLDNADKNAIA.Count > 0;
+	}
+
+	private static void NFLBJKPEMJM()
+	{
+		FFJBNEEDEFL.NFLBJKPEMJM(IFFCMEAJHMC.OnBigCamp, new JGFBEOGMFLG());
+		FFJBNEEDEFL.NFLBJKPEMJM(IFFCMEAJHMC.OnAttackFromDirection, new JHKBKMAJMBO());
+	}
+
+	private void OPPDIPLAKPI(uint PBOAPBOOKLK)
+	{
+		PLJBBOPMNNL dataById = LKPKEOCIFAI.PKAOIBDKECJ.GetDataById(PBOAPBOOKLK);
+		if (dataById != null && GOIBFLLHPOO.TryGetValue(DEBACKKBDMM.Weather, out var value) && value.TryGetValue(PBOAPBOOKLK, out var value2))
+		{
+			value2.PKHHBLKINDM(dataById.LEDPFFCHBGP);
+		}
+	}
+
+	protected override void IMPKHLNDLBK()
+	{
+		FDEDCICJEHF.HBADCEFODGB<PHFDIKEIGAG>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AbilityCastAfter), DBKFDLEPDAE);
+		FDEDCICJEHF.HBADCEFODGB<StageSide>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.BeforeCampEnd), MOMLFPOGOLF);
+		FDEDCICJEHF.HBADCEFODGB(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.BiggestCampEnd), LALJPKJEPCN);
+		FDEDCICJEHF.HBADCEFODGB<uint>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AfterAddWeather), HJJOOICLHLJ);
+		FDEDCICJEHF.HBADCEFODGB<uint>(EGEACALNNBJ.MEKONCAOKFG(FIEGMODNALK.AfterRemoveWeather), OPPDIPLAKPI);
+	}
+
+	private void KJPCBCAFECK(DPFGJCBFJKE DHFKMBNCLCI, MHPFNCHNKOP OIPNMIIEPGM)
+	{
+		Dictionary<DEBACKKBDMM, Dictionary<uint, List<uint>>> dictionary = global::CBJBMMNFNCJ<Dictionary<DEBACKKBDMM, Dictionary<uint, List<uint>>>>.BPNNBLKPKGL();
+		if (KJPCBCAFECK(DHFKMBNCLCI, OIPNMIIEPGM, dictionary))
+		{
+			CMAMCMJHMNL(dictionary);
+		}
+		JNIOMFNJBID.EJCOJJOOHFG(dictionary);
+	}
+
+	public new void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<GKKGJGMOHGC>(ICHKEFEMKFB), MLJAAIOBKGA);
+		NABDBLKPDDI();
+	}
+}

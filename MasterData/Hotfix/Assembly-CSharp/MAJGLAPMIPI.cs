@@ -1,0 +1,35 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class MAJGLAPMIPI : HCHFPAAOCBB
+{
+	protected override void BCJGEMGONAK()
+	{
+		if (GFKBKBMMPCO.HODHNIDGMKD.Count == 2)
+		{
+			GFKBKBMMPCO.HODHNIDGMKD.set_Item(0, JOPHHGNACBO.BMPKMJAHGJB);
+			List<Vector3> hODHNIDGMKD = GFKBKBMMPCO.HODHNIDGMKD;
+			Vector3 kJHBGFCCFCE = hODHNIDGMKD.get_Item(1) - hODHNIDGMKD.get_Item(0);
+			kJHBGFCCFCE.y = 0f;
+			bool oPNIPBFBHLJ = GFKBKBMMPCO.GIHKAGKCKEL.JJFJOECBHPM == KKKHLGEPPEJ.Fly;
+			float roleRadius = OGAHJJLDFAI.JILALONNJLE.KHEOJPKDDPJ.RoleRadius;
+			List<Vector3> list = AJOOKCLJMAP.BFFCPFJKDBG(LAPHFPGPNCG.ALJDBHNNNNI(hODHNIDGMKD.get_Item(0), hODHNIDGMKD.get_Item(1), oPNIPBFBHLJ, GFKBKBMMPCO.BONJLMMGMMJ, GFKBKBMMPCO.NLFNBAOCONH, GFKBKBMMPCO.IBOKLFEILOB, roleRadius, OGAHJJLDFAI.HPMLIOLJFFH), 10, 1.8f);
+			for (int i = 1; i < list.Count - 1; i++)
+			{
+				BNKCLOJIPPL.Add(new JACKLKNMLLC(OGAHJJLDFAI, list.get_Item(i), kJHBGFCCFCE, GFKBKBMMPCO.IFNOJDHHMIP, GFKBKBMMPCO));
+			}
+			Vector3 vector = list.get_Item(list.Count - 1) - list.get_Item(list.Count - 2);
+			if (vector.magnitude >= 0.6f)
+			{
+				Vector3 oPADFCOKLIM = list.get_Item(list.Count - 1) - vector.normalized * 0.6f;
+				BNKCLOJIPPL.Add(new JACKLKNMLLC(OGAHJJLDFAI, oPADFCOKLIM, kJHBGFCCFCE, GFKBKBMMPCO.IFNOJDHHMIP, GFKBKBMMPCO));
+			}
+			BNKCLOJIPPL.Add(new JABCNNBCDHJ(OGAHJJLDFAI, list.get_Item(list.Count - 1), kJHBGFCCFCE, GFKBKBMMPCO.GLIINMBDFHA, PCFJAGKJMBH: true, GFKBKBMMPCO));
+		}
+		else
+		{
+			base.BCJGEMGONAK();
+		}
+		EBENBJLCNBF();
+	}
+}

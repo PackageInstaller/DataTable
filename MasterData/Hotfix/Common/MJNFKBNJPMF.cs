@@ -1,0 +1,13 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.RoleEntityChange)]
+internal class MJNFKBNJPMF : ENBCHGELAGL
+{
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.RoleEntityChange;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = KLEKEKBHFIK;
+	}
+}

@@ -1,0 +1,21 @@
+using System;
+using UnityEngine;
+
+public interface BDKIMGAMFOB
+{
+	int NDHGHLJMJKB { get; set; }
+
+	bool JMPMDLNJKKJ { get; }
+
+	void CHMBEHKCGJE(GameObject PJIBLJBPEAO, bool IBNEEGGFFAD = true, Action ECEEOMFCHKE = null, KKGKDMCGNMO LCBOIIFIONF = KKGKDMCGNMO.Start);
+
+	GameObject NBLENEFDOAL(int JFDBEBMJNEE);
+
+	bool NFPCBJLKFBL(int JFDBEBMJNEE);
+
+	void OOBMAFNFHCM();
+
+	int FOFDJMEODGG(uint KOKKEMABOMA);
+
+	void CHMBEHKCGJE(int JFDBEBMJNEE, bool IBNEEGGFFAD = true, Action ECEEOMFCHKE = null, KKGKDMCGNMO LCBOIIFIONF = KKGKDMCGNMO.Start);
+}

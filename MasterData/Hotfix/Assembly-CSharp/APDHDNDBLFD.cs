@@ -1,0 +1,88 @@
+using System.Collections.Generic;
+using UnityEngine.UI;
+
+public class APDHDNDBLFD : ONHFANNBJPC, OEHGDEILJEN
+{
+	private Dictionary<int, IHOLFPCHAGL> OFFIIEPHGHO = new Dictionary<int, IHOLFPCHAGL>();
+
+	private HashSet<int> BCDLGENOHEG = new HashSet<int>();
+
+	private void KNLIIFNIHAE(int JJHIEGJDPCP, int PEDPBELODOD, GFButton IGFOELMFLOP, int KBOMBCDDAMK = 0)
+	{
+		MJJHKNMCBJG mGECHKNIMJO = new MJJHKNMCBJG((AMGPMBCLBIO)JJHIEGJDPCP, (OAFLPPPGJKF)PEDPBELODOD, IGFOELMFLOP, KBOMBCDDAMK);
+		KNLIIFNIHAE(mGECHKNIMJO);
+	}
+
+	private void OMGJIIPIJOC(int JJHIEGJDPCP)
+	{
+		if (OFFIIEPHGHO.TryGetValue(JJHIEGJDPCP, out var value))
+		{
+			DMAIBPDOCDD.LCCKJLDEKND.HEEJBBBGNNC(value);
+			OFFIIEPHGHO.Remove(JJHIEGJDPCP);
+		}
+		else
+		{
+			ICGIBJMKKJL.JDBICMFCDPD($"this key: {(AMGPMBCLBIO)JJHIEGJDPCP} is not exist, remove failed !");
+		}
+	}
+
+	public void JHPBPHNNDNB(bool NMBFAHLNFFF)
+	{
+		foreach (IHOLFPCHAGL value in OFFIIEPHGHO.Values)
+		{
+			if (BCDLGENOHEG == null || !BCDLGENOHEG.Contains((int)value.OMLJOLDNBOE))
+			{
+				value.JEKKLONAJKK = NMBFAHLNFFF;
+			}
+		}
+	}
+
+	public override void FALCDMCOLAO(bool KOIOGLNOFPH)
+	{
+		foreach (IHOLFPCHAGL value in OFFIIEPHGHO.Values)
+		{
+			DMAIBPDOCDD.LCCKJLDEKND.HEEJBBBGNNC(value);
+		}
+	}
+
+	public void GADGPIKLDGC(int EBIKBKEKOHI, IOEEGAIGBEJ CHLOOJCBMLD)
+	{
+		switch (EBIKBKEKOHI)
+		{
+		case 5:
+		{
+			global::MIDINCGCCEG<int, int, object> mIDINCGCCEG = (global::MIDINCGCCEG<int, int, object>)CHLOOJCBMLD;
+			if (OFFIIEPHGHO.ContainsKey(mIDINCGCCEG.BGHNGDJOPPC))
+			{
+				ICGIBJMKKJL.JDBICMFCDPD($"this key: {(AMGPMBCLBIO)mIDINCGCCEG.BGHNGDJOPPC} is exist, add failed !");
+			}
+			KNLIIFNIHAE(mIDINCGCCEG.BGHNGDJOPPC, mIDINCGCCEG.MLFAICGELIL, (GFButton)mIDINCGCCEG.MOJFFFDCIOM);
+			break;
+		}
+		case 6:
+		{
+			global::JECNDNELBPP<int> jECNDNELBPP3 = (global::JECNDNELBPP<int>)CHLOOJCBMLD;
+			OMGJIIPIJOC(jECNDNELBPP3.BGHNGDJOPPC);
+			break;
+		}
+		case 7:
+		{
+			global::JECNDNELBPP<int> jECNDNELBPP2 = (global::JECNDNELBPP<int>)CHLOOJCBMLD;
+			BCDLGENOHEG.Add(jECNDNELBPP2.BGHNGDJOPPC);
+			break;
+		}
+		case 8:
+		{
+			global::JECNDNELBPP<int> jECNDNELBPP = (global::JECNDNELBPP<int>)CHLOOJCBMLD;
+			BCDLGENOHEG.Add(jECNDNELBPP.BGHNGDJOPPC);
+			break;
+		}
+		}
+	}
+
+	private void KNLIIFNIHAE(MJJHKNMCBJG MGECHKNIMJO)
+	{
+		OFFIIEPHGHO.Add((int)MGECHKNIMJO.OMLJOLDNBOE, MGECHKNIMJO);
+		DMAIBPDOCDD.LCCKJLDEKND.LFNNAENJADC(MGECHKNIMJO);
+	}
+}

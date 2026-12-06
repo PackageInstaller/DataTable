@@ -1,0 +1,2118 @@
+[
+  {
+    "1": 5140,
+    "2": "游戏-厚",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 130,
+    "2": "传送点D型出入",
+    "3": "Icon_ActivityTour_Event_Trans_TwoWay",
+    "6": "scene_trans_d1",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 131,
+    "2": "传送点D型出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_d2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 132,
+    "2": "传送点D型入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_d3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 410,
+    "2": "招财猫雕塑",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_zhaocaimao_01"
+  },
+  {
+    "1": 411,
+    "2": "开拓工作区",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_WorkingArea_01"
+  },
+  {
+    "1": 412,
+    "2": "工作区保安亭",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_SecurityBooth_01"
+  },
+  {
+    "1": 413,
+    "2": "拍卖行",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_auctionhouse_01"
+  },
+  {
+    "1": 414,
+    "2": "信息中心",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_signaltower_01"
+  },
+  {
+    "1": 415,
+    "2": "废弃地区",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_AbandonRegion_01"
+  },
+  {
+    "1": 416,
+    "2": "小型贸易区",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_market_01"
+  },
+  {
+    "1": 417,
+    "2": "建筑+基础地格框",
+    "6": "Effect_Buliding_Frame"
+  },
+  {
+    "1": 418,
+    "2": "2*选中框",
+    "6": "Effect_Grids_Choose"
+  },
+  {
+    "1": 419,
+    "2": "建造+改建特效",
+    "6": "Effect_Build"
+  },
+  {
+    "1": 511,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 512,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 513,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 514,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 515,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 516,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 517,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 518,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 5160,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5310,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5440,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 110,
+    "2": "奖励点",
+    "3": "Icon_ActivityTour_Event_Gift",
+    "6": "sence_gift",
+    "7": "sence_gift_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 111,
+    "2": "单体恢复",
+    "3": "Icon_ActivityTour_Event_Cure",
+    "6": "sence_cure",
+    "7": "sence_cure_1",
+    "8": "Monopoly_effect_cure",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 112,
+    "2": "全体恢复",
+    "3": "Icon_ActivityTour_Event_Cure_all",
+    "6": "sence_cure_all",
+    "7": "sence_cure_all_1",
+    "8": "Monopoly_effect_cure",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 113,
+    "2": "单体稳态恢复",
+    "3": "Icon_ActivityTour_Event_Stable",
+    "6": "sence_stable",
+    "7": "sence_stable_1",
+    "8": "Monopoly_effect_defend",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 114,
+    "2": "全体稳态恢复",
+    "3": "Icon_ActivityTour_Event_Stable_all",
+    "6": "sence_stable_all",
+    "7": "sence_stable_all_1",
+    "8": "Monopoly_effect_defend",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 115,
+    "2": "跳转连接",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Monopoly_effect_trans_function_1",
+    "8": "Monopoly_effect_trans_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 116,
+    "2": "传送点A型出入",
+    "3": "Icon_ActivityTour_Event_Trans_TwoWay",
+    "6": "scene_trans_a1",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 117,
+    "2": "传送点A型出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_a2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 118,
+    "2": "传送点A型入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_a3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 119,
+    "2": "传送点B型出入",
+    "3": "Icon_ActivityTour_Event_Trans_TwoWay",
+    "6": "scene_trans_b1",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 301,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 302,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 303,
+    "2": "房屋-薄片",
+    "3": "Icon_ActivityTour_Event_Land",
+    "6": "Effect_Grid_Land",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 304,
+    "2": "怪物-薄片",
+    "3": "Icon_ActivityTour_Event_Enemy",
+    "6": "Effect_Grid_Monster",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 305,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 306,
+    "2": "起点-薄片",
+    "3": "Icon_ActivityTour_Event_Born_Mishty",
+    "6": "Effect_Grid_Start",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 307,
+    "2": "稀有随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random02",
+    "6": "Effect_Grid_Random02",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 308,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 309,
+    "2": "地格刷新特效",
+    "6": "Effect_Grid_Flash"
+  },
+  {
+    "1": 521,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 522,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 523,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 524,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 525,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 526,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 527,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 528,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 5050,
+    "2": "商店-厚",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5650,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5680,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 501,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 502,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 503,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 504,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 505,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 506,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5250,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 3060,
+    "2": "起点-厚",
+    "3": "Icon_ActivityTour_Event_Born_Mishty",
+    "6": "Effect_Grid_Start",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3061,
+    "2": "起点-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Born_Mishty",
+    "6": "Effect_Grid_Start",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5220,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 4230,
+    "2": "隐藏-争夺格（厚绿）",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 9201,
+    "2": "1A0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_001"
+  },
+  {
+    "1": 9202,
+    "2": "1A0-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_002"
+  },
+  {
+    "1": 9203,
+    "2": "1A0-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_003"
+  },
+  {
+    "1": 9204,
+    "2": "1A0-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_004"
+  },
+  {
+    "1": 9205,
+    "2": "1A0-05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_005"
+  },
+  {
+    "1": 9206,
+    "2": "1A0-06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_006"
+  },
+  {
+    "1": 9207,
+    "2": "1A0-07",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_007"
+  },
+  {
+    "1": 9208,
+    "2": "1A0-08",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_008"
+  },
+  {
+    "1": 9209,
+    "2": "1A0-09",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_009"
+  },
+  {
+    "1": 5230,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5490,
+    "2": "红传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_b2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5640,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 1014,
+    "2": "防御",
+    "6": "Monopoly_effect_defense"
+  },
+  {
+    "1": 1015,
+    "2": "横行",
+    "6": "Monopoly_effect_invincible"
+  },
+  {
+    "1": 1016,
+    "2": "眩晕",
+    "6": "Monopoly_effect_vertigo"
+  },
+  {
+    "1": 1017,
+    "2": "重启",
+    "6": "Monopoly_effect_reborn"
+  },
+  {
+    "1": 1018,
+    "2": "愈合",
+    "6": "Monopoly_effect_cure"
+  },
+  {
+    "1": 1019,
+    "2": "稳态回复",
+    "6": "Monopoly_effect_defend"
+  },
+  {
+    "1": 1020,
+    "2": "传送特效",
+    "6": "Monopoly_effect_trans_1"
+  },
+  {
+    "1": 1021,
+    "2": "净化",
+    "6": "Monopoly_effect_purify"
+  },
+  {
+    "1": 1022,
+    "2": "临时引雷针特效",
+    "6": "Monopolyorder_attack_01"
+  },
+  {
+    "1": 1023,
+    "2": "临时速冻特效",
+    "6": "Monopolyorder_attack_02"
+  },
+  {
+    "1": 1024,
+    "2": "通用攻击",
+    "6": "Monopolyorder_attack_03"
+  },
+  {
+    "1": 1025,
+    "2": "通用受击",
+    "6": "Monopoly_effect_vertigo"
+  },
+  {
+    "1": 9002,
+    "2": "警戒",
+    "6": "Monopoly_effect_monitor",
+    "7": "Monopoly_effect_monitor_1"
+  },
+  {
+    "1": 9003,
+    "2": "攻击",
+    "6": "Monopoly_effect_danger",
+    "7": "Monopoly_effect_danger_1"
+  },
+  {
+    "1": 9004,
+    "2": "我方占领",
+    "6": "occupy_us",
+    "7": "occupy_us_1"
+  },
+  {
+    "1": 9005,
+    "2": "敌方占领",
+    "6": "occupy_enemy",
+    "7": "occupy_enemy_1"
+  },
+  {
+    "1": 9006,
+    "2": "地格选中",
+    "6": "Monopoly_effect_choosen"
+  },
+  {
+    "1": 9007,
+    "2": "地格可选",
+    "6": "Monopoly_effect_choose"
+  },
+  {
+    "1": 9008,
+    "2": "岔路",
+    "6": "Monopoly_effect_crossway",
+    "7": "Monopoly_effect_crossway_1"
+  },
+  {
+    "1": 9009,
+    "2": "警戒",
+    "6": "Monopoly_effect_monitor",
+    "7": "Monopoly_effect_monitor_1"
+  },
+  {
+    "1": 570,
+    "2": "绿传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_d3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 4270,
+    "2": "绿传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_d2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 5030,
+    "2": "掠夺-厚",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 9420,
+    "2": "3A0-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_3A0_004"
+  },
+  {
+    "1": 9421,
+    "2": "1A1-14",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_014"
+  },
+  {
+    "1": 9422,
+    "2": "1A1_17",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_017"
+  },
+  {
+    "1": 9423,
+    "2": "flowerbed_02",
+    "11": "ThemeActivity/ActivityMonopoly/Common/Yellow_canyon/s_fes_flowerbed_02"
+  },
+  {
+    "1": 9424,
+    "2": "pipe_10",
+    "11": "ThemeActivity/ActivityMonopoly/Common/Yellow_canyon/s_fes_pipe_10"
+  },
+  {
+    "1": 9425,
+    "2": "stone_01",
+    "11": "ThemeActivity/ActivityMonopoly/Common/Yellow_canyon/s_fes_stone_01"
+  },
+  {
+    "1": 9426,
+    "2": "L-1A1_11",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_011"
+  },
+  {
+    "1": 9427,
+    "2": "L-1A0_18",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_018"
+  },
+  {
+    "1": 9428,
+    "2": "L-1A0-19",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_019"
+  },
+  {
+    "1": 9429,
+    "2": "L-1A0_19",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_020"
+  },
+  {
+    "1": 310,
+    "2": "土地升级地格-薄片",
+    "6": "Effect_Grid_Frame",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 311,
+    "2": "莱娜-基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 1240,
+    "2": "传送点C型-厚",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5350,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5690,
+    "2": "绿传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_d2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 4240,
+    "2": "隐藏-旷野格（厚绿）",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 5270,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 9010,
+    "2": "控制提示",
+    "6": "scene_control_tips",
+    "7": "scene_control_tips_1"
+  },
+  {
+    "1": 9011,
+    "2": "连接提示",
+    "6": "scene_direction_tips",
+    "7": "scene_direction_tips_1"
+  },
+  {
+    "1": 9301,
+    "2": "1A1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_001"
+  },
+  {
+    "1": 9302,
+    "2": "1A1-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_002"
+  },
+  {
+    "1": 9303,
+    "2": "1A1-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_003"
+  },
+  {
+    "1": 9304,
+    "2": "1A1-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_004"
+  },
+  {
+    "1": 9305,
+    "2": "1A1-05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_005"
+  },
+  {
+    "1": 9306,
+    "2": "1A1-06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_006"
+  },
+  {
+    "1": 9307,
+    "2": "1A1-07",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_007"
+  },
+  {
+    "1": 9308,
+    "2": "1A1-08",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_008"
+  },
+  {
+    "1": 9309,
+    "2": "1A1-09",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_009"
+  },
+  {
+    "1": 1230,
+    "2": "传送点C型出-厚",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5520,
+    "2": "黄传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_a3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 9110,
+    "2": "莱娜悬空位置夜间铺路",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5330,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3030,
+    "2": "房屋-厚",
+    "3": "Icon_ActivityTour_Event_Land",
+    "6": "Effect_Grid_Land",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3031,
+    "2": "房屋-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Land",
+    "6": "Effect_Grid_Land",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 3040,
+    "2": "怪物-厚",
+    "3": "Icon_ActivityTour_Event_Enemy",
+    "6": "Effect_Grid_Monster",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3041,
+    "2": "怪物-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Enemy",
+    "6": "Effect_Grid_Monster",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5470,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3010,
+    "2": "基础地格-厚",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_06"
+  },
+  {
+    "1": 3011,
+    "2": "基础地格-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 550,
+    "2": "红传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_b3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 551,
+    "2": "黄传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_a2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 552,
+    "2": "黄传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_a3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 3070,
+    "2": "稀有随机-厚",
+    "3": "Icon_ActivityTour_Event_Random02",
+    "6": "Effect_Grid_Random02",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3071,
+    "2": "稀有随机-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Random02",
+    "6": "Effect_Grid_Random02",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5130,
+    "2": "掠夺-厚",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 5280,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5700,
+    "2": "绿传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_d3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 9230,
+    "2": "L-1A0-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_003"
+  },
+  {
+    "1": 9231,
+    "2": "L-1A0-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_004"
+  },
+  {
+    "1": 9232,
+    "2": "L-1A0-05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_005"
+  },
+  {
+    "1": 9233,
+    "2": "L-1A0-06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_006"
+  },
+  {
+    "1": 9234,
+    "2": "L-1A0-07",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_007"
+  },
+  {
+    "1": 9235,
+    "2": "L-1A0-08",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_008"
+  },
+  {
+    "1": 9236,
+    "2": "L-1A0-09",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_009"
+  },
+  {
+    "1": 9237,
+    "2": "L-1A0-10",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_010"
+  },
+  {
+    "1": 9238,
+    "2": "L-1A0-11",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_011"
+  },
+  {
+    "1": 9239,
+    "2": "L-1A0-12",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_012"
+  },
+  {
+    "1": 3080,
+    "2": "游戏-厚",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3081,
+    "2": "游戏-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 4010,
+    "2": "建筑空状态",
+    "10": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5180,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 5370,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 1001,
+    "2": "灼烧",
+    "6": "Monopoly_effect_burn"
+  },
+  {
+    "1": 1002,
+    "2": "冰封",
+    "6": "Monopoly_effect_ice"
+  },
+  {
+    "1": 3020,
+    "2": "常规随机-厚",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3021,
+    "2": "常规随机-厚-夜晚",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5500,
+    "2": "红传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_b3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5060,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5360,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5430,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5020,
+    "2": "常规随机-厚",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5240,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5150,
+    "2": "商店-厚",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 5660,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 3110,
+    "2": "莱娜-基础地格-厚片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 9310,
+    "2": "1A1-10",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_010"
+  },
+  {
+    "1": 9311,
+    "2": "1A1-11",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_011"
+  },
+  {
+    "1": 9312,
+    "2": "1A1-12",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_012"
+  },
+  {
+    "1": 9313,
+    "2": "1B1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1B1_001"
+  },
+  {
+    "1": 9314,
+    "2": "1A1-13",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A1_013"
+  },
+  {
+    "1": 9315,
+    "2": "2A1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_2A1_001"
+  },
+  {
+    "1": 9316,
+    "2": "L-1A1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_001"
+  },
+  {
+    "1": 9317,
+    "2": "L-1A1-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_002"
+  },
+  {
+    "1": 9318,
+    "2": "L-1A1-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_003"
+  },
+  {
+    "1": 9319,
+    "2": "L-1A1-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_004"
+  },
+  {
+    "1": 201,
+    "2": "燃烧地形",
+    "3": "Icon_ActivityTour_Event_Burn",
+    "6": "Effect_ActivityTour_Event_Terrain_Burn",
+    "7": "Effect_ActivityTour_Event_Terrain_Burn_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 202,
+    "2": "冰冻地形",
+    "3": "Icon_ActivityTour_Event_Ice",
+    "6": "Effect_ActivityTour_Event_Terrain_Ice",
+    "7": "Effect_ActivityTour_Event_Terrain_Ice_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 203,
+    "2": "水洼地形",
+    "3": "Icon_ActivityTour_Event_water",
+    "6": "Effect_ActivityTour_Event_Terrain_Water",
+    "7": "Effect_ActivityTour_Event_Terrain_Water_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 204,
+    "2": "罕见随机点",
+    "3": "Icon_ActivityTour_Event_Random_M",
+    "6": "sence_random",
+    "7": "sence_random_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 5260,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5610,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5670,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5420,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 4220,
+    "2": "隐藏-问号格（厚绿）",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 5210,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 531,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 532,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 533,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 534,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 535,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 536,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 537,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 538,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 5040,
+    "2": "游戏-厚",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 5170,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 5410,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5480,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 9210,
+    "2": "1A0-10",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_010"
+  },
+  {
+    "1": 9211,
+    "2": "1A0-11",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_011"
+  },
+  {
+    "1": 9212,
+    "2": "1A0-12",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_012"
+  },
+  {
+    "1": 9213,
+    "2": "1A0-13",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_013"
+  },
+  {
+    "1": 9214,
+    "2": "1A0-14",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_014"
+  },
+  {
+    "1": 9215,
+    "2": "1A0-15",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_015"
+  },
+  {
+    "1": 9216,
+    "2": "1A0-16",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_016"
+  },
+  {
+    "1": 9217,
+    "2": "1A0-17",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_017"
+  },
+  {
+    "1": 9218,
+    "2": "1A0-18",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_018"
+  },
+  {
+    "1": 9219,
+    "2": "1A0-19",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_019"
+  },
+  {
+    "1": 120,
+    "2": "传送点B型出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_b2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 121,
+    "2": "传送点B型入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_b3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 122,
+    "2": "传送点C型出入",
+    "3": "Icon_ActivityTour_Event_Trans_TwoWay",
+    "6": "scene_trans_c1",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 123,
+    "2": "传送点C型出（蓝）",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 124,
+    "2": "传送点C型入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 125,
+    "2": "抽签器",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "scene_random_event",
+    "7": "scene_random_event_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 126,
+    "2": "莱娜版本玩家出生点",
+    "3": "Icon_ActivityTour_Event_Born_Lenna",
+    "6": "scene_born_lenna",
+    "7": "scene_born_lenna",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 127,
+    "2": "传送带激活状态",
+    "3": "Icon_ActivityTour_Event_ConveyorBelt",
+    "6": "scene_conveyor",
+    "8": "scene_conveyor_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 128,
+    "2": "传送带未激活状态",
+    "3": "Icon_ActivityTour_Event_ConveyorBelt_Lock",
+    "6": "scene_conveyor_close",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 129,
+    "2": "遥控器",
+    "3": "Icon_ActivityTour_Event_Control",
+    "6": "scene_control",
+    "7": "scene_control_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 420,
+    "2": "收购特效",
+    "6": "Effect_Grid_Refresh"
+  },
+  {
+    "1": 421,
+    "2": "隐藏-游戏格（薄绿）",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 422,
+    "2": "隐藏-问号格（薄绿）",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 423,
+    "2": "隐藏-争夺格（薄绿）",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 424,
+    "2": "隐藏-旷野格（薄绿）",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 425,
+    "2": "隐藏-不带黑边底",
+    "6": "Effectt_Hide_Frame_a",
+    "7": "Effectt_Hide__Frame_a1"
+  },
+  {
+    "1": 426,
+    "2": "隐藏-带黑边底",
+    "6": "Effectt_Hide_Frame_b",
+    "7": "Effectt_Hide__Frame_b1"
+  },
+  {
+    "1": 427,
+    "2": "绿传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_d2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_04"
+  },
+  {
+    "1": 5010,
+    "2": "基础地格-厚",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 9320,
+    "2": "L-1A1-05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_005"
+  },
+  {
+    "1": 9321,
+    "2": "L-1A1-06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_006"
+  },
+  {
+    "1": 9322,
+    "2": "L-1A1-07",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_007"
+  },
+  {
+    "1": 9323,
+    "2": "L-1A1-08",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_008"
+  },
+  {
+    "1": 9324,
+    "2": "L-1A1-09",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_009"
+  },
+  {
+    "1": 9325,
+    "2": "L-1A1-10",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A1_010"
+  },
+  {
+    "1": 9410,
+    "2": "7A1-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A1_004"
+  },
+  {
+    "1": 9411,
+    "2": "7A1-05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A1_005"
+  },
+  {
+    "1": 9412,
+    "2": "7A1-06",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A1_006"
+  },
+  {
+    "1": 9413,
+    "2": "4B0-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_4B0_002"
+  },
+  {
+    "1": 9414,
+    "2": "L-3A0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_3A0_001"
+  },
+  {
+    "1": 9415,
+    "2": "L-3A0-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_3A0_002"
+  },
+  {
+    "1": 9416,
+    "2": "L-7A1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_7A1_001"
+  },
+  {
+    "1": 9417,
+    "2": "L-7A1-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_7A1_002"
+  },
+  {
+    "1": 9418,
+    "2": "L-9A0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_9A0_001"
+  },
+  {
+    "1": 9419,
+    "2": "3A0-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_3A0_003"
+  },
+  {
+    "1": 5510,
+    "2": "黄传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_a2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5110,
+    "2": "基础地格-厚",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 9101,
+    "2": "绿色地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 9102,
+    "2": "绿色悬空地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06"
+  },
+  {
+    "1": 9103,
+    "2": "透明地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_transparent_01"
+  },
+  {
+    "1": 9104,
+    "2": "灰色地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05b"
+  },
+  {
+    "1": 9105,
+    "2": "灰色悬空地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 9106,
+    "2": "白色厚底地格",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_03c"
+  },
+  {
+    "1": 9107,
+    "2": "莱娜常规地面铺路",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 9108,
+    "2": "莱娜悬空位置地面",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_floor_01"
+  },
+  {
+    "1": 9109,
+    "2": "莱娜悬空位置铺路",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 9401,
+    "2": "3A1-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_3A1_001"
+  },
+  {
+    "1": 9402,
+    "2": "3A1-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_3A1_002"
+  },
+  {
+    "1": 9403,
+    "2": "3B0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_3B0_001"
+  },
+  {
+    "1": 9404,
+    "2": "4B0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_4B0_001"
+  },
+  {
+    "1": 9405,
+    "2": "7A0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A0_001"
+  },
+  {
+    "1": 9406,
+    "2": "7A0-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A0_002"
+  },
+  {
+    "1": 9407,
+    "2": "7A0-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A0_003"
+  },
+  {
+    "1": 9408,
+    "2": "7A0-04",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A0_004"
+  },
+  {
+    "1": 9409,
+    "2": "7A1-03",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_7A1_003"
+  },
+  {
+    "1": 3050,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3051,
+    "2": "掠夺-厚-夜晚",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5380,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3100,
+    "2": "土地升级地格-厚",
+    "6": "Effect_Grid_Frame",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 3101,
+    "2": "土地升级地格-厚",
+    "6": "Effect_Grid_Frame",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_03"
+  },
+  {
+    "1": 5340,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 541,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 542,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 543,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 544,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 545,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 546,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 547,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 548,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 549,
+    "2": "红传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_b2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 561,
+    "2": "基础地格-薄片",
+    "3": "Icon_ActivityTour_Event_Base",
+    "6": "Effect_Grid_Base",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 562,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 563,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 564,
+    "2": "游戏-薄片",
+    "3": "Icon_ActivityTour_Event_Event",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 565,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 566,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 567,
+    "2": "蓝传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 568,
+    "2": "蓝传送-入",
+    "3": "Icon_ActivityTour_Event_Trans_Entrance",
+    "6": "scene_trans_c3",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 569,
+    "2": "绿传送-出",
+    "3": "Icon_ActivityTour_Event_Trans_Exit",
+    "6": "scene_trans_d2",
+    "8": "scene_trans_a_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_01"
+  },
+  {
+    "1": 5120,
+    "2": "常规随机-厚",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_06b"
+  },
+  {
+    "1": 5460,
+    "2": "摆放地格-空状态",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 5620,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 199,
+    "2": "障碍物",
+    "3": "Icon_ActivityTour_Event_Roadblock",
+    "6": "Effect_ActivityTour_Event_Terrain_Roadblock02",
+    "7": "Effect_ActivityTour_Event_Terrain_Roadblock02_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 5630,
+    "2": "掠夺-薄片",
+    "6": "Effect_Grid_Battle",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 101,
+    "2": "玩家出生点",
+    "3": "Icon_ActivityTour_Event_Born",
+    "6": "sence_born",
+    "7": "sence_born_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 102,
+    "2": "boss出生点",
+    "3": "Icon_ActivityTour_Event_Boss",
+    "6": "sence_boss",
+    "7": "sence_boss_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 103,
+    "2": "怪物出生点",
+    "3": "Icon_ActivityTour_Event_Enemy",
+    "6": "sence_enemy",
+    "7": "sence_enemy_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 104,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 105,
+    "2": "传送点A1",
+    "3": "Icon_ActivityTour_Event_Trans_3",
+    "6": "Monopoly_effect_trans_function_1",
+    "8": "Monopoly_effect_trans_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 106,
+    "2": "传送点A2",
+    "3": "Icon_ActivityTour_Event_Trans_3",
+    "6": "Monopoly_effect_trans_function_1",
+    "8": "Monopoly_effect_trans_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 107,
+    "2": "传送点B1",
+    "3": "Icon_ActivityTour_Event_Trans_2",
+    "6": "Monopoly_effect_trans_function_2",
+    "8": "Monopoly_effect_trans_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 108,
+    "2": "传送点B2",
+    "3": "Icon_ActivityTour_Event_Trans_2",
+    "6": "Monopoly_effect_trans_function_2",
+    "8": "Monopoly_effect_trans_2",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 109,
+    "2": "随机点",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "sence_random",
+    "7": "sence_random_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05"
+  },
+  {
+    "1": 401,
+    "2": "空状态",
+    "10": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_floor_05",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_dige_01"
+  },
+  {
+    "1": 402,
+    "2": "信号基站",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_signalstation_01"
+  },
+  {
+    "1": 403,
+    "2": "信号中枢",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_signalcenter_01"
+  },
+  {
+    "1": 404,
+    "2": "开拓中心",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_Centre_01"
+  },
+  {
+    "1": 405,
+    "2": "开拓营地",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_campsite_01"
+  },
+  {
+    "1": 406,
+    "2": "补给站",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_depot_01"
+  },
+  {
+    "1": 407,
+    "2": "开发工厂",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_DevelopmentPlant_01"
+  },
+  {
+    "1": 408,
+    "2": "资源中枢",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_resoursecenter_01"
+  },
+  {
+    "1": 409,
+    "2": "彩票站",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/03/s_fes_LotteryStation_01"
+  },
+  {
+    "1": 9240,
+    "2": "L-1A0-13",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_013"
+  },
+  {
+    "1": 9241,
+    "2": "L-1A0-14",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_014"
+  },
+  {
+    "1": 9242,
+    "2": "L-1A0-15",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_015"
+  },
+  {
+    "1": 9243,
+    "2": "L-1A0-16",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_016"
+  },
+  {
+    "1": 9244,
+    "2": "L-1A0-17",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_017"
+  },
+  {
+    "1": 4210,
+    "2": "隐藏-游戏格（厚绿）",
+    "6": "Effect_Grid_Game",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_05"
+  },
+  {
+    "1": 5320,
+    "2": "常规随机-薄片",
+    "3": "Icon_ActivityTour_Event_Random",
+    "6": "Effect_Grid_Random",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 5450,
+    "2": "商店",
+    "3": "Icon_ActivityTour_Event_Shop",
+    "6": "sence_shop",
+    "7": "sence_shop_1",
+    "9": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_road_02"
+  },
+  {
+    "1": 9220,
+    "2": "1A0-20",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_020"
+  },
+  {
+    "1": 9221,
+    "2": "1A0-21",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_021"
+  },
+  {
+    "1": 9222,
+    "2": "1A0-22",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_022"
+  },
+  {
+    "1": 9223,
+    "2": "1A0-23",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_023"
+  },
+  {
+    "1": 9224,
+    "2": "1A0-24",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_024"
+  },
+  {
+    "1": 9225,
+    "2": "1A0-25",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_025"
+  },
+  {
+    "1": 9226,
+    "2": "1A0-26",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_026"
+  },
+  {
+    "1": 9227,
+    "2": "1A0-27",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/01/s_fes_1A0_027"
+  },
+  {
+    "1": 9228,
+    "2": "L-1A0-01",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_001"
+  },
+  {
+    "1": 9229,
+    "2": "L-1A0-02",
+    "11": "ThemeActivity/ActivityMonopoly/Mould/02/s_fes_1A0_002"
+  }
+]

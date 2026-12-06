@@ -1,0 +1,11 @@
+public static class IIOLGMFLPEN
+{
+	public static bool IFNKHBGOAIN(this INNEPKDCCGK LBAGFFMFJLC)
+	{
+		if (!(LBAGFFMFJLC.EDAKGPGPHHA is JHIPCCLDIPC jHIPCCLDIPC))
+		{
+			return false;
+		}
+		return jHIPCCLDIPC.JLHNGOEIIHK.MMPOODBFDHA;
+	}
+}

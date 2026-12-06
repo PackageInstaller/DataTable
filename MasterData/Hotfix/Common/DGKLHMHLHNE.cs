@@ -1,0 +1,57 @@
+internal class DGKLHMHLHNE : NBHGBMOLMBH, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	protected override PJMGLJMCBAL AAEKKHJGJPG()
+	{
+		return PJMGLJMCBAL.AddEnemyBattleType;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<CDJJJAPGJBP>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, DNPALCMKCGD(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected override void FJMPDHPGCLH()
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override string JBGCBJKFMMD(JHIPCCLDIPC JGKAHBPHPFO)
+	{
+		return "增加额外 enemy_battle_type";
+	}
+
+	protected void KDDHKNKGMEJ(in CDJJJAPGJBP KLNNAJPBMFE, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in KLNNAJPBMFE.NDLNINNCHLP, MLJAAIOBKGA);
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 23;
+		/*Error near IL_0004: Read out of bounds.*/;
+	}
+
+	public CDJJJAPGJBP DNPALCMKCGD(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new CDJJJAPGJBP
+		{
+			NDLNINNCHLP = LBMDIGEHIGH(MLJAAIOBKGA)
+		};
+	}
+}

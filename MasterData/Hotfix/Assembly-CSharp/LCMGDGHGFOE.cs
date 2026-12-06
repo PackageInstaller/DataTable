@@ -1,0 +1,100 @@
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class LCMGDGHGFOE
+{
+	private DJBOECAFAOB KDBEDLMGIFK;
+
+	private AJKNCHEJGEA FOAMNPPANDI;
+
+	private bool OJLEIAEELEK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator KNLOEPNJDIK;
+
+	private Image JLAOPHIJGLJ;
+
+	private Text BALPIFAECBK;
+
+	public LCMGDGHGFOE(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void NAKBPBBOBFM()
+	{
+		if (!OJLEIAEELEK)
+		{
+			KNLOEPNJDIK.SetTrigger("FadeOut");
+			FOAMNPPANDI = Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL(0.3f, (object BPNAMLNEDMJ) =>
+			{
+				AGHHMENBCAK(IDJOLHPECMD: false);
+			});
+			OJLEIAEELEK = true;
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+		JLAOPHIJGLJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Avatar");
+		BALPIFAECBK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Des");
+	}
+
+	public void PKBKGFGNFBL(int IFPDFDCEJPI)
+	{
+		if (FOAMNPPANDI != null)
+		{
+			FOAMNPPANDI.OFCHJEBIIKP();
+			FOAMNPPANDI = null;
+		}
+		AGHHMENBCAK(IDJOLHPECMD: true);
+		KDBEDLMGIFK = LKPKEOCIFAI.GFIKOJMBLOO.GetDataById(IFPDFDCEJPI);
+		MAILIGGMICF dataById = LKPKEOCIFAI.AOPHEMDDPPC.GetDataById(KDBEDLMGIFK.CIABAKDFDMN);
+		if (dataById != null)
+		{
+			JLAOPHIJGLJ.sprite = APCFNMEIDEM.ICELCMNAENC(dataById.BBMNEBPFMPL);
+			BALPIFAECBK.text = JPKBLHJDOAI.MEKONCAOKFG(KDBEDLMGIFK.ECFPCNOKJIK);
+			CGBMGEDJEOK.GIHGGCIHBLK(KDBEDLMGIFK.ONIPPDBLMNN);
+			OJLEIAEELEK = false;
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	[CompilerGenerated]
+	private void CPKJGPOOPAE(object BPNAMLNEDMJ)
+	{
+		AGHHMENBCAK(IDJOLHPECMD: false);
+	}
+
+	public void GGEDAFGGFOG(bool MPPODPFAKAE)
+	{
+		if (!OJLEIAEELEK)
+		{
+			if (MPPODPFAKAE)
+			{
+				CGBMGEDJEOK.MOGDNOHENCJ(KDBEDLMGIFK.ONIPPDBLMNN);
+			}
+			else
+			{
+				CGBMGEDJEOK.JMNDMIHKECG(KDBEDLMGIFK.ONIPPDBLMNN);
+			}
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

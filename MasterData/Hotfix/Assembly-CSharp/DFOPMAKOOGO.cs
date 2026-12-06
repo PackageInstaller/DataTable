@@ -1,0 +1,78 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DFOPMAKOOGO
+{
+	private int GBFDGLCHEBG;
+
+	private Action<int> PKIKMIFLCNL;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image FOBCCEGPHCE;
+
+	private Text DCLHIBHKHKB;
+
+	private Text AEAEMNGPIFA;
+
+	private GFButton CABBDBPDENN;
+
+	private RectTransform ECJJMIACKLD;
+
+	private RectTransform ABDALNLHEPI;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FOBCCEGPHCE = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Pic");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		AEAEMNGPIFA = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Time");
+		CABBDBPDENN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Guild");
+		ECJJMIACKLD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Title");
+		ABDALNLHEPI = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Empty");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, Action<int> BBABHAIGGJO)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		PKIKMIFLCNL = BBABHAIGGJO;
+		bool flag = JFDBEBMJNEE < Singleton<DJPFBGFCPHG>.Instance.KDKEBEDGODK.Count;
+		FOBCCEGPHCE.KJKHOEOBEPE(flag);
+		ECJJMIACKLD.KJKHOEOBEPE(flag);
+		ABDALNLHEPI.KJKHOEOBEPE(!flag);
+		CABBDBPDENN.interactable = flag;
+		if (flag)
+		{
+			ALKDEBFOGJD dataById = LKPKEOCIFAI.KOIDGBKCHDA.GetDataById(Singleton<DJPFBGFCPHG>.Instance.KDKEBEDGODK.get_Item(JFDBEBMJNEE));
+			DCLHIBHKHKB.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+			AEAEMNGPIFA.text = $"{NJLJGIPKOMP.HPGLFOCLBGB((uint)dataById.ACFFDNHHDGH)}-{NJLJGIPKOMP.HPGLFOCLBGB((uint)dataById.GINCOJIAGKC)}";
+			FOBCCEGPHCE.sprite = APCFNMEIDEM.GNJPECGNGKP(dataById.FGKOBABLIJG);
+		}
+	}
+
+	public DFOPMAKOOGO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(CABBDBPDENN).onClick = MCFHEBJJONF;
+	}
+
+	private void MCFHEBJJONF(GameObject PJIBLJBPEAO)
+	{
+		PKIKMIFLCNL?.Invoke(GBFDGLCHEBG);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

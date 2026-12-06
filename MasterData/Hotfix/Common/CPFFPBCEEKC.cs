@@ -1,0 +1,10 @@
+public struct CPFFPBCEEKC
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public int CFIKAFIFIPB;
+
+	public int CFPBMLPGEHH;
+
+	public OGLGGHCHOLG LKLKPEOKKFJ;
+}

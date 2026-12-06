@@ -1,0 +1,4 @@
+public interface DDDODHLADEK
+{
+	void GICOAIFKGJM(in FNGGKNFPLFG JDNMKPCKAOB);
+}

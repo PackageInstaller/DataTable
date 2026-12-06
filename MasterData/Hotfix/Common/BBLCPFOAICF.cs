@@ -1,0 +1,56 @@
+using System.Collections.Generic;
+
+internal abstract class BBLCPFOAICF : NNENINICKCJ, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public virtual void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public BBLCPFOAICF()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xAA*/;
+	}
+
+	public virtual void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, ADHAGBMEKHM(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public void DGFCIHCNDKP(INNEPKDCCGK LBAGFFMFJLC, IReadOnlyList<KPMGCBPIFBH> FCCLKAPJDNH, MHPFNCHNKOP MKMGGDNGDAH)
+	{
+		if (FCCLKAPJDNH != null && FCCLKAPJDNH.Count != 0)
+		{
+			HPEMFOAJBLD(LBAGFFMFJLC, FCCLKAPJDNH, MKMGGDNGDAH);
+		}
+	}
+
+	public KNAPCGBKLKI ADHAGBMEKHM(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return default;
+	}
+
+	protected void KDDHKNKGMEJ(in KNAPCGBKLKI GLLKJJKFKJB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		_ = 5;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected abstract void HPEMFOAJBLD(INNEPKDCCGK LBAGFFMFJLC, IReadOnlyList<KPMGCBPIFBH> FCCLKAPJDNH, MHPFNCHNKOP MKMGGDNGDAH);
+
+	public virtual void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<KNAPCGBKLKI>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+}

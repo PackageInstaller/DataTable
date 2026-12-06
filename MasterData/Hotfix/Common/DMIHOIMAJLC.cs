@@ -1,0 +1,4 @@
+public struct DMIHOIMAJLC
+{
+	public OGLGGHCHOLG KFGLOOFGBBJ;
+}

@@ -1,0 +1,4 @@
+public struct ENNBKCFFPLA
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+}

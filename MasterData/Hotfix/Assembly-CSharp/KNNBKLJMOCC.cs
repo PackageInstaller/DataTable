@@ -1,0 +1,16 @@
+using System;
+
+public interface KNNBKLJMOCC : KFINOEEEPJJ, GBGKODMIKAO, AANBDOODFMI, ODNDGNACLCE
+{
+	bool CEGLHPJPGDC { get; }
+
+	int OEOKGIFEJKG { get; }
+
+	int BBCLMNNOGEC { get; }
+
+	void MGDHDIMJOAK(int EBOECFBDJOD);
+
+	void PKNFHEFCEIC(Action EPPLJBOFILN = null);
+
+	void CBGIOMPMLIF(int JFDBEBMJNEE, Action EPPLJBOFILN = null);
+}

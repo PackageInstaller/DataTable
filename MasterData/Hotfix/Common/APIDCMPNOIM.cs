@@ -1,0 +1,4 @@
+public struct APIDCMPNOIM
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

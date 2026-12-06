@@ -1,0 +1,4 @@
+public struct GCBBOJFODAG
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+}

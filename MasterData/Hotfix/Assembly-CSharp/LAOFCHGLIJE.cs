@@ -1,0 +1,103 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+
+public class LAOFCHGLIJE
+{
+	private List<HIHIFAFGBPG> FKOLEPHDBKA = new List<HIHIFAFGBPG>();
+
+	private int GHFJDEEEPHP = -1;
+
+	[CompilerGenerated]
+	private int ANFKJICOLBF__BackingField;
+
+	public int PPKCOOADPDG
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ANFKJICOLBF__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			ANFKJICOLBF__BackingField = value;
+		}
+	}
+
+	public List<HIHIFAFGBPG> GCLMOCACKOK()
+	{
+		return new List<HIHIFAFGBPG>(FKOLEPHDBKA);
+	}
+
+	public HIHIFAFGBPG HECIANNKDEB(int JFDBEBMJNEE)
+	{
+		if (JFDBEBMJNEE < 0 || JFDBEBMJNEE >= FKOLEPHDBKA.Count)
+		{
+			return HIHIFAFGBPG.KCACOICILOO;
+		}
+		return FKOLEPHDBKA.get_Item(JFDBEBMJNEE);
+	}
+
+	public void MPCNKJNKGOL(List<HIHIFAFGBPG> AABOFOJDBPG, int HGBFLAPDKOG)
+	{
+		PPKCOOADPDG = HGBFLAPDKOG;
+		JCFBEKBMEJI.AFHDFIAFOOI?.JIHAIAHJHGE(AABOFOJDBPG, HGBFLAPDKOG);
+		BFGDLCJNHGK();
+	}
+
+	public void BFGDLCJNHGK()
+	{
+		EFCOCGGDIFI eFCOCGGDIFI = JCFBEKBMEJI.AFHDFIAFOOI;
+		if (eFCOCGGDIFI != null)
+		{
+			FKOLEPHDBKA = eFCOCGGDIFI.JBDADLICLPB();
+		}
+		if (FKOLEPHDBKA == null)
+		{
+			FKOLEPHDBKA = new List<HIHIFAFGBPG>();
+		}
+		PPKCOOADPDG = FKOLEPHDBKA.Count;
+	}
+
+	public void JELIDEMHDFD(int JFDBEBMJNEE)
+	{
+		GHFJDEEEPHP = JFDBEBMJNEE;
+	}
+
+	public int DDLMKNDKMIL()
+	{
+		return GHFJDEEEPHP;
+	}
+
+	public void DIAINGKHHFN()
+	{
+		GHFJDEEEPHP = -1;
+	}
+
+	public HIHIFAFGBPG ICOGGLOKGGK()
+	{
+		if (GHFJDEEEPHP >= 0 && GHFJDEEEPHP < FKOLEPHDBKA.Count)
+		{
+			return FKOLEPHDBKA.get_Item(GHFJDEEEPHP);
+		}
+		return HIHIFAFGBPG.KCACOICILOO;
+	}
+
+	public void PLDEKPHBOJM(int JFDBEBMJNEE, JCGNEDCDKPI DCNCKLOKFJM, bool HLMFEMPKOEP = true)
+	{
+		if (JFDBEBMJNEE >= 0 && JFDBEBMJNEE < FKOLEPHDBKA.Count)
+		{
+			HIHIFAFGBPG value = FKOLEPHDBKA.get_Item(JFDBEBMJNEE);
+			value.DCNCKLOKFJM = DCNCKLOKFJM;
+			FKOLEPHDBKA.set_Item(JFDBEBMJNEE, value);
+		}
+		JCFBEKBMEJI.AFHDFIAFOOI?.PNBHOIDBIPH(JFDBEBMJNEE, DCNCKLOKFJM, HLMFEMPKOEP);
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		FKOLEPHDBKA?.Clear();
+		GHFJDEEEPHP = -1;
+		PPKCOOADPDG = 0;
+	}
+}

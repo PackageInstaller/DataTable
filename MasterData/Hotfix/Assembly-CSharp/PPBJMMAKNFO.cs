@@ -1,0 +1,28 @@
+public enum PPBJMMAKNFO
+{
+	DkDecoEffectComp,
+	ElevatorBlockViewComp,
+	AnimancerComp,
+	AnimationComp,
+	BulletTransformComp,
+	ChainLinkComp,
+	DarKovFadeEffect,
+	DarKovInvisibilityEffectComp,
+	DarKovMoveViewComp,
+	DarKovPlayerShadowLightEffect,
+	DarKovReplaceableModelComp,
+	DarKovUnitMaterialVHComp,
+	EffectComp,
+	HUDComp,
+	InteractDotComp,
+	InteractObjHeadIconComp,
+	LaserComp,
+	ModelComp,
+	ModelMonoComp,
+	ProjectileTransformComp,
+	ShieldViewComp,
+	SkillWaringComp,
+	SoundComp,
+	VisionDynamicOccluderComp,
+	Count
+}

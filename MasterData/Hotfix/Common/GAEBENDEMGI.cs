@@ -1,0 +1,8 @@
+public struct GAEBENDEMGI
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public int ACABKJKHFCH;
+
+	public OGLGGHCHOLG EJLILJMHNFH;
+}

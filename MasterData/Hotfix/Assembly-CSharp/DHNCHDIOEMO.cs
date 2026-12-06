@@ -1,0 +1,9 @@
+public class DHNCHDIOEMO
+{
+	public uint HADLJHNHFNC;
+
+	public DHNCHDIOEMO(uint BBADBPKMNDA)
+	{
+		HADLJHNHFNC = BBADBPKMNDA;
+	}
+}

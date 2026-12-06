@@ -1,0 +1,61 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MODABKJJKCF : global::ONKMKGKDLOA<HGDICKICMJB>
+{
+	private uint LNELHJPOFHG;
+
+	private bool KIGKCGHENAJ;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text EGGFMCMCMOK;
+
+	public MODABKJJKCF(RectTransform IIHMKDNGOAA, uint BBADBPKMNDA, KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF NMMILDIJDLE = null)
+		: base(IIHMKDNGOAA, NMMILDIJDLE)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		LNELHJPOFHG = BBADBPKMNDA;
+		CEPPPPGCPDB();
+	}
+
+	protected override void MOMDEMJBBCE(bool JPPCPLHNDAK, bool IFBAPAGJAPD)
+	{
+		OOBMAFNFHCM();
+		IIOABMACGMK.KJKHOEOBEPE(IFBAPAGJAPD);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CEPPPPGCPDB()
+	{
+		if (!KIGKCGHENAJ)
+		{
+			KIGKCGHENAJ = true;
+			uint num = BNDNAEHHCIL.KJCDGIMEPEC(LNELHJPOFHG);
+			MHJLIKCPLAK dataById = LKPKEOCIFAI.PJPGADFPBHN.GetDataById(num);
+			EGGFMCMCMOK.text = dataById?.KCFLMNOKEGD?.EFBNCCHMFCE ?? "";
+		}
+	}
+
+	public override void OOBMAFNFHCM()
+	{
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EGGFMCMCMOK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Content");
+	}
+}

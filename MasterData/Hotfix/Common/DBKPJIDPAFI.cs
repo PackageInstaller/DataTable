@@ -1,0 +1,6 @@
+public struct DBKPJIDPAFI
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+}

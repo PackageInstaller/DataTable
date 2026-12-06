@@ -1,0 +1,55 @@
+using System;
+using Sirenix.Utilities;
+using UnityEngine;
+using UnityEngine.UI;
+
+[LCKEAHJOPBF(ONHPIAFNBKA.No)]
+public class UIKeyboardEventMono : MonoBehaviour, CNHLOBBMOPE
+{
+	private EEMGEDBGIIK ADGMOLCGAAC = new EEMGEDBGIIK();
+
+	public int EGNHEEFDOMH => ADGMOLCGAAC.EGNHEEFDOMH;
+
+	public void NIGLKEKJMIO()
+	{
+		ADGMOLCGAAC.NIGLKEKJMIO();
+	}
+
+	public void HBOFFMCBFLO(KeyCode ENOPGNALLNL)
+	{
+		ADGMOLCGAAC.HBOFFMCBFLO(ENOPGNALLNL);
+	}
+
+	public void IBHPHNEKABB()
+	{
+		if (!this.SafeIsUnityNull() && gameObject.activeInHierarchy && enabled)
+		{
+			ADGMOLCGAAC.IBHPHNEKABB();
+		}
+	}
+
+	public void FIEKLPCOAKP(KeyCode ENOPGNALLNL, Button ILBHDFODPJI, bool JAHJKNABLFO = false, bool ADJFHOJCFBL = false)
+	{
+		ADGMOLCGAAC.FIEKLPCOAKP(ENOPGNALLNL, ILBHDFODPJI, JAHJKNABLFO, ADJFHOJCFBL);
+	}
+
+	public void BMEMGGNDHLN()
+	{
+		ADGMOLCGAAC.BMEMGGNDHLN();
+	}
+
+	public void CPABNECANMF(KeyCode ENOPGNALLNL, Action KKPMHNNMCEE, Action IDKNHFOILJL = null, Action KBDOBBKFELI = null, float KEHNHNCDDKP = 0f, bool ADJFHOJCFBL = false)
+	{
+		ADGMOLCGAAC.CPABNECANMF(ENOPGNALLNL, KKPMHNNMCEE, IDKNHFOILJL, KBDOBBKFELI, KEHNHNCDDKP, ADJFHOJCFBL);
+	}
+
+	public void FKBEHNIDJED()
+	{
+		ADGMOLCGAAC.FKBEHNIDJED();
+	}
+
+	public void BIKFKNAMNIA(int ONMOPBIIKHF)
+	{
+		ADGMOLCGAAC.BIKFKNAMNIA(ONMOPBIIKHF);
+	}
+}

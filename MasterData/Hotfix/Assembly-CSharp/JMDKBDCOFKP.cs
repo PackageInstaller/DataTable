@@ -1,0 +1,21 @@
+using UnityEngine;
+
+public class JMDKBDCOFKP : CCDCOAOOJIJ
+{
+	public readonly Vector3 OGIHELKIAKN;
+
+	public readonly float HBADPLHJJAG;
+
+	public readonly long EKOGLCCPAPK;
+
+	public readonly bool LCGJNNIJAIP;
+
+	public JMDKBDCOFKP(FOLIEOFGDCF IOJPEFJHEJM, long CJJKMPMJOGB, Vector3 OGIHELKIAKN, float EEJHLFAEKOB, bool OEELKNCHMBJ)
+		: base(IOJPEFJHEJM)
+	{
+		this.OGIHELKIAKN = OGIHELKIAKN;
+		HBADPLHJJAG = EEJHLFAEKOB;
+		EKOGLCCPAPK = CJJKMPMJOGB;
+		LCGJNNIJAIP = OEELKNCHMBJ;
+	}
+}

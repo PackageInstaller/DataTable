@@ -1,0 +1,23 @@
+public class OFGMDHGKICO : DAKMALAAHCL
+{
+	protected float MNGJKOHMPBK;
+
+	protected float MMKHKGGOOMJ;
+
+	public override void KBIEPEIGKDF(float GCNNILCAMAF, MHBCEFDFAKJ OEHBJHOIKDN)
+	{
+		MNGJKOHMPBK += GCNNILCAMAF;
+	}
+
+	public OFGMDHGKICO(MHBCEFDFAKJ OEHBJHOIKDN)
+		: base(OEHBJHOIKDN)
+	{
+		MNGJKOHMPBK = 0f;
+	}
+
+	public override bool Update(float GCNNILCAMAF, MHBCEFDFAKJ OEHBJHOIKDN)
+	{
+		MMKHKGGOOMJ += GCNNILCAMAF;
+		return base.Update(GCNNILCAMAF, OEHBJHOIKDN);
+	}
+}

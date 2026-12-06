@@ -1,0 +1,6 @@
+public interface NPEMBIDAKGH
+{
+	void GGMBBFPLMHH();
+
+	void DJDHCBOKDCK(HIDInputActionBinding NFOHEPHCHGM, EACNPMBLDPG DCNCKLOKFJM);
+}

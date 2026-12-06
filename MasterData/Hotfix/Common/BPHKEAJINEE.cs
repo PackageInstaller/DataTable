@@ -1,0 +1,6 @@
+public struct BPHKEAJINEE
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+}

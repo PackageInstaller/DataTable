@@ -1,0 +1,26 @@
+using CommonFrameWork;
+using FireLineOut.Logic;
+
+public class LEFJOLKIOOE : GEJDDAMFEIB, JGJBDCBPIIK
+{
+	private float FMNILCICBBN;
+
+	public override bool PEGOFJHGEBN(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN GEEIOAEFEIG)
+	{
+		base.PEGOFJHGEBN(EBMBKEMFICN, GEEIOAEFEIG);
+		FMNILCICBBN = 0f;
+		Singleton<LLDABKLNGOM>.Instance.CGOHGBMEDLN(KKGNCKOGBJP.PlaySpine, IMBDBDFDNLH: true);
+		TickManager.IMEHFOJFKKB.DKPIJOFJJNI(this, ICICHNFCOBD: true);
+		return true;
+	}
+
+	public void OKLKJLAPMGP(float PBJNMIALFIJ, float AOBPMBEANDC)
+	{
+		FMNILCICBBN += PBJNMIALFIJ;
+		if (FMNILCICBBN >= DNFPLPJENID)
+		{
+			Singleton<LLDABKLNGOM>.Instance.CGOHGBMEDLN(KKGNCKOGBJP.PlaySpine, IMBDBDFDNLH: false);
+			TickManager.IMEHFOJFKKB.BJNEOJNPEPI(this);
+		}
+	}
+}

@@ -1,0 +1,76 @@
+using System;
+using System.Collections.Generic;
+
+public static class HMBMIFEMNNO
+{
+	public static Dictionary<Type, string> INPCDELNIBI()
+	{
+		return new Dictionary<Type, string>
+		{
+			{
+				typeof(GDICLHPMBMB),
+				"ManagerDefine"
+			},
+			{
+				typeof(LBOPJDDFCLA),
+				"PbMessageProxyDefine"
+			},
+			{
+				typeof(PHGABEONBPO),
+				"DzMonoCompDefine"
+			},
+			{
+				typeof(KAPHADNMBFM),
+				"DarKovMonoCompDefine"
+			},
+			{
+				typeof(KJHCBGLKHPJ),
+				"EDzVHCompType"
+			},
+			{
+				typeof(FMABEJIKOKB),
+				"EDzUnitCompType"
+			},
+			{
+				typeof(EGDFHCLGNNK),
+				"EDzEntityData"
+			},
+			{
+				typeof(NNADPDJJFJG),
+				"AdvCompDefine"
+			},
+			{
+				typeof(PJCELPHPCIL),
+				"EModuleData"
+			},
+			{
+				typeof(CFLBLKFNEDD),
+				"EDzPanelType"
+			},
+			{
+				typeof(NIDNNLOIEEE),
+				"ELogicCompType"
+			},
+			{
+				typeof(BOKNLBMHDEO),
+				"EViewCompType"
+			},
+			{
+				typeof(JJLHGCCHEDD),
+				"ESystemType"
+			},
+			{
+				typeof(LBDJCGMCLHL),
+				"DarKovEntityDataType"
+			},
+			{
+				typeof(KIKJAOJAJON),
+				"DarKovModuleType"
+			},
+			{
+				typeof(PMGFNCDEIDC),
+				"EDarKovPanelType"
+			}
+		};
+	}
+}

@@ -1,0 +1,20 @@
+public interface FIEAPOKNKEC
+{
+	void NIKNGJHPGKD(long LKKIOGEINOL, long BHNPECKDILM);
+
+	void POHGBLCGMIH(long LKKIOGEINOL);
+
+	void CGFBPAJFCCG(long LKKIOGEINOL);
+
+	void AOMOJGJBAMI(long LKKIOGEINOL, bool LFJOKNIBFFI = true);
+
+	void GCOIBHGFMOC();
+
+	void KDOJKMKHMGB(long LKKIOGEINOL);
+
+	bool MKBACBHADCP();
+
+	void AKJLLAOCPKB(long LKKIOGEINOL);
+
+	void Update();
+}

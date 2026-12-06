@@ -1,0 +1,15 @@
+using System;
+
+public class OODNLMBLEAD : CCDCOAOOJIJ
+{
+	public readonly float MKLGCENPBKL;
+
+	public readonly Action KCBLHDCPMJG;
+
+	public OODNLMBLEAD(FOLIEOFGDCF IOJPEFJHEJM, float MKLGCENPBKL, Action KCBLHDCPMJG)
+		: base(IOJPEFJHEJM)
+	{
+		this.MKLGCENPBKL = MKLGCENPBKL;
+		this.KCBLHDCPMJG = KCBLHDCPMJG;
+	}
+}

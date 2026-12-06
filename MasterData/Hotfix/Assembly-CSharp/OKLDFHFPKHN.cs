@@ -1,0 +1,12 @@
+public interface OKLDFHFPKHN
+{
+	bool KMAPOEGNPOD { get; }
+
+	bool EBBPBEEMODC(ENDHLKKDEPG JDNMKPCKAOB, long LEKBPCLLOJE, long MHDFPFCPGGM);
+
+	bool CNAIAGBKHFN();
+
+	void GNPMPBNIIOA();
+
+	bool DGCLGAGOMCM();
+}

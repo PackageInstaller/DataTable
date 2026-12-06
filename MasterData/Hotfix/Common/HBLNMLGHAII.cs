@@ -1,0 +1,48 @@
+public struct HBLNMLGHAII
+{
+	public OGLGGHCHOLG CJFMEJFDNCE;
+
+	public OGLGGHCHOLG OJPMAGHMKCH;
+
+	public OGLGGHCHOLG OLGNNHCOGDL;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public int GKMAILMIBKI;
+
+	public int ELCPCCJEHGC;
+
+	public int EKEKFFNMAOP;
+
+	public int ANPAPACFLHC;
+
+	public int FMOELHHAKDM;
+
+	public int FNJPGIHBKIH;
+
+	public int OILEBFGODNO;
+
+	public int MMGOFLJGLOF;
+
+	public uint HPDOHKFCIFJ;
+
+	public OGLGGHCHOLG FKCLIHBDFEJ;
+
+	public OGLGGHCHOLG JIJCBENOKJO;
+
+	public OGLGGHCHOLG NDLFEIANADK;
+
+	public bool IFGNAMAKFMG;
+
+	public bool MKPMOCLGLMI;
+
+	public OGLGGHCHOLG PKLIJKAJCJC;
+
+	public int GLHILKLDEFN;
+
+	public OGLGGHCHOLG IOINIALOHPK;
+
+	public OGLGGHCHOLG MLIILGAIONG;
+
+	public OGLGGHCHOLG OHNBPNOFIDP;
+}

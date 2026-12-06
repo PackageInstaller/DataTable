@@ -1,0 +1,6 @@
+public interface PNOFBKEHHPJ
+{
+	void FGGAEJDIODO(uint BELEJMIPJMO);
+
+	void LINBMPBMJBL(uint BELEJMIPJMO);
+}

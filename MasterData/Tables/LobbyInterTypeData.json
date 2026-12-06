@@ -1,0 +1,1058 @@
+[
+  {
+    "1": 101,
+    "2": "action_sit",
+    "3": {
+      "1": 49886
+    },
+    "4": "Lobby_Inter_Talk",
+    "9": 999
+  },
+  {
+    "1": 102,
+    "2": "action_lie",
+    "3": {
+      "1": 54808
+    },
+    "4": "Lobby_Inter_Talk",
+    "9": 999
+  },
+  {
+    "1": 103,
+    "2": "action_kneel",
+    "3": {
+      "1": 49886
+    },
+    "4": "Lobby_Inter_Talk",
+    "9": 999
+  },
+  {
+    "1": 104,
+    "2": "action_close_sit",
+    "3": {
+      "1": 49886
+    },
+    "4": "Lobby_Inter_Talk",
+    "9": 999
+  },
+  {
+    "1": 201,
+    "2": "dialogue",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Talk"
+  },
+  {
+    "1": 202,
+    "2": "gacha",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Talk"
+  },
+  {
+    "1": 501,
+    "2": "event_core",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Event_01",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Event_01_M",
+    "12": "Lobby_Inter_Event_01_M"
+  },
+  {
+    "1": 502,
+    "2": "event_vital",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Event_02",
+    "5": 2,
+    "6": 1,
+    "9": 2,
+    "11": "Lobby_Inter_Event_02_M",
+    "12": "Lobby_Inter_Event_02_M"
+  },
+  {
+    "1": 503,
+    "2": "event_normal",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Event_03",
+    "5": 2,
+    "6": 1,
+    "9": 3,
+    "11": "Lobby_Inter_Event_03_M",
+    "12": "Lobby_Inter_Event_03_M"
+  },
+  {
+    "1": 504,
+    "2": "event_random",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Event_04",
+    "5": 2,
+    "6": 1,
+    "9": 4,
+    "11": "Lobby_Inter_Event_04_M",
+    "12": "Lobby_Inter_Event_04_M"
+  },
+  {
+    "1": 801,
+    "2": "limited_buttgame",
+    "3": {
+      "1": 21376
+    },
+    "4": "Lobby_Inter_Limited_Buttgame",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Limited_Buttgame"
+  },
+  {
+    "1": 802,
+    "2": "special_handmade",
+    "3": {
+      "1": 63288
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "9": 802
+  },
+  {
+    "1": 803,
+    "2": "limited_fitnessgame",
+    "3": {
+      "1": 3605
+    },
+    "4": "Lobby_Inter_Limited_Gym",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Limited_Gym"
+  },
+  {
+    "1": 910,
+    "3": {
+      "1": 63289
+    },
+    "4": "Lobby_Inter_Explore"
+  },
+  {
+    "1": 911,
+    "3": {
+      "1": 63290
+    },
+    "4": "Lobby_Inter_Jump"
+  },
+  {
+    "1": 912,
+    "3": {
+      "1": 63291
+    },
+    "4": "Lobby_Inter_Iso_Gamer"
+  },
+  {
+    "1": 913,
+    "3": {
+      "1": 63292
+    },
+    "4": "Lobby_Inter_Explore"
+  },
+  {
+    "1": 914,
+    "3": {
+      "1": 63293
+    },
+    "4": "Lobby_Inter_Iso_Cafe"
+  },
+  {
+    "1": 511,
+    "2": "party",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_{0}",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_{0}"
+  },
+  {
+    "1": 512,
+    "2": "party_stage",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Battle_01",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_{0}"
+  },
+  {
+    "1": 513,
+    "2": "party_item",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_{0}",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_{0}"
+  },
+  {
+    "1": 514,
+    "2": "party_photo",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Iso_Selfie",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_Iso_Selfie"
+  },
+  {
+    "1": 515,
+    "2": "party_unlock_part",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_{0}",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_{0}"
+  },
+  {
+    "1": 516,
+    "2": "party_open_door",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_{0}",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_{0}_M",
+    "12": "Lobby_Inter_{0}"
+  },
+  {
+    "1": 521,
+    "2": "story_amowish",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_AmoWish",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_AmoWish_M",
+    "12": "Lobby_Inter_AmoWish_M"
+  },
+  {
+    "1": 601,
+    "2": "iso_dual_interaction",
+    "3": {
+      "1": 5798
+    },
+    "4": "Lobby_Inter_Iso_Dual",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标-特殊",
+    "12": "Lobby_Inter_Iso_Dual"
+  },
+  {
+    "1": 602,
+    "2": "iso_minigame",
+    "3": {
+      "1": 5746
+    },
+    "4": "Lobby_Inter_Iso_Gamer",
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Gamer"
+  },
+  {
+    "1": 603,
+    "2": "iso_asmr",
+    "3": {
+      "1": 5747
+    },
+    "4": "Lobby_Inter_Iso_ASMR",
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_ASMR_L",
+    "12": "Lobby_Inter_Iso_ASMR"
+  },
+  {
+    "1": 604,
+    "2": "iso_buff_cook",
+    "3": {
+      "1": 5799
+    },
+    "4": "Lobby_Inter_Iso_Cook",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_Cook_L",
+    "12": "Lobby_Inter_Iso_Cook"
+  },
+  {
+    "1": 605,
+    "2": "iso_buff_cafe",
+    "3": {
+      "1": 36930
+    },
+    "4": "Lobby_Inter_Iso_Cafe",
+    "5": 2,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_Cafe_L",
+    "12": "Lobby_Inter_Iso_Cafe"
+  },
+  {
+    "1": 606,
+    "2": "iso_bgm",
+    "3": {
+      "1": 26797
+    },
+    "4": "Lobby_Inter_Iso_Music",
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Music"
+  },
+  {
+    "1": 607,
+    "2": "clothes_gacha",
+    "3": {
+      "1": 13807
+    },
+    "4": "Lobby_Inter_Iso_Gacha",
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_Gacha_L",
+    "12": "Lobby_Inter_Iso_Gacha"
+  },
+  {
+    "1": 608,
+    "2": "iso_weapon_show",
+    "3": {
+      "1": 52046
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Weapon"
+  },
+  {
+    "1": 609,
+    "2": "iso_handmade",
+    "3": {
+      "1": 8640
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Handmade"
+  },
+  {
+    "1": 610,
+    "2": "iso_restroom",
+    "3": {
+      "1": 5745
+    },
+    "4": "Lobby_Inter_Iso_Restroom",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_Restroom_L",
+    "12": "Lobby_Inter_Iso_Restroom"
+  },
+  {
+    "1": 611,
+    "2": "iso_photo",
+    "3": {
+      "1": 5800
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Photo"
+  },
+  {
+    "1": 612,
+    "2": "iso_mayling",
+    "3": {
+      "1": 22011
+    },
+    "4": "Lobby_Inter_Iso_Setting",
+    "5": 2,
+    "6": 1,
+    "9": 3,
+    "11": "Lobby_Inter_Iso_Setting_L",
+    "12": "Lobby_Inter_Iso_Setting"
+  },
+  {
+    "1": 613,
+    "2": "iso_refrigeratorWall",
+    "3": {
+      "1": 63294
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 614,
+    "2": "iso_customwall",
+    "3": {
+      "1": 5748
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 615,
+    "2": "iso_messageboard",
+    "3": {
+      "1": 26800
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_MessageBoard"
+  },
+  {
+    "1": 616,
+    "2": "iso_blockbusters",
+    "3": {
+      "1": 13773
+    },
+    "4": "Lobby_Inter_Iso_Blockbusters",
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_Blockbusters_L",
+    "12": "Lobby_Inter_Iso_Blockbusters"
+  },
+  {
+    "1": 617,
+    "2": "iso_customwallB",
+    "3": {
+      "1": 22161
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 618,
+    "2": "iso_customwallC",
+    "3": {
+      "1": 22176
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 619,
+    "2": "iso_commanderClothes",
+    "3": {
+      "1": 63295
+    },
+    "4": "Lobby_Inter_Iso_CommanderClothes",
+    "5": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CommanderClothes"
+  },
+  {
+    "1": 630,
+    "2": "iso_planting_FlowerSet",
+    "3": {
+      "1": 63296
+    },
+    "4": "Lobby_Inter_Iso_FlowerSet",
+    "9": 6,
+    "11": "通用小图标"
+  },
+  {
+    "1": 631,
+    "2": "iso_cook_gift",
+    "3": {
+      "1": 63297
+    },
+    "4": "Lobby_Inter_Iso_Cook"
+  },
+  {
+    "1": 632,
+    "2": "iso_wedding",
+    "3": {
+      "1": 51269
+    },
+    "4": "Lobby_Inter_Iso_SkinWedding",
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "9": 2,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_SkinWedding"
+  },
+  {
+    "1": 633,
+    "2": "iso_Elmo_Mart",
+    "3": {
+      "1": 12452
+    },
+    "4": "Lobby_Inter_Iso_AmoTesco",
+    "5": 2,
+    "9": 1,
+    "11": "Lobby_Inter_Iso_AmoTesco_L"
+  },
+  {
+    "1": 634,
+    "2": "iso_darkovr_badge",
+    "3": {
+      "1": 63298
+    },
+    "4": "Lobby_Inter_Iso_Darkovr_Badge",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Darkovr_Badge"
+  },
+  {
+    "1": 635,
+    "2": "iso_darkovr_handmade",
+    "3": {
+      "1": 8640
+    },
+    "4": "Lobby_Inter_Explore",
+    "9": 1,
+    "11": "通用小图标"
+  },
+  {
+    "1": 636,
+    "2": "iso_darkovr_loot",
+    "3": {
+      "1": 63299
+    },
+    "4": "Lobby_Inter_Iso_Darkovr_Loot",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Darkovr_Loot"
+  },
+  {
+    "1": 637,
+    "2": "iso_customwallD",
+    "3": {
+      "1": 26904
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 638,
+    "2": "iso_customwall_DIY",
+    "3": {
+      "1": 63300
+    },
+    "4": "Lobby_Inter_Iso_CustomWall",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CustomWall"
+  },
+  {
+    "1": 639,
+    "2": "iso_lobby_infrastructure",
+    "3": {
+      "1": 63301
+    },
+    "4": "Lobby_Inter_Iso_Infrastructure",
+    "6": 1,
+    "11": "Lobby_Inter_Iso_Infrastructure_L",
+    "12": "Lobby_Inter_Iso_Infrastructure"
+  },
+  {
+    "1": 401,
+    "2": "jump",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Jump",
+    "7": 1
+  },
+  {
+    "1": 402,
+    "2": "jump_category",
+    "3": {
+      "1": 5847
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 402,
+    "11": "通用小图标"
+  },
+  {
+    "1": 403,
+    "2": "jump_record",
+    "3": {
+      "1": 63127
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 403,
+    "11": "通用小图标"
+  },
+  {
+    "1": 404,
+    "2": "jump_gun",
+    "3": {
+      "1": 8439
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 404,
+    "10": 1,
+    "11": "通用小图标"
+  },
+  {
+    "1": 405,
+    "2": "jump_quest",
+    "3": {
+      "1": 5738
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 405,
+    "11": "通用小图标"
+  },
+  {
+    "1": 406,
+    "2": "jump_team",
+    "3": {
+      "1": 5740
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 406,
+    "11": "通用小图标"
+  },
+  {
+    "1": 407,
+    "2": "jump_guild",
+    "3": {
+      "1": 5819
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 407,
+    "11": "通用小图标"
+  },
+  {
+    "1": 408,
+    "2": "jump_friend",
+    "3": {
+      "1": 54806
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 408,
+    "11": "通用小图标"
+  },
+  {
+    "1": 409,
+    "2": "jump_activity",
+    "3": {
+      "1": 63302
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 409,
+    "11": "通用小图标"
+  },
+  {
+    "1": 410,
+    "2": "jump_store",
+    "3": {
+      "1": 13809
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 410,
+    "11": "通用小图标"
+  },
+  {
+    "1": 411,
+    "2": "jump_gacha",
+    "3": {
+      "1": 13778
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 411,
+    "11": "通用小图标"
+  },
+  {
+    "1": 412,
+    "2": "jump_stage",
+    "3": {
+      "1": 63303
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 412,
+    "11": "通用小图标"
+  },
+  {
+    "1": 413,
+    "2": "jump_battlepass",
+    "3": {
+      "1": 63304
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 413,
+    "11": "通用小图标"
+  },
+  {
+    "1": 414,
+    "2": "jump_control",
+    "3": {
+      "1": 5818
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 414,
+    "11": "通用小图标"
+  },
+  {
+    "1": 415,
+    "2": "jump_sandbox",
+    "3": {
+      "1": 63305
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 415,
+    "11": "通用小图标"
+  },
+  {
+    "1": 416,
+    "2": "jump_background",
+    "3": {
+      "1": 18228
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 416,
+    "11": "通用小图标"
+  },
+  {
+    "1": 417,
+    "2": "jump_afk_assistant",
+    "3": {
+      "1": 63306
+    },
+    "4": "Lobby_Inter_Jump",
+    "5": 1,
+    "9": 417,
+    "11": "通用小图标",
+    "13": 1
+  },
+  {
+    "1": 620,
+    "2": "iso_Clothes_3d",
+    "3": {
+      "1": 52214
+    },
+    "4": "Lobby_Inter_Iso_CommanderClothes",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_CommanderClothes"
+  },
+  {
+    "1": 621,
+    "2": "iso_selfie",
+    "3": {
+      "1": 26917
+    },
+    "4": "Lobby_Inter_Iso_Selfie",
+    "5": 1,
+    "6": 1,
+    "9": 1,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Selfie"
+  },
+  {
+    "1": 622,
+    "2": "iso_welcome_setting",
+    "3": {
+      "1": 63307
+    },
+    "4": "Lobby_Inter_Iso_Welcome",
+    "5": 1,
+    "9": 2,
+    "11": "通用小图标",
+    "12": "Lobby_Inter_Iso_Welcome"
+  },
+  {
+    "1": 623,
+    "2": "iso_planting_Flower",
+    "3": {
+      "1": 5750
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "5": 2,
+    "6": 1,
+    "9": 3,
+    "11": "Lobby_Inter_Iso_Flower_L",
+    "12": "Lobby_Inter_Iso_Flower"
+  },
+  {
+    "1": 624,
+    "2": "iso_planting_FlowerSeed",
+    "3": {
+      "1": 63308
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "9": 4,
+    "11": "通用小图标"
+  },
+  {
+    "1": 625,
+    "2": "iso_planting_FlowerManage",
+    "3": {
+      "1": 63309
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "9": 4,
+    "11": "通用小图标"
+  },
+  {
+    "1": 626,
+    "2": "iso_planting_FlowerHarvest",
+    "3": {
+      "1": 63310
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "9": 4,
+    "11": "通用小图标"
+  },
+  {
+    "1": 627,
+    "2": "iso_planting_FlowerRescue",
+    "3": {
+      "1": 63311
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "9": 4,
+    "11": "通用小图标"
+  },
+  {
+    "1": 628,
+    "2": "iso_planting_FlowerDelete",
+    "3": {
+      "1": 63312
+    },
+    "4": "Lobby_Inter_Iso_Flower",
+    "9": 4,
+    "11": "通用小图标"
+  },
+  {
+    "1": 629,
+    "2": "iso_planting_FlowerDecorate",
+    "3": {
+      "1": 63313
+    },
+    "4": "Lobby_Inter_Iso_FlowerDecorate",
+    "9": 5,
+    "11": "通用小图标"
+  },
+  {
+    "1": 701,
+    "2": "edit_weapon",
+    "3": {
+      "1": 63314
+    },
+    "4": "Lobby_Inter_Explore",
+    "5": 1,
+    "9": 701,
+    "11": "通用小图标"
+  },
+  {
+    "1": 702,
+    "2": "edit_animator",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Explore",
+    "9": 702
+  },
+  {
+    "1": 9999,
+    "2": "iso_clean_furniture",
+    "3": {
+      "1": 63315
+    },
+    "4": "Lobby_Inter_Clear"
+  },
+  {
+    "1": 301,
+    "2": "move",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Jump",
+    "7": 1
+  },
+  {
+    "1": 302,
+    "2": "move_auto",
+    "3": {
+      "1": 30352
+    },
+    "4": "Lobby_Inter_Jump"
+  },
+  {
+    "1": 901,
+    "3": {
+      "1": 1026
+    },
+    "4": "Lobby_Inter_Talk"
+  },
+  {
+    "1": 902,
+    "3": {
+      "1": 63316
+    },
+    "4": "Lobby_Inter_Talk"
+  },
+  {
+    "1": 903,
+    "3": {
+      "1": 63317
+    },
+    "4": "Lobby_Inter_Iso_Cafe"
+  },
+  {
+    "1": 904,
+    "3": {
+      "1": 63318
+    },
+    "4": "Lobby_Inter_Iso_Cook"
+  },
+  {
+    "1": 905,
+    "3": {
+      "1": 63319
+    },
+    "4": "Lobby_Inter_Iso_Restroom"
+  },
+  {
+    "1": 906,
+    "3": {
+      "1": 63320
+    },
+    "4": "Lobby_Inter_Iso_Gacha"
+  },
+  {
+    "1": 907,
+    "3": {
+      "1": 63321
+    },
+    "4": "Lobby_Inter_Iso_ASMR"
+  },
+  {
+    "1": 908,
+    "3": {
+      "1": 63322
+    },
+    "4": "Lobby_Inter_Iso_Dual"
+  },
+  {
+    "1": 909,
+    "3": {
+      "1": 63323
+    },
+    "4": "Lobby_Inter_Explore"
+  },
+  {
+    "1": 999,
+    "2": "iso_goodbye",
+    "3": {
+      "1": 63324
+    },
+    "4": "Lobby_Inter_TalkEnd",
+    "9": 999
+  }
+]

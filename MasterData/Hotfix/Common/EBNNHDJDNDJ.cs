@@ -1,0 +1,6 @@
+public struct EBNNHDJDNDJ
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+
+	public OGLGGHCHOLG DDDABKJKEHH;
+}

@@ -1,0 +1,13 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.RoleActionDone)]
+internal class NOHCMEFIJID : ENBCHGELAGL
+{
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.RoleActionDone;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = KLEKEKBHFIK;
+	}
+}

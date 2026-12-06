@@ -1,0 +1,4 @@
+internal interface IHPHPJCBLIC
+{
+	void PDOFDHDHOMD(FEOOLPDJHJC BKAAJALFCPE);
+}

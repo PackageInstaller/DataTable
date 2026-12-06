@@ -1,0 +1,13 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.RoleStepStayState)]
+internal class IBGCDJBLPLK : ENBCHGELAGL
+{
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.RoleStepStayState;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = KLEKEKBHFIK;
+	}
+}

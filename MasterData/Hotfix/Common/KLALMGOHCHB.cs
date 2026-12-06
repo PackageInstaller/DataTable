@@ -1,0 +1,4 @@
+public struct KLALMGOHCHB
+{
+	public ELIKOIBHPCE NDLNINNCHLP;
+}

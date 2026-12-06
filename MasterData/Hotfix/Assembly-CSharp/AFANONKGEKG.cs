@@ -1,0 +1,114 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AFANONKGEKG : NIDNNLOIEEE, KOBDBDHMMAP
+{
+	public HashSet<GAOIAFMJJNA> PDOCJOHOKPJ = new HashSet<GAOIAFMJJNA>();
+
+	private BNLDIHEGMIB NNKDMCBIHLA;
+
+	private GCHPAJJBLFN PEGPEAJNLFF;
+
+	private bool IHFFLIADFLE;
+
+	public HashSet<GAOIAFMJJNA> NLNCLPNFFIP => PDOCJOHOKPJ;
+
+	public void MOMJIPHNCLF(EEICMLOMBMA DGOMDDPAONH)
+	{
+		NNKDMCBIHLA = KOGHHNJMGHO.FDPOFNJOGNF(DGOMDDPAONH, DNCPDCJEAIG.DIMLPEDMIBI.FMFKPIGFEJD.position, DNCPDCJEAIG.EECLMFDFDOC?.OJCMHBFMPAM ?? Vector3.one);
+	}
+
+	public void JFDNGNLAPGA(in List<NOIBENINIII> EFNMHDGBFLO)
+	{
+		PEGPEAJNLFF.JFDNGNLAPGA(in EFNMHDGBFLO);
+	}
+
+	private void MDBDNPFCHJA(in List<NOIBENINIII> EFNMHDGBFLO)
+	{
+		JFDNGNLAPGA(in EFNMHDGBFLO);
+	}
+
+	void KOBDBDHMMAP.JFDNGNLAPGA(in List<NOIBENINIII> EFNMHDGBFLO)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in MDBDNPFCHJA
+		this.MDBDNPFCHJA(in EFNMHDGBFLO);
+	}
+
+	private bool JPGGJIDOMLD(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (JHPBPHNNDNB)
+		{
+			return !BFHNJOHEMDK.GPINJKGCFKN(DNCPDCJEAIG);
+		}
+		return false;
+	}
+
+	public override void AJDJGIBPJBJ()
+	{
+		PDOCJOHOKPJ.Add(GAOIAFMJJNA.UnitCharacter);
+		PEGPEAJNLFF = new GCHPAJJBLFN(GDFIIIIBNKO, FBDBFEKKMLF, JPGGJIDOMLD);
+	}
+
+	private void FBDBFEKKMLF(NOIBENINIII DKCCIKDMMLJ)
+	{
+		DNCPDCJEAIG.LAGNECEFGEM.FIGBNJFFPAI(DKCCIKDMMLJ);
+	}
+
+	public void JKHKOKJMJBK(bool IJGFEIPLPLK)
+	{
+		if (IHFFLIADFLE != IJGFEIPLPLK)
+		{
+			PNFIPJOHGPC pNFIPJOHGPC = DMAIBPDOCDD.FDBKGLOJOMP.OACLLBBOHCP<PNFIPJOHGPC>();
+			if (IJGFEIPLPLK)
+			{
+				pNFIPJOHGPC.PJOLDGINECL(this);
+			}
+			else
+			{
+				pNFIPJOHGPC.KAHPDLCHJAH(this);
+				DFDGLBKDCCA();
+			}
+			IHFFLIADFLE = IJGFEIPLPLK;
+		}
+	}
+
+	public BNLDIHEGMIB FJABCJPEOOM()
+	{
+		GameObject gameObject = DNCPDCJEAIG?.DIMLPEDMIBI?.PECNJHLPLBO;
+		if (NNKDMCBIHLA == null || gameObject == null)
+		{
+			return null;
+		}
+		Transform transform = gameObject.transform;
+		if (NNKDMCBIHLA is EKECIPHMAMD eKECIPHMAMD)
+		{
+			eKECIPHMAMD.IJBDMFAILJC(transform.position, transform.rotation);
+		}
+		else
+		{
+			NNKDMCBIHLA.ENGLIKKKHOB(transform.position);
+		}
+		return NNKDMCBIHLA;
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		JKHKOKJMJBK(IJGFEIPLPLK: false);
+	}
+
+	private void GDFIIIIBNKO(NOIBENINIII DKCCIKDMMLJ)
+	{
+		DNCPDCJEAIG.LAGNECEFGEM.HLJJBFMFKNL(DKCCIKDMMLJ);
+	}
+
+	public void MOMJIPHNCLF(IReadOnlyList<EEICMLOMBMA> FKEIBFINEJB)
+	{
+		Transform transform = DNCPDCJEAIG?.DIMLPEDMIBI?.FMFKPIGFEJD;
+		NNKDMCBIHLA = OHFBFMLFCMK.CPHAJOBJLKL(FKEIBFINEJB, (transform != null) ? transform.position : Vector3.zero, DNCPDCJEAIG?.EECLMFDFDOC?.OJCMHBFMPAM ?? Vector3.one);
+	}
+
+	public void DFDGLBKDCCA()
+	{
+		PEGPEAJNLFF.GCOIBHGFMOC();
+	}
+}

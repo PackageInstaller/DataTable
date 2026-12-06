@@ -1,0 +1,40 @@
+public abstract class COHNDGLKMON
+{
+	protected HONHLOHHEBI FGGGJKONIEL = HONHLOHHEBI.Waiting;
+
+	private COHNDGLKMON AGAPKJKDMKC;
+
+	public HONHLOHHEBI BMPNJPBGDOI => FGGGJKONIEL;
+
+	public COHNDGLKMON NBOBHIMFKJC(COHNDGLKMON NBENOGJFMFF)
+	{
+		COHNDGLKMON aGAPKJKDMKC = AGAPKJKDMKC;
+		if (aGAPKJKDMKC == null)
+		{
+			AGAPKJKDMKC = NBENOGJFMFF;
+			return this;
+		}
+		while (aGAPKJKDMKC.AGAPKJKDMKC != null)
+		{
+			aGAPKJKDMKC = aGAPKJKDMKC.AGAPKJKDMKC;
+		}
+		if (aGAPKJKDMKC != null)
+		{
+			aGAPKJKDMKC.AGAPKJKDMKC = NBENOGJFMFF;
+		}
+		else
+		{
+			AGAPKJKDMKC = NBENOGJFMFF;
+		}
+		return this;
+	}
+
+	public abstract HONHLOHHEBI DGFCIHCNDKP();
+
+	public COHNDGLKMON HDCAGPMFKHI()
+	{
+		return AGAPKJKDMKC;
+	}
+
+	public abstract void CDDIIKKOFHM();
+}

@@ -1,0 +1,37 @@
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class CLAOBIJCEKG : global::OPNHILNJIEI<MNPBGGBPCKO>
+{
+	private float EPBBKHGKBJI;
+
+	protected override void HEDCNIKFCDC()
+	{
+		Vector3 lhs = GFKBKBMMPCO.BHHDFGNPJGE.DNDDFBCEICN - GFKBKBMMPCO.GIHKAGKCKEL.JILALONNJLE.BMPKMJAHGJB;
+		lhs.y = 0f;
+		EPBBKHGKBJI = Vector3.Dot(lhs, GFKBKBMMPCO.NLNIOFKGBOH);
+		if (GFKBKBMMPCO.GIHKAGKCKEL is HCMEGELGGDA hCMEGELGGDA && hCMEGELGGDA.HPMLIOLJFFH == Singleton<OGNDAJIEOHA>.Instance.PLPMIMIMGCB)
+		{
+			Singleton<MessageSystemEx>.Instance.SendMessage(221061u, hCMEGELGGDA, GFKBKBMMPCO.NLNIOFKGBOH);
+		}
+	}
+
+	protected override void HPEMFOAJBLD()
+	{
+		base.HPEMFOAJBLD();
+		if (EPBBKHGKBJI <= 0f)
+		{
+			MHIOJJOMPLN();
+			return;
+		}
+		float deltaTime = Time.deltaTime;
+		Vector3 iMBDBDFDNLH = GFKBKBMMPCO.GIHKAGKCKEL.JILALONNJLE.BMPKMJAHGJB + GFKBKBMMPCO.NLNIOFKGBOH * GFKBKBMMPCO.JENMMJFKBCO * deltaTime;
+		GFKBKBMMPCO.GIHKAGKCKEL.JILALONNJLE.BMPKMJAHGJB = iMBDBDFDNLH;
+		EPBBKHGKBJI -= GFKBKBMMPCO.JENMMJFKBCO * deltaTime;
+	}
+
+	protected override void CPBMNOHGBKN()
+	{
+	}
+}

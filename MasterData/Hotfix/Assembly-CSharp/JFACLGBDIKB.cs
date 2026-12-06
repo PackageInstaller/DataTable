@@ -1,0 +1,83 @@
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+public class JFACLGBDIKB : HHKDFLPHHAJ
+{
+	public override int PDNOKILHGOI(int AIGHFDINNGE = 0, int PHKIHNGFFMD = -1, int JJDBINEHHEK = 0)
+	{
+		if (MDOEPDEILIN != null && MDOEPDEILIN is HLNADPBABED hLNADPBABED)
+		{
+			return hLNADPBABED.PEMGFIPJFAB;
+		}
+		return 0;
+	}
+
+	public override void PKBKGFGNFBL(FNJFJGIKAEC DMLAAAJAFLL, int CGHLOLKOIKH)
+	{
+		base.PKBKGFGNFBL(DMLAAAJAFLL, CGHLOLKOIKH);
+		if (!(DMLAAAJAFLL is HLNADPBABED hLNADPBABED))
+		{
+			return;
+		}
+		LCOIOMAKEDO = new List<uint>();
+		foreach (uint item in hLNADPBABED.ODPBAFHHPOP)
+		{
+			LCOIOMAKEDO.Add(item);
+		}
+		FJOOHIGDMOB = hLNADPBABED.KOPGIMBDJJB;
+		BJHIGAPDGBP = hLNADPBABED.IHCHOJFOAAJ;
+		AENAHKGIEBP = hLNADPBABED.AENAHKGIEBP;
+		StringBuilder stringBuilder = new StringBuilder();
+		foreach (int item2 in hLNADPBABED.EFGPFIDHMIO)
+		{
+			stringBuilder.Append(item2.ToString());
+			stringBuilder.Append(FOLNGIKNDAM.DLOCGCPIOLD);
+		}
+		if (stringBuilder.Length >= 1)
+		{
+			stringBuilder.Remove(stringBuilder.Length - 1, 1);
+		}
+		EFGPFIDHMIO = stringBuilder.ToString();
+		JFNKIECOFIL = hLNADPBABED.PEMGFIPJFAB;
+		HEENKKEOHHD = new List<uint>();
+		foreach (uint item3 in hLNADPBABED.HEENKKEOHHD)
+		{
+			HEENKKEOHHD.Add(item3);
+		}
+		MOLMKCBPIAH = hLNADPBABED.MOLMKCBPIAH.EFBNCCHMFCE;
+		IAELMNIGCLG = hLNADPBABED.IAELMNIGCLG.EFBNCCHMFCE;
+		NBAJHIOHHID = hLNADPBABED.NBAJHIOHHID;
+		FKLIACPKNLC = hLNADPBABED.FKLIACPKNLC;
+		LMBLGKEEBBH = false;
+		KPNGFLLLMGF = string.Empty;
+		JCPNFEADALM = (int)hLNADPBABED.DKBMLKJBFGP;
+		HDLDOEDBAOM = hLNADPBABED.HDLDOEDBAOM;
+		MPFHIJHNEIP = hLNADPBABED.IDOMIMABNKL;
+		MCPHGCMPOFN = new List<int>();
+		foreach (int item4 in hLNADPBABED.MCPHGCMPOFN)
+		{
+			MCPHGCMPOFN.Add(item4);
+		}
+		CNKAPIOBDKI = hLNADPBABED.CNKAPIOBDKI;
+		EMEHIDIAAOD = new List<uint>();
+		foreach (uint item5 in hLNADPBABED.EMEHIDIAAOD)
+		{
+			EMEHIDIAAOD.Add(item5);
+		}
+		OCDBEMKEIPD = hLNADPBABED.OCDBEMKEIPD;
+		CBKAMNBKFLA = hLNADPBABED.CBKAMNBKFLA.EFBNCCHMFCE;
+		IJJPEKBCOPB = !hLNADPBABED.LDJBABIKIKP;
+		GCKKBKIHPHM = hLNADPBABED.JBKELCOFPOO;
+		IMCLHANGPAJ = hLNADPBABED.IMCLHANGPAJ;
+	}
+
+	public override List<int> EOKLMPJCMEM(int AIGHFDINNGE = 0, int JJDBINEHHEK = 0)
+	{
+		if (MDOEPDEILIN != null && MDOEPDEILIN is HLNADPBABED hLNADPBABED)
+		{
+			return hLNADPBABED.EFGPFIDHMIO.ToList();
+		}
+		return null;
+	}
+}

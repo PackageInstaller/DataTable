@@ -1,0 +1,169 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class EGACCAPFPOP : IJNDDCFHCDL
+{
+	public enum GNEMNJHACPL
+	{
+		Close,
+		Open,
+		BanInteraction,
+		Wait
+	}
+
+	public AMCMNJCGLDM MDOEPDEILIN;
+
+	public override BLFLIPEJEAF MJFOKKLDAHN => BLFLIPEJEAF.BoxOutPut;
+
+	public override void GGHJDMHBNOE()
+	{
+	}
+
+	public EGACCAPFPOP(BDMBBEEBBJP CLIKMHMGOEF)
+		: base(CLIKMHMGOEF)
+	{
+	}
+
+	protected override void PBNECOCHBGP(JGPJCNIDCEF JCHFKGHKDAF)
+	{
+		MDOEPDEILIN = AMCMNJCGLDM.MBJEKCKOAJM(JCHFKGHKDAF);
+		if (MDOEPDEILIN.DOIGOCDGIPI != 0)
+		{
+			GGACNNPCFDO = new List<GJPCONOGLHH>();
+			GGACNNPCFDO.Add(GJPCONOGLHH.PLNLFKLHGAI(MDOEPDEILIN.IBAFLKEFLEH, MDOEPDEILIN.DOIGOCDGIPI, MDOEPDEILIN.PCLAANFNHBN));
+		}
+	}
+
+	public override void GEBLNEFJAEG(int DCNCKLOKFJM, KEPKGPJDHAP LIGNEHLDCCF)
+	{
+		if (DCNCKLOKFJM != 1)
+		{
+			return;
+		}
+		if (MAOHHLJACDI.AIPDJMCNPCP())
+		{
+			if (GGACNNPCFDO != null && GGACNNPCFDO.Count > 0)
+			{
+				switch (GGACNNPCFDO.get_Item(0).PAPJDGEPNMB)
+				{
+				case OBINOKFIDEO.Item:
+					PDOCNHDPILG.DBMKKEFBMDF(HOMJKCMHFCE.OEFJKLGKDEC(903430));
+					break;
+				case OBINOKFIDEO.Property:
+					PDOCNHDPILG.DBMKKEFBMDF(HOMJKCMHFCE.OEFJKLGKDEC(903432));
+					break;
+				}
+			}
+			if (FPBFKNMHPJF.HJDOGMMOIGF.EDOBMDCJEDJ.JFFKGPFNJJG())
+			{
+				PDOCNHDPILG.DLPJCGHFIBL(HOMJKCMHFCE.OEFJKLGKDEC(903018));
+			}
+		}
+		MAOHHLJACDI.IHOJENIAPKA = (float)LKPKEOCIFAI.FNDKCHDODEH.IPCFFLBKDOP * 0.001f;
+	}
+
+	public override void BBMGCLPGEML(PKMPPCKFFBA CDIIEDDILEP)
+	{
+		if (!MDOEPDEILIN.PMFMFHHHBGC)
+		{
+			HCFCNJMDLHM(CDIIEDDILEP.GHHADLHNPMF);
+		}
+	}
+
+	public override void IFPIJFKEAFN(PKMPPCKFFBA CDIIEDDILEP)
+	{
+		if (CDIIEDDILEP.COFKKJLBOOH.GPKNPHMNDLE == null || CDIIEDDILEP.COFKKJLBOOH.GPKNPHMNDLE.Count == 0)
+		{
+			return;
+		}
+		bool flag = HJLLBCJBOJF(CDIIEDDILEP.COFKKJLBOOH.GPKNPHMNDLE, MDOEPDEILIN.PMFMFHHHBGC, out var LEHPBBOHHCK, out var FHKLNNHCFIG, out var DOEHDCHMCKN);
+		_ = CDIIEDDILEP.NMDDKOLKCLD.BJHIGAPDGBP;
+		_ = CDIIEDDILEP.NMDDKOLKCLD.MOLMKCBPIAH.EFBNCCHMFCE;
+		_ = CDIIEDDILEP.MKCJOCBBDMM;
+		string[] array = CDIIEDDILEP.NMDDKOLKCLD.BLBAOLKJKLI.Split(';');
+		if (array.Length >= 1)
+		{
+			string[] array2 = array[0].Split(',');
+			if (array2.Length >= 1)
+			{
+				uint.TryParse(array2[0], out var _);
+			}
+		}
+		foreach (var item in LEHPBBOHHCK)
+		{
+			LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(item.Item1);
+		}
+		if (flag)
+		{
+			PADJHECFOCO(LEHPBBOHHCK, ref FHKLNNHCFIG, ref DOEHDCHMCKN);
+			return;
+		}
+		foreach (var (iHCHOJFOAAJ, iNBEPFFJIJG) in LEHPBBOHHCK)
+		{
+			JKPFGPHNHNE.EDOBMDCJEDJ.JDAJJEELHDF(iHCHOJFOAAJ, iNBEPFFJIJG);
+		}
+	}
+
+	public override void OJGGEIBIOOG()
+	{
+	}
+
+	private void PADJHECFOCO(List<(uint, int)> LEHPBBOHHCK, ref float FHKLNNHCFIG, ref Dictionary<uint, float> DOEHDCHMCKN)
+	{
+		DMAIBPDOCDD.BPPADJBBEHI.OPIMDFJHOPG(DMAIBPDOCDD.BPPADJBBEHI.DBHAIBEFPEP, out var DDFADAHHMOJ);
+		Vector3 normalized = BJOGNKHIHCD.EGAJPICCDIK(MAOHHLJACDI.COAJIAIFHLN.KJHBGFCCFCE, -90f, Vector3.up).normalized;
+		normalized.y = 0f;
+		foreach (var item3 in LEHPBBOHHCK)
+		{
+			uint item = item3.Item1;
+			int item2 = item3.Item2;
+			BJOGNKHIHCD bJOGNKHIHCD = BJOGNKHIHCD.HKLHANAMGJN(MAOHHLJACDI.COAJIAIFHLN.NNIKPDKALCI, DDFADAHHMOJ, item, item2);
+			float num = DOEHDCHMCKN.get_Item(item);
+			bJOGNKHIHCD.FEEJPOONKEC(normalized, num + FHKLNNHCFIG, num);
+		}
+	}
+
+	public override void ABBBNCGFAON()
+	{
+		if (1 == MAOHHLJACDI.EFNIKCHMADF.BFNMHCFDELN.DNKINNAGKKE)
+		{
+			return;
+		}
+		JCFBEKBMEJI.MJPCBDEJIBN.NIACJDABJMN(MAOHHLJACDI.EJNJEKKMDMC, (int ret) =>
+		{
+			if (ret != -1000001)
+			{
+				PDOCNHDPILG.DLPJCGHFIBL(HOMJKCMHFCE.OEFJKLGKDEC(903456));
+			}
+		});
+	}
+
+	public override bool AINICGNNCEE()
+	{
+		if (1 == MAOHHLJACDI.EFNIKCHMADF.BFNMHCFDELN.DNKINNAGKKE)
+		{
+			return true;
+		}
+		if (!GGGBDIJMKJM(out var OIAPNLFMIFI))
+		{
+			string text = string.Empty;
+			switch (OIAPNLFMIFI.PAPJDGEPNMB)
+			{
+			case OBINOKFIDEO.Item:
+				text = CEPCJPNFBIC.LLGLLCJHIPL(903431);
+				text = string.Format(text, OIAPNLFMIFI.OEDJAIAEONJ.MOLMKCBPIAH);
+				break;
+			case OBINOKFIDEO.Property:
+				text = CEPCJPNFBIC.LLGLLCJHIPL(903433);
+				text = string.Format(text, OIAPNLFMIFI.OEDJAIAEONJ.MOLMKCBPIAH);
+				break;
+			}
+			if (!string.IsNullOrEmpty(text))
+			{
+				PDOCNHDPILG.DLPJCGHFIBL(text);
+			}
+			return false;
+		}
+		return true;
+	}
+}

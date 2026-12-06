@@ -1,0 +1,8 @@
+public struct OMHNPBGLHOD
+{
+	public uint FJEGIIJKDDE;
+
+	public AHJPBGLDBBE GBPJLKIKHEO;
+
+	public GBJOKLPDHPE ECKGLJAJBNF;
+}

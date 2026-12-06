@@ -1,0 +1,4 @@
+public struct CMDDLLIGFKA
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+}

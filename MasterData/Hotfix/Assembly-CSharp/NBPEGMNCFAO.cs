@@ -1,0 +1,85 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class NBPEGMNCFAO
+{
+	private ICLJCJOMKOF EBBMJAMGBBJ;
+
+	private Action<int> PPKOPIFLCIM;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Text ALECGJNLLNK;
+
+	private Slider CLABLAFDPMP;
+
+	public void DFDHJCDKOMK(int IMBDBDFDNLH)
+	{
+		CLABLAFDPMP.SetValueWithoutNotify(IMBDBDFDNLH);
+		ALECGJNLLNK.text = IMBDBDFDNLH.ToString();
+	}
+
+	public void MHEEICBDOEE()
+	{
+		CLABLAFDPMP.onValueChanged.RemoveListener(GEKCNFGGLHH);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, ICLJCJOMKOF GFCBNIPCLLL, Action<int> EJHICDIMIIG)
+	{
+		EBBMJAMGBBJ = GFCBNIPCLLL;
+		OGGCIBGBFGL(EBBMJAMGBBJ.MOLMKCBPIAH);
+		ALBNCNKLIKJ(0, 100, GFCBNIPCLLL.OMCENHKINID);
+		AFCECCHEKAL(EJHICDIMIIG);
+	}
+
+	public void AFCECCHEKAL(Action<int> MMCHBFKHKHF)
+	{
+		PPKOPIFLCIM = MMCHBFKHKHF;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void ALBNCNKLIKJ(int OOCLKNAEDCK, int ILDEBEKHMED, int ILCDJPJKMIA)
+	{
+		CLABLAFDPMP.minValue = OOCLKNAEDCK;
+		CLABLAFDPMP.maxValue = ILDEBEKHMED;
+		CLABLAFDPMP.SetValueWithoutNotify(ILCDJPJKMIA);
+		ALECGJNLLNK.text = ILCDJPJKMIA.ToString();
+	}
+
+	private void GEKCNFGGLHH(float NECKPKCEBJM)
+	{
+		int obj = Mathf.RoundToInt(NECKPKCEBJM);
+		ALECGJNLLNK.text = obj.ToString();
+		PPKOPIFLCIM?.Invoke(obj);
+	}
+
+	public void OGGCIBGBFGL(string CDJKJBGIPGF)
+	{
+		DCLHIBHKHKB.text = CDJKJBGIPGF;
+	}
+
+	public NBPEGMNCFAO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		CLABLAFDPMP.onValueChanged.AddListener(GEKCNFGGLHH);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		CLABLAFDPMP = EBPOFLJGDIC.GMBACJEEACH<Slider>("mSlider");
+	}
+}

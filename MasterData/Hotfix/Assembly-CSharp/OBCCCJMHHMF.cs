@@ -1,0 +1,22 @@
+public enum OBCCCJMHHMF
+{
+	None,
+	MoveToTarget,
+	MoveQuickBarItem,
+	UnloadWeaponItem,
+	MoveWeaponAttachment,
+	Discard,
+	DiscardWeaponAmmo,
+	Use,
+	LockSlot,
+	UnlockSlot,
+	Split,
+	BulletAutoTransfer,
+	UnbindQuickBar,
+	QuickBarMappingExchange,
+	EquipAttachment,
+	InstallWeaponPlugin,
+	ReplaceWeaponPlugin,
+	UnloadWeaponPlugin,
+	TransferWeaponPlugin
+}

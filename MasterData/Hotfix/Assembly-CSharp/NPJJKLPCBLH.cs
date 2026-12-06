@@ -1,0 +1,28 @@
+public enum NPJJKLPCBLH
+{
+	DzAdvAudioSpectrum,
+	DzAdvCommandFactory,
+	DzAdvEngine,
+	DzAdvEngineStarter,
+	DzAdvBacklogSys,
+	DzAdvConfig,
+	DzAdvDataSystem,
+	DzAdvMessageWindowSys,
+	DzAdvPage,
+	DzAdvParamCtrl,
+	DzAdvSaveSys,
+	DzAdvSystemSaveData,
+	DzAdvTime,
+	DzAdvViewAdapt,
+	DzAdvEventRegister,
+	DzAdvLanguageSys,
+	DzAdvScenarioPlayer,
+	DzAdvScenarioThread,
+	DzAdvSelectionSystem,
+	DzAdvSoundSys,
+	DzAdvCameraSys,
+	DzAdvEffectSys,
+	DzAdvGraphicSys,
+	DzAdvUISys,
+	Count
+}

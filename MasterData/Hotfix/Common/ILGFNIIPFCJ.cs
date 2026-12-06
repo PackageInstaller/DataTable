@@ -1,0 +1,18 @@
+public struct ILGFNIIPFCJ
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG NFONACBDMKK;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public uint BMIIGAFHLBN;
+
+	public uint NJAPFKJDJBP;
+
+	public OGLGGHCHOLG JMKKLJFNABF;
+
+	public bool EKKHEKDKFCG;
+
+	public int MPDNCJKBLCC;
+}

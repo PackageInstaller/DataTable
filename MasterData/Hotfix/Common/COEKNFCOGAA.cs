@@ -1,0 +1,16 @@
+public struct COEKNFCOGAA
+{
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public int LMKBIGBEHEK;
+
+	public int KIKNEMBFAII;
+
+	public int GAFNBOHIPGN;
+
+	public OGLGGHCHOLG GHOALMGFPMK;
+
+	public OGLGGHCHOLG HHDKPEHCMHC;
+
+	public OGLGGHCHOLG MLIILGAIONG;
+}

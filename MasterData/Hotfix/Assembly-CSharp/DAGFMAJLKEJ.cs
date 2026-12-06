@@ -1,0 +1,101 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DAGFMAJLKEJ
+{
+	private int GBFDGLCHEBG;
+
+	private Action<int> HOOMKODPGGF;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text MDPHBEDHNFI;
+
+	private GFButton BHMBNPHKLKN;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform CDJGOMODJAB;
+
+	private Text BALPIFAECBK;
+
+	private Image PIGEHHCPNBK;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		CDJGOMODJAB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Tip");
+		BALPIFAECBK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Des");
+		PIGEHHCPNBK = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_ImgEmoji");
+	}
+
+	public void MDNFNKCANMD(bool IDJOLHPECMD)
+	{
+		CDJGOMODJAB.KJKHOEOBEPE(IDJOLHPECMD);
+	}
+
+	public void AMMIGFJMANB(bool BDOEIIJBIJO)
+	{
+		BHMBNPHKLKN.interactable = BDOEIIJBIJO;
+	}
+
+	public Transform IBJLGPDJCPN()
+	{
+		return HCCCMKBBEIF.parent;
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, LIPBHMNBJMD.LNAIGHBDKDM NHDKMPHLFFC, Action<int> KLJGKFLMLFI)
+	{
+		GBFDGLCHEBG = JFDBEBMJNEE;
+		HOOMKODPGGF = KLJGKFLMLFI;
+		if (NHDKMPHLFFC.MOMEFAKPFBL > 0)
+		{
+			MDPHBEDHNFI.text = HOMJKCMHFCE.OEFJKLGKDEC(NHDKMPHLFFC.MOMEFAKPFBL);
+		}
+		else
+		{
+			MDPHBEDHNFI.text = "";
+		}
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.KCIOBOFPKHP(NHDKMPHLFFC.MHEOFPKFHEI);
+	}
+
+	public DAGFMAJLKEJ(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(BHMBNPHKLKN).onClick = ACHEEBPIELC;
+	}
+
+	public void PGBDAPNOHNJ(bool IDJOLHPECMD, Sprite IFECOKPIPNB)
+	{
+		PIGEHHCPNBK.KJKHOEOBEPE(IDJOLHPECMD);
+		if (IDJOLHPECMD)
+		{
+			PIGEHHCPNBK.sprite = IFECOKPIPNB;
+		}
+	}
+
+	private void ACHEEBPIELC(GameObject PJIBLJBPEAO)
+	{
+		HOOMKODPGGF?.Invoke(GBFDGLCHEBG);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

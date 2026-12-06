@@ -1,0 +1,28 @@
+public enum PJLBEMJEBEL
+{
+	None,
+	NormalMoveRange,
+	FriendMagicField,
+	EnemyMagicField,
+	SkillGridRange,
+	SkillAOEGridRange,
+	BestSkillRange,
+	NormalUnselected,
+	EnemyUnselected,
+	NormalPrepareMove,
+	EnemyAttackable,
+	EnemyUnattackable,
+	NormalSelected,
+	EnemySelected,
+	AoeSkillRange,
+	NormalSkill,
+	OnlyBuffPanel,
+	EnemySkill,
+	HealingFriendly,
+	HealingSelected,
+	MoveFirst,
+	DefendFirst,
+	AttackFirst,
+	FlyUnit,
+	Num
+}

@@ -1,0 +1,22 @@
+using ProtoCsmsg;
+
+public interface INCLPOCEGID
+{
+	bool ICFHOFOHAOH();
+
+	void BBHGCOOAMNI();
+
+	string FDEKOEECKGB();
+
+	bool LCDODAEMNPL();
+
+	CNIHEGJDDHA AJCPPBPLIMA();
+
+	HNOIJIAPLAD AFEFBLCNOHI();
+
+	bool IGEOKNILOCF();
+
+	StageOther MKIKKPPHLFC();
+
+	OJKLJBHFLLF PJKHDKCDLGM();
+}

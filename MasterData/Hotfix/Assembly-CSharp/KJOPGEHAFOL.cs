@@ -1,0 +1,6 @@
+public struct KJOPGEHAFOL<TKey, Tvalue>(TKey JJHIEGJDPCP, Tvalue IMBDBDFDNLH)
+{
+	public TKey JJHIEGJDPCP = JJHIEGJDPCP;
+
+	public Tvalue IMBDBDFDNLH = IMBDBDFDNLH;
+}

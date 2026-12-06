@@ -1,0 +1,6 @@
+using IWanna;
+
+public interface HACCLGLOGIK
+{
+	void DGFCIHCNDKP(LLANCDDAKGA JDNMKPCKAOB, Actor HLENOEFFOKD);
+}

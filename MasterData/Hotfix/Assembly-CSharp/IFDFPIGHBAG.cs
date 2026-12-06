@@ -1,0 +1,42 @@
+using UnityEngine;
+
+public static class IFDFPIGHBAG
+{
+	public static ICNKKIBOOAG.NMIEEMMOGEP JGOBFFOHCHL => JCFBEKBMEJI.MPGEIDLHJKK?.NPFIPBNGKOG;
+
+	public static void AOENIADPBDK(uint ALOAMFEFOGN, Vector3 OPADFCOKLIM, Quaternion LLKOLAIIBDB, JKALMNLNOGN DCNCKLOKFJM)
+	{
+		JGOBFFOHCHL?.KBEJJBLILMO(ALOAMFEFOGN, OPADFCOKLIM, LLKOLAIIBDB, DCNCKLOKFJM);
+	}
+
+	public static T LBNEBCGOFEG<T>() where T : CJPBKHCEOHB, new()
+	{
+		ICNKKIBOOAG.NMIEEMMOGEP nMIEEMMOGEP = JGOBFFOHCHL;
+		if (nMIEEMMOGEP == null)
+		{
+			return null;
+		}
+		return nMIEEMMOGEP.LBNEBCGOFEG<T>();
+	}
+
+	public static void GGJHMGFJIFA(FPMEMJGMAJF JJKNCOLEFOO = null)
+	{
+		JGOBFFOHCHL?.GGJHMGFJIFA(JJKNCOLEFOO);
+	}
+
+	public static bool KACFPBGMEPG<T>() where T : CJPBKHCEOHB, new()
+	{
+		return JGOBFFOHCHL?.KACFPBGMEPG<T>() ?? false;
+	}
+
+	public static bool DGCEFLMMBHK(uint ALOAMFEFOGN, out Vector3 OPADFCOKLIM)
+	{
+		OPADFCOKLIM = Vector3.zero;
+		if (JGOBFFOHCHL == null || !JGOBFFOHCHL.DGCEFLMMBHK(ALOAMFEFOGN, out var MDHBGKDNBIA, out var ODOOLIEKIBE, out var BBBMLJFNKPB))
+		{
+			return false;
+		}
+		OPADFCOKLIM = new Vector3((float)MDHBGKDNBIA / 100f, (float)ODOOLIEKIBE / 100f, (float)BBBMLJFNKPB / 100f);
+		return true;
+	}
+}

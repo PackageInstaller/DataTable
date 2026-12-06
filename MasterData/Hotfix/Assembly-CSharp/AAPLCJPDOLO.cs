@@ -1,0 +1,17 @@
+using CommonFrameWork;
+
+public class AAPLCJPDOLO : ALKJCEAAIKF
+{
+	public override AOHIDBHLLJC PGCPEMEDFHF => AOHIDBHLLJC.ClickBlankArea;
+
+	public override bool LCNHONFJENJ(NKLPIPAEHCL LHKIBIICEFP)
+	{
+		KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF mCCHHLJGDBF = Singleton<KOOODOBOGBA>.Instance.LLBFHOCCPKL(KOOODOBOGBA.OFPKOLFGBEM.BattleUI) ?? Singleton<KOOODOBOGBA>.Instance.LLBFHOCCPKL();
+		if (mCCHHLJGDBF != null && mCCHHLJGDBF.LLODOHKONNJ.NHKPCEKHMKG != LHKIBIICEFP.NOEIMFAHLLL)
+		{
+			Singleton<POIKMNKBCAF>.Instance.PLNEBECHPPC("最上层ui不是策划配置的uiid!");
+			return false;
+		}
+		return true;
+	}
+}

@@ -1,0 +1,25 @@
+public class LDCCIMFHDID : DAKMALAAHCL
+{
+	protected int PANDCDPEMGI;
+
+	protected int HBNDIJJKPGA = -1;
+
+	private bool LCGOBMHLNEP;
+
+	public LDCCIMFHDID(MHBCEFDFAKJ OEHBJHOIKDN, int OELLPPEOGOG)
+		: base(OEHBJHOIKDN)
+	{
+		ADKDFFHIBMO = OELLPPEOGOG;
+		LCGOBMHLNEP = true;
+		if (OELLPPEOGOG == -1 && OEHBJHOIKDN.JKDMMMKNMEF.GLCCAEEKDAI == JEGHHFKOFOL.eNone)
+		{
+			LCGOBMHLNEP = false;
+			NKPCJIMOOLG.HCACLDKOOCC("有特效永续，且弹道为0！");
+		}
+	}
+
+	public override bool Update(float GCNNILCAMAF, MHBCEFDFAKJ OEHBJHOIKDN)
+	{
+		return true;
+	}
+}

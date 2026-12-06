@@ -1,0 +1,131 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class HEOOLOIGJID
+{
+	private uint KOKKEMABOMA;
+
+	private Action<uint> LFPKAMKDNLC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton NILJJOGEGOD;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private RectTransform CLIOJHJHCFG;
+
+	private RectTransform OPMCAHNMBJD;
+
+	private Text CACBJBGPAAG;
+
+	private Text PCBJKEOEADB;
+
+	private Image MFKJAPBBBAB;
+
+	private Text DCLHIBHKHKB;
+
+	private Image GODDDJJKHKJ;
+
+	public void PKBKGFGNFBL(uint KOKKEMABOMA)
+	{
+		this.KOKKEMABOMA = KOKKEMABOMA;
+		OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(KOKKEMABOMA);
+		DCLHIBHKHKB.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+		Text cACBJBGPAAG = CACBJBGPAAG;
+		string text = (PCBJKEOEADB.text = dataById.GOLBJICPKEE.ToString());
+		cACBJBGPAAG.text = text;
+		bool flag = !Singleton<NHMFHBPOCJF>.Instance.IEMBEHPHOOG(KOKKEMABOMA);
+		DLKGNKNFGEA.KJKHOEOBEPE(flag);
+		CLIOJHJHCFG.KJKHOEOBEPE(flag);
+		OPMCAHNMBJD.KJKHOEOBEPE(!flag);
+		HDNOCBKKKCH.KJKHOEOBEPE(Singleton<NHMFHBPOCJF>.Instance.KKPMDNNJIFE((uint)dataById.PAPJDGEPNMB, PLNOKHGIEKN.HFKGKBDACPP((LGKMAACCKOO)dataById.PAPJDGEPNMB, dataById.IHCHOJFOAAJ)));
+		MFKJAPBBBAB.color = HOMJKCMHFCE.BNKHNBLJLLJ(dataById.LLHOLOLDGHL, MFKJAPBBBAB.color.a);
+		switch ((LGKMAACCKOO)dataById.PAPJDGEPNMB)
+		{
+		case LGKMAACCKOO.WeaponSkin:
+		{
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.OMHIIHAEJCI(dataById.HJANMMINPGN);
+			MKMOGDHAEGO dataById3 = LKPKEOCIFAI.HOPDEKKEICI.GetDataById(KOKKEMABOMA);
+			if (dataById3 != null)
+			{
+				GODDDJJKHKJ?.NOKAKOLECDM(APCFNMEIDEM.CBCCOEEJCOB(dataById3.GEELFIJMOKP ? "UIRes/Sprites/GeneralUI/Icon_WeaponPaint_Effect" : "UIRes/Sprites/GeneralUI/Icon_WeaponPaint"));
+			}
+			break;
+		}
+		case LGKMAACCKOO.WeaponModSkin:
+		{
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.LEBANBDENFK(dataById.HJANMMINPGN);
+			IPLKCKKPEBM dataById2 = LKPKEOCIFAI.CIIMGBJJPDD.GetDataById(KOKKEMABOMA);
+			if (dataById2 != null)
+			{
+				GODDDJJKHKJ?.NOKAKOLECDM(APCFNMEIDEM.CBCCOEEJCOB(dataById2.GEELFIJMOKP ? "UIRes/Sprites/GeneralUI/Icon_WeaponPaint_Effect" : "UIRes/Sprites/GeneralUI/Icon_WeaponPaint"));
+			}
+			break;
+		}
+		default:
+			GCLAMIDCKEG.sprite = APCFNMEIDEM.IDCLFCHCJHK(dataById.BOBFHGFNCKJ, dataById.HJANMMINPGN);
+			break;
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void BIAOPJMJOEO(Action<uint> JJKNCOLEFOO)
+	{
+		LFPKAMKDNLC = JJKNCOLEFOO;
+	}
+
+	public void OCJHPGDFPFE(bool GFDABLKFBKG)
+	{
+		NILJJOGEGOD.interactable = !GFDABLKFBKG;
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(NILJJOGEGOD).onClick = null;
+	}
+
+	private void CFHIPHDPNFF(GameObject ILBHDFODPJI)
+	{
+		OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(KOKKEMABOMA);
+		HDNOCBKKKCH.KJKHOEOBEPE(JLDANEKNAAH: false);
+		Singleton<NHMFHBPOCJF>.Instance.BKDPAKFIPOM((uint)dataById.PAPJDGEPNMB, PLNOKHGIEKN.HFKGKBDACPP((LGKMAACCKOO)dataById.PAPJDGEPNMB, dataById.IHCHOJFOAAJ));
+		LFPKAMKDNLC?.Invoke(KOKKEMABOMA);
+	}
+
+	public HEOOLOIGJID(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(NILJJOGEGOD).onClick = CFHIPHDPNFF;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		NILJJOGEGOD = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Item");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		CLIOJHJHCFG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_LockInfo");
+		OPMCAHNMBJD = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_UnlockInfo");
+		CACBJBGPAAG = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_PointLock");
+		PCBJKEOEADB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_PointUnlock");
+		MFKJAPBBBAB = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityLine");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		GODDDJJKHKJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_WeaponSkinIcon");
+	}
+}

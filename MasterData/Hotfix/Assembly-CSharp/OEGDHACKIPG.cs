@@ -1,0 +1,68 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class OEGDHACKIPG : FMABEJIKOKB
+{
+	private const int EKODAPAPFFI = 45;
+
+	private HashSet<GDPBKBOIBCL> JPJLGDBCKFC = new HashSet<GDPBKBOIBCL>();
+
+	public override void Init()
+	{
+	}
+
+	public void NMEMPNFCFNJ(Vector3 GPBHLGIAMPK, GDPBKBOIBCL MOCNOCHBIGD, ANPFHAINKJJ PAPJDGEPNMB = ANPFHAINKJJ.Client)
+	{
+		int dHGMFPJDFNG = (int)BADMHDJFNBB.EAPLGEOICCM(GPBHLGIAMPK);
+		JANPNHLNOEB(dHGMFPJDFNG, MOCNOCHBIGD, PAPJDGEPNMB);
+	}
+
+	private bool MMJFHEOOCFM(GDPBKBOIBCL LADNIKGINBO)
+	{
+		if (JPJLGDBCKFC.Count <= 0)
+		{
+			return true;
+		}
+		return JPJLGDBCKFC.Contains(LADNIKGINBO);
+	}
+
+	public override void Destroy()
+	{
+	}
+
+	public void JANDNEPHMMB(Vector3 MAFGBGEHLBJ)
+	{
+		if (!GIHKAGKCKEL.PNPOIHHMNJD())
+		{
+			GDPBKBOIBCL mOCNOCHBIGD = GDPBKBOIBCL.LocalControl;
+			ANPFHAINKJJ pAPJDGEPNMB = ANPFHAINKJJ.Client;
+			float num = (Vector3.SignedAngle(Vector3.forward, Quaternion.Euler(0f, 45f, 0f) * MAFGBGEHLBJ, Vector3.up) + 360f) % 360f;
+			JANPNHLNOEB((int)num, mOCNOCHBIGD, pAPJDGEPNMB);
+		}
+	}
+
+	public void DIONIKCMPJC(GDPBKBOIBCL LADNIKGINBO, bool OLNJLCGMCGL)
+	{
+		if (OLNJLCGMCGL)
+		{
+			JPJLGDBCKFC.Add(LADNIKGINBO);
+		}
+		else
+		{
+			JPJLGDBCKFC.Remove(LADNIKGINBO);
+		}
+	}
+
+	public void JANPNHLNOEB(int DHGMFPJDFNG, GDPBKBOIBCL MOCNOCHBIGD, ANPFHAINKJJ PAPJDGEPNMB = ANPFHAINKJJ.Client)
+	{
+		if (MMJFHEOOCFM(MOCNOCHBIGD))
+		{
+			GIHKAGKCKEL.COAJIAIFHLN.JANPNHLNOEB(DHGMFPJDFNG, PAPJDGEPNMB);
+		}
+	}
+
+	public OEGDHACKIPG(BDMBBEEBBJP AGFOOEIJDHF)
+		: base(AGFOOEIJDHF)
+	{
+	}
+}

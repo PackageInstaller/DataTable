@@ -1,0 +1,4 @@
+public struct HEGMMCAPFOB
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

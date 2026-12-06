@@ -1,0 +1,44 @@
+using UnityEngine;
+
+public interface LCEJKBJDLIE
+{
+	void EAJPPNFGPKC();
+
+	void GNHICEIEJMP(object OIAPNLFMIFI);
+
+	bool NMHODFCCHHF();
+
+	bool OGELFBACAHG(Vector3 MJKKFAGFKPA);
+
+	void HPLJKFPDDLE(object OIAPNLFMIFI, bool MJCHDMEICGH = false);
+
+	void FCNJILPJJJP();
+
+	void HPFBKDLFPIF();
+
+	bool MNCIHCNFOFJ();
+
+	void IFDOLALENLD();
+
+	bool MOELLDJAFMN();
+
+	void MADLFDAGOMO();
+
+	object ICOGGLOKGGK();
+
+	void EBIKHOOHOCH(bool EECHJBEKAJE = true);
+
+	bool DDEFHOLDBOF();
+
+	bool OEMJMBAPGAO();
+
+	void PMMCMFCDMEI();
+
+	void BPJPIHBMKKP(Transform CKFNLEDBAAG, bool MJCHDMEICGH = false);
+
+	void LPGHBBNLIFA(GFPSNavigableGrid EGPEOGOAMCO, bool ADONHAJJFOE = false);
+
+	bool CIOHBKBLNPK(MonoBehaviour MMMFCJKPJBP, int JINOKPDFADM, int HIHDCPBDGDB);
+
+	bool NDHADJJPAMN(int JINOKPDFADM, int HIHDCPBDGDB);
+}

@@ -1,0 +1,26 @@
+using UnityEngine;
+
+internal interface ACFBDNDHHEE
+{
+	void ECKKDAGADEB(string EFAOABPGIJN);
+
+	void GMIGPEHIOND(string EFAOABPGIJN);
+
+	void FNKBAFGIICK(bool IDJOLHPECMD, string EFAOABPGIJN = "", string NJFJAFGJMBC = "", float MKLGCENPBKL = 0f);
+
+	void INJFOCDOKFJ(string FGEANDDHBBM, Sprite DAJLMFKMLJK, string PLDNADKNAIA, bool OENNHHMNBJE);
+
+	void DNODOFOKHPH(float NMGFDCHBKHL, string BFMLOLHOLPC, bool HOCFLLMOHIJ = false);
+
+	void LMGNCDFDEPM(string EFAOABPGIJN);
+
+	void HPNJGABONNK(float GOOLHNKABCB);
+
+	void PMKPMEIBGOK();
+
+	void EKMJPLKPJJE(string EFAOABPGIJN, Sprite DAJLMFKMLJK, bool CFKCIDPIEGH = false);
+
+	void JGFDAHINDEM();
+
+	void MGJDOFNPLDO();
+}

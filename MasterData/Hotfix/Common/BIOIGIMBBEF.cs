@@ -1,0 +1,54 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.OnRoleSuppress)]
+internal class BIOIGIMBBEF : ENBCHGELAGL
+{
+	public ulong AIEENGEABHG;
+
+	public int DKHBOGAMFFE;
+
+	public ulong NFFKJPBFJEF;
+
+	public int MCECGOJNAPA;
+
+	public int HCJPPENCLFB;
+
+	public bool FCNOILMJIOH;
+
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.OnRoleSuppress;
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK, Unique GEEIOAEFEIG, ulong ECHDFDEMOHA, int CPGODOAFLFF, ulong COMOPPJNCBP, int JDIOPLGDMBD, int FGBALLEPPIP)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = GEEIOAEFEIG;
+		AIEENGEABHG = ECHDFDEMOHA;
+		DKHBOGAMFFE = CPGODOAFLFF;
+		NFFKJPBFJEF = COMOPPJNCBP;
+		MCECGOJNAPA = JDIOPLGDMBD;
+		HCJPPENCLFB = FGBALLEPPIP;
+	}
+
+	public override void Clear()
+	{
+		base.Clear();
+		AIEENGEABHG = 0uL;
+		DKHBOGAMFFE = 0;
+		NFFKJPBFJEF = 0uL;
+		MCECGOJNAPA = 0;
+		HCJPPENCLFB = 0;
+	}
+
+	public GGDHJOHFDPA DCGLNHIBOEK()
+	{
+		GGDHJOHFDPA result = default;
+		if (DKHBOGAMFFE != 0)
+		{
+			result.PIEMDGAANNC = (uint)DKHBOGAMFFE;
+		}
+		else
+		{
+			result.GGFDMPGBHHE = (uint)MCECGOJNAPA;
+		}
+		return result;
+	}
+}

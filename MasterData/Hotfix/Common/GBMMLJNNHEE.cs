@@ -1,0 +1,4 @@
+public struct GBMMLJNNHEE
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+}

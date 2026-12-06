@@ -1,0 +1,69 @@
+using System.Threading.Tasks;
+using CommonFrameWork;
+using GF2.Message;
+
+public class GBMIOFMKBHM : TaskCompletionSource<(DNJBEJGCEKM, ADACNNHIHMJ)>
+{
+	private uint JLPJEIKAPBO;
+
+	private AJKNCHEJGEA ILBNNHMLDAB;
+
+	private float CBJMBGJMGIC = 5f;
+
+	private bool CAONMHFOAIP;
+
+	private void GGBAEPMBPOH(uint KCLMEGHNBAH)
+	{
+		Singleton<MessageSystemEx>.Instance.RemoveListener(KCLMEGHNBAH, MPNPPIOIKNI);
+	}
+
+	private void MPNPPIOIKNI(DNJBEJGCEKM DCAPJGFNDFA)
+	{
+		ENPGCOLHLNF(DCAPJGFNDFA, ADACNNHIHMJ.Success);
+	}
+
+	public void FLKHFKCODLD()
+	{
+		ENPGCOLHLNF(null, ADACNNHIHMJ.Break);
+	}
+
+	public static GBMIOFMKBHM HKLHANAMGJN(uint JLPJEIKAPBO, float CBJMBGJMGIC = 5f)
+	{
+		return new GBMIOFMKBHM(JLPJEIKAPBO, CBJMBGJMGIC);
+	}
+
+	public Task<(DNJBEJGCEKM, ADACNNHIHMJ)> MOBAJJAEEKK()
+	{
+		ILBNNHMLDAB = Singleton<GIFAMAJJIJH>.Instance.JGLPFCOJFHL(CBJMBGJMGIC, CMHOFBFGILH);
+		LAJFHCIHOJL(JLPJEIKAPBO);
+		return Task;
+	}
+
+	public GBMIOFMKBHM(uint JLPJEIKAPBO, float CBJMBGJMGIC = 5f)
+	{
+		this.JLPJEIKAPBO = JLPJEIKAPBO;
+		this.CBJMBGJMGIC = CBJMBGJMGIC;
+	}
+
+	private void CMHOFBFGILH(object IMBDBDFDNLH)
+	{
+		ENPGCOLHLNF(null, ADACNNHIHMJ.TimeOut);
+	}
+
+	public void ENPGCOLHLNF(DNJBEJGCEKM DMLAAAJAFLL, ADACNNHIHMJ PLDNADKNAIA)
+	{
+		if (!CAONMHFOAIP)
+		{
+			CAONMHFOAIP = true;
+			ILBNNHMLDAB?.OFCHJEBIIKP();
+			ILBNNHMLDAB = null;
+			GGBAEPMBPOH(JLPJEIKAPBO);
+			SetResult((DMLAAAJAFLL, PLDNADKNAIA));
+		}
+	}
+
+	private void LAJFHCIHOJL(uint KCLMEGHNBAH)
+	{
+		Singleton<MessageSystemEx>.Instance.AddListener(KCLMEGHNBAH, MPNPPIOIKNI);
+	}
+}

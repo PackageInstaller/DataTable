@@ -1,0 +1,176 @@
+using GF2.FixedMath;
+using UnityEngine;
+
+public class DKGDNKFCDKD : FMABEJIKOKB, KJKCOMAABEA, GDOIMOPGEAG
+{
+	public struct CIMMMMDKJJK
+	{
+		public Vector3 CPKIDDLLMJI;
+
+		private bool CFACBHFGIJJ;
+
+		public bool AFFJPPPMDLD => CFACBHFGIJJ;
+
+		public void NIJCKENBIHJ()
+		{
+			CPKIDDLLMJI = Vector3.zero;
+			CFACBHFGIJJ = false;
+		}
+
+		public void EDIEEOPCNLN(Vector3 HIBJHKBGELE)
+		{
+			CPKIDDLLMJI = HIBJHKBGELE;
+			CFACBHFGIJJ = true;
+		}
+	}
+
+	private ACOILGCMPBC ADNKIEPOOHB = new ACOILGCMPBC(5);
+
+	private const float OHEOPFMODDP = 3f;
+
+	private const float BDBKPCLKEFA = 0.002f;
+
+	private float EGDDNGAGOON;
+
+	private const float KFPEGBCKACA = 1f / 120f;
+
+	private const float CNMJEJLLFJJ = 0.2f;
+
+	private CIMMMMDKJJK AEOCFNMHAGH;
+
+	private HLOLEAGBKML OALFNDJNDDG;
+
+	public bool IFAEGHIGJOI => OALFNDJNDDG.IFAEGHIGJOI;
+
+	public override void Init()
+	{
+	}
+
+	private (Vector3 pos, bool isArrive) IEGMLMLNJLD(Vector3 BLDENLPOKIM, Vector3 AFEANGCIHIP, float PHLIBECGKMO)
+	{
+		if (HJCAFGKFLLJ(BLDENLPOKIM, AFEANGCIHIP, FDNLALKOJBP: false))
+		{
+			return (pos: AFEANGCIHIP, isArrive: true);
+		}
+		Vector3 normalized = (AFEANGCIHIP - BLDENLPOKIM).normalized;
+		float magnitude = (AFEANGCIHIP - BLDENLPOKIM).magnitude;
+		if (magnitude <= 0f)
+		{
+			return (pos: AFEANGCIHIP, isArrive: true);
+		}
+		float num = ADNKIEPOOHB.IJNKMELAMPO * PHLIBECGKMO;
+		if (num >= magnitude)
+		{
+			return (pos: AFEANGCIHIP, isArrive: true);
+		}
+		return (pos: BLDENLPOKIM + normalized * num, isArrive: false);
+	}
+
+	public void DHGDHHGIMGB(AKBDGCIIOLM GHKBODMCNCP)
+	{
+		Vector3 hIBJHKBGELE = GHKBODMCNCP.HLOMMDLCDJI().AOGEIEMALKN();
+		AEOCFNMHAGH.EDIEEOPCNLN(hIBJHKBGELE);
+	}
+
+	public void BNFPAELAEMA(PGIDJFMDDPH.IBFLKBGCOKM.NGBCHKKAIEI.NKKDPEJJCNC.ODAKNOAEGID LJOKKHADJFE)
+	{
+		bool oGBCMMNGEDK = false;
+		ADNKIEPOOHB.JPAGKFMKKBF(LJOKKHADJFE, oGBCMMNGEDK);
+		ADNKIEPOOHB.KOIKGHPHIAP();
+		if (ADNKIEPOOHB.BBOLBCGGAHP())
+		{
+			OALFNDJNDDG.DIONIKCMPJC(GDPBKBOIBCL.AiClientPath, OLNJLCGMCGL: true);
+		}
+		GMLIDEGFIOM(fix64.MEKONCAOKFG(Time.deltaTime), OALFNDJNDDG.DHJPNEAFOLG);
+	}
+
+	public override void Destroy()
+	{
+	}
+
+	public DKGDNKFCDKD(BDMBBEEBBJP AGFOOEIJDHF, HLOLEAGBKML HNAFNDEOGEB)
+		: base(AGFOOEIJDHF)
+	{
+		OALFNDJNDDG = HNAFNDEOGEB;
+	}
+
+	private void PLKFJDHMDAN(bool CGHPPHEPHGK = true)
+	{
+		if (CGHPPHEPHGK)
+		{
+			OALFNDJNDDG.CNCKCEPLBHP();
+		}
+		OALFNDJNDDG.DIONIKCMPJC(GDPBKBOIBCL.AiClientPath, OLNJLCGMCGL: false);
+		ADNKIEPOOHB.MALGGOMFLCA();
+		AEOCFNMHAGH.NIJCKENBIHJ();
+	}
+
+	public void GMLIDEGFIOM(fix64 PHLIBECGKMO, fix64 FFABEPFMOEI)
+	{
+		JFMNGAPPBFD(PHLIBECGKMO.AEGDKGKFIEC(), FFABEPFMOEI.AEGDKGKFIEC());
+	}
+
+	private void JFMNGAPPBFD(float PHLIBECGKMO, float FFABEPFMOEI)
+	{
+		if (!ADNKIEPOOHB.BBOLBCGGAHP() || !OALFNDJNDDG.GHJAMLFPGLG)
+		{
+			OALFNDJNDDG.CNCKCEPLBHP();
+			return;
+		}
+		if (!ADNKIEPOOHB.GOJMNEIEKAI(out var MNGAKMELDDN))
+		{
+			PLKFJDHMDAN();
+			return;
+		}
+		KGNLDBENGNH lCHEENAAGGA = ((!ADNKIEPOOHB.OJOMHNJJACP) ? KGNLDBENGNH.UseAngle : (KGNLDBENGNH.UseAngle | KGNLDBENGNH.ReverseAngle));
+		if (ADNKIEPOOHB.AGLBMBJNJCD())
+		{
+			ADNKIEPOOHB.KOIKGHPHIAP();
+			if (HJCAFGKFLLJ(OALFNDJNDDG.OPFPDBCICDN(), MNGAKMELDDN, FDNLALKOJBP: true))
+			{
+				OALFNDJNDDG.EDIEEOPCNLN(MNGAKMELDDN, NGFAJNGIJAP: true, KGNLDBENGNH.None);
+				if (ADNKIEPOOHB.GAPJIJDOPFN())
+				{
+					PLKFJDHMDAN();
+					return;
+				}
+			}
+			ADNKIEPOOHB.GOJMNEIEKAI(out MNGAKMELDDN);
+		}
+		float pHLIBECGKMO = Mathf.Max(PHLIBECGKMO, 1f / 120f);
+		var (oMFJJHKHKNC, flag) = IEGMLMLNJLD(OALFNDJNDDG.OPFPDBCICDN(), MNGAKMELDDN, pHLIBECGKMO);
+		if (ADNKIEPOOHB.NKONDDAPKKG)
+		{
+			OALFNDJNDDG.EDIEEOPCNLN(MNGAKMELDDN, NGFAJNGIJAP: true, lCHEENAAGGA, ADNKIEPOOHB.FFKEHCCBLCE);
+		}
+		else
+		{
+			OALFNDJNDDG.EDIEEOPCNLN(oMFJJHKHKNC, NGFAJNGIJAP: false, lCHEENAAGGA);
+		}
+		if (!flag)
+		{
+			OALFNDJNDDG.HEAILOJDAJA();
+		}
+		else if (!ADNKIEPOOHB.GAPJIJDOPFN())
+		{
+			ADNKIEPOOHB.KOIKGHPHIAP();
+		}
+		else
+		{
+			PLKFJDHMDAN();
+		}
+	}
+
+	private bool HJCAFGKFLLJ(Vector3 BLDENLPOKIM, Vector3 AFEANGCIHIP, bool FDNLALKOJBP)
+	{
+		Vector3 vector = BLDENLPOKIM;
+		float num = AFEANGCIHIP.x - vector.x;
+		float num2 = AFEANGCIHIP.z - vector.z;
+		float num3 = num * num + num2 * num2;
+		if (!((num3 > 3f) & FDNLALKOJBP))
+		{
+			return num3 <= 0.002f;
+		}
+		return true;
+	}
+}

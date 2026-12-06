@@ -1,0 +1,24 @@
+public interface CLLPPPOHJCM
+{
+	NDFEHLFMKEE NDFEHLFMKEE { get; }
+
+	FEAOJHGABFL DLDBBPBFGFI { get; }
+
+	uint MCGAGLHLLPG { get; }
+
+	uint GKJNNOMCFBD { get; }
+
+	int FOJAPDMNOAP { get; }
+
+	long OLGAMPAGFCE { get; }
+
+	OMHLKPAOINB AEMIODFJKKJ { get; }
+
+	MLGCBFDMNPA IMGJCKONECM { get; }
+
+	void DPFICIBAILK(OMHLKPAOINB FPGEFLMBLHH);
+
+	void BJEFENMMFLC(bool JMIBAFKJDJF);
+
+	void DHBMJMFFEKP();
+}

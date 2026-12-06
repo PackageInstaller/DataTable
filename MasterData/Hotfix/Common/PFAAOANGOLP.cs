@@ -1,0 +1,12 @@
+public struct PFAAOANGOLP
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG PMHIJOOBHAH;
+
+	public uint DFOLEFDMAFK;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public uint FPCODLJMGNJ;
+}

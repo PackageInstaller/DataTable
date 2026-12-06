@@ -1,0 +1,53 @@
+using UnityEngine;
+
+public static class POGMILHEAEN
+{
+	public static Vector4 MLNJGKMCFLH(Quaternion POBNEHJCFBH)
+	{
+		return new Vector4(POBNEHJCFBH.x, POBNEHJCFBH.y, POBNEHJCFBH.z, POBNEHJCFBH.w);
+	}
+
+	public static Quaternion CIGFDBEHCKJ(Vector4 FEHOCNAHJDJ)
+	{
+		return new Quaternion(FEHOCNAHJDJ.x, FEHOCNAHJDJ.y, FEHOCNAHJDJ.z, FEHOCNAHJDJ.w);
+	}
+
+	public static (bool, bool) OHIOAPBFKLL(uint IHCHOJFOAAJ, GEOBAEMHBHB BBCKNKNFPCK, PJMCJFAEDFP MCFCFONAKIL)
+	{
+		GAAJGCNDHEC gAAJGCNDHEC = BBCKNKNFPCK.EBBJKAIHLHO(IHCHOJFOAAJ);
+		(bool, bool) result = (false, false);
+		NCNLJOAEJGK nCNLJOAEJGK = null;
+		for (int i = 0; i < gAAJGCNDHEC.LLKEKCFKIME.Length; i++)
+		{
+			NCNLJOAEJGK nCNLJOAEJGK2 = MCFCFONAKIL.EFNOKNLJFLE(gAAJGCNDHEC.LLKEKCFKIME[i].BMIIGAFHLBN);
+			if (nCNLJOAEJGK == null)
+			{
+				nCNLJOAEJGK = nCNLJOAEJGK2;
+				continue;
+			}
+			if (nCNLJOAEJGK.HMAFMFPMMAA == nCNLJOAEJGK2.HMAFMFPMMAA)
+			{
+				result.Item1 = true;
+			}
+			if (nCNLJOAEJGK.PDJKLHDPGMC == nCNLJOAEJGK2.PDJKLHDPGMC)
+			{
+				result.Item2 = true;
+			}
+		}
+		return result;
+	}
+
+	public static float DGEICGGDEBH(NCNLJOAEJGK AHPBDLGGLLM, HCEJBJJELAC IODBNOAGLBD)
+	{
+		if (IODBNOAGLBD.PNHJJGEINKO(AHPBDLGGLLM.GPNEDNDNELJ, out var PDDNCBMGJHJ))
+		{
+			return AHPBDLGGLLM.KLCPEBDGJAM.AEGDKGKFIEC() + PDDNCBMGJHJ.KLCPEBDGJAM;
+		}
+		return AHPBDLGGLLM.KLCPEBDGJAM.AEGDKGKFIEC();
+	}
+
+	public static Quaternion PPPEIPKHKAL(Vector3 NHLPKFFGLCK)
+	{
+		return Quaternion.Euler(NHLPKFFGLCK);
+	}
+}

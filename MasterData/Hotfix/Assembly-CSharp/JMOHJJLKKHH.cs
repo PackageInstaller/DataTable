@@ -1,0 +1,16 @@
+using UnityEngine;
+
+public struct JMOHJJLKKHH(Vector2 ACCPPFCJFKG) : HAJKBPMKPKJ
+{
+	public Vector2 NLNIOFKGBOH = ACCPPFCJFKG.normalized;
+
+	public bool AGLNCOHJFDO(NOIBENINIII GEEIOAEFEIG)
+	{
+		return true;
+	}
+
+	public void ANAKHIOHHFB(NOIBENINIII GEEIOAEFEIG)
+	{
+		GEEIOAEFEIG.HPMHAMDGPII.JMPFMEIHELG.NDAOGGFFPGD("InputForwardKey", NLNIOFKGBOH);
+	}
+}

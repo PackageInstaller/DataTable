@@ -1,0 +1,3 @@
+internal interface PDKLMDNLIDK : GBGKODMIKAO
+{
+}

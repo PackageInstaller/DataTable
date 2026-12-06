@@ -1,0 +1,34 @@
+public struct KOLMNDELMOE
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public bool CMDCHMKIDID;
+
+	public bool OEDGKBKECOE;
+
+	public int CLJJIDGHBCL;
+
+	public int GEKMMEBMFBK;
+
+	public int PJLJKCCOFDD;
+
+	public int HLPANACEJAF;
+
+	public int MFDKBPKIJAL;
+
+	public OGLGGHCHOLG ICJIKGHPOAM;
+
+	public OGLGGHCHOLG LCHKOKDDCON;
+
+	public OGLGGHCHOLG MFMPPOBHMNP;
+
+	public OGLGGHCHOLG LGEIIAFADBE;
+
+	public int GNDAPOIPDEJ;
+
+	public int AAECLICOGFC;
+
+	public OGLGGHCHOLG LDBBBGHINLJ;
+
+	public (uint, bool) BDOFBOJANFD;
+}

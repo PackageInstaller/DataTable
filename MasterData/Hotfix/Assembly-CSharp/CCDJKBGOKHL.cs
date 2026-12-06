@@ -1,0 +1,9 @@
+public abstract class CCDJKBGOKHL : PFAFCNHKGDB
+{
+	protected readonly EECGILIAIAN OJMGDPAPKNL;
+
+	protected CCDJKBGOKHL(EECGILIAIAN FBDAJJHBKAD)
+	{
+		OJMGDPAPKNL = FBDAJJHBKAD;
+	}
+}

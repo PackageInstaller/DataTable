@@ -1,0 +1,8 @@
+public struct GGENAEGOIOF
+{
+	public int MAIBJGKKCIH;
+
+	public OGLGGHCHOLG IGPLEAAIGPF;
+
+	public OGLGGHCHOLG CEJEACMKHHL;
+}

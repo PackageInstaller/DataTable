@@ -1,0 +1,56 @@
+internal sealed class OINFJHDILFD
+{
+	private struct DKHPKFFLIML
+	{
+		public PDDLFIBHKNE HPJHGCMDJAB;
+
+		public uint BJHIGAPDGBP;
+
+		public bool DNKINNAGKKE;
+	}
+
+	private const string OBMPCABEPHF = "[VolumeTrigger]";
+
+	private readonly DKHPKFFLIML[] ALLNKAFIAPN = new DKHPKFFLIML[16];
+
+	private int NKECONKLHPB;
+
+	internal void NIJCKENBIHJ()
+	{
+		NKECONKLHPB = 0;
+	}
+
+	internal bool KGCAKNEOCGF(PDDLFIBHKNE KAAFGNGLFGL, uint IHCHOJFOAAJ, bool IMBDBDFDNLH)
+	{
+		if (NKECONKLHPB >= ALLNKAFIAPN.Length)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("[VolumeTrigger] pending op full: cap={0} kind={1} id={2}", ALLNKAFIAPN.Length, (byte)KAAFGNGLFGL, IHCHOJFOAAJ);
+			return false;
+		}
+		ALLNKAFIAPN[NKECONKLHPB].HPJHGCMDJAB = KAAFGNGLFGL;
+		ALLNKAFIAPN[NKECONKLHPB].BJHIGAPDGBP = IHCHOJFOAAJ;
+		ALLNKAFIAPN[NKECONKLHPB].DNKINNAGKKE = IMBDBDFDNLH;
+		NKECONKLHPB++;
+		return true;
+	}
+
+	internal void KHHAIAPMDAF(OABCCAIDJJH DCNCKLOKFJM)
+	{
+		for (int i = 0; i < NKECONKLHPB; i++)
+		{
+			switch (ALLNKAFIAPN[i].HPJHGCMDJAB)
+			{
+			case PDDLFIBHKNE.TriggerEnabled:
+				DCNCKLOKFJM.GIPBJLHJPOO(ALLNKAFIAPN[i].BJHIGAPDGBP, ALLNKAFIAPN[i].DNKINNAGKKE);
+				break;
+			case PDDLFIBHKNE.GroupEnabled:
+				DCNCKLOKFJM.DKACHJPFHAJ(ALLNKAFIAPN[i].BJHIGAPDGBP, ALLNKAFIAPN[i].DNKINNAGKKE);
+				break;
+			case PDDLFIBHKNE.ResetState:
+				DCNCKLOKFJM.LJHKKCHDILE(ALLNKAFIAPN[i].BJHIGAPDGBP);
+				break;
+			}
+		}
+		NKECONKLHPB = 0;
+	}
+}

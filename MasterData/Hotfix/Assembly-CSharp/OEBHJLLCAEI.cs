@@ -1,0 +1,182 @@
+using System;
+using System.Collections.Generic;
+using CommonFrameWork;
+using Cysharp.Threading.Tasks;
+using GF2.UI;
+using SuperScrollView;
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class OEBHJLLCAEI : global::ONKMKGKDLOA<object>
+{
+	private List<LCNDODPFMJK> FPIPJDPFHGF = new List<LCNDODPFMJK>();
+
+	private Action<uint> LFPKAMKDNLC;
+
+	private uint LPEFLBMALMK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private SuperGridScrollerController JBOBDDPIHMG;
+
+	private void GIJKHKOKNJF()
+	{
+		JBOBDDPIHMG.FNDPOPNPFMI = null;
+		JBOBDDPIHMG.PLPAJEHLGFB = null;
+	}
+
+	private void BBAHFHJFANH()
+	{
+		List<LoopGridViewItem> list = JBOBDDPIHMG.MPMPDFCPKKC();
+		for (int i = 0; i < list.Count; i++)
+		{
+			LoopGridViewItem loopGridViewItem = list.get_Item(i);
+			if (loopGridViewItem.GHBBPPICJHA)
+			{
+				IBKHNIKNMJB(loopGridViewItem.CKBCDPFIMLH, loopGridViewItem);
+			}
+		}
+	}
+
+	public void BIAOPJMJOEO(Action<uint> JJKNCOLEFOO)
+	{
+		LFPKAMKDNLC = JJKNCOLEFOO;
+	}
+
+	protected override UniTask ABFGFMNBKDO()
+	{
+		JBOBDDPIHMG.FHFAPLPACHG(FPIPJDPFHGF.Count);
+		JBOBDDPIHMG.OOBMAFNFHCM();
+		return base.ABFGFMNBKDO();
+	}
+
+	private void OMIFGEONOBE(uint IHCHOJFOAAJ)
+	{
+		LPEFLBMALMK = IHCHOJFOAAJ;
+		BBAHFHJFANH();
+		LFPKAMKDNLC?.Invoke(LPEFLBMALMK);
+	}
+
+	private void BAPLPIKFMKH()
+	{
+		JBOBDDPIHMG.FNDPOPNPFMI = KFPHNKPNIPP;
+		JBOBDDPIHMG.PLPAJEHLGFB = IBKHNIKNMJB;
+	}
+
+	public OEBHJLLCAEI(Transform IIHMKDNGOAA)
+		: base(IIHMKDNGOAA as RectTransform, (KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF)null)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		BAPLPIKFMKH();
+		LPEFLBMALMK = Singleton<AccountNetCmdHandler>.Instance.LICNPMADMLO.MDEGFOMNGGA;
+		FPIPJDPFHGF.Clear();
+		List<LCNDODPFMJK> list = LKPKEOCIFAI.PGCEGBCHNLE.GetList();
+		for (int i = 0; i < list.Count; i++)
+		{
+			LCNDODPFMJK lCNDODPFMJK = list.get_Item(i);
+			bool flag = HOMJKCMHFCE.LCKCNCHCODK(lCNDODPFMJK.BJHIGAPDGBP, HOMJKCMHFCE.AMIMOHLAOML.IdcardTitle);
+			if (lCNDODPFMJK.DJKLINDEHIN != 0 && flag && LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(lCNDODPFMJK.IHCHOJFOAAJ) != null && (Singleton<AccountNetCmdHandler>.Instance.BPBIPLODGKL() != 0L || lCNDODPFMJK.IHCHOJFOAAJ != GMDHDIBKINA.KFCEBCGFPNH) && (Singleton<BJMKLHLNMJL>.Instance.PPBIMILGHKG(lCNDODPFMJK.IHCHOJFOAAJ) || lCNDODPFMJK.BDOACHPHOKE != 1))
+			{
+				FPIPJDPFHGF.Add(lCNDODPFMJK);
+			}
+		}
+		FPIPJDPFHGF.Sort(JDFJOKBIIHK);
+	}
+
+	private int JDFJOKBIIHK(LCNDODPFMJK EPKAPFGDHLC, LCNDODPFMJK JEOBKKJDPFE)
+	{
+		if (EPKAPFGDHLC.HDLBLNMJEIF == 9999 && JEOBKKJDPFE.HDLBLNMJEIF != 9999)
+		{
+			return -1;
+		}
+		if (EPKAPFGDHLC.HDLBLNMJEIF != 9999 && JEOBKKJDPFE.HDLBLNMJEIF == 9999)
+		{
+			return 1;
+		}
+		uint num = Singleton<AccountNetCmdHandler>.Instance.LICNPMADMLO.MDEGFOMNGGA;
+		if (EPKAPFGDHLC.IHCHOJFOAAJ == num && JEOBKKJDPFE.IHCHOJFOAAJ != num)
+		{
+			return -1;
+		}
+		if (EPKAPFGDHLC.IHCHOJFOAAJ != num && JEOBKKJDPFE.IHCHOJFOAAJ == num)
+		{
+			return 1;
+		}
+		if (Singleton<BJMKLHLNMJL>.Instance.AILEGKEGMIP(37u, EPKAPFGDHLC.IHCHOJFOAAJ) && !Singleton<BJMKLHLNMJL>.Instance.AILEGKEGMIP(37u, JEOBKKJDPFE.IHCHOJFOAAJ))
+		{
+			return -1;
+		}
+		if (!Singleton<BJMKLHLNMJL>.Instance.AILEGKEGMIP(37u, EPKAPFGDHLC.IHCHOJFOAAJ) && Singleton<BJMKLHLNMJL>.Instance.AILEGKEGMIP(37u, JEOBKKJDPFE.IHCHOJFOAAJ))
+		{
+			return 1;
+		}
+		bool flag = !Singleton<BJMKLHLNMJL>.Instance.PPBIMILGHKG(EPKAPFGDHLC.IHCHOJFOAAJ);
+		bool flag2 = !Singleton<BJMKLHLNMJL>.Instance.PPBIMILGHKG(JEOBKKJDPFE.IHCHOJFOAAJ);
+		if (!flag & flag2)
+		{
+			return -1;
+		}
+		if (flag && !flag2)
+		{
+			return 1;
+		}
+		return -EPKAPFGDHLC.HDLBLNMJEIF.CompareTo(JEOBKKJDPFE.HDLBLNMJEIF);
+	}
+
+	protected override UniTask HAPIHHEIADM()
+	{
+		return base.HAPIHHEIADM();
+	}
+
+	public override void OOBMAFNFHCM()
+	{
+		base.OOBMAFNFHCM();
+		JBOBDDPIHMG.OOBMAFNFHCM();
+	}
+
+	private void IBKHNIKNMJB(int JFDBEBMJNEE, LoopGridViewItem OIAPNLFMIFI)
+	{
+		if (OIAPNLFMIFI.DMLAAAJAFLL is FAPGOKAKJBE fAPGOKAKJBE)
+		{
+			LCNDODPFMJK lCNDODPFMJK = FPIPJDPFHGF.get_Item(JFDBEBMJNEE);
+			fAPGOKAKJBE.PKBKGFGNFBL(JFDBEBMJNEE, lCNDODPFMJK.IHCHOJFOAAJ);
+			fAPGOKAKJBE.BMCMCIJOKPP(lCNDODPFMJK.IHCHOJFOAAJ == Singleton<AccountNetCmdHandler>.Instance.LICNPMADMLO.MDEGFOMNGGA);
+			fAPGOKAKJBE.OKDGDDLGOAH(!Singleton<BJMKLHLNMJL>.Instance.PPBIMILGHKG(lCNDODPFMJK.IHCHOJFOAAJ));
+			fAPGOKAKJBE.LIECKMJFODD(Singleton<BJMKLHLNMJL>.Instance.AILEGKEGMIP(37u, lCNDODPFMJK.IHCHOJFOAAJ));
+			fAPGOKAKJBE.AEODKCAPBCM(lCNDODPFMJK.IHCHOJFOAAJ != LPEFLBMALMK);
+		}
+	}
+
+	public uint BGMAJOGGFJI()
+	{
+		return LPEFLBMALMK;
+	}
+
+	protected override void IBFLLHDMMKE()
+	{
+		GIJKHKOKNJF();
+		base.IBFLLHDMMKE();
+	}
+
+	private void KFPHNKPNIPP(LoopGridViewItem OIAPNLFMIFI)
+	{
+		FAPGOKAKJBE fAPGOKAKJBE = new FAPGOKAKJBE();
+		fAPGOKAKJBE.IHCMPIEOCKE(OIAPNLFMIFI.HEBBAPGFALO);
+		fAPGOKAKJBE.BIAOPJMJOEO(CFHIPHDPNFF);
+		OIAPNLFMIFI.DMLAAAJAFLL = fAPGOKAKJBE;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JBOBDDPIHMG = EBPOFLJGDIC.GMBACJEEACH<SuperGridScrollerController>("mScroll_Content");
+	}
+
+	private void CFHIPHDPNFF(int JFDBEBMJNEE)
+	{
+		OMIFGEONOBE(FPIPJDPFHGF.get_Item(JFDBEBMJNEE).IHCHOJFOAAJ);
+	}
+}

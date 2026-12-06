@@ -1,0 +1,34 @@
+using System.Collections.Generic;
+
+public class AOLFEMLJIDE
+{
+	public uint GJJKJBNCPDK;
+
+	public uint OBPANELPFPI;
+
+	public List<JACLJJCBFKK> EIFBEBIFELO = new List<JACLJJCBFKK>();
+
+	public List<NBGFAFICHPM> NPADOJPIPLM = new List<NBGFAFICHPM>();
+
+	public AOLFEMLJIDE HMGMAPBKMEP()
+	{
+		AOLFEMLJIDE aOLFEMLJIDE = new AOLFEMLJIDE();
+		aOLFEMLJIDE.GJJKJBNCPDK = GJJKJBNCPDK;
+		aOLFEMLJIDE.OBPANELPFPI = OBPANELPFPI;
+		List<JACLJJCBFKK> list = new List<JACLJJCBFKK>();
+		foreach (JACLJJCBFKK item3 in EIFBEBIFELO)
+		{
+			JACLJJCBFKK item = new JACLJJCBFKK(item3.CMIJCFHPPEM, item3.DFAPJMAHEKF, item3.BDGFOHHAONG, item3.OOCIJJKLLCI);
+			list.Add(item);
+		}
+		aOLFEMLJIDE.EIFBEBIFELO = list;
+		List<NBGFAFICHPM> list2 = new List<NBGFAFICHPM>();
+		foreach (NBGFAFICHPM item4 in NPADOJPIPLM)
+		{
+			NBGFAFICHPM item2 = new NBGFAFICHPM(item4.HOPNIEACGGL, item4.CLAODKOENFB, item4.GLPNFCLJLKI);
+			list2.Add(item2);
+		}
+		aOLFEMLJIDE.NPADOJPIPLM = list2;
+		return aOLFEMLJIDE;
+	}
+}

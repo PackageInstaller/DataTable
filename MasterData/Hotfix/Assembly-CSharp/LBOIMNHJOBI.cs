@@ -1,0 +1,78 @@
+using System.Collections.Generic;
+
+public interface LBOIMNHJOBI
+{
+	RolePublicCmdData PHJFFOIIDNC { get; }
+
+	ulong FMMHLGLPKKM { get; }
+
+	string MOLMKCBPIAH { get; }
+
+	string IOAGMPDHOMG { get; }
+
+	uint CBLHHMLLKCE { get; }
+
+	uint LDGIGHCJCIM { get; }
+
+	CKAPHICAFCE FNECFFMCLPM { get; }
+
+	string PDHMHNHKIIP { get; }
+
+	uint GDCAAELMKBE { get; }
+
+	uint KAPPEHLAOFG { get; }
+
+	uint JPLFICLMBEM { get; }
+
+	uint HLCEPNJOOLH { get; }
+
+	uint MDEGFOMNGGA { get; }
+
+	uint CKENMDODMMH { get; }
+
+	uint IBNKKCGBOPB { get; }
+
+	bool PCAAEPIJLKM { get; }
+
+	string HGFOGNLENJN { get; }
+
+	bool AHFJCBLPJPO { get; }
+
+	bool DJECHDFKDDJ { get; }
+
+	string EIADDNIJOLC { get; }
+
+	string AEHFGJIIJBL { get; }
+
+	bool COLCLFFJDDI { get; }
+
+	bool GJKJMMODDDK { get; }
+
+	bool KAJBGFOCNPL { get; }
+
+	bool DDNEBKNOAPK { get; }
+
+	IList<JNGHCLDEGDI> EAIDKDPDABO { get; }
+
+	IList<FAKAOGGEFPN.CGIHJFDIONO.BCMCNDKBOEL> FHGJBNACENE { get; }
+
+	uint PIDFDNPCHCP { get; }
+
+	uint DKNDMDDOHPM { get; }
+
+	PHJELCIFNDC JDEBICIIAIO(int MFKPKHGPOCK);
+
+	FJMDJCBCFCA HFAKCLMDCIN(int MFKPKHGPOCK);
+
+	FAMJDPHBNPO KJLNPLELJAC(int MFKPKHGPOCK);
+
+	GKEGLFLELBK LLGEIAAGBNG(int MFKPKHGPOCK);
+
+	bool FBNAMMNFHBP(AJBHPEIJADP PAPJDGEPNMB);
+
+	MNCGBMBKFPH HBMIDADAPBN(int MFKPKHGPOCK);
+
+	GANMEJNIFLK DLPLGCANAKN(int MFKPKHGPOCK);
+
+	HEPGNBJCPGC LLFIKECILFJ(int MFKPKHGPOCK);
+}

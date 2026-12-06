@@ -1,0 +1,8 @@
+public struct MLCFBHCIGGH(uint MKCJOCBBDMM, uint EJBJBIGCNKB)
+{
+	public uint EJBJBIGCNKB = EJBJBIGCNKB;
+
+	public uint MKCJOCBBDMM = MKCJOCBBDMM;
+
+	public static MLCFBHCIGGH KFEPNBEHGIC;
+}

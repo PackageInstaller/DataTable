@@ -1,0 +1,26 @@
+public struct PHPHLHOFJKP
+{
+	public int MDLJCPCEJCM;
+
+	public int DMDHHKAKIGL;
+
+	public MAJHKFJDPAL GCEFGDNKIKN;
+
+	public bool CFACBHFGIJJ;
+
+	public int KFCEFKMCFDM;
+
+	public static PHPHLHOFJKP KAHLDGPEBDM((int x, int z) AGPMMBKHGCL)
+	{
+		return KAHLDGPEBDM(AGPMMBKHGCL.x, AGPMMBKHGCL.z);
+	}
+
+	public static PHPHLHOFJKP KAHLDGPEBDM(int MDLJCPCEJCM, int DMDHHKAKIGL)
+	{
+		return new PHPHLHOFJKP
+		{
+			MDLJCPCEJCM = MDLJCPCEJCM,
+			DMDHHKAKIGL = DMDHHKAKIGL
+		};
+	}
+}

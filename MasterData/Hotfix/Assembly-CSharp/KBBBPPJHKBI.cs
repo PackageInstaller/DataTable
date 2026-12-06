@@ -1,0 +1,6 @@
+public interface KBBBPPJHKBI
+{
+	void IOPJNKHJBHE(bool DOPNDNCHIAB);
+
+	NOBKLELMNGC EDMKADCEENG();
+}

@@ -1,0 +1,14 @@
+public interface BGFFHGHANBG
+{
+	LGKMAACCKOO LDDHHGFEBBI { get; }
+
+	void BKDPAKFIPOM(uint BCIMOPDJDME);
+
+	bool AMHBNNOJAAP(uint BCIMOPDJDME);
+
+	int CJNNEMJJOFE();
+
+	bool AMHBNNOJAAP();
+
+	void BKDPAKFIPOM();
+}

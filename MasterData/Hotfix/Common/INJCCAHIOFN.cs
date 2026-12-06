@@ -1,0 +1,4 @@
+public struct INJCCAHIOFN
+{
+	public OGLGGHCHOLG PEIMNEINELE;
+}

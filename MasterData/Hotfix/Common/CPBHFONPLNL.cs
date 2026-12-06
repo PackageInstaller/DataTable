@@ -1,0 +1,12 @@
+public struct CPBHFONPLNL
+{
+	public CDANOCKKMAJ NDLNINNCHLP;
+
+	public uint BMIIGAFHLBN;
+
+	public uint KCEAIEALGNN;
+
+	public OGLGGHCHOLG NBCMJLEKOON;
+
+	public OGLGGHCHOLG IPNEDIELJCP;
+}

@@ -1,0 +1,1069 @@
+[
+  {
+    "1": 1,
+    "2": "升级类",
+    "3": "全角色一键6星",
+    "4": "ReachCounter@200@1@[10184,1,1,0]|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1013@1|SendItem@1033@1|SendItem@1034@1|SendItem@1035@1|SendItem@1036@1|SendItem@1038@1|GunGradeUp@1001@6|GunGradeUp@1008@6|GunGradeUp@1009@6|GunGradeUp@1015@6|GunGradeUp@1017@6|GunGradeUp@1021@6|GunGradeUp@1022@6|GunGradeUp@1024@6|GunGradeUp@1025@6|GunGradeUp1029@6|GunGradeUp@1026@6|GunGradeUp@1027@6|GunGradeUp@1028@6|GunGradeUp@1032@6|GunGradeUp@1013@6|GunGradeUp@1033@6|GunGradeUp@1034@6|GunGradeUp@1035@6|GunGradeUp@1036@6|GunGradeUp@1038@6"
+  },
+  {
+    "1": 2,
+    "2": "发道具类",
+    "3": "发金币10000000",
+    "4": "SendItem@2@10000000"
+  },
+  {
+    "1": 3,
+    "2": "发道具类",
+    "3": "发晶条10000000",
+    "4": "SendItem@1@10000000"
+  },
+  {
+    "1": 4,
+    "2": "升级类",
+    "3": "指挥官一键升到30级",
+    "4": "SetLevelExp@30"
+  },
+  {
+    "1": 5,
+    "2": "升级类",
+    "3": "指挥官一键升到60级",
+    "4": "SetLevelExp@60"
+  },
+  {
+    "1": 6,
+    "2": "系统测试",
+    "3": "一键开暗行",
+    "4": "ReachCounter@200@1@[10106,1,1,0]"
+  },
+  {
+    "1": 7,
+    "2": "系统测试",
+    "3": "一键开PVP",
+    "4": "ReachCounter@200@1@[10210,1,1,0]"
+  },
+  {
+    "1": 8,
+    "2": "解锁类",
+    "3": "档案室-剧情解锁测试",
+    "5": "UnlockRecordroomPlot@1010110|UnlockRecordroomPlot@1018101|UnlockRecordroomPlot@1010111|UnlockRecordroomPlot@1010211|UnlockRecordroomPlot@1010231|UnlockRecordroomPlot@1010311"
+  },
+  {
+    "1": 9,
+    "2": "解锁类",
+    "3": "档案室-插画解锁测试",
+    "5": "UnlockRecordroomCG@1018101|UnlockRecordroomCG@1018301|"
+  },
+  {
+    "1": 10,
+    "2": "升级类",
+    "3": "全角色一键满天赋",
+    "4": "SetLevelExp@30|ReachCounter@200@1@[10184,1,1,0]|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|TalentRecursiveTree@1001@1001010001|TalentRecursiveTree@1008@1002010001|TalentRecursiveTree@1009@1003010001|TalentRecursiveTree@1015@1004010001|TalentRecursiveTree@1017@1005010001|TalentRecursiveTree@1021@1009010001|TalentRecursiveTree@1022@1006010001|TalentRecursiveTree@1024@1010010001|TalentRecursiveTree@1025@1011010001|TalentRecursiveTree@1029@1015010001|TalentRecursiveTree@1026@1012010001|TalentRecursiveTree@1027@1013010001|TalentRecursiveTree@1028@1014010001|TalentRecursiveTree@1032@1016010001|TalentRecursiveTree@1001@1001010002|TalentRecursiveTree@1008@1002010002|TalentRecursiveTree@1009@1003010002|TalentRecursiveTree@1015@1004010002|TalentRecursiveTree@1017@1005010002|TalentRecursiveTree@1021@1009010002|TalentRecursiveTree@1022@1006010002|TalentRecursiveTree@1024@1010010002|TalentRecursiveTree@1025@1011010002|TalentRecursiveTree@1029@1015010002|TalentRecursiveTree@1026@1012010002|TalentRecursiveTree@1027@1013010002|TalentRecursiveTree@1028@1014010002|TalentRecursiveTree@1032@1016010002|TalentRecursiveTree@1001@1001010003|TalentRecursiveTree@1008@1002010003|TalentRecursiveTree@1009@1003010003|TalentRecursiveTree@1015@1004010003|TalentRecursiveTree@1017@1005010003|TalentRecursiveTree@1021@1009010003|TalentRecursiveTree@1022@1006010003|TalentRecursiveTree@1024@1010010003|TalentRecursiveTree@1025@1011010003|TalentRecursiveTree@1029@1015010003|TalentRecursiveTree@1026@1012010003|TalentRecursiveTree@1027@1013010003|TalentRecursiveTree@1028@1014010003|TalentRecursiveTree@1032@1016010003"
+  },
+  {
+    "1": 11,
+    "2": "系统测试",
+    "3": "教学本解锁(废弃)",
+    "4": "ReachCounter@200@1@[10110,1,1,0]"
+  },
+  {
+    "1": 12,
+    "2": "系统测试",
+    "3": "第一章",
+    "4": "ReachCounter@200@1@[10110,1,1,0]|SimCombatRecursiveTutorial@40126|ReachCounter@200@1@[40121,1,1,0]|ReachCounter@200@1@[40122,1,1,0]|ReachCounter@200@1@[40123,1,1,0]|ReachCounter@200@1@[40124,1,1,0]|ReachCounter@200@1@[40125,1,1,0]|ReachCounter@200@1@[40126,1,1,0]"
+  },
+  {
+    "1": 13,
+    "2": "系统测试",
+    "3": "第二章",
+    "4": "ReachCounter@200@1@[10110,1,1,0]|SimCombatRecursiveTutorial@40112"
+  },
+  {
+    "1": 14,
+    "2": "系统测试",
+    "3": "第三章+解谜本解锁",
+    "4": "ReachCounter@200@1@[10110,1,1,0]|SimCombatRecursiveTutorial@40133"
+  },
+  {
+    "1": 15,
+    "2": "系统测试",
+    "3": "解谜本全过",
+    "4": "ReachCounter@200@1@[10110,1,1,0]|SimCombatRecursiveTutorial@40133|SimCombatRecursiveTutorial@40213|SimCombatRecursiveTutorial@40223|SimCombatRecursiveTutorial@40233|SimCombatRecursiveTutorial@40253"
+  },
+  {
+    "1": 16,
+    "2": "一键类",
+    "3": "全解锁(full|character|test)",
+    "4": "UpdateAge@{\"data\":18}|SetLevelExp@60|UnlockAllSystem|StoryRecursiveFinished|ChapterRecursiveFinished|SkipTutorialGroup|ReachCounter@200@1@[10110,1,1,-1]|ReachCounter@200@1@[10285,1,1,-1]|ReachCounter@200@1@[10310,1,1,-1]|ReachCounter@200@1@[10486,1,1,-1]|ReachCounter@200@1@[10510,1,1,-1]|ReachCounter@200@1@[10610,1,1,-1]|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1"
+  },
+  {
+    "1": 17,
+    "2": "升级类",
+    "3": "全角色一键5级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@5|CharacterLevelUp@2@5|CharacterLevelUp@3@5|CharacterLevelUp@4@5|CharacterLevelUp@5@5|CharacterLevelUp@6@5|CharacterLevelUp@7@5|CharacterLevelUp@8@5|CharacterLevelUp@9@5|CharacterLevelUp@10@5|CharacterLevelUp@11@5|CharacterLevelUp@12@5|CharacterLevelUp@13@5|CharacterLevelUp@14@5|CharacterLevelUp@15@5|CharacterLevelUp@16@5|CharacterLevelUp@18@5|CharacterLevelUp@19@5|CharacterLevelUp@20@5|CharacterLevelUp@21@5|CharacterLevelUp@22@5|CharacterLevelUp@23@5|CharacterLevelUp@24@5|CharacterLevelUp@25@5|CharacterLevelUp@26@5|CharacterLevelUp@27@5|CharacterLevelUp@28@5|CharacterLevelUp@29@5|CharacterLevelUp@30@5|CharacterLevelUp@31@5|CharacterLevelUp@32@5|CharacterLevelUp@33@5|CharacterLevelUp@34@5|CharacterLevelUp@35@5|CharacterLevelUp@36@5|CharacterLevelUp@37@5|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@5|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@5|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@5|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@5|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@5|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@5|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@5"
+  },
+  {
+    "1": 18,
+    "2": "升级类",
+    "3": "全角色一键6级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@6|CharacterLevelUp@2@6|CharacterLevelUp@3@6|CharacterLevelUp@4@6|CharacterLevelUp@5@6|CharacterLevelUp@6@6|CharacterLevelUp@7@6|CharacterLevelUp@8@6|CharacterLevelUp@9@6|CharacterLevelUp@10@6|CharacterLevelUp@11@6|CharacterLevelUp@12@6|CharacterLevelUp@13@6|CharacterLevelUp@14@6|CharacterLevelUp@15@6|CharacterLevelUp@16@6|CharacterLevelUp@18@6|CharacterLevelUp@19@6|CharacterLevelUp@20@6|CharacterLevelUp@21@6|CharacterLevelUp@22@6|CharacterLevelUp@23@6|CharacterLevelUp@24@6|CharacterLevelUp@25@6|CharacterLevelUp@26@6|CharacterLevelUp@27@6|CharacterLevelUp@28@6|CharacterLevelUp@29@6|CharacterLevelUp@30@6|CharacterLevelUp@31@6|CharacterLevelUp@32@6|CharacterLevelUp@33@6|CharacterLevelUp@34@6|CharacterLevelUp@35@6|CharacterLevelUp@36@6|CharacterLevelUp@37@6|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@6|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@6|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@6|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@6|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@6|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@6|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@6"
+  },
+  {
+    "1": 19,
+    "2": "升级类",
+    "3": "全角色一键10级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@10|CharacterLevelUp@2@10|CharacterLevelUp@3@10|CharacterLevelUp@4@10|CharacterLevelUp@5@10|CharacterLevelUp@6@10|CharacterLevelUp@7@10|CharacterLevelUp@8@10|CharacterLevelUp@9@10|CharacterLevelUp@10@10|CharacterLevelUp@11@10|CharacterLevelUp@12@10|CharacterLevelUp@13@10|CharacterLevelUp@14@10|CharacterLevelUp@15@10|CharacterLevelUp@16@10|CharacterLevelUp@18@10|CharacterLevelUp@19@10|CharacterLevelUp@20@10|CharacterLevelUp@21@10|CharacterLevelUp@22@10|CharacterLevelUp@23@10|CharacterLevelUp@24@10|CharacterLevelUp@25@10|CharacterLevelUp@26@10|CharacterLevelUp@27@10|CharacterLevelUp@28@10|CharacterLevelUp@29@10|CharacterLevelUp@30@10|CharacterLevelUp@31@10|CharacterLevelUp@32@10|CharacterLevelUp@33@10|CharacterLevelUp@34@10|CharacterLevelUp@35@10|CharacterLevelUp@36@10|CharacterLevelUp@37@10|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@10|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@10|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@10|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@10|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@10|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@10|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@10"
+  },
+  {
+    "1": 20,
+    "2": "升级类",
+    "3": "全角色一键15级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@15|CharacterLevelUp@2@15|CharacterLevelUp@3@15|CharacterLevelUp@4@15|CharacterLevelUp@5@15|CharacterLevelUp@6@15|CharacterLevelUp@7@15|CharacterLevelUp@8@15|CharacterLevelUp@9@15|CharacterLevelUp@10@15|CharacterLevelUp@11@15|CharacterLevelUp@12@15|CharacterLevelUp@13@15|CharacterLevelUp@14@15|CharacterLevelUp@15@15|CharacterLevelUp@16@15|CharacterLevelUp@18@15|CharacterLevelUp@19@15|CharacterLevelUp@20@15|CharacterLevelUp@21@15|CharacterLevelUp@22@15|CharacterLevelUp@23@15|CharacterLevelUp@24@15|CharacterLevelUp@25@15|CharacterLevelUp@26@15|CharacterLevelUp@27@15|CharacterLevelUp@28@15|CharacterLevelUp@29@15|CharacterLevelUp@30@15|CharacterLevelUp@31@15|CharacterLevelUp@32@15|CharacterLevelUp@33@15|CharacterLevelUp@34@15|CharacterLevelUp@35@15|CharacterLevelUp@36@15|CharacterLevelUp@37@15|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@15|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@15|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@15|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@15|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@15|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@15|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@15"
+  },
+  {
+    "1": 21,
+    "2": "升级类",
+    "3": "全角色一键20级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@20|CharacterLevelUp@2@20|CharacterLevelUp@3@20|CharacterLevelUp@4@20|CharacterLevelUp@5@20|CharacterLevelUp@6@20|CharacterLevelUp@7@20|CharacterLevelUp@8@20|CharacterLevelUp@9@20|CharacterLevelUp@10@20|CharacterLevelUp@11@20|CharacterLevelUp@12@20|CharacterLevelUp@13@20|CharacterLevelUp@14@20|CharacterLevelUp@15@20|CharacterLevelUp@16@20|CharacterLevelUp@18@20|CharacterLevelUp@19@20|CharacterLevelUp@20@20|CharacterLevelUp@21@20|CharacterLevelUp@22@20|CharacterLevelUp@23@20|CharacterLevelUp@24@20|CharacterLevelUp@25@20|CharacterLevelUp@26@20|CharacterLevelUp@27@20|CharacterLevelUp@28@20|CharacterLevelUp@29@20|CharacterLevelUp@30@20|CharacterLevelUp@31@20|CharacterLevelUp@32@20|CharacterLevelUp@33@20|CharacterLevelUp@34@20|CharacterLevelUp@35@20|CharacterLevelUp@36@20|CharacterLevelUp@37@20|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@20|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@20|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@20|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@20|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@20|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@20|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@20"
+  },
+  {
+    "1": 22,
+    "2": "升级类",
+    "3": "全角色一键25级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@25|CharacterLevelUp@2@25|CharacterLevelUp@3@25|CharacterLevelUp@4@25|CharacterLevelUp@5@25|CharacterLevelUp@6@25|CharacterLevelUp@7@25|CharacterLevelUp@8@25|CharacterLevelUp@9@25|CharacterLevelUp@10@25|CharacterLevelUp@11@25|CharacterLevelUp@12@25|CharacterLevelUp@13@25|CharacterLevelUp@14@25|CharacterLevelUp@15@25|CharacterLevelUp@16@25|CharacterLevelUp@18@25|CharacterLevelUp@19@25|CharacterLevelUp@20@25|CharacterLevelUp@21@25|CharacterLevelUp@22@25|CharacterLevelUp@23@25|CharacterLevelUp@24@25|CharacterLevelUp@25@25|CharacterLevelUp@26@25|CharacterLevelUp@27@25|CharacterLevelUp@28@25|CharacterLevelUp@29@25|CharacterLevelUp@30@25|CharacterLevelUp@31@25|CharacterLevelUp@32@25|CharacterLevelUp@33@25|CharacterLevelUp@34@25|CharacterLevelUp@35@25|CharacterLevelUp@36@25|CharacterLevelUp@37@25|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@25|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@25|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@25|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@25|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@25|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@25|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@525"
+  },
+  {
+    "1": 23,
+    "2": "升级类",
+    "3": "全角色一键30级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@30|CharacterLevelUp@2@30|CharacterLevelUp@3@30|CharacterLevelUp@4@30|CharacterLevelUp@5@30|CharacterLevelUp@6@30|CharacterLevelUp@7@30|CharacterLevelUp@8@30|CharacterLevelUp@9@30|CharacterLevelUp@10@30|CharacterLevelUp@11@30|CharacterLevelUp@12@30|CharacterLevelUp@13@30|CharacterLevelUp@14@30|CharacterLevelUp@15@30|CharacterLevelUp@16@30|CharacterLevelUp@18@30|CharacterLevelUp@19@30|CharacterLevelUp@20@30|CharacterLevelUp@21@30|CharacterLevelUp@22@30|CharacterLevelUp@23@30|CharacterLevelUp@24@30|CharacterLevelUp@25@30|CharacterLevelUp@26@30|CharacterLevelUp@27@30|CharacterLevelUp@28@30|CharacterLevelUp@29@30|CharacterLevelUp@30@30|CharacterLevelUp@31@30|CharacterLevelUp@32@30|CharacterLevelUp@33@30|CharacterLevelUp@34@30|CharacterLevelUp@35@30|CharacterLevelUp@36@30|CharacterLevelUp@37@30|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@30|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@30|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@30|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@30|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@30|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@30|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@530"
+  },
+  {
+    "1": 24,
+    "2": "升级类",
+    "3": "全角色一键35级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@35|CharacterLevelUp@2@35|CharacterLevelUp@3@35|CharacterLevelUp@4@35|CharacterLevelUp@5@35|CharacterLevelUp@6@35|CharacterLevelUp@7@35|CharacterLevelUp@8@35|CharacterLevelUp@9@35|CharacterLevelUp@10@35|CharacterLevelUp@11@35|CharacterLevelUp@12@35|CharacterLevelUp@13@35|CharacterLevelUp@14@35|CharacterLevelUp@15@35|CharacterLevelUp@16@35|CharacterLevelUp@18@35|CharacterLevelUp@19@35|CharacterLevelUp@20@35|CharacterLevelUp@21@35|CharacterLevelUp@22@35|CharacterLevelUp@23@35|CharacterLevelUp@24@35|CharacterLevelUp@25@35|CharacterLevelUp@26@35|CharacterLevelUp@27@35|CharacterLevelUp@28@35|CharacterLevelUp@29@35|CharacterLevelUp@30@35|CharacterLevelUp@31@35|CharacterLevelUp@32@35|CharacterLevelUp@33@35|CharacterLevelUp@34@35|CharacterLevelUp@35@35|CharacterLevelUp@36@35|CharacterLevelUp@37@35|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@35|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@35|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@35|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@35|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@35|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@35"
+  },
+  {
+    "1": 25,
+    "2": "升级类",
+    "3": "全角色一键40级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@40|CharacterLevelUp@2@40|CharacterLevelUp@3@40|CharacterLevelUp@4@40|CharacterLevelUp@5@40|CharacterLevelUp@6@40|CharacterLevelUp@7@40|CharacterLevelUp@8@40|CharacterLevelUp@9@40|CharacterLevelUp@10@40|CharacterLevelUp@11@40|CharacterLevelUp@12@40|CharacterLevelUp@13@40|CharacterLevelUp@14@40|CharacterLevelUp@15@40|CharacterLevelUp@16@40|CharacterLevelUp@18@40|CharacterLevelUp@19@40|CharacterLevelUp@20@40|CharacterLevelUp@21@40|CharacterLevelUp@22@40|CharacterLevelUp@23@40|CharacterLevelUp@24@40|CharacterLevelUp@25@40|CharacterLevelUp@26@40|CharacterLevelUp@27@40|CharacterLevelUp@28@40|CharacterLevelUp@29@40|CharacterLevelUp@30@40|CharacterLevelUp@31@40|CharacterLevelUp@32@40|CharacterLevelUp@33@40|CharacterLevelUp@34@40|CharacterLevelUp@35@40|CharacterLevelUp@36@40|CharacterLevelUp@37@40|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@40|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@40|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@40|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@40|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@40|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@40|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@40"
+  },
+  {
+    "1": 26,
+    "2": "升级类",
+    "3": "全角色一键45级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@45|CharacterLevelUp@2@45|CharacterLevelUp@3@45|CharacterLevelUp@4@45|CharacterLevelUp@5@45|CharacterLevelUp@6@45|CharacterLevelUp@7@45|CharacterLevelUp@8@45|CharacterLevelUp@9@45|CharacterLevelUp@10@45|CharacterLevelUp@11@45|CharacterLevelUp@12@45|CharacterLevelUp@13@45|CharacterLevelUp@14@45|CharacterLevelUp@15@45|CharacterLevelUp@16@45|CharacterLevelUp@18@45|CharacterLevelUp@19@45|CharacterLevelUp@20@45|CharacterLevelUp@21@45|CharacterLevelUp@22@45|CharacterLevelUp@23@45|CharacterLevelUp@24@45|CharacterLevelUp@25@45|CharacterLevelUp@26@45|CharacterLevelUp@27@45|CharacterLevelUp@28@45|CharacterLevelUp@29@45|CharacterLevelUp@30@45|CharacterLevelUp@31@45|CharacterLevelUp@32@45|CharacterLevelUp@33@45|CharacterLevelUp@34@45|CharacterLevelUp@35@45|CharacterLevelUp@36@45|CharacterLevelUp@37@45|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@45|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@45|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@45|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@45|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@45|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@45|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@45"
+  },
+  {
+    "1": 27,
+    "2": "升级类",
+    "3": "全角色一键50级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@50|CharacterLevelUp@2@50|CharacterLevelUp@3@50|CharacterLevelUp@4@50|CharacterLevelUp@5@50|CharacterLevelUp@6@50|CharacterLevelUp@7@50|CharacterLevelUp@8@50|CharacterLevelUp@9@50|CharacterLevelUp@10@50|CharacterLevelUp@11@50|CharacterLevelUp@12@50|CharacterLevelUp@13@50|CharacterLevelUp@14@50|CharacterLevelUp@15@50|CharacterLevelUp@16@50|CharacterLevelUp@18@50|CharacterLevelUp@19@50|CharacterLevelUp@20@50|CharacterLevelUp@21@50|CharacterLevelUp@22@50|CharacterLevelUp@23@50|CharacterLevelUp@24@50|CharacterLevelUp@25@50|CharacterLevelUp@26@50|CharacterLevelUp@27@50|CharacterLevelUp@28@50|CharacterLevelUp@29@50|CharacterLevelUp@30@50|CharacterLevelUp@31@50|CharacterLevelUp@32@50|CharacterLevelUp@33@50|CharacterLevelUp@34@50|CharacterLevelUp@35@50|CharacterLevelUp@36@50|CharacterLevelUp@37@50|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@50|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@50|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@50|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@50|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@50|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@50|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@50"
+  },
+  {
+    "1": 28,
+    "2": "升级类",
+    "3": "全角色一键55级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@55|CharacterLevelUp@2@55|CharacterLevelUp@3@55|CharacterLevelUp@4@55|CharacterLevelUp@5@55|CharacterLevelUp@6@55|CharacterLevelUp@7@55|CharacterLevelUp@8@55|CharacterLevelUp@9@55|CharacterLevelUp@10@55|CharacterLevelUp@11@55|CharacterLevelUp@12@55|CharacterLevelUp@13@55|CharacterLevelUp@14@55|CharacterLevelUp@15@55|CharacterLevelUp@16@55|CharacterLevelUp@18@55|CharacterLevelUp@19@55|CharacterLevelUp@20@55|CharacterLevelUp@21@55|CharacterLevelUp@22@55|CharacterLevelUp@23@55|CharacterLevelUp@24@55|CharacterLevelUp@25@55|CharacterLevelUp@26@55|CharacterLevelUp@27@55|CharacterLevelUp@28@55|CharacterLevelUp@29@55|CharacterLevelUp@30@55|CharacterLevelUp@31@55|CharacterLevelUp@32@55|CharacterLevelUp@33@55|CharacterLevelUp@34@55|CharacterLevelUp@35@55|CharacterLevelUp@36@55|CharacterLevelUp@37@55|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@55|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@55|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@55|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@55|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@55|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@55|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@55"
+  },
+  {
+    "1": 29,
+    "2": "升级类",
+    "3": "全角色一键60级",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1|CharacterClassUp@1@1|CharacterClassUp@2@1|CharacterClassUp@3@1|CharacterClassUp@4@1|CharacterClassUp@5@1|CharacterClassUp@6@1|CharacterClassUp@7@1|CharacterClassUp@8@1|CharacterClassUp@9@1|CharacterClassUp@10@1|CharacterClassUp@11@1|CharacterClassUp@12@1|CharacterClassUp@13@1|CharacterClassUp@14@1|CharacterClassUp@15@1|CharacterClassUp@16@1|CharacterClassUp@18@1|CharacterClassUp@19@1|CharacterClassUp@20@1|CharacterClassUp@21@1|CharacterClassUp@22@1|CharacterClassUp@23@1|CharacterClassUp@24@1|CharacterClassUp@25@1|CharacterClassUp@26@1|CharacterClassUp@27@1|CharacterClassUp@28@1|CharacterClassUp@29@1|CharacterClassUp@30@1|CharacterClassUp@31@1|CharacterClassUp@32@1|CharacterClassUp@33@1|CharacterClassUp@34@1|CharacterClassUp@35@1|CharacterClassUp@36@1|CharacterClassUp@37@1|CharacterLevelUp@1@60|CharacterLevelUp@2@60|CharacterLevelUp@3@60|CharacterLevelUp@4@60|CharacterLevelUp@5@60|CharacterLevelUp@6@60|CharacterLevelUp@7@60|CharacterLevelUp@8@60|CharacterLevelUp@9@60|CharacterLevelUp@10@60|CharacterLevelUp@11@60|CharacterLevelUp@12@60|CharacterLevelUp@13@60|CharacterLevelUp@14@60|CharacterLevelUp@15@60|CharacterLevelUp@16@60|CharacterLevelUp@18@60|CharacterLevelUp@19@60|CharacterLevelUp@20@60|CharacterLevelUp@21@60|CharacterLevelUp@22@60|CharacterLevelUp@23@60|CharacterLevelUp@24@60|CharacterLevelUp@25@60|CharacterLevelUp@26@60|CharacterLevelUp@27@60|CharacterLevelUp@28@60|CharacterLevelUp@29@60|CharacterLevelUp@30@60|CharacterLevelUp@31@60|CharacterLevelUp@32@60|CharacterLevelUp@33@60|CharacterLevelUp@34@60|CharacterLevelUp@35@60|CharacterLevelUp@36@60|CharacterLevelUp@37@60|SendItem@1081@1|CharacterClassUp@66@1|CharacterLevelUp@66@60|SendItem@1082@1|CharacterClassUp@67@1|CharacterLevelUp@67@60|SendItem@1083@1|CharacterClassUp@68@1|CharacterLevelUp@68@60|SendItem@1084@1|CharacterClassUp@69@1|CharacterLevelUp@69@60|SendItem@1085@1|CharacterClassUp@70@1|CharacterLevelUp@70@60|SendItem@1088@1|CharacterClassUp@73@1|CharacterLevelUp@73@60|SendItem@1089@1|CharacterClassUp@74@1|CharacterLevelUp@74@60"
+  },
+  {
+    "1": 30,
+    "2": "一键类",
+    "3": "全角色全天赋解锁",
+    "4": "UnlockAllSystem|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1017@1|SendItem@1024@1|TalentRecursiveTree@1001@1001010001|TalentRecursiveTree@1008@1002010001|TalentRecursiveTree@1009@1003010001|TalentRecursiveTree@1017@1005010001|TalentRecursiveTree@1024@1010010001|TalentRecursiveTree@1001@1001010002|TalentRecursiveTree@1008@1002010002|TalentRecursiveTree@1009@1003010002|TalentRecursiveTree@1017@1005010002|TalentRecursiveTree@1024@1010010002|TalentRecursiveTree@1001@1001010003|TalentRecursiveTree@1008@1002010003|TalentRecursiveTree@1009@1003010003|TalentRecursiveTree@1017@1005010003|TalentRecursiveTree@1024@1010010003|TalentUnlockGunPublic@1001|TalentUnlockGunPublic@1008|TalentUnlockGunPublic@1009|TalentUnlockGunPublic@1017|TalentUnlockGunPublic@1024"
+  },
+  {
+    "1": 31,
+    "2": "一键类",
+    "3": "一键开放基础暗区",
+    "4": "UnlockAllSystem|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1017@1|CharacterClassUp@1@3|CharacterClassUp@2@3|CharacterClassUp@3@3|CharacterClassUp@5@3|CharacterLevelUp@1@24|CharacterLevelUp@2@24|CharacterLevelUp@3@24|CharacterLevelUp@5@24|SetLevelExp@24"
+  },
+  {
+    "1": 32,
+    "2": "一键类",
+    "3": "一键开放高级暗区",
+    "4": "UnlockAllSystem|SetLevelExp@60|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1017@1|SendItem@1024@1|CharacterClassUp@1@6|CharacterClassUp@2@6|CharacterClassUp@3@6|CharacterClassUp@4@6|CharacterClassUp@5@6|CharacterClassUp@6@6|CharacterClassUp@7@6|CharacterClassUp@8@6|CharacterClassUp@9@6|CharacterClassUp@10@6|CharacterClassUp@11@6|CharacterLevelUp@1@60|CharacterLevelUp@2@60|CharacterLevelUp@3@60|CharacterLevelUp@4@60|CharacterLevelUp@5@60|CharacterLevelUp@6@60|CharacterLevelUp@7@60|CharacterLevelUp@8@60|CharacterLevelUp@9@60|CharacterLevelUp@10@60|CharacterLevelUp@11@60|TalentRecursiveTree@1001@1001010001|TalentRecursiveTree@1008@1002010001|TalentRecursiveTree@1009@1003010001|TalentRecursiveTree@1017@1005010001|TalentRecursiveTree@1024@1010010001|TalentRecursiveTree@1001@1001010002|TalentRecursiveTree@1008@1002010002|TalentRecursiveTree@1009@1003010002|TalentRecursiveTree@1017@1005010002|TalentRecursiveTree@1024@1010010002|TalentRecursiveTree@1001@1001010003|TalentRecursiveTree@1008@1002010003|TalentRecursiveTree@1009@1003010003|TalentRecursiveTree@1017@1005010003|TalentRecursiveTree@1024@1010010003|TalentUnlockGunPublic@1001|TalentUnlockGunPublic@1008|TalentUnlockGunPublic@1009|TalentUnlockGunPublic@1017|TalentUnlockGunPublic@1024|GunGradeUp@1001@6|GunGradeUp@1008@6|GunGradeUp@1009@6|GunGradeUp@1017@6|GunGradeUp@1024@6|SendItem@11020@1|SendItem@11038@1|GunWeaponBreak@0@5"
+  },
+  {
+    "1": 33,
+    "2": "一键类",
+    "3": "点击跳过融合流程",
+    "4": "StoryRecursiveFinished@103"
+  },
+  {
+    "1": 34,
+    "2": "发道具类",
+    "3": "全养成资源",
+    "4": "SendItem@2@10000000|SendItem@1@10000000|SendItem@9006@10000|SendItem@9007@10000|SendItem@9008@10000|SendItem@9009@10000|SendItem@9010@10000|SendItem@9011@10000|SendItem@9012@10000|SendItem@8328@10000|SendItem@8329@10000|SendItem@8330@10000|SendItem@8331@10000|SendItem@8301@10000000|SendItem@25@10000000"
+  },
+  {
+    "1": 35,
+    "2": "发道具类",
+    "3": "想清楚了再点-全角色",
+    "4": "SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1|SendItem@1013@1|SendItem@1023@1|SendItem@1034@1|SendItem@1035@1|SendItem@1037@1|SendItem@1039@1|SendItem@1040@1|SendItem@1041@1|SendItem@1042@1|SendItem@1043@1|SendItem@1044@1|SendItem@1045@1|SendItem@1047@1|SendItem@1049@1|SendItem@1050@1|SendItem@1051@1|SendItem@1052@1|SendItem@1048@1"
+  },
+  {
+    "1": 36,
+    "2": "发道具类",
+    "3": "想清楚了再点-全武器",
+    "4": "SendItem@11007@1|\tSendItem@11008@1|\tSendItem@11009@1|\tSendItem@11010@1|\tSendItem@11011@1|\tSendItem@11012@1|\tSendItem@11013@1|\tSendItem@11014@1|\tSendItem@11015@1|\tSendItem@11016@1|\tSendItem@11017@1|\tSendItem@11018@1|\tSendItem@11020@1|\tSendItem@11021@1|\tSendItem@11022@1|\tSendItem@11023@1|\tSendItem@11024@1|\t\tSendItem@11026@1|\t\tSendItem@11030@1|\tSendItem@11031@1|\tSendItem@11032@1|\t\t\t\tSendItem@11036@1|\tSendItem@11037@1|\tSendItem@11038@1|\tSendItem@11039@1|\tSendItem@11040@1|\tSendItem@11041@1|\tSendItem@11042@1|\tSendItem@11043@1|\tSendItem@11044@1|\tSendItem@11045@1|\tSendItem@11046@1|\tSendItem@11047@1|\tSendItem@11048@1|\tSendItem@11049@1|\tSendItem@11050@1|\tSendItem@11051@1|\tSendItem@11052@1|\tSendItem@11053@1|\tSendItem@11054@1|\tSendItem@11055@1|\tSendItem@11056@1|SendItem@10331@1|SendItem@10332@1|SendItem@10333@1|SendItem@10361@1|SendItem@10362@1|SendItem@10381@1|SendItem@10382@1|SendItem@10001@1|SendItem@10002@1|SendItem@10003@1|SendItem@10004@1|SendItem@10005@1|SendItem@10006@1|SendItem@10007@1"
+  },
+  {
+    "1": 37,
+    "2": "发道具类",
+    "3": "涂装-武器涂装",
+    "4": "SendItem@4134034@1|SendItem@4135044@1|SendItem@4133054@1|SendItem@4237064@1|SendItem@4131074@1|SendItem@4132084@1|SendItem@4133094@1|SendItem@4134104@1|SendItem@4135114@1|SendItem@4136124@1|SendItem@4137134@1|SendItem@4135145@1|SendItem@4131155@1|SendItem@4134165@1|SendItem@4136175@1|SendItem@4132185@1|SendItem@4133195@1|SendItem@4137205@1|SendItem@3111215@1|SendItem@3112225@1|SendItem@3113235@1|SendItem@3114245@1|SendItem@3117255@1|SendItem@3115265@1|SendItem@3116275@1|SendItem@3116285@1|SendItem@3115295@1|SendItem@3114315@1|SendItem@3114325@1|SendItem@3116335@1|SendItem@3114355@1|SendItem@3114365@1|SendItem@3113375@1|SendItem@3114385@1|SendItem@3112395@1|SendItem@3117404@1|SendItem@3113414@1|SendItem@3111424@1|SendItem@3116434@1|SendItem@3114444@1|SendItem@3115454@1|SendItem@3114464@1|SendItem@3114474@1|SendItem@3112484@1|SendItem@3114494@1|SendItem@3116504@1|SendItem@3111514@1|SendItem@3114524@1|SendItem@3114534@1|SendItem@3113544@1|SendItem@3114554@1|SendItem@3111564@1|SendItem@3115574@1|SendItem@3112584@1|SendItem@3111593@1|SendItem@3113603@1|SendItem@3114613@1|SendItem@3116623@1|SendItem@3117633@1|SendItem@3115643@1|SendItem@3114653@1|SendItem@3114663@1|SendItem@3112673@1|SendItem@3114683@1|SendItem@3116693@1|SendItem@3111703@1|SendItem@3114713@1|SendItem@3114723@1|SendItem@3113733@1|SendItem@3114743@1|SendItem@3111753@1|SendItem@3115763@1"
+  },
+  {
+    "1": 38,
+    "2": "发道具类",
+    "3": "涂装-配件涂装",
+    "4": "SendItem@7332014@1|SendItem@7334024@1|SendItem@7335034@1|SendItem@7433044@1|SendItem@6311054@1|SendItem@6311064@1|SendItem@6311074@1|SendItem@6311084@1|SendItem@6311094@1|SendItem@6311104@1|SendItem@6311114@1|SendItem@6311124@1|SendItem@6311134@1|SendItem@6311144@1|SendItem@6311154@1|SendItem@6311164@1|SendItem@6311174@1|SendItem@6311184@1|SendItem@6311194@1|SendItem@6311204@1|SendItem@6311214@1|SendItem@6311224@1|SendItem@6312234@1|SendItem@6312244@1|SendItem@6312254@1|SendItem@6312264@1|SendItem@6312274@1|SendItem@6312284@1|SendItem@6312294@1|SendItem@6312304@1|SendItem@6312314@1|SendItem@6312324@1|SendItem@6312334@1|SendItem@6312344@1|SendItem@6312354@1|SendItem@6312364@1|SendItem@6312374@1|SendItem@6312384@1|SendItem@6312394@1|SendItem@6312404@1|SendItem@6312414@1|SendItem@6312424@1|SendItem@6312434@1|SendItem@6312444@1|SendItem@6312454@1|SendItem@6312464@1|SendItem@6313474@1|SendItem@6313484@1|SendItem@6313494@1|SendItem@6313504@1|SendItem@6313514@1|SendItem@6313524@1|SendItem@6314534@1|SendItem@6314544@1|SendItem@6314554@1|SendItem@6314564@1|SendItem@6314574@1|SendItem@6314584@1|SendItem@6315624@1|SendItem@6315634@1|SendItem@6315644@1|SendItem@6315654@1|SendItem@6315664@1|SendItem@6315674@1|SendItem@6316684@1|SendItem@6316694@1|SendItem@6316704@1|SendItem@6316714@1|SendItem@6316724@1|SendItem@3111703@1"
+  },
+  {
+    "1": 39,
+    "2": "发道具类",
+    "3": "船型版本全配件",
+    "4": "SendItem@10111121@1|SendItem@10111353@1|SendItem@10121121@1|SendItem@10121353@1|SendItem@10131121@1|SendItem@10131353@1|SendItem@10112121@1|SendItem@10112353@1|SendItem@10122121@1|SendItem@10122353@1|SendItem@10132121@1|SendItem@10132353@1|SendItem@10113121@1|SendItem@10113353@1|SendItem@10123121@1|SendItem@10123353@1|SendItem@10133121@1|SendItem@10133353@1|SendItem@10114353@1|SendItem@10124353@1|SendItem@10134353@1|SendItem@10115121@1|SendItem@10115353@1|SendItem@10125121@1|SendItem@10125353@1|SendItem@10135121@1|SendItem@10135353@1|SendItem@10116121@1|SendItem@10116353@1|SendItem@10126121@1|SendItem@10126353@1|SendItem@10136121@1|SendItem@10136353@1|SendItem@10117121@1|SendItem@10117353@1|SendItem@10127121@1|SendItem@10127353@1|SendItem@10137121@1|SendItem@10137353@1|SendItem@10211121@1|SendItem@10211353@1|SendItem@10212121@1|SendItem@10212353@1|SendItem@10213121@1|SendItem@10213353@1|SendItem@10214353@1|SendItem@10215121@1|SendItem@10215353@1|SendItem@10216121@1|SendItem@10216353@1|SendItem@10217121@1|SendItem@10217353@1|SendItem@10311121@1|SendItem@10311353@1|SendItem@10321121@1|SendItem@10321353@1|SendItem@10312121@1|SendItem@10312353@1|SendItem@10322121@1|SendItem@10322353@1|SendItem@10313121@1|SendItem@10313353@1|SendItem@10323121@1|SendItem@10323353@1|SendItem@10314121@1|SendItem@10314353@1|SendItem@10324121@1|SendItem@10324353@1|SendItem@10315121@1|SendItem@10315353@1|SendItem@10325121@1|SendItem@10325353@1|SendItem@10316121@1|SendItem@10316353@1|SendItem@10326121@1|SendItem@10326353@1|SendItem@20111121@1|SendItem@20111453@1|SendItem@20121121@1|SendItem@20121453@1|SendItem@20112121@1|SendItem@20112453@1|SendItem@20122121@1|SendItem@20122453@1|SendItem@20113121@1|SendItem@20113453@1|SendItem@20123121@1|SendItem@20123453@1|SendItem@20114453@1|SendItem@20124453@1|SendItem@20115453@1|SendItem@20116121@1|SendItem@20116453@1|SendItem@20126121@1|SendItem@20126453@1|SendItem@20117121@1|SendItem@20117453@1|SendItem@20127121@1|SendItem@20127453@1|SendItem@20118121@1|SendItem@20118453@1|SendItem@20128121@1|SendItem@20128453@1|SendItem@20211121@1|SendItem@20221121@1|SendItem@20212121@1|SendItem@20222121@1|SendItem@20213121@1|SendItem@20223121@1|SendItem@20214121@1|SendItem@20224121@1|SendItem@20215121@1|SendItem@20225121@1|SendItem@20216121@1|SendItem@20226121@1|SendItem@20311121@1|SendItem@20312121@1|SendItem@20313121@1|SendItem@20314121@1|SendItem@20315121@1|SendItem@20316121@1|SendItem@20411121@1|SendItem@20412121@1|SendItem@20413121@1|SendItem@20414121@1|SendItem@20415121@1|SendItem@20416121@1|SendItem@30111121@1|SendItem@30111353@1|SendItem@30121121@1|SendItem@30121353@1|SendItem@30131121@1|SendItem@30131353@1|SendItem@30141121@1|SendItem@30141353@1|SendItem@30112121@1|SendItem@30112353@1|SendItem@30122121@1|SendItem@30122353@1|SendItem@30132121@1|SendItem@30132353@1|SendItem@30142121@1|SendItem@30142353@1|SendItem@30113121@1|SendItem@30113353@1|SendItem@30123121@1|SendItem@30123353@1|SendItem@30133121@1|SendItem@30133353@1|SendItem@30143121@1|SendItem@30143353@1|SendItem@30114353@1|SendItem@30124353@1|SendItem@30134353@1|SendItem@30144353@1|SendItem@30115121@1|SendItem@30115353@1|SendItem@30125121@1|SendItem@30125353@1|SendItem@30135121@1|SendItem@30135353@1|SendItem@30145121@1|SendItem@30145353@1|SendItem@30116121@1|SendItem@30116353@1|SendItem@30126121@1|SendItem@30126353@1|SendItem@30136121@1|SendItem@30136353@1|SendItem@30146121@1|SendItem@30146353@1|SendItem@30117121@1|SendItem@30117353@1|SendItem@30127121@1|SendItem@30127353@1|SendItem@30137121@1|SendItem@30137353@1|SendItem@30147121@1|SendItem@30147353@1|SendItem@40111121@1|SendItem@40111453@1|SendItem@40112121@1|SendItem@40112453@1|SendItem@40113121@1|SendItem@40113453@1|SendItem@40114121@1|SendItem@40114453@1|SendItem@40115121@1|SendItem@40115453@1|SendItem@40116121@1|SendItem@40116453@1|SendItem@80111121@1|SendItem@80111353@1|SendItem@80112121@1|SendItem@80112353@1|SendItem@80113121@1|SendItem@80113353@1|SendItem@90111121@1|SendItem@90111353@1|SendItem@90112121@1|SendItem@90112353@1|SendItem@90113121@1|SendItem@90113353@1|SendItem@90121121@1|SendItem@90121353@1|SendItem@90122121@1|SendItem@90122353@1|SendItem@90123121@1|SendItem@90123353@1|SendItem@90131121@1|SendItem@90131353@1|SendItem@90132121@1|SendItem@90132353@1|SendItem@90133121@1|SendItem@90133353@1|SendItem@110111121@1|SendItem@110111353@1|SendItem@110112121@1|SendItem@110112353@1|SendItem@110113121@1|SendItem@110113353@1|SendItem@110121121@1|SendItem@110121353@1|SendItem@110122121@1|SendItem@110122353@1|SendItem@110123121@1|SendItem@110123353@1|SendItem@110131121@1|SendItem@110131353@1|SendItem@110132121@1|SendItem@110132353@1|SendItem@110133121@1|SendItem@110133353@1|SendItem@120111121@1|SendItem@120111353@1|SendItem@120121121@1|SendItem@120121353@1|SendItem@120112121@1|SendItem@120112353@1|SendItem@120122121@1|SendItem@120122353@1|SendItem@120113121@1|SendItem@120113353@1|SendItem@120123121@1|SendItem@120123353@1|SendItem@120114353@1|SendItem@120124353@1|SendItem@120115121@1|SendItem@120115353@1|SendItem@120125121@1|SendItem@120125353@1|SendItem@120116121@1|SendItem@120116353@1|SendItem@120126121@1|SendItem@120126353@1|SendItem@120117121@1|SendItem@120117353@1|SendItem@120127121@1|SendItem@120127353@1|SendItem@130111121@1|SendItem@130111353@1|SendItem@130121121@1|SendItem@130121353@1|SendItem@130112121@1|SendItem@130112353@1|SendItem@130122121@1|SendItem@130122353@1|SendItem@130113121@1|SendItem@130113353@1|SendItem@130123121@1|SendItem@130123353@1|SendItem@130114121@1|SendItem@130114353@1|SendItem@130124121@1|SendItem@130124353@1|SendItem@130115121@1|SendItem@130115353@1|SendItem@130125121@1|SendItem@130125353@1|SendItem@130116121@1|SendItem@130116353@1|SendItem@130126121@1|SendItem@130126353@1"
+  },
+  {
+    "1": 40,
+    "2": "发道具类",
+    "3": "这次新增的配件",
+    "4": "SendItem@10114353@1|SendItem@10124353@1|SendItem@10134353@1|SendItem@10115353@1|SendItem@10125353@1|SendItem@10135353@1|SendItem@10116353@1|SendItem@10126353@1|SendItem@10136353@1|SendItem@10117353@1|SendItem@10127353@1|SendItem@10137353@1|SendItem@10214353@1|SendItem@10215353@1|SendItem@10216353@1|SendItem@10217353@1|SendItem@10314353@1|SendItem@10324353@1|SendItem@10315353@1|SendItem@10325353@1|SendItem@10316353@1|SendItem@10326353@1|SendItem@20114453@1|SendItem@20124453@1|SendItem@20115453@1|SendItem@20116453@1|SendItem@20126453@1|SendItem@20117453@1|SendItem@20127453@1|SendItem@20118453@1|SendItem@20128453@1|SendItem@20214453@1|SendItem@20224453@1|SendItem@20215453@1|SendItem@20225453@1|SendItem@20216453@1|SendItem@20226453@1|SendItem@20314453@1|SendItem@20315453@1|SendItem@20316453@1|SendItem@20414453@1|SendItem@20415453@1|SendItem@20416453@1|SendItem@30114353@1|SendItem@30124353@1|SendItem@30134353@1|SendItem@30144353@1|SendItem@30115353@1|SendItem@30125353@1|SendItem@30135353@1|SendItem@30145353@1|SendItem@30116353@1|SendItem@30126353@1|SendItem@30136353@1|SendItem@30146353@1|SendItem@30117353@1|SendItem@30127353@1|SendItem@30137353@1|SendItem@30147353@1|SendItem@40114453@1|SendItem@40115453@1|SendItem@40116453@1|SendItem@120114353@1|SendItem@120124353@1|SendItem@120115353@1|SendItem@120125353@1|SendItem@120116353@1|SendItem@120126353@1|SendItem@120117353@1|SendItem@120127353@1|SendItem@130114353@1|SendItem@130124353@1|SendItem@130115353@1|SendItem@130125353@1|SendItem@130116353@1|SendItem@130126353@1"
+  },
+  {
+    "1": 41,
+    "2": "升级类",
+    "3": "指挥官一键升到5级",
+    "4": "SetLevelExp@5"
+  },
+  {
+    "1": 42,
+    "2": "发道具类",
+    "3": "天赋材料",
+    "4": "SendItem@9006@10000000|SendItem@9007@10000000|SendItem@9008@10000000|SendItem@9009@10000000|SendItem@9010@10000000|SendItem@9011@10000000|SendItem@9012@10000000|SendItem@9013@10000000|SendItem@9014@10000000"
+  },
+  {
+    "1": 43,
+    "2": "系统测试",
+    "3": "sl2-2测试",
+    "4": "UpdateAge@{\"data\":18}|SetLevelExp@60|UnlockAllSystem|SkipTutorialGroup|StoryRecursiveFinished@110|ReachCounter@200@1@[10110,1,1,-1]|StoryRecursiveFinished@203"
+  },
+  {
+    "1": 44,
+    "2": "暗区",
+    "3": "创建指定数值的账号（60）",
+    "4": "GMSetAllLevel@60"
+  },
+  {
+    "1": 45,
+    "2": "一键类",
+    "3": "点击解锁小BP",
+    "4": "SendItem@401@1"
+  },
+  {
+    "1": 46,
+    "2": "一键类",
+    "3": "点击解锁大BP",
+    "4": "SendItem@402@1"
+  },
+  {
+    "1": 47,
+    "2": "中后期角色",
+    "3": "中后期角色",
+    "4": "SetLevelExp@45|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|CharacterClassUp@1@5|CharacterClassUp@2@5|CharacterClassUp@3@5|CharacterClassUp@4@5|CharacterClassUp@5@5|CharacterClassUp@6@5|CharacterClassUp@7@5|CharacterClassUp@8@5|CharacterClassUp@9@5|CharacterClassUp@10@5|CharacterClassUp@11@5|CharacterClassUp@12@5|CharacterClassUp@13@5|CharacterClassUp@14@5|CharacterClassUp@15@5|CharacterClassUp@16@5|CharacterLevelUp@1@45|CharacterLevelUp@2@45|CharacterLevelUp@3@45|CharacterLevelUp@4@45|CharacterLevelUp@5@45|CharacterLevelUp@6@45|CharacterLevelUp@7@45|CharacterLevelUp@8@45|CharacterLevelUp@9@45|CharacterLevelUp@10@45|CharacterLevelUp@11@45|CharacterLevelUp@12@45|CharacterLevelUp@13@45|CharacterLevelUp@14@45|CharacterLevelUp@15@45|CharacterLevelUp@16@45|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|UnlockAllSystem|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1017@1|SendItem@1024@1|TalentRecursiveTree@1001@1001010001|TalentRecursiveTree@1008@1002010001|TalentRecursiveTree@1009@1003010001|TalentRecursiveTree@1017@1005010001|TalentRecursiveTree@1024@1010010001|TalentRecursiveTree@1001@1001010002|TalentRecursiveTree@1008@1002010002|TalentRecursiveTree@1009@1003010002|TalentRecursiveTree@1017@1005010002|TalentRecursiveTree@1024@1010010002|TalentRecursiveTree@1001@1001010003|TalentRecursiveTree@1008@1002010003|TalentRecursiveTree@1009@1003010003|TalentRecursiveTree@1017@1005010003|TalentRecursiveTree@1024@1010010003|TalentUnlockGunPublic@1001|TalentUnlockGunPublic@1008|TalentUnlockGunPublic@1009|TalentUnlockGunPublic@1017|TalentUnlockGunPublic@1024|DarkZoneUnlockQuest|UnlockAllSystem|StoryRecursiveFinished|ChapterRecursiveFinished|SkipTutorialGroup"
+  },
+  {
+    "1": 48,
+    "2": "一键类",
+    "3": "点击完成新手任务1阶段",
+    "4": "ReachCounter@200@1@[10110,1,-1,0]|ReachCounter@200@1@[10201,1,-1,0]|ReachCounter@200@1@[10203,1,-1,0]|ReachCounter@200@1@[10205,1,-1,0]|ReachCounter@200@1@[10210,1,-1,0]|ReachCounter@201@1@[26,1,1,0]|ReachCounter@200@1@[10141,1,-1,0]|ReachCounter@200@1@[10143,1,-1,0]|ReachCounter@51@2@[-1,-1,8,0]|ReachCounter@107@2@[-1,7,0,0]"
+  },
+  {
+    "1": 49,
+    "2": "一键类",
+    "3": "点击完成新手任务2阶段",
+    "4": "ReachCounter@200@1@[10301,1,-1,0]|ReachCounter@200@1@[10303,1,-1,0]|ReachCounter@200@1@[10305,1,-1,0]|ReachCounter@200@1@[10307,1,-1,0]|ReachCounter@200@1@[10310,1,-1,0]|ReachCounter@201@2@[21,1,-1,0]|ReachCounter@201@2@[31,1,-1,0]|ReachCounter@563@1@[-1,0,0,0]|ReachCounter@51@2@[-1,-1,20,0]|ReachCounter@603@1@[0,0,0,0]|SendItem@9006@100000|SendItem@9007@100000|SendItem@9008@100000|SendItem@9009@100000|SendItem@9010@100000"
+  },
+  {
+    "1": 50,
+    "2": "一键类",
+    "3": "点击完成新手任务3阶段",
+    "4": "ReachCounter@200@1@[10401,1,-1,0]|ReachCounter@200@1@[10403,1,-1,0]|ReachCounter@200@1@[10405,1,-1,0]|ReachCounter@200@1@[10407,1,-1,0]|ReachCounter@200@1@[10410,1,-1,0]|ReachCounter@201@2@[22,1,-1,0]|ReachCounter@563@2@[-1,0,0,0]|ReachCounter@211@1@[-1,1,-1,0]|ReachCounter@51@2@[-1,-1,22,0]|ReachCounter@107@2@[-1,22,0,0]"
+  },
+  {
+    "1": 51,
+    "2": "一键类",
+    "3": "点击完成新手任务4阶段",
+    "4": "ReachCounter@200@1@[10501,1,-1,0]|ReachCounter@200@1@[10503,1,-1,0]|ReachCounter@200@1@[10504,1,-1,0]|ReachCounter@200@1@[10505,1,-1,0]|ReachCounter@200@1@[10506,1,-1,0]|ReachCounter@305@1@[-1,-1,-1,0]|ReachCounter@563@3@[-1,0,0,0]|ReachCounter@211@5@[-1,1,-1,0]|ReachCounter@604@1@[0,0,0,0]|ReachCounter@51@4@[-1,-1,24,0]|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|CharacterClassUp@1@5|CharacterClassUp@2@5|CharacterClassUp@3@5|CharacterClassUp@4@5|CharacterClassUp@5@5|CharacterClassUp@6@5|CharacterClassUp@7@5|CharacterClassUp@8@5|CharacterClassUp@9@5|CharacterClassUp@10@5|CharacterClassUp@11@5|CharacterClassUp@12@5|CharacterClassUp@13@5|CharacterClassUp@14@5|CharacterClassUp@15@5|CharacterClassUp@16@5|CharacterLevelUp@1@40|CharacterLevelUp@2@40|CharacterLevelUp@3@40|CharacterLevelUp@4@40|CharacterLevelUp@5@40|CharacterLevelUp@6@40|CharacterLevelUp@7@40|CharacterLevelUp@8@40|CharacterLevelUp@9@40|CharacterLevelUp@10@40|CharacterLevelUp@11@40|CharacterLevelUp@12@40|CharacterLevelUp@13@40|CharacterLevelUp@14@40|CharacterLevelUp@15@40|CharacterLevelUp@16@40|SendItem@9012@10000|SendItem@9011@10000|SendItem@9013@100000"
+  },
+  {
+    "1": 52,
+    "2": "一键类",
+    "3": "点击完成新手任务5阶段",
+    "4": "ReachCounter@200@1@[10508,1,-1,0]|ReachCounter@200@1@[10510,1,-1,0]|ReachCounter@200@1@[10601,1,-1,0]|ReachCounter@200@1@[10603,1,-1,0]|ReachCounter@200@1@[10604,1,-1,0]|ReachCounter@201@4@[22,1,-1,0]|ReachCounter@143@6@[1,4,0,0]|ReachCounter@51@2@[-1,-1,28,0]|ReachCounter@563@4@[-1,0,0,0]|ReachCounter@305@2@[2,-1,-1,-1]|SendItem@10126343@10"
+  },
+  {
+    "1": 53,
+    "2": "一键类",
+    "3": "点击完成新手任务6阶段",
+    "4": "ReachCounter@200@1@[10605,1,-1,0]|ReachCounter@200@1@[10607,1,-1,0]|ReachCounter@200@1@[10608,1,-1,0]|ReachCounter@200@1@[10609,1,-1,0]|ReachCounter@200@1@[10610,1,-1,0]|ReachCounter@201@10@[22,1,-1,0]|ReachCounter@211@10@[-1,1,-1,0]|ReachCounter@301@1@[-1,0,0,0]|ReachCounter@51@4@[-1,-1,30,0]|ReachCounter@107@4@[-1,30,0,0]"
+  },
+  {
+    "1": 54,
+    "2": "一键类",
+    "3": "生成引导新手账号",
+    "4": "UnlockAllSystem|SetLevelExp@30|SendItem@1001@1|SendItem@1008@1|SendItem@1009@1|SendItem@1015@1|SendItem@1017@1|SendItem@1021@1|SendItem@1022@1|SendItem@1024@1|SendItem@1025@1|SendItem@1029@1|SendItem@1026@1|SendItem@1027@1|SendItem@1028@1|SendItem@1032@1|SendItem@1033@1|SendItem@1036@1|SendItem@1038@1"
+  },
+  {
+    "1": 55,
+    "2": "暗区",
+    "3": "一键所有宝箱进度变满",
+    "4": "DarkZoneQuestChest@10101|DarkZoneQuestChest@10102|DarkZoneQuestChest@10103|DarkZoneQuestChest@10104|DarkZoneQuestChest@10105|DarkZoneQuestChest@10106|DarkZoneQuestChest@10107|DarkZoneQuestChest@10108|DarkZoneQuestChest@10109|DarkZoneQuestChest@10110|DarkZoneQuestChest@10111|DarkZoneQuestChest@10112|DarkZoneQuestChest@10113|DarkZoneQuestChest@10114|DarkZoneQuestChest@10115|DarkZoneQuestChest@10116"
+  },
+  {
+    "1": 56,
+    "2": "战斗",
+    "3": "实兵演习-上王者",
+    "4": "GmNrtPvpSetData@1999"
+  },
+  {
+    "1": 57,
+    "2": "战斗",
+    "3": "一键加涂装武器",
+    "4": "SendItem@4134034@1|SendItem@4135044@1|SendItem@4135044@1|SendItem@4135044@1|SendItem@4133054@1|SendItem@4131074@1|SendItem@4132084@1|SendItem@4133094@1|SendItem@4134104@1|SendItem@4135114@1|SendItem@4136124@1|SendItem@4137134@1|SendItem@4135145@1|SendItem@4131155@1|SendItem@4134165@1|SendItem@4136175@1|SendItem@4132185@1|SendItem@4133195@1|SendItem@4137205@1|SendItem@3111215@1|SendItem@3112225@1|SendItem@3113235@1|SendItem@3114245@1|SendItem@3117255@1|SendItem@3115265@1|SendItem@3116275@1|SendItem@3116285@1|SendItem@3115295@1|SendItem@3114315@1|SendItem@3114325@1|SendItem@3116335@1|SendItem@3114355@1|SendItem@3114365@1|SendItem@3113375@1|SendItem@3114385@1|SendItem@3112395@1|SendItem@3117404@1|SendItem@3113414@1|SendItem@3111424@1|SendItem@3116434@1|SendItem@3114444@1|SendItem@3115454@1|SendItem@3114464@1|SendItem@3114474@1|SendItem@3112484@1|SendItem@3114494@1|SendItem@3116504@1|SendItem@3111514@1|SendItem@3114524@1|SendItem@3114534@1|SendItem@3113544@1|SendItem@3114554@1|SendItem@3111564@1|SendItem@3115574@1|SendItem@3112584@1|SendItem@3111593@1|SendItem@3113603@1|SendItem@3114613@1|SendItem@3116623@1|SendItem@3117633@1|SendItem@3115643@1|SendItem@3114653@1|SendItem@3114663@1|SendItem@3112673@1|SendItem@3114683@1|SendItem@3116693@1|SendItem@3111703@1|SendItem@3114713@1|SendItem@3114723@1|SendItem@3113733@1|SendItem@3114743@1|SendItem@3111753@1|SendItem@3115763@1|SendItem@3112773@1|SendItem@4233684@1|SendItem@3113885@1"
+  },
+  {
+    "1": 58,
+    "2": "战斗",
+    "3": "一键加涂装武器配件",
+    "4": "SendItem@7332014@1|SendItem@7334024@1|SendItem@7335034@1|SendItem@7433044@1|SendItem@6311054@1|SendItem@6311064@1|SendItem@6311074@1|SendItem@6311084@1|SendItem@6311094@1|SendItem@6311104@1|SendItem@6311114@1|SendItem@6311124@1|SendItem@6311134@1|SendItem@6311144@1|SendItem@6311154@1|SendItem@6311164@1|SendItem@6311174@1|SendItem@6311184@1|SendItem@6311194@1|SendItem@6311204@1|SendItem@6311214@1|SendItem@6311224@1|SendItem@6312234@1|SendItem@6312244@1|SendItem@6312254@1|SendItem@6312264@1|SendItem@6312274@1|SendItem@6312284@1|SendItem@6312294@1|SendItem@6312304@1|SendItem@6312314@1|SendItem@6312324@1|SendItem@6312334@1|SendItem@6312344@1|SendItem@6312354@1|SendItem@6312364@1|SendItem@6312374@1|SendItem@6312384@1|SendItem@6312394@1|SendItem@6312404@1|SendItem@6312414@1|SendItem@6312424@1|SendItem@6312434@1|SendItem@6312444@1|SendItem@6312454@1|SendItem@6312464@1|SendItem@6313474@1|SendItem@6313484@1|SendItem@6313494@1|SendItem@6313504@1|SendItem@6313514@1|SendItem@6313524@1|SendItem@6314534@1|SendItem@6314544@1|SendItem@6314554@1|SendItem@6314564@1|SendItem@6314574@1|SendItem@6314584@1|SendItem@6315624@1|SendItem@6315634@1|SendItem@6315644@1|SendItem@6315654@1|SendItem@6315664@1|SendItem@6315674@1|SendItem@6316684@1|SendItem@6316694@1|SendItem@6316704@1|SendItem@6316714@1|SendItem@6316724@1|SendItem@6316734@1"
+  },
+  {
+    "1": 59,
+    "2": "战斗",
+    "3": "兵棋推演上榜积分1500",
+    "4": "GmHighPvpSetData@1500@1@1"
+  },
+  {
+    "1": 60,
+    "2": "战斗",
+    "3": "兵棋推演上榜积分1",
+    "4": "GmHighPvpSetData@1@1@1"
+  },
+  {
+    "1": 61,
+    "2": "战斗",
+    "3": "兵棋推演-加次数"
+  },
+  {
+    "1": 62,
+    "2": "战斗",
+    "3": "无尽映射-第5期全解锁",
+    "4": "GmSetPoint@5100@2000|GmSetPoint@5200@2000|GmSetPoint@5300@2000|GmSetPoint@5400@2000|GmSetPoint@5500@0"
+  },
+  {
+    "1": 63,
+    "2": "战斗",
+    "3": "首领挑战-跳到下一层",
+    "4": "GmSimCombatWeekNextStorey@2@0"
+  },
+  {
+    "1": 64,
+    "2": "战斗",
+    "3": "首领挑战-完成BOSS壁瘤棘虫",
+    "4": "GmSimCombatWeekNextStorey@3@13"
+  },
+  {
+    "1": 65,
+    "2": "战斗",
+    "3": "首领挑战-增加挑战次数",
+    "4": "SendItem@304@5"
+  },
+  {
+    "1": 66,
+    "2": "战斗",
+    "3": "峰值推定-解锁阶群1-6",
+    "4": "GMSetMythicStage@6@5@1"
+  },
+  {
+    "1": 67,
+    "2": "战斗",
+    "3": "扩编实练-一键解锁所有关卡",
+    "4": "NotifyStagePass@28011@true|NotifyStagePass@28012@true|NotifyStagePass@28013@true|NotifyStagePass@28014@true|NotifyStagePass@28015@true|NotifyStagePass@28021@true|NotifyStagePass@28022@true|NotifyStagePass@28023@true|NotifyStagePass@28024@true|NotifyStagePass@28025@true|NotifyStagePass@28031@true|NotifyStagePass@28032@true|NotifyStagePass@28033@true|NotifyStagePass@28034@true|NotifyStagePass@28035@true|NotifyStagePass@28041@true|NotifyStagePass@28042@true|NotifyStagePass@28043@true|NotifyStagePass@28044@true|NotifyStagePass@28045@true|NotifyStagePass@28051@true|NotifyStagePass@28052@true|NotifyStagePass@28053@true|NotifyStagePass@28054@true|NotifyStagePass@28055@true|NotifyStagePass@28061@true|NotifyStagePass@28062@true|NotifyStagePass@28063@true|NotifyStagePass@28064@true|NotifyStagePass@28065@true|NotifyStagePass@28071@true|NotifyStagePass@28072@true|NotifyStagePass@28073@true|NotifyStagePass@28074@true|NotifyStagePass@28075@true|NotifyStagePass@28081@true|NotifyStagePass@28082@true|NotifyStagePass@28083@true|NotifyStagePass@28084@true|NotifyStagePass@28085@true|NotifyStagePass@28091@true|NotifyStagePass@28092@true|NotifyStagePass@28093@true|NotifyStagePass@28094@true|NotifyStagePass@28095@true|NotifyStagePass@28101@true|NotifyStagePass@28102@true|NotifyStagePass@28103@true|NotifyStagePass@28104@true|NotifyStagePass@28105@true|NotifyStagePass@28111@true|NotifyStagePass@28112@true|NotifyStagePass@28113@true|NotifyStagePass@28115@true|NotifyStagePass@28115@true|NotifyStagePass@28131@true|NotifyStagePass@28132@true|NotifyStagePass@28133@true|NotifyStagePass@28134@true|NotifyStagePass@28135@true|NotifyStagePass@28121@true|NotifyStagePass@28122@true|NotifyStagePass@28123@true|NotifyStagePass@28124@true|NotifyStagePass@28125@true|NotifyStagePass@28141@true|NotifyStagePass@28142@true|NotifyStagePass@28143@true|NotifyStagePass@28144@true|NotifyStagePass@28145@true|NotifyStagePass@28146@true|NotifyStagePass@28147@true|NotifyStagePass@28148@true|NotifyStagePass@28149@true|NotifyStagePass@28150@true|NotifyStagePass@28151@true|NotifyStagePass@28152@true|NotifyStagePass@28153@true|NotifyStagePass@28154@true|NotifyStagePass@28155@true|NotifyStagePass@28156@true|NotifyStagePass@28261@true|NotifyStagePass@28262@true|NotifyStagePass@28263@true|NotifyStagePass@28264@true|NotifyStagePass@28265@true|NotifyStagePass@28266@true|NotifyStagePass@28267@true|NotifyStagePass@28268@true|NotifyStagePass@28269@true|NotifyStagePass@28270@true|NotifyStagePass@282701@true|NotifyStagePass@28271@true|NotifyStagePass@28272@true|NotifyStagePass@28273@true|NotifyStagePass@28274@true|NotifyStagePass@28275@true|NotifyStagePass@28276@true|NotifyStagePass@28277@true|NotifyStagePass@28278@true|NotifyStagePass@28279@true|NotifyStagePass@28280@true|NotifyStagePass@282801@true"
+  },
+  {
+    "1": 68,
+    "2": "战斗",
+    "3": "教学本--掩体攻防页签全通关",
+    "4": "RecursiveUnlocksTutorial@41111"
+  },
+  {
+    "1": 69,
+    "2": "战斗",
+    "3": "教学本--所有关卡全通关",
+    "4": "RecursiveUnlocksTutorial@41414"
+  },
+  {
+    "1": 70,
+    "2": "战斗",
+    "3": "地层探索关卡全解锁",
+    "4": "GMDungeonUnlockAll@101"
+  },
+  {
+    "1": 71,
+    "2": "战斗",
+    "3": "好感度关卡解锁：\nGMSetLoveVowed@1001 \nGMSetLoveLevel@1001@5（自己去GM输入框执行）",
+    "4": "GMSetLoveVowed@1001|GMSetLoveLevel@1001@5"
+  },
+  {
+    "1": 72,
+    "2": "战斗",
+    "3": "公会战一键上榜",
+    "4": "GMGuildSetMemberScore@9999|GMGuildSetScore@9999"
+  },
+  {
+    "1": 73,
+    "2": "暗区",
+    "3": "发电辐晶99999（暗区天赋点）",
+    "4": "SendItem@62005@10000"
+  },
+  {
+    "1": 74,
+    "2": "暗区",
+    "3": "解锁暗区新手关",
+    "4": "GMUnlockWeeklyPreMap"
+  },
+  {
+    "1": 75,
+    "2": "暗区",
+    "3": "清编队冷却CD",
+    "4": "GMResetWeeklyGunCd"
+  },
+  {
+    "1": 76,
+    "2": "暗区",
+    "3": "满天赋",
+    "4": "GMSetTalent@0"
+  },
+  {
+    "1": 77,
+    "2": "暗区",
+    "3": "解锁天赋与悬赏1",
+    "4": "ReachCounter@551@3@[4031,1]"
+  },
+  {
+    "1": 78,
+    "2": "暗区",
+    "3": "解锁天赋与悬赏1",
+    "4": "ReachCounter@551@3@[4039,1]"
+  },
+  {
+    "1": 79,
+    "2": "暗区",
+    "3": "奖励池_浅层_1当箱子全满",
+    "4": "GMSetRewardRecord@1@40|GMSetRewardRecord@2@40"
+  },
+  {
+    "1": 80,
+    "2": "暗区",
+    "3": "奖励池_浅层_2当箱子全满",
+    "4": "GMSetRewardRecord@3@7|GMSetRewardRecord@4@8|GMSetRewardRecord@5@45"
+  },
+  {
+    "1": 81,
+    "2": "暗区",
+    "3": "奖励池_浅层_3当箱子全满",
+    "4": "GMSetRewardRecord@6@8"
+  },
+  {
+    "1": 82,
+    "2": "暗区",
+    "3": "奖励池_浅层满后→间层_1当箱子全满",
+    "4": "GMSetRewardRecord@2001@20|GMSetRewardRecord@2002@20"
+  },
+  {
+    "1": 83,
+    "2": "暗区",
+    "3": "奖励池_浅层满后→间层_2当箱子全满",
+    "4": "GMSetRewardRecord@2003@3|GMSetRewardRecord@2004@2|GMSetRewardRecord@2005@15"
+  },
+  {
+    "1": 84,
+    "2": "暗区",
+    "3": "奖励池_浅层满后→间层_3当箱子全满",
+    "4": "GMSetRewardRecord@2006@8"
+  },
+  {
+    "1": 85,
+    "2": "暗区",
+    "3": "奖励池_间层满后→深层_1当箱子全满",
+    "4": "GMSetRewardRecord@3001@24|GMSetRewardRecord@3002@24"
+  },
+  {
+    "1": 86,
+    "2": "暗区",
+    "3": "奖励池_间层满后→深层_2当箱子全满",
+    "4": "GMSetRewardRecord@3003@4|GMSetRewardRecord@3004@4|GMSetRewardRecord@3005@24"
+  },
+  {
+    "1": 87,
+    "2": "暗区",
+    "3": "奖励池_间层满后→深层_3当箱子全满",
+    "4": "GMSetRewardRecord@3006@8"
+  },
+  {
+    "1": 88,
+    "2": "暗区",
+    "3": "完成周常房间任务(需进入任务图中执行",
+    "4": "1#SetIsFinishMap@true"
+  },
+  {
+    "1": 89,
+    "2": "暗区",
+    "3": "设置暗区等级",
+    "4": "AddWeeklyMapPoint@4003@2000"
+  },
+  {
+    "1": 90,
+    "2": "暗区",
+    "3": "刷新周任务",
+    "4": "GMResetWeeklyQuest"
+  },
+  {
+    "1": 91,
+    "2": "旧肉鸽",
+    "3": "跳过当前地图节点",
+    "4": "GMRougeNextNode"
+  },
+  {
+    "1": 92,
+    "2": "旧肉鸽",
+    "3": "肉鸽2期_加天赋道具",
+    "4": "SendItem@9990101@9999"
+  },
+  {
+    "1": 93,
+    "2": "旧肉鸽",
+    "3": "肉鸽3期_加天赋道具",
+    "4": "SendItem@9990111@9999"
+  },
+  {
+    "1": 94,
+    "2": "旧肉鸽",
+    "3": "肉鸽2期_加椎体点数",
+    "4": "SendItem@9990201@9999"
+  },
+  {
+    "1": 95,
+    "2": "旧肉鸽",
+    "3": "肉鸽3期_加椎体点数",
+    "4": "SendItem@9990211@9999"
+  },
+  {
+    "1": 96,
+    "2": "旧肉鸽",
+    "3": "探索等级一键满级",
+    "4": "GMRougeAddExp@99999"
+  },
+  {
+    "1": 97,
+    "2": "旧肉鸽",
+    "3": "探索等级经验+100",
+    "4": "GMRougeAddExp@100"
+  },
+  {
+    "1": 98,
+    "2": "旧肉鸽",
+    "3": "重置肉鸽进入的cd",
+    "4": "GMRougeResetEnterCD"
+  },
+  {
+    "1": 99,
+    "2": "旧肉鸽",
+    "3": "到下一层(局内使用",
+    "4": "GMRougeJumpToNextLayer"
+  },
+  {
+    "1": 100,
+    "2": "旧肉鸽",
+    "3": "解锁所有难度",
+    "4": "GMRougeUnlockAllDifficulty"
+  },
+  {
+    "1": 101,
+    "2": "旧肉鸽",
+    "3": "添加当前赛季所有芯片(局内使用",
+    "4": "GMRougeAddAllSeasonChips"
+  },
+  {
+    "1": 102,
+    "2": "旧肉鸽",
+    "3": "局内弹出指定芯片包(目前填的1",
+    "4": "GMRougeAddChipPack@1"
+  },
+  {
+    "1": 103,
+    "2": "旧肉鸽",
+    "3": "替换当前层且重置当前层进度(目前填的第五层",
+    "4": "GMReplaceCurrentLayer@1015"
+  },
+  {
+    "1": 104,
+    "2": "旧肉鸽",
+    "3": "肉鸽2期_商店货币遗珍+9999",
+    "4": "SendItem@9990102@9999"
+  },
+  {
+    "1": 105,
+    "2": "旧肉鸽",
+    "3": "肉鸽3期_商店货币遗珍+9999",
+    "4": "SendItem@9990112@9999"
+  },
+  {
+    "1": 106,
+    "2": "版本新增人形",
+    "3": "1.5玛绮朵+新增皮肤+枪",
+    "4": "SendItem@31048@1|SendItem@31049@1|SendItem@31050@1|SendItem@31051@1|SendItem@10341@1|SendItem@10342@1|SendItem@10343@1|SendItem@10343@1|SendItem@1034@1"
+  },
+  {
+    "1": 107,
+    "2": "版本新增人形",
+    "3": "1.6乌尔丽德+新增皮肤+枪",
+    "4": "SendItem@1037@1|SendItem@10373@1|SendItem@10372@1|SendItem@10371@1|SendItem@10411@1|SendItem@10412@1|SendItem@1041@1|SendItem@31048@1"
+  },
+  {
+    "1": 108,
+    "2": "版本新增人形",
+    "3": "1.7索米+新增皮肤+枪",
+    "4": "SendItem@1039@1|SendItem@1041@1|SendItem@31051@1|SendItem@10411@1|SendItem@10412@1|SendItem@10391@1|SendItem@10392@1"
+  },
+  {
+    "1": 109,
+    "2": "版本新增人形",
+    "3": "1.8杜莎妮+新增塞布丽娜皮肤+枪（传颂之诗",
+    "4": "SendItem@1023@1|SendItem@31052@1|SendItem@10231@1|SendItem@10232@1|SendItem@10233@1"
+  },
+  {
+    "1": 110,
+    "2": "版本新增人形",
+    "3": "2.1可露凯+可露凯兔女郎皮肤+托落落皮肤+枪（HK416",
+    "4": "SendItem@31050@1|SendItem@31054@1|SendItem@1052@1|SendItem@10521@1|SendItem@10522@1|SendItem@10523@1"
+  },
+  {
+    "1": 111,
+    "2": "版本新增人形",
+    "3": "2.2米什缇+奇塔皮肤+白日梦枪",
+    "4": "SendItem@1051@1|SendItem@31055@1|SendItem@10513@1"
+  },
+  {
+    "1": 112,
+    "2": "版本新增人形",
+    "3": "2.3维克托+报丧轻语+爆发共键",
+    "4": "SendItem@1044@1|SendItem@10442@1|SendItem@10443@1|SendItem@93011@1"
+  },
+  {
+    "1": 113,
+    "2": "版本新增人形",
+    "3": "2.7佩莉+夏克里皮肤",
+    "4": "SendItem@1053@1|SendItem@31063@1"
+  },
+  {
+    "1": 114,
+    "2": "藏品",
+    "3": "所有藏品",
+    "4": "SendItem@1325001@1|SendItem@1325002@1|SendItem@1325003@1|SendItem@1325004@1|SendItem@1325005@1|SendItem@1325006@1|SendItem@1325007@1|SendItem@1325008@1|SendItem@1325009@1|SendItem@1325010@1|SendItem@1325011@1|SendItem@1325101@1|SendItem@1325102@1|SendItem@1325103@1|SendItem@1325104@1|SendItem@1325105@1|SendItem@1325106@1|SendItem@1325107@1|SendItem@1325108@1|SendItem@1325109@1|SendItem@1325110@1|SendItem@1325111@1|SendItem@1325112@1|SendItem@1325113@1|SendItem@1325114@1|SendItem@1325115@1|SendItem@1325116@1|SendItem@1325117@1|SendItem@1325118@1|SendItem@1325119@1|SendItem@1325120@1|SendItem@1325121@1|SendItem@1325122@1"
+  },
+  {
+    "1": 115,
+    "2": "藏品",
+    "3": "解锁墙纸",
+    "4": "SendItem@1335001@1|SendItem@1335002@1|SendItem@1335003@1"
+  },
+  {
+    "1": 116,
+    "2": "版本新增人形",
+    "3": "2.9幼熙+幼熙皮肤",
+    "4": "SendItem@1054@1|SendItem@31069@1"
+  },
+  {
+    "1": 117,
+    "2": "版本新增人形",
+    "3": "2.9时装部件",
+    "4": "SendItem@54010101@1|SendItem@54010102@1|SendItem@54010103@1|SendItem@54010201@1|SendItem@54010202@1|SendItem@54010203@1|SendItem@54010301@1|SendItem@54010302@1|SendItem@54010303@1"
+  },
+  {
+    "1": 118,
+    "2": "活动",
+    "3": "一键完成拟态觉醒",
+    "4": "ReachCounter@416@1@[55,0,0,0]|ReachCounter@2202@1@[0,-1,0,0]|ReachCounter@2203@1@[-1,0,0,0]|ReachCounter@2201@1@[-1,20,0,0]|ReachCounter@2302@1@[800,0,0,0]|ReachCounter@2303@1@[1,0,0,0]"
+  },
+  {
+    "1": 119,
+    "2": "版本新增人形",
+    "3": "2.11新增人形",
+    "4": "SendItem@1056@1"
+  },
+  {
+    "1": 120,
+    "2": "种族塔",
+    "3": "刷新宝箱探索进度",
+    "4": "GMRefreshDarkzoneEthnic"
+  },
+  {
+    "1": 121,
+    "2": "种族塔",
+    "3": "加满探索积分（退账号生效",
+    "4": "GMSetEthnicPoint@4000"
+  },
+  {
+    "1": 122,
+    "2": "种族塔",
+    "3": "一键获取所有生长数据",
+    "4": "SendItem@983401@1|SendItem@983201@1|SendItem@983301@1|SendItem@983101@1|SendItem@985401@1|SendItem@985402@1|SendItem@985201@1|SendItem@985202@1|SendItem@985301@1|SendItem@985302@1|SendItem@985101@1|SendItem@985102@1|SendItem@984401@1|SendItem@984402@1|SendItem@984201@1|SendItem@984202@1|SendItem@984301@1|SendItem@984302@1|SendItem@984101@1|SendItem@984102@1|SendItem@995101@1|SendItem@995102@1|SendItem@995103@1|SendItem@995104@1|SendItem@995105@1|SendItem@995106@1|SendItem@995107@1|SendItem@995108@1|SendItem@995109@1|SendItem@994101@1|SendItem@994102@1|SendItem@994103@1|SendItem@994104@1"
+  },
+  {
+    "1": 123,
+    "2": "活动",
+    "3": "一键完成拟态觉醒",
+    "4": "ReachCounter@416@1@[55,0,0,0]|ReachCounter@2202@1@[0,-1,0,0]|ReachCounter@2203@1@[-1,0,0,0]|ReachCounter@2201@1@[-1,20,0,0]|ReachCounter@2302@1@[800,0,0,0]|ReachCounter@2303@1@[1,0,0,0]"
+  },
+  {
+    "1": 124,
+    "2": "版本新增人形",
+    "3": "3.0莱妮",
+    "4": "SendItem@1058@1"
+  },
+  {
+    "1": 125,
+    "2": "版本新增人形",
+    "3": "3.1芙洛伦+皮肤+索米部件",
+    "4": "SendItem@1064@1|SendItem@39010101@1|SendItem@39010102@1|SendItem@39010103@1|SendItem@39010201@1|SendItem@39010202@1|SendItem@39010203@1|SendItem@39010301@1|SendItem@39010302@1|SendItem@39010303@1|SendItem@31078@1"
+  },
+  {
+    "1": 126,
+    "2": "种族塔",
+    "3": "解锁彩蛋关卡",
+    "4": "SendItem@1311001@1|SendItem@1311002@1|SendItem@1311003@1|SendItem@1311004@1|SendItem@1311005@1|SendItem@1311006@1|SendItem@1311007@1|SendItem@1311008@1|SendItem@1311009@1|SendItem@1311010@1"
+  },
+  {
+    "1": 127,
+    "2": "种族塔",
+    "3": "加属性道具",
+    "4": "SendItem@1500001@1"
+  },
+  {
+    "1": 128,
+    "2": "版本新增人形",
+    "3": "3.2琳德+夏克里部件",
+    "4": "SendItem@1059@1|SendItem@22010101@1|SendItem@22010102@1|SendItem@22010103@1|SendItem@22010201@1|SendItem@22010202@1|SendItem@22010203@1|SendItem@22010301@1|SendItem@22010302@1|SendItem@22010303@1"
+  },
+  {
+    "1": 129,
+    "2": "版本新增人形",
+    "3": "3.3埃芙+秋华皮肤",
+    "4": "SendItem@1065@1|SendItem@31080@1"
+  },
+  {
+    "1": 130,
+    "2": "版本新增人形",
+    "3": "3.4威玛西娜+可露凯时装+威玛西装+秋华原皮+安朵斯恶魔",
+    "4": "SendItem@1066@1|SendItem@31083@1|SendItem@31084@1|SendItem@31085@1|SendItem@31086@1"
+  },
+  {
+    "1": 131,
+    "2": "版本新增人形",
+    "3": "3.6刘易斯+刘易斯泳装_部件+绛雨云图皮_部件",
+    "4": "SendItem@1062@1|SendItem@31088@1|SendItem@31089@1|SendItem@62010101@1|SendItem@62010102@1|SendItem@62010103@1|SendItem@62010201@1|SendItem@62010202@1|SendItem@62010203@1|SendItem@62010301@1|SendItem@62010302@1|SendItem@62010303@1|SendItem@35010101@1|SendItem@35010102@1|SendItem@35010103@1|SendItem@35010201@1|SendItem@35010201@1|SendItem@35010203@1|SendItem@35010301@1|SendItem@35010302@1|SendItem@35010303@1"
+  },
+  {
+    "1": 132,
+    "2": "战斗",
+    "3": "公会战加次数",
+    "4": "SendItem@800002@1"
+  },
+  {
+    "1": 133,
+    "2": "战斗",
+    "3": "实兵演习战加次数",
+    "4": "SendItem@102@5"
+  },
+  {
+    "1": 134,
+    "2": "版本新增人形",
+    "3": "3.7海伦+海伦皮肤+托洛洛皮肤",
+    "4": "SendItem@1067@7|SendItem@31091@1|SendItem@31092@1"
+  },
+  {
+    "1": 135,
+    "2": "版本新增人形",
+    "3": "3.8翡图萨*6+专武*6+翡新皮肤部件全套",
+    "4": "SendItem@1060@6|SendItem@10603@6|SendItem@60010101@1|SendItem@60010102@1|SendItem@60010103@1|SendItem@60010201@1|SendItem@60010202@1|SendItem@60010203@1|SendItem@60010301@1||SendItem@60010302@1||SendItem@60010303@1"
+  },
+  {
+    "1": 136,
+    "2": "新肉鸽",
+    "3": "难度全解锁",
+    "4": "GMRougeV2FinishDifficulty@600004@1|GMRougeV2FinishDifficulty@600004@2|GMRougeV2FinishDifficulty@600004@3|GMRougeV2FinishDifficulty@600004@4|GMRougeV2FinishDifficulty@600004@5"
+  },
+  {
+    "1": 137,
+    "2": "新肉鸽",
+    "3": "跳过当前节点",
+    "4": "GMRougeV2CurrentNodeFinish@600004@0"
+  },
+  {
+    "1": 138,
+    "2": "新肉鸽",
+    "3": "解锁所有结局",
+    "4": "GMRougeV2UnlockEndingCollection@600004@101|GMRougeV2UnlockEndingCollection@600004@102|GMRougeV2UnlockEndingCollection@600004@103|GMRougeV2UnlockEndingCollection@600004@104|GMRougeV2UnlockEndingCollection@600004@105|GMRougeV2UnlockEndingCollection@600004@106|GMRougeV2UnlockEndingCollection@600004@107|GMRougeV2UnlockEndingCollection@600004@108|GMRougeV2UnlockEndingCollection@600004@109|GMRougeV2UnlockEndingCollection@600004@110"
+  },
+  {
+    "1": 139,
+    "2": "新肉鸽",
+    "3": "解锁所有天赋",
+    "4": "GMRougeV2TalentUnlockAll@600004"
+  },
+  {
+    "1": 140,
+    "2": "新肉鸽",
+    "3": "直接跳到下一层",
+    "4": "GMRougeV2NextLayer@600004"
+  },
+  {
+    "1": 141,
+    "2": "新肉鸽",
+    "3": "设置等级满级",
+    "4": "GMRougeV2SetLevel@600004@50"
+  },
+  {
+    "1": 142,
+    "2": "新肉鸽",
+    "3": "加满芯片（局内使用",
+    "4": "GMRougeV2AddAllChip@600004"
+  },
+  {
+    "1": 143,
+    "2": "新肉鸽",
+    "3": "加满奇物（局内使用",
+    "4": "GMRougeV2AddAllPrecious@600004"
+  },
+  {
+    "1": 144,
+    "2": "新肉鸽",
+    "3": "加满人形（局内使用",
+    "4": "GMRougeV2AddAllGun@600004"
+  },
+  {
+    "1": 145,
+    "2": "版本新增人形",
+    "3": "3.9樱花*7+专武*7",
+    "4": "SendItem@1068@7|SendItem@10683@7"
+  },
+  {
+    "1": 146,
+    "2": "新肉鸽",
+    "3": "加天赋点",
+    "4": "GMRougeV2SetTalentPoint@600004@9999"
+  },
+  {
+    "1": 147,
+    "2": "新肉鸽",
+    "3": "重置图鉴收集",
+    "4": "GMRougeV2CollectionReset@600004"
+  },
+  {
+    "1": 148,
+    "2": "新肉鸽",
+    "3": "修改触发惊喜事件保底值的数值",
+    "4": "GMRougeV2SetLuckyGuarantee@600004@9999"
+  },
+  {
+    "1": 149,
+    "2": "版本新增人形",
+    "3": "3.10罗蕾莱*7+哈卜茜*7专武*7",
+    "4": "SendItem@1069@7|SendItem@1049@7|SendItem@10693@7|SendItem@10493@7"
+  },
+  {
+    "1": 150,
+    "2": "新肉鸽",
+    "3": "加满锥体升级",
+    "4": "GMRougeV2SetGradePoint@600004@9999"
+  },
+  {
+    "1": 151,
+    "2": "新肉鸽",
+    "3": "加满商店货币遗珍",
+    "4": "GMRougeV2SetShopCoin@600004@9999"
+  },
+  {
+    "1": 152,
+    "2": "新肉鸽",
+    "3": "重置所有天赋",
+    "4": "GMRougeV2TalentReset@600004"
+  },
+  {
+    "1": 153,
+    "2": "新肉鸽",
+    "3": "当前节点事件变成战斗事件",
+    "4": "GMRougeV2NodeSetEventId@600004@40034"
+  },
+  {
+    "1": 154,
+    "2": "新肉鸽",
+    "3": "当前节点事件变成连续事件",
+    "4": "GMRougeV2NodeSetEventId@600004@40024"
+  },
+  {
+    "1": 155,
+    "2": "新肉鸽",
+    "3": "当前节点事件变成指定惊喜事件",
+    "4": "GMRougeV2NodeSetEventId@600004@999902"
+  },
+  {
+    "1": 156,
+    "2": "版本新增人形",
+    "3": "3.11夏安*7++夏安皮肤+索米皮肤",
+    "4": "SendItem@1070@7|CharacterLevelUp@55@60|GMGetGunCostumeParts@1107001|GMGetGunCostumeParts@1103902"
+  },
+  {
+    "1": 157,
+    "2": "版本新增人形",
+    "3": "贝丝蒂+洛贝拉+皮肤和部件",
+    "4": "SendItem@1071@7|CharacterLevelUp@55@60|SendItem@1057@7|CharacterLevelUp@42@60|GMGetGunCostumeParts@1107101|GMGetGunCostumeParts@1105702"
+  },
+  {
+    "1": 158,
+    "2": "版本新增人形",
+    "3": "3.13刘莳*7+武器+皮肤",
+    "4": "SendItem@1072@7|SendItem@1064@7|GMGetGunCostumeParts@1107201|GMGetGunCostumeParts@1106402|SendItem@10723@7"
+  },
+  {
+    "1": 159,
+    "2": "版本新增人形",
+    "3": "3.14六分仪*7+武器+皮肤",
+    "4": "SendItem@1073@7|GMGetGunCostumeParts@1107301|SendItem@10733@7"
+  },
+  {
+    "1": 160,
+    "2": "版本新增人形",
+    "3": "3.15OTs-14+纳美西斯·衍光+皮肤",
+    "4": "SendItem@1074@7|SendItem@1581008@1|SendItem@1023@7|SendItem@31106@1|GMGetGunCostumeParts@1105602|GMGetGunCostumeParts@1102301"
+  },
+  {
+    "1": 161,
+    "2": "版本新增人形",
+    "3": "3.16索普+可露凯+他俩的皮肤",
+    "4": "SendItem@1076@7|SendItem@1052@7|GMGetGunCostumeParts@1107601|SendItem@31108@1"
+  },
+  {
+    "1": 162,
+    "2": "版本新增人形",
+    "3": "3.17米蒂尔+米蒂尔皮肤+埃芙皮肤",
+    "4": "SendItem@1077@7|CharacterLevelUp@62@60|SendItem@1065@7|CharacterLevelUp@50@60|GMGetGunCostumeParts@1107701|SendItem@31110"
+  },
+  {
+    "1": 163,
+    "2": "暗区",
+    "3": "加满暗区食物",
+    "4": "GMAddDish@1741020@5@0@5|GMAddDish@1741020@4@0@5|GMAddDish@1741023@5@0@5|GMAddDish@1741023@4@0@5|GMAddDish@1741025@5@0@5|GMAddDish@1741025@4@0@5"
+  },
+  {
+    "1": 164,
+    "2": "艾莫易购",
+    "3": "更改运营商等级(高等级往低改,不保证逻辑正确)",
+    "4": "GMSetMaylingShopMerchantLevel@供应商id@等级@经验"
+  },
+  {
+    "1": 165,
+    "2": "艾莫易购",
+    "3": "强行进行商店商品刷新",
+    "4": "GMMaylingShopRefresh"
+  },
+  {
+    "1": 166,
+    "2": "艾莫易购",
+    "3": "指定下次刷新为特殊刷新",
+    "4": "GMMaylingNextShopRefreshSpecial@special_refresh_id"
+  },
+  {
+    "1": 167,
+    "2": "艾莫易购",
+    "3": "获得事件的触发权(需要进行刷新商品之后使用)",
+    "4": "GMMaylingShopSetNewEvent@eventId"
+  },
+  {
+    "1": 168,
+    "2": "艾莫易购",
+    "3": "增加指定商品(需要进行刷新商品之后使用)",
+    "4": "GMMaylingShopAddNewGood@good_id@price_off_id@merchant_id"
+  },
+  {
+    "1": 169,
+    "2": "版本新增人形",
+    "3": "3.18维尔德+专武+维尔德皮肤+威玛西娜皮肤",
+    "4": "SendItem@1063@7|CharacterLevelUp@48@60|SendItem@1066@7|CharacterLevelUp@51@60|SendItem@10631@6|SendItem@10632@6|SendItem@10633@6|SendItem@31094@1|SendItem@31112@1"
+  },
+  {
+    "1": 170,
+    "2": "版本新增人形",
+    "3": "3.19芙铃+秋桦+芙铃专武+芙铃皮肤+秋桦皮肤",
+    "4": "SendItem@1078@7|CharacterLevelUp@63@60|SendItem@1048@7|CharacterLevelUp@33@60|GMGetGunCostumeParts@1107801|SendItem@31114@1|SendItem@10781@6|SendItem@10782@6|SendItem@10783@6"
+  },
+  {
+    "1": 171,
+    "2": "版本新增人形",
+    "3": "3.20版本新增人形+皮肤+双人互动+专武",
+    "4": "SendItem@1079@7|SendItem@1067@7|SendItem@1055@7|SendItem@1022@7|GMGetGunCostumeParts@1107901|GMGetGunCostumeParts@1106702|GMGetGunCostumeParts@1105503|SendItem@31118@1|SendItem@1630008@1|SendItem@10791@6|SendItem@10792@6|SendItem@10793@6"
+  },
+  {
+    "1": 172,
+    "2": "版本新增人形",
+    "3": "3.21版本新增人形+皮肤+专武",
+    "4": "SendItem@1080@7|SendItem@1052@7|SendItem@1053@7|SendItem@1057@7|GMGetGunCostumeParts@1108001|GMGetGunCostumeParts@1105205|SendItem@31121@1|SendItem@10801@6|SendItem@10802@6|SendItem@10803@6|SendItem@1630009@1"
+  },
+  {
+    "1": 173,
+    "2": "版本新增人形",
+    "3": "3.22版本新增人形+皮肤+专武",
+    "4": "SendItem@1081@7|CharacterLevelUp@66@60|SendItem@31122@1|SendItem@10811@6|SendItem@10812@6|SendItem@10813@6"
+  },
+  {
+    "1": 174,
+    "2": "版本新增人形",
+    "3": "4.0版本新增人形+皮肤+专武",
+    "4": "SendItem@1082@7|SendItem@1056@1|SendItem@1028@1|CharacterLevelUp@67@60|SendItem@31123@1|SendItem@31124@1|SendItem@31125@1|SendItem@10821@6|SendItem@10822@6|SendItem@10823@6"
+  },
+  {
+    "1": 175,
+    "2": "版本新增人形",
+    "3": "4.1代理人版本新增人形+皮肤+专武",
+    "4": "SendItem@1083@7|SendItem@1047@7|SendItem@1062@7|GMGetGunCostumeParts@1104703|GMGetGunCostumeParts@1106202|SendItem@31127@1|SendItem@10831@6|SendItem@10832@6|SendItem@10833@6|SendItem@1630010@1|SendItem@1581009@1"
+  },
+  {
+    "1": 176,
+    "2": "版本新增人形",
+    "3": "4.2针版本新增人形+皮肤+专武",
+    "4": "SendItem@1085@7|SendItem@1074@1|SendItem@31129@1|SendItem@31130@1|SendItem@10851@6|SendItem@10852@6|SendItem@10853@6"
+  },
+  {
+    "1": 177,
+    "2": "版本新增人形",
+    "3": "4.3破坏者版本新增人形+皮肤+专武",
+    "4": "SendItem@1088@7|SendItem@31131@1|SendItem@10881@7|SendItem@10882@7|SendItem@10883@7"
+  },
+  {
+    "1": 178,
+    "2": "版本新增人形",
+    "3": "4.4卡萝版本新增人形相关",
+    "4": "SendItem@1089@7|SendItem@1051@7|SendItem@10891@7|SendItem@10892@7|SendItem@10893@7|SendItem@31132@1|SendItem@31133@1"
+  }
+]

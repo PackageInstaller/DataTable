@@ -1,0 +1,59 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KBBLIADPEPC
+{
+	private Transform BDPENFDOCPE;
+
+	private LuaBindingNew GBHFPGOGBNO;
+
+	private Text JCLIIDIMLLH;
+
+	private Text DOOGBHIGMEB;
+
+	private Text DMEECHBCLID;
+
+	private Transform AOHFFGGIGBA;
+
+	private uint AAEKHAGJFJO;
+
+	public void JDDFDFPELNI(bool CNNFNHEDIBM)
+	{
+		AOHFFGGIGBA.KJKHOEOBEPE(CNNFNHEDIBM);
+	}
+
+	private void FJKPCGKKHKA()
+	{
+		JCLIIDIMLLH.IADCEMBKBHK(AAEKHAGJFJO.ToString());
+	}
+
+	public KBBLIADPEPC(Transform PPJGFEAOAKE, uint LLHOLOLDGHL)
+	{
+		BDPENFDOCPE = PPJGFEAOAKE;
+		AAEKHAGJFJO = LLHOLOLDGHL;
+		AMNNGGBBCAD();
+		FJKPCGKKHKA();
+		PKBKGFGNFBL("", "0%");
+		JDDFDFPELNI(CNNFNHEDIBM: false);
+	}
+
+	private void AMNNGGBBCAD()
+	{
+		GBHFPGOGBNO = BDPENFDOCPE.GetComponent<LuaBindingNew>();
+		JCLIIDIMLLH = GBHFPGOGBNO.GMBACJEEACH<Text>("mText_Rank");
+		DOOGBHIGMEB = GBHFPGOGBNO.GMBACJEEACH<Text>("mText_Name");
+		DMEECHBCLID = GBHFPGOGBNO.GMBACJEEACH<Text>("mText_Num");
+		AOHFFGGIGBA = GBHFPGOGBNO.GMBACJEEACH<RectTransform>("mTrans_Now");
+	}
+
+	public void NALMLFBHNBK()
+	{
+	}
+
+	public void PKBKGFGNFBL(string LOFOELMBDBM, string IMBDBDFDNLH)
+	{
+		DOOGBHIGMEB.IADCEMBKBHK(LOFOELMBDBM);
+		DMEECHBCLID.IADCEMBKBHK(IMBDBDFDNLH);
+	}
+}

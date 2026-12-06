@@ -1,0 +1,83 @@
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GEHJBJCCLGJ : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private EOKJHGMPOCB BLBAOLKJKLI;
+
+	private AJKNCHEJGEA POMJAFHMFNI;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Component CJJJDJBMLID;
+
+	private Component NHLBKFOLBMJ;
+
+	private Button GDAFPBPJKPG;
+
+	private Animator KNLOEPNJDIK;
+
+	private Text MDPHBEDHNFI;
+
+	public GEHJBJCCLGJ(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		this.BLBAOLKJKLI = BLBAOLKJKLI.CEGOMBCLFEM as EOKJHGMPOCB;
+	}
+
+	protected override void HEIOIBOCHLK()
+	{
+		base.HEIOIBOCHLK();
+		if (BLBAOLKJKLI != null)
+		{
+			MDPHBEDHNFI.text = BLBAOLKJKLI.FGEANDDHBBM;
+		}
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		POMJAFHMFNI?.OFCHJEBIIKP();
+		float pBJNMIALFIJ = CPCHHGOFGPK.CPEEOCNICLP(KNLOEPNJDIK, "FadeIn");
+		POMJAFHMFNI = Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL(pBJNMIALFIJ, (object PJIBLJBPEAO) =>
+		{
+			BLBAOLKJKLI?.CMINDDJONON?.Invoke();
+			Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(LODPNJFOIBN.UIChrWeaponLevelUpDialog);
+		});
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		CJJJDJBMLID = EBPOFLJGDIC.GMBACJEEACH<Component>("mText_LevelBefore");
+		NHLBKFOLBMJ = EBPOFLJGDIC.GMBACJEEACH<Component>("mText_LevelAfter");
+		GDAFPBPJKPG = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Close");
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+	}
+
+	protected override void CBNHIAGIGNK()
+	{
+		base.CBNHIAGIGNK();
+		BLBAOLKJKLI?.CEKENFBBGCO?.Invoke();
+	}
+
+	[CompilerGenerated]
+	private void HGIAEHNKAIA(object PJIBLJBPEAO)
+	{
+		BLBAOLKJKLI?.CMINDDJONON?.Invoke();
+		Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(LODPNJFOIBN.UIChrWeaponLevelUpDialog);
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		base.FALCDMCOLAO();
+		POMJAFHMFNI?.OFCHJEBIIKP();
+		BLBAOLKJKLI?.JJKNCOLEFOO?.Invoke();
+	}
+}

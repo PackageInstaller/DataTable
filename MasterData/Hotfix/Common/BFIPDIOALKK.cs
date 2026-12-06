@@ -1,0 +1,4 @@
+internal interface BFIPDIOALKK
+{
+	void CFLDFEOLDLE(EBCIIDAKHLK CNHMNFDOLHH);
+}

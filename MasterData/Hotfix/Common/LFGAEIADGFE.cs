@@ -1,0 +1,12 @@
+public struct LFGAEIADGFE
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public int PBGOHDHCKID;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public OGLGGHCHOLG HBGKOBEJCNE;
+
+	public uint JDMHIECKICO;
+}

@@ -1,0 +1,12 @@
+public class EEBJDIFPHGI : ANKGNOJFCMD
+{
+	public override bool JPGGJIDOMLD(JMKLFMHKNJN EBMBKEMFICN, JMKLFMHKNJN CADAAEOBODM)
+	{
+		return true;
+	}
+
+	public override void DBLNKDNPLBF(LKBAIMDPCLA LJMABNJLPNL)
+	{
+		base.DBLNKDNPLBF(LJMABNJLPNL);
+	}
+}

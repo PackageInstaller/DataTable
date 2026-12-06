@@ -1,0 +1,23 @@
+using System.Collections.Generic;
+using GF2.BattleRecorder;
+using ProtoCsmsg;
+
+public class GEOCGGOABHI : ILOODDCLBID
+{
+	private readonly GHFHPHDBMKO DEGKOOMMKHI = new GHFHPHDBMKO(AKDOPCENKFL.AGGMNHMNGEO);
+
+	public List<EGBMAKFBMOC> BAMJPNGNDAI(string NGBDKLHFGID)
+	{
+		return DEGKOOMMKHI.BAMJPNGNDAI(NGBDKLHFGID);
+	}
+
+	public bool BGOLAAACFHJ(string NGBDKLHFGID, out NBCRecorder BGJCLEHHLPN)
+	{
+		return GHFHPHDBMKO.IHBPANNGGEF(NGBDKLHFGID, out BGJCLEHHLPN);
+	}
+
+	public bool IJGJJBMGGLM(string NGBDKLHFGID, out StageOther AKBBDBGCBGD)
+	{
+		return GHFHPHDBMKO.DDGABEDHLCP(NGBDKLHFGID, out AKBBDBGCBGD);
+	}
+}

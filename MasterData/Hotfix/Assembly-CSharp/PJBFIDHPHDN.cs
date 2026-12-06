@@ -1,0 +1,27 @@
+public enum PJBFIDHPHDN
+{
+	None,
+	Run,
+	Stand,
+	Attack,
+	NorSkill,
+	Skill,
+	Injured,
+	Aim,
+	Squat,
+	Walk,
+	SquatAttack,
+	StandAttack,
+	JumpUp,
+	JumpDown,
+	Dead,
+	Move,
+	LeftToRight,
+	RightToLeft,
+	MoveInShelter,
+	Reload,
+	BlindFireL,
+	BlindFireR,
+	TurnL,
+	TurnR
+}

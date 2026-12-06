@@ -1,0 +1,38 @@
+using UnityEngine;
+
+public abstract class KNENPGBDCJE : FJDCCKGLNFK
+{
+	public MDOOOEFIHNC AGFOOEIJDHF;
+
+	public MIDCHPOCOAJ KFNJFGGPNCE
+	{
+		get
+		{
+			if (AGFOOEIJDHF is MIDCHPOCOAJ result)
+			{
+				return result;
+			}
+			return null;
+		}
+	}
+
+	public Transform IIHMKDNGOAA => AGFOOEIJDHF.IIHMKDNGOAA;
+
+	public uint OKNPJEMAEGG => AGFOOEIJDHF.OKNPJEMAEGG;
+
+	public void LPGHBBNLIFA(MDOOOEFIHNC AGFOOEIJDHF)
+	{
+		this.AGFOOEIJDHF = AGFOOEIJDHF;
+		FAGHHFMMNLH();
+	}
+
+	public void IGGPAILHDAB(ACKOOLJKGCD ILCDDLDDHCM, object AAIHONDHEGA = null)
+	{
+		AGFOOEIJDHF.IGGPAILHDAB(ILCDDLDDHCM, AAIHONDHEGA);
+	}
+
+	public T HFDJAMHIMAA<T>() where T : KNENPGBDCJE
+	{
+		return AGFOOEIJDHF.HFDJAMHIMAA<T>();
+	}
+}

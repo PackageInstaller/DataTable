@@ -1,0 +1,88 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class CNDBIPMBLPB
+{
+	private NIPGCOPNLNI FCCAIMEGIKH;
+
+	private uint IODEHIBODGP;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image JLAOPHIJGLJ;
+
+	private PCKeyComponent OFNLGEGLPBG;
+
+	private Animator IIELBLPBLKC;
+
+	private Component EHFMBNFFIDJ;
+
+	private Component CKFIFHNAHHI;
+
+	private GFButton BHMBNPHKLKN;
+
+	private Component CEBNNPAGEGG;
+
+	private Component ADMJCKNPEJN;
+
+	private Component JKGOIKILLIG;
+
+	private GFButton CMABLGIBKDK;
+
+	private RectTransform EAKMIDEBFMN;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JLAOPHIJGLJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Avatar");
+		OFNLGEGLPBG = EBPOFLJGDIC.GMBACJEEACH<PCKeyComponent>("mKey_Key");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+		EHFMBNFFIDJ = EBPOFLJGDIC.GMBACJEEACH<Component>("mTrans_Cd");
+		CKFIFHNAHHI = EBPOFLJGDIC.GMBACJEEACH<Component>("mText_Cd");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		CEBNNPAGEGG = EBPOFLJGDIC.GMBACJEEACH<Component>("mImg_Cd");
+		ADMJCKNPEJN = EBPOFLJGDIC.GMBACJEEACH<Component>("mText_Bullet");
+		JKGOIKILLIG = EBPOFLJGDIC.GMBACJEEACH<Component>("mTrans_Bullet");
+		CMABLGIBKDK = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mButton");
+		EAKMIDEBFMN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Select");
+	}
+
+	public void PKBKGFGNFBL(uint GHMOPBNBKDO, bool GFDABLKFBKG, int LMOJOLOLOCJ)
+	{
+		IODEHIBODGP = GHMOPBNBKDO;
+		BHMBNPHKLKN.interactable = !GFDABLKFBKG;
+		Singleton<MHJIIPMGNOD>.Instance.EGMHLHNBHIH(GHMOPBNBKDO);
+		PCODPEIDJAH dataById = LKPKEOCIFAI.PEDBKAPFHAB.GetDataById(GHMOPBNBKDO);
+		JLAOPHIJGLJ.sprite = Singleton<JIHMNDGPNMF>.Instance.DJPIJMGCPPB("Icon/Avatar/Avatar_Bust_" + dataById.CLPIBAHMDDP);
+		int hPKGCLIPCCO = LMOJOLOLOCJ + 16;
+		List<uint> list = Singleton<MHJIIPMGNOD>.Instance.APDFNBMHHLJ((uint)hPKGCLIPCCO);
+		MHCKECCEIAH.HHLHDJKKDAG(OFNLGEGLPBG.transform).KOBKKHFICPO((KeyCode)list.get_Item(0));
+	}
+
+	public CNDBIPMBLPB(Transform IIHMKDNGOAA, NIPGCOPNLNI EPALOLCBOGK)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(BHMBNPHKLKN).onClick = HPOMOPFMMLA;
+		FCCAIMEGIKH = EPALOLCBOGK;
+	}
+
+	private void HPOMOPFMMLA(GameObject PJIBLJBPEAO)
+	{
+		FCCAIMEGIKH.HHOIGEENGEC(IODEHIBODGP);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

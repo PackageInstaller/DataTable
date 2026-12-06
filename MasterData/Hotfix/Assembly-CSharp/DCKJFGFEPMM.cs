@@ -1,0 +1,173 @@
+using System;
+
+public sealed class DCKJFGFEPMM : AFEKPIAMADN
+{
+	private readonly global::LCLLGHKCLLJ<BPJFGBOFHLK> APGIIPLMOCN;
+
+	private HBFKLIACNPM IINKDKPHEDB;
+
+	private Action CPICDFMBJFJ;
+
+	private LJGMKDNDGDC LHHJMBJIDEL;
+
+	private JIKBCDLHFHG HEGDFIHPACE;
+
+	private int KOIFBAIMBPN;
+
+	private int HKPDDLNEPCH;
+
+	private float GCFGPMJBFAP;
+
+	private int ODPPCMDPEDG;
+
+	private float LCGBCAKFPCH;
+
+	private bool PBNHHKPHGCM;
+
+	private bool CLHPLLPPKEO;
+
+	public bool PLBOBPNMIIK
+	{
+		get
+		{
+			/*Error: Stack underflow*/;
+			_ = 8;
+			/*Error: End of method reached without returning.*/;
+		}
+	}
+
+	private bool OPABPJIDHKN(BPJFGBOFHLK DMLAAAJAFLL)
+	{
+		switch (HEGDFIHPACE)
+		{
+		case JIKBCDLHFHG.Count:
+			ODPPCMDPEDG++;
+			return ODPPCMDPEDG >= HKPDDLNEPCH;
+		case JIKBCDLHFHG.ValueAtLeast:
+			return DMLAAAJAFLL.DNKINNAGKKE >= GCFGPMJBFAP;
+		case JIKBCDLHFHG.ValueAtMost:
+			return DMLAAAJAFLL.DNKINNAGKKE <= GCFGPMJBFAP;
+		case JIKBCDLHFHG.ValueSum:
+			LCGBCAKFPCH += DMLAAAJAFLL.DNKINNAGKKE;
+			return LCGBCAKFPCH >= GCFGPMJBFAP;
+		case JIKBCDLHFHG.DeltaAtLeast:
+			return DMLAAAJAFLL.JCCIOMCKNOH >= GCFGPMJBFAP;
+		case JIKBCDLHFHG.DeltaAtMost:
+			return DMLAAAJAFLL.JCCIOMCKNOH <= GCFGPMJBFAP;
+		default:
+			if (!CLHPLLPPKEO)
+			{
+				CLHPLLPPKEO = true;
+				ICGIBJMKKJL.HCACLDKOOCC(string.Format("{0} biz event match not supported match={1}", "[DarKovGuide]", HEGDFIHPACE) + $" event={LHHJMBJIDEL}(条件判定没跟上口径枚举的新增值,本步只能等超时,请补上该口径的判定分支)");
+			}
+			return false;
+		}
+	}
+
+	private void CFJOGLCOHPD(BPJFGBOFHLK DMLAAAJAFLL, int DPANHHPJKJM)
+	{
+		if (!PBNHHKPHGCM && CPICDFMBJFJ != null && DMLAAAJAFLL.CGIENHDBKFE == LHHJMBJIDEL && (KOIFBAIMBPN == 0 || DMLAAAJAFLL.BJHIGAPDGBP == KOIFBAIMBPN || DMLAAAJAFLL.PNDNCFEEKFP == KOIFBAIMBPN) && OPABPJIDHKN(DMLAAAJAFLL))
+		{
+			PBNHHKPHGCM = true;
+			if (IINKDKPHEDB != null)
+			{
+				IINKDKPHEDB.EMPGMMBGJON(DPANHHPJKJM);
+			}
+			CPICDFMBJFJ();
+		}
+	}
+
+	public void DANNJKEKLGK()
+	{
+		if (IINKDKPHEDB != null)
+		{
+			try
+			{
+				IINKDKPHEDB.FKAMHNGNMOF.MODICEEOPPK(APGIIPLMOCN);
+			}
+			catch (Exception arg)
+			{
+				ICGIBJMKKJL.HCACLDKOOCC(string.Format("{0} biz event unsubscribe failed: {1}", "[DarKovGuide]", arg));
+			}
+			IINKDKPHEDB = null;
+		}
+		CPICDFMBJFJ = null;
+		LHHJMBJIDEL = LJGMKDNDGDC.None;
+		ODPPCMDPEDG = 0;
+		LCGBCAKFPCH = 0f;
+		PBNHHKPHGCM = false;
+		CLHPLLPPKEO = false;
+	}
+
+	public bool BKKIOOPFPOI(PMIHJNFOGCN LBAGFFMFJLC, BKDLOBDLDMM FJOHFBDLKDH, Action KEGENMJFJPG)
+	{
+		if (!(FJOHFBDLKDH is PCPJFPHINOD pCPJFPHINOD) || KEGENMJFJPG == null || pCPJFPHINOD.CGIENHDBKFE == LJGMKDNDGDC.None)
+		{
+			return false;
+		}
+		HBFKLIACNPM hBFKLIACNPM = HBFKLIACNPM.CPBCCELOMJJ;
+		if (hBFKLIACNPM == null)
+		{
+			return false;
+		}
+		CPICDFMBJFJ = KEGENMJFJPG;
+		LHHJMBJIDEL = pCPJFPHINOD.CGIENHDBKFE;
+		HEGDFIHPACE = pCPJFPHINOD.IFFPPDILBLP;
+		KOIFBAIMBPN = pCPJFPHINOD.AEBGIGLHENM;
+		HKPDDLNEPCH = ((pCPJFPHINOD.MNNAJCJBGPO <= 0) ? 1 : pCPJFPHINOD.MNNAJCJBGPO);
+		GCFGPMJBFAP = pCPJFPHINOD.GILDJGNCGDG;
+		ODPPCMDPEDG = 0;
+		LCGBCAKFPCH = 0f;
+		PBNHHKPHGCM = false;
+		CLHPLLPPKEO = false;
+		IINKDKPHEDB = hBFKLIACNPM;
+		IINKDKPHEDB.FKAMHNGNMOF.BKLNOBHICGJ(APGIIPLMOCN);
+		JCHMAMEEOID();
+		if (!PBNHHKPHGCM && CPICDFMBJFJ != null && HEGDFIHPACE == JIKBCDLHFHG.Count && HKPDDLNEPCH <= 1 && GPBBPPJKCEH.ABKFFIJOABF(LHHJMBJIDEL, KOIFBAIMBPN))
+		{
+			PBNHHKPHGCM = true;
+			IAFIIOHONGP.FMHDOCKNKHF(PHKAHFNPBKO.Guide);
+			CPICDFMBJFJ();
+		}
+		return true;
+	}
+
+	private void NFKLDDKLCMG(BPJFGBOFHLK DMLAAAJAFLL)
+	{
+		CFJOGLCOHPD(DMLAAAJAFLL, (IINKDKPHEDB != null) ? IINKDKPHEDB.PLIDGNKPJCI : 0);
+	}
+
+	public void OKLKJLAPMGP(float MDIJHOFAPFM)
+	{
+	}
+
+	private void JCHMAMEEOID()
+	{
+		HBFKLIACNPM iINKDKPHEDB = IINKDKPHEDB;
+		if (iINKDKPHEDB == null)
+		{
+			return;
+		}
+		int num = iINKDKPHEDB.KLIKOIAKNPJ;
+		for (int i = 0; i < num; i++)
+		{
+			if (PBNHHKPHGCM)
+			{
+				break;
+			}
+			if (IINKDKPHEDB == null)
+			{
+				break;
+			}
+			if (iINKDKPHEDB.HKHHCBJIAJF(i, out var DMLAAAJAFLL, out var DPANHHPJKJM))
+			{
+				CFJOGLCOHPD(DMLAAAJAFLL, DPANHHPJKJM);
+			}
+		}
+	}
+
+	public DCKJFGFEPMM()
+	{
+		APGIIPLMOCN = NFKLDDKLCMG;
+	}
+}

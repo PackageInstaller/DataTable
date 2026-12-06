@@ -1,0 +1,73 @@
+using System;
+using System.Collections.Generic;
+
+internal sealed class AGAHOLMMFOL : DKANABDJGGJ
+{
+	private static readonly BPFHHIAFMNM[] KHPIBHIKGJA = new BPFHHIAFMNM[1] { BPFHHIAFMNM.WeightPuzzle };
+
+	private readonly OLHHGGHMBEM HACFFIJMKJB;
+
+	private DBOPJKKBMED AJFFIPEEMKH;
+
+	public IReadOnlyList<BPFHHIAFMNM> GNNBCLIKLFI => KHPIBHIKGJA;
+
+	public bool JHPFAGAFLAN
+	{
+		get
+		{
+			/*Error: Stack underflow*/;
+			_ = 8;
+			/*Error: End of method reached without returning.*/;
+		}
+	}
+
+	public void ABJMOLEAPHG()
+	{
+		AJFFIPEEMKH?.FJEBIHJCAPD();
+		AJFFIPEEMKH?.AGHHMENBCAK(IDJOLHPECMD: false);
+	}
+
+	public OLGDMJNMKHL GPIJEPMACPH(FILBJFEGLHE BLBAOLKJKLI)
+	{
+		HACFFIJMKJB?.JFPGHDIFFNE();
+		AJFFIPEEMKH = HACFFIJMKJB?.BGDIOPMHLHO();
+		if (AJFFIPEEMKH == null || BLBAOLKJKLI?.FIJNEKCDFBC == null)
+		{
+			return default;
+		}
+		AJFFIPEEMKH.OKKCCPOEPCF(BLBAOLKJKLI.FIJNEKCDFBC);
+		return AJFFIPEEMKH.BCOAFJELMEE();
+	}
+
+	public void MNCDGGGKNPH(GKBMFOPHLIM DCNCKLOKFJM)
+	{
+		AJFFIPEEMKH?.LPPAJJGAGKC(DCNCKLOKFJM.JKBOINOLJAF);
+	}
+
+	public void AILEDGOKOBF(BDIKAMILMMF FKBHFFLLKGE)
+	{
+	}
+
+	public AGAHOLMMFOL(OLHHGGHMBEM LFBAJPKIIHA)
+	{
+		HACFFIJMKJB = LFBAJPKIIHA;
+	}
+
+	public void PCKLMGILHJO(Action HNLPNIFPNNG)
+	{
+		if (AJFFIPEEMKH == null)
+		{
+			HNLPNIFPNNG?.Invoke();
+		}
+		else
+		{
+			AJFFIPEEMKH.KDEBDICFKIE(HNLPNIFPNNG);
+		}
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		ABJMOLEAPHG();
+		AJFFIPEEMKH = null;
+	}
+}

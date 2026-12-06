@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+
+public class MODBMEKCBGP : CCDCOAOOJIJ
+{
+	public IReadOnlyList<NCNLJOAEJGK> DLAJGIMEIGO;
+
+	public readonly bool MNMKDENFGLB;
+
+	public MODBMEKCBGP(FOLIEOFGDCF IOJPEFJHEJM, bool ONNNGEGAFBL, IReadOnlyList<NCNLJOAEJGK> CJGGMGEDAPJ)
+		: base(IOJPEFJHEJM)
+	{
+		DLAJGIMEIGO = CJGGMGEDAPJ;
+		MNMKDENFGLB = ONNNGEGAFBL;
+	}
+}

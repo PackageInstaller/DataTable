@@ -1,0 +1,63 @@
+using LogEngine;
+using UnityEngine;
+
+public class BANHBNIKLKI : FMABEJIKOKB, EMJJAPGMCIN, IAOOPEPOJDO
+{
+	private GJGKEDOMBFO NAOIKCCGJKA = new GJGKEDOMBFO();
+
+	private BDMBBEEBBJP AGFOOEIJDHF;
+
+	public void BEBHDFJHILB(uint CGGKBCLLMFM)
+	{
+		DMAIBPDOCDD.NBAOPNIFJJL.DBNCPILBMEF(CGGKBCLLMFM);
+	}
+
+	private void FCHGPGONDMM(bool JLDANEKNAAH)
+	{
+		NAOIKCCGJKA.FCHGPGONDMM(JLDANEKNAAH);
+	}
+
+	public override void Init()
+	{
+	}
+
+	public uint AEBPGIHNDFO(MKLCJPHLKMM OGAPLOFFIFO, Vector3 MKEMAJFGGCH = default(Vector3))
+	{
+		if (!AGFOOEIJDHF.DIMLPEDMIBI.HKIAHPPIIPP)
+		{
+			LoggerHelper.Error("ShowEffect View is NULL");
+			return 0u;
+		}
+		return AGFOOEIJDHF.DIMLPEDMIBI.LEOCFCLLOOO(OGAPLOFFIFO.BJHIGAPDGBP).CGGKBCLLMFM;
+	}
+
+	public BANHBNIKLKI(BDMBBEEBBJP AGFOOEIJDHF)
+		: base(AGFOOEIJDHF)
+	{
+		this.AGFOOEIJDHF = AGFOOEIJDHF;
+	}
+
+	public void PMJGEMOPFGI(ref JHBBJCFBLBE IPGDKGJKDNO)
+	{
+		switch (IPGDKGJKDNO.FJLCJIEGCKC)
+		{
+		case GNGCBBDALLC.PlayEffect:
+		{
+			uint num = KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC);
+			MKLCJPHLKMM dataById = LKPKEOCIFAI.BAKEMJHPDLG.GetDataById(num);
+			if (dataById != null)
+			{
+				AEBPGIHNDFO(dataById);
+			}
+			break;
+		}
+		case GNGCBBDALLC.Visible:
+			FCHGPGONDMM(KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC));
+			break;
+		}
+	}
+
+	public override void Destroy()
+	{
+	}
+}

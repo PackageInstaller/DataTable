@@ -1,0 +1,8 @@
+public struct ODNBECPLMMA
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+
+	public bool JHKBELNJKMM;
+
+	public OGLGGHCHOLG DACJDNDJMAG;
+}

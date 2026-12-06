@@ -1,0 +1,62 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MAJPINHKOHK
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton KHFNHKIBFEF;
+
+	private Text FPEEIBOAPIJ;
+
+	private Image GCLAMIDCKEG;
+
+	private RectTransform ONGCBKDCHJJ;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KHFNHKIBFEF = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Icon");
+		FPEEIBOAPIJ = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_RewardNum");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+		ONGCBKDCHJJ = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Special");
+	}
+
+	public void AGBIEHDPONB(OIJFLKHENML OEDJAIAEONJ, int INBEPFFJIJG = 0, bool PLMCKJFHAGN = false)
+	{
+		APCFNMEIDEM.KCDPEBICDPI((int)OEDJAIAEONJ.IHCHOJFOAAJ, GCLAMIDCKEG);
+		GCLAMIDCKEG.raycastTarget = true;
+		FPEEIBOAPIJ.text = HOMJKCMHFCE.OEFJKLGKDEC(260412, INBEPFFJIJG);
+		KHFNHKIBFEF.interactable = true;
+		Singleton<KPCJJPMADCP>.Instance.LDLOOKIHCMO(KHFNHKIBFEF.gameObject, OEDJAIAEONJ, 0, FHLACNJDNDM: false, NIIFDJDJMNP: false, 0uL);
+		if (ONGCBKDCHJJ != null)
+		{
+			ONGCBKDCHJJ.KJKHOEOBEPE(PLMCKJFHAGN);
+		}
+	}
+
+	public void LJIFGCCBABD(bool NGADOECMJMP)
+	{
+		KHFNHKIBFEF.interactable = NGADOECMJMP;
+		GCLAMIDCKEG.raycastTarget = NGADOECMJMP;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public MAJPINHKOHK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

@@ -1,0 +1,4 @@
+public interface HMIAFLNBENB
+{
+	void BECGLGNGOJH(EPGBMPBMCMA JFBOPDPJMIN);
+}

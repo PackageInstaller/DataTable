@@ -1,0 +1,6 @@
+public struct DCELPPJBMDK(uint IHCHOJFOAAJ, string LOFOELMBDBM)
+{
+	public uint BJHIGAPDGBP = IHCHOJFOAAJ;
+
+	public string MOLMKCBPIAH = LOFOELMBDBM;
+}

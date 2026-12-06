@@ -1,0 +1,60 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KONOFECHPFL
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text LHNGBLCNFLB;
+
+	private Text JCBLFGPKLKL;
+
+	private ScrollListChild FAALMOIFKAC;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void NCPMBMFLPOH(int NLICIHAFMDA)
+	{
+		JCBLFGPKLKL.KJKHOEOBEPE(NLICIHAFMDA < 0);
+		LHNGBLCNFLB.KJKHOEOBEPE(NLICIHAFMDA > 0);
+		LHNGBLCNFLB.transform.parent.KJKHOEOBEPE(NLICIHAFMDA != 0);
+		string text = "";
+		if (NLICIHAFMDA > 0)
+		{
+			text = "+";
+		}
+		JCBLFGPKLKL.text = text + NLICIHAFMDA;
+		LHNGBLCNFLB.text = text + NLICIHAFMDA;
+	}
+
+	public KONOFECHPFL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void HLHNPGAEOJD(MFIBNDNAIKP HJBMADMLDLD, uint OGFICFLOGKJ, int NLICIHAFMDA, bool NINBDFJJMNM = false)
+	{
+		FAALMOIFKAC.PNIJEOPHBEE();
+		ONMLNDAMDLL.PFIIFNHHGAE(HJBMADMLDLD, OGFICFLOGKJ.ToString(), FAALMOIFKAC, Color.white, NINBDFJJMNM);
+		NCPMBMFLPOH(NLICIHAFMDA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		LHNGBLCNFLB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_UPNum");
+		JCBLFGPKLKL = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_DownNum");
+		FAALMOIFKAC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Content");
+	}
+}

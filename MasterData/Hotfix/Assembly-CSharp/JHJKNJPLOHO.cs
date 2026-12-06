@@ -1,0 +1,6 @@
+public struct JHJKNJPLOHO(string DMIMCAFFDKF, float BKAHDCCPEHL)
+{
+	public string LOPIOJPHBAN = DMIMCAFFDKF;
+
+	public float OLFFCCHBKAN = BKAHDCCPEHL;
+}

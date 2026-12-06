@@ -1,0 +1,17 @@
+using System;
+using UnityEngine;
+
+public interface FKPHFGDMIKM : EBBKKBJBCFD
+{
+	int NBHAONPHDKD { get; }
+
+	FPGCICMEIBN FJEPMDBMOJE();
+
+	void BEGKLNCAFOL();
+
+	void LNFPOAAIHMH(GUISkin APIGEFILJDM, bool OKKPOFJAMFP);
+
+	void HOIKCAGFOLD(string LOFOELMBDBM = null);
+
+	FPGCICMEIBN ABNBNJCBBGN(Action EPCOOECJFFH, string LOFOELMBDBM = null);
+}

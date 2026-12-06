@@ -1,0 +1,21 @@
+using System;
+
+internal readonly struct OOGNIOFKPCE(uint GLMHFKJLMDP, uint AFGIIBLMMGI, int LMLEKCDDHDC, int EFBJOMFJHHC) : IEquatable<OOGNIOFKPCE>
+{
+	public readonly uint OMPKIALFHKL = GLMHFKJLMDP;
+
+	public readonly uint NJDOHPDMNOG = AFGIIBLMMGI;
+
+	public readonly int GEAAHJFFIMG = LMLEKCDDHDC;
+
+	public readonly int MIFKJKBLHLB = EFBJOMFJHHC;
+
+	public bool Equals(OOGNIOFKPCE FAGMGGJEEDO)
+	{
+		if (OMPKIALFHKL == FAGMGGJEEDO.OMPKIALFHKL && NJDOHPDMNOG == FAGMGGJEEDO.NJDOHPDMNOG && GEAAHJFFIMG == FAGMGGJEEDO.GEAAHJFFIMG)
+		{
+			return MIFKJKBLHLB == FAGMGGJEEDO.MIFKJKBLHLB;
+		}
+		return false;
+	}
+}

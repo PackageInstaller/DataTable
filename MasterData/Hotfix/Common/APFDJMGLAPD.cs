@@ -1,0 +1,4 @@
+public struct APFDJMGLAPD
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

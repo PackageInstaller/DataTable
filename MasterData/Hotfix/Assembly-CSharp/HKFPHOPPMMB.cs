@@ -1,0 +1,78 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class HKFPHOPPMMB
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ALECGJNLLNK;
+
+	private Image HBIICEPNCLH;
+
+	private TextImgColorList NCGFKOECAPC;
+
+	public void NBOILJEKBNC()
+	{
+		ALECGJNLLNK.IADCEMBKBHK(string.Empty);
+		if (HBIICEPNCLH != null)
+		{
+			HBIICEPNCLH.fillAmount = 0f;
+		}
+		AGHHMENBCAK(IDJOLHPECMD: false);
+	}
+
+	public void PKBKGFGNFBL(BAFGDOHJGHK IEELGIJIDAL)
+	{
+		if (IEELGIJIDAL == null || IEELGIJIDAL.AMAINBNGKAK == null)
+		{
+			NBOILJEKBNC();
+			return;
+		}
+		MKHGICGKFKH mKHGICGKFKH = IEELGIJIDAL.AMAINBNGKAK.NLCEOGLCJCH;
+		if (mKHGICGKFKH == MKHGICGKFKH.EsTargetStageBehaviorScore)
+		{
+			MCDKLCICHEL mCDKLCICHEL = MCDKLCICHEL.Increase;
+			FIJPHGPMPIL fIJPHGPMPIL = IEELGIJIDAL.NAEJIDJEDKH;
+			uint num = ((fIJPHGPMPIL.IGGCGCNCHBD > fIJPHGPMPIL.HDHPJINHOMO) ? fIJPHGPMPIL.HDHPJINHOMO : fIJPHGPMPIL.IGGCGCNCHBD);
+			uint num2 = ((mCDKLCICHEL == MCDKLCICHEL.Decrease) ? (fIJPHGPMPIL.HDHPJINHOMO - num) : num);
+			float value = ((fIJPHGPMPIL.HDHPJINHOMO != 0) ? ((float)num2 / (float)fIJPHGPMPIL.HDHPJINHOMO) : 0f);
+			ALECGJNLLNK.IADCEMBKBHK(num2.ToString());
+			if (HBIICEPNCLH != null)
+			{
+				HBIICEPNCLH.fillAmount = Mathf.Clamp01(value);
+			}
+			NCGFKOECAPC?.JPMGGLICMPB((int)mCDKLCICHEL);
+			AGHHMENBCAK(IDJOLHPECMD: true);
+		}
+		else
+		{
+			NBOILJEKBNC();
+		}
+	}
+
+	public HKFPHOPPMMB(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		HBIICEPNCLH = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Bar");
+		NCGFKOECAPC = EBPOFLJGDIC.GMBACJEEACH<TextImgColorList>("mColor_Bar");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

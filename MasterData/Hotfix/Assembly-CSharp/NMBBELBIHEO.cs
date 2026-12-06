@@ -1,0 +1,6 @@
+using IWanna;
+
+public interface NMBBELBIHEO
+{
+	bool NNANHFAGKBI(LLANCDDAKGA JDNMKPCKAOB, Actor HLENOEFFOKD);
+}

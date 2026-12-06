@@ -1,0 +1,4 @@
+public struct DCGDLGNGIKP
+{
+	public ONLPPIMOFHL NDLNINNCHLP;
+}

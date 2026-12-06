@@ -1,0 +1,16 @@
+public interface IKAHHEBGKBG
+{
+	FEAOJHGABFL DLDBBPBFGFI { get; }
+
+	int FOJAPDMNOAP { get; }
+
+	LMDJLIKFEAJ MDHIPPIJHOI { get; }
+
+	MHLDCAEMOMJ MBGAGEAOCBB { get; }
+
+	void GCOIBHGFMOC(bool HBBIHLOGEDB = false);
+
+	void FHLHFDAOHPE();
+
+	void MMNMNCIDEPN(bool JMIBAFKJDJF);
+}

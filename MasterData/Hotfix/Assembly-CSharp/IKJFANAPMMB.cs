@@ -1,0 +1,26 @@
+public class IKJFANAPMMB
+{
+	public uint NGLFLNBPMOE;
+
+	public bool JCKLKPMBLED = true;
+
+	public PABHHEEENIF KAAFGNGLFGL;
+
+	public uint HOLICCINOFK;
+
+	public int HGANLHNOHML;
+
+	public int DNCPPMDLCPE;
+
+	public EGLFEHPMGPN PBFPGAOEONK;
+
+	public void NIJCKENBIHJ()
+	{
+		JCKLKPMBLED = true;
+		HOLICCINOFK = 0u;
+		KAAFGNGLFGL = PABHHEEENIF.Gun;
+		HGANLHNOHML = 0;
+		DNCPPMDLCPE = 0;
+		PBFPGAOEONK = EGLFEHPMGPN.None;
+	}
+}

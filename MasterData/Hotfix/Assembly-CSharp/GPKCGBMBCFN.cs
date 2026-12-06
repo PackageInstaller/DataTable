@@ -1,0 +1,4 @@
+public interface GPKCGBMBCFN : BBDLMJHBGNJ
+{
+	void OKLKJLAPMGP(float PHLIBECGKMO);
+}

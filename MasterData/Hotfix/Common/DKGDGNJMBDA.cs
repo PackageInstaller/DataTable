@@ -1,0 +1,18 @@
+public struct DKGDGNJMBDA
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int MCECGOJNAPA;
+
+	public int KKKCAGAAEDA;
+
+	public int LCIKJEDDPPI;
+
+	public PFOKKIECJCM MBKEDPKEBLJ;
+
+	public PFOKKIECJCM EFMNFFMPLIN;
+
+	public uint HBHKMDAIGDL;
+
+	public uint ECDGJCKGMPB;
+}

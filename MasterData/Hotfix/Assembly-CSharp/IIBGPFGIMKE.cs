@@ -1,0 +1,65 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class IIBGPFGIMKE
+{
+	private List<int> KMNFHOHKLCD = new List<int> { 390001, 390002 };
+
+	private Action<APNINOCKOFD> KCFKKOAOCIL;
+
+	private APNINOCKOFD MJAAHMEOJLJ;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton OKHLJADLBOO;
+
+	private RectTransform HCCCMKBBEIF;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		OKHLJADLBOO = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_GuildEditTopBarItem");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CFINNMLOKMH(GameObject PJIBLJBPEAO)
+	{
+		KCFKKOAOCIL?.Invoke(MJAAHMEOJLJ);
+	}
+
+	public void LIFGEAPPCNK(bool NMBFAHLNFFF)
+	{
+		OKHLJADLBOO.interactable = NMBFAHLNFFF;
+	}
+
+	public void PKBKGFGNFBL(APNINOCKOFD EAFPOFMKCCC, Action<APNINOCKOFD> EKKHGACDHMG)
+	{
+		DCLHIBHKHKB.text = HOMJKCMHFCE.OEFJKLGKDEC(KMNFHOHKLCD.get_Item((int)EAFPOFMKCCC));
+		KCFKKOAOCIL = EKKHGACDHMG;
+		MJAAHMEOJLJ = EAFPOFMKCCC;
+	}
+
+	public IIBGPFGIMKE(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(OKHLJADLBOO).onClick = CFINNMLOKMH;
+	}
+}

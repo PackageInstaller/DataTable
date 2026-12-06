@@ -1,0 +1,10 @@
+public class COGPFKIHNPG : OJGDKOKJOID
+{
+	public readonly bool INFNMBDAIDC;
+
+	public COGPFKIHNPG(FOLIEOFGDCF PLKKMOJMPPO, bool OJIFEMJPOAB = false)
+		: base(PLKKMOJMPPO, 0L)
+	{
+		INFNMBDAIDC = OJIFEMJPOAB;
+	}
+}

@@ -1,0 +1,80 @@
+using CommonFrameWork;
+using GF2.Message;
+
+public class HCNBODGFOBE : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF, GDKGLKCMGFB
+{
+	private LoadingCtrl MJAIPLBKJDI;
+
+	private int OBCMBFIKEIC;
+
+	private int ECOABNENOII;
+
+	private OEOEHHODOMN CKGKHOAOMPI;
+
+	public KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF KNEHOBDMIMP => this;
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		MJAIPLBKJDI = MLLNNPOCEDM.GetComponentInChildren<LoadingCtrl>();
+		if (CKGKHOAOMPI != null)
+		{
+			HNOIJIAPLAD hNOIJIAPLAD = CKGKHOAOMPI.CBPPBBIJIFP<HNOIJIAPLAD>("StageData");
+			MJAIPLBKJDI?.IPNFKGMIGKJ(hNOIJIAPLAD?.IHCHOJFOAAJ ?? 0);
+		}
+		else
+		{
+			MJAIPLBKJDI?.IPNFKGMIGKJ();
+		}
+		MJAIPLBKJDI?.PHAPPIBPKED(ECOABNENOII);
+	}
+
+	public void DCBAJJNBDMC(float PDHMIFOADMN)
+	{
+		OBCMBFIKEIC = (int)(PDHMIFOADMN * 100f);
+	}
+
+	public bool JGNCMIAPFFJ()
+	{
+		if (OBCMBFIKEIC >= 99)
+		{
+			return ECOABNENOII >= 99;
+		}
+		return false;
+	}
+
+	protected override void LKOLLIOIEBI()
+	{
+		base.LKOLLIOIEBI();
+		if (ECOABNENOII < OBCMBFIKEIC)
+		{
+			ECOABNENOII += 3;
+			MJAIPLBKJDI?.PHAPPIBPKED(ECOABNENOII);
+		}
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		MJAIPLBKJDI?.GCOIBHGFMOC();
+		Singleton<MessageSystemEx>.Instance.SendMessage(1135u, null);
+		base.FALCDMCOLAO();
+	}
+
+	protected override void HEIOIBOCHLK()
+	{
+		base.HEIOIBOCHLK();
+		Singleton<KOOODOBOGBA>.Instance.JJDPNBIFBPH.MBBOJKDDNPL(0f);
+		Singleton<MessageSystemEx>.Instance.SendMessage(1214u, null);
+		Singleton<MessageSystemEx>.Instance.SendMessage(1429u, null);
+	}
+
+	public HCNBODGFOBE(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		OBCMBFIKEIC = 0;
+		ECOABNENOII = 0;
+		CKGKHOAOMPI = BLBAOLKJKLI.CEGOMBCLFEM as OEOEHHODOMN;
+		LNLDGGEBFHI = AAMKJNBPDLB();
+		EIJFLKEIEOB = true;
+	}
+}

@@ -1,0 +1,125 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class IIGJPGFAKNI
+{
+	private KFJCEKBMONE CNAEJNPAMAO;
+
+	private OLDEEANKNNL KAPPPNFJGGM;
+
+	private FAKAOGGEFPN OOOGHJHIOOK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text GNKBGIIPLIC;
+
+	private Text KCDGAIEEALN;
+
+	private Text KHGHOLHKKCM;
+
+	private Text JDHONFBEKIM;
+
+	private Text ALECGJNLLNK;
+
+	private Text MIFDJNKHAEC;
+
+	private ScrollListChild NPOKMAKLLFI;
+
+	private Image EMLEILCDEAP;
+
+	private Image FFDOOFADBAL;
+
+	private RectTransform BGGCJLDIIMB;
+
+	private Animator NNDDANAKPNM;
+
+	public void PKBKGFGNFBL(KFJCEKBMONE DMLAAAJAFLL, int LLHOLOLDGHL)
+	{
+		CNAEJNPAMAO = DMLAAAJAFLL;
+		int num = LLHOLOLDGHL + 1;
+		OOOGHJHIOOK = AccountNetCmdHandler.MBOFIKPHPBM(DMLAAAJAFLL.JBGLLFEKJMH);
+		string text = "";
+		if (OOOGHJHIOOK != null)
+		{
+			KAPPPNFJGGM.PKBKGFGNFBL(OOOGHJHIOOK);
+			KAPPPNFJGGM.AEODKCAPBCM(OOOGHJHIOOK.EEKPIJAHOFK != Singleton<AccountNetCmdHandler>.Instance.GetUID());
+			text = OOOGHJHIOOK.MOLMKCBPIAH;
+			JDHONFBEKIM.text = string.Format(HOMJKCMHFCE.OEFJKLGKDEC(390068), OOOGHJHIOOK.CBLHHMLLKCE.ToString());
+		}
+		uint num2 = DMLAAAJAFLL.FACMIBLKGMI;
+		uint num3 = DMLAAAJAFLL.DKNCJEPGFOG;
+		if (num > 3)
+		{
+			NNDDANAKPNM.SetInteger("RankNum", 4);
+		}
+		else
+		{
+			NNDDANAKPNM.SetInteger("RankNum", num);
+		}
+		GNKBGIIPLIC.text = num.ToString();
+		CGACJINAGBD dataById = LKPKEOCIFAI.GEODLGPNOHM.GetDataById((uint)DMLAAAJAFLL.AHPPPHNPKEJ);
+		if (dataById != null)
+		{
+			KCDGAIEEALN.text = dataById.LFGKLDPELDJ.EFBNCCHMFCE;
+		}
+		switch (DMLAAAJAFLL.AHPPPHNPKEJ)
+		{
+		case LIPACBGJBON.JobLeader:
+			FFDOOFADBAL.color = OGHFECDKBND.CMJAPAJLDLC;
+			break;
+		case LIPACBGJBON.JobManager:
+			FFDOOFADBAL.color = OGHFECDKBND.HMENDGEDJOH;
+			break;
+		case LIPACBGJBON.JobNormal:
+			FFDOOFADBAL.color = OGHFECDKBND.OPMBDFODFDH;
+			break;
+		}
+		KHGHOLHKKCM.text = text;
+		ALECGJNLLNK.text = num2.ToString();
+		MIFDJNKHAEC.text = num3.ToString();
+		BGGCJLDIIMB.KJKHOEOBEPE(LLHOLOLDGHL <= 3);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		KAPPPNFJGGM.MHEEICBDOEE();
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void CLPBAHLDDKC()
+	{
+		Singleton<BGOLELMCJCK>.Instance.POOILOJAJOK(OOOGHJHIOOK);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GNKBGIIPLIC = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Ranking");
+		KCDGAIEEALN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Rank");
+		KHGHOLHKKCM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_PlayerName");
+		JDHONFBEKIM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Level ");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		MIFDJNKHAEC = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num_1");
+		NPOKMAKLLFI = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_GrpPlayerAvatar");
+		EMLEILCDEAP = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_RankLine");
+		FFDOOFADBAL = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_ColorBg");
+		BGGCJLDIIMB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mGrpBg_Rank");
+		NNDDANAKPNM = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_RankNum");
+	}
+
+	public IIGJPGFAKNI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		KAPPPNFJGGM = new OLDEEANKNNL(NPOKMAKLLFI.GHHMGPGKEBD());
+		KAPPPNFJGGM.NHICJPKDHFC(CLPBAHLDDKC);
+	}
+}

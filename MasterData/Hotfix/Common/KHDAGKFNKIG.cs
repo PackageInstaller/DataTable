@@ -1,0 +1,20 @@
+public struct KHDAGKFNKIG
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG DPNOOAKNGAM;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public OGLGGHCHOLG OPEIBJLGPHE;
+
+	public OGLGGHCHOLG DMBPGNNCOLA;
+
+	public uint EHCEJOBBNPF;
+
+	public int HDIFGJEOLNK;
+
+	public int IELCCPFAGMD;
+
+	public int JPMNAACBGIM;
+}

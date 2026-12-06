@@ -1,0 +1,111 @@
+using System;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GCCNFLDLFOB
+{
+	public int COACHGFPJNP;
+
+	public HLFHJEOKGDE JPCDKDEOKMG;
+
+	public bool KAFLLCPOOEE;
+
+	public bool BDKMCBKFNGO;
+
+	public Action<GCCNFLDLFOB, bool> BBOLIGLOAOC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton BHMBNPHKLKN;
+
+	private Animator BDOHHLOOFPP;
+
+	private Image CPMOMGJGKJC;
+
+	private Text DCLHIBHKHKB;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private RectTransform JEKNLFAJNHM;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private RectTransform GBFIMFOLPFG;
+
+	private RectTransform HJOIGMGOICC;
+
+	private RectTransform JIJEDCLPKBE;
+
+	[CompilerGenerated]
+	private void GANEDFLGDCF(GameObject PJIBLJBPEAO)
+	{
+		BBOLIGLOAOC?.Invoke(this, arg2: true);
+	}
+
+	public GCCNFLDLFOB(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		BHMBNPHKLKN.HNHNMLLJGOI((GameObject PJIBLJBPEAO) =>
+		{
+			BBOLIGLOAOC?.Invoke(this, arg2: true);
+		});
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		BDOHHLOOFPP = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Self");
+		CPMOMGJGKJC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Map");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		JEKNLFAJNHM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_MissingSupplies");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		GBFIMFOLPFG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_TaskIcon");
+		HJOIGMGOICC = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_MainTask");
+		JIJEDCLPKBE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GunTask");
+	}
+
+	public void NKKEJDKGIKJ(bool AEGBDPPNNHC)
+	{
+		BHMBNPHKLKN.interactable = !AEGBDPPNNHC;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void PKBKGFGNFBL(HLFHJEOKGDE DMLAAAJAFLL, int JFDBEBMJNEE, Action<GCCNFLDLFOB, bool> JJKNCOLEFOO = null)
+	{
+		JPCDKDEOKMG = DMLAAAJAFLL;
+		COACHGFPJNP = JFDBEBMJNEE;
+		BBOLIGLOAOC = JJKNCOLEFOO;
+		DCLHIBHKHKB.text = JPKBLHJDOAI.MEKONCAOKFG(DMLAAAJAFLL.LOFOELMBDBM);
+		GGKNNFIEMNN dataById = LKPKEOCIFAI.CAIBGPKMLNG.GetDataById(DMLAAAJAFLL.IHCHOJFOAAJ);
+		if (dataById != null)
+		{
+			CPMOMGJGKJC.sprite = APCFNMEIDEM.CJNGONEAOEM("MapSel", dataById.GKGCJCCEELN);
+		}
+		KAFLLCPOOEE = !Singleton<MHJIIPMGNOD>.Instance.JJMPEJPHEAC(DMLAAAJAFLL.IHCHOJFOAAJ);
+		DLKGNKNFGEA.KJKHOEOBEPE(KAFLLCPOOEE);
+		BDKMCBKFNGO = Singleton<MHJIIPMGNOD>.Instance.FKNIONPPBME(DMLAAAJAFLL.IHCHOJFOAAJ);
+		JEKNLFAJNHM.KJKHOEOBEPE(BDKMCBKFNGO);
+		bool flag = Singleton<MHJIIPMGNOD>.Instance.FMCLGMHBNGJ(DMLAAAJAFLL.IHCHOJFOAAJ) != 0;
+		bool flag2 = Singleton<MHJIIPMGNOD>.Instance.FKIHFILOCGI(DMLAAAJAFLL.IHCHOJFOAAJ) != 0;
+		GBFIMFOLPFG.KJKHOEOBEPE(flag | flag2);
+		HJOIGMGOICC.KJKHOEOBEPE(flag);
+		JIJEDCLPKBE.KJKHOEOBEPE(flag2);
+		UIRedPointWatcher.FNHOIPPPNIL(HDNOCBKKKCH, DIMDDAKHCEB.EECLNFOJLBF(DMLAAAJAFLL.IHCHOJFOAAJ));
+	}
+}

@@ -1,0 +1,57 @@
+using UnityEngine;
+
+public class OEPMANKMMBH : FAMJDPHBNPO
+{
+	private readonly uint FFEKBIMOLKK;
+
+	private ulong JMEBPMMGOKF;
+
+	private float EFININNHPHK;
+
+	private bool GJGLEOGFCMC = true;
+
+	public uint BJHIGAPDGBP => FFEKBIMOLKK;
+
+	public bool AFFJPPPMDLD()
+	{
+		if (DKPKAKAEJLO.IMEHFOJFKKB.HEOMKHKAJHD() < JMEBPMMGOKF)
+		{
+			return EFININNHPHK > 0f;
+		}
+		return false;
+	}
+
+	public void KKPEKIGHIOH(LBLBDBAFGHJ.MKPBKKAMJMC.LFENKLNAJFE GLJCEGGBFHC)
+	{
+	}
+
+	public uint BDCJABPHONE()
+	{
+		return (uint)Mathf.RoundToInt(EFININNHPHK * 100f);
+	}
+
+	public OEPMANKMMBH(uint IHCHOJFOAAJ)
+	{
+		FFEKBIMOLKK = IHCHOJFOAAJ;
+	}
+
+	public Sprite OOIALDOLBOF()
+	{
+		return LKPKEOCIFAI.PLDAANPLJJC.GetDataById(FFEKBIMOLKK)?.OOIALDOLBOF();
+	}
+
+	public bool JOJBNCMGKKE()
+	{
+		return GJGLEOGFCMC;
+	}
+
+	public void KKPEKIGHIOH(GHCOFOMMAMF GLJCEGGBFHC)
+	{
+		if (GLJCEGGBFHC?.KMBKBHEANKH != null)
+		{
+			JMEBPMMGOKF = GLJCEGGBFHC.KMBKBHEANKH.CMOLOLMDHBF;
+			EFININNHPHK = GLJCEGGBFHC.KMBKBHEANKH.NAEJIDJEDKH;
+			GJGLEOGFCMC = false;
+		}
+	}
+}

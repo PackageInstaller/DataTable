@@ -1,0 +1,4 @@
+public struct KDHHONDEIFC
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

@@ -1,0 +1,47 @@
+using Google.Protobuf.Reflection;
+
+public enum LGAFFKLLECD
+{
+	[OriginalName("LobbyTutorialActionType_none")]
+	None,
+	[OriginalName("ui_action")]
+	UiAction,
+	[OriginalName("commander_action")]
+	CommanderAction,
+	[OriginalName("scene_action")]
+	SceneAction,
+	[OriginalName("gun_action")]
+	GunAction,
+	[OriginalName("avg_action")]
+	AvgAction,
+	[OriginalName("autodoor_shutdown")]
+	AutodoorShutdown,
+	[OriginalName("door_replace_interaction")]
+	DoorReplaceInteraction,
+	[OriginalName("furniture_shutdown")]
+	FurnitureShutdown,
+	[OriginalName("tututorial_message")]
+	TututorialMessage,
+	[OriginalName("commander_message")]
+	CommanderMessage,
+	[OriginalName("wait_for_input")]
+	WaitForInput,
+	[OriginalName("build_func_close")]
+	BuildFuncClose,
+	[OriginalName("gunSet_func_close")]
+	GunSetFuncClose,
+	[OriginalName("black_screen")]
+	BlackScreen,
+	[OriginalName("open_ui")]
+	OpenUi,
+	[OriginalName("daliy_reward")]
+	DaliyReward,
+	[OriginalName("furniture_replace_interaction")]
+	FurnitureReplaceInteraction,
+	[OriginalName("block_lobby_level_up")]
+	BlockLobbyLevelUp,
+	[OriginalName("block_commander_input")]
+	BlockCommanderInput,
+	[OriginalName("ui_cursor")]
+	UiCursor
+}

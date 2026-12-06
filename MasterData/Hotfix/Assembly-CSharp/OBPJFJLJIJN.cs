@@ -1,0 +1,17 @@
+using System;
+
+public sealed class OBPJFJLJIJN
+{
+	public readonly MLOPDAPGEGH HPJHGCMDJAB;
+
+	public readonly Type PGCPEMEDFHF;
+
+	public readonly string DICBPLAODIN;
+
+	public OBPJFJLJIJN(MLOPDAPGEGH KAAFGNGLFGL, Type FPGBGDIPLOG, string IJNGJEMJGIC)
+	{
+		HPJHGCMDJAB = KAAFGNGLFGL;
+		PGCPEMEDFHF = FPGBGDIPLOG;
+		DICBPLAODIN = IJNGJEMJGIC;
+	}
+}

@@ -1,0 +1,4 @@
+public interface EFCKAGAEHPO
+{
+	void KKOFLOEDLCF<T>(string LOFOELMBDBM, T GIANBBJADPH) where T : HGAOAIONLFD;
+}

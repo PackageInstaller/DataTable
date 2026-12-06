@@ -1,0 +1,12 @@
+public struct FKCEFLFLGCC
+{
+	public int ABJMHMEFHOE;
+
+	public int BDILEKECPDO;
+
+	public int KFEFKPKMNBF;
+
+	public OGLGGHCHOLG OMGCJNJOKGH;
+
+	public OGLGGHCHOLG HANNKGNKEGL;
+}

@@ -1,0 +1,19 @@
+public enum KKBEGBNPCPP
+{
+	Normal,
+	WeakenLine,
+	WeakenUnattackLine,
+	Highlight,
+	UnattackLine,
+	Ally,
+	AllyHighlight,
+	SuppressFrom,
+	SuppressTo,
+	AllEnemyAttack,
+	FriendSupportAttack,
+	EnemySupportAttack,
+	AttackFirstPlayer1,
+	AttackFirstPlayer2,
+	AttackFirstPlayer3,
+	AttackFirstPlayer4
+}

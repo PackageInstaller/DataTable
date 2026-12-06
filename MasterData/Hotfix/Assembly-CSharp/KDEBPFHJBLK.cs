@@ -1,0 +1,4 @@
+public interface KDEBPFHJBLK
+{
+	bool ENDKKJFALOP(int JINOKPDFADM, int HIHDCPBDGDB);
+}

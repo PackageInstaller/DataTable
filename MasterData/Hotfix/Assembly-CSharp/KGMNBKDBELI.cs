@@ -1,0 +1,21 @@
+public enum KGMNBKDBELI
+{
+	None,
+	SystemPlayerAttr,
+	SystemPlayerById,
+	SystemPresetById,
+	SystemEnemy,
+	EmbattlePlayerLevelUp,
+	EmbattlePlayer,
+	EmbattleEnemy,
+	BattlePreset,
+	BattlePlayer,
+	BattleEnemy,
+	BattleSummon,
+	BattlePresetEnemy,
+	DZTeam,
+	DZInGameWorld,
+	EnemyRobot,
+	RoguePreset,
+	DzEthnicEnemy
+}

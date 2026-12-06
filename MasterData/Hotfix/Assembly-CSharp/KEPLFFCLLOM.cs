@@ -1,0 +1,88 @@
+using CommonFrameWork;
+using LogEngine;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KEPLFFCLLOM
+{
+	private OIJFLKHENML JGPHHHLKGFI;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text GMKMFJMJLDD;
+
+	private Text BJNFMPMMGFN;
+
+	private Text DCLHIBHKHKB;
+
+	private GFButton AOIOJNJICHB;
+
+	private RectTransform CPIFLJMHDAA;
+
+	private RectTransform BLLNENFDINA;
+
+	private Image LAPLMAKOKHJ;
+
+	private Image GBPKIOJKBPO;
+
+	public void EGBJFJGCLAB(GIIMHGCGMOP HACPHOANJDO)
+	{
+		if (HACPHOANJDO.CICBJAGANKJ.Length != 1)
+		{
+			LoggerHelper.Error($"mylog:配置推荐武器错误：{HACPHOANJDO.IHCHOJFOAAJ}");
+			return;
+		}
+		uint num = HACPHOANJDO.CICBJAGANKJ[0];
+		JGPHHHLKGFI = HOMJKCMHFCE.OMFPOKKFHHO(num);
+		EJNIMGOPKGL dataById = LKPKEOCIFAI.DGINJBPBGEM.GetDataById(num);
+		bool flag = Singleton<KOBBPNOHLFJ>.Instance.GDMBCIKIHIP(num);
+		CPIFLJMHDAA.KJKHOEOBEPE(flag);
+		BLLNENFDINA.KJKHOEOBEPE(!flag);
+		LAPLMAKOKHJ.sprite = APCFNMEIDEM.LHBOAKNAHIG(dataById.NOAHFPNCGBI);
+		DCLHIBHKHKB.text = dataById.LOFOELMBDBM.EFBNCCHMFCE;
+		AOIOJNJICHB.ABKMCKCGHPF(GIHMMLNNCLB);
+		string iJIFPNKFDHP = "Icon_GashaponDialog_Purple";
+		if (dataById.LLHOLOLDGHL == 5)
+		{
+			iJIFPNKFDHP = "Icon_GashaponDialog_Golden";
+		}
+		GBPKIOJKBPO.sprite = APCFNMEIDEM.AHPLGKIEBKA("GashaponPic", iJIFPNKFDHP);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GMKMFJMJLDD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Text_1");
+		BJNFMPMMGFN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Text_2");
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		AOIOJNJICHB = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChrRecommendWeaponItem");
+		CPIFLJMHDAA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Awarded");
+		BLLNENFDINA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_UnAward");
+		LAPLMAKOKHJ = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Weapon");
+		GBPKIOJKBPO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Bg");
+	}
+
+	private void GIHMMLNNCLB()
+	{
+		NLMJDPDDGON.JLKLAKGIIAK(JGPHHHLKGFI, 0, BIOLIGKLMKG: false, NHFOLONOJIO: false, 0uL, null, LEOJMAMPPDH: false, FIODDCNPDGO: false, OEAHHPPIFJI: false, DMOHOGKAKJN: false, JDIODECMHMG: false, HIMDDBBNIBJ: false, MNFKNAJENPP: true);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.parent.KJKHOEOBEPE(IDJOLHPECMD);
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public KEPLFFCLLOM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

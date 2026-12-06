@@ -1,0 +1,47 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class FBCOIFALAFC
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text KBADMONMIGD;
+
+	private Image GCLAMIDCKEG;
+
+	public FBCOIFALAFC(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		KBADMONMIGD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TextNum");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+
+	public void PKBKGFGNFBL(DOJMNCEFIOO DMLAAAJAFLL, int IMBDBDFDNLH)
+	{
+		string text = IMBDBDFDNLH.ToString();
+		if (DMLAAAJAFLL != null && DMLAAAJAFLL.PEHPKKFOKGN == 2)
+		{
+			text = MHCKECCEIAH.BJCPODKDEGO(IMBDBDFDNLH, 0);
+		}
+		KBADMONMIGD.text = text;
+		GCLAMIDCKEG.sprite = APCFNMEIDEM.LJKFCBPIPDA(DMLAAAJAFLL.HJANMMINPGN + "_64");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

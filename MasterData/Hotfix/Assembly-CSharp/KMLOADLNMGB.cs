@@ -1,0 +1,65 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KMLOADLNMGB
+{
+	private int JFDBEBMJNEE;
+
+	private Action<int> DFILELMJJCB;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton BHMBNPHKLKN;
+
+	private Image GCLAMIDCKEG;
+
+	private void JOMABINPGBD()
+	{
+		DFILELMJJCB?.Invoke(JFDBEBMJNEE);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		DFILELMJJCB = null;
+	}
+
+	public void FNIIHAPIDGB(int JFDBEBMJNEE, Action<int> DFILELMJJCB)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		this.DFILELMJJCB = DFILELMJJCB;
+		AGAKLCLLJEN.CJGPJJBDNEL(BHMBNPHKLKN, JOMABINPGBD);
+	}
+
+	public void GHFBIPNAGJM(bool IMBDBDFDNLH)
+	{
+		AGAKLCLLJEN.GHFBIPNAGJM(BHMBNPHKLKN, IMBDBDFDNLH);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public KMLOADLNMGB(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void HACMGHNIMIE(string LJOKKHADJFE)
+	{
+		Sprite iFECOKPIPNB = APCFNMEIDEM.CBCCOEEJCOB(LJOKKHADJFE);
+		AGAKLCLLJEN.JCDBOJLIDBB(GCLAMIDCKEG, iFECOKPIPNB);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		GCLAMIDCKEG = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Icon");
+	}
+}

@@ -1,0 +1,8 @@
+public interface EMHAJIGLLMC
+{
+	void LDLOOKIHCMO(LBMGLOCDGOA LAMLHJIFJIL);
+
+	void NALMLFBHNBK();
+
+	void NIJCKENBIHJ();
+}

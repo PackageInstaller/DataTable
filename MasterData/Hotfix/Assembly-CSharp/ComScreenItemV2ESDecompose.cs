@@ -1,0 +1,166 @@
+using System.Collections.Generic;
+
+public class ComScreenItemV2ESDecompose : ComScreenItemV2
+{
+	private List<MHJIIPMGNOD.LIPHEECJHFF> BFPFFDAJJBF = new List<MHJIIPMGNOD.LIPHEECJHFF>();
+
+	private List<MHJIIPMGNOD.LIPHEECJHFF> CGJMMCMDOEJ = new List<MHJIIPMGNOD.LIPHEECJHFF>();
+
+	private List<BJLDFODKDGG> IJFDDIHHJAI;
+
+	private bool GJAPGFALOFA;
+
+	public override string APPKJGCOPBM => "ESDecomposeComScreenItemSortType";
+
+	private void DJCICJJDOMF()
+	{
+		IJFDDIHHJAI.Clear();
+		IJFDDIHHJAI.Add(new BJLDFODKDGG
+		{
+			GGFONGLMNDI = GGFONGLMNDI.Rank,
+			MOLMKCBPIAH = HOMJKCMHFCE.OEFJKLGKDEC(54)
+		});
+		if (GJAPGFALOFA)
+		{
+			IJFDDIHHJAI.Add(new BJLDFODKDGG
+			{
+				GGFONGLMNDI = GGFONGLMNDI.Durability,
+				MOLMKCBPIAH = HOMJKCMHFCE.OEFJKLGKDEC(2001011)
+			});
+		}
+	}
+
+	public override void ELJBEGGFCNM(object JPFCMHEDDEJ)
+	{
+		base.ELJBEGGFCNM(JPFCMHEDDEJ);
+		BFPFFDAJJBF = (JPFCMHEDDEJ as List<MHJIIPMGNOD.LIPHEECJHFF>) ?? new List<MHJIIPMGNOD.LIPHEECJHFF>();
+		CGJMMCMDOEJ = new List<MHJIIPMGNOD.LIPHEECJHFF>(BFPFFDAJJBF);
+		LGCNDICBEGJ();
+	}
+
+	private static int MAGNNJPNIAJ(MHJIIPMGNOD.LIPHEECJHFF HPHMMJPIBKN, MHJIIPMGNOD.LIPHEECJHFF DGPIJONEEHK)
+	{
+		int num = KKDEEFDHFBM(HPHMMJPIBKN);
+		int num2 = KKDEEFDHFBM(DGPIJONEEHK);
+		if (num != num2)
+		{
+			return num.CompareTo(num2);
+		}
+		uint value = HPHMMJPIBKN.LIIAEDJDEMG?.BBIPLPPPFFN?.LPPNHNIELOA ?? 0;
+		return (DGPIJONEEHK.LIIAEDJDEMG?.BBIPLPPPFFN?.LPPNHNIELOA ?? 0).CompareTo(value);
+	}
+
+	private static int CIHAAIAHEDE(MHJIIPMGNOD.LIPHEECJHFF HPHMMJPIBKN, MHJIIPMGNOD.LIPHEECJHFF DGPIJONEEHK)
+	{
+		int num = BNPHFIEJOKF(HPHMMJPIBKN);
+		int num2 = BNPHFIEJOKF(DGPIJONEEHK);
+		if (num != num2)
+		{
+			return num2.CompareTo(num);
+		}
+		uint num3 = HPHMMJPIBKN.LIIAEDJDEMG?.BBIPLPPPFFN?.LPPNHNIELOA ?? 0;
+		uint value = DGPIJONEEHK.LIIAEDJDEMG?.BBIPLPPPFFN?.LPPNHNIELOA ?? 0;
+		return num3.CompareTo(value);
+	}
+
+	public override void MPCNKJNKGOL()
+	{
+		base.MPCNKJNKGOL();
+		mBtn_TypeScreen.KJKHOEOBEPE(JLDANEKNAAH: false);
+		IJFDDIHHJAI = new List<BJLDFODKDGG>();
+		DJCICJJDOMF();
+		OBIBHNGNHKN();
+	}
+
+	public void JGEDLLCEHIL(bool DOPNDNCHIAB)
+	{
+		if (GJAPGFALOFA == DOPNDNCHIAB)
+		{
+			return;
+		}
+		GJAPGFALOFA = DOPNDNCHIAB;
+		DJCICJJDOMF();
+		if (!GJAPGFALOFA && SortId == 2001011)
+		{
+			SortId = 54;
+			if (IJFDDIHHJAI.Count > 0)
+			{
+				OIBPFMIJDFM(IJFDDIHHJAI.get_Item(0));
+			}
+		}
+	}
+
+	private static int KKDEEFDHFBM(MHJIIPMGNOD.LIPHEECJHFF LIIAEDJDEMG)
+	{
+		if (LIIAEDJDEMG.LIIAEDJDEMG?.BBIPLPPPFFN == null || LIIAEDJDEMG.LIIAEDJDEMG.BBIPLPPPFFN.LPPNHNIELOA == 0)
+		{
+			return 0;
+		}
+		return LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(LIIAEDJDEMG.LIIAEDJDEMG.BBIPLPPPFFN.LPPNHNIELOA, ignoreEmpty: true)?.LLHOLOLDGHL ?? 0;
+	}
+
+	public override void AIKOOBOIANL()
+	{
+		base.AIKOOBOIANL();
+		foreach (BJLDFODKDGG item in IJFDDIHHJAI)
+		{
+			PDHNMMKJDLN pDHNMMKJDLN = HECIANNKDEB();
+			pDHNMMKJDLN.OGFBBIAJFJN((int)item.GGFONGLMNDI);
+			pDHNMMKJDLN.MHCBHMHCEJC(item.MOLMKCBPIAH);
+			pDHNMMKJDLN.GAMHCHLKMLK(DOPNDNCHIAB: false);
+			pDHNMMKJDLN.NKKEJDKGIKJ(SortId == (int)item.GGFONGLMNDI);
+		}
+	}
+
+	public override void FHOBNHJEANN()
+	{
+		CGJMMCMDOEJ.Reverse();
+		base.FHOBNHJEANN();
+	}
+
+	public override object FNOOFEDENDP()
+	{
+		return CGJMMCMDOEJ;
+	}
+
+	private static int BNPHFIEJOKF(MHJIIPMGNOD.LIPHEECJHFF LIIAEDJDEMG)
+	{
+		return LIIAEDJDEMG.LIIAEDJDEMG?.BBIPLPPPFFN?.JDCCMEEPBMJ() ?? 0;
+	}
+
+	public override void AKHPANHMLIF()
+	{
+		if (IJFDDIHHJAI != null && IJFDDIHHJAI.Count > 0)
+		{
+			OIBPFMIJDFM(IJFDDIHHJAI.get_Item(0));
+			base.AKHPANHMLIF();
+		}
+	}
+
+	public override void LGCNDICBEGJ()
+	{
+		base.LGCNDICBEGJ();
+		CGJMMCMDOEJ = new List<MHJIIPMGNOD.LIPHEECJHFF>(BFPFFDAJJBF);
+		if (SortId == 2001011)
+		{
+			CGJMMCMDOEJ.Sort(CIHAAIAHEDE);
+		}
+		else
+		{
+			CGJMMCMDOEJ.Sort(MAGNNJPNIAJ);
+		}
+		if (IsReverse)
+		{
+			CGJMMCMDOEJ.Reverse();
+		}
+	}
+
+	public override void OBIBHNGNHKN()
+	{
+		SortId = GameSettingConfig.GetInt(APPKJGCOPBM, 54);
+		if (!GJAPGFALOFA && SortId == 2001011)
+		{
+			SortId = 54;
+		}
+	}
+}

@@ -1,0 +1,57 @@
+using System;
+using CommonFrameWork;
+
+public class NDOCPKHFDJE : MHNNAHPAAHD
+{
+	private bool FGGEGDEOHEO;
+
+	private float DEMIHGOPDJC;
+
+	private float PCCDPKMIFOE = -1f;
+
+	public override void EBOAIFHGNCL()
+	{
+	}
+
+	private void IKDGLJCEBJN(string BPNAMLNEDMJ)
+	{
+		if (!FGGEGDEOHEO)
+		{
+			FGGEGDEOHEO = true;
+			DCHCAENKJLF();
+			DACLNGKEHOF.JIECPJFOILE.HGALPMHFOJL(null);
+			Singleton<LLDABKLNGOM>.Instance.GECNIGDFLJL().DBLGDPELFAF.BHDHKLLLAFE(DACLNGKEHOF);
+		}
+	}
+
+	public override void OALDFGABMCP()
+	{
+		PJMPMBBFBDA = AOGLOPIJFAP.Die;
+		FGGEGDEOHEO = false;
+		DEMIHGOPDJC = 0f;
+		PCCDPKMIFOE = -1f;
+		try
+		{
+			DACLNGKEHOF.JIECPJFOILE.PADJHECFOCO(OMMJIBKJKGE.ICNEAHCIBDP, EIJJJNEBLLN: false);
+			DACLNGKEHOF.JIECPJFOILE.HGALPMHFOJL(IKDGLJCEBJN);
+		}
+		catch (Exception)
+		{
+			IKDGLJCEBJN(null);
+			return;
+		}
+		PCCDPKMIFOE = (DACLNGKEHOF.JIECPJFOILE.LDLIOMMPMLA(OMMJIBKJKGE.ICNEAHCIBDP)?.Duration ?? 2f) + 0.5f;
+	}
+
+	public override void Update(float PBJNMIALFIJ, float AOBPMBEANDC)
+	{
+		if (!FGGEGDEOHEO)
+		{
+			DEMIHGOPDJC += PBJNMIALFIJ;
+			if (DEMIHGOPDJC >= PCCDPKMIFOE)
+			{
+				IKDGLJCEBJN(null);
+			}
+		}
+	}
+}

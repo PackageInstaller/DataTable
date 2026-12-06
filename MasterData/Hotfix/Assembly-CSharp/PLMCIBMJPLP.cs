@@ -1,0 +1,6 @@
+public interface PLMCIBMJPLP
+{
+	void DFOLBMNGCKI(int DCNCKLOKFJM, bool HFKKHNBNJFJ);
+
+	void ANKPFNPGEMI(int DCNCKLOKFJM, bool HFKKHNBNJFJ);
+}

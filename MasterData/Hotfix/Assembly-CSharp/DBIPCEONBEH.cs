@@ -1,0 +1,17 @@
+public static class DBIPCEONBEH
+{
+	public static FFLEMMJEGLM CPHAJOBJLKL(KHLHEMECDPM DMLAAAJAFLL)
+	{
+		if (DMLAAAJAFLL == null)
+		{
+			return null;
+		}
+		return ((AAECPHAPABM)DMLAAAJAFLL.HAMNNGHALDF) switch
+		{
+			AAECPHAPABM.Achievement => (FFLEMMJEGLM)new LGMLNAKAKJN(DMLAAAJAFLL), 
+			AAECPHAPABM.Activity => new PDIAGKABJED(DMLAAAJAFLL), 
+			AAECPHAPABM.RegressVersion => new DPDIBNGBACB(DMLAAAJAFLL), 
+			_ => new BOKFMKIIIEE(), 
+		};
+	}
+}

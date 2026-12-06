@@ -1,0 +1,4 @@
+public interface CIIEOGNMMGP
+{
+	void FDCHEKJPFDJ(IBNIPDLJNJP MJCKAFAFJCH);
+}

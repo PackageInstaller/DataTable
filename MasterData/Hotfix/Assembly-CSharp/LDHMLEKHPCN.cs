@@ -1,0 +1,15 @@
+using UnityEngine;
+
+public class LDHMLEKHPCN : OJGDKOKJOID
+{
+	public Vector3 KJHBGFCCFCE;
+
+	public bool GJBNDINKJFL;
+
+	public LDHMLEKHPCN(HCMEGELGGDA PLKKMOJMPPO, Vector3 KJHBGFCCFCE, bool GJBNDINKJFL)
+		: base(PLKKMOJMPPO, 0L)
+	{
+		this.KJHBGFCCFCE = KJHBGFCCFCE;
+		this.GJBNDINKJFL = GJBNDINKJFL;
+	}
+}

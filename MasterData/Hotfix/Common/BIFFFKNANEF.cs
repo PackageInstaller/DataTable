@@ -1,0 +1,4 @@
+public struct BIFFFKNANEF
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+}

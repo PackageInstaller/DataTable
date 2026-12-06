@@ -1,0 +1,27 @@
+public enum EODKCPEHHAO
+{
+	Ok = 0,
+	PartialResult = 1,
+	InvalidParam = -1,
+	OutOfMemory = -2,
+	BuildHeightfield = -3,
+	BuildRasterize = -4,
+	BuildCompact = -5,
+	BuildErode = -6,
+	BuildRegions = -7,
+	BuildContours = -8,
+	BuildPolymesh = -9,
+	BuildDetailmesh = -10,
+	BuildNavdata = -11,
+	EmptyNavmesh = -12,
+	InitNavmesh = -13,
+	InitQuery = -14,
+	StartPolyNotFound = -15,
+	EndPolyNotFound = -16,
+	QueryFailed = -17,
+	BufferTooSmall = -18,
+	BadData = -19,
+	TileFull = -20,
+	AgentFull = -21,
+	InvalidAgent = -22
+}

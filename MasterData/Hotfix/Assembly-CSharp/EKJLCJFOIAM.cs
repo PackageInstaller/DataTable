@@ -1,0 +1,44 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EKJLCJFOIAM
+{
+	private ENFOKJHHGFG.PAECPFAIEIM CNCOEBGBJFK;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Image CODCGNDDHPH;
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void PKBKGFGNFBL(ENHIIOPICBI ONEGLCDHFAP)
+	{
+		if (CNCOEBGBJFK != ONEGLCDHFAP.FJLCJIEGCKC)
+		{
+			CNCOEBGBJFK = ONEGLCDHFAP.FJLCJIEGCKC;
+			CODCGNDDHPH.sprite = ENFOKJHHGFG.IKAHLLCBEIK(ONEGLCDHFAP.FJLCJIEGCKC);
+		}
+	}
+
+	public EKJLCJFOIAM(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		CODCGNDDHPH = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_EventIcon");
+	}
+}

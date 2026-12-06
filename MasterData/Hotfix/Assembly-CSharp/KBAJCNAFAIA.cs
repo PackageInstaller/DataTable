@@ -1,0 +1,13 @@
+using System;
+using System.Collections.Generic;
+
+public interface KBAJCNAFAIA
+{
+	void IPPHGLHMOEI(DBAOLJCDGPE KDPDMPJNIKP);
+
+	bool LODKEAKEJKN(uint GLMHFKJLMDP);
+
+	void KNJIBLECEHO(Action<EOICOPLMKAL, MFGDPCEMNDN> EEEHEFOFAMO);
+
+	void EDHAGIKDPNP(List<KDDAAFEOACL> KOPPIJJNKKG);
+}

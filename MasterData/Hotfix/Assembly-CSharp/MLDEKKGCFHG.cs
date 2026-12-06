@@ -1,0 +1,4 @@
+public interface MLDEKKGCFHG
+{
+	long OOPCDMFNNIE(ENDHLKKDEPG JDNMKPCKAOB);
+}

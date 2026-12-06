@@ -1,0 +1,80 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class HOENHEPGCLB
+{
+	private Action<MNOBPFMDNOB> ADMKKKHHHOK;
+
+	private Transform OCJJGAOBAFC;
+
+	private MNOBPFMDNOB OAEAACKGNOH;
+
+	private bool HLKEKPNCGHG;
+
+	private Button LGIJLGKEHGO;
+
+	private Text GNEKILMCAMG;
+
+	private Transform DHCPNEIEFLM;
+
+	public MNOBPFMDNOB IMPJIEAPCID => OAEAACKGNOH;
+
+	public bool BBPPHELPHEI => HLKEKPNCGHG;
+
+	public void HOOAGHDCDJE(Action<MNOBPFMDNOB> IGPMOLLBNLE)
+	{
+		ADMKKKHHHOK = IGPMOLLBNLE;
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		UnityEngine.Object.DestroyImmediate(OCJJGAOBAFC.gameObject);
+	}
+
+	public void NKKEJDKGIKJ(bool DPGOLINEFNJ)
+	{
+		LGIJLGKEHGO.interactable = !DPGOLINEFNJ;
+		HLKEKPNCGHG = DPGOLINEFNJ;
+	}
+
+	private void LFOBCGNGCPB(GameObject BPNAMLNEDMJ)
+	{
+		ADMKKKHHHOK?.Invoke(OAEAACKGNOH);
+	}
+
+	public void DAENFLOAIJN()
+	{
+		if (OAEAACKGNOH == MNOBPFMDNOB.Mail)
+		{
+			DHCPNEIEFLM.KJKHOEOBEPE(Singleton<BPFIACAHPME>.Instance.MAIFJPCNBGP() != 0);
+		}
+		else
+		{
+			DHCPNEIEFLM.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	private void MNCDGGGKNPH()
+	{
+		LJKAONNAMOB lJKAONNAMOB = LKPKEOCIFAI.FJHELPGOLFH((OAEAACKGNOH == MNOBPFMDNOB.Collect) ? 199002 : 199001);
+		if (lJKAONNAMOB != null)
+		{
+			GNEKILMCAMG.text = lJKAONNAMOB.EIMFKKINHMG.EFBNCCHMFCE;
+		}
+	}
+
+	public HOENHEPGCLB(Transform APGDOBGPBLP, MNOBPFMDNOB PJOLKMIAIKE)
+	{
+		OCJJGAOBAFC = APGDOBGPBLP;
+		OAEAACKGNOH = PJOLKMIAIKE;
+		HLKEKPNCGHG = false;
+		LGIJLGKEHGO = OCJJGAOBAFC.gameObject.GetComponent<Button>();
+		GNEKILMCAMG = OCJJGAOBAFC?.Find("Text_Name")?.GetComponent<Text>();
+		DHCPNEIEFLM = OCJJGAOBAFC.Find("Trans_RedPoint");
+		MHCKECCEIAH.DCCGIKDBLPO(APGDOBGPBLP).onClick = LFOBCGNGCPB;
+		MNCDGGGKNPH();
+		DAENFLOAIJN();
+	}
+}

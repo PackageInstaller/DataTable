@@ -1,0 +1,10 @@
+public class PODKILCAJKN : CCDCOAOOJIJ
+{
+	public readonly bool JEMHGINEMEE;
+
+	public PODKILCAJKN(FOLIEOFGDCF IOJPEFJHEJM, bool JEMHGINEMEE)
+		: base(IOJPEFJHEJM)
+	{
+		this.JEMHGINEMEE = JEMHGINEMEE;
+	}
+}

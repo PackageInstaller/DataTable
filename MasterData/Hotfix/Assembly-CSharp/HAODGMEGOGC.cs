@@ -1,0 +1,57 @@
+public readonly struct HAODGMEGOGC
+{
+	public readonly bool IMCEAAIMCFL;
+
+	public readonly bool KDIIJLLPADC;
+
+	public readonly bool FJKLDJIBLIP;
+
+	public readonly bool PLLLIFCOIID;
+
+	public readonly bool NBIPMHACBMG;
+
+	public readonly bool PCFAHMONOBN;
+
+	public readonly POFFHKELAOC FDCHEKJPFDJ;
+
+	public readonly bool KFOKNEDILNA;
+
+	public readonly bool JNOPJCKCJGM;
+
+	public readonly bool KACFPBGMEPG;
+
+	public readonly bool IJMGEMJAOMC;
+
+	public static HAODGMEGOGC LCDPGLOIAGK(NCBMLCNIHJP MOCNOCHBIGD, uint HCKCMGPDOFB, bool IFKMNFEINAI, uint CAMLPOKCBGJ, uint CIKAKNHFEFD, uint PCEOIACDIBD, uint GGICEFKKCGL, uint HHKAGNMEABE, uint NABKMBMHAPK, uint AMNHCPHJICI)
+	{
+		bool flag = GGICEFKKCGL != HCKCMGPDOFB;
+		bool flag2 = flag || HHKAGNMEABE != CAMLPOKCBGJ || NABKMBMHAPK != CIKAKNHFEFD || AMNHCPHJICI != PCEOIACDIBD;
+		switch (MOCNOCHBIGD)
+		{
+		case NCBMLCNIHJP.PlayerSwitch:
+		case NCBMLCNIHJP.ServerAlign:
+			return new HAODGMEGOGC(!flag & IFKMNFEINAI, flag, flag2, BOOOABDHDJG: true, PBHLDLCELNO: true, KJABAHDMINE: true, POFFHKELAOC.LeaderSelf, flag2, flag2, MOCNOCHBIGD == NCBMLCNIHJP.PlayerSwitch, HDAAECABBJH: false);
+		case NCBMLCNIHJP.Reborn:
+			return new HAODGMEGOGC(FFCKJDNJJJE: false, flag, flag2, BOOOABDHDJG: false, flag2, KJABAHDMINE: false, POFFHKELAOC.Born, flag2, flag2, JDJOHDACLOP: false, HDAAECABBJH: true);
+		case NCBMLCNIHJP.HumanoidRefresh:
+			return new HAODGMEGOGC(flag, KNGJLHGJIID: false, flag2, BOOOABDHDJG: false, flag2, KJABAHDMINE: false, POFFHKELAOC.LeaderEquip, flag2, flag2, JDJOHDACLOP: false, HDAAECABBJH: false);
+		default:
+			return new HAODGMEGOGC(flag, KNGJLHGJIID: false, GDNADFMCJJI: false, BOOOABDHDJG: false, PBHLDLCELNO: false, KJABAHDMINE: false, POFFHKELAOC.LeaderEquip, GPPBMMCOMCJ: false, BKCLECJKIGF: false, JDJOHDACLOP: false, HDAAECABBJH: false);
+		}
+	}
+
+	private HAODGMEGOGC(bool FFCKJDNJJJE, bool KNGJLHGJIID, bool GDNADFMCJJI, bool BOOOABDHDJG, bool PBHLDLCELNO, bool KJABAHDMINE, POFFHKELAOC KDMNEBHMEGH, bool GPPBMMCOMCJ, bool BKCLECJKIGF, bool JDJOHDACLOP, bool HDAAECABBJH)
+	{
+		IMCEAAIMCFL = FFCKJDNJJJE;
+		KDIIJLLPADC = KNGJLHGJIID;
+		FJKLDJIBLIP = GDNADFMCJJI;
+		PLLLIFCOIID = BOOOABDHDJG;
+		NBIPMHACBMG = PBHLDLCELNO;
+		PCFAHMONOBN = KJABAHDMINE;
+		FDCHEKJPFDJ = KDMNEBHMEGH;
+		KFOKNEDILNA = GPPBMMCOMCJ;
+		JNOPJCKCJGM = BKCLECJKIGF;
+		KACFPBGMEPG = JDJOHDACLOP;
+		IJMGEMJAOMC = HDAAECABBJH;
+	}
+}

@@ -1,0 +1,10 @@
+public struct BNAAHPCEGCO
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG NFONACBDMKK;
+
+	public uint GNJMFLJMEEG;
+
+	public int AAPAMHNKMJB;
+}

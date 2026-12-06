@@ -1,0 +1,6 @@
+public struct EJLMFNLNDKD
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG NEIIOJNAIDB;
+}

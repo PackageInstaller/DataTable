@@ -1,0 +1,37 @@
+using CommonFrameWork;
+
+public class LJPHMKHDDBJ
+{
+	public CCLIEPEBJPB CCLIEPEBJPB;
+
+	public bool IHAEACFHEEJ;
+
+	public bool BFLCCLKBBIK;
+
+	public bool FODBJDFHHJC;
+
+	public bool EJPJFEAICKE;
+
+	public ulong HOHEFNPLCLH => CCLIEPEBJPB.IHCHOJFOAAJ;
+
+	public LJPHMKHDDBJ()
+	{
+		EJPJFEAICKE = true;
+	}
+
+	public void OOBMAFNFHCM()
+	{
+		IHAEACFHEEJ = Singleton<JAFOLEPKFME>.Instance.CBDCBBELDMH(CCLIEPEBJPB.IHCHOJFOAAJ);
+	}
+
+	public void FBFCHIFCLBO()
+	{
+		FODBJDFHHJC = false;
+	}
+
+	public LJPHMKHDDBJ(CCLIEPEBJPB DMLAAAJAFLL)
+	{
+		CCLIEPEBJPB = DMLAAAJAFLL;
+		IHAEACFHEEJ = Singleton<JAFOLEPKFME>.Instance.CBDCBBELDMH(DMLAAAJAFLL.IHCHOJFOAAJ);
+	}
+}

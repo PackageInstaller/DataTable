@@ -1,0 +1,222 @@
+using System;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class PBGIJBFDCGF
+{
+	private uint CFIIEPJAGLL;
+
+	private HPFJCIFGOAF BDEALJEMAIO;
+
+	private Action<uint> PLCGFDNJJPI;
+
+	private OIJFLKHENML JGPHHHLKGFI;
+
+	private bool BAHLBFFAHKC;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton FFMKONOGMHJ;
+
+	private RectTransform GECOEHONMFC;
+
+	private RectTransform HJACHMMDFAL;
+
+	private RectTransform GOMCKFMGKML;
+
+	private RectTransform EAKMIDEBFMN;
+
+	private Image ACOHBCKJDCO;
+
+	private Image CKGMOEGALKN;
+
+	private RectTransform DLKGNKNFGEA;
+
+	private RectTransform HDNOCBKKKCH;
+
+	private RectTransform CPFNPIIAFJM;
+
+	private RectTransform JOCMPCEAOBB;
+
+	private RectTransform HJAHBMJNLMN;
+
+	private Text BIFDEINDJNA;
+
+	private Text AGNGLNDGPCG;
+
+	private RectTransform FACINKJPIAE;
+
+	private RectTransform OOGAKFCEMPL;
+
+	private RectTransform BHKFELNABHN;
+
+	public uint MBOCMGIHOJL => CFIIEPJAGLL;
+
+	private bool NMKCJCGBIFN()
+	{
+		if (BDEALJEMAIO.HFECNFHCGGM == 0)
+		{
+			return true;
+		}
+		JGPHHHLKGFI = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(BDEALJEMAIO.HFECNFHCGGM);
+		if (JGPHHHLKGFI == null)
+		{
+			return true;
+		}
+		if (JGPHHHLKGFI.GPCAEFFCAME == "0")
+		{
+			return true;
+		}
+		return false;
+	}
+
+	public void KAEKFEPMOGF(bool JMIBAFKJDJF)
+	{
+		FFMKONOGMHJ.interactable = !JMIBAFKJDJF;
+	}
+
+	public void DABKGNIFEIJ(bool JMIBAFKJDJF)
+	{
+		if (NMKCJCGBIFN())
+		{
+			BHKFELNABHN.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+		else
+		{
+			BHKFELNABHN.KJKHOEOBEPE(JMIBAFKJDJF);
+		}
+	}
+
+	public PBGIJBFDCGF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			CFHIPHDPNFF();
+		};
+	}
+
+	[CompilerGenerated]
+	private void OJNDBEMDGIB(GameObject PJIBLJBPEAO)
+	{
+		CFHIPHDPNFF();
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+	}
+
+	public void BCJNMPEOOHA(uint MEHDHOIEBHM)
+	{
+		PKBKGFGNFBL(MEHDHOIEBHM);
+		GOMCKFMGKML.KJKHOEOBEPE(JLDANEKNAAH: false);
+		CPFNPIIAFJM.KJKHOEOBEPE(JLDANEKNAAH: true);
+		FFMKONOGMHJ.interactable = !NMKCJCGBIFN();
+		if (JGPHHHLKGFI != null)
+		{
+			if (JGPHHHLKGFI.GOLBJICPKEE != 0)
+			{
+				Text bIFDEINDJNA = BIFDEINDJNA;
+				string text = (AGNGLNDGPCG.text = JGPHHHLKGFI.GOLBJICPKEE.ToString());
+				bIFDEINDJNA.text = text;
+				FACINKJPIAE.KJKHOEOBEPE(JLDANEKNAAH: true);
+				OOGAKFCEMPL.KJKHOEOBEPE(JLDANEKNAAH: true);
+			}
+			else
+			{
+				Text bIFDEINDJNA2 = BIFDEINDJNA;
+				string text = (AGNGLNDGPCG.text = HOMJKCMHFCE.OEFJKLGKDEC(590031));
+				bIFDEINDJNA2.text = text;
+				FACINKJPIAE.KJKHOEOBEPE(JLDANEKNAAH: false);
+				OOGAKFCEMPL.KJKHOEOBEPE(JLDANEKNAAH: false);
+			}
+			bool flag = Singleton<NHMFHBPOCJF>.Instance.IEMBEHPHOOG(14u, MEHDHOIEBHM);
+			JOCMPCEAOBB.KJKHOEOBEPE(!flag);
+			HJAHBMJNLMN.KJKHOEOBEPE(flag);
+		}
+	}
+
+	public void NEKENOLFAJM(bool OLNJLCGMCGL)
+	{
+		DLKGNKNFGEA.KJKHOEOBEPE(OLNJLCGMCGL);
+	}
+
+	public void PKBKGFGNFBL(uint MEHDHOIEBHM, bool JPIFNDOCIFA = false)
+	{
+		CFIIEPJAGLL = MEHDHOIEBHM;
+		BAHLBFFAHKC = JPIFNDOCIFA;
+		BDEALJEMAIO = LKPKEOCIFAI.BBIJIEEAMLI.GetDataById(MEHDHOIEBHM);
+		if (NMKCJCGBIFN())
+		{
+			HJACHMMDFAL.KJKHOEOBEPE(JLDANEKNAAH: false);
+			GECOEHONMFC.KJKHOEOBEPE(JLDANEKNAAH: true);
+			return;
+		}
+		HJACHMMDFAL.KJKHOEOBEPE(JLDANEKNAAH: true);
+		GECOEHONMFC.KJKHOEOBEPE(JLDANEKNAAH: false);
+		JGPHHHLKGFI = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(BDEALJEMAIO.HFECNFHCGGM);
+		APCFNMEIDEM.KCDPEBICDPI((int)JGPHHHLKGFI.IHCHOJFOAAJ, CKGMOEGALKN);
+		ACOHBCKJDCO.color = HOMJKCMHFCE.BNKHNBLJLLJ(JGPHHHLKGFI.LLHOLOLDGHL, ACOHBCKJDCO.color.a);
+	}
+
+	public void BIAOPJMJOEO(Action<uint> JJKNCOLEFOO)
+	{
+		PLCGFDNJJPI = JJKNCOLEFOO;
+	}
+
+	public void LIECKMJFODD(bool JMIBAFKJDJF)
+	{
+		HDNOCBKKKCH.KJKHOEOBEPE(JMIBAFKJDJF);
+	}
+
+	private void CFHIPHDPNFF()
+	{
+		PLCGFDNJJPI?.Invoke(CFIIEPJAGLL);
+	}
+
+	public void NKKEJDKGIKJ(bool GFDABLKFBKG)
+	{
+		if (!BAHLBFFAHKC)
+		{
+			GOMCKFMGKML.KJKHOEOBEPE(GFDABLKFBKG);
+		}
+		else
+		{
+			GOMCKFMGKML.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		GECOEHONMFC = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_BtnEmpty");
+		HJACHMMDFAL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Item");
+		GOMCKFMGKML = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Status");
+		EAKMIDEBFMN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Select");
+		ACOHBCKJDCO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_LineQuality");
+		CKGMOEGALKN = EBPOFLJGDIC.GMBACJEEACH<Image>("mImage_Icon");
+		DLKGNKNFGEA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Lock");
+		HDNOCBKKKCH = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RedPoint");
+		CPFNPIIAFJM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_OutfitCollectionRoot");
+		JOCMPCEAOBB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_OutfitCollectionLockInfo");
+		HJAHBMJNLMN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_OutfitCollectionUnlockInfo");
+		BIFDEINDJNA = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_OutfitCollectionPointLock");
+		AGNGLNDGPCG = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_OutfitCollectionPointUnlock");
+		FACINKJPIAE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_OutfitCollectionIconLock");
+		OOGAKFCEMPL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_OutfitCollectionIconUnlock");
+		BHKFELNABHN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpEffect");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+}

@@ -1,0 +1,104 @@
+using System.Runtime.CompilerServices;
+
+public class NKLLDOHAHLD
+{
+	public uint OBABGIKACIM;
+
+	public uint BJJDGJBHGNC;
+
+	public uint NIGNAOPNOIE = 1001u;
+
+	public KKJJEMLFHDJ.FKEIIOAGIOB.GOBLANCAJHP MMDABBJGEAC;
+
+	public int BPOOIOBJPLL;
+
+	[CompilerGenerated]
+	private NODFEJPDEFA LGFOEOGBKMK__BackingField;
+
+	public NODFEJPDEFA BIJHFJJLPGK
+	{
+		[CompilerGenerated]
+		get
+		{
+			return LGFOEOGBKMK__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			LGFOEOGBKMK__BackingField = value;
+		}
+	}
+
+	public bool MCHBDLECJKA(out uint FEEFMPNHIOM)
+	{
+		FEEFMPNHIOM = 0u;
+		if (BIJHFJJLPGK != NODFEJPDEFA.DzEthnic)
+		{
+			return false;
+		}
+		uint bJJDGJBHGNC = BJJDGJBHGNC;
+		KILFIHGDDBN dataById = LKPKEOCIFAI.BIPOFGCFIAK.GetDataById(bJJDGJBHGNC, ignoreEmpty: true);
+		if (dataById == null)
+		{
+			return false;
+		}
+		FEEFMPNHIOM = dataById.NIDGLMBIABG;
+		return true;
+	}
+
+	public static NKLLDOHAHLD KKODDOJLHMJ(uint DHIALHLNLFH)
+	{
+		return new NKLLDOHAHLD
+		{
+			OBABGIKACIM = DHIALHLNLFH,
+			BJJDGJBHGNC = 0u,
+			NIGNAOPNOIE = 0u,
+			BPOOIOBJPLL = 3,
+			BIJHFJJLPGK = NODFEJPDEFA.DzCar
+		};
+	}
+
+	public static NKLLDOHAHLD KHOOBAIIOEA(uint DONIJOKCEHD, uint JIIPEPEMJPO)
+	{
+		return new NKLLDOHAHLD
+		{
+			OBABGIKACIM = 0u,
+			BJJDGJBHGNC = JIIPEPEMJPO,
+			NIGNAOPNOIE = DONIJOKCEHD,
+			MMDABBJGEAC = KKJJEMLFHDJ.FKEIIOAGIOB.GOBLANCAJHP.Default,
+			BPOOIOBJPLL = 5,
+			BIJHFJJLPGK = NODFEJPDEFA.DzEthnic
+		};
+	}
+
+	public static NKLLDOHAHLD OBLJKMINBBA(KKJJEMLFHDJ.FKEIIOAGIOB.GOBLANCAJHP CNIAKPFKFJF)
+	{
+		return new NKLLDOHAHLD
+		{
+			OBABGIKACIM = 0u,
+			BJJDGJBHGNC = 0u,
+			NIGNAOPNOIE = ODCOIAKIDED.IPLHBCDKACG(),
+			MMDABBJGEAC = CNIAKPFKFJF,
+			BPOOIOBJPLL = 4,
+			BIJHFJJLPGK = NODFEJPDEFA.DzWeekly
+		};
+	}
+
+	public bool PLECMHDKHMI()
+	{
+		return BIJHFJJLPGK == NODFEJPDEFA.DzWeekly;
+	}
+
+	public static NKLLDOHAHLD NJKPNFPLMPH(uint DHIALHLNLFH, uint JIIPEPEMJPO, KKJJEMLFHDJ.FKEIIOAGIOB.GOBLANCAJHP CNIAKPFKFJF)
+	{
+		return new NKLLDOHAHLD
+		{
+			OBABGIKACIM = DHIALHLNLFH,
+			BJJDGJBHGNC = JIIPEPEMJPO,
+			NIGNAOPNOIE = ODCOIAKIDED.IPLHBCDKACG(),
+			MMDABBJGEAC = CNIAKPFKFJF,
+			BPOOIOBJPLL = 4,
+			BIJHFJJLPGK = NODFEJPDEFA.DzWeekly
+		};
+	}
+}

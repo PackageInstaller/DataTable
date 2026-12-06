@@ -1,0 +1,45 @@
+using Google.Protobuf.Reflection;
+
+public enum HBBJNLLIFLC
+{
+	[OriginalName("TutorialTimingType_none")]
+	None,
+	[OriginalName("on_ui_show")]
+	OnUiShow,
+	[OriginalName("on_first_monster_type_enter_screen")]
+	OnFirstMonsterTypeEnterScreen,
+	[OriginalName("on_first_interactable_type_enter_screen")]
+	OnFirstInteractableTypeEnterScreen,
+	[OriginalName("on_first_enter_darkzone_map")]
+	OnFirstEnterDarkzoneMap,
+	[OriginalName("on_first_ai_type_enter_screen")]
+	OnFirstAiTypeEnterScreen,
+	[OriginalName("on_player_property_change_to_value")]
+	OnPlayerPropertyChangeToValue,
+	[OriginalName("on_player_property_change_delta")]
+	OnPlayerPropertyChangeDelta,
+	[OriginalName("on_gun_property_change_to_value")]
+	OnGunPropertyChangeToValue,
+	[OriginalName("on_gun_property_change_delta")]
+	OnGunPropertyChangeDelta,
+	[OriginalName("on_player_position_at")]
+	OnPlayerPositionAt,
+	[OriginalName("on_enter_room_cutscene_end")]
+	OnEnterRoomCutsceneEnd,
+	[OriginalName("on_interact_state_change_to")]
+	OnInteractStateChangeTo,
+	[OriginalName("on_global_vigilant_change_to")]
+	OnGlobalVigilantChangeTo,
+	[OriginalName("on_global_event_trigger")]
+	OnGlobalEventTrigger,
+	[OriginalName("on_player_discard_item")]
+	OnPlayerDiscardItem,
+	[OriginalName("on_show_boss_appear")]
+	OnShowBossAppear,
+	[OriginalName("on_loader_position_at")]
+	OnLoaderPositionAt,
+	[OriginalName("on_loader_change_to_value")]
+	OnLoaderChangeToValue,
+	[OriginalName("on_loader_load_value_at")]
+	OnLoaderLoadValueAt
+}

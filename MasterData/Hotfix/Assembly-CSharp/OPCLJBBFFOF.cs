@@ -1,0 +1,43 @@
+using UnityEngine;
+using XLua.LuaUiBind;
+
+public class OPCLJBBFFOF
+{
+	private HGCHPJOHMAA NHFJAMHEHOM;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private ScrollListChild HEIEIHEJMBI;
+
+	public void MHEEICBDOEE()
+	{
+		NHFJAMHEHOM.MHEEICBDOEE();
+		NHFJAMHEHOM = null;
+		HEIEIHEJMBI.PNIJEOPHBEE();
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		HEIEIHEJMBI = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollChild_Reputation");
+	}
+
+	public OPCLJBBFFOF(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		NHFJAMHEHOM = new HGCHPJOHMAA(HEIEIHEJMBI.JBJILGPFMHJ());
+	}
+
+	public void OPHDMAMLECJ(uint JCMPNABLJHO)
+	{
+		NHFJAMHEHOM.PKBKGFGNFBL(JCMPNABLJHO);
+	}
+}

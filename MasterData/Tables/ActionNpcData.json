@@ -1,0 +1,423 @@
+[
+  {
+    "1": 200001,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle01",
+    "7": 300002,
+    "8": {
+      "1": 0,
+      "2": 100015
+    }
+  },
+  {
+    "1": 200002,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle02",
+    "7": 300003,
+    "8": {
+      "1": 100017,
+      "2": 100066
+    }
+  },
+  {
+    "1": 200003,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle03",
+    "7": 300004,
+    "8": {
+      "1": 100019,
+      "2": 100067
+    }
+  },
+  {
+    "1": 200004,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle04",
+    "7": 300005,
+    "8": {
+      "1": 100021,
+      "2": 100068
+    }
+  },
+  {
+    "1": 200005,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle05",
+    "7": 300006,
+    "8": {
+      "1": 100025,
+      "2": 100026
+    }
+  },
+  {
+    "1": 200006,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle06",
+    "7": 300007,
+    "8": {
+      "1": 100030,
+      "2": 100069
+    }
+  },
+  {
+    "1": 200007,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle07",
+    "7": 300008,
+    "8": {
+      "1": 0,
+      "2": 100032
+    }
+  },
+  {
+    "1": 200008,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle08",
+    "7": 300009,
+    "8": {
+      "1": 100036,
+      "2": 100070
+    }
+  },
+  {
+    "1": 200009,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle09",
+    "7": 300019,
+    "8": {
+      "1": 0,
+      "2": 100041
+    }
+  },
+  {
+    "1": 200010,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle10",
+    "7": 300011,
+    "8": {
+      "1": 100046,
+      "2": 100071
+    }
+  },
+  {
+    "1": 200011,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle11",
+    "7": 300012,
+    "8": {
+      "1": 0,
+      "2": 100048
+    }
+  },
+  {
+    "1": 200012,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle12",
+    "7": 300013,
+    "8": {
+      "1": 0,
+      "2": 100053
+    }
+  },
+  {
+    "1": 200013,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle13",
+    "7": 300014,
+    "8": {
+      "1": 100056,
+      "2": 100069
+    }
+  },
+  {
+    "1": 200015,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle15",
+    "7": 300016,
+    "8": {
+      "1": 0,
+      "2": 100063
+    }
+  },
+  {
+    "1": 200016,
+    "2": 2,
+    "3": 3,
+    "4": "c_Groza_Lngap_lv4_test_idle16",
+    "7": 300017,
+    "8": {
+      "1": 100064,
+      "2": 100070
+    }
+  },
+  {
+    "1": 600001,
+    "2": 6,
+    "3": 3,
+    "4": "c_Groza_Lng_switch_room",
+    "5": 1
+  },
+  {
+    "1": 100001,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_ReadStart"
+  },
+  {
+    "1": 100002,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_ReadLoop",
+    "5": 1
+  },
+  {
+    "1": 100003,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_ReadRandom"
+  },
+  {
+    "1": 100004,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_ReadEnd"
+  },
+  {
+    "1": 100005,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeStart"
+  },
+  {
+    "1": 100006,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeLoop",
+    "5": 1
+  },
+  {
+    "1": 100007,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeEnd"
+  },
+  {
+    "1": 100008,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeInteractStart"
+  },
+  {
+    "1": 100009,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeInteractLoop",
+    "5": 1
+  },
+  {
+    "1": 100010,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeInteractEnd"
+  },
+  {
+    "1": 100011,
+    "2": 1,
+    "3": 3,
+    "4": "c_Groza_Lngbe_CoffeeInteract01"
+  },
+  {
+    "1": 100012,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_SearchStart",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\05_Diary"
+  },
+  {
+    "1": 100013,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_SearchLoop1_s",
+    "5": 1,
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\05_Diary"
+  },
+  {
+    "1": 100014,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_SearchLoop2",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\05_Diary"
+  },
+  {
+    "1": 100015,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_SearchInteract01",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\05_Diary"
+  },
+  {
+    "1": 100016,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_SearchEnd",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\05_Diary"
+  },
+  {
+    "1": 100017,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StareblanklyStart",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\01_Stareblankly"
+  },
+  {
+    "1": 100018,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StareblanklyLoop1_s",
+    "5": 1,
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\01_Stareblankly"
+  },
+  {
+    "1": 100019,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StareblanklyLoop2",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\01_Stareblankly"
+  },
+  {
+    "1": 100020,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StareblanklyInteract01",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\01_Stareblankly"
+  },
+  {
+    "1": 100021,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StareblanklyEnd",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\01_Stareblankly"
+  },
+  {
+    "1": 100022,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_CleanStart",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\02_Clean"
+  },
+  {
+    "1": 100023,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_CleanLoop1",
+    "5": 1,
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\02_Clean"
+  },
+  {
+    "1": 100024,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_CleanLoop2",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\02_Clean"
+  },
+  {
+    "1": 100025,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_CleanInteract01",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\02_Clean"
+  },
+  {
+    "1": 100026,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_CleanEnd",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\02_Clean"
+  },
+  {
+    "1": 100027,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StarebedStart",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\03_Starebed"
+  },
+  {
+    "1": 100028,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StarebedLoop1_s",
+    "5": 1,
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\03_Starebed"
+  },
+  {
+    "1": 100029,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StarebedLoop2",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\03_Starebed"
+  },
+  {
+    "1": 100030,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StarebedInteract01",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\03_Starebed"
+  },
+  {
+    "1": 100031,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_StarebedEnd",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\03_Starebed"
+  },
+  {
+    "1": 100032,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_LookskyStart",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\04_Looksky"
+  },
+  {
+    "1": 100033,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_LookskyLoop1_s",
+    "5": 1,
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\04_Looksky"
+  },
+  {
+    "1": 100034,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_LookskyLoop2",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\04_Looksky"
+  },
+  {
+    "1": 100035,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_LookskyInteract01",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\04_Looksky"
+  },
+  {
+    "1": 100036,
+    "2": 1,
+    "3": 7,
+    "4": "c_Peritya_Lngbe_LookskyEnd",
+    "6": "PlayerLounge\\Peritya\\Peritya_Base\\AnimationClips\\Behavior\\04_Looksky"
+  }
+]

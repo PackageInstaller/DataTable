@@ -1,0 +1,43 @@
+using System;
+
+public struct BCMCKOGKLCJ
+{
+	private readonly Type LMBBACCACKF;
+
+	private readonly int OPDGKNHMEAH;
+
+	private readonly int OLOKHABELMC;
+
+	private readonly int NFHFKPLEGGM;
+
+	private readonly int FNHGBNIPGBK;
+
+	private readonly int MDKMFOLFDGN;
+
+	private readonly int AJFOIIDGFBG;
+
+	public Type NLCEOGLCJCH => LMBBACCACKF;
+
+	public int MJOEFGKGGDG => OPDGKNHMEAH;
+
+	public int MGIKFIMPAFM => OLOKHABELMC;
+
+	public int MEPIAGEPODH => NFHFKPLEGGM;
+
+	public int MGLBCJGHCFN => FNHGBNIPGBK;
+
+	public int GCPKEOFDAFH => MDKMFOLFDGN;
+
+	public int ADNPICDDIBP => AJFOIIDGFBG;
+
+	public BCMCKOGKLCJ(Type PAPJDGEPNMB, int BHMKMFNIBHI, int OKEHMOADDMO, int ABPDJCGKADF, int CPBFPJGKNGG, int LPDJHFMPAHH, int AJHKKBBFHHN)
+	{
+		LMBBACCACKF = PAPJDGEPNMB;
+		OPDGKNHMEAH = BHMKMFNIBHI;
+		OLOKHABELMC = OKEHMOADDMO;
+		NFHFKPLEGGM = ABPDJCGKADF;
+		FNHGBNIPGBK = CPBFPJGKNGG;
+		MDKMFOLFDGN = LPDJHFMPAHH;
+		AJFOIIDGFBG = AJHKKBBFHHN;
+	}
+}

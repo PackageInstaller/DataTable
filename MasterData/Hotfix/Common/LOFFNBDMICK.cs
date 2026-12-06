@@ -1,0 +1,26 @@
+using System.Collections.Generic;
+using GF2.FixedMath;
+
+public class LOFFNBDMICK : MHENBDMLMAE
+{
+	public readonly List<NCNLJOAEJGK> CJGGMGEDAPJ = new List<NCNLJOAEJGK>();
+
+	public fix64 FMHPFHDCEMH;
+
+	public NCNLJOAEJGK DMBANKANKKK;
+
+	public void CFNAOEAFCEB(LOFFNBDMICK IEELGIJIDAL)
+	{
+		CJGGMGEDAPJ.Clear();
+		CJGGMGEDAPJ.AddRange(IEELGIJIDAL.CJGGMGEDAPJ);
+		DMBANKANKKK = IEELGIJIDAL.DMBANKANKKK;
+		FMHPFHDCEMH = IEELGIJIDAL.FMHPFHDCEMH;
+	}
+
+	public void Clear()
+	{
+		CJGGMGEDAPJ.Clear();
+		FMHPFHDCEMH = fix64.MEKONCAOKFG(0);
+		DMBANKANKKK = null;
+	}
+}

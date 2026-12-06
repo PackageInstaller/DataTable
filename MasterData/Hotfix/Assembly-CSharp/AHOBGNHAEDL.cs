@@ -1,0 +1,4 @@
+public interface AHOBGNHAEDL
+{
+	void GIIBKAMBJND(BOKIHGAIAGG ENHHDNEJIAF);
+}

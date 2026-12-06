@@ -1,0 +1,10 @@
+public class AIKPJLGPDMI
+{
+	public IFMPPNOEGIK GAGKJCMBJHJ;
+
+	public int CKBCDPFIMLH = -1;
+
+	public HIHIFAFGBPG HLBEMDFFEFE;
+
+	public bool OCPCPAPOHFG;
+}

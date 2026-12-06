@@ -1,0 +1,87 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GIKJMJEKJGH
+{
+	private static readonly int CJDBGAAANPA = Animator.StringToHash("Switch");
+
+	private OHDGMEALJJP DMLAAAJAFLL;
+
+	private Action<uint> BNCMLOCGKJO;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Image HJLJKGAGAMC;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Text JDHONFBEKIM;
+
+	private Text BAJAADBCPHD;
+
+	private Animator IIELBLPBLKC;
+
+	private void LFOBCGNGCPB(GameObject ILBHDFODPJI)
+	{
+		BNCMLOCGKJO?.Invoke(DMLAAAJAFLL.IHCHOJFOAAJ);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void ABAGOKIGIEJ(uint JJDBINEHHEK)
+	{
+		string text = OKIDDACBIPG.LPLOLEKPNGK(JJDBINEHHEK);
+		JDHONFBEKIM.text = text;
+		BAJAADBCPHD.text = text;
+	}
+
+	public GIKJMJEKJGH(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = LFOBCGNGCPB;
+	}
+
+	public void PKBKGFGNFBL(OHDGMEALJJP DMLAAAJAFLL)
+	{
+		this.DMLAAAJAFLL = DMLAAAJAFLL;
+		DCLHIBHKHKB.text = DMLAAAJAFLL.FKJKNOAMEEP.EFBNCCHMFCE;
+		HJLJKGAGAMC.sprite = DMLAAAJAFLL.DEPPEJODANO();
+	}
+
+	public void MHEEICBDOEE()
+	{
+		BNCMLOCGKJO = null;
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		HJLJKGAGAMC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_LogoBackground");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		JDHONFBEKIM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Level");
+		BAJAADBCPHD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_level2");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+	}
+
+	public void BIAOPJMJOEO(Action<uint> FAPMMFAGJFE)
+	{
+		BNCMLOCGKJO = FAPMMFAGJFE;
+	}
+
+	public void OKDGDDLGOAH(bool OLNJLCGMCGL)
+	{
+		IIELBLPBLKC.SetBool(CJDBGAAANPA, OLNJLCGMCGL);
+	}
+}

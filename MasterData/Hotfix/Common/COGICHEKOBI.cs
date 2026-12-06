@@ -1,0 +1,4 @@
+public struct COGICHEKOBI
+{
+	public OJJGPICLLNP NDLNINNCHLP;
+}

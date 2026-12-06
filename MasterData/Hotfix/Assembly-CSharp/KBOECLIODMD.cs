@@ -1,0 +1,74 @@
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KBOECLIODMD
+{
+	private NAIFLDFAKIN FCCAIMEGIKH;
+
+	private int DFKJJDLKFCL;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator EOBHELMIIEL;
+
+	private Text GNEKILMCAMG;
+
+	private GFButton BHMBNPHKLKN;
+
+	public KBOECLIODMD(Transform IIHMKDNGOAA, int LMOJOLOLOCJ, NAIFLDFAKIN HCHHIDEPIMK)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		IIHMKDNGOAA.KJKHOEOBEPE(JLDANEKNAAH: true);
+		FCCAIMEGIKH = HCHHIDEPIMK;
+		DFKJJDLKFCL = LMOJOLOLOCJ;
+		if (LMOJOLOLOCJ == 0)
+		{
+			GNEKILMCAMG.text = HOMJKCMHFCE.OEFJKLGKDEC(254006);
+		}
+		if (LMOJOLOLOCJ == 1)
+		{
+			GNEKILMCAMG.text = HOMJKCMHFCE.OEFJKLGKDEC(254007);
+		}
+		if (LMOJOLOLOCJ == 2)
+		{
+			GNEKILMCAMG.text = HOMJKCMHFCE.OEFJKLGKDEC(254008);
+		}
+		ButtonEventTriggerListener.GMBACJEEACH(BHMBNPHKLKN).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			FCCAIMEGIKH.CFHIPHDPNFF(DFKJJDLKFCL);
+		};
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void LPPAJJGAGKC(int DCNCKLOKFJM)
+	{
+		EOBHELMIIEL.SetInteger("Switch", DCNCKLOKFJM);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EOBHELMIIEL = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator");
+		GNEKILMCAMG = EBPOFLJGDIC.GMBACJEEACH<Text>("mText");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+	}
+
+	[CompilerGenerated]
+	private void MEMKGJNDNJP(GameObject PJIBLJBPEAO)
+	{
+		FCCAIMEGIKH.CFHIPHDPNFF(DFKJJDLKFCL);
+	}
+}

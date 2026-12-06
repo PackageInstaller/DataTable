@@ -1,0 +1,12 @@
+public struct GBPAEJDNNOC
+{
+	public PEJFKKHLDJH NDLNINNCHLP;
+
+	public short AFJEICGJCPI;
+
+	public byte DOPNCIPADBF;
+
+	public OGLGGHCHOLG CMKFEALMCMC;
+
+	public OGLGGHCHOLG LMOGGBBCGNH;
+}

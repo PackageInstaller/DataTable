@@ -1,0 +1,12 @@
+public class HPLJKFPDDLE
+{
+	public int JFDBEBMJNEE;
+
+	public int CCFNJIAIHMB;
+
+	public HPLJKFPDDLE(int JFDBEBMJNEE, int CCFNJIAIHMB)
+	{
+		this.JFDBEBMJNEE = JFDBEBMJNEE;
+		this.CCFNJIAIHMB = CCFNJIAIHMB;
+	}
+}

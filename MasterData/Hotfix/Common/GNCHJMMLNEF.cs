@@ -1,0 +1,4 @@
+public struct GNCHJMMLNEF
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

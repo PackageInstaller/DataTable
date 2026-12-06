@@ -1,0 +1,14 @@
+public interface GBLPLBHLLMP
+{
+	void FJCKNDEFDKB(bool OFMJFDHMOBG);
+
+	void OOBMAFNFHCM(bool DBBDAAEOGJN);
+
+	void LKOLLIOIEBI();
+
+	void MHEEICBDOEE();
+
+	void CCCEDIBMMAM();
+
+	void AKPGFBCHOBE();
+}

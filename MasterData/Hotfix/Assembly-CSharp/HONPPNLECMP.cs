@@ -1,0 +1,22 @@
+public enum HONPPNLECMP
+{
+	SetEnemySupport,
+	OnRestartGame,
+	BeginCountdown,
+	SwitchPanelShowHide,
+	OnHitDodgeHpChange,
+	OnCharacterDie,
+	OnFerverNumAdd,
+	OnAttackDodgeSuccess,
+	OnAttackDodgeFail,
+	OnCharacterHpRecover,
+	NpcBuildUpEnd,
+	NpcBuildUpStart,
+	TreadmillGameOver,
+	SupportChrSelected,
+	UseItemSuccess,
+	UseItemFail,
+	UseItemDisabled,
+	HitDisplayShowEnd,
+	PunchCharacterHit
+}

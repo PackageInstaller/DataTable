@@ -1,0 +1,6 @@
+using System;
+
+internal interface OJMPPCCKDKK
+{
+	bool JHKENCPLKMG(KMFPCHDNGGL EKKHGACDHMG, Action<PJMNKCIKCMK> JJKNCOLEFOO);
+}

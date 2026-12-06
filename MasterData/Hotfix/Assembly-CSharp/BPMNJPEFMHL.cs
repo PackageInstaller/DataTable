@@ -1,0 +1,21 @@
+public enum BPMNJPEFMHL
+{
+	Import,
+	NotLinkedScenarioLabel,
+	RedefinitionScenarioLabel,
+	NotFoundScnarioLabel,
+	NotSettingSheet,
+	UnknownTag,
+	SoundType,
+	BgLayerIsNotDefined,
+	ReadLayerSaveData,
+	ElseIf,
+	Else,
+	EndIf,
+	CommandParseNull,
+	NotScenarioLabel,
+	NotFoundTweenGameObject,
+	UpdateSceneLabel,
+	EndSceneGallery,
+	ChacacterCountOnImport
+}

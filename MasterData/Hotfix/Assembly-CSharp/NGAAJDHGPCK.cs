@@ -1,0 +1,19 @@
+public enum NGAAJDHGPCK
+{
+	None,
+	CombinePreDownloadInfo,
+	CollectDownloadInfo,
+	CheckInternetReachability,
+	WaitInternetPlayerInteract,
+	CalculateDiskSpace,
+	WaitPlayerInteract,
+	DownloadFile,
+	WaitingDownloading,
+	DownloadingFinish,
+	StartSubUpdater,
+	ResumeUpdate,
+	WaitingSubUpdaterFinish,
+	DeleteFile,
+	Stop,
+	Finish
+}

@@ -1,0 +1,10 @@
+public struct DEFPCOOHDNF
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG AMJHBMLOHAO;
+
+	public int JFKJDNNHJIN;
+
+	public bool IMKDPPKBDJM;
+}

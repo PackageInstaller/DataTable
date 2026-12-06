@@ -1,0 +1,6 @@
+public struct KMNGAMLGDEP
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public FCEDIHDEONO KLHHMEGAGHN;
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "1": 1,
+    "2": 1,
+    "3": "IobjId:int:交互物(id):0;MonsGroupId:int:怪物组(group):0"
+  },
+  {
+    "1": 2,
+    "2": 2,
+    "3": "BatchID:int:怪物集合(batch):0"
+  },
+  {
+    "1": 3,
+    "2": 3,
+    "3": "Iobjid_List:string:交互物List:0"
+  },
+  {
+    "1": 4,
+    "2": 4,
+    "3": "Iobjid:int:交互物(id):0;StartState:int:起始状态:0;ToState:int:目标状态:0"
+  },
+  {
+    "1": 5,
+    "2": 5,
+    "3": "Object:int:作用目标(0角色、1怪物):0;BuffID:int:BuffID:0"
+  },
+  {
+    "1": 6,
+    "2": 6,
+    "3": "Object:int:作用目标(0角色、1怪物):0;BuffID:int:BuffID:0"
+  },
+  {
+    "1": 7,
+    "3": "GroupID_List:string:怪物组ID(group)List:0"
+  },
+  {
+    "1": 8,
+    "3": "IobjidList:string:交互物List:0"
+  },
+  {
+    "1": 9,
+    "3": "ExtractID_List:string:可屏蔽的撤离点IDList:0;ExtractCount:int:屏蔽的撤离点数量:1;ExtractCloseState:int:撤离点关闭状态:0;SignalRange:int:屏蔽范围:0"
+  },
+  {
+    "1": 10,
+    "3": "ExtractID_List:string:恢复的撤离点IDList:0;ExtractOpenState:int:撤离点开启状态:0"
+  },
+  {
+    "1": 11,
+    "3": "POIDepotID_List:string:POIDepotIDList:0"
+  }
+]

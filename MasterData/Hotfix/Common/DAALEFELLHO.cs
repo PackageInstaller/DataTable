@@ -1,0 +1,8 @@
+public struct DAALEFELLHO
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public int GLBLMGBGLAB;
+
+	public OGLGGHCHOLG FAIBJGAMLGF;
+}

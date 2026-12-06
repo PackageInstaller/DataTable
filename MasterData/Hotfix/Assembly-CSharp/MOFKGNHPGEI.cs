@@ -1,0 +1,68 @@
+using System;
+using GF.DarKov.AVG;
+
+internal sealed class MOFKGNHPGEI : IKFNHNKFFBA, IDisposable
+{
+	private readonly FPMDKMGFNJP PJJNOGMNMOP;
+
+	private readonly BEPLLNIMPGC JCHMDFLIJAF;
+
+	private Action<DarKovAVGFinishResult> JCKJBFDIBPI;
+
+	private bool DFLHPFILIPB;
+
+	public LNBFEPOACDO AOKHNOKFMIC => PJJNOGMNMOP.HFIIKLOKECD();
+
+	private void CPBMNOHGBKN(DarKovAVGFinishResult PLDNADKNAIA)
+	{
+		Action<DarKovAVGFinishResult> jCKJBFDIBPI = JCKJBFDIBPI;
+		JCKJBFDIBPI = null;
+		jCKJBFDIBPI?.Invoke(PLDNADKNAIA);
+	}
+
+	public void Dispose()
+	{
+		if (DFLHPFILIPB)
+		{
+			return;
+		}
+		DFLHPFILIPB = true;
+		JCKJBFDIBPI = null;
+		PJJNOGMNMOP.HGOLLIJAOMA -= CPBMNOHGBKN;
+		try
+		{
+			PJJNOGMNMOP.GCOIBHGFMOC();
+		}
+		finally
+		{
+			JCHMDFLIJAF.Dispose();
+		}
+	}
+
+	public void OKLKJLAPMGP(float PHLIBECGKMO)
+	{
+		JCHMDFLIJAF.OKLKJLAPMGP(PHLIBECGKMO);
+		if (!DFLHPFILIPB)
+		{
+			PJJNOGMNMOP.ANFGKNDPANM(PHLIBECGKMO);
+		}
+	}
+
+	public void PADJHECFOCO(uint KANBFHACCCK, Action<DarKovAVGFinishResult> BHEKFOOEJFF, string HIJCLIPIHLO)
+	{
+		if (DFLHPFILIPB)
+		{
+			throw new ObjectDisposedException("DarKovOutGameAVGPlayer");
+		}
+		JCKJBFDIBPI = BHEKFOOEJFF;
+		PJJNOGMNMOP.PADJHECFOCO(KANBFHACCCK, HIJCLIPIHLO);
+	}
+
+	public MOFKGNHPGEI(Action FNMMBOGECDA)
+	{
+		JCHMDFLIJAF = new BEPLLNIMPGC(FNMMBOGECDA);
+		PJJNOGMNMOP = new FPMDKMGFNJP(JCHMDFLIJAF);
+		PJJNOGMNMOP.LPGHBBNLIFA();
+		PJJNOGMNMOP.HGOLLIJAOMA += CPBMNOHGBKN;
+	}
+}

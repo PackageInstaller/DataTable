@@ -1,0 +1,87 @@
+using System.Collections.Generic;
+
+[LCKEAHJOPBF(ONHPIAFNBKA.No)]
+public class FDJEAHAOCFE
+{
+	private string IMBDBDFDNLH;
+
+	private List<string> IJALCNNPHIK;
+
+	public List<GBEHLFGGCCD> MJIAAJJBPCN;
+
+	public void HEFNMPNECFI(string IMBDBDFDNLH)
+	{
+		this.IMBDBDFDNLH = IMBDBDFDNLH;
+	}
+
+	public FDJEAHAOCFE()
+	{
+		IJALCNNPHIK = new List<string>();
+		MJIAAJJBPCN = new List<GBEHLFGGCCD>();
+	}
+
+	public string BDCJABPHONE()
+	{
+		return IMBDBDFDNLH;
+	}
+
+	public static string BOHPFNCDGDG(FDJEAHAOCFE NKKNIEDGLJF, int LMOJOLOLOCJ)
+	{
+		return NKKNIEDGLJF.HAELKEGNLKA(LMOJOLOLOCJ);
+	}
+
+	public GBEHLFGGCCD PPOKHOMFAFG(string LOFOELMBDBM)
+	{
+		int count = IJALCNNPHIK.Count;
+		for (int i = 0; i < count; i++)
+		{
+			if (IJALCNNPHIK.get_Item(i) == LOFOELMBDBM)
+			{
+				return MJIAAJJBPCN.get_Item(i);
+			}
+		}
+		return new GBEHLFGGCCD(-1);
+	}
+
+	public GBEHLFGGCCD MDOOIGPGIMD(int LMOJOLOLOCJ)
+	{
+		return MJIAAJJBPCN.get_Item(LMOJOLOLOCJ);
+	}
+
+	public static string CAKCOOAIAHL(FDJEAHAOCFE NKKNIEDGLJF)
+	{
+		return NKKNIEDGLJF.BDCJABPHONE();
+	}
+
+	public string HAELKEGNLKA(int LMOJOLOLOCJ)
+	{
+		return IJALCNNPHIK.get_Item(LMOJOLOLOCJ);
+	}
+
+	public static int HJHPHILBDPI(FDJEAHAOCFE NKKNIEDGLJF)
+	{
+		return NKKNIEDGLJF.GDECJJKBNIE();
+	}
+
+	public static GBEHLFGGCCD MNDGPEFFCNE(FDJEAHAOCFE NKKNIEDGLJF, string LOFOELMBDBM)
+	{
+		return NKKNIEDGLJF.PPOKHOMFAFG(LOFOELMBDBM);
+	}
+
+	public int GDECJJKBNIE()
+	{
+		return IJALCNNPHIK.Count;
+	}
+
+	public static GBEHLFGGCCD GLHBHGLDOEC(FDJEAHAOCFE NKKNIEDGLJF, int LMOJOLOLOCJ)
+	{
+		return NKKNIEDGLJF.MDOOIGPGIMD(LMOJOLOLOCJ);
+	}
+
+	public void LNILLCFJMOJ(string LOFOELMBDBM, object BPNAMLNEDMJ)
+	{
+		IJALCNNPHIK.Add(LOFOELMBDBM);
+		GBEHLFGGCCD item = new GBEHLFGGCCD(CDPOCEPJBCC.KHPFIOEFFEP(BPNAMLNEDMJ));
+		MJIAAJJBPCN.Add(item);
+	}
+}

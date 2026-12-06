@@ -1,0 +1,4 @@
+public struct IMCCILOCDMM
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

@@ -1,0 +1,4 @@
+public struct JKEMDPGBJPO
+{
+	public EFNIAMGMHLD NDLNINNCHLP;
+}

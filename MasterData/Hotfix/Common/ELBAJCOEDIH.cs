@@ -1,0 +1,4 @@
+public struct ELBAJCOEDIH
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

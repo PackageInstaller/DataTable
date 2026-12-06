@@ -1,0 +1,90 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MAHIDDJCBKP
+{
+	private PAANJAKFGPN DMLAAAJAFLL;
+
+	private List<MJHJCPICCOD> ILGGFPCLDGM = new List<MJHJCPICCOD>();
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text JDHONFBEKIM;
+
+	private RectTransform JIDCIFIBCHO;
+
+	private Animator IIELBLPBLKC;
+
+	private ScrollListChild LBFCLLPICCC;
+
+	public void MHEEICBDOEE()
+	{
+		DMLAAAJAFLL = null;
+		LBFCLLPICCC.PNIJEOPHBEE();
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		JDHONFBEKIM = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Level");
+		JIDCIFIBCHO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_RewardReceived");
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+		LBFCLLPICCC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollChild_Reward");
+	}
+
+	public void PKBKGFGNFBL(PAANJAKFGPN DMLAAAJAFLL)
+	{
+		this.DMLAAAJAFLL = DMLAAAJAFLL;
+		if (DMLAAAJAFLL == null)
+		{
+			return;
+		}
+		JDHONFBEKIM.text = OKIDDACBIPG.LPLOLEKPNGK(DMLAAAJAFLL.LGJIOAFMIFH);
+		for (int i = 0; i < DMLAAAJAFLL.KIEOKGHMCDE.OMLJOLDNBOE.Count; i++)
+		{
+			MJHJCPICCOD mJHJCPICCOD = null;
+			if (i < ILGGFPCLDGM.Count)
+			{
+				mJHJCPICCOD = ILGGFPCLDGM.get_Item(i);
+			}
+			else
+			{
+				mJHJCPICCOD = new MJHJCPICCOD(LBFCLLPICCC.JBJILGPFMHJ());
+				ILGGFPCLDGM.Add(mJHJCPICCOD);
+			}
+			mJHJCPICCOD.FPNPPHIPMGF(JMIBAFKJDJF: true);
+			mJHJCPICCOD.OEFDOBHINHI(DMLAAAJAFLL.KIEOKGHMCDE.OMLJOLDNBOE[i], (int)DMLAAAJAFLL.KIEOKGHMCDE.DNKINNAGKKE[i], 0L);
+		}
+		for (int j = DMLAAAJAFLL.KIEOKGHMCDE.OMLJOLDNBOE.Count; j < ILGGFPCLDGM.Count; j++)
+		{
+			ILGGFPCLDGM.get_Item(j).FPNPPHIPMGF(JMIBAFKJDJF: false);
+		}
+	}
+
+	public MAHIDDJCBKP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void JNKNIEOFDCE(bool ODLJDGMOEGK)
+	{
+		JIDCIFIBCHO.KJKHOEOBEPE(ODLJDGMOEGK);
+		for (int i = 0; i < DMLAAAJAFLL.KIEOKGHMCDE.OMLJOLDNBOE.Count; i++)
+		{
+			if (i < ILGGFPCLDGM.Count)
+			{
+				ILGGFPCLDGM.get_Item(i).FJMNGEOGJKF(ODLJDGMOEGK);
+			}
+		}
+	}
+}

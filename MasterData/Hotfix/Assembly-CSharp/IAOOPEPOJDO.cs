@@ -1,0 +1,4 @@
+public interface IAOOPEPOJDO
+{
+	void PMJGEMOPFGI(ref JHBBJCFBLBE IPGDKGJKDNO);
+}

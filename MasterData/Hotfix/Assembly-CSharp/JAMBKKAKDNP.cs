@@ -1,0 +1,19 @@
+public enum JAMBKKAKDNP
+{
+	SimpleSmallGridMode,
+	SimpleBigGridMode,
+	RoomAreaBigGridMode,
+	CoverMode,
+	DynamicShape,
+	GrassShape,
+	GrassGroup,
+	DynamicDzGridConnectTest,
+	DynamicDzUnitOccupy,
+	HighSightModel,
+	LowSightModel,
+	FullSightModel,
+	DzRoadKillTest,
+	DzLockTest,
+	ALLDzGridConnectTest,
+	CenterOccupy
+}

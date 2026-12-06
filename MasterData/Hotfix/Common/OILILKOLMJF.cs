@@ -1,0 +1,4 @@
+public struct OILILKOLMJF
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

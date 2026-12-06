@@ -1,0 +1,6 @@
+public interface PJMHFPLHJJE
+{
+	uint FLCFDOHLMAL();
+
+	bool FILBKLLDANB(uint HMBMEJLFHFK, int HFJDIJMJKPO, out uint BMHIEPEKHLP);
+}

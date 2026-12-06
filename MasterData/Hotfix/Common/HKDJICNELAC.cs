@@ -1,0 +1,6 @@
+public struct HKDJICNELAC
+{
+	public FDJPKAMLFIN NDLNINNCHLP;
+
+	public OGLGGHCHOLG IMCFMMPGBIG;
+}

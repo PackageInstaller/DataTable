@@ -1,0 +1,7 @@
+public static class KJBMGIEGNLO
+{
+	public static TResult GHAFGFKMJFI<TResult>(this CPHMNEPJNGG OCFPBMHKNFO, global::IJHPBIDILAL<TResult> BCGBGNEEECD)
+	{
+		return OCFPBMHKNFO.CDGGDJDCKMG().GHAFGFKMJFI(BCGBGNEEECD);
+	}
+}

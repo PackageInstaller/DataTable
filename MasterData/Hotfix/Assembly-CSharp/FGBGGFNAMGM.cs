@@ -1,0 +1,44 @@
+using System;
+using UnityEngine;
+
+public class FGBGGFNAMGM : BEBJLKFCKDC
+{
+	private LGKJIPIKPBF KLKLLLFNENC;
+
+	private Action<LGKJIPIKPBF> HNDJOHKFCDI;
+
+	private void FAGHHFMMNLH()
+	{
+		OGMDGHNGGLD.text = NHMLMIGCNKF();
+	}
+
+	protected override void MMCAMNHHCKN(GameObject BPNAMLNEDMJ)
+	{
+		HNDJOHKFCDI?.Invoke(KLKLLLFNENC);
+	}
+
+	public void BIAOPJMJOEO(Action<LGKJIPIKPBF> PJOEPJLIBJB)
+	{
+		HNDJOHKFCDI = PJOEPJLIBJB;
+	}
+
+	private string NHMLMIGCNKF()
+	{
+		if (KLKLLLFNENC == LGKJIPIKPBF.ChrTry)
+		{
+			return HOMJKCMHFCE.OEFJKLGKDEC(394114);
+		}
+		if (KLKLLLFNENC == LGKJIPIKPBF.ChrSkin)
+		{
+			return HOMJKCMHFCE.OEFJKLGKDEC(394115);
+		}
+		return "";
+	}
+
+	public FGBGGFNAMGM(Transform IIHMKDNGOAA, LGKJIPIKPBF EIGKOBLENEM)
+		: base(IIHMKDNGOAA)
+	{
+		KLKLLLFNENC = EIGKOBLENEM;
+		FAGHHFMMNLH();
+	}
+}

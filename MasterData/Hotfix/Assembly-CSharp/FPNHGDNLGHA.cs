@@ -1,0 +1,37 @@
+using UnityEngine;
+
+public class FPNHGDNLGHA
+{
+	public PDNBLCLCHDH CMCLHJPOGDK;
+
+	public void ANHEPEABKHK()
+	{
+		CMCLHJPOGDK.ANHEPEABKHK();
+	}
+
+	public FPNHGDNLGHA()
+	{
+		PDNBLCLCHDH cMCLHJPOGDK = new PDNBLCLCHDH();
+		CMCLHJPOGDK = cMCLHJPOGDK;
+	}
+
+	private void DLPJCGHFIBL()
+	{
+		CMCLHJPOGDK.BCHALHMDDGC();
+	}
+
+	public void BCHALHMDDGC()
+	{
+		DLPJCGHFIBL();
+	}
+
+	public bool MMFGANLNBLJ()
+	{
+		return CMCLHJPOGDK.MMFGANLNBLJ();
+	}
+
+	public void PKBKGFGNFBL(Vector2 OPADFCOKLIM, float IGGJIGCDGHA = 3f)
+	{
+		CMCLHJPOGDK.PKBKGFGNFBL(OPADFCOKLIM, IGGJIGCDGHA);
+	}
+}

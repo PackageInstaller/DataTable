@@ -1,0 +1,48 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DEKABKOBFIC
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text EFOJHGKKOLG;
+
+	private Text LDIMAGLOLCN;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		EFOJHGKKOLG = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Element");
+		LDIMAGLOLCN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Text");
+	}
+
+	public DEKABKOBFIC(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(FHCOGMKFCOD MHOMGIADNBB, JKFIBNPHCOI IFCMPPFKPDA)
+	{
+		HEOKCNMKBJH dataById = LKPKEOCIFAI.JOADBBHMNJO.GetDataById(IFCMPPFKPDA.OEFMDGGFIAA);
+		LDIMAGLOLCN.text = dataById.NALBOGJHKLA.EFBNCCHMFCE;
+		EFOJHGKKOLG.text = LBIJHAFMGGC();
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	private string LBIJHAFMGGC()
+	{
+		return "5%";
+	}
+}

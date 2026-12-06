@@ -1,0 +1,12 @@
+public class FFEOIOLPPAJ
+{
+	public string IELMFHBLJPM;
+
+	public string INHNGJCLMML;
+
+	public FFEOIOLPPAJ(string LOFOELMBDBM, string IGCJFEMAFAG)
+	{
+		IELMFHBLJPM = LOFOELMBDBM;
+		INHNGJCLMML = IGCJFEMAFAG;
+	}
+}

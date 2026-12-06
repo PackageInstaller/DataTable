@@ -1,0 +1,4 @@
+public struct FKPCKNBEAMD
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+}

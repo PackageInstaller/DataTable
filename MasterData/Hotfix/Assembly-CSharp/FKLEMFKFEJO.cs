@@ -1,0 +1,32 @@
+using UnityEngine;
+
+internal sealed class FKLEMFKFEJO : MHENBDMLMAE
+{
+	private WWWForm GFMKOHABDGB;
+
+	private object CJCNPNHPIMH;
+
+	public WWWForm DIPLOGLILFJ => GFMKOHABDGB;
+
+	public object CEGOMBCLFEM => CJCNPNHPIMH;
+
+	public static FKLEMFKFEJO CPHAJOBJLKL(WWWForm EAFHFOIAGCH, object LCHDHKPOFMB)
+	{
+		FKLEMFKFEJO fKLEMFKFEJO = global::CBJBMMNFNCJ<FKLEMFKFEJO>.BPNNBLKPKGL();
+		fKLEMFKFEJO.GFMKOHABDGB = EAFHFOIAGCH;
+		fKLEMFKFEJO.CJCNPNHPIMH = LCHDHKPOFMB;
+		return fKLEMFKFEJO;
+	}
+
+	public void Clear()
+	{
+		GFMKOHABDGB = null;
+		CJCNPNHPIMH = null;
+	}
+
+	public FKLEMFKFEJO()
+	{
+		GFMKOHABDGB = null;
+		CJCNPNHPIMH = null;
+	}
+}

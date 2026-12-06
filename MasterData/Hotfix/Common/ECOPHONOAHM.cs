@@ -1,0 +1,10 @@
+public struct ECOPHONOAHM
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int GOFKJNMDELB;
+
+	public bool NFDGLNJFHCL;
+
+	public PFOKKIECJCM JNNABKIEHNM;
+}

@@ -1,0 +1,19 @@
+using System;
+
+public class KPBJHHIBALI<T> : FLEAJOOGLBG
+{
+	private T FBHGMOKPJIB;
+
+	private Action<T> PGNNJJGJLAH;
+
+	public KPBJHHIBALI(T DMLAAAJAFLL, Action<T> BKAAJALFCPE)
+	{
+		FBHGMOKPJIB = DMLAAAJAFLL;
+		PGNNJJGJLAH = BKAAJALFCPE;
+	}
+
+	public void BCAPDAOGDPO()
+	{
+		PGNNJJGJLAH?.Invoke(FBHGMOKPJIB);
+	}
+}

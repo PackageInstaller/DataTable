@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public struct KPBOJINFMMJ
+{
+	public ushort OCOKJBLDFFD;
+
+	public ushort KCEBGBAJOJJ;
+
+	public ushort BEMNKOPKJAG;
+
+	public ushort AFLNLPINBHC;
+
+	public OGLGGHCHOLG LKIEOCKEAOH;
+
+	public OGLGGHCHOLG CPCJEDKOENG;
+
+	public Vector4 LNAAEFDMLEO;
+
+	public OGLGGHCHOLG EHHKJHOGEEC;
+
+	public OGLGGHCHOLG CJHPCLMLDBA;
+
+	public OGLGGHCHOLG AMEJABOPCEK;
+
+	public OGLGGHCHOLG KIFKALNIEIA;
+
+	public OGLGGHCHOLG NDLMDKEGECG;
+
+	public Vector2Int LLNFIDOBHCG;
+}

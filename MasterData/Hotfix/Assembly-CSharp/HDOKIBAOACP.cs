@@ -1,0 +1,24 @@
+using System.Collections.Generic;
+
+public sealed class HDOKIBAOACP : BNFNAFPNNOK
+{
+	private readonly HashSet<object> JBAJGAAGBNA = new HashSet<object>();
+
+	public void KNENHEMPCIB(object AGFOOEIJDHF)
+	{
+		if (AGFOOEIJDHF != null && JBAJGAAGBNA.Add(AGFOOEIJDHF) && JBAJGAAGBNA.Count <= 1)
+		{
+			ANONFFFAHIH.KNENHEMPCIB(CBDAOOCJGCJ.GuideAlbum);
+			IFDFPIGHBAG.LBNEBCGOFEG<ELLHPIILHHL>()?.FEFCMDCNIAL(MBOLCFGEGGH.DarkovTimeFreezeGuideOpenPpt).KACFPBGMEPG();
+		}
+	}
+
+	public void GCOIBHGFMOC(object AGFOOEIJDHF)
+	{
+		if (AGFOOEIJDHF != null && JBAJGAAGBNA.Remove(AGFOOEIJDHF) && JBAJGAAGBNA.Count <= 0)
+		{
+			ANONFFFAHIH.GCOIBHGFMOC(CBDAOOCJGCJ.GuideAlbum);
+			IFDFPIGHBAG.LBNEBCGOFEG<AFPBLJCMKPN>()?.FEFCMDCNIAL(MBOLCFGEGGH.DarkovTimeFreezeGuideOpenPpt).KACFPBGMEPG();
+		}
+	}
+}

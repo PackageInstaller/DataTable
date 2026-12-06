@@ -1,0 +1,12 @@
+public struct MBLBDBANCLA
+{
+	public OGLGGHCHOLG GJKAKFHGPHO;
+
+	public int IABEHOBLGNN;
+
+	public OGLGGHCHOLG PEIMNEINELE;
+
+	public bool JFHBGJBFFJP;
+
+	public OGLGGHCHOLG NEDKDGICHKI;
+}

@@ -1,0 +1,104 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+
+[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+public class CMNJMPFNKHI : AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public List<int> DIFCCEDIELO;
+
+	[CompilerGenerated]
+	private int BIMFPGFDKFD__BackingField;
+
+	[CompilerGenerated]
+	private int LKDMDIFCIOI__BackingField;
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public int IFPPGFFLDBH
+	{
+		[CompilerGenerated]
+		get
+		{
+			return BIMFPGFDKFD__BackingField;
+		}
+		[CompilerGenerated]
+		set
+		{
+			BIMFPGFDKFD__BackingField = value;
+		}
+	}
+
+	[PPFKAAGNHLF(FMBDMBGACFC.Attribute)]
+	public int NIKDBKHIKCC
+	{
+		[CompilerGenerated]
+		get
+		{
+			return LKDMDIFCIOI__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			LKDMDIFCIOI__BackingField = value;
+		}
+	}
+
+	public virtual void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<KIHEKCAFGHK>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public virtual void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		HNHBCCDGDDP.CNCPCIANMPM<List<int>, int>(DIFCCEDIELO);
+		DIFCCEDIELO = null;
+		IFPPGFFLDBH = 0;
+		NIKDBKHIKCC = 0;
+	}
+
+	public virtual void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, FIOKKMBCPIH(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected void KDDHKNKGMEJ(in KIHEKCAFGHK LCNJIHMDKHC, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		List<int> dIFCCEDIELO = MLJAAIOBKGA.HMAHCAJJIFG<List<int>, int>(LCNJIHMDKHC.DIFCCEDIELO);
+		DIFCCEDIELO = dIFCCEDIELO;
+		IFPPGFFLDBH = LCNJIHMDKHC.IFPPGFFLDBH;
+		NIKDBKHIKCC = LCNJIHMDKHC.NIKDBKHIKCC;
+	}
+
+	public CMNJMPFNKHI(List<int> GOPMKHOEIKO, int MFCKKAOJNPK)
+	{
+		DIFCCEDIELO = new List<int>();
+		DIFCCEDIELO.AddRange(GOPMKHOEIKO);
+		IFPPGFFLDBH = MFCKKAOJNPK;
+		NIKDBKHIKCC = MFCKKAOJNPK;
+	}
+
+	public CMNJMPFNKHI()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xAA*/;
+	}
+
+	public KIHEKCAFGHK FIOKKMBCPIH(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new KIHEKCAFGHK
+		{
+			DIFCCEDIELO = MLJAAIOBKGA.JFMHLCOKBOA(DIFCCEDIELO),
+			IFPPGFFLDBH = IFPPGFFLDBH,
+			NIKDBKHIKCC = NIKDBKHIKCC
+		};
+	}
+}

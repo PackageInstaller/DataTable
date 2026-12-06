@@ -1,0 +1,12 @@
+public readonly struct FNGGKNFPLFG(uint BIBBPFCEAKH, uint GGICEFKKCGL, NCBMLCNIHJP MOCNOCHBIGD, bool KNGJLHGJIID, bool GDNADFMCJJI)
+{
+	public readonly uint ACAABPEOOKP = BIBBPFCEAKH;
+
+	public readonly uint MOABJMDDDDA = GGICEFKKCGL;
+
+	public readonly NCBMLCNIHJP MAAHNFPPCKM = MOCNOCHBIGD;
+
+	public readonly bool KDIIJLLPADC = KNGJLHGJIID;
+
+	public readonly bool FJKLDJIBLIP = GDNADFMCJJI;
+}

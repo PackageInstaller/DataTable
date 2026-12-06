@@ -1,0 +1,66 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class JACOCOFMGFM
+{
+	private List<MJHJCPICCOD> IIECKPIAIMJ;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text MDAFFBKLJLD;
+
+	private RectTransform FNJBCHEKNKP;
+
+	private RectTransform POJNPJPABKE;
+
+	private RectTransform OPCEBOGODAP;
+
+	private RectTransform EKLHDNDOBON;
+
+	public JACOCOFMGFM(Transform NMMILDIJDLE, JJNELFBHIEG DMLAAAJAFLL)
+	{
+		Transform transform = Object.Instantiate(NMMILDIJDLE.gameObject.GetComponent<ScrollListChild>().childItem);
+		CABFAEFNFJI(transform.transform);
+		MHCKECCEIAH.AEADHDGMMFL(transform.gameObject, NMMILDIJDLE.gameObject);
+		IIECKPIAIMJ = new List<MJHJCPICCOD>();
+		for (int i = 0; i < DMLAAAJAFLL.BAAFFGEDLBK.OMLJOLDNBOE.Count; i++)
+		{
+			MJHJCPICCOD mJHJCPICCOD = new MJHJCPICCOD(EKLHDNDOBON, OCGOGGDCOFE: true);
+			OIJFLKHENML dataById = LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(DMLAAAJAFLL.BAAFFGEDLBK.OMLJOLDNBOE[i]);
+			mJHJCPICCOD.AGBIEHDPONB(dataById, (int)DMLAAAJAFLL.BAAFFGEDLBK.DNKINNAGKKE[i], 0L, NNDHIEINDCA: false, DFCNLEAMKFG: false, null, null, LOJFBLFMMMJ: false, GLHLJCMAEEH: false, EKLEMOKFHNL: true, 0L);
+			IIECKPIAIMJ.Add(mJHJCPICCOD);
+		}
+		MDAFFBKLJLD.text = DMLAAAJAFLL.IMBDBDFDNLH.ToString();
+		HNPDKPBBNJF.BOCNBCKMHOI(OPCEBOGODAP, AKBJJOPGJOK.DMFANGOBMNI.get_Item((int)(DMLAAAJAFLL.IHCHOJFOAAJ - 1)) == AKBJJOPGJOK.LGIBBEOJNCH.Receive);
+		HNPDKPBBNJF.BOCNBCKMHOI(POJNPJPABKE, AKBJJOPGJOK.DMFANGOBMNI.get_Item((int)(DMLAAAJAFLL.IHCHOJFOAAJ - 1)) == AKBJJOPGJOK.LGIBBEOJNCH.Finish);
+		HNPDKPBBNJF.BOCNBCKMHOI(FNJBCHEKNKP, AKBJJOPGJOK.DMFANGOBMNI.get_Item((int)(DMLAAAJAFLL.IHCHOJFOAAJ - 1)) == AKBJJOPGJOK.LGIBBEOJNCH.UnFinish);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (IIECKPIAIMJ != null)
+		{
+			foreach (MJHJCPICCOD item in IIECKPIAIMJ)
+			{
+				item?.MHEEICBDOEE();
+			}
+			IIECKPIAIMJ.Clear();
+		}
+		Object.Destroy(IIOABMACGMK.gameObject);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		MDAFFBKLJLD = EBPOFLJGDIC.GMBACJEEACH<Text>("txtNum");
+		FNJBCHEKNKP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("transUnFinish");
+		POJNPJPABKE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("transFinish");
+		OPCEBOGODAP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("transReceive");
+		EKLHDNDOBON = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("transItemList");
+	}
+}

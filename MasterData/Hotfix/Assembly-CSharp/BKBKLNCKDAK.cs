@@ -1,0 +1,6 @@
+public interface BKBKLNCKDAK
+{
+	void GCOIBHGFMOC();
+
+	void PKBKGFGNFBL(OJCKAPJJMJO DMLAAAJAFLL);
+}

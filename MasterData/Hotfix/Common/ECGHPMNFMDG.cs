@@ -1,0 +1,10 @@
+public struct ECGHPMNFMDG
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG MBNJFNFONJE;
+
+	public int LIGGIFGMMEN;
+
+	public int FMANIIONIFD;
+}

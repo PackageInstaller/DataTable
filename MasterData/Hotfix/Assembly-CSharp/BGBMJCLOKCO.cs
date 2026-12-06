@@ -1,0 +1,99 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+
+public class BGBMJCLOKCO : OJGDKOKJOID
+{
+	public bool KOKFKPDAKID;
+
+	[CompilerGenerated]
+	private HKGPJAKNMDP NIBGIGENKMN__BackingField;
+
+	[CompilerGenerated]
+	private NCNLJOAEJGK FCIDIKDNNBJ__BackingField;
+
+	[CompilerGenerated]
+	private HCMEGELGGDA HJECIPAHCOM__BackingField;
+
+	private static List<uint> JCMBPEKCOJD = new List<uint>(1);
+
+	public override bool GHMDAAPAMHM => true;
+
+	public HKGPJAKNMDP KADBKPMPEMA
+	{
+		[CompilerGenerated]
+		get
+		{
+			return NIBGIGENKMN__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			NIBGIGENKMN__BackingField = value;
+		}
+	}
+
+	public NCNLJOAEJGK HBHKMDAIGDL
+	{
+		[CompilerGenerated]
+		get
+		{
+			return FCIDIKDNNBJ__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			FCIDIKDNNBJ__BackingField = value;
+		}
+	}
+
+	public HCMEGELGGDA KKGEHCPMFDC
+	{
+		[CompilerGenerated]
+		get
+		{
+			return HJECIPAHCOM__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			HJECIPAHCOM__BackingField = value;
+		}
+	}
+
+	public BGBMJCLOKCO(HCMEGELGGDA EHOLHANNPBI, HCMEGELGGDA IEELGIJIDAL, HKGPJAKNMDP NBPCJJMAGEI)
+		: base(EHOLHANNPBI, 0L)
+	{
+		KKGEHCPMFDC = IEELGIJIDAL;
+		JCMBPEKCOJD.Clear();
+		JCMBPEKCOJD.Add(IEELGIJIDAL.HCPKAHOHHNO.GPNEDNDNELJ);
+		PFCALOHBMDJ pPGAIENCJIM = new PFCALOHBMDJ(EHOLHANNPBI.HCPKAHOHHNO, EHOLHANNPBI.JJFJOECBHPM);
+		MLGCBFDMNPA mLGCBFDMNPA = Singleton<OGNDAJIEOHA>.Instance.IMGJCKONECM;
+		PJMCJFAEDFP mCFCFONAKIL = mLGCBFDMNPA.JINMJKMEGOE.HEKPCLACADD(EHOLHANNPBI.BNFMIPDHKBK);
+		HBHKMDAIGDL = CNCNIMPHOAM.KPKBENKAJMD(mCFCFONAKIL, mLGCBFDMNPA.NAGCHEHLIDE, mLGCBFDMNPA.PHOLBPNDNGM, IMGJCKONECM.NKGFNBPBCGI<FHFLFCAJMLJ>(), pPGAIENCJIM, JCMBPEKCOJD, IEELGIJIDAL.JJFJOECBHPM, NBPCJJMAGEI.OHJJNCNJCCN, IEELGIJIDAL.HCPKAHOHHNO, NBPCJJMAGEI.HIMNGKNIIBB(), StageSide.NAN, null, JHEMHIPNCMC: true, (PLAPAAOAAGG?)null);
+		KADBKPMPEMA = NBPCJJMAGEI;
+		if (HBHKMDAIGDL == null)
+		{
+			HBHKMDAIGDL = EHOLHANNPBI.HCPKAHOHHNO;
+		}
+		KOKFKPDAKID = LAPHFPGPNCG.FBFOCMNELCM(HBHKMDAIGDL, CHOJAILHNIJ.BHHDFGNPJGE, IEELGIJIDAL.HCPKAHOHHNO.DNDDFBCEICN);
+	}
+
+	public override void Update()
+	{
+		if (CHOJAILHNIJ.GFBBPOKJGNF == GFBBPOKJGNF.kAlive)
+		{
+			base.Update();
+		}
+		else
+		{
+			CMDIPCEEPHO();
+		}
+	}
+
+	public override void HOBJOPKIAIN(bool JEOCDBIGPGD)
+	{
+		base.HOBJOPKIAIN(JEOCDBIGPGD);
+		CHOJAILHNIJ.JILALONNJLE.ACPDBHOHOEF.JAGENCAIHDA();
+	}
+}

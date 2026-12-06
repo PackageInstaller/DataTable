@@ -1,0 +1,150 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class ADFHAMGMKEN : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private FAILJILFFBG OGCLCOGKKAK = new FAILJILFFBG();
+
+	private INGELNHCHOC OFKFLIPBELF;
+
+	private IKNJDCOHGPN OFFKBMHLHEF;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Button OMBLGEKENFA;
+
+	private Button EOEFCKDNDBN;
+
+	private Text EJOMMLGEKAG;
+
+	private Text FEDFOIJHMJD;
+
+	private GFButton PMKDKGNBJKK;
+
+	private GFButton HLBCLDBCECP;
+
+	private ScrollRect CAIECOMPLCA;
+
+	private ScrollListChild HLMIFMJGCMM;
+
+	private LineMeshImage CPDPLPLCHHP;
+
+	private ScrollListChild BPBNPJJHEKA;
+
+	protected override void ALOHINJCNFG()
+	{
+		base.ALOHINJCNFG();
+		OGCLCOGKKAK.MEDCBIBEOLG();
+	}
+
+	protected override void HEIOIBOCHLK()
+	{
+		base.HEIOIBOCHLK();
+		BLNADMDHGNK();
+	}
+
+	private void MFGNOOIHCCN(MLCPNJOKPEL IHIJNGMLPPK)
+	{
+		BLNADMDHGNK();
+	}
+
+	private void BLNADMDHGNK()
+	{
+		EJOMMLGEKAG.text = OFFKBMHLHEF.HEHJDJENJCG().ToString();
+		FEDFOIJHMJD.text = $"{OFFKBMHLHEF.CEFEFBPFNEF.BCAILEPFNEG()}/{OFFKBMHLHEF.CEFEFBPFNEF.OCKBGLHBJIJ()}";
+		OGCLCOGKKAK.OOBMAFNFHCM();
+		OFKFLIPBELF.OOBMAFNFHCM();
+	}
+
+	protected override void KHFKMDGIENM(string LJOKKHADJFE, object PDPDNNHGBML, object KFGMKBJHBGB, bool GGFGOGAMPAF)
+	{
+		base.KHFKMDGIENM(LJOKKHADJFE, PDPDNNHGBML, KFGMKBJHBGB, GGFGOGAMPAF);
+		CABFAEFNFJI();
+	}
+
+	private void NNHIIEKMBGE(GameObject PJIBLJBPEAO)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		((short[])/*Error near IL_0004: Stack underflow*/)[/*Error near IL_0004: Stack underflow*/] = 8;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public ADFHAMGMKEN(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+	}
+
+	private void BELMFFBCGBO(GameObject PJIBLJBPEAO)
+	{
+		CKDNEEMPJJB(0u);
+	}
+
+	private void CKDNEEMPJJB(uint IHCHOJFOAAJ)
+	{
+		OGCLCOGKKAK.CKDNEEMPJJB(IHCHOJFOAAJ);
+		if (IHCHOJFOAAJ == 0)
+		{
+			OFKFLIPBELF.BNMIMODLHDJ();
+			return;
+		}
+		NodeTree.Node node = OGCLCOGKKAK.HBHPEJABANN(IHCHOJFOAAJ);
+		if (node != null)
+		{
+			OFKFLIPBELF.HCNACLAIJAB(node);
+		}
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		LPODCIIGHID.GGBAEPMBPOH<MLCPNJOKPEL>(AFKDMDMGOAJ.MsgScRougeUnlockTalent, MFGNOOIHCCN, FPDPCLKGMJF.Main);
+		OGCLCOGKKAK.FALCDMCOLAO();
+		HLMIFMJGCMM.GCOIBHGFMOC();
+		OFKFLIPBELF.FALCDMCOLAO();
+		base.FALCDMCOLAO();
+	}
+
+	private void JMNMINPMCAD(GameObject PJIBLJBPEAO)
+	{
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIRogueV2TalentOverviewDialog);
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		MHCKECCEIAH.DCCGIKDBLPO(OMBLGEKENFA).onClick = NNHIIEKMBGE;
+		MHCKECCEIAH.DCCGIKDBLPO(PMKDKGNBJKK).onClick = JMNMINPMCAD;
+		MHCKECCEIAH.DCCGIKDBLPO(HLBCLDBCECP).onClick = BELMFFBCGBO;
+		LPODCIIGHID.LAJFHCIHOJL<MLCPNJOKPEL>(AFKDMDMGOAJ.MsgScRougeUnlockTalent, MFGNOOIHCCN, FPDPCLKGMJF.Main);
+		OFFKBMHLHEF = IKNJDCOHGPN.GMBACJEEACH();
+		OGCLCOGKKAK.LPGHBBNLIFA(EBPOFLJGDIC, CKDNEEMPJJB);
+		OGCLCOGKKAK.FFEPMHOEBGL(OFFKBMHLHEF.CEFEFBPFNEF.DMPGPBOGBFI);
+		Transform iIHMKDNGOAA = HLMIFMJGCMM.JBJILGPFMHJ();
+		OFKFLIPBELF = new INGELNHCHOC(iIHMKDNGOAA);
+		OFKFLIPBELF.LPGHBBNLIFA();
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		OMBLGEKENFA = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Back");
+		EOEFCKDNDBN = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Home");
+		EJOMMLGEKAG = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TalentNum");
+		FEDFOIJHMJD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_ActiveTalent");
+		PMKDKGNBJKK = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_TalentOverview");
+		HLBCLDBCECP = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Cancel");
+		CAIECOMPLCA = EBPOFLJGDIC.GMBACJEEACH<ScrollRect>("mScrollRect");
+		HLMIFMJGCMM = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mTrans_TalentInfo");
+		CPDPLPLCHHP = EBPOFLJGDIC.GMBACJEEACH<LineMeshImage>("mLineMeshRender");
+		BPBNPJJHEKA = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild");
+	}
+}

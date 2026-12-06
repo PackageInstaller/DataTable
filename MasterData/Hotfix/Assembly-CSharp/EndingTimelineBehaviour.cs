@@ -1,0 +1,33 @@
+using System;
+using System.Runtime.CompilerServices;
+using Framework.Model;
+using UnityEngine;
+
+public sealed class EndingTimelineBehaviour : BarrackTrainingTimelineBase
+{
+	[CompilerGenerated]
+	private readonly PNBBIBINLHI LIKOHIPHPHM__BackingField = PNBBIBINLHI.Ending;
+
+	public override PNBBIBINLHI APDEAGJFCDI
+	{
+		[CompilerGenerated]
+		get
+		{
+			return LIKOHIPHPHM__BackingField;
+		}
+	}
+
+	public void FDLJEHIMFAD(Action<bool> HNLPNIFPNNG)
+	{
+		GameObject lLJMDMEOLKJ = BarrackHelper.JNODPEICECO.HAFOJLFGHPJ.LLJMDMEOLKJ;
+		ModelLgpBehaviour component = lLJMDMEOLKJ.GetComponent<ModelLgpBehaviour>();
+		EOICOPLMKAL eOICOPLMKAL = BarrackHelper.JNODPEICECO.HAFOJLFGHPJ.EOICOPLMKAL;
+		OOEDOMCFFAM dataById = LKPKEOCIFAI.CJPJOENAHLN.GetDataById(eOICOPLMKAL.BOHJCMEPBHO);
+		if (dataById != null)
+		{
+			NJGKEBFBJGB(lLJMDMEOLKJ, component, dataById, eOICOPLMKAL.AEHJFOBNOHA(), eOICOPLMKAL.GKPPPLJANMI());
+		}
+		transform.rotation = Quaternion.Euler(new Vector3(0f, 180f, 0f));
+		HNLPNIFPNNG?.Invoke(obj: true);
+	}
+}

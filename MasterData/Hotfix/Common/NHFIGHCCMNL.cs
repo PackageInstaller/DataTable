@@ -1,0 +1,14 @@
+using GF2.FixedMath;
+
+public struct NHFIGHCCMNL
+{
+	public OGLGGHCHOLG CIKOMNEDFOD;
+
+	public OGLGGHCHOLG AMNINEPLKOB;
+
+	public fix64 PBFBMJCMBNF;
+
+	public OGLGGHCHOLG BCHJOPFBPPK;
+
+	public fix64 PMFKFOGCPOK;
+}

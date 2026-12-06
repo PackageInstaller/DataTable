@@ -1,0 +1,4 @@
+public struct ICBDNHLGOIB
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

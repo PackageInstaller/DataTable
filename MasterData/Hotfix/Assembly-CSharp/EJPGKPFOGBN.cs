@@ -1,0 +1,119 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+
+public class EJPGKPFOGBN
+{
+	public EKGCDJIBGHF PILKBOJOKOH;
+
+	public List<uint> OOFEAMLIDCA = new List<uint>();
+
+	public FAKAOGGEFPN OOOGHJHIOOK;
+
+	private Dictionary<int, List<PMLJBCEJODO>> BGFEAIGDOJH = new Dictionary<int, List<PMLJBCEJODO>>();
+
+	private Dictionary<int, List<uint>> EFNCHKKDPLF = new Dictionary<int, List<uint>>();
+
+	public long MEEFGMLIFEM => PILKBOJOKOH.NIHNJNIKMHE;
+
+	public ulong FJLPDJOIEAI => PILKBOJOKOH.EEKPIJAHOFK;
+
+	public int MGGAMAAKFEI => PILKBOJOKOH.IJKEAFKNBND;
+
+	public uint LLHOLOLDGHL => PILKBOJOKOH.IILPPJKCLIO;
+
+	public uint JJDBINEHHEK => PILKBOJOKOH.CBLHHMLLKCE;
+
+	public int PLDNADKNAIA
+	{
+		get
+		{
+			return (int)PILKBOJOKOH.KMJFHKHIHJC;
+		}
+		set
+		{
+			PILKBOJOKOH.KMJFHKHIHJC = (DPBIOJJNBOM)value;
+		}
+	}
+
+	public uint DHIALHLNLFH => PILKBOJOKOH.OBABGIKACIM;
+
+	public uint DLEKOMJHMGP => PILKBOJOKOH.DLEKOMJHMGP;
+
+	public uint IKHGGMNLBII => PILKBOJOKOH.IKHGGMNLBII;
+
+	public string LOFOELMBDBM => OOOGHJHIOOK.MOLMKCBPIAH;
+
+	public uint NICODGJNKBK => OOOGHJHIOOK.GDCAAELMKBE;
+
+	public int NGHOFMJGMLP()
+	{
+		int num = 0;
+		foreach (KeyValuePair<int, List<PMLJBCEJODO>> item in BGFEAIGDOJH)
+		{
+			foreach (PMLJBCEJODO item2 in item.Value)
+			{
+				if (item2 != null && item2.ABJMLBBDLJF != 0)
+				{
+					num += item2.EIBILALLMAF;
+				}
+			}
+		}
+		LFEPPEKACGB dataById = LKPKEOCIFAI.EPCHCJNLCCM.GetDataById(DHIALHLNLFH);
+		if (dataById == null)
+		{
+			return num;
+		}
+		return num / dataById.NIJHKKMNLPO.Count;
+	}
+
+	public long OACNDEKAKBF(int PAPJDGEPNMB)
+	{
+		return Singleton<IPEDFCLPJCD>.Instance.ABIHBNLPFIP(EFNCHKKDPLF.get_Item(PAPJDGEPNMB), JJDBINEHHEK);
+	}
+
+	public List<uint> BIFCCABNFDF(int APHLHCHGIMJ)
+	{
+		return EFNCHKKDPLF.get_Item(APHLHCHGIMJ);
+	}
+
+	public List<PMLJBCEJODO> GGGBCKHAFGN(int APHLHCHGIMJ)
+	{
+		return BGFEAIGDOJH.get_Item(APHLHCHGIMJ);
+	}
+
+	public uint HKDMGLDFALF(int JFDBEBMJNEE)
+	{
+		if (OOFEAMLIDCA.Count > JFDBEBMJNEE)
+		{
+			return OOFEAMLIDCA.get_Item(JFDBEBMJNEE);
+		}
+		return 0u;
+	}
+
+	public EJPGKPFOGBN(EKGCDJIBGHF CBEEBEDKHMM)
+	{
+		PILKBOJOKOH = CBEEBEDKHMM;
+		OOOGHJHIOOK = AccountNetCmdHandler.MBOFIKPHPBM(CBEEBEDKHMM.DLKHDPHKFON);
+		BGFEAIGDOJH.Clear();
+		EFNCHKKDPLF.Clear();
+		for (int i = 0; i < CBEEBEDKHMM.BMIPDBFEGDB.Count; i++)
+		{
+			MELCILJEJDL mELCILJEJDL = CBEEBEDKHMM.BMIPDBFEGDB[i];
+			CHFAHGALBGD iLDDEBDKKLF = AccountNetCmdHandler.GIPNMGBCHHP<CHFAHGALBGD>(mELCILJEJDL.NKLBHFFCFNC.ToByteArray());
+			List<PMLJBCEJODO> value = Singleton<IPEDFCLPJCD>.Instance.JJKHEPGPHPN(iLDDEBDKKLF);
+			BGFEAIGDOJH.Add(i, value);
+			EFNCHKKDPLF.Add(i, Singleton<IPEDFCLPJCD>.Instance.LFAPOMBFKNO(mELCILJEJDL));
+		}
+		if (CBEEBEDKHMM.BMIPDBFEGDB.Count <= 0 || CBEEBEDKHMM.BMIPDBFEGDB[0].BMIPDBFEGDB == null || CBEEBEDKHMM.BMIPDBFEGDB[0].BMIPDBFEGDB.LGCHOCFKNFG.Count <= 0)
+		{
+			return;
+		}
+		for (int j = 0; j < CBEEBEDKHMM.BMIPDBFEGDB[0].BMIPDBFEGDB.LGCHOCFKNFG.Count; j++)
+		{
+			if (CBEEBEDKHMM.BMIPDBFEGDB[0].BMIPDBFEGDB.LGCHOCFKNFG[j].OKKOOLHAJIJ != 0)
+			{
+				OOFEAMLIDCA.Add(CBEEBEDKHMM.BMIPDBFEGDB[0].BMIPDBFEGDB.LGCHOCFKNFG[j].OKKOOLHAJIJ);
+			}
+		}
+	}
+}

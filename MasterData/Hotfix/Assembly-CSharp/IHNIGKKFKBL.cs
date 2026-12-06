@@ -1,0 +1,28 @@
+public enum IHNIGKKFKBL
+{
+	ModeFirstlLoadEnd = 180000,
+	ModelLoadEnd,
+	ArticleLoadEnd,
+	InteractArticle,
+	ActivityKittyCafeLoadFinish,
+	OnClickActor,
+	LoadInteractArticleUI,
+	LoadModelUI,
+	DestroyModelUI,
+	OnGetNewCat,
+	OnCatStaffDragEnd,
+	OnKittyCafeUpgrade,
+	AllActorLoadEnd,
+	AllArticleLoadEnd,
+	OnArticleUpgraded,
+	OnStaffChanged,
+	OnGetNewitem,
+	OnSelectedSpotChanged,
+	OnItemSpineLoaded,
+	OnProsperToSpot,
+	OnUpdatedStaffsInfo,
+	GameTarget,
+	FavorUpdate,
+	UpdateNpcPools,
+	OnFavorPopSetupBarrier
+}

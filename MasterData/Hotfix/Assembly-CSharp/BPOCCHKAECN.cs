@@ -1,0 +1,22 @@
+using SkillTimeline;
+
+public class BPOCCHKAECN : AHOBGNHAEDL
+{
+	private CameraLoadMarker EMDHLDDKFIF;
+
+	private bool ODABKKOJCPB;
+
+	public BPOCCHKAECN(CameraLoadMarker GKDMIBHGCOH)
+	{
+		EMDHLDDKFIF = GKDMIBHGCOH;
+	}
+
+	public void GIIBKAMBJND(BOKIHGAIAGG ENHHDNEJIAF)
+	{
+		if (!ODABKKOJCPB)
+		{
+			ODABKKOJCPB = true;
+			ENHHDNEJIAF.ABEJGPBLGOF.DLPNOBMCNHA(EMDHLDDKFIF);
+		}
+	}
+}

@@ -1,0 +1,18 @@
+using System;
+
+public class CDOHDLHOLBL : CCDCOAOOJIJ
+{
+	public readonly Func<bool> LFCDCINBILJ;
+
+	public readonly int MHPKIPIJHBE;
+
+	public readonly Action KKBFJJFBNAC;
+
+	public CDOHDLHOLBL(FOLIEOFGDCF IOJPEFJHEJM, Func<bool> MANLMKFOFMD, int HCFFBFGIFGK = 300, Action FPMOHCOMAPC = null)
+		: base(IOJPEFJHEJM)
+	{
+		LFCDCINBILJ = MANLMKFOFMD;
+		MHPKIPIJHBE = HCFFBFGIFGK;
+		KKBFJJFBNAC = FPMOHCOMAPC;
+	}
+}

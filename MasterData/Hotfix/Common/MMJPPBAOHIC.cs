@@ -1,0 +1,4 @@
+public struct MMJPPBAOHIC
+{
+	public AGIBMIDMDIN NDLNINNCHLP;
+}

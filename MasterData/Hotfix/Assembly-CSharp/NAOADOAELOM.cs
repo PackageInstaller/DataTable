@@ -1,0 +1,21 @@
+using UnityEngine;
+
+public class NAOADOAELOM : PLKMDBGDNHC
+{
+	public readonly long NNABKFKCLGO;
+
+	public readonly int DHAMIEEEICI;
+
+	public readonly bool KLGEILAOABE;
+
+	public readonly float OJCMHBFMPAM;
+
+	public NAOADOAELOM(long FDJILAAJAHE, Vector3 DKEFJCJFPHJ, int IBNPLHLDFEH, bool FHNLKBDMLNL, float NLEPJEHDPIN = 1f)
+		: base(DKEFJCJFPHJ)
+	{
+		NNABKFKCLGO = FDJILAAJAHE;
+		DHAMIEEEICI = IBNPLHLDFEH;
+		KLGEILAOABE = FHNLKBDMLNL;
+		OJCMHBFMPAM = NLEPJEHDPIN;
+	}
+}

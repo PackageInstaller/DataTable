@@ -1,0 +1,21 @@
+using UnityEngine;
+
+public class DGOMPFDLPNC : PLKMDBGDNHC
+{
+	public readonly int PFOFDJHFBLE;
+
+	public readonly int EMJOODNJKCA;
+
+	public bool LBFHNIPAJJH;
+
+	public bool DBNBOMGBNGH;
+
+	public DGOMPFDLPNC(int PFOFDJHFBLE, bool LBFHNIPAJJH, int EMJOODNJKCA, bool DBNBOMGBNGH, Vector3 HIBJHKBGELE)
+		: base(HIBJHKBGELE)
+	{
+		this.PFOFDJHFBLE = PFOFDJHFBLE;
+		this.LBFHNIPAJJH = LBFHNIPAJJH;
+		this.EMJOODNJKCA = EMJOODNJKCA;
+		this.DBNBOMGBNGH = DBNBOMGBNGH;
+	}
+}

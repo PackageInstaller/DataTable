@@ -1,0 +1,83 @@
+using CommonFrameWork;
+using GF2.Message;
+using UnityEngine;
+
+public class PMMICMHDHNF : OAACHLAJGJN
+{
+	private BDMBBEEBBJP GIHKAGKCKEL;
+
+	private BDMBBEEBBJP MGECHKNIMJO;
+
+	private void FCHGPGONDMM(bool JLDANEKNAAH)
+	{
+		if (!JLDANEKNAAH && MGECHKNIMJO != null)
+		{
+			MGECHKNIMJO.KGEIICEKNJL?.FLOHBLILOAF(GIHKAGKCKEL.IICBBKPDMIA);
+			MGECHKNIMJO = null;
+		}
+	}
+
+	public void BGEOHDGJPOC()
+	{
+		if (MGECHKNIMJO != null)
+		{
+			MGECHKNIMJO.KGEIICEKNJL?.FLOHBLILOAF(GIHKAGKCKEL.IICBBKPDMIA);
+			MGECHKNIMJO = null;
+		}
+	}
+
+	public void HCFBFFAGGBA(JHBBJCFBLBE IPGDKGJKDNO)
+	{
+		switch (IPGDKGJKDNO.FJLCJIEGCKC)
+		{
+		case GNGCBBDALLC.CancelHold:
+			MGECHKNIMJO = null;
+			break;
+		case GNGCBBDALLC.Visible:
+			FCHGPGONDMM(KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC));
+			break;
+		}
+	}
+
+	public PMMICMHDHNF(BDMBBEEBBJP AGFOOEIJDHF)
+	{
+		GIHKAGKCKEL = AGFOOEIJDHF;
+	}
+
+	public void CHOIAHPHGDP()
+	{
+	}
+
+	public void LCGHNECCCLJ(BDMBBEEBBJP FAGMGGJEEDO)
+	{
+		if (!FAGMGGJEEDO.BINOPALHLCI)
+		{
+			Debug.LogError($"非玩家触发了车子？？ :{FAGMGGJEEDO.GetType()}");
+			return;
+		}
+		if (MGECHKNIMJO == null)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC("玩家为空？？");
+			return;
+		}
+		MGECHKNIMJO.KGEIICEKNJL?.FLOHBLILOAF(GIHKAGKCKEL.IICBBKPDMIA);
+		Singleton<MessageSystemEx>.Instance.SendMessage(2000021u, MGECHKNIMJO);
+		MGECHKNIMJO = null;
+	}
+
+	public void KKKLAOOHLDG()
+	{
+	}
+
+	public void OnTriggerEnter(BDMBBEEBBJP FAGMGGJEEDO)
+	{
+		if (!FAGMGGJEEDO.BINOPALHLCI)
+		{
+			Debug.LogError($"非玩家触发了车子？？ :{FAGMGGJEEDO.GetType()}");
+			return;
+		}
+		MGECHKNIMJO = FAGMGGJEEDO;
+		MGECHKNIMJO.KGEIICEKNJL?.ONFCAEFGODJ(GIHKAGKCKEL.IICBBKPDMIA);
+		Singleton<MessageSystemEx>.Instance.SendMessage(2000020u, MGECHKNIMJO);
+	}
+}

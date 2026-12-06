@@ -1,0 +1,6 @@
+public struct FGCBFMALAKH
+{
+	public FDIMIBBDJOO NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+}

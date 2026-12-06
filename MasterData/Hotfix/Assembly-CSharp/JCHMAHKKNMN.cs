@@ -1,0 +1,22 @@
+public enum JCHMAHKKNMN
+{
+	Yellow01_fortressPark,
+	Yellow02_beacon,
+	Yellow03_windmill,
+	Yellow04_ligatures,
+	Yellow05_gasStation,
+	Yellow06_cityStreet,
+	Yellow07_cityCenter,
+	Yellow08_portButtom,
+	Yellow09_bridgeRoad,
+	Yellow10_towmCenter,
+	Yellow11_bossRoad,
+	Yellow12_underElevated,
+	Yellow13_factory,
+	Green14_greenStreet,
+	Yellow15_powerstation,
+	Yellow16_wareHouse,
+	Green17_stownstreet,
+	Sim04_Combat,
+	Sim05_Combat
+}

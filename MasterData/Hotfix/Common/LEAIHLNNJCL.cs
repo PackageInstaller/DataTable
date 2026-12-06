@@ -1,0 +1,16 @@
+public struct LEAIHLNNJCL
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public bool AIANGCKKDDJ;
+
+	public int LLPAGCDGMIK;
+
+	public OGLGGHCHOLG CNCJDBCHNAA;
+
+	public uint FPEPIPDMJJO;
+
+	public OGLGGHCHOLG PALAOFHEOLC;
+
+	public OGLGGHCHOLG HONLDNDPECA;
+}

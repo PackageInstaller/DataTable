@@ -1,0 +1,4 @@
+public struct KNCFDIJFMDN
+{
+	public OGLGGHCHOLG JNENHIICPIH;
+}

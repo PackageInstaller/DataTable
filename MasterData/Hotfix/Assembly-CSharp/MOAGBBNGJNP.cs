@@ -1,0 +1,127 @@
+using CommonFrameWork;
+using Lobby.World;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class MOAGBBNGJNP : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private RectTransform NLJMCNDPNLJ;
+
+	private OCMHIFBHOMD.PBCMOGAGKBG JCMKPHNJKFF;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text KBOMLNAKKAE;
+
+	private Text LDIMAGLOLCN;
+
+	private Button KOHOOKFPIBO;
+
+	private Button MDOKDHOMPNJ;
+
+	private RectTransform INDJIGPILHB;
+
+	private ScrollListChild MLJPFJFFIIA;
+
+	private ScrollListChild FAALMOIFKAC;
+
+	private ScrollListChild EMDFAECEFCL;
+
+	private ScrollListChild ANDOAMIGFPP;
+
+	private ScrollListChild DHHLNFGHCFH;
+
+	private ScrollListChild OINPCOIMAIF;
+
+	private ScrollListChild PCFJJMHJGMH;
+
+	private Component IAIBELKKMNA;
+
+	private RectTransform PJMPPHACKOG;
+
+	private RectTransform OMBPDPPKGKP;
+
+	private RectTransform OIOJHEFIPDM;
+
+	private RectTransform DNNJBKDMCPN;
+
+	private RectTransform OMOOEONMMBO;
+
+	private RectTransform EFKFILEIJKL;
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		LPGHBBNLIFA();
+	}
+
+	public MOAGBBNGJNP(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		base.FALCDMCOLAO();
+		JCMKPHNJKFF?.GCOIBHGFMOC();
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		KBOMLNAKKAE = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_TitleText");
+		LDIMAGLOLCN = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Text");
+		KOHOOKFPIBO = EBPOFLJGDIC.GMBACJEEACH<Button>("m_BtnCloseBg");
+		MDOKDHOMPNJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_GrpClose");
+		INDJIGPILHB = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_GrpBg");
+		MLJPFJFFIIA = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_GrpTab");
+		FAALMOIFKAC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Content");
+		EMDFAECEFCL = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Content_1");
+		ANDOAMIGFPP = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Guild");
+		DHHLNFGHCFH = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Rogue");
+		OINPCOIMAIF = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Lobby");
+		PCFJJMHJGMH = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollListChild_Hero");
+		IAIBELKKMNA = EBPOFLJGDIC.GMBACJEEACH<Component>("mGripListContent");
+		PJMPPHACKOG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("m_BtnClose");
+		OMBPDPPKGKP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("m_GrpList");
+		OIOJHEFIPDM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("m_GrpNone");
+		DNNJBKDMCPN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTransPlusBuff");
+		OMOOEONMMBO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTransComBuff");
+		EFKFILEIJKL = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTransGrpTime");
+	}
+
+	private void PMFPKGHKKNI(GameObject PJIBLJBPEAO)
+	{
+		Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(this);
+	}
+
+	private void LPGHBBNLIFA()
+	{
+		OINPCOIMAIF.PNIJEOPHBEE();
+		NLJMCNDPNLJ = OINPCOIMAIF.JBJILGPFMHJ() as RectTransform;
+		string text = HOMJKCMHFCE.OEFJKLGKDEC(800724);
+		KBOMLNAKKAE.text = text;
+		OMBPDPPKGKP.KJKHOEOBEPE(JLDANEKNAAH: true);
+		FAALMOIFKAC.KJKHOEOBEPE(JLDANEKNAAH: false);
+		EMDFAECEFCL.KJKHOEOBEPE(JLDANEKNAAH: false);
+		ANDOAMIGFPP.KJKHOEOBEPE(JLDANEKNAAH: false);
+		DHHLNFGHCFH.KJKHOEOBEPE(JLDANEKNAAH: false);
+		PCFJJMHJGMH.KJKHOEOBEPE(JLDANEKNAAH: false);
+		OINPCOIMAIF.KJKHOEOBEPE(JLDANEKNAAH: true);
+		MLJPFJFFIIA.KJKHOEOBEPE(JLDANEKNAAH: false);
+		EFKFILEIJKL.KJKHOEOBEPE(JLDANEKNAAH: true);
+		OIOJHEFIPDM.KJKHOEOBEPE(JLDANEKNAAH: false);
+		MHCKECCEIAH.DCCGIKDBLPO(MDOKDHOMPNJ).onClick = PMFPKGHKKNI;
+		MHCKECCEIAH.DCCGIKDBLPO(KOHOOKFPIBO).onClick = PMFPKGHKKNI;
+		JCMKPHNJKFF = new OCMHIFBHOMD.PBCMOGAGKBG(NLJMCNDPNLJ);
+		JCMKPHNJKFF.OOBMAFNFHCM();
+		if (MonoSingleton<LobbyHelper>.IMEHFOJFKKB == null || MonoSingleton<LobbyHelper>.IMEHFOJFKKB.isHallScene)
+		{
+			JCMKPHNJKFF.FMKPEDLJPHJ();
+		}
+	}
+}

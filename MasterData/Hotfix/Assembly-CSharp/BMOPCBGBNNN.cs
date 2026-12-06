@@ -1,0 +1,7 @@
+public class BMOPCBGBNNN : PGFKHDPJGAE
+{
+	public override void BPPCGADLHGI()
+	{
+		OBOONDNMPED<DMAJDMHELOE>(PALCNPAOKLG);
+	}
+}

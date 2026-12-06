@@ -1,0 +1,14 @@
+public struct FNNPEAJNOOI
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG PGFHMCPDAIE;
+
+	public int FMJKGAOODCI;
+
+	public bool AFJOANNIKLD;
+
+	public OGLGGHCHOLG FKPFMCEPJEL;
+
+	public int MFKKCNHBKHD;
+}

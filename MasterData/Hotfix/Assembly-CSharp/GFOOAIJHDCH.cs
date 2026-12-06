@@ -1,0 +1,20 @@
+using GF2.FixedMath;
+
+public interface GFOOAIJHDCH
+{
+	void BFGIPHDEJPH();
+
+	void LJOOKPNOJKN();
+
+	void DKHKBAHDEOA();
+
+	void KBOMBBLPICM(fix64 IMBDBDFDNLH);
+
+	void BHKMFBKCPPK(bool CDMOPNHABEN, long FIHPLOLFMNI);
+
+	void KDFPCBCLMHO(bool CDMOPNHABEN, long JMFBHFILGKD);
+
+	void DLOGBKKABPE();
+
+	void IFKGJNFHECE();
+}

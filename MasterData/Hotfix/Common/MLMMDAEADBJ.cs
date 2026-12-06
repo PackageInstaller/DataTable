@@ -1,0 +1,16 @@
+using Google.Protobuf;
+
+public interface MLMMDAEADBJ : GBGKODMIKAO
+{
+	void BFGHKEPPEAF();
+
+	void EFBEFDONDFF();
+
+	CMJKEBJLGMI PPKGICFPNON();
+
+	void HNFFIMGKGLN(LOHGGOFENHJ GDOKHMHOCKH);
+
+	void HAFIKCBEFKD();
+
+	void FNHCILEHFGC<T>(T IPGDKGJKDNO) where T : IMessage;
+}

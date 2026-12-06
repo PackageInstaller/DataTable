@@ -1,0 +1,6 @@
+public struct JEOBAGADGAL(float PLMGEHDBGHL, float DICDPMKDPDN)
+{
+	public float PLMGEHDBGHL = PLMGEHDBGHL;
+
+	public float DICDPMKDPDN = DICDPMKDPDN;
+}

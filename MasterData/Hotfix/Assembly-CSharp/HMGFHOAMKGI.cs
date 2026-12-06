@@ -1,0 +1,6 @@
+public interface HMGFHOAMKGI
+{
+	void HLBHLKBCGIJ(DAAJIIMIKPN COMMNCBHHCL, float PHLIBECGKMO);
+
+	void GCOIBHGFMOC();
+}

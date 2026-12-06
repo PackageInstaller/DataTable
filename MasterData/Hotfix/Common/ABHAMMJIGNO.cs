@@ -1,0 +1,35 @@
+public struct ABHAMMJIGNO
+{
+	public JGPNLAAMGPM MMPOODBFDHA;
+
+	public int LLEPEIHMGFO;
+
+	public EDJAKPLCBOF JJEIJPAPPME;
+
+	public IONEIKALINB LGDLOANHHGP;
+
+	public int IJNFOGCCCBH;
+
+	public bool OCIOBMEDLEB;
+
+	public OLDDNFCCPKO OGBLPOGMMJM;
+
+	public int IGGCGCNCHBD;
+
+	public uint[] PIHEALLNNCE;
+
+	public uint[] KAADKBPOBHG;
+
+	public bool KFIAGNPLIPM;
+
+	public CGLHEAGFNGC IDHPFBOAFPG;
+
+	public void GHOFEBNDNEJ(CGLHEAGFNGC JLGJODHLIIF)
+	{
+		if (JLGJODHLIIF != CGLHEAGFNGC.Prepare)
+		{
+			MMPOODBFDHA = JGPNLAAMGPM.Actived;
+		}
+		IDHPFBOAFPG = JLGJODHLIIF;
+	}
+}

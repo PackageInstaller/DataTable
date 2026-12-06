@@ -1,0 +1,27 @@
+using GF2.FixedMath;
+using UnityEngine;
+
+public interface HLOLEAGBKML
+{
+	bool GHJAMLFPGLG { get; }
+
+	bool IFAEGHIGJOI { get; }
+
+	fix64 DHJPNEAFOLG { get; }
+
+	float IJNKMELAMPO { get; }
+
+	uint EEKPIJAHOFK { get; }
+
+	void EDIEEOPCNLN(Vector3 OMFJJHKHKNC, bool NGFAJNGIJAP, KGNLDBENGNH LCHEENAAGGA, Vector3 KJHBGFCCFCE);
+
+	Vector3 OPFPDBCICDN();
+
+	void HEAILOJDAJA();
+
+	void EDIEEOPCNLN(Vector3 OMFJJHKHKNC, bool NGFAJNGIJAP, KGNLDBENGNH LCHEENAAGGA);
+
+	void DIONIKCMPJC(GDPBKBOIBCL LADNIKGINBO, bool OLNJLCGMCGL);
+
+	void CNCKCEPLBHP();
+}

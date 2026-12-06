@@ -1,0 +1,8 @@
+public interface LHBIIJOBOCI
+{
+	ECBEDNOMCAB MOFPJJDMELH { get; }
+
+	T OBOONDNMPED<T>(object LCHDHKPOFMB = null) where T : ECBEDNOMCAB;
+
+	bool PDLJILBFHFP<T>();
+}

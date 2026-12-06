@@ -1,0 +1,37 @@
+public class KHNOIPLKNDA : OBJPLDHNDKJ
+{
+	private readonly OBJPLDHNDKJ ACKPBKFFIBC;
+
+	private readonly OBJPLDHNDKJ PMIGAADFIAJ;
+
+	private readonly bool EOIFBLEOJOO;
+
+	public KHNOIPLKNDA(OBJPLDHNDKJ MDANKFBCFDK, OBJPLDHNDKJ KOKKONFAHHP, bool HDGIKJHENAL)
+	{
+		ACKPBKFFIBC = MDANKFBCFDK;
+		PMIGAADFIAJ = KOKKONFAHHP;
+		EOIFBLEOJOO = HDGIKJHENAL;
+	}
+
+	public bool NNANHFAGKBI(NOIBENINIII DKCCIKDMMLJ)
+	{
+		bool flag = ACKPBKFFIBC != null && ACKPBKFFIBC.NNANHFAGKBI(DKCCIKDMMLJ);
+		if (EOIFBLEOJOO)
+		{
+			if (flag && PMIGAADFIAJ != null)
+			{
+				return PMIGAADFIAJ.NNANHFAGKBI(DKCCIKDMMLJ);
+			}
+			return false;
+		}
+		if (!flag)
+		{
+			if (PMIGAADFIAJ != null)
+			{
+				return PMIGAADFIAJ.NNANHFAGKBI(DKCCIKDMMLJ);
+			}
+			return false;
+		}
+		return true;
+	}
+}

@@ -1,0 +1,32 @@
+internal class DGGBGEIDLDH : ACBGLJFICDH
+{
+	private float CCKHCDELPPB;
+
+	private float LDFDKFBCNIF;
+
+	private float LMPKNNDBFFF;
+
+	public override string BJHIGAPDGBP => "EndScenario";
+
+	public override bool KOKDAPHLDLA(KFLHJODDAMO KABEFJGNOMD)
+	{
+		if (LMPKNNDBFFF > 0f)
+		{
+			LMPKNNDBFFF -= KABEFJGNOMD.FJGEBJEBPJG.NOINMHMPKMJ;
+			return true;
+		}
+		KABEFJGNOMD.EIDEFAGHKBK.PBJELICJLHJ = true;
+		return false;
+	}
+
+	protected override void EPAEMFLAKDN()
+	{
+		CCKHCDELPPB = FOCEDAMJHHB(MINCEENPJJJ.Arg6, 2f);
+		LDFDKFBCNIF = FOCEDAMJHHB(MINCEENPJJJ.Arg7, 0f);
+	}
+
+	public override void MLPLHOKHBLE(KFLHJODDAMO KABEFJGNOMD)
+	{
+		KABEFJGNOMD.CAEHMHJDEHC.PHKNECEDHDE();
+	}
+}

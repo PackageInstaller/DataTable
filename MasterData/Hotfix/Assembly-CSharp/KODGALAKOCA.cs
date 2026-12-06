@@ -1,0 +1,51 @@
+using System;
+
+public sealed class KODGALAKOCA : PFOHOGPEOAD
+{
+	public NLAHACDPEJB JINDNEMBNLB;
+
+	private readonly bool GDLIBKJBGJC;
+
+	private readonly bool BHKOKOHFJFD;
+
+	private bool ILKBJOILFNA;
+
+	public KODGALAKOCA(EECGILIAIAN FBDAJJHBKAD, string KBDPGBHELLK, bool KJLKGBJNGLC, bool HBNHCPAMKCH)
+		: base(FBDAJJHBKAD)
+	{
+		JINDNEMBNLB = (NLAHACDPEJB)Enum.Parse(typeof(NLAHACDPEJB), KBDPGBHELLK);
+		GDLIBKJBGJC = KJLKGBJNGLC;
+		BHKOKOHFJFD = HBNHCPAMKCH;
+	}
+
+	public override void PGOBNPCMNHA()
+	{
+		ILKBJOILFNA = false;
+	}
+
+	protected override KJDPLLNIBGE KAFJNIDDLCP(ENDHLKKDEPG JDNMKPCKAOB)
+	{
+		EECGILIAIAN oJMGDPAPKNL = OJMGDPAPKNL;
+		if (oJMGDPAPKNL == null)
+		{
+			return KJDPLLNIBGE.FAIL;
+		}
+		if (!ILKBJOILFNA)
+		{
+			oJMGDPAPKNL.EEPFPHIIOBG((int)JINDNEMBNLB, GDLIBKJBGJC);
+			ILKBJOILFNA = true;
+			if (!BHKOKOHFJFD)
+			{
+				ILKBJOILFNA = false;
+				return KJDPLLNIBGE.SUCC;
+			}
+			return KJDPLLNIBGE.RUNNING;
+		}
+		if (oJMGDPAPKNL.OOOJMKOBKCP())
+		{
+			return KJDPLLNIBGE.RUNNING;
+		}
+		ILKBJOILFNA = false;
+		return KJDPLLNIBGE.SUCC;
+	}
+}

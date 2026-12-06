@@ -1,0 +1,20 @@
+public struct JLMKJKOLBMG
+{
+	public BHGLFOMIJFM NDLNINNCHLP;
+
+	public int NPLNOLIGKHA;
+
+	public int FGAEFBEHAEF;
+
+	public int PDJJJGHGOPL;
+
+	public int KKGEHCPMFDC;
+
+	public OGLGGHCHOLG GLHNBEBFIHD;
+
+	public int GGBLLALDNEN;
+
+	public OGLGGHCHOLG ELFIHOBGPCB;
+
+	public OGLGGHCHOLG PBODOMMENHN;
+}

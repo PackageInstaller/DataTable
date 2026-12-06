@@ -1,0 +1,33 @@
+using System.Collections.Generic;
+
+public sealed class EPMLGEPFINE : PNLDJGDFHDC
+{
+	private readonly PNLDJGDFHDC NAKAJGEGJLN;
+
+	private readonly HashSet<uint> JBCILDLLDJD;
+
+	public EPMLGEPFINE(PNLDJGDFHDC LNGFPOLKLOJ, HashSet<uint> OFOOODBHHEE)
+	{
+		NAKAJGEGJLN = LNGFPOLKLOJ;
+		JBCILDLLDJD = OFOOODBHHEE;
+	}
+
+	public void LFKFHDEHDAP(uint PAPNJOHELJJ)
+	{
+		NAKAJGEGJLN.LFKFHDEHDAP(PAPNJOHELJJ);
+	}
+
+	public void KGMHJINBNED()
+	{
+		NAKAJGEGJLN.KGMHJINBNED();
+	}
+
+	public bool KIOGBHNNFGI(uint PAPNJOHELJJ)
+	{
+		if (JBCILDLLDJD != null && JBCILDLLDJD.Contains(PAPNJOHELJJ))
+		{
+			return true;
+		}
+		return NAKAJGEGJLN.KIOGBHNNFGI(PAPNJOHELJJ);
+	}
+}

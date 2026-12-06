@@ -1,0 +1,6 @@
+public struct CMFIDKDOBIB
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+
+	public OGLGGHCHOLG KGKGGGEJFLO;
+}

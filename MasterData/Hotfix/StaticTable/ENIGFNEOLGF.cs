@@ -1,0 +1,39 @@
+using Google.Protobuf.Reflection;
+
+public enum ENIGFNEOLGF
+{
+	[OriginalName("EsQuestMoveAction_none")]
+	None,
+	[OriginalName("es_quest_check_roll")]
+	EsQuestCheckRoll,
+	[OriginalName("es_quest_check_reload")]
+	EsQuestCheckReload,
+	[OriginalName("es_quest_check_aim")]
+	EsQuestCheckAim,
+	[OriginalName("es_quest_check_hook")]
+	EsQuestCheckHook,
+	[OriginalName("es_quest_check_sprint")]
+	EsQuestCheckSprint,
+	[OriginalName("es_quest_check_use_item")]
+	EsQuestCheckUseItem,
+	[OriginalName("es_quest_check_bag_bullet")]
+	EsQuestCheckBagBullet,
+	[OriginalName("es_quest_check_split")]
+	EsQuestCheckSplit,
+	[OriginalName("es_quest_check_drop")]
+	EsQuestCheckDrop,
+	[OriginalName("es_quest_check_fix")]
+	EsQuestCheckFix,
+	[OriginalName("es_quest_check_transfer")]
+	EsQuestCheckTransfer,
+	[OriginalName("es_quest_check_equip")]
+	EsQuestCheckEquip,
+	[OriginalName("es_quest_check_safebox_deposit")]
+	EsQuestCheckSafeboxDeposit,
+	[OriginalName("es_destroy_interact_obj_id")]
+	EsDestroyInteractObjId,
+	[OriginalName("es_destroy_interact_obj_type")]
+	EsDestroyInteractObjType,
+	[OriginalName("es_bullet_attack_unit")]
+	EsBulletAttackUnit
+}

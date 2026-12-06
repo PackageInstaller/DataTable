@@ -1,0 +1,8 @@
+public struct DKBIBDDNOEP
+{
+	public CONAGLMFNML NDLNINNCHLP;
+
+	public OGLGGHCHOLG NEAOPJKDIKH;
+
+	public bool IKDIMBFOGNN;
+}

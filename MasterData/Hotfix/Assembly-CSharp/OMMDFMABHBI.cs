@@ -1,0 +1,51 @@
+using System.Collections.Generic;
+using System.Text;
+using IWanna;
+
+public abstract class OMMDFMABHBI : TriggerConditionBase, global::CFCGMJDLKLG<JPNGFGHGJLI>
+{
+	protected void OBLEOBCPNCO(JMCDNJHENIL JDNMKPCKAOB, StringBuilder MKBCPAMGEJG)
+	{
+		MKBCPAMGEJG.Append("id:" + conditionId + ",");
+		MKBCPAMGEJG.Append($"type:{(int)Type},");
+	}
+
+	public void LLBPDIEJGMJ(JPNGFGHGJLI JDNMKPCKAOB)
+	{
+		if (JDNMKPCKAOB.CEGOMBCLFEM is CMJLLDJKDDI cMJLLDJKDDI)
+		{
+			conditionId = (uint)cMJLLDJKDDI.ODFNNDKHJOC;
+		}
+		else if (JDNMKPCKAOB.CEGOMBCLFEM is HDCKIEBNKKB hDCKIEBNKKB)
+		{
+			conditionId = hDCKIEBNKKB.MAGGIFBPLNC;
+		}
+	}
+
+	public void IDFLDEACODM(JPNGFGHGJLI JDNMKPCKAOB, bool KAKPGKPKHFL = false)
+	{
+		LLBPDIEJGMJ(JDNMKPCKAOB);
+		if (JDNMKPCKAOB.CEGOMBCLFEM is CMJLLDJKDDI cMJLLDJKDDI)
+		{
+			BBPHGANHJIP(JDNMKPCKAOB, cMJLLDJKDDI.CEGOMBCLFEM);
+		}
+		else if (JDNMKPCKAOB.CEGOMBCLFEM is HDCKIEBNKKB hDCKIEBNKKB)
+		{
+			BBPHGANHJIP(JDNMKPCKAOB, hDCKIEBNKKB.NEMCFNGIKKB);
+		}
+	}
+
+	public StringBuilder IHPIDBFMAAJ(JMCDNJHENIL JDNMKPCKAOB)
+	{
+		/*Error: Read out of bounds.*/;
+	}
+
+	public void OKOPLNFOENC(JMCDNJHENIL JDNMKPCKAOB)
+	{
+		conditionId = JDNMKPCKAOB.HCJHBBHANOJ();
+	}
+
+	protected virtual void BBPHGANHJIP(JPNGFGHGJLI JDNMKPCKAOB, IDictionary<string, string> DMLAAAJAFLL)
+	{
+	}
+}

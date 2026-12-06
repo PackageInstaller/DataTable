@@ -1,0 +1,251 @@
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+using System.Text;
+using GF2.Data;
+
+[DefaultMember("Item")]
+public class ELPLJCKLHNL
+{
+	public class KDODEHIILPB : NPIAGJKKNOD, CEOIMACNBEK
+	{
+		public readonly ELPLJCKLHNL ENPCPJFNLBD;
+
+		protected override void FAGHHFMMNLH()
+		{
+			MEIGKFFGNAO.HBFIJKNMOIC.BKLNOBHICGJ(KAGOFPCGKKP);
+		}
+
+		private void KAGOFPCGKKP(int MCOEEHEPCGM, int BPCMDAONJHP)
+		{
+			ENPCPJFNLBD.JJOGKFNAFNM(DFHJBGPLCHI.RoomChange, BPCMDAONJHP);
+		}
+
+		public void KCPMPHKKBDH(GFJNOHGJNJD PAPJDGEPNMB, DevelopProperty HMMJBEPLKEG, int IMBDBDFDNLH)
+		{
+			ENPCPJFNLBD.JJOGKFNAFNM(DFHJBGPLCHI.DevPropertyChange, PAPJDGEPNMB, HMMJBEPLKEG, IMBDBDFDNLH);
+		}
+
+		public void GLKABEGGGPP(GFJNOHGJNJD PAPJDGEPNMB, NIHDAEAFJCK HMMJBEPLKEG, int IMBDBDFDNLH)
+		{
+			ENPCPJFNLBD.JJOGKFNAFNM(DFHJBGPLCHI.DzPropertyChange, PAPJDGEPNMB, HMMJBEPLKEG, IMBDBDFDNLH);
+		}
+
+		protected override void DNPIGGOHBAF()
+		{
+		}
+
+		public KDODEHIILPB(FCIFDACEPBE NMMILDIJDLE)
+			: base(NMMILDIJDLE)
+		{
+			ENPCPJFNLBD = new ELPLJCKLHNL(this);
+		}
+
+		protected override void OONPKLNIDAK()
+		{
+			MEIGKFFGNAO.HBFIJKNMOIC.MODICEEOPPK(KAGOFPCGKKP);
+		}
+	}
+
+	public class NIBFIKEGOPK
+	{
+		private HashSet<DFHJBGPLCHI> HCIEGHNOPIG = new HashSet<DFHJBGPLCHI>();
+
+		private HashSet<NIHDAEAFJCK> NBOCDHLNFFP = new HashSet<NIHDAEAFJCK>();
+
+		private HashSet<DevelopProperty> DDAFIBAECBB = new HashSet<DevelopProperty>();
+
+		private HashSet<GFJNOHGJNJD> FJDAMCONOMG = new HashSet<GFJNOHGJNJD>();
+
+		public void DAPKEGOAAIL()
+		{
+			StringBuilder stringBuilder = new StringBuilder();
+			foreach (DFHJBGPLCHI item in HCIEGHNOPIG)
+			{
+				stringBuilder.Append($"Change DzMasterBoardChangeType {item} \n");
+			}
+			foreach (NIHDAEAFJCK item2 in NBOCDHLNFFP)
+			{
+				stringBuilder.Append($"Change DarkzoneProperty {item2} \n");
+			}
+			foreach (DevelopProperty item3 in DDAFIBAECBB)
+			{
+				stringBuilder.Append($"Change DevelopProperty {item3} \n");
+			}
+			foreach (GFJNOHGJNJD item4 in FJDAMCONOMG)
+			{
+				stringBuilder.Append($"Change DzPropUpdateType {item4} \n");
+			}
+			ICGIBJMKKJL.HCACLDKOOCC(stringBuilder.ToString());
+		}
+
+		public void GJOFPCJDLCK()
+		{
+			HCIEGHNOPIG.Clear();
+			NBOCDHLNFFP.Clear();
+			DDAFIBAECBB.Clear();
+			FJDAMCONOMG.Clear();
+		}
+
+		public void JJOGKFNAFNM<T>(T FJOHFBDLKDH)
+		{
+			if (FJOHFBDLKDH is DFHJBGPLCHI item)
+			{
+				HCIEGHNOPIG.Add(item);
+			}
+			else if (FJOHFBDLKDH is NIHDAEAFJCK item2)
+			{
+				NBOCDHLNFFP.Add(item2);
+			}
+			else if (FJOHFBDLKDH is DevelopProperty item3)
+			{
+				DDAFIBAECBB.Add(item3);
+			}
+			else if (FJOHFBDLKDH is GFJNOHGJNJD item4)
+			{
+				FJDAMCONOMG.Add(item4);
+			}
+		}
+
+		public bool GLDJKHAENDF<T>(T FJOHFBDLKDH)
+		{
+			if (FJOHFBDLKDH is DFHJBGPLCHI item)
+			{
+				return HCIEGHNOPIG.Contains(item);
+			}
+			if (FJOHFBDLKDH is NIHDAEAFJCK item2)
+			{
+				return NBOCDHLNFFP.Contains(item2);
+			}
+			if (FJOHFBDLKDH is DevelopProperty item3)
+			{
+				return DDAFIBAECBB.Contains(item3);
+			}
+			if (FJOHFBDLKDH is GFJNOHGJNJD item4)
+			{
+				return FJDAMCONOMG.Contains(item4);
+			}
+			return false;
+		}
+	}
+
+	private readonly KDODEHIILPB NMMOCLDOLIG;
+
+	private NIBFIKEGOPK HBPIDIGCCAA = new NIBFIKEGOPK();
+
+	private const int LHMIJMNPBAA = 1;
+
+	private BDMBBEEBBJP LHNLBNABPBD => NMMOCLDOLIG.KFPGBENBMNM;
+
+	public int DNFLJBBMKBJ => LHNLBNABPBD.COAJIAIFHLN.DNFLJBBMKBJ;
+
+	public DGDGLHGLCLC COAJIAIFHLN => LHNLBNABPBD.COAJIAIFHLN;
+
+	// C# has no syntax for parameterized property 'BBIPLPPPFFN'.
+	public int JOKJKBCBJAG(NIHDAEAFJCK JJHIEGJDPCP)
+	{
+		return JMJGDAGECHD(GFJNOHGJNJD.All, JJHIEGJDPCP);
+	}
+
+	// C# has no syntax for parameterized property 'BBIPLPPPFFN'.
+	public int JOKJKBCBJAG(DevelopProperty JJHIEGJDPCP)
+	{
+		return JMJGDAGECHD(GFJNOHGJNJD.Humanoid, JJHIEGJDPCP);
+	}
+
+	// C# has no syntax for parameterized property 'BBIPLPPPFFN'.
+	public int JOKJKBCBJAG(GFJNOHGJNJD ADBCFPCOCBP, NIHDAEAFJCK JJHIEGJDPCP)
+	{
+		return JMJGDAGECHD(ADBCFPCOCBP, JJHIEGJDPCP);
+	}
+
+	private int JMJGDAGECHD(GFJNOHGJNJD FMFEGLDFNON, DevelopProperty PAPJDGEPNMB)
+	{
+		if (FMFEGLDFNON == GFJNOHGJNJD.Humanoid)
+		{
+			return (int)LHNLBNABPBD.JMJGDAGECHD(PAPJDGEPNMB);
+		}
+		ICGIBJMKKJL.HCACLDKOOCC("type = {0} 不存在 DevelopProperty 定义 ", PAPJDGEPNMB);
+		return 1;
+	}
+
+	public bool GLDJKHAENDF<T>(T FJOHFBDLKDH)
+	{
+		return HBPIDIGCCAA.GLDJKHAENDF(FJOHFBDLKDH);
+	}
+
+	private void JJOGKFNAFNM<T1, T2, T3, T4>(DFHJBGPLCHI FMFEGLDFNON, T1 CBEPKGCGNMF, T2 AEGNOJDEGMA, T3 KPALCFEGDLB, T4 HKMNNBECIKG)
+	{
+		HBPIDIGCCAA.JJOGKFNAFNM(CBEPKGCGNMF);
+		HBPIDIGCCAA.JJOGKFNAFNM(AEGNOJDEGMA);
+		HBPIDIGCCAA.JJOGKFNAFNM(KPALCFEGDLB);
+		HBPIDIGCCAA.JJOGKFNAFNM(HKMNNBECIKG);
+		AIBANLGPMHI(FMFEGLDFNON);
+	}
+
+	private void JJOGKFNAFNM<T1, T2, T3>(DFHJBGPLCHI FMFEGLDFNON, T1 CBEPKGCGNMF, T2 AEGNOJDEGMA, T3 KPALCFEGDLB)
+	{
+		HBPIDIGCCAA.JJOGKFNAFNM(CBEPKGCGNMF);
+		HBPIDIGCCAA.JJOGKFNAFNM(AEGNOJDEGMA);
+		HBPIDIGCCAA.JJOGKFNAFNM(KPALCFEGDLB);
+		AIBANLGPMHI(FMFEGLDFNON);
+	}
+
+	public ELPLJCKLHNL(KDODEHIILPB AILIKENPEBP)
+	{
+		NMMOCLDOLIG = AILIKENPEBP;
+	}
+
+	private void JJOGKFNAFNM<T1, T2>(DFHJBGPLCHI FMFEGLDFNON, T1 CBEPKGCGNMF, T2 AEGNOJDEGMA)
+	{
+		HBPIDIGCCAA.JJOGKFNAFNM(CBEPKGCGNMF);
+		HBPIDIGCCAA.JJOGKFNAFNM(AEGNOJDEGMA);
+		AIBANLGPMHI(FMFEGLDFNON);
+	}
+
+	private int JMJGDAGECHD(GFJNOHGJNJD FMFEGLDFNON, NIHDAEAFJCK PAPJDGEPNMB)
+	{
+		switch (FMFEGLDFNON)
+		{
+		case GFJNOHGJNJD.Humanoid:
+			return (int)LHNLBNABPBD.JMJGDAGECHD(PAPJDGEPNMB);
+		case GFJNOHGJNJD.Player:
+			return (int)FPBFKNMHPJF.HJDOGMMOIGF.JMJGDAGECHD(PAPJDGEPNMB);
+		case GFJNOHGJNJD.All:
+		{
+			if (FPBFKNMHPJF.HJDOGMMOIGF.DBGOLOGCEBL.DIMELKHKKAG(PAPJDGEPNMB, out var IMBDBDFDNLH))
+			{
+				return (int)IMBDBDFDNLH;
+			}
+			return (int)LHNLBNABPBD.JMJGDAGECHD(PAPJDGEPNMB);
+		}
+		default:
+			return 1;
+		}
+	}
+
+	private void JJOGKFNAFNM<T1>(DFHJBGPLCHI FMFEGLDFNON, T1 CBEPKGCGNMF)
+	{
+		HBPIDIGCCAA.JJOGKFNAFNM(CBEPKGCGNMF);
+		AIBANLGPMHI(FMFEGLDFNON);
+	}
+
+	public void DAPKEGOAAIL()
+	{
+		HBPIDIGCCAA.DAPKEGOAAIL();
+	}
+
+	private void AIBANLGPMHI(DFHJBGPLCHI FMFEGLDFNON)
+	{
+		HBPIDIGCCAA.JJOGKFNAFNM(FMFEGLDFNON);
+		try
+		{
+			MEIGKFFGNAO.JDAJACMNMBD.KPOBJBNKLJP(FMFEGLDFNON, this);
+		}
+		catch (Exception ex)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC(ex.ToString());
+		}
+		HBPIDIGCCAA.GJOFPCJDLCK();
+	}
+}

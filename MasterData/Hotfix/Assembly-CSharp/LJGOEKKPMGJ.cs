@@ -1,0 +1,8 @@
+internal struct LJGOEKKPMGJ(uint IHCHOJFOAAJ, bool MKMGJMEONGM, uint GHKKAOPFCFI)
+{
+	public uint BBADBPKMNDA = IHCHOJFOAAJ;
+
+	public bool INGDNGOJBEE = MKMGJMEONGM;
+
+	public uint APEJLAGPNBJ = GHKKAOPFCFI;
+}

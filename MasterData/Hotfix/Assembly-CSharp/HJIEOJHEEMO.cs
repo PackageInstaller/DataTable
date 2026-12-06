@@ -1,0 +1,33 @@
+using CommonFrameWork;
+
+public class HJIEOJHEEMO : EONNKIDADAH
+{
+	private AKIKFKDOLOF PIMCDKDJPKL;
+
+	protected override void GJBKKHADHDA(out long FEAGEMNHLIM, out long KEBMMDLKJJG)
+	{
+		NJLJGIPKOMP.DGCBFFDIDHM(PIMCDKDJPKL.OBEPKIONOOC, out FEAGEMNHLIM, out KEBMMDLKJJG);
+	}
+
+	protected override bool GMGDHOOCDEN()
+	{
+		return HGHMECHBDHE.DFMMFMLGDAK(PIMCDKDJPKL.OLJNLKIMMFB[0]) == DIOOFOPGADF.CanReceive;
+	}
+
+	public HJIEOJHEEMO(uint IHCHOJFOAAJ)
+		: base(IHCHOJFOAAJ)
+	{
+		PIMCDKDJPKL = LKPKEOCIFAI.FPMDIMOIMCJ.GetDataById(BLFOEJILJML.IMBDBDFDNLH);
+	}
+
+	protected override bool HPEKGOLDKMC()
+	{
+		AMJLOGNJABH.SetBool("Claimed", HIIEBPJCGFN());
+		return false;
+	}
+
+	protected override void HPOMOPFMMLA()
+	{
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UIDiscountCouponDialog, BLFOEJILJML.IMBDBDFDNLH);
+	}
+}

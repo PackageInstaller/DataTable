@@ -1,0 +1,22 @@
+using System.Collections.Generic;
+
+public struct APGHGGBJOIO
+{
+	public LDDPMEJCKEG AOOKDDNLFPK;
+
+	public LDDPMEJCKEG GLAPMCNCKAJ;
+
+	public string KENIDDLAEBK;
+
+	public PLAEFLMKLHH NJBJIMOLKLK;
+
+	public List<PLAEFLMKLHH> PNKPNDMNNLG;
+
+	public PLAEFLMKLHH ACHEPEFANEH;
+
+	public List<PLAEFLMKLHH> HEGGKPFGPCJ;
+
+	public HBNJPPFKKFO PNGGLMLFDAD;
+
+	public DMKIJJNKNLA GAJNOFAPLLB;
+}

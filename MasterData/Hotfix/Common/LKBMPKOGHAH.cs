@@ -1,0 +1,4 @@
+internal struct LKBMPKOGHAH : AOMMLBLFCDF
+{
+	public KPMGCBPIFBH FOGGPDJOKBP;
+}

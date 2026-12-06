@@ -1,0 +1,4 @@
+public interface CKOMNBDOMGO
+{
+	void APMOJDEBEGB(JGGEDAGNJIA OODGHJHLMFL);
+}

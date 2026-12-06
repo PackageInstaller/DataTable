@@ -1,0 +1,57 @@
+using Google.Protobuf.Reflection;
+
+public enum OMEIPACPCFA
+{
+	[OriginalName("VersionFix_None")]
+	None,
+	[OriginalName("VersionFix_CashTicket")]
+	CashTicket,
+	[OriginalName("VersionFix_MonthCardReward")]
+	MonthCardReward,
+	[OriginalName("VersionFix_StoreDailyRefresh")]
+	StoreDailyRefresh,
+	[OriginalName("VersionFix_Jiangyu_Load")]
+	JiangyuLoad,
+	[OriginalName("VersionFix_GachaGuarantee")]
+	GachaGuarantee,
+	[OriginalName("VersionFix_OutfixScore")]
+	OutfixScore,
+	[OriginalName("VersionFix_RemouldingPluginRepeat")]
+	RemouldingPluginRepeat,
+	[OriginalName("VersionFix_RougeRealEnding")]
+	RougeRealEnding,
+	[OriginalName("VersionFix_PhotoWallMigration")]
+	PhotoWallMigration,
+	[OriginalName("VersionFix_NewBeeInit")]
+	NewBeeInit,
+	[OriginalName("VersionFix_NewSystemQuestInit")]
+	NewSystemQuestInit,
+	[OriginalName("VersionFix_NewSystemQuestTask")]
+	NewSystemQuestTask,
+	[OriginalName("VersionFix_NewSystemQuestTaskActivityRemove")]
+	NewSystemQuestTaskActivityRemove,
+	[OriginalName("VersionFix_NewSystemQuestTask2")]
+	NewSystemQuestTask2,
+	[OriginalName("VersionFix_WeaponModMigrate")]
+	WeaponModMigrate,
+	[OriginalName("VersionFix_WeaponMigrate")]
+	WeaponMigrate,
+	[OriginalName("VersionFix_StoreHistoryCostClear")]
+	StoreHistoryCostClear,
+	[OriginalName("VersionFix_LobbyPlantAchieve")]
+	LobbyPlantAchieve,
+	[OriginalName("VersionFix_HandmadeMayMove")]
+	HandmadeMayMove,
+	[OriginalName("VersionFix_ActivityGuiding")]
+	ActivityGuiding,
+	[OriginalName("VersionFix_LobbyCookBuffDelete")]
+	LobbyCookBuffDelete,
+	[OriginalName("VersionFix_DarkovBoxUnlockCoinMigration")]
+	DarkovBoxUnlockCoinMigration,
+	[OriginalName("VersionFix_LobbyBGachaWatchDelete")]
+	LobbyBgachaWatchDelete,
+	[OriginalName("VersionFix_MailFavoriteMigration")]
+	MailFavoriteMigration,
+	[OriginalName("VersionFix_Max")]
+	Max
+}

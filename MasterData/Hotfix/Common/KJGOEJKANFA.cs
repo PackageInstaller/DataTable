@@ -1,0 +1,6 @@
+public struct KJGOEJKANFA
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG PBKONLLGPDB;
+}

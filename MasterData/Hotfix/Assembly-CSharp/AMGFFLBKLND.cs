@@ -1,0 +1,74 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AMGFFLBKLND
+{
+	private Action<char> MEOIAOLMLIL;
+
+	private char EAPDJPCHFFO;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Animator IIELBLPBLKC;
+
+	private GFButton BHMBNPHKLKN;
+
+	private Text ALECGJNLLNK;
+
+	private CanvasGroup PAFEGIPLCBN;
+
+	public AMGFFLBKLND(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		AGAKLCLLJEN.IBMAIAPBOFM(BHMBNPHKLKN, JOMABINPGBD);
+	}
+
+	public void PKBKGFGNFBL(char KHHPJPKBPEB, Action<char> MBJGCDMLDGL)
+	{
+		MEOIAOLMLIL = MBJGCDMLDGL;
+		EAPDJPCHFFO = KHHPJPKBPEB;
+		MEGBENKDIPG(EAPDJPCHFFO.ToString());
+	}
+
+	private void JOMABINPGBD()
+	{
+		MEOIAOLMLIL?.Invoke(EAPDJPCHFFO);
+	}
+
+	private void HPJINMPKBEM(bool NMBFAHLNFFF)
+	{
+		PAFEGIPLCBN.alpha = (NMBFAHLNFFF ? 1 : 0);
+		PAFEGIPLCBN.blocksRaycasts = NMBFAHLNFFF;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		IIELBLPBLKC = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAni_Root");
+		BHMBNPHKLKN = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Self");
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		PAFEGIPLCBN = EBPOFLJGDIC.GMBACJEEACH<CanvasGroup>("mCanvasGroup_Root");
+	}
+
+	public void MHEEICBDOEE()
+	{
+		AGAKLCLLJEN.IHDPIKDLLLP(BHMBNPHKLKN, JOMABINPGBD);
+		MEOIAOLMLIL = null;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MEGBENKDIPG(string INBEPFFJIJG)
+	{
+		HPJINMPKBEM(!string.IsNullOrWhiteSpace(INBEPFFJIJG));
+		AGAKLCLLJEN.MEGBENKDIPG(ALECGJNLLNK, INBEPFFJIJG);
+	}
+}

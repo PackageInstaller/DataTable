@@ -1,0 +1,4 @@
+public struct COPCHDBMEMD
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+}

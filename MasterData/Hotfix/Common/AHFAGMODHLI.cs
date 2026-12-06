@@ -1,0 +1,84 @@
+using GF2.Battle.Meta;
+
+internal class AHFAGMODHLI : CJJKPKIJCJF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public Unique OLGAMPAGFCE;
+
+	public Unique AEBGIGLHENM;
+
+	public uint FLMIFEAJLLI;
+
+	public override FOFIHBIOCMH DPJMKGPJAKO => FOFIHBIOCMH.AboardEffectResult;
+
+	public override void OAIIEPEECLI()
+	{
+		NENNOIBJNHM();
+		OPGCMDDNGDC.KKPHANIKJLI(this);
+	}
+
+	protected void KDDHKNKGMEJ(in BLPKFNIEKDK MPPFAAAFPJD, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in MPPFAAAFPJD.NDLNINNCHLP, MLJAAIOBKGA);
+		OLGAMPAGFCE = MPPFAAAFPJD.OLGAMPAGFCE;
+		AEBGIGLHENM = MPPFAAAFPJD.AEBGIGLHENM;
+		FLMIFEAJLLI = MPPFAAAFPJD.FLMIFEAJLLI;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<BLPKFNIEKDK>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		OLGAMPAGFCE = default;
+		AEBGIGLHENM = default;
+		FLMIFEAJLLI = 0u;
+	}
+
+	public BLPKFNIEKDK CLIPDIJKDKE(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new BLPKFNIEKDK
+		{
+			NDLNINNCHLP = JLOGPONEEAF(MLJAAIOBKGA),
+			OLGAMPAGFCE = OLGAMPAGFCE,
+			AEBGIGLHENM = AEBGIGLHENM,
+			FLMIFEAJLLI = FLMIFEAJLLI
+		};
+	}
+
+	protected override void FJMPDHPGCLH()
+	{
+		OLGAMPAGFCE = default;
+		AEBGIGLHENM = default;
+		FLMIFEAJLLI = 0u;
+	}
+
+	public AHFAGMODHLI()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = (byte)/*Error near IL_0003: Stack underflow*/;
+		/*Error near IL_0003: starg 53 (out-of-bounds)*/;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, CLIPDIJKDKE(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+}

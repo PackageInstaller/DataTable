@@ -1,0 +1,10 @@
+public interface BAOOGDJIBNK
+{
+	void CKHGCCLDHFA(object DKMPBDOFJNA);
+
+	void OFCHJEBIIKP();
+
+	void NPDMGKJOMDO(string HGKJHPPGJMA);
+
+	void CKHGCCLDHFA(string DKMPBDOFJNA);
+}

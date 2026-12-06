@@ -1,0 +1,43 @@
+using Google.Protobuf.Reflection;
+
+public enum AECCNIIGOJK
+{
+	[OriginalName("EsTechEffectType_none")]
+	None,
+	[OriginalName("UnlockCraft")]
+	UnlockCraft,
+	[OriginalName("CraftableQuality")]
+	CraftableQuality,
+	[OriginalName("CraftSpeed")]
+	CraftSpeed,
+	[OriginalName("AllProductCraftSpeed")]
+	AllProductCraftSpeed,
+	[OriginalName("Yield")]
+	Yield,
+	[OriginalName("RepairableEquipQuality")]
+	RepairableEquipQuality,
+	[OriginalName("ShopPurchaseLevel")]
+	ShopPurchaseLevel,
+	[OriginalName("BlackMarketPurchaseLevel")]
+	BlackMarketPurchaseLevel,
+	[OriginalName("ProductionSlotCount")]
+	ProductionSlotCount,
+	[OriginalName("UnlockRepair")]
+	UnlockRepair,
+	[OriginalName("UnlockDisassemble")]
+	UnlockDisassemble,
+	[OriginalName("UnlockShop")]
+	UnlockShop,
+	[OriginalName("UnlockBlackMarket")]
+	UnlockBlackMarket,
+	[OriginalName("SystemInfoChange")]
+	SystemInfoChange,
+	[OriginalName("DismantleEquipQuality")]
+	DismantleEquipQuality,
+	[OriginalName("UnlockShopSell")]
+	UnlockShopSell,
+	[OriginalName("UnlockShopBuy")]
+	UnlockShopBuy,
+	[OriginalName("UnlockShopExchange")]
+	UnlockShopExchange
+}

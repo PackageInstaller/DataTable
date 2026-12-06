@@ -1,0 +1,12 @@
+using UnityEngine;
+
+public class KNKKMACMHOF : OJGDKOKJOID
+{
+	public Vector3 CKGFLJLBELD;
+
+	public KNKKMACMHOF(FOLIEOFGDCF PLKKMOJMPPO, Vector3 LLMIPOFIFOC)
+		: base(PLKKMOJMPPO, 0L)
+	{
+		CKGFLJLBELD = LLMIPOFIFOC;
+	}
+}

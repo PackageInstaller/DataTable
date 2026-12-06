@@ -1,0 +1,4 @@
+public struct APKAMFMMPMN
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

@@ -1,0 +1,34 @@
+using System.Runtime.CompilerServices;
+
+public struct PGKLCKJAGHD
+{
+	private int GHEOLKCJOME;
+
+	private int AMGKPPCCNLE;
+
+	private int NHMLOFEDMEL;
+
+	public long DNKINNAGKKE => ((long)(GHEOLKCJOME ^ AMGKPPCCNLE) << 32) | (uint)(NHMLOFEDMEL ^ AMGKPPCCNLE);
+
+	[SpecialName]
+	public static PGKLCKJAGHD MEKONCAOKFG(long NECKPKCEBJM)
+	{
+		return new PGKLCKJAGHD(NECKPKCEBJM);
+	}
+
+	[SpecialName]
+	public static long MEKONCAOKFG(PGKLCKJAGHD NECKPKCEBJM)
+	{
+		return NECKPKCEBJM.DNKINNAGKKE;
+	}
+
+	private PGKLCKJAGHD(long NECKPKCEBJM)
+	{
+		this = default;
+		AMGKPPCCNLE = (int)((NECKPKCEBJM >> 32) ^ (NECKPKCEBJM & 0xFFFFFFFFu));
+		AMGKPPCCNLE = (short)((AMGKPPCCNLE >> 16) ^ (AMGKPPCCNLE & 0xFFFF));
+		AMGKPPCCNLE = (AMGKPPCCNLE << 16) | AMGKPPCCNLE;
+		GHEOLKCJOME = (int)(NECKPKCEBJM >> 32) ^ AMGKPPCCNLE;
+		NHMLOFEDMEL = (int)((NECKPKCEBJM & 0xFFFFFFFFu) ^ AMGKPPCCNLE);
+	}
+}

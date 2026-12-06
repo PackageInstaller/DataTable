@@ -1,0 +1,27 @@
+public enum FEEBKCEFLHH
+{
+	eNone,
+	eGod,
+	ePlayer,
+	eEnemy,
+	eBeacon,
+	eSummoned,
+	eInteractionObject,
+	eMagicField,
+	eMirage,
+	eMultiPartRole,
+	eBodyPart,
+	eDynamicTrap,
+	ePushRod,
+	eConveyerBelt,
+	eVerticalLift,
+	eFragileCover,
+	eVariableConveyer,
+	eArea,
+	eGridCover,
+	Trap,
+	Grid,
+	ePortal,
+	eHighLand,
+	eSupport
+}

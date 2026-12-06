@@ -1,0 +1,63 @@
+using UnityEngine;
+
+public class PADAAPGDMCD : AHFGENBAAEC
+{
+	private float FMEOGDFHNPM;
+
+	private Vector2 JBKPKFODIDB;
+
+	public override void FAHBAIGEDHJ(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, global::LKIEDBJHDOG<KCKFAOPPOGK> PPDCFMMNJGJ)
+	{
+		base.FAHBAIGEDHJ(FFFGAJGEOLP, PPDCFMMNJGJ);
+		FFFGAJGEOLP.GIHKAGKCKEL.HKFMPDFDGAC();
+	}
+
+	private bool NNBEOIKNBFN(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, object KLEKEKBHFIK, object KADMGCKFHND)
+	{
+		LAMDHKACOKG pAGOHPJDHHE = (LAMDHKACOKG)KADMGCKFHND;
+		if (OGMLIHDGKGH)
+		{
+			FMEOGDFHNPM = Vector2.Distance(pAGOHPJDHHE.AAOPHNMCDBF, pAGOHPJDHHE.MLBGGGPCBLM);
+			OGMLIHDGKGH = false;
+		}
+		Vector2 vector = pAGOHPJDHHE.MLBGGGPCBLM - pAGOHPJDHHE.AAOPHNMCDBF;
+		float num = Vector2.Distance(pAGOHPJDHHE.AAOPHNMCDBF, pAGOHPJDHHE.MLBGGGPCBLM);
+		float eIKCADFNADP = (num - FMEOGDFHNPM) / FMEOGDFHNPM;
+		float dLGKCNPIMMD = Vector2.SignedAngle(JBKPKFODIDB, vector);
+		FFFGAJGEOLP.GIHKAGKCKEL.DFBAAIJOCBL(dLGKCNPIMMD, eIKCADFNADP);
+		JBKPKFODIDB = vector;
+		FMEOGDFHNPM = num;
+		PAGOHPJDHHE = pAGOHPJDHHE;
+		return true;
+	}
+
+	public override void GDFIIIIBNKO(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP, object LCHDHKPOFMB = null)
+	{
+		base.GDFIIIIBNKO(FFFGAJGEOLP, LCHDHKPOFMB);
+		PAGOHPJDHHE = (LAMDHKACOKG)LCHDHKPOFMB;
+		float fMEOGDFHNPM = Vector2.Distance(PAGOHPJDHHE.AAOPHNMCDBF, PAGOHPJDHHE.MLBGGGPCBLM);
+		FMEOGDFHNPM = fMEOGDFHNPM;
+		JBKPKFODIDB = PAGOHPJDHHE.MLBGGGPCBLM - PAGOHPJDHHE.AAOPHNMCDBF;
+		FFFGAJGEOLP.GIHKAGKCKEL.BKICADLPEDF();
+	}
+
+	public PADAAPGDMCD()
+	{
+		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		checked
+		{
+			_ = /*Error near IL_0003: Stack underflow*/+ /*Error near IL_0003: Stack underflow*/;
+			/*Error near IL_0003: Unknown opcode: 0xAD*/;
+		}
+	}
+
+	public override void FAGHHFMMNLH(global::HNKLHDJFJJL<KCKFAOPPOGK> FFFGAJGEOLP)
+	{
+		base.FAGHHFMMNLH(FFFGAJGEOLP);
+		POKNMPLHGLK(4u, NNBEOIKNBFN);
+	}
+}

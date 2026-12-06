@@ -1,0 +1,4 @@
+internal interface CKDMLHBIGLH : AOMMLBLFCDF
+{
+	FIEGMODNALK BHJJHABHLIL { get; }
+}

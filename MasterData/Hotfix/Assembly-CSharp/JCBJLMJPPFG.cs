@@ -1,0 +1,27 @@
+public enum JCBJLMJPPFG
+{
+	Default = 1,
+	IWannaPlayer,
+	IWannaPlayerCamera,
+	IWannaWalker,
+	IWannaMapTile,
+	IWannaPortal,
+	IWannaSavePoint,
+	IWannaStartPoint,
+	IWannaGold,
+	IWannaSpring,
+	IWannaSpikes,
+	IWannaSignExit,
+	IWannaTrigger,
+	IWannaBomb,
+	IWannaBullet,
+	IWannaBulletBounce,
+	IWannaTargetDummy,
+	IWannaStagePortal,
+	IWannaFakeMapTile,
+	IWannaArrow,
+	IWannaVine,
+	IWannaEnv,
+	IWannaConveyorBelt,
+	IWannaLazer
+}

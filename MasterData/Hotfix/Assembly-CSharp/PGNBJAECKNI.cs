@@ -1,0 +1,35 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PGNBJAECKNI : GFPKAOMCCAD
+{
+	private int MMNDBLDPDJE;
+
+	private int GBMBFGBAFCF;
+
+	public sealed override void ILKCLGKALGL(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (MMNDBLDPDJE == 0 || GBMBFGBAFCF == 0)
+		{
+			ICGIBJMKKJL.HCACLDKOOCC($"触发预警时范围或者警戒值为0, _spreadRadius:{MMNDBLDPDJE}, _alertValue:{GBMBFGBAFCF}");
+			return;
+		}
+		FPHGDKJCODL fPHGDKJCODL = new FPHGDKJCODL(DKCCIKDMMLJ.DIMLPEDMIBI.FMFKPIGFEJD.position, Vector3.zero, (float)MMNDBLDPDJE * 0.01f);
+		List<NOIBENINIII> PLDNADKNAIA = null;
+		DMAIBPDOCDD.DDIEJIKCEEN.LKOGPJGLDIF(GAOIAFMJJNA.EnemyEntity, ref PLDNADKNAIA, fPHGDKJCODL);
+		if (PLDNADKNAIA == null)
+		{
+			return;
+		}
+		foreach (NOIBENINIII item in PLDNADKNAIA)
+		{
+			item.BLLNJPPEOKF.KBOMBBLPICM(GBMBFGBAFCF);
+		}
+	}
+
+	public PGNBJAECKNI(int MMNDBLDPDJE, int GBMBFGBAFCF)
+	{
+		this.MMNDBLDPDJE = MMNDBLDPDJE;
+		this.GBMBFGBAFCF = GBMBFGBAFCF;
+	}
+}

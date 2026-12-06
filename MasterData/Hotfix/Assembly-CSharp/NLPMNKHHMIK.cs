@@ -1,0 +1,4 @@
+public interface NLPMNKHHMIK
+{
+	bool AJANGEEMDJI(DEADNLFFIOM HLABJKKJEDK);
+}

@@ -1,0 +1,4 @@
+[AKKEFECJKHH]
+public class KILJJIJPICA : KKDJMKEEDOE
+{
+}

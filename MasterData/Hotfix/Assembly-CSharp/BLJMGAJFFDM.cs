@@ -1,0 +1,55 @@
+using UnityEngine;
+
+public class BLJMGAJFFDM : OJGDKOKJOID
+{
+	public FOLIEOFGDCF EJLEOJLLAEN;
+
+	public new long EKOGLCCPAPK;
+
+	public long DCKKIEOLELD;
+
+	public Vector3 EHCEFBFLKHF;
+
+	public bool PIHGINJCBED;
+
+	public float HBADPLHJJAG;
+
+	public bool BLNOJHEEKCN;
+
+	public bool AACEDPMKCPB;
+
+	public bool LCGJNNIJAIP;
+
+	public bool MIKDNDNHLHH;
+
+	public override void DGFCIHCNDKP()
+	{
+		base.DGFCIHCNDKP();
+		if (EJLEOJLLAEN != null && CHOJAILHNIJ.JILALONNJLE.CIENNEBFEHB != null && FEIGEFKHBMM.OOGGGLJHJKG(EJLEOJLLAEN.HPMLIOLJFFH, CHOJAILHNIJ.HPMLIOLJFFH) && CHOJAILHNIJ.JILALONNJLE.CIENNEBFEHB.DPIJHHMFFFL && CHOJAILHNIJ.JILALONNJLE.LHMFELNJBPH != null)
+		{
+			Vector3 bHPNAHLMIHE = EJLEOJLLAEN.JILALONNJLE.BMPKMJAHGJB - CHOJAILHNIJ.JILALONNJLE.BMPKMJAHGJB;
+			float num = GLOHNDDICHG.LCLBDHIFHHC(CHOJAILHNIJ.JILALONNJLE.KEDKDBNFCJF, bHPNAHLMIHE);
+			float iMBDBDFDNLH;
+			if (num > 90f)
+			{
+				iMBDBDFDNLH = 0.7f;
+			}
+			else
+			{
+				iMBDBDFDNLH = ((!(num > 45f)) ? 1f : (0.8f + 0.19999999f * (num - 45f) / 45f));
+			}
+			CHOJAILHNIJ.JILALONNJLE.LHMFELNJBPH.JAEFFHNAMFF(EJLEOJLLAEN.JILALONNJLE.BMPKMJAHGJB, KOIOGLNOFPH: false, CHOJAILHNIJ.JILALONNJLE.KHEOJPKDDPJ.LookAtTransitionDuration, CHOJAILHNIJ.JILALONNJLE.KHEOJPKDDPJ.LookAtTransitionCurve);
+			CHOJAILHNIJ.JILALONNJLE.LHMFELNJBPH.JLDODGDMNFG(iMBDBDFDNLH);
+		}
+		IMGJCKONECM.DBKDFKOEEIF.SendMessage(60u, this);
+	}
+
+	public BLJMGAJFFDM(FOLIEOFGDCF EHOLHANNPBI)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Metadata token must be either a methoddef, memberref or methodspec*/;
+	}
+}

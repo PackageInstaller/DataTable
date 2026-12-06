@@ -1,0 +1,30 @@
+public static class BHFJEOOGDDK
+{
+	public static global::CPFGEBAMIBM<HIHIFAFGBPG, AEMMAGNNCEO> AOPNCOBPNCI = new global::CPFGEBAMIBM<HIHIFAFGBPG, AEMMAGNNCEO>();
+
+	public static HLOHGNEAHAE PEMFMLEEJDL = new HLOHGNEAHAE();
+
+	public static HLOHGNEAHAE CDJMABNCJGJ = new HLOHGNEAHAE();
+
+	public static HLOHGNEAHAE JCLKIFIJIJN = new HLOHGNEAHAE();
+
+	public static global::GJPEOAKFIBL<IFMPPNOEGIK, int, MEIPFEEBMBE> GAANNDBMILB = new global::GJPEOAKFIBL<IFMPPNOEGIK, int, MEIPFEEBMBE>();
+
+	public static global::CPFGEBAMIBM<int, LCBANOFJPJE> CFJHOLLCAJI = new global::CPFGEBAMIBM<int, LCBANOFJPJE>();
+
+	public static global::OCKAAAOJGID<int> DPKCCGDNMFM = new global::OCKAAAOJGID<int>();
+
+	public static HLOHGNEAHAE EJDDOCIFCPO = new HLOHGNEAHAE();
+
+	public static HLOHGNEAHAE DIDMDJHKFGF = new HLOHGNEAHAE();
+
+	public static global::OCKAAAOJGID<int> DOBHJJPLMMK = new global::OCKAAAOJGID<int>();
+
+	public static HLOHGNEAHAE BFBIGBECFIO = new HLOHGNEAHAE();
+
+	internal static global::OCKAAAOJGID<IKLFLDNFNEF> LGIMMOIAEJC = new global::OCKAAAOJGID<IKLFLDNFNEF>();
+
+	public static global::OCKAAAOJGID<long> GIBCAIFGAGK = new global::OCKAAAOJGID<long>();
+
+	public static global::OCKAAAOJGID<NHEHEMEJFLN> DMFMPAGJLPK = new global::OCKAAAOJGID<NHEHEMEJFLN>();
+}

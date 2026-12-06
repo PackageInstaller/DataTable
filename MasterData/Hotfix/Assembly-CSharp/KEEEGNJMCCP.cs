@@ -1,0 +1,47 @@
+using CommonFrameWork;
+using GF2.Message;
+using XLua.LuaUiBind;
+
+public class KEEEGNJMCCP : global::CNKJFNHAEPF<GIGCFHBLAHB>
+{
+	public override void KHKKOIACPJF(ODBPJMAPHKG DMLAAAJAFLL)
+	{
+		base.KHKKOIACPJF(DMLAAAJAFLL);
+		Singleton<MessageSystemEx>.Instance.AddListener(2000061u, GIFANKOPHGK);
+		Singleton<MessageSystemEx>.Instance.AddListener(1101002u, CIPLFBEDPNJ);
+	}
+
+	public override void FALCDMCOLAO(bool KOIOGLNOFPH)
+	{
+		base.FALCDMCOLAO(KOIOGLNOFPH);
+		Singleton<MessageSystemEx>.Instance.RemoveListener(2000061u, GIFANKOPHGK);
+		Singleton<MessageSystemEx>.Instance.RemoveListener(1101002u, CIPLFBEDPNJ);
+	}
+
+	private void GIFANKOPHGK(DNJBEJGCEKM DKMPBDOFJNA)
+	{
+		GHHBCGMLIEG.AGAFOIKBOLA.DEKKGCODNMM dEKKGCODNMM = (GHHBCGMLIEG.AGAFOIKBOLA.DEKKGCODNMM)DKMPBDOFJNA.PGLIFEADPLM;
+		if (dEKKGCODNMM == GHHBCGMLIEG.AGAFOIKBOLA.DEKKGCODNMM.NoFire || dEKKGCODNMM == GHHBCGMLIEG.AGAFOIKBOLA.DEKKGCODNMM.NotKill)
+		{
+			AJEIKDPGGEK.NFGJHCOMBOP.gameObject.SetActive(value: false);
+			return;
+		}
+		uint iHCHOJFOAAJ = (uint)DKMPBDOFJNA.NGKDJOAJPGD;
+		if (DMAIBPDOCDD.LJDOEGJAKGD.HBDBLNDHGOA(iHCHOJFOAAJ, out var PLJIMODMACH))
+		{
+			AJEIKDPGGEK.NFGJHCOMBOP.gameObject.SetActive(value: true);
+			AJEIKDPGGEK.NFGJHCOMBOP.PJFNFLFBFJI(PLJIMODMACH);
+		}
+	}
+
+	private void CIPLFBEDPNJ(DNJBEJGCEKM DKMPBDOFJNA)
+	{
+		AJEIKDPGGEK.NFGJHCOMBOP.gameObject.SetActive(value: false);
+	}
+
+	public override void GDCNKNLNPAN(LuaBindingNew JFECKPKINIC)
+	{
+		base.GDCNKNLNPAN(JFECKPKINIC);
+		AJEIKDPGGEK.NFGJHCOMBOP.gameObject.SetActive(value: false);
+	}
+}

@@ -1,0 +1,35 @@
+using CommonFrameWork;
+
+public class BAIBDCFLHMP : HNFCJLGPKNG
+{
+	public override void LHEMILENJBC(MJHJCPICCOD IIAFALNHEHI, BBIPLPPPFFN OIAPNLFMIFI)
+	{
+		base.LHEMILENJBC(IIAFALNHEHI, OIAPNLFMIFI);
+		IIAFALNHEHI?.OLFBJKKJLAN(LLIFGIODFHF(OIAPNLFMIFI.CICBJAGANKJ));
+	}
+
+	public override bool KBIDEAIHBBI(uint IHCHOJFOAAJ)
+	{
+		return true;
+	}
+
+	public override bool OEKPPHDEPMK(uint IHCHOJFOAAJ)
+	{
+		return LLIFGIODFHF(IHCHOJFOAAJ);
+	}
+
+	public override void FFJMGGBPBJD(uint IHCHOJFOAAJ)
+	{
+		PHAMHDABOHH lCHDHKPOFMB = new PHAMHDABOHH
+		{
+			KOKKEMABOMA = IHCHOJFOAAJ
+		};
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UISouvenirAmo3DItemDetailDialog, lCHDHKPOFMB);
+		Singleton<BNCAOIBMLMO>.Instance.MOBPNPICGAM((int)IHCHOJFOAAJ);
+	}
+
+	public override bool LLIFGIODFHF(uint IHCHOJFOAAJ)
+	{
+		return Singleton<BNCAOIBMLMO>.Instance.PJPOHFGEMJK((int)IHCHOJFOAAJ);
+	}
+}

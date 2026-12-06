@@ -1,0 +1,57 @@
+using CommonFrameWork;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EGJCDDGBKEI : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Button GDAFPBPJKPG;
+
+	private Button AHPKDCHMMLK;
+
+	private Button GLPJIOOPPGJ;
+
+	private Image EKMFMFBOOKO;
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		GDAFPBPJKPG = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Close");
+		AHPKDCHMMLK = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_BtnConfirm");
+		GLPJIOOPPGJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_BtnGoto");
+		EKMFMFBOOKO = EBPOFLJGDIC.GMBACJEEACH<Image>("mObj_LobbyComPic");
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		GLPJIOOPPGJ.ABKMCKCGHPF(PONLJIFKDGP);
+		AHPKDCHMMLK.ABKMCKCGHPF(NLDOADIGHNG);
+	}
+
+	private void NLDOADIGHNG()
+	{
+		Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(40038, OJMOIPJBCCA: false, CIMKLHIOGBO: true);
+	}
+
+	public EGJCDDGBKEI(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+	}
+
+	private void PONLJIFKDGP()
+	{
+		Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(40038, OJMOIPJBCCA: false, CIMKLHIOGBO: true);
+		Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL(0.2f, (object delay) =>
+		{
+			Singleton<ELCLECKEIGP>.Instance.EIIHFHAJMCL((int o) =>
+			{
+				Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(40038);
+			});
+		});
+	}
+}

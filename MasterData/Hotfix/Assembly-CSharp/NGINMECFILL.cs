@@ -1,0 +1,17 @@
+public class NGINMECFILL
+{
+	public uint PAPJDGEPNMB;
+
+	public uint INBEPFFJIJG;
+
+	public NGINMECFILL(uint PAPJDGEPNMB, uint INBEPFFJIJG)
+	{
+		this.PAPJDGEPNMB = PAPJDGEPNMB;
+		this.INBEPFFJIJG = INBEPFFJIJG;
+	}
+
+	public void EIGBAEMEKHK(uint INBEPFFJIJG)
+	{
+		this.INBEPFFJIJG += INBEPFFJIJG;
+	}
+}

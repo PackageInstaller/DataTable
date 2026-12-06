@@ -1,0 +1,21 @@
+public enum GBNCEDLEFGF
+{
+	root,
+	hips,
+	spine,
+	head,
+	leftUpperLeg,
+	leftLowerLeg,
+	leftFoot,
+	rightUpperLeg,
+	rightLowerLeg,
+	rightFoot,
+	leftUpperArm,
+	leftLowerArm,
+	leftHand,
+	rightUpperArm,
+	rightLowerArm,
+	rightHand,
+	generic,
+	boneTypeCount
+}

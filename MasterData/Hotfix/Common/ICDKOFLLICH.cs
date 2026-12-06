@@ -1,0 +1,4 @@
+public struct ICDKOFLLICH
+{
+	public OGLGGHCHOLG ECKMMMEDNNF;
+}

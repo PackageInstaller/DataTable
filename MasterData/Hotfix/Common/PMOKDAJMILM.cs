@@ -1,0 +1,4 @@
+public struct PMOKDAJMILM
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

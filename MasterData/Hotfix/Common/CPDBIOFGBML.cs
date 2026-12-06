@@ -1,0 +1,6 @@
+public struct CPDBIOFGBML
+{
+	public GMGPNNEHKEG NDLNINNCHLP;
+
+	public OGLGGHCHOLG HAHFFAAEPJI;
+}

@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+public interface KOLPNPLOFNL
+{
+	void LDLOOKIHCMO(CCGPGODDNDF NANICIJNHKA);
+
+	void Update(CCGPGODDNDF NANICIJNHKA);
+
+	void BPHECINOEEH(CCGPGODDNDF NANICIJNHKA);
+
+	void NIJCKENBIHJ();
+
+	List<CCGPGODDNDF> EHMPPDHGAEJ(Vector3 OEKBDIEELED, float KKLLNAOJDIL);
+}

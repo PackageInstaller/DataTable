@@ -1,0 +1,74 @@
+public abstract class IGPKMIFFAOA : KOPOLCBDIDH, LMEBKAJBLKH
+{
+	private NBNMGHAKPOK DCGHBLLLJJD;
+
+	private bool CCOIFALBHGO;
+
+	protected virtual void KKBJFPDMEHD()
+	{
+	}
+
+	public bool IOMFMLDBLNF()
+	{
+		return DCGHBLLLJJD.IOMFMLDBLNF();
+	}
+
+	public override void Update()
+	{
+		DCGHBLLLJJD.Update();
+		base.Update();
+		bool flag = DCGHBLLLJJD.IOMFMLDBLNF();
+		if (CCOIFALBHGO != flag)
+		{
+			if (flag)
+			{
+				KKBJFPDMEHD();
+			}
+			CCOIFALBHGO = flag;
+		}
+	}
+
+	public void PMGDPILBKOB(DCDGFNLILCJ FJIJPJEHALB)
+	{
+		if (!OGAHJJLDFAI.LADOMFNPHAO && IOMFMLDBLNF())
+		{
+			DCGHBLLLJJD.PMGDPILBKOB(FJIJPJEHALB);
+		}
+	}
+
+	public override void INBCAKGPCNG()
+	{
+		base.INBCAKGPCNG();
+		DCGHBLLLJJD = new NBNMGHAKPOK(OGAHJJLDFAI);
+		DCGHBLLLJJD.JGGNPPHGFLI = true;
+	}
+
+	public bool GMOKCBLBBMN()
+	{
+		if (IOMFMLDBLNF())
+		{
+			return false;
+		}
+		return true;
+	}
+
+	public void BFJDOMEGHFN()
+	{
+		DCGHBLLLJJD.BFJDOMEGHFN();
+	}
+
+	public static IGPKMIFFAOA CPHAJOBJLKL(FOLIEOFGDCF IOJPEFJHEJM)
+	{
+		OLBHLLBGBPN oLBHLLBGBPN = new OLBHLLBGBPN();
+		oLBHLLBGBPN.OGAHJJLDFAI = IOJPEFJHEJM;
+		oLBHLLBGBPN.BEAFMBFDLHI();
+		oLBHLLBGBPN.BGEMMANEGCE();
+		oLBHLLBGBPN.INBCAKGPCNG();
+		return oLBHLLBGBPN;
+	}
+
+	public void DBGKHNGINKA(DCDGFNLILCJ FJIJPJEHALB)
+	{
+		DCGHBLLLJJD.PMGDPILBKOB(FJIJPJEHALB);
+	}
+}

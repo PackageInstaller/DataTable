@@ -1,0 +1,4 @@
+public struct FGOBGEMCIKA
+{
+	public OHMKNMLKIFK NDLNINNCHLP;
+}

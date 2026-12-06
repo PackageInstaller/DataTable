@@ -1,0 +1,10 @@
+public struct CJKKOPOGECE
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public int NMPDLPHEMLK;
+
+	public CIMBKNEIJFD BNMEMEAKFGG;
+
+	public int DNGKFEIIPPF;
+}

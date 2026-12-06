@@ -1,0 +1,19 @@
+public enum FGBBDOKJAEC
+{
+	DarKovEntranceProxy,
+	RogueV2Proxy,
+	DzEntranceProxy,
+	DzEthnicProxy,
+	DzOperationProxy,
+	DzSystemProxy,
+	DzTriggerProxy,
+	DzMatchProxy,
+	DzQuestProxy,
+	DarKovQuestProxy,
+	DarKovNpcDialogProxy,
+	DarKovBagProxy,
+	DarKovMatchProxy,
+	DarKovOperationProxy,
+	DarKovSystemProxy,
+	Count
+}

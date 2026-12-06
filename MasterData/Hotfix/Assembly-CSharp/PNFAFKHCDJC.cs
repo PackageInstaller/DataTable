@@ -1,0 +1,30 @@
+using CommonFrameWork;
+
+public class PNFAFKHCDJC : global::ACIGHLFFJGI<LDLDDKKCPLH>
+{
+	private bool PAKNKJHBAPO;
+
+	private string LOFOELMBDBM;
+
+	public string MOLMKCBPIAH => LOFOELMBDBM;
+
+	public bool NHJEPJPHBEB(LDLDDKKCPLH AEMNBFLDPLA)
+	{
+		OIJFLKHENML oIJFLKHENML = HOMJKCMHFCE.OMFPOKKFHHO(AEMNBFLDPLA.HNBNOGKEIIL.get_Item(0).IMJMMNPMIEH);
+		if (oIJFLKHENML != null)
+		{
+			OOEDOMCFFAM dataById = LKPKEOCIFAI.CJPJOENAHLN.GetDataById(oIJFLKHENML.FJOHFBDLKDH[0]);
+			if (dataById != null)
+			{
+				return Singleton<KDNAIFILDIH>.Instance.EOACMDIDFFB(dataById) == PAKNKJHBAPO;
+			}
+		}
+		return false;
+	}
+
+	public PNFAFKHCDJC(bool PAKNKJHBAPO, string LOFOELMBDBM)
+	{
+		this.PAKNKJHBAPO = PAKNKJHBAPO;
+		this.LOFOELMBDBM = LOFOELMBDBM;
+	}
+}

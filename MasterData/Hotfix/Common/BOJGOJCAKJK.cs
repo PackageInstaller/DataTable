@@ -1,0 +1,87 @@
+internal class BOJGOJCAKJK : CJJKPKIJCJF, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	public long GFOOCHEGJGC;
+
+	public long NNABKFKCLGO;
+
+	public uint JPEMOBGHGEJ;
+
+	public override FOFIHBIOCMH DPJMKGPJAKO => FOFIHBIOCMH.CustomizedCharge;
+
+	public BOJGOJCAKJK()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = (byte)/*Error near IL_0003: Stack underflow*/;
+		/*Error near IL_0003: starg 53 (out-of-bounds)*/;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	protected override void NENNOIBJNHM()
+	{
+		base.NENNOIBJNHM();
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, FPDMLKAHBHL(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	protected void KDDHKNKGMEJ(in KPHOIENBOOJ BMNEEDBFKKK, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in BMNEEDBFKKK.NDLNINNCHLP, MLJAAIOBKGA);
+		GFOOCHEGJGC = BMNEEDBFKKK.GFOOCHEGJGC;
+		NNABKFKCLGO = BMNEEDBFKKK.NNABKFKCLGO;
+		JPEMOBGHGEJ = BMNEEDBFKKK.JPEMOBGHGEJ;
+	}
+
+	public override void OAIIEPEECLI()
+	{
+		NENNOIBJNHM();
+		OPGCMDDNGDC.KKPHANIKJLI(this);
+	}
+
+	public KPHOIENBOOJ FPDMLKAHBHL(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new KPHOIENBOOJ
+		{
+			NDLNINNCHLP = JLOGPONEEAF(MLJAAIOBKGA),
+			GFOOCHEGJGC = GFOOCHEGJGC,
+			NNABKFKCLGO = NNABKFKCLGO,
+			JPEMOBGHGEJ = JPEMOBGHGEJ
+		};
+	}
+
+	protected override void FJMPDHPGCLH()
+	{
+		GFOOCHEGJGC = 0L;
+		NNABKFKCLGO = 0L;
+		JPEMOBGHGEJ = 0u;
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+		GFOOCHEGJGC = 0L;
+		NNABKFKCLGO = 0L;
+		JPEMOBGHGEJ = 0u;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<KPHOIENBOOJ>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+}

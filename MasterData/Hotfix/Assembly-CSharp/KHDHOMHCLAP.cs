@@ -1,0 +1,128 @@
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class KHDHOMHCLAP
+{
+	private GKCKMEJAGEH PHCJCGCABNA;
+
+	private LKJMDEKOFHD FMMHBEJLOLJ;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton CMLHEAMPFHK;
+
+	private Image EOGHAHOAEDP;
+
+	private Animator MPJLDPJDNKM;
+
+	[CompilerGenerated]
+	private void DCDIEHKEMLI(GameObject PJIBLJBPEAO)
+	{
+		CFHIPHDPNFF();
+	}
+
+	public KHDHOMHCLAP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void PKBKGFGNFBL(GKCKMEJAGEH NJGENGMECOO, LKJMDEKOFHD HEBOHKGGEOJ)
+	{
+		PHCJCGCABNA = NJGENGMECOO;
+		FMMHBEJLOLJ = HEBOHKGGEOJ;
+		EOGHAHOAEDP.sprite = APCFNMEIDEM.DJPIJMGCPPB("ActivityMiniGame/CardFlip", PHCJCGCABNA.NHNNHGGCOIP);
+		ButtonEventTriggerListener.GMBACJEEACH(CMLHEAMPFHK.gameObject).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			CFHIPHDPNFF();
+		};
+	}
+
+	private void CFHIPHDPNFF()
+	{
+		if (!FMMHBEJLOLJ.GCKEKIHDCJN() || PHCJCGCABNA.OFCHBADIANN != GOLJKLGGKKC.Back)
+		{
+			return;
+		}
+		FMMHBEJLOLJ.FFHBCLLBFLK();
+		AJCJJBBPHFH("Switch", 1);
+		PHCJCGCABNA.OFCHBADIANN = GOLJKLGGKKC.Front;
+		GHFBIPNAGJM(NGADOECMJMP: false);
+		if (FMMHBEJLOLJ.AFMBGOKCNJI() == -1)
+		{
+			FMMHBEJLOLJ.DIFNCPDKDMH();
+			FMMHBEJLOLJ.HAOKOPNIJFP((int)PHCJCGCABNA.JGHOMMNALCB);
+			return;
+		}
+		double num = HNPDKPBBNJF.JKJOPJLNFIP(MPJLDPJDNKM, "Ani_Btn_CardFlipMainCardItem_Switch_1");
+		if (FMMHBEJLOLJ.FOEOGJAHAAI() == PHCJCGCABNA.NLCEOGLCJCH)
+		{
+			FMMHBEJLOLJ.DIFNCPDKDMH();
+			FMMHBEJLOLJ.NCMINCLCPNL(PHCJCGCABNA.FMGBEOFMIDM, 0);
+			FMMHBEJLOLJ.IFLJLHMIAKM();
+			double num2 = HNPDKPBBNJF.JKJOPJLNFIP(MPJLDPJDNKM, "Ani_Btn_CardFlipMainCardItem_Switch_2");
+			FMMHBEJLOLJ.EDPHGMAIOBK((float)num, (float)num2, PHCJCGCABNA.JGHOMMNALCB, OLIOONLPCGF: true);
+		}
+		else
+		{
+			FMMHBEJLOLJ.KBJLCKIHIKL();
+			PHCJCGCABNA.OFCHBADIANN = GOLJKLGGKKC.Back;
+			GHFBIPNAGJM(NGADOECMJMP: true);
+			FMMHBEJLOLJ.GDPGDNAFPLP();
+			double num3 = HNPDKPBBNJF.JKJOPJLNFIP(MPJLDPJDNKM, "Ani_Btn_CardFlipMainCardItem_Switch_3");
+			FMMHBEJLOLJ.EDPHGMAIOBK((float)num + 0.3f, (float)num3, PHCJCGCABNA.JGHOMMNALCB, OLIOONLPCGF: false);
+		}
+		FMMHBEJLOLJ.HAOKOPNIJFP(-1);
+	}
+
+	public void GHFBIPNAGJM(bool NGADOECMJMP)
+	{
+		CMLHEAMPFHK.interactable = NGADOECMJMP;
+	}
+
+	public void AJCJJBBPHFH(string EFGBOBEHCGC, int JDGHEOODMOD)
+	{
+		MPJLDPJDNKM.SetInteger(EFGBOBEHCGC, JDGHEOODMOD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		CMLHEAMPFHK = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_CardFlipMainCardItem");
+		EOGHAHOAEDP = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Card");
+		MPJLDPJDNKM = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_CardFlipMainCardItem");
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	[CompilerGenerated]
+	private void NGOBAOBJCBA(object DMLAAAJAFLL)
+	{
+		MPJLDPJDNKM.SetInteger("Switch", 0);
+		GHFBIPNAGJM(NGADOECMJMP: true);
+	}
+
+	public void EPBNIACCAAF()
+	{
+		MPJLDPJDNKM.SetInteger("Switch", 3);
+		double num = HNPDKPBBNJF.JKJOPJLNFIP(MPJLDPJDNKM, "Ani_Btn_CardFlipMainCardItem_Switch_3");
+		Singleton<GIFAMAJJIJH>.Instance.IGEEDENCGJL((float)num, (object DMLAAAJAFLL) =>
+		{
+			MPJLDPJDNKM.SetInteger("Switch", 0);
+			GHFBIPNAGJM(NGADOECMJMP: true);
+		});
+	}
+
+	public void HOFNHGOGACB(string EFGBOBEHCGC, bool JDGHEOODMOD)
+	{
+		MPJLDPJDNKM.SetBool(EFGBOBEHCGC, JDGHEOODMOD);
+	}
+}

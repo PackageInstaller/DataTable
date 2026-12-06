@@ -1,0 +1,8 @@
+public interface LMEBKAJBLKH
+{
+	bool IOMFMLDBLNF();
+
+	void PMGDPILBKOB(DCDGFNLILCJ FJIJPJEHALB);
+
+	void BFJDOMEGHFN();
+}

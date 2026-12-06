@@ -1,0 +1,84 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class OJJEHNMHBKK
+{
+	private int EIGGGKAIBMI;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private NumberText IGALKHHMKNF;
+
+	private Text NOCDHKPDKHK;
+
+	private RectTransform BIAAOJJCNJP;
+
+	private GFButton FFMKONOGMHJ;
+
+	private Animation MKFELKHIKCK;
+
+	private Button FBGFOJIJKPC;
+
+	private Image IHNEFILJCGC;
+
+	public void JCKHCMOEBCP(ButtonEventTriggerListener.KLCLKGNOJHB JJKNCOLEFOO)
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FBGFOJIJKPC).onClick = JJKNCOLEFOO;
+	}
+
+	public void LDGGCLIKJKL(uint INBEPFFJIJG, bool PJKJCMGMNFK = false)
+	{
+		int num = (int)INBEPFFJIJG - EIGGGKAIBMI;
+		EIGGGKAIBMI = (int)INBEPFFJIJG;
+		IGALKHHMKNF.FGJKKIAINKM(INBEPFFJIJG, PJKJCMGMNFK);
+		IHNEFILJCGC.sprite = BJMENJHCOMK.GIOCNLPHDAA(EFBEMALADAI.PPLMNKKBOBJ(Singleton<EJNANJKMKOA>.Instance.IFAGJBMDIEC, INBEPFFJIJG));
+		if (PJKJCMGMNFK && num != 0)
+		{
+			BIAAOJJCNJP.KJKHOEOBEPE(JLDANEKNAAH: true);
+			NOCDHKPDKHK.text = num.ToString();
+			MKFELKHIKCK.Play();
+		}
+		else
+		{
+			BIAAOJJCNJP.KJKHOEOBEPE(JLDANEKNAAH: false);
+		}
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void MHEEICBDOEE()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+		MHCKECCEIAH.DCCGIKDBLPO(FBGFOJIJKPC).onClick = null;
+	}
+
+	public void BIAOPJMJOEO(ButtonEventTriggerListener.KLCLKGNOJHB JJKNCOLEFOO)
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = JJKNCOLEFOO;
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		IGALKHHMKNF = EBPOFLJGDIC.GMBACJEEACH<NumberText>("mText_InvestigationPoint");
+		NOCDHKPDKHK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_InvestigationDeltaPoint");
+		BIAAOJJCNJP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ChangeRoot");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+		MKFELKHIKCK = EBPOFLJGDIC.GMBACJEEACH<Animation>("mAni_InvestigationDelta");
+		FBGFOJIJKPC = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Tip");
+		IHNEFILJCGC = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_SurveyRank");
+	}
+
+	public OJJEHNMHBKK(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

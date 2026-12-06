@@ -1,0 +1,68 @@
+internal class CPPCDFBHJGJ : PDIAHJLFMOL, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	protected void KDDHKNKGMEJ(in GNLGAMMPPGP NNAAPDODPKM, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in NNAAPDODPKM.NDLNINNCHLP, MLJAAIOBKGA);
+	}
+
+	protected override GHNHBGMAPMG BAOMNBAGPMF(bool OCPGAGIICGK, CJHEBIFPAIF DAOMBIGMJHK)
+	{
+		return new GHNHBGMAPMG(OCPGAGIICGK, DAOMBIGMJHK);
+	}
+
+	public override NJPCDBNMGCA APPOLIOGJOJ()
+	{
+		if (/*Error near IL_0005: Stack underflow*/ > /*Error near IL_0005: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		if (/*Error near IL_0006: Stack underflow*/ <= /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error: End of method reached without returning.*/;
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, AEECMJNCFMK(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public CPPCDFBHJGJ()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xBF*/;
+	}
+
+	public GNLGAMMPPGP AEECMJNCFMK(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		return new GNLGAMMPPGP
+		{
+			NDLNINNCHLP = DOCFGEACIBG(MLJAAIOBKGA)
+		};
+	}
+
+	public override void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		base.APPDBDPPKNO(HNHBCCDGDDP);
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<GNLGAMMPPGP>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+
+	public CPPCDFBHJGJ(INNEPKDCCGK LBAGFFMFJLC, GLJCHMOIAJE ODGIBDIELGO)
+		: base(LBAGFFMFJLC, ODGIBDIELGO, new GHNHBGMAPMG(OCPGAGIICGK: false, null))
+	{
+	}
+}

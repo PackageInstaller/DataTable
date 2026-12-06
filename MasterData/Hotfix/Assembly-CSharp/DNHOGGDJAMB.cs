@@ -1,0 +1,140 @@
+using System;
+using UnityEngine;
+
+internal sealed class DNHOGGDJAMB
+{
+	private readonly Func<bool> KDKHACOPJEE;
+
+	private readonly Func<bool> NAPJCMONEMB;
+
+	private readonly Func<bool> KOFPJMEKFNM;
+
+	private readonly Action PNDPOALJDLE;
+
+	private readonly Func<CHNNJKNHILK> JEEOFMHKNOD;
+
+	private readonly Func<CHNNJKNHILK, ALHKKCKKECL> CABANIBNEOF;
+
+	private readonly Action FFDMEHNNCMK;
+
+	private readonly Action<CHNNJKNHILK> MEPKMLKPCIA;
+
+	private readonly Action<CHNNJKNHILK> DAPOGAFJGKP;
+
+	private readonly Action<CHNNJKNHILK> MPGCEALEDLE;
+
+	private readonly Action<CHNNJKNHILK> CDEGAKELFFO;
+
+	private readonly Action<CHNNJKNHILK> HJNNIHIAIPF;
+
+	public void Update()
+	{
+		if (KDKHACOPJEE == null || !KDKHACOPJEE() || (KOFPJMEKFNM != null && KOFPJMEKFNM()))
+		{
+			return;
+		}
+		CHNNJKNHILK cHNNJKNHILK = JEEOFMHKNOD?.Invoke() ?? CHNNJKNHILK.GBAGCEGMLIF;
+		ALHKKCKKECL cPPNEEJEDKF = CABANIBNEOF?.Invoke(cHNNJKNHILK) ?? ALHKKCKKECL.KCACOICILOO;
+		if (NNJIAFACMKN() && GBAGAOOBPEJ(KeyCode.F))
+		{
+			if (cPPNEEJEDKF.BGOFPJJCCLG)
+			{
+				FFDMEHNNCMK?.Invoke();
+			}
+		}
+		else if (cHNNJKNHILK.IAFFPKECKKN)
+		{
+			HAOCBNDGHBG(cHNNJKNHILK, cPPNEEJEDKF);
+		}
+		else if (cHNNJKNHILK.BFFOGKGOFHL)
+		{
+			CFDENECJPKP(cHNNJKNHILK, cPPNEEJEDKF);
+		}
+	}
+
+	private void HAOCBNDGHBG(CHNNJKNHILK JGNFBLIAMCK, ALHKKCKKECL CPPNEEJEDKF)
+	{
+		if (CPPNEEJEDKF.AFGHBBMPKNC && GBAGAOOBPEJ(KeyCode.F))
+		{
+			MEPKMLKPCIA?.Invoke(JGNFBLIAMCK);
+		}
+		else if (CPPNEEJEDKF.HCNCFDLFEDP && JMEOPDDMHMO() && GBAGAOOBPEJ(KeyCode.D))
+		{
+			DAPOGAFJGKP?.Invoke(JGNFBLIAMCK);
+		}
+		else if (CPPNEEJEDKF.MLHFPCCOMFM && GBAGAOOBPEJ(KeyCode.L))
+		{
+			MPGCEALEDLE?.Invoke(JGNFBLIAMCK);
+		}
+		else if (CPPNEEJEDKF.AFGHBBMPKNC && NNJIAFACMKN() && Input.GetMouseButtonDown(0))
+		{
+			CDEGAKELFFO?.Invoke(JGNFBLIAMCK);
+		}
+		else if (CPPNEEJEDKF.IKENKALMFDG && JMEOPDDMHMO() && Input.GetMouseButtonDown(0))
+		{
+			HJNNIHIAIPF?.Invoke(JGNFBLIAMCK);
+		}
+	}
+
+	private static bool GBAGAOOBPEJ(KeyCode CLPIBAHMDDP)
+	{
+		return DMAIBPDOCDD.LCCKJLDEKND?.NOGHPKHNJHP(CLPIBAHMDDP) ?? Input.GetKeyDown(CLPIBAHMDDP);
+	}
+
+	private static bool ABPCJHHPJNE(KeyCode CLPIBAHMDDP)
+	{
+		return DMAIBPDOCDD.LCCKJLDEKND?.JDNAOLFOEJO(CLPIBAHMDDP) ?? Input.GetKey(CLPIBAHMDDP);
+	}
+
+	public DNHOGGDJAMB(Func<bool> DHJMKKALDHH, Func<bool> OMBELGDIJMB, Func<bool> DGCOILALBFB, Action GEJBJDEMLOK, Func<CHNNJKNHILK> JABAJCCONPM, Action HOANFBDIMPK, Action<CHNNJKNHILK> NAEFPCHNOOE, Action<CHNNJKNHILK> BPOALPLDIPA, Action<CHNNJKNHILK> KKBCFBMFIOG, Action<CHNNJKNHILK> LLJCFHONCFH, Action<CHNNJKNHILK> FNEBNNCPMNC, Func<CHNNJKNHILK, ALHKKCKKECL> JIIOOPJKONJ)
+	{
+		KDKHACOPJEE = DHJMKKALDHH;
+		NAPJCMONEMB = OMBELGDIJMB;
+		KOFPJMEKFNM = DGCOILALBFB;
+		PNDPOALJDLE = GEJBJDEMLOK;
+		JEEOFMHKNOD = JABAJCCONPM;
+		FFDMEHNNCMK = HOANFBDIMPK;
+		MEPKMLKPCIA = NAEFPCHNOOE;
+		DAPOGAFJGKP = BPOALPLDIPA;
+		MPGCEALEDLE = KKBCFBMFIOG;
+		CDEGAKELFFO = LLJCFHONCFH;
+		HJNNIHIAIPF = FNEBNNCPMNC;
+		CABANIBNEOF = JIIOOPJKONJ;
+	}
+
+	private static bool JMEOPDDMHMO()
+	{
+		if (!ABPCJHHPJNE(KeyCode.LeftAlt))
+		{
+			return ABPCJHHPJNE(KeyCode.RightAlt);
+		}
+		return true;
+	}
+
+	public bool DMEHPPIGIFF()
+	{
+		if (NAPJCMONEMB == null || !NAPJCMONEMB() || KOFPJMEKFNM == null || !KOFPJMEKFNM() || PNDPOALJDLE == null)
+		{
+			return false;
+		}
+		PNDPOALJDLE();
+		return true;
+	}
+
+	private void CFDENECJPKP(CHNNJKNHILK JGNFBLIAMCK, ALHKKCKKECL CPPNEEJEDKF)
+	{
+		if (CPPNEEJEDKF.MLHFPCCOMFM && GBAGAOOBPEJ(KeyCode.L))
+		{
+			MPGCEALEDLE?.Invoke(JGNFBLIAMCK);
+		}
+	}
+
+	private static bool NNJIAFACMKN()
+	{
+		if (!ABPCJHHPJNE(KeyCode.LeftControl))
+		{
+			return ABPCJHHPJNE(KeyCode.RightControl);
+		}
+		return true;
+	}
+}

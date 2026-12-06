@@ -1,0 +1,8 @@
+public struct MNBCIFOPLNJ
+{
+	public HCPHBNKLIAH NDLNINNCHLP;
+
+	public OGLGGHCHOLG GIAMACNAOIO;
+
+	public bool COOPDBPIKLE;
+}

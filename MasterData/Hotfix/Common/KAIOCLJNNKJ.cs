@@ -1,0 +1,26 @@
+public struct KAIOCLJNNKJ
+{
+	public NMNLICMIDKF NDLNINNCHLP;
+
+	public OGLGGHCHOLG HAJKJNDDNEG;
+
+	public OGLGGHCHOLG NDNHGPBCMDF;
+
+	public OGLGGHCHOLG IOINIALOHPK;
+
+	public long KAMDAFKMOHD;
+
+	public OGLGGHCHOLG GLHNBEBFIHD;
+
+	public int FILIEABLMKD;
+
+	public bool APKKIDHAJLG;
+
+	public int NKCPGIIAHBI;
+
+	public uint KCJFBAFDJOJ;
+
+	public uint MOFBMKADALC;
+
+	public int BHDKACPBIKJ;
+}

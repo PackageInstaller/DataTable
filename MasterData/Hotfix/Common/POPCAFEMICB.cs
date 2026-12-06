@@ -1,0 +1,4 @@
+public struct POPCAFEMICB
+{
+	public POJJHLAJPKB NDLNINNCHLP;
+}

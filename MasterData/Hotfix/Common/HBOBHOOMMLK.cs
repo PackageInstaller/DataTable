@@ -1,0 +1,4 @@
+public struct HBOBHOOMMLK
+{
+	public BHENAJHEILP NDLNINNCHLP;
+}

@@ -1,0 +1,32 @@
+using System;
+using LogEngine;
+using UnityEngine;
+
+public class AKGHMMCMBBH : BPDMJCEPANF
+{
+	private Action EKKHGACDHMG;
+
+	private Vector3 HIBJHKBGELE;
+
+	private void NPJHIOGNEFB()
+	{
+		HOBJOPKIAIN(DMABCFMOFHP: true);
+	}
+
+	private void KGKILPPMODK(Vector3 HIBJHKBGELE, Action LEIGMIBJIPM)
+	{
+		DMAIBPDOCDD.LLINBNMJPEE.GMBACJEEACH<DMIBIPBHAGP>().PADJHECFOCO(HIBJHKBGELE, EKKHGACDHMG, LEIGMIBJIPM);
+	}
+
+	public AKGHMMCMBBH(Vector3 HIBJHKBGELE, Action EKKHGACDHMG)
+	{
+		this.HIBJHKBGELE = HIBJHKBGELE;
+		this.EKKHGACDHMG = EKKHGACDHMG;
+	}
+
+	protected override void HPEMFOAJBLD()
+	{
+		LoggerHelper.Info("[B_LOG] 暗区 空投表演node OnExecute ");
+		KGKILPPMODK(HIBJHKBGELE, NPJHIOGNEFB);
+	}
+}

@@ -1,0 +1,151 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class AHDPOFFIJMA : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private NKGGOFPEMDB PPHAAGKJIKL;
+
+	private int DIOMNELMNEO;
+
+	private int JPOBJOHFAGF;
+
+	private int KKGIJFCHDKC;
+
+	private LFJLAIMELKE IGEIGOHEFMF;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Button EFNGIBDCLCK;
+
+	private Button MDOKDHOMPNJ;
+
+	private ScrollListChild GDBGAPBFKNC;
+
+	private Text BBDBLJBIAOD;
+
+	private Text AJNGCLNCEIF;
+
+	private Text GIEBIMMMOGP;
+
+	private RectTransform HEGOHGPPDIO;
+
+	private Text PCGCKJENEFB;
+
+	private Text NEKBLEDLEOF;
+
+	private RectTransform DBENMDHELEP;
+
+	private void BAPLPIKFMKH()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(EFNGIBDCLCK).onClick = JDCDBANLCCB;
+		MHCKECCEIAH.DCCGIKDBLPO(MDOKDHOMPNJ).onClick = JDCDBANLCCB;
+		PPHAAGKJIKL.FEJIFPHPEGM(CCPAPKGJGFM);
+		PPHAAGKJIKL.COLOPNEGPOD(CNHAJLFHDOG);
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		GIJKHKOKNJF();
+		PPHAAGKJIKL.MHEEICBDOEE();
+		IGEIGOHEFMF.MHEEICBDOEE();
+		GDBGAPBFKNC.HPHCNHJIOMP(PPHAAGKJIKL.IIOABMACGMK);
+		base.FALCDMCOLAO();
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		Transform transform = GDBGAPBFKNC.JBJILGPFMHJ();
+		PPHAAGKJIKL = new NKGGOFPEMDB(transform, transform);
+		IGEIGOHEFMF = new LFJLAIMELKE(DBENMDHELEP);
+		BAPLPIKFMKH();
+		IGEIGOHEFMF.HPEJOCHBAFM();
+		KKGIJFCHDKC = (int)LKPKEOCIFAI.IDKGOMPHBHP.Count;
+		JPOBJOHFAGF = EFBEMALADAI.BOLNNLCMBFO(Singleton<EJNANJKMKOA>.Instance.ILMMMDOBPKP);
+		FJFFANFIGAD();
+		AKEBJONMKHP(JPOBJOHFAGF);
+	}
+
+	private void FJFFANFIGAD()
+	{
+		uint aIJFCOCOIDE = Singleton<EJNANJKMKOA>.Instance.ILMMMDOBPKP;
+		IGEIGOHEFMF.BMIFFDJFELM(aIJFCOCOIDE);
+		BBDBLJBIAOD.text = BJMENJHCOMK.CMBKIFDPJOJ(aIJFCOCOIDE);
+	}
+
+	public AHDPOFFIJMA(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+	}
+
+	private void GIJKHKOKNJF()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(EFNGIBDCLCK).onClick = null;
+		MHCKECCEIAH.DCCGIKDBLPO(MDOKDHOMPNJ).onClick = null;
+		PPHAAGKJIKL.FEJIFPHPEGM(null);
+		PPHAAGKJIKL.COLOPNEGPOD(null);
+	}
+
+	private void JDCDBANLCCB(GameObject ILBHDFODPJI)
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		((short[])/*Error near IL_0004: Stack underflow*/)[/*Error near IL_0004: Stack underflow*/] = 8;
+		if (/*Error near IL_0006: Stack underflow*/ < /*Error near IL_0006: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		_ = 4;
+		/*Error: End of method reached without returning.*/;
+	}
+
+	private void AKEBJONMKHP(int PDBFKDEIMHE)
+	{
+		DIOMNELMNEO = PDBFKDEIMHE;
+		IGEIGOHEFMF.GNPEAJPFKJJ(DIOMNELMNEO);
+		OAHPCCIACKP dataByIndex = LKPKEOCIFAI.IDKGOMPHBHP.GetDataByIndex(DIOMNELMNEO);
+		AJNGCLNCEIF.text = dataByIndex.LOFOELMBDBM.EFBNCCHMFCE;
+		PCGCKJENEFB.text = dataByIndex.BFMLOLHOLPC.EFBNCCHMFCE;
+		NEKBLEDLEOF.text = dataByIndex.DDAGFEBDEMP.EFBNCCHMFCE;
+		GIEBIMMMOGP.text = HOMJKCMHFCE.OEFJKLGKDEC(399429, dataByIndex.FJPHINJAGBC / 100, EFBEMALADAI.AFEMGMFNCLF(DIOMNELMNEO));
+		HEGOHGPPDIO.KJKHOEOBEPE(DIOMNELMNEO == JPOBJOHFAGF);
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		EFNGIBDCLCK = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_BtnCancel");
+		MDOKDHOMPNJ = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_GrpClose");
+		GDBGAPBFKNC = EBPOFLJGDIC.GMBACJEEACH<ScrollListChild>("mScrollChild_Arrow");
+		BBDBLJBIAOD = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SuppressionValue");
+		AJNGCLNCEIF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SuppressionStateName");
+		GIEBIMMMOGP = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SuppressionStateRange");
+		HEGOHGPPDIO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_CurrentSuppressionState");
+		PCGCKJENEFB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SuppressionStateDescription");
+		NEKBLEDLEOF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_SuppressionStateEffect");
+		DBENMDHELEP = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_SuppressionProgress");
+	}
+
+	private void CCPAPKGJGFM()
+	{
+		if (DIOMNELMNEO > 0)
+		{
+			AKEBJONMKHP(DIOMNELMNEO - 1);
+		}
+	}
+
+	private void CNHAJLFHDOG()
+	{
+		if (DIOMNELMNEO < KKGIJFCHDKC - 1)
+		{
+			AKEBJONMKHP(DIOMNELMNEO + 1);
+		}
+	}
+}

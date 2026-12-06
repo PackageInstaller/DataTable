@@ -1,0 +1,99 @@
+using System;
+using System.Linq;
+using System.Runtime.CompilerServices;
+using CommonFrameWork;
+using GF2.UI;
+using SuperScrollView;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class DPOBNIFADII : KOOODOBOGBA.CEPFGOGEGON.MCCHHLJGDBF
+{
+	private uint EILGAIBNCAF;
+
+	private uint MDHKBLHEBJH;
+
+	private uint[] OMOBIAIGCEN;
+
+	private Action KBPFPEOEHCK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Button GDAFPBPJKPG;
+
+	private Text BOJBMFKGDHI;
+
+	private Text GLLBONAPAIB;
+
+	private SuperGridScrollerController CMKMNMPAKDE;
+
+	private void EJOKADHKEKG(int JFDBEBMJNEE, LoopGridViewItem OIAPNLFMIFI)
+	{
+		if (OIAPNLFMIFI.DMLAAAJAFLL is GOKCEIIIEDK gOKCEIIIEDK && JFDBEBMJNEE < OMOBIAIGCEN.Length)
+		{
+			gOKCEIIIEDK.PKBKGFGNFBL(HOMJKCMHFCE.OEFJKLGKDEC((int)OMOBIAIGCEN[JFDBEBMJNEE]));
+		}
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+		CABFAEFNFJI();
+		MHCKECCEIAH.DCCGIKDBLPO(GDAFPBPJKPG).onClick = (GameObject PJIBLJBPEAO) =>
+		{
+			Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(this);
+		};
+		BOJBMFKGDHI.text = "Lv." + EILGAIBNCAF;
+		GLLBONAPAIB.text = "Lv." + MDHKBLHEBJH;
+		CNOGLFDCHIJ dataById = LKPKEOCIFAI.MEFKEKFNBPH.GetDataById(MDHKBLHEBJH, ignoreEmpty: true);
+		if (dataById != null)
+		{
+			OMOBIAIGCEN = dataById.GHBEIHIBKEA.ToArray();
+			CMKMNMPAKDE.FNDPOPNPFMI = CKPJFNPFJFP;
+			CMKMNMPAKDE.PLPAJEHLGFB = EJOKADHKEKG;
+			CMKMNMPAKDE.NDHGHLJMJKB = OMOBIAIGCEN.Length;
+			CMKMNMPAKDE.FFBODONHIOJ();
+		}
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		base.FALCDMCOLAO();
+		KBPFPEOEHCK?.Invoke();
+		KBPFPEOEHCK = null;
+	}
+
+	private void CABFAEFNFJI()
+	{
+		EBPOFLJGDIC = MLLNNPOCEDM.GetComponentInChildren<LuaBindingNew>(includeInactive: true);
+		GDAFPBPJKPG = EBPOFLJGDIC.GMBACJEEACH<Button>("mBtn_Close");
+		BOJBMFKGDHI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_LvBefore");
+		GLLBONAPAIB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_LvAfter");
+		CMKMNMPAKDE = EBPOFLJGDIC.GMBACJEEACH<SuperGridScrollerController>("mSuperGridScrollerController_GrpList");
+	}
+
+	private void CKPJFNPFJFP(LoopGridViewItem OIAPNLFMIFI)
+	{
+		OIAPNLFMIFI.DMLAAAJAFLL = new GOKCEIIIEDK(OIAPNLFMIFI.HEBBAPGFALO);
+	}
+
+	[CompilerGenerated]
+	private void FCHHKKICFOG(GameObject PJIBLJBPEAO)
+	{
+		Singleton<KOOODOBOGBA>.Instance.NLDOADIGHNG(this);
+	}
+
+	public DPOBNIFADII(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+		if (BLBAOLKJKLI.CEGOMBCLFEM is GOCJMNIINHD gOCJMNIINHD)
+		{
+			EILGAIBNCAF = (uint)gOCJMNIINHD.DIIACNDBBAD;
+			MDHKBLHEBJH = (uint)gOCJMNIINHD.JNHENNBEPJA;
+			KBPFPEOEHCK = gOCJMNIINHD.OBEDKLNBJGK;
+		}
+	}
+}

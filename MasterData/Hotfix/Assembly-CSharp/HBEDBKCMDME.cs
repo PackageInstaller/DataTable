@@ -1,0 +1,122 @@
+using UnityEngine;
+
+public struct HBEDBKCMDME
+{
+	public JLLMKKJGKJF PAPJDGEPNMB;
+
+	public float AKCLENMNPLF;
+
+	public float PFALFPONIAA;
+
+	public float LAFFFNADJDO;
+
+	public string ILMKGOBDKAN;
+
+	public Vector2 PALNGIABCAP;
+
+	public int DBCJOJGIAGB;
+
+	public float OAIDMEOCCFE;
+
+	public string LOFOELMBDBM;
+
+	public bool GJNGNNLLMJP;
+
+	public float PNCCNNBDCBN;
+
+	public int KPPHBFKJPKM;
+
+	public static HBEDBKCMDME FFCJFIENBMB(string LOFOELMBDBM, float IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvSetFloat,
+			LOFOELMBDBM = LOFOELMBDBM,
+			PNCCNNBDCBN = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME PEJECHPCJLF(string LOFOELMBDBM)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvResetTrigger,
+			LOFOELMBDBM = LOFOELMBDBM
+		};
+	}
+
+	public static HBEDBKCMDME HBMECHLLBFD(JLLMKKJGKJF PAPJDGEPNMB, string PMOLGFMCCEH = null)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = PAPJDGEPNMB,
+			ILMKGOBDKAN = PMOLGFMCCEH
+		};
+	}
+
+	public static HBEDBKCMDME COAHADAKOPL(string LOFOELMBDBM, bool IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvSetBool,
+			LOFOELMBDBM = LOFOELMBDBM,
+			GJNGNNLLMJP = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME BMKHKCLJPMK(float IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.SetAniSpeed,
+			LAFFFNADJDO = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME BECPIGJCJDO(string LOFOELMBDBM, int IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvSetInt,
+			LOFOELMBDBM = LOFOELMBDBM,
+			KPPHBFKJPKM = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME EOEHNBDNEHN(float IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.SetMoveSpeed,
+			AKCLENMNPLF = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME BBEKGNJNEFL(string LOFOELMBDBM)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvSetTrigger,
+			LOFOELMBDBM = LOFOELMBDBM
+		};
+	}
+
+	public static HBEDBKCMDME AMOAJNLPBCK(float IMBDBDFDNLH)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.SetRunSpeedScale,
+			PFALFPONIAA = IMBDBDFDNLH
+		};
+	}
+
+	public static HBEDBKCMDME GAJMGBHKJDF(int DBCJOJGIAGB, float HKBKMKOIBMD)
+	{
+		return new HBEDBKCMDME
+		{
+			PAPJDGEPNMB = JLLMKKJGKJF.DvLayerWeight,
+			DBCJOJGIAGB = DBCJOJGIAGB,
+			OAIDMEOCCFE = HKBKMKOIBMD
+		};
+	}
+}

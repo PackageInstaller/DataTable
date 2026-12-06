@@ -1,0 +1,59 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class FEIKLNGDINO
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text IOJBJAMMPDH;
+
+	private Image KFDEKFPAIPF;
+
+	private RectTransform LLOEMEFLMHG;
+
+	private RectTransform MBOKLKFBBMO;
+
+	private RectTransform LGHFHNGGPBA;
+
+	private RectTransform ABAEIFPGCIM;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		IOJBJAMMPDH = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Target");
+		KFDEKFPAIPF = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_IconTarget");
+		LLOEMEFLMHG = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgCheck");
+		MBOKLKFBBMO = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgArrow1");
+		LGHFHNGGPBA = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgArrow2");
+		ABAEIFPGCIM = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_ImgArrow3");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public FEIKLNGDINO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public void PKBKGFGNFBL(int JFDBEBMJNEE, uint JHNIONLDMFA, uint BAOLDIBEGHD)
+	{
+		KFDEKFPAIPF.sprite = PDAMNNPCIGP.CBCCOEEJCOB($"UIRes/Atlas/ActivityMiniGame/Motorcycle/Img_MotorcycleLevelInfo_Target{JFDBEBMJNEE + 1}");
+		BHCILAELDNG dataById = LKPKEOCIFAI.GILPDNJAIMM.GetDataById(JHNIONLDMFA);
+		IOJBJAMMPDH.text = dataById.HHJBAGHDJII.ToString();
+		LLOEMEFLMHG.KJKHOEOBEPE(dataById.HHJBAGHDJII <= BAOLDIBEGHD);
+		MBOKLKFBBMO.KJKHOEOBEPE(JFDBEBMJNEE == 0);
+		LGHFHNGGPBA.KJKHOEOBEPE(JFDBEBMJNEE == 1);
+		ABAEIFPGCIM.KJKHOEOBEPE(JFDBEBMJNEE == 2);
+	}
+}

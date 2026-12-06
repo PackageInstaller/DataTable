@@ -1,0 +1,4 @@
+public interface JBODJLHCNFH
+{
+	void LMLJCKHHONP<T>(T DMLAAAJAFLL) where T : HAJKBPMKPKJ;
+}

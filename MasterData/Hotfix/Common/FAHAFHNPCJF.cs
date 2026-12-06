@@ -1,0 +1,8 @@
+public struct FAHAFHNPCJF
+{
+	public IJJCDPKKPEP NDLNINNCHLP;
+
+	public uint EGMMPPMFOHG;
+
+	public OGLGGHCHOLG IAFGCNBFPMI;
+}

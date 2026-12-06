@@ -1,0 +1,6 @@
+public struct HLMCJGEHFOG
+{
+	public OGLGGHCHOLG MLIILGAIONG;
+
+	public OGLGGHCHOLG KBFOICDMKLN;
+}

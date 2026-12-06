@@ -1,0 +1,1 @@
+public delegate void GMFPCIJEOHH(in CFAJBBPKGDM KIEJJIILIIG);

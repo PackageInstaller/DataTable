@@ -1,0 +1,4 @@
+public struct MJKIFJFGIBC
+{
+	public OGLGGHCHOLG FOKDIJGHGEC;
+}

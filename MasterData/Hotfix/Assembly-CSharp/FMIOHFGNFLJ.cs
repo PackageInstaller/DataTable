@@ -1,0 +1,10 @@
+using System;
+
+public struct FMIOHFGNFLJ(HIKBIPGBMCJ HLENOEFFOKD, Action NBMEINEPCOJ = null, Action HALBGDHNOEN = null)
+{
+	public HIKBIPGBMCJ NDAEAPIOAJG = HLENOEFFOKD;
+
+	public Action NBMEINEPCOJ = NBMEINEPCOJ;
+
+	public Action HALBGDHNOEN = HALBGDHNOEN;
+}

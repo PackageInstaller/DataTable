@@ -1,0 +1,4 @@
+public interface KBECJFMMHBD : MHENBDMLMAE
+{
+	OLJEENOKEFD CICKLNEGFNH { get; }
+}

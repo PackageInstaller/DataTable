@@ -1,0 +1,79 @@
+using CommonFrameWork;
+
+public class KCOHAMGBEMA : global::AHAAAPDFHHJ<NAJJABEBBFA>
+{
+	protected int PMPEJKAJOFL;
+
+	protected bool OHGLPOJMMMJ;
+
+	public void KFLGBNEGENK(DNJBEJGCEKM IHIJNGMLPPK)
+	{
+		LCJPHCHEHGO();
+	}
+
+	protected override void HPEMFOAJBLD()
+	{
+		PEIMNEINELE.DBKDFKOEEIF.AddListener(101029u, OKJMCMBCJAJ);
+		PEIMNEINELE.GIBOGLIBHNJ.ELIFKLAMLJN();
+		PEIMNEINELE.NKGFNBPBCGI<HGNAHHMJPDP>().PPBPGJPKPJB();
+	}
+
+	public override void GCOIBHGFMOC()
+	{
+		base.GCOIBHGFMOC();
+		PMPEJKAJOFL = 0;
+		PEIMNEINELE.DBKDFKOEEIF.RemoveListener(101029u, OKJMCMBCJAJ);
+		PEIMNEINELE.DBKDFKOEEIF.RemoveListener(101211u, KFLGBNEGENK);
+	}
+
+	protected override void LKOLLIOIEBI()
+	{
+		base.LKOLLIOIEBI();
+		if (PMPEJKAJOFL <= 0)
+		{
+			return;
+		}
+		PMPEJKAJOFL--;
+		if (PMPEJKAJOFL <= 0)
+		{
+			if (OHGLPOJMMMJ)
+			{
+				LCJPHCHEHGO();
+			}
+			else
+			{
+				CFBMMIACGAP();
+			}
+		}
+	}
+
+	private void OKJMCMBCJAJ(DNJBEJGCEKM IHIJNGMLPPK)
+	{
+		PMPEJKAJOFL = 1;
+	}
+
+	public void CFBMMIACGAP()
+	{
+		if (Singleton<OGNDAJIEOHA>.Instance.PLIAKPIMEOB != null && Singleton<OGNDAJIEOHA>.Instance.PLIAKPIMEOB.CBJELKJFKKC != 0)
+		{
+			PMPEJKAJOFL = 2;
+			PEIMNEINELE.DBKDFKOEEIF.SendMessage(101210u, Singleton<OGNDAJIEOHA>.Instance.PLIAKPIMEOB.HDFFCAMHBKO);
+			PEIMNEINELE.DBKDFKOEEIF.AddListener(101211u, KFLGBNEGENK);
+			OHGLPOJMMMJ = true;
+		}
+		else
+		{
+			LCJPHCHEHGO();
+		}
+	}
+
+	private void LCJPHCHEHGO()
+	{
+		KIKIGOOBEJP();
+	}
+
+	public KCOHAMGBEMA(MLGCBFDMNPA LBAGFFMFJLC)
+		: base(LBAGFFMFJLC)
+	{
+	}
+}

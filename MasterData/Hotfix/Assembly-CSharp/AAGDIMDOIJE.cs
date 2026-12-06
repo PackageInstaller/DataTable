@@ -1,0 +1,30 @@
+public class AAGDIMDOIJE : global::AHAAAPDFHHJ<JBFGOCFCIDC>
+{
+	protected override void JBOIJIJMKMO()
+	{
+		base.JBOIJIJMKMO();
+		PEIMNEINELE.NKGFNBPBCGI<HGNAHHMJPDP>().ICDGOHLHPMB.HHPIHDBMGDE(DKHLGGKBGMA);
+	}
+
+	protected override void HPEMFOAJBLD()
+	{
+		if (IAMNDCLKDIB.EJDNGDNKGOK)
+		{
+			KIKIGOOBEJP();
+		}
+	}
+
+	protected override void LKOLLIOIEBI()
+	{
+		base.LKOLLIOIEBI();
+		if (IAMNDCLKDIB.EJDNGDNKGOK)
+		{
+			KIKIGOOBEJP();
+		}
+	}
+
+	public AAGDIMDOIJE(MLGCBFDMNPA LBAGFFMFJLC)
+		: base(LBAGFFMFJLC)
+	{
+	}
+}

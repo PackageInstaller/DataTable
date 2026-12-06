@@ -1,0 +1,6 @@
+using UnityEngine;
+
+public interface IFAFKFBACLD
+{
+	bool DNKNBABAIKK(NOIBENINIII AGFOOEIJDHF, Vector3 BLDENLPOKIM, ref Vector3 LNMBPJHDCHD);
+}

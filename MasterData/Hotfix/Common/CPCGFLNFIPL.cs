@@ -1,0 +1,6 @@
+public struct CPCGFLNFIPL
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public OGLGGHCHOLG DEAJLKMOLCC;
+}

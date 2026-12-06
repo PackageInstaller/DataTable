@@ -1,0 +1,26 @@
+using GF2.Battle.Meta;
+
+[IEODEIBLCDF(CEHLJPFLKEE.BuffSelfBorn)]
+internal class NPEPGGADGIO : ENBCHGELAGL
+{
+	public ulong NFFKJPBFJEF;
+
+	public int MCECGOJNAPA;
+
+	public override FIEGMODNALK HEHPKOOKAIL => FIEGMODNALK.BuffSelfBorn;
+
+	public override void Clear()
+	{
+		base.Clear();
+		NFFKJPBFJEF = 0uL;
+		MCECGOJNAPA = 0;
+	}
+
+	public void PKBKGFGNFBL(Unique KLEKEKBHFIK, Unique GEEIOAEFEIG, ulong COMOPPJNCBP, int JDIOPLGDMBD)
+	{
+		PGLIFEADPLM = KLEKEKBHFIK;
+		CJFMKBOELMI = GEEIOAEFEIG;
+		NFFKJPBFJEF = COMOPPJNCBP;
+		MCECGOJNAPA = JDIOPLGDMBD;
+	}
+}

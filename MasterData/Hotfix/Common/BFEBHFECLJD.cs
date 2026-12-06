@@ -1,0 +1,32 @@
+using System.Collections.Generic;
+
+public interface BFEBHFECLJD
+{
+	long GPNEDNDNELJ { get; }
+
+	uint AENAHKGIEBP { get; }
+
+	NCNLJOAEJGK HCPKAHOHHNO { get; }
+
+	StageSide HPMLIOLJFFH { get; }
+
+	KKKHLGEPPEJ JJFJOECBHPM { get; }
+
+	PNPHCOMDJDL MJKKDIJGFNA { get; }
+
+	NCNLJOAEJGK BHHDFGNPJGE { get; }
+
+	int LBGONFHHELL { get; }
+
+	int AHDNEPGHKBH { get; }
+
+	PJEKEGFHHOC ILAIDCFCGCI { get; }
+
+	List<KFHECLBJDFD> FEDFOKDBFLM { get; }
+
+	bool LEJFMDCIFMI(int DEBFDDJHJMG);
+
+	bool KANJAFGJGAI(uint ADGAEJOCILH, int JFDBEBMJNEE, out int OFOAMMBLHFG, out StageSide JHFANBOIACB);
+
+	void BANEFAKDKFB(ref PHDNKNBCDJM HIKFOFOOKDP);
+}

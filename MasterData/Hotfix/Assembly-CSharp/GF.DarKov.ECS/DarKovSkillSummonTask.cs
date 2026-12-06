@@ -1,0 +1,28 @@
+using UnityEngine;
+
+namespace GF.DarKov.ECS;
+
+public class DarKovSkillSummonTask : GKAIIDMNPMN
+{
+	public uint OEGFMDPJAMA;
+
+	public uint LLHHEPLBEEH;
+
+	public Vector3 ADFJIOPPCGK;
+
+	protected override void HEDCNIKFCDC()
+	{
+		base.HEDCNIKFCDC();
+		if (NLFNBOJHDLP(out var EEPGILDJNCD))
+		{
+			HPEIKBOCHAI.MFNJDMDKFLP.GPOLBJDHLIF.HEPGMMDJNHA(EEPGILDJNCD, OEGFMDPJAMA, LLHHEPLBEEH, ADFJIOPPCGK);
+		}
+	}
+
+	protected override void MGLMFCAKBCJ(string[] DMLAAAJAFLL)
+	{
+		OEGFMDPJAMA = FFLEAKKDJEJ(DMLAAAJAFLL, 0);
+		LLHHEPLBEEH = FFLEAKKDJEJ(DMLAAAJAFLL, 1);
+		ADFJIOPPCGK = ODOJILNEDEL(DMLAAAJAFLL, 2);
+	}
+}

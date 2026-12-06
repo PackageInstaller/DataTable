@@ -1,0 +1,18 @@
+public interface GIINKEMJOJA
+{
+	long GPNEDNDNELJ { get; }
+
+	long HAGCIPIKHFH { get; }
+
+	long MCGAGLHLLPG { get; }
+
+	NCNLJOAEJGK BHHDFGNPJGE { get; }
+
+	HLNADPBABED DEGJLAGLPCD { get; }
+
+	uint MPFHIJHNEIP { get; }
+
+	void DPFICIBAILK(AEMIODFJKKJ FPGEFLMBLHH);
+
+	ENCNFDNCNNN KANGBKKPBOB();
+}

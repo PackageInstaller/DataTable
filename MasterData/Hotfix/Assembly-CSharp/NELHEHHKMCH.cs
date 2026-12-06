@@ -1,0 +1,38 @@
+using UnityEngine;
+
+public class NELHEHHKMCH : PLKMDBGDNHC
+{
+	public readonly long NNABKFKCLGO;
+
+	public readonly long GFOOCHEGJGC;
+
+	public readonly bool DFOHHLDOJHC;
+
+	public readonly bool DNDKIBIEPHA;
+
+	public readonly bool GLKAACOODNA;
+
+	public readonly int KEDCGPLFMIG;
+
+	public readonly int JKJFFNKCNIF;
+
+	public readonly bool NBHDINMMFCG;
+
+	public readonly float OJCMHBFMPAM;
+
+	public readonly bool OJEFHBPJDPL;
+
+	public NELHEHHKMCH(long FGPMAENBCIF, long DLDIHLOHMLM, Vector3 DKEFJCJFPHJ, bool DFOHHLDOJHC, bool DNDKIBIEPHA, int LKGPDHDLFOG, int PAPJDGEPNMB, bool NBHDINMMFCG, bool MDGJHBGKCGG, float NLEPJEHDPIN)
+		: base(DKEFJCJFPHJ)
+	{
+		NNABKFKCLGO = FGPMAENBCIF;
+		GFOOCHEGJGC = DLDIHLOHMLM;
+		this.DFOHHLDOJHC = DFOHHLDOJHC;
+		this.DNDKIBIEPHA = DNDKIBIEPHA;
+		KEDCGPLFMIG = LKGPDHDLFOG;
+		JKJFFNKCNIF = PAPJDGEPNMB;
+		OJCMHBFMPAM = NLEPJEHDPIN;
+		this.NBHDINMMFCG = NBHDINMMFCG;
+		OJEFHBPJDPL = MDGJHBGKCGG;
+	}
+}

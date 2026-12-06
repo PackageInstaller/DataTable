@@ -1,0 +1,67 @@
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+
+public class OFDDNOLPMMG : MHENBDMLMAE
+{
+	public long NJKOCBDBFND;
+
+	[CompilerGenerated]
+	private long GAAHEPCCBLK__BackingField;
+
+	private List<GBOGBNPBCHN> PIELNMOALFO = new List<GBOGBNPBCHN>();
+
+	private global::CBJBMMNFNCJ<GBOGBNPBCHN> JJKJJEMOBJN = new global::CBJBMMNFNCJ<GBOGBNPBCHN>(128);
+
+	public long KHCPNIKBHAL
+	{
+		[CompilerGenerated]
+		get
+		{
+			return GAAHEPCCBLK__BackingField;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			GAAHEPCCBLK__BackingField = value;
+		}
+	}
+
+	public IReadOnlyList<GBOGBNPBCHN> FABAADAGKIK => PIELNMOALFO;
+
+	public void CFAGEAGKLIM(CCNAJFDBDHA NJMOPBODHLJ)
+	{
+		bool flag = false;
+		foreach (GBOGBNPBCHN item in PIELNMOALFO)
+		{
+			if (item.AOLNEMEDBHL.CJKLCFFNLKE == NJMOPBODHLJ.AOLNEMEDBHL.CJKLCFFNLKE && item.AOLNEMEDBHL.ILPBKBJOJJO == NJMOPBODHLJ.AOLNEMEDBHL.ILPBKBJOJJO)
+			{
+				item.JNMBCMFDCOD += NJMOPBODHLJ.DOIKNOJGGDL;
+				KHCPNIKBHAL += NJMOPBODHLJ.DOIKNOJGGDL;
+				item.DHJGDEJOFCP++;
+				flag = true;
+			}
+		}
+		if (!flag)
+		{
+			GBOGBNPBCHN gBOGBNPBCHN = JJKJJEMOBJN.KIOMHMGBHLJ();
+			gBOGBNPBCHN.HDNOFLPMLOE = NJMOPBODHLJ.HDNOFLPMLOE;
+			gBOGBNPBCHN.CJFMKBOELMI = NJMOPBODHLJ.CJFMKBOELMI;
+			gBOGBNPBCHN.AOLNEMEDBHL = NJMOPBODHLJ.AOLNEMEDBHL;
+			gBOGBNPBCHN.JNMBCMFDCOD += NJMOPBODHLJ.DOIKNOJGGDL;
+			KHCPNIKBHAL += NJMOPBODHLJ.DOIKNOJGGDL;
+			gBOGBNPBCHN.DHJGDEJOFCP = 1;
+			PIELNMOALFO.Add(gBOGBNPBCHN);
+		}
+	}
+
+	public void Clear()
+	{
+		foreach (GBOGBNPBCHN item in PIELNMOALFO)
+		{
+			JJKJJEMOBJN.GCOIBHGFMOC(item);
+		}
+		NJKOCBDBFND = 0L;
+		KHCPNIKBHAL = 0L;
+		PIELNMOALFO.Clear();
+	}
+}

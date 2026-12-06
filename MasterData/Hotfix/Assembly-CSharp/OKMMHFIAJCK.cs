@@ -1,0 +1,70 @@
+using System.Runtime.CompilerServices;
+
+public abstract class OKMMHFIAJCK : ACBGLJFICDH
+{
+	[CompilerGenerated]
+	private IBCPBDJJIII ACFLDFANDNK__BackingField;
+
+	public IBCPBDJJIII MDIGJKCMJOO
+	{
+		[CompilerGenerated]
+		get
+		{
+			return ACFLDFANDNK__BackingField;
+		}
+		[CompilerGenerated]
+		protected set
+		{
+			ACFLDFANDNK__BackingField = value;
+		}
+	}
+
+	public override void MLPLHOKHBLE(KFLHJODDAMO KABEFJGNOMD)
+	{
+		PLICMPDKOLA.FBEGKAFPJPJ.KADNFNPADPD(this);
+		HEDCNIKFCDC(KABEFJGNOMD, PLICMPDKOLA);
+	}
+
+	public override bool KOKDAPHLDLA(KFLHJODDAMO KABEFJGNOMD)
+	{
+		switch (MDIGJKCMJOO)
+		{
+		case IBCPBDJJIII.Default:
+			return PLICMPDKOLA.FBEGKAFPJPJ.KDGDGAELGDH;
+		case IBCPBDJJIII.Skippable:
+			if (!PLICMPDKOLA.FBEGKAFPJPJ.KDGDGAELGDH)
+			{
+				return false;
+			}
+			if (KABEFJGNOMD.HFHHKHIGFJG.DLOLIGEEFOB() || KABEFJGNOMD.CAEHMHJDEHC.JPHPDBJFEHG)
+			{
+				PLICMPDKOLA.FBEGKAFPJPJ.FJOCMMNDKMC(KABEFJGNOMD);
+			}
+			return true;
+		case IBCPBDJJIII.SkippableOnWaitThread:
+			if (!PLICMPDKOLA.FBEGKAFPJPJ.MBPJCLJFKBB)
+			{
+				return false;
+			}
+			if (PLICMPDKOLA.POGIGEJCOPC.GMOBMPOICDH(PLICMPDKOLA.MFACCDAHCPP) && (KABEFJGNOMD.HFHHKHIGFJG.DLOLIGEEFOB() || KABEFJGNOMD.CAEHMHJDEHC.JPHPDBJFEHG))
+			{
+				PLICMPDKOLA.FBEGKAFPJPJ.NDKIIAFCDHG(KABEFJGNOMD);
+			}
+			return true;
+		default:
+			return false;
+		}
+	}
+
+	internal virtual void LCJPHCHEHGO(NGGEOGHOAMJ NKOLKNNPKLA)
+	{
+		NKOLKNNPKLA.JJPONLIDOIB(this);
+	}
+
+	internal virtual void LCJPHCHEHGO(MLNJAECFJGK LMBHAIOKJOO)
+	{
+		LMBHAIOKJOO.FBEGKAFPJPJ.JJPONLIDOIB(this);
+	}
+
+	protected abstract void HEDCNIKFCDC(KFLHJODDAMO KABEFJGNOMD, MLNJAECFJGK LMBHAIOKJOO);
+}

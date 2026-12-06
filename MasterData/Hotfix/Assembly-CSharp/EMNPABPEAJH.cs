@@ -1,0 +1,32 @@
+using UnityEngine;
+
+public class EMNPABPEAJH : global::ABBOAHCOHJG<NHEGBAKNBNO>
+{
+	private float ABCDBKBADED = 100f;
+
+	protected override void IPMIHJNPBLE(MGNMFJGEPLJ JEKBCECGHJP, NHEGBAKNBNO NOEILHGEAMF)
+	{
+		if ((NOEILHGEAMF == null || !NOEILHGEAMF.IFBGPBINBAJ) && !JEKBCECGHJP.ACICCCDGLIF() && (NOEILHGEAMF?.JAMCKBELMHF ?? 0) <= 0 && JEKBCECGHJP.MNMOLEJFLEP <= 0 && !(Time.realtimeSinceStartup - JEKBCECGHJP.BOCDIHLNFPN < ABCDBKBADED))
+		{
+			JEKBCECGHJP.GCOIBHGFMOC();
+		}
+	}
+
+	protected override float GFFNELHJOKI()
+	{
+		return 5f;
+	}
+
+	public EMNPABPEAJH()
+	{
+		if (DOIAAKIFOEE.GNCOLGJOLCJ())
+		{
+			ABCDBKBADED = 5f;
+		}
+	}
+
+	public EMNPABPEAJH(float LMPKNNDBFFF)
+	{
+		ABCDBKBADED = LMPKNNDBFFF;
+	}
+}

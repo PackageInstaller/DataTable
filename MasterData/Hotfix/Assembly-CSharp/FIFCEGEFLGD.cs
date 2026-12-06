@@ -1,0 +1,79 @@
+using System;
+using System.Runtime.CompilerServices;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class FIFCEGEFLGD
+{
+	private Action GPIPHCCKPAL;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private GFButton LPNAKJEFIHA;
+
+	private Animator BKLEKFNJKPK;
+
+	private Image JOHIBGPDAMP;
+
+	private RectTransform HCCCMKBBEIF;
+
+	private Image PEIJGHAGHEH;
+
+	private Component GNAENNIEAPG;
+
+	private Component AAOCCNPELCF;
+
+	[CompilerGenerated]
+	private void BDBJPOHAMNL(GameObject LFHFPMICNAC)
+	{
+		GPIPHCCKPAL?.Invoke();
+	}
+
+	public void NKKEJDKGIKJ(bool GFDABLKFBKG)
+	{
+		LPNAKJEFIHA.interactable = !GFDABLKFBKG;
+	}
+
+	public void PKBKGFGNFBL(EOICOPLMKAL HFFBNOLPGEK, bool GFDABLKFBKG, Action FAPMMFAGJFE)
+	{
+		GPIPHCCKPAL = FAPMMFAGJFE;
+		NKKEJDKGIKJ(GFDABLKFBKG);
+		JOHIBGPDAMP.sprite = APCFNMEIDEM.NNFENNMHJME("Avatar", "Head", HFFBNOLPGEK.GOPBIHCCKAD.IHCHOJFOAAJ, HFFBNOLPGEK.BOHJCMEPBHO);
+		PEIJGHAGHEH.color = HOMJKCMHFCE.BNKHNBLJLLJ(HFFBNOLPGEK.GOPBIHCCKAD.LLHOLOLDGHL);
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		LPNAKJEFIHA = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Overview");
+		BKLEKFNJKPK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Overview");
+		JOHIBGPDAMP = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_ChrHead");
+		HCCCMKBBEIF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mObj_RedPoint");
+		PEIJGHAGHEH = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_QualityCor");
+		GNAENNIEAPG = EBPOFLJGDIC.GMBACJEEACH<Component>("mTrans_Load");
+		AAOCCNPELCF = EBPOFLJGDIC.GMBACJEEACH<Component>("mTrans_Like");
+	}
+
+	public FIFCEGEFLGD(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		HCCCMKBBEIF.gameObject.JMHGAPHAOEO(ECACABAAFDJ: false);
+		MHCKECCEIAH.DCCGIKDBLPO(LPNAKJEFIHA).onClick = (GameObject LFHFPMICNAC) =>
+		{
+			GPIPHCCKPAL?.Invoke();
+		};
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+}

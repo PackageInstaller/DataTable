@@ -1,0 +1,25 @@
+public enum NHMIALIMBEH : byte
+{
+	[HBLEDPEGPKF("无")]
+	None,
+	[HBLEDPEGPKF("瞄准")]
+	Aim,
+	[HBLEDPEGPKF("射击")]
+	Shoot,
+	[HBLEDPEGPKF("换弹")]
+	Reload,
+	[HBLEDPEGPKF("技能")]
+	Skill,
+	[HBLEDPEGPKF("投掷")]
+	Throw,
+	[HBLEDPEGPKF("使用道具")]
+	UseItem,
+	[HBLEDPEGPKF("行走")]
+	Move,
+	[HBLEDPEGPKF("奔跑")]
+	Run,
+	[HBLEDPEGPKF("翻滚")]
+	Roll,
+	[HBLEDPEGPKF("交互")]
+	Interact
+}

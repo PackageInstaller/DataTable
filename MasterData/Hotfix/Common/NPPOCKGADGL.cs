@@ -1,0 +1,6 @@
+public struct NPPOCKGADGL
+{
+	public MDJKAAIMNGC NDLNINNCHLP;
+
+	public OGLGGHCHOLG PFKHHCLLGDN;
+}

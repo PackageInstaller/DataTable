@@ -1,0 +1,65 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class GBLJOGNPKMP : BKBKLNCKDAK
+{
+	private uint IKFDAONOKLM;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private RectTransform GKDDENBLEGI;
+
+	private RectTransform GNMDEMAPHGN;
+
+	private Image FHCANGHENJI;
+
+	private GFButton FFMKONOGMHJ;
+
+	public GBLJOGNPKMP(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = FAAFCNHLABM;
+	}
+
+	private void FAAFCNHLABM(GameObject ILBHDFODPJI)
+	{
+		NLMJDPDDGON.JLKLAKGIIAK(LKPKEOCIFAI.DPHDHBBCJBE.GetDataById(IKFDAONOKLM), 0, BIOLIGKLMKG: false, NHFOLONOJIO: false, 0uL);
+	}
+
+	public void PKBKGFGNFBL(OJCKAPJJMJO DMLAAAJAFLL)
+	{
+		bool jLDANEKNAAH = Singleton<BNBBMLJDNKF>.Instance.DDBFNFMKLKJ >= DMLAAAJAFLL.KDJGOMNJJDG;
+		GKDDENBLEGI.KJKHOEOBEPE(jLDANEKNAAH);
+		bool jLDANEKNAAH2 = Singleton<BNBBMLJDNKF>.Instance.GAPLGCECFMK(DMLAAAJAFLL.IHCHOJFOAAJ);
+		GNMDEMAPHGN.KJKHOEOBEPE(jLDANEKNAAH2);
+		foreach (KeyValuePair<uint, uint> item in DMLAAAJAFLL.AGIAEBKPEIM)
+		{
+			if (item.Key != 201 && item.Key != 1610000)
+			{
+				IKFDAONOKLM = item.Key;
+				FHCANGHENJI.sprite = APCFNMEIDEM.NKNPPPJIJLH(IKFDAONOKLM);
+				break;
+			}
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		GKDDENBLEGI = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Complete");
+		GNMDEMAPHGN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_Received");
+		FHCANGHENJI = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Reward");
+		FFMKONOGMHJ = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_Root");
+	}
+
+	public void GCOIBHGFMOC()
+	{
+		MHCKECCEIAH.DCCGIKDBLPO(FFMKONOGMHJ).onClick = null;
+	}
+}

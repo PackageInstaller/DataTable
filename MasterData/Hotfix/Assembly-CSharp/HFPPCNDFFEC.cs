@@ -1,0 +1,16 @@
+internal struct HFPPCNDFFEC
+{
+	public long EEKPIJAHOFK;
+
+	public IFMPPNOEGIK GAGKJCMBJHJ;
+
+	public int DMPHBCMIKDG;
+
+	public MEIPFEEBMBE BCMMAKBMAKL;
+
+	public int JPDFLPLCJCM;
+
+	public AEMMAGNNCEO LPEMNFONGAB;
+
+	public HIHIFAFGBPG HLBEMDFFEFE;
+}

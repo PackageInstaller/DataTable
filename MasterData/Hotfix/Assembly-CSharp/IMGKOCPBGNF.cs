@@ -1,0 +1,19 @@
+internal sealed class IMGKOCPBGNF : NJPIOIKOIGI
+{
+	private readonly string FEMCNPNPEIM;
+
+	public void FJIJKPFMLLK(uint IHCHOJFOAAJ)
+	{
+		PGCDLFJOLEL.JLMFMPLFJFL(FEMCNPNPEIM + IHCHOJFOAAJ, 1);
+	}
+
+	public bool NFNGAJGCAON(uint IHCHOJFOAAJ)
+	{
+		return PGCDLFJOLEL.OOCOIBFDPPE(FEMCNPNPEIM + IHCHOJFOAAJ, 0) != 0;
+	}
+
+	public IMGKOCPBGNF(ulong OOBKKGPNJOK)
+	{
+		FEMCNPNPEIM = "ESOutsideSpawnRead_" + OOBKKGPNJOK + "_";
+	}
+}

@@ -1,0 +1,6 @@
+public struct MBCLHJNLGCM
+{
+	public OGLGGHCHOLG PCBKIGJCBAP;
+
+	public OGLGGHCHOLG AADCAMIDAFA;
+}

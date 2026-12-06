@@ -1,0 +1,8 @@
+public enum DMDPJBAMDKF
+{
+	FUNC = 1,
+	DATE,
+	NUMBER,
+	BOOLEAN,
+	STRING
+}

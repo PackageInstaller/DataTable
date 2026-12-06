@@ -1,0 +1,29 @@
+using CommonFrameWork;
+
+public class FKOPCIGNLCD : HNFCJLGPKNG
+{
+	public override bool ENGPOFDJBNB(uint IHCHOJFOAAJ)
+	{
+		return true;
+	}
+
+	public override void PNOONBJFEGM(uint IHCHOJFOAAJ)
+	{
+		PBJIOMMEIAL.HMLMGCIFDLL lCHDHKPOFMB = new PBJIOMMEIAL.HMLMGCIFDLL
+		{
+			KOKKEMABOMA = IHCHOJFOAAJ,
+			IDJCBOFLHHL = null
+		};
+		Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UILetterDialog, lCHDHKPOFMB);
+	}
+
+	public override void LHEMILENJBC(MJHJCPICCOD IIAFALNHEHI, BBIPLPPPFFN OIAPNLFMIFI)
+	{
+		base.LHEMILENJBC(IIAFALNHEHI, OIAPNLFMIFI);
+	}
+
+	public override bool LKPGKDIIPAL(uint IHCHOJFOAAJ)
+	{
+		return true;
+	}
+}

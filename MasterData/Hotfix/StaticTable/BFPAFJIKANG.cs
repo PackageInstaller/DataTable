@@ -1,0 +1,28 @@
+public class BFPAFJIKANG : HCJBDCOCNMO
+{
+	public int ILFGOGHHKPC;
+
+	public int BPOBLAOIBKD;
+
+	public int EKOCGOKHGKE;
+
+	public bool HIIPEIBDAAI;
+
+	public override void MHNDHHHNDFB(string[] AGPGLEMOGIM, int BELBFACBIAH)
+	{
+		base.MHNDHHHNDFB(AGPGLEMOGIM, BELBFACBIAH);
+		ILFGOGHHKPC = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(AGPGLEMOGIM[1].BBIDCLOJABF());
+		BPOBLAOIBKD = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(AGPGLEMOGIM[2].BBIDCLOJABF());
+		EKOCGOKHGKE = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(AGPGLEMOGIM[3].BBIDCLOJABF());
+		HIIPEIBDAAI = OGMHDLJIGCH.PDLDPGJKMDJ.MEKONCAOKFG(AGPGLEMOGIM[4].BBIDCLOJABF());
+	}
+
+	public BFPAFJIKANG()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Metadata token must be either a methoddef, memberref or methodspec*/;
+	}
+}

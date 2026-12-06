@@ -1,0 +1,26 @@
+public enum ICNBOCJADDK
+{
+	Acquire,
+	GlobalAddon,
+	DisposeLayer,
+	Interval,
+	OnDamageCount,
+	OnHostEntityDie,
+	OnTakeDamage,
+	OnAttrChanged,
+	OnSlayEnemy,
+	OnAnyEntityMoving,
+	AfterMove,
+	OnEntityDie,
+	OnThroughBy,
+	OnCritCount,
+	OnDeadlyDamageTaking,
+	OnEnterAttrInterval,
+	BeforeDamage,
+	BeforeTakeDamage,
+	AccumulateDelta,
+	HealBefore,
+	HealAfter,
+	GlobalBuffLayerChanged,
+	OnSkillCast
+}

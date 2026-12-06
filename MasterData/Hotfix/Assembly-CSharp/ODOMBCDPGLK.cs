@@ -1,0 +1,12 @@
+using System;
+
+public interface ODOMBCDPGLK
+{
+	event Action<int> EBILMHKIFMK;
+
+	void BECGLGNGOJH();
+
+	void KAMKBFBDJDD(Func<int, MAJLGBIHBLI> JLDANEKNAAH);
+
+	void LOBBKLMIMOO(int DHIALHLNLFH, MAJLGBIHBLI DCNCKLOKFJM);
+}

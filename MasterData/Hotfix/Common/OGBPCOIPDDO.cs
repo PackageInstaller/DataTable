@@ -1,0 +1,10 @@
+public struct OGBPCOIPDDO
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG BIEPLHCDMNM;
+
+	public long IEBJBCIMBDM;
+
+	public uint BMIIGAFHLBN;
+}

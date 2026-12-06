@@ -1,0 +1,35 @@
+using System;
+
+internal abstract class MFPPLEJHIDC<TCONFIG> : global::EGDDHCEHFHM<TCONFIG> where TCONFIG : class, KBECJFMMHBD
+{
+	protected MFPPLEJHIDC()
+	{
+		if (/*Error near IL_0002: Stack underflow*/ != /*Error near IL_0002: Stack underflow*/)
+		{
+			/*Error: Invalid branch target*/;
+		}
+		/*Error near IL_0002: Unknown opcode: 0xAA*/;
+	}
+
+	protected T KDKIIMDDIBM<T>(MHDJPFEIAKO LBAGFFMFJLC, KPMGCBPIFBH IOJPEFJHEJM) where T : NDNCLKONPHL, new()
+	{
+		T val = new T();
+		IOJPEFJHEJM.KDKIIMDDIBM(val);
+		val.AJDJGIBPJBJ(LBAGFFMFJLC, IOJPEFJHEJM);
+		return val;
+	}
+
+	public virtual TOBJ LCDPGLOIAGK<TOBJ>(MHDJPFEIAKO LBAGFFMFJLC, TCONFIG OHOBGIGFMNL) where TOBJ : KPMGCBPIFBH
+	{
+		TOBJ val = Activator.CreateInstance<TOBJ>();
+		val.NPDMGKJOMDO(LBAGFFMFJLC, OHOBGIGFMNL.CICKLNEGFNH.PCFGNGICKMM.HCJPPENCLFB);
+		AGNLKIPPJIJ(LBAGFFMFJLC, val, OHOBGIGFMNL);
+		return val;
+	}
+
+	protected virtual void AGNLKIPPJIJ(MHDJPFEIAKO LBAGFFMFJLC, KPMGCBPIFBH EKPJEDFPBNJ, TCONFIG OHOBGIGFMNL)
+	{
+		KDKIIMDDIBM<GLABNFBMOKK>(LBAGFFMFJLC, EKPJEDFPBNJ);
+		KDKIIMDDIBM<AMLPIHAOENI>(LBAGFFMFJLC, EKPJEDFPBNJ);
+	}
+}

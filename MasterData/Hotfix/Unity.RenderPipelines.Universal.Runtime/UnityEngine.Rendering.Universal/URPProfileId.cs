@@ -1,0 +1,36 @@
+namespace UnityEngine.Rendering.Universal;
+
+internal enum URPProfileId
+{
+	RenderSetup,
+	RenderExecute,
+	StopNaNs,
+	SMAA,
+	TAA,
+	GaussianDepthOfField,
+	BokehDepthOfField,
+	MotionBlur,
+	PaniniProjection,
+	UberPostProcess,
+	Bloom,
+	BloomExt,
+	LightShaftBloom,
+	SSAO,
+	GTAO,
+	EdgeDetect,
+	Crack,
+	OutlineAndFresnel,
+	OpauePostProcess,
+	EyeAdaptation,
+	AnamorphicFlares,
+	GFMotionBlur,
+	RadialBlur,
+	TemporalAntiAliasing,
+	ScanLineEx,
+	FogOfWar,
+	GaussianBlur,
+	MotionVectors,
+	RenderGachaTransparentAfterDOF,
+	DepthScan,
+	DarKovFogOfWar
+}

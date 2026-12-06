@@ -1,0 +1,58 @@
+using CommonFrameWork;
+
+public class PHGNCAAGKLK : ECAMLKLEOHL
+{
+	protected override void IBKMHKHLBIJ()
+	{
+		if (!(MMCIMBBDCPD.CEGOMBCLFEM as PBAGCMJFFDJ).OICEGJEPLNB)
+		{
+			DKGFBKGAMBF.PMOJKNFGDMF lCHDHKPOFMB = new DKGFBKGAMBF.PMOJKNFGDMF();
+			Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UILobbyLvUpDialog, lCHDHKPOFMB);
+		}
+	}
+
+	protected override void HCLKLGOGBMF(uint MGGLMBMIOLE)
+	{
+		GBBOKHHMDPN(HOMJKCMHFCE.OEFJKLGKDEC(810103) + MGGLMBMIOLE);
+	}
+
+	protected override void FAGHHFMMNLH()
+	{
+		base.FAGHHFMMNLH();
+	}
+
+	protected override void BFNAMHMIGOA()
+	{
+		uint num = Singleton<KCCEOAPFOEH>.Instance.CBPPKGOOKKL;
+		uint cGHFLKCLPIG = Singleton<KCCEOAPFOEH>.Instance.MLKJCANDMGC.CGHFLKCLPIG;
+		uint num2 = num - cGHFLKCLPIG;
+		int num3 = Singleton<KCCEOAPFOEH>.Instance.MBMKNNBPBHF;
+		GMIOLLDPLNO(num2, num, num3);
+		if (num2 >= num3)
+		{
+			PJFJBIGMJOG();
+			return;
+		}
+		float jBOAOHKAOPP = Singleton<KCCEOAPFOEH>.Instance.EEMIKCBIAPC();
+		float lHKONEKOKMN = Singleton<KCCEOAPFOEH>.Instance.FLFMMJELAOK();
+		GLHDADIJNEE(jBOAOHKAOPP, lHKONEKOKMN, cGHFLKCLPIG, num, num3, IBKMHKHLBIJ);
+	}
+
+	protected override void FALCDMCOLAO()
+	{
+		base.FALCDMCOLAO();
+		Singleton<KCCEOAPFOEH>.Instance.LCJPOLKJFEO();
+	}
+
+	public PHGNCAAGKLK(KOOODOBOGBA.CEPFGOGEGON NLNIODAMACF, KOOODOBOGBA.GMLPMNKCHCO BCKBCLNABKG, KOOODOBOGBA.CEPFGOGEGON.BMHIBLOJGNF BLBAOLKJKLI)
+		: base(NLNIODAMACF, BCKBCLNABKG, BLBAOLKJKLI)
+	{
+		NLCEOGLCJCH = DBINMACLOFB.Dialog;
+		EIJFLKEIEOB = false;
+	}
+
+	protected override void HEIOIBOCHLK()
+	{
+		base.HEIOIBOCHLK();
+	}
+}

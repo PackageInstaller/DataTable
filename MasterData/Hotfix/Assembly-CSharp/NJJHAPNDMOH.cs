@@ -1,0 +1,43 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class NJJHAPNDMOH
+{
+	private Transform JKGCGJEILDL;
+
+	private Text HOBKFKFBHPO;
+
+	private Text GCCBGLBOIOE;
+
+	private RectTransform FFGOONKPOJE;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		JKGCGJEILDL.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	public NJJHAPNDMOH(Transform PPJGFEAOAKE)
+	{
+		JKGCGJEILDL = PPJGFEAOAKE;
+		HOBKFKFBHPO = PPJGFEAOAKE.Find("Text_Time").GetComponent<Text>();
+		GCCBGLBOIOE = PPJGFEAOAKE.Find("Text_Des").GetComponent<Text>();
+		FFGOONKPOJE = PPJGFEAOAKE.Find("ImgLine").GetComponent<RectTransform>();
+	}
+
+	public void PKBKGFGNFBL(EEEBLCAFBBM OHGPAMHAEJF, bool HPACDJGFHPC)
+	{
+		HBNNHGFFNGO dataById = LKPKEOCIFAI.MJLCNBKCFHL.GetDataById(OHGPAMHAEJF.MCGAGLHLLPG);
+		DateTime localDateTime = DateTimeOffset.FromUnixTimeSeconds(OHGPAMHAEJF.FJGEBJEBPJG).LocalDateTime;
+		HOBKFKFBHPO.text = $"{localDateTime:HH:mm}";
+		if (OHGPAMHAEJF.POEEBJLJJLP.Count == 1)
+		{
+			GCCBGLBOIOE.text = string.Format(JPKBLHJDOAI.MEKONCAOKFG(dataById.EFAOABPGIJN), OHGPAMHAEJF.POEEBJLJJLP[0].LNABEHADELG);
+		}
+		else
+		{
+			GCCBGLBOIOE.text = string.Format(JPKBLHJDOAI.MEKONCAOKFG(dataById.EFAOABPGIJN), OHGPAMHAEJF.POEEBJLJJLP[0].LNABEHADELG, OHGPAMHAEJF.POEEBJLJJLP[1].LNABEHADELG);
+		}
+		FFGOONKPOJE.KJKHOEOBEPE(!HPACDJGFHPC);
+	}
+}

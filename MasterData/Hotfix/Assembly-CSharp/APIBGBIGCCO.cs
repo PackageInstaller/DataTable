@@ -1,0 +1,67 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class APIBGBIGCCO
+{
+	private Transform HOODHEPCCMM;
+
+	private LuaBindingNew JPMCONNBFOB;
+
+	private RectTransform BIFNLKBMFNF;
+
+	private Image PLOOCDMNJMB;
+
+	private Image KAIFEEJPMJA;
+
+	private Image LLGECIMIEGI;
+
+	private TextImgColorList DHFKLNKLCFM;
+
+	private Text AHNJGPBKOAL;
+
+	private Text EAIIKDHBJDG;
+
+	private Text HEKKHOILICA;
+
+	private void AMDBPMBNNPD(bool JBMCJMMMLEF)
+	{
+		BIFNLKBMFNF.KJKHOEOBEPE(JBMCJMMMLEF);
+		LLGECIMIEGI.color = DHFKLNKLCFM.ImageColor.get_Item(JBMCJMMMLEF ? 1 : 0);
+	}
+
+	public APIBGBIGCCO(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		HOODHEPCCMM = IIHMKDNGOAA;
+		JPMCONNBFOB = HOODHEPCCMM.GetComponent<LuaBindingNew>();
+		BIFNLKBMFNF = JPMCONNBFOB.GMBACJEEACH<RectTransform>("mTrans_TextNow");
+		PLOOCDMNJMB = JPMCONNBFOB.GMBACJEEACH<Image>("mImg_Logo");
+		LLGECIMIEGI = JPMCONNBFOB.GMBACJEEACH<Image>("mImg_ImgNormal");
+		DHFKLNKLCFM = LLGECIMIEGI?.transform.GetComponent<TextImgColorList>();
+		AHNJGPBKOAL = JPMCONNBFOB.GMBACJEEACH<Text>("mText_Num");
+		EAIIKDHBJDG = JPMCONNBFOB.GMBACJEEACH<Text>("mText_Num_1");
+		HEKKHOILICA = JPMCONNBFOB.GMBACJEEACH<Text>("mText_Name");
+		KAIFEEJPMJA = JPMCONNBFOB.GMBACJEEACH<Image>("mImg_Logo2");
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public void PKBKGFGNFBL(int LLHOLOLDGHL, uint ALILHFIFOGH, uint CFPDINLKEEA = 0u)
+	{
+		KCLHJMIBIGJ dataById = LKPKEOCIFAI.NCJNKAMDEOH.GetDataById(ALILHFIFOGH);
+		AMDBPMBNNPD(ALILHFIFOGH == Singleton<DJPFBGFCPHG>.Instance.IOANCMCDCJG());
+		PLOOCDMNJMB.sprite = APCFNMEIDEM.GNJPECGNGKP(dataById.HJANMMINPGN);
+		KAIFEEJPMJA.NOKAKOLECDM(APCFNMEIDEM.GNJPECGNGKP(dataById.HJANMMINPGN + "_Shadow"));
+		AHNJGPBKOAL.text = CFPDINLKEEA.ToString();
+		EAIIKDHBJDG.text = string.Format(HOMJKCMHFCE.OEFJKLGKDEC(399335), LLHOLOLDGHL);
+		HEKKHOILICA.text = dataById?.LOFOELMBDBM?.EFBNCCHMFCE ?? "";
+	}
+}

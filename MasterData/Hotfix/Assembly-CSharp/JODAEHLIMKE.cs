@@ -1,0 +1,78 @@
+using System.Collections.Generic;
+using Google.Protobuf.Collections;
+
+public class JODAEHLIMKE
+{
+	private readonly Dictionary<int, int> AGACDNAAHPC = new Dictionary<int, int>(32);
+
+	private void HGNLNHDLFKI(NOIBENINIII DKCCIKDMMLJ, IEnumerable<FCCBPBKGKCN> EFEMECHHBMC, uint MAGNOBPIFHH = 0u, bool LDIKKALICGJ = false)
+	{
+		if (DKCCIKDMMLJ?.MFIOGNJJLCB == null || EFEMECHHBMC == null)
+		{
+			return;
+		}
+		foreach (FCCBPBKGKCN item in EFEMECHHBMC)
+		{
+			DKCCIKDMMLJ.MFIOGNJJLCB.PBKEAMOFIAP(item.BJHIGAPDGBP, item.DNKINNAGKKE, MAGNOBPIFHH, LDIKKALICGJ);
+		}
+	}
+
+	public bool IKFCPMJMFGO(int LALKNDJHFJA, out int IMBDBDFDNLH)
+	{
+		return AGACDNAAHPC.TryGetValue(LALKNDJHFJA, out IMBDBDFDNLH);
+	}
+
+	public void MPEMMOMCLAN(NOIBENINIII JPNCKIFLCBN, IEnumerable<FCCBPBKGKCN> LICPCNNAFNN, uint MAGNOBPIFHH = 0u, bool LDIKKALICGJ = false)
+	{
+		if (LICPCNNAFNN == null)
+		{
+			return;
+		}
+		foreach (FCCBPBKGKCN item in LICPCNNAFNN)
+		{
+			AGACDNAAHPC.set_Item(item.BJHIGAPDGBP, item.DNKINNAGKKE);
+			JPNCKIFLCBN?.MFIOGNJJLCB?.PBKEAMOFIAP(item.BJHIGAPDGBP, item.DNKINNAGKKE, MAGNOBPIFHH, LDIKKALICGJ);
+		}
+	}
+
+	public void HELJPKPDMIC(NOIBENINIII JPNCKIFLCBN, FALEJFKFJAB FOKCCMBPPMC, uint GLMHFKJLMDP, RepeatedField<FCCBPBKGKCN> BJCNFEGAOCE, uint MAGNOBPIFHH = 0u, bool LDIKKALICGJ = false)
+	{
+		if (FOKCCMBPPMC != null && GLMHFKJLMDP != 0 && FOKCCMBPPMC.BGHMKINCFNF.TryGetValue(GLMHFKJLMDP, out var value))
+		{
+			value.IJPJGCPJOAO(BJCNFEGAOCE);
+		}
+		if (FOKCCMBPPMC != null && GLMHFKJLMDP == FOKCCMBPPMC.NJPHIOHJBJJ)
+		{
+			HGNLNHDLFKI(JPNCKIFLCBN, BJCNFEGAOCE, MAGNOBPIFHH, LDIKKALICGJ);
+		}
+	}
+
+	public void DFGAJCFCIKL(NOIBENINIII DKCCIKDMMLJ, AJMAMPJGHDA DFJAEEODCFH)
+	{
+		if (DKCCIKDMMLJ?.MFIOGNJJLCB == null || DFJAEEODCFH == null)
+		{
+			return;
+		}
+		foreach (KeyValuePair<int, int> item in DFJAEEODCFH.GGIPJPMBKJM)
+		{
+			DKCCIKDMMLJ.MFIOGNJJLCB.FADGANKEPKE(item.Key, item.Value);
+		}
+	}
+
+	public void NIJCKENBIHJ()
+	{
+		AGACDNAAHPC.Clear();
+	}
+
+	public void PEOONGCAAKB(NOIBENINIII DKCCIKDMMLJ)
+	{
+		if (DKCCIKDMMLJ?.MFIOGNJJLCB == null)
+		{
+			return;
+		}
+		foreach (KeyValuePair<int, int> item in AGACDNAAHPC)
+		{
+			DKCCIKDMMLJ.MFIOGNJJLCB.FADGANKEPKE(item.Key, item.Value);
+		}
+	}
+}

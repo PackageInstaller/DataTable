@@ -1,0 +1,4 @@
+public struct MDMMOHONJAL
+{
+	public BMONOANPHPA NDLNINNCHLP;
+}

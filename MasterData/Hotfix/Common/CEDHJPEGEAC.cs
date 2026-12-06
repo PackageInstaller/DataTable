@@ -1,0 +1,224 @@
+using System.Collections.Generic;
+
+internal class CEDHJPEGEAC : global::AGHAPLKPANK<BJCONBOLNOE>, AGJJAJMOEEO, ADBLGNPIBCJ
+{
+	private Dictionary<long, BJCONBOLNOE> NKKIPJBGECA = new Dictionary<long, BJCONBOLNOE>();
+
+	private Dictionary<long, BJCONBOLNOE> CGHOOGPIGAJ = new Dictionary<long, BJCONBOLNOE>();
+
+	private Dictionary<int, List<EKCFANBOHEA>> EKOJIGPDLIL = new Dictionary<int, List<EKCFANBOHEA>>();
+
+	private Dictionary<uint, BJCONBOLNOE> OJJEOFIIEOH = new Dictionary<uint, BJCONBOLNOE>();
+
+	private Dictionary<uint, BJCONBOLNOE> FHKPFLMAFCI = new Dictionary<uint, BJCONBOLNOE>();
+
+	private Dictionary<JIOLBPBKNIG, BJCONBOLNOE> DKECKCBGCAA = new Dictionary<JIOLBPBKNIG, BJCONBOLNOE>();
+
+	private Dictionary<uint, List<BJCONBOLNOE>> LOGFLJICBDK = new Dictionary<uint, List<BJCONBOLNOE>>();
+
+	private Dictionary<uint, JNBCJCLLOFI> JOCBBCFJGGL = new Dictionary<uint, JNBCJCLLOFI>();
+
+	protected override Dictionary<long, BJCONBOLNOE> GHCPDDPBDKG
+	{
+		get
+		{
+			return NKKIPJBGECA;
+		}
+		set
+		{
+			NKKIPJBGECA = value;
+		}
+	}
+
+	protected override Dictionary<long, BJCONBOLNOE> PBNCNOGJIMK
+	{
+		get
+		{
+			return CGHOOGPIGAJ;
+		}
+		set
+		{
+			CGHOOGPIGAJ = value;
+		}
+	}
+
+	protected override Dictionary<int, List<EKCFANBOHEA>> GPHGAJLMAKE
+	{
+		get
+		{
+			return EKOJIGPDLIL;
+		}
+		set
+		{
+			EKOJIGPDLIL = value;
+		}
+	}
+
+	protected override Dictionary<uint, BJCONBOLNOE> BMFADILOAIE
+	{
+		get
+		{
+			return OJJEOFIIEOH;
+		}
+		set
+		{
+			OJJEOFIIEOH = value;
+		}
+	}
+
+	protected override Dictionary<uint, BJCONBOLNOE> KLMNPILLICC
+	{
+		get
+		{
+			return FHKPFLMAFCI;
+		}
+		set
+		{
+			FHKPFLMAFCI = value;
+		}
+	}
+
+	protected override Dictionary<JIOLBPBKNIG, BJCONBOLNOE> KJLJEFCPKEF
+	{
+		get
+		{
+			return DKECKCBGCAA;
+		}
+		set
+		{
+			DKECKCBGCAA = value;
+		}
+	}
+
+	protected override Dictionary<uint, List<BJCONBOLNOE>> LEMOLMPNLJH
+	{
+		get
+		{
+			return LOGFLJICBDK;
+		}
+		set
+		{
+			LOGFLJICBDK = value;
+		}
+	}
+
+	protected override Dictionary<uint, JNBCJCLLOFI> APIDNGCKOAA
+	{
+		get
+		{
+			return JOCBBCFJGGL;
+		}
+		set
+		{
+			JOCBBCFJGGL = value;
+		}
+	}
+
+	protected void KDDHKNKGMEJ(in MMDEJONBBJI PDCPNKDPBCB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(in PDCPNKDPBCB.NDLNINNCHLP, MLJAAIOBKGA);
+		Dictionary<long, BJCONBOLNOE> nKKIPJBGECA = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<long, BJCONBOLNOE>, long, BJCONBOLNOE>(PDCPNKDPBCB.NKKIPJBGECA);
+		NKKIPJBGECA = nKKIPJBGECA;
+		Dictionary<long, BJCONBOLNOE> cGHOOGPIGAJ = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<long, BJCONBOLNOE>, long, BJCONBOLNOE>(PDCPNKDPBCB.CGHOOGPIGAJ);
+		CGHOOGPIGAJ = cGHOOGPIGAJ;
+		Dictionary<int, OGLGGHCHOLG> dictionary = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<int, OGLGGHCHOLG>, int, OGLGGHCHOLG>(PDCPNKDPBCB.EKOJIGPDLIL, DNHLBKCLKLM: true);
+		Dictionary<int, List<EKCFANBOHEA>> dictionary2 = null;
+		if (dictionary != null)
+		{
+			dictionary2 = new Dictionary<int, List<EKCFANBOHEA>>();
+			foreach (KeyValuePair<int, OGLGGHCHOLG> item in dictionary)
+			{
+				List<EKCFANBOHEA> value = MLJAAIOBKGA.HMAHCAJJIFG<List<EKCFANBOHEA>, EKCFANBOHEA>(item.Value);
+				dictionary2.Add(item.Key, value);
+			}
+		}
+		EKOJIGPDLIL = dictionary2;
+		Dictionary<uint, BJCONBOLNOE> oJJEOFIIEOH = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, BJCONBOLNOE>, uint, BJCONBOLNOE>(PDCPNKDPBCB.OJJEOFIIEOH);
+		OJJEOFIIEOH = oJJEOFIIEOH;
+		Dictionary<uint, BJCONBOLNOE> fHKPFLMAFCI = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, BJCONBOLNOE>, uint, BJCONBOLNOE>(PDCPNKDPBCB.FHKPFLMAFCI);
+		FHKPFLMAFCI = fHKPFLMAFCI;
+		Dictionary<JIOLBPBKNIG, BJCONBOLNOE> dKECKCBGCAA = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<JIOLBPBKNIG, BJCONBOLNOE>, JIOLBPBKNIG, BJCONBOLNOE>(PDCPNKDPBCB.DKECKCBGCAA);
+		DKECKCBGCAA = dKECKCBGCAA;
+		Dictionary<uint, OGLGGHCHOLG> dictionary3 = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, OGLGGHCHOLG>, uint, OGLGGHCHOLG>(PDCPNKDPBCB.LOGFLJICBDK, DNHLBKCLKLM: true);
+		Dictionary<uint, List<BJCONBOLNOE>> dictionary4 = null;
+		if (dictionary3 != null)
+		{
+			dictionary4 = new Dictionary<uint, List<BJCONBOLNOE>>();
+			foreach (KeyValuePair<uint, OGLGGHCHOLG> item2 in dictionary3)
+			{
+				List<BJCONBOLNOE> value2 = MLJAAIOBKGA.HMAHCAJJIFG<List<BJCONBOLNOE>, BJCONBOLNOE>(item2.Value);
+				dictionary4.Add(item2.Key, value2);
+			}
+		}
+		LOGFLJICBDK = dictionary4;
+		Dictionary<uint, JNBCJCLLOFI> jOCBBCFJGGL = MLJAAIOBKGA.KPDIFGAPCPB<Dictionary<uint, JNBCJCLLOFI>, uint, JNBCJCLLOFI>(PDCPNKDPBCB.JOCBBCFJGGL);
+		JOCBBCFJGGL = jOCBBCFJGGL;
+	}
+
+	public new virtual void APPDBDPPKNO(DIAOJFJKICD HNHBCCDGDDP)
+	{
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<long, BJCONBOLNOE>, long, BJCONBOLNOE>(NKKIPJBGECA);
+		NKKIPJBGECA = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<long, BJCONBOLNOE>, long, BJCONBOLNOE>(CGHOOGPIGAJ);
+		CGHOOGPIGAJ = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<int, List<EKCFANBOHEA>>, int, List<EKCFANBOHEA>>(EKOJIGPDLIL);
+		EKOJIGPDLIL = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, BJCONBOLNOE>, uint, BJCONBOLNOE>(OJJEOFIIEOH);
+		OJJEOFIIEOH = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, BJCONBOLNOE>, uint, BJCONBOLNOE>(FHKPFLMAFCI);
+		FHKPFLMAFCI = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<JIOLBPBKNIG, BJCONBOLNOE>, JIOLBPBKNIG, BJCONBOLNOE>(DKECKCBGCAA);
+		DKECKCBGCAA = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, List<BJCONBOLNOE>>, uint, List<BJCONBOLNOE>>(LOGFLJICBDK);
+		LOGFLJICBDK = null;
+		HNHBCCDGDDP.POKFADCPIHE<Dictionary<uint, JNBCJCLLOFI>, uint, JNBCJCLLOFI>(JOCBBCFJGGL);
+		JOCBBCFJGGL = null;
+	}
+
+	public override void AOKHNOKFMIC(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		OGLGGHCHOLG oGLGGHCHOLG = MLJAAIOBKGA.FEJLDANENEL(this);
+		if (!MLJAAIOBKGA.MCIPEJLHPDO(oGLGGHCHOLG))
+		{
+			MLJAAIOBKGA.ANPFMEEMPGP(oGLGGHCHOLG);
+			MLJAAIOBKGA.EJMFOJMDFAI(oGLGGHCHOLG, MEFOJOIOEHB(MLJAAIOBKGA));
+			MLJAAIOBKGA.HDLHCJPMEMA(oGLGGHCHOLG);
+		}
+	}
+
+	public MMDEJONBBJI MEFOJOIOEHB(EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		MMDEJONBBJI result = new MMDEJONBBJI
+		{
+			NDLNINNCHLP = ONHANBNKLAP(MLJAAIOBKGA),
+			NKKIPJBGECA = MLJAAIOBKGA.LCFLIKEAFNJ(NKKIPJBGECA),
+			CGHOOGPIGAJ = MLJAAIOBKGA.LCFLIKEAFNJ(CGHOOGPIGAJ),
+			EKOJIGPDLIL = MLJAAIOBKGA.LCFLIKEAFNJ(EKOJIGPDLIL)
+		};
+		if (EKOJIGPDLIL != null)
+		{
+			foreach (KeyValuePair<int, List<EKCFANBOHEA>> item in EKOJIGPDLIL)
+			{
+				MLJAAIOBKGA.JFMHLCOKBOA(item.Value);
+			}
+		}
+		result.OJJEOFIIEOH = MLJAAIOBKGA.LCFLIKEAFNJ(OJJEOFIIEOH);
+		result.FHKPFLMAFCI = MLJAAIOBKGA.LCFLIKEAFNJ(FHKPFLMAFCI);
+		result.DKECKCBGCAA = MLJAAIOBKGA.LCFLIKEAFNJ(DKECKCBGCAA);
+		result.LOGFLJICBDK = MLJAAIOBKGA.LCFLIKEAFNJ(LOGFLJICBDK);
+		if (LOGFLJICBDK != null)
+		{
+			foreach (KeyValuePair<uint, List<BJCONBOLNOE>> item2 in LOGFLJICBDK)
+			{
+				MLJAAIOBKGA.JFMHLCOKBOA(item2.Value);
+			}
+		}
+		result.JOCBBCFJGGL = MLJAAIOBKGA.LCFLIKEAFNJ(JOCBBCFJGGL);
+		return result;
+	}
+
+	public override void DCJHOMEMMIE(OGLGGHCHOLG ICHKEFEMKFB, EEOOCJKKFLF MLJAAIOBKGA)
+	{
+		KDDHKNKGMEJ(MLJAAIOBKGA.DIIELFEDCEA<MMDEJONBBJI>(ICHKEFEMKFB), MLJAAIOBKGA);
+	}
+}

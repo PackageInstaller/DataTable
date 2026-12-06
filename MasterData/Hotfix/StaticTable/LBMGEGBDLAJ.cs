@@ -1,0 +1,4 @@
+public interface LBMGEGBDLAJ
+{
+	void LPGHBBNLIFA(HOOKCBGHHLC LKALAAJENMF);
+}

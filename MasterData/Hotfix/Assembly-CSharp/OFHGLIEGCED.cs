@@ -1,0 +1,13 @@
+public class OFHGLIEGCED : OJGDKOKJOID
+{
+	public readonly bool DOPNDNCHIAB;
+
+	public readonly bool CEKCFEEBNHC;
+
+	public OFHGLIEGCED(FOLIEOFGDCF EHOLHANNPBI, bool DOPNDNCHIAB, bool CEKCFEEBNHC)
+		: base(EHOLHANNPBI, 0L)
+	{
+		this.DOPNDNCHIAB = DOPNDNCHIAB;
+		this.CEKCFEEBNHC = CEKCFEEBNHC;
+	}
+}

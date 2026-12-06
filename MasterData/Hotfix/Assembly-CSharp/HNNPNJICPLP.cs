@@ -1,0 +1,22 @@
+using System;
+
+public interface HNNPNJICPLP
+{
+	CCDCOAOOJIJ BHHGAOODPKH { get; }
+
+	void PGOBNPCMNHA();
+
+	void DEOLKPJOOIJ();
+
+	void KBIEPEIGKDF();
+
+	bool DGFCIHCNDKP();
+
+	Type CKDHEAJMPMI();
+
+	void HINHCKAMEEG(ICIFKLCECDC JMPFMEIHELG);
+
+	void Start(CCDCOAOOJIJ ICHDKNBPALH);
+
+	void GCOIBHGFMOC();
+}

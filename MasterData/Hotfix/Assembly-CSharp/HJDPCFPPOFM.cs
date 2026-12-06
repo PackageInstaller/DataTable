@@ -1,0 +1,7 @@
+public enum HJDPCFPPOFM
+{
+	eNOTOSANSHANS_Bold = 1,
+	eNOTOSANSHANS_MEDIUM,
+	eDIN2014_Bold,
+	eNum
+}

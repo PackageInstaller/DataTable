@@ -1,0 +1,117 @@
+using System;
+
+public readonly struct NJMGDMPDEMC
+{
+	public readonly uint ECFJNJHLJDG;
+
+	public readonly uint OLCCKIFEKOG;
+
+	public readonly uint OMLJOLDNBOE;
+
+	public readonly uint HNBJJPJADNN;
+
+	public readonly uint IBGCHMGGFEA;
+
+	public bool CPLCHCNAOLE(uint IMBDBDFDNLH)
+	{
+		if (IMBDBDFDNLH.CompareTo(OLCCKIFEKOG) > 0)
+		{
+			return ECFJNJHLJDG.CompareTo(IMBDBDFDNLH) > 0;
+		}
+		return false;
+	}
+
+	public NJMGDMPDEMC(uint AHODKMPDNEP, uint HIDMHKCBMGC)
+	{
+		ECFJNJHLJDG = HIDMHKCBMGC;
+		OLCCKIFEKOG = AHODKMPDNEP;
+		OMLJOLDNBOE = 0u;
+		HNBJJPJADNN = 0u;
+		IBGCHMGGFEA = 0u;
+	}
+
+	public NJMGDMPDEMC(uint AHODKMPDNEP, uint HIDMHKCBMGC, uint JJHIEGJDPCP)
+	{
+		ECFJNJHLJDG = HIDMHKCBMGC;
+		OLCCKIFEKOG = AHODKMPDNEP;
+		OMLJOLDNBOE = JJHIEGJDPCP;
+		HNBJJPJADNN = 0u;
+		IBGCHMGGFEA = 0u;
+	}
+
+	public bool JJLIMNCMBEC(uint IMBDBDFDNLH)
+	{
+		if (IMBDBDFDNLH.CompareTo(OLCCKIFEKOG) > 0)
+		{
+			return ECFJNJHLJDG.CompareTo(IMBDBDFDNLH) >= 0;
+		}
+		return false;
+	}
+
+	public NJMGDMPDEMC(uint AHODKMPDNEP, uint HIDMHKCBMGC, uint JJHIEGJDPCP, uint ECJGHMGPDPK, uint MMCCMABLKAG)
+	{
+		ECFJNJHLJDG = HIDMHKCBMGC;
+		OLCCKIFEKOG = AHODKMPDNEP;
+		OMLJOLDNBOE = JJHIEGJDPCP;
+		IBGCHMGGFEA = MMCCMABLKAG;
+		HNBJJPJADNN = ECJGHMGPDPK;
+	}
+
+	public NJMGDMPDEMC(uint AHODKMPDNEP, uint HIDMHKCBMGC, uint JJHIEGJDPCP, uint ECJGHMGPDPK)
+	{
+		ECFJNJHLJDG = HIDMHKCBMGC;
+		OLCCKIFEKOG = AHODKMPDNEP;
+		OMLJOLDNBOE = JJHIEGJDPCP;
+		HNBJJPJADNN = ECJGHMGPDPK;
+		IBGCHMGGFEA = 0u;
+	}
+
+	public void GECLJNMENNO(out uint AHODKMPDNEP, out uint HIDMHKCBMGC)
+	{
+		AHODKMPDNEP = OLCCKIFEKOG;
+		HIDMHKCBMGC = ECFJNJHLJDG;
+	}
+
+	public NJMGDMPDEMC(string BLBAOLKJKLI, char NKJBDMKINDN = ',')
+	{
+		string[] array = BLBAOLKJKLI.Split(NKJBDMKINDN);
+		OLCCKIFEKOG = (uint)Convert.ChangeType(array[0], typeof(uint));
+		ECFJNJHLJDG = (uint)Convert.ChangeType(array[1], typeof(uint));
+		OMLJOLDNBOE = 0u;
+		HNBJJPJADNN = 0u;
+		IBGCHMGGFEA = 0u;
+	}
+
+	public void GECLJNMENNO(out uint AHODKMPDNEP, out uint HIDMHKCBMGC, out uint JJHIEGJDPCP)
+	{
+		JJHIEGJDPCP = OMLJOLDNBOE;
+		AHODKMPDNEP = OLCCKIFEKOG;
+		HIDMHKCBMGC = ECFJNJHLJDG;
+	}
+
+	public void GECLJNMENNO(out uint AHODKMPDNEP, out uint HIDMHKCBMGC, out uint JJHIEGJDPCP, out uint PABLLDDJFPL)
+	{
+		JJHIEGJDPCP = OMLJOLDNBOE;
+		AHODKMPDNEP = OLCCKIFEKOG;
+		HIDMHKCBMGC = ECFJNJHLJDG;
+		PABLLDDJFPL = HNBJJPJADNN;
+	}
+
+	public bool OPLFHJIPBEE(uint IMBDBDFDNLH)
+	{
+		if (IMBDBDFDNLH.CompareTo(OLCCKIFEKOG) >= 0)
+		{
+			return ECFJNJHLJDG.CompareTo(IMBDBDFDNLH) > 0;
+		}
+		return false;
+	}
+
+	public bool LJIOKONIOJB(uint IMBDBDFDNLH)
+	{
+		if (IMBDBDFDNLH.CompareTo(OLCCKIFEKOG) >= 0)
+		{
+			return ECFJNJHLJDG.CompareTo(IMBDBDFDNLH) >= 0;
+		}
+		return false;
+	}
+}

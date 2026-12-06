@@ -1,0 +1,8 @@
+using System.Collections.Generic;
+
+public interface BFHJEDBHODL : GBGKODMIKAO, KFINOEEEPJJ, CIIEOGNMMGP, ODNDGNACLCE
+{
+	Dictionary<StageSide, OHLJACBFFMJ> GIOKHMJOOPM { get; }
+
+	void HLCIJAMNDNI(int ECPLMNIMDGH, bool DKCEDKKJCEL, uint GHOANJEJADK, int MNKKAIGENCD, uint CLJAGNNBCDP, bool KCICHNHNIBB);
+}

@@ -1,0 +1,86 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class BHAIOPKJGOL
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text DCLHIBHKHKB;
+
+	private Text BOJBMFKGDHI;
+
+	private RectTransform NNLNKJELOHN;
+
+	private Image FGHEOGHHEBO;
+
+	private Animator AFIEHGNBCNK;
+
+	private Text GLLBONAPAIB;
+
+	private RectTransform CIOAKNICNGF;
+
+	private RectTransform ODDAPEMABAE;
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void GJAMHFOGFNA(bool KGLHBNLBMMA)
+	{
+		CIOAKNICNGF.KJKHOEOBEPE(KGLHBNLBMMA);
+		if (AFIEHGNBCNK != null)
+		{
+			AFIEHGNBCNK.SetBool("New", KGLHBNLBMMA);
+		}
+	}
+
+	public void MHEEICBDOEE()
+	{
+		if (IIOABMACGMK != null)
+		{
+			Object.Destroy(IIOABMACGMK.gameObject);
+		}
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		DCLHIBHKHKB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Name");
+		BOJBMFKGDHI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_LvBefore");
+		NNLNKJELOHN = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_NumRight");
+		FGHEOGHHEBO = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_ImgArrow");
+		AFIEHGNBCNK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_ESPropsInfoAttributeItem");
+		GLLBONAPAIB = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_LvAfter");
+		CIOAKNICNGF = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_TextNew");
+		ODDAPEMABAE = EBPOFLJGDIC.GMBACJEEACH<RectTransform>("mTrans_GrpNum");
+	}
+
+	public BHAIOPKJGOL(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+
+	public void PKBKGFGNFBL(HLHNPKHPMED GLPCPDGIGML, EBOAPJKHDLL GGACIOJMJKF, bool FKKGLHBOJOK = false)
+	{
+		if (GLPCPDGIGML == null)
+		{
+			return;
+		}
+		ODDAPEMABAE.KJKHOEOBEPE(JLDANEKNAAH: false);
+		GJAMHFOGFNA(KGLHBNLBMMA: false);
+		HHLADDBPHEK kKDCDMHAMKF = (FKKGLHBOJOK ? HHLADDBPHEK.CurrentOnly : HHLADDBPHEK.Preview);
+		if (PDJCJKCBEOC.KJDBAKIFPLE(GLPCPDGIGML, GGACIOJMJKF, kKDCDMHAMKF, out var IFMGBIGDENN))
+		{
+			PDJCJKCBEOC.CPINBFGMJBH(IFMGBIGDENN, DCLHIBHKHKB, BOJBMFKGDHI, GLLBONAPAIB, ODDAPEMABAE, GJAMHFOGFNA);
+			if (FKKGLHBOJOK && GLLBONAPAIB != null)
+			{
+				GLLBONAPAIB.color = BOJBMFKGDHI.color;
+			}
+		}
+	}
+}

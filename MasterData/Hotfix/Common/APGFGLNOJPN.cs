@@ -1,0 +1,4 @@
+public struct APGFGLNOJPN
+{
+	public KBCBNMONHHK NDLNINNCHLP;
+}

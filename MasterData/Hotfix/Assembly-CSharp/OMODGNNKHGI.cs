@@ -1,0 +1,36 @@
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class OMODGNNKHGI
+{
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ODBKPPCJABF;
+
+	private Animator EOBHELMIIEL;
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ODBKPPCJABF = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Tips");
+		EOBHELMIIEL = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator");
+	}
+
+	public void PKBKGFGNFBL(GFDHNEMDHEP DMLAAAJAFLL)
+	{
+		if (DMLAAAJAFLL.LHDBHFGNLEJ == OHPJJGCICCD.TextDes)
+		{
+			ODBKPPCJABF.text = HOMJKCMHFCE.OEFJKLGKDEC((int)DMLAAAJAFLL.MOMEFAKPFBL);
+		}
+		EOBHELMIIEL?.SetBool("Bool", DMLAAAJAFLL.BHGPMKAELMK);
+	}
+
+	public OMODGNNKHGI(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+	}
+}

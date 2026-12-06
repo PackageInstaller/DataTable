@@ -1,0 +1,62 @@
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.Playables;
+
+public class ODOLFDHCABB : PlayableBehaviour
+{
+	public bool DLJMNOFADCJ;
+
+	public string GHBMKFEGKHB;
+
+	public bool CLPGONPNHKP;
+
+	public int NHGCACJKGEC;
+
+	public bool LMMAHNBNLCA;
+
+	public bool PGNKHAHKBGE;
+
+	public string BAFOEPPJJFH;
+
+	public bool PKPMHNIJLGG;
+
+	public string LOLPLIPAJKL;
+
+	private bool PFJJHPBDKLG;
+
+	public override void OnBehaviourPlay(Playable GJIMKFDJNAL, FrameData CBJNHMPKKCN)
+	{
+		if (!Application.isPlaying || PFJJHPBDKLG)
+		{
+			return;
+		}
+		PFJJHPBDKLG = true;
+		LIHKKCJNFNI lIHKKCJNFNI = Singleton<HAMNFKMOPPG>.Instance.MHEANADOCDM(NHGCACJKGEC);
+		if (lIHKKCJNFNI is MNLCOEFAPKJ { JILALONNJLE: GCDEMCOHMAH gCDEMCOHMAH, EBIOPCOGKMC: var eBIOPCOGKMC } mNLCOEFAPKJ)
+		{
+			OOEDOMCFFAM oKOHJMONMDH = eBIOPCOGKMC?.JKBFIAPPDKF;
+			Singleton<HAMNFKMOPPG>.Instance?.ONOFPFEGHME(NHGCACJKGEC);
+			double MKLGCENPBKL;
+			if (DLJMNOFADCJ)
+			{
+				gCDEMCOHMAH.MBKEILJHHEO(BAFOEPPJJFH, new PMOFCMNLOIB(CLPGONPNHKP, 1f, FPJBLDHPOOJ: false, null, lIHKKCJNFNI.PKOJJGANFBH), out MKLGCENPBKL);
+			}
+			else if (PKPMHNIJLGG)
+			{
+				gCDEMCOHMAH.NODIIOAHHJP(LOLPLIPAJKL, new PMOFCMNLOIB(CLPGONPNHKP, 1f, FPJBLDHPOOJ: false, null, lIHKKCJNFNI.PKOJJGANFBH), out MKLGCENPBKL);
+			}
+			else
+			{
+				gCDEMCOHMAH.PADJHECFOCO(oKOHJMONMDH, GHBMKFEGKHB, new PMOFCMNLOIB(CLPGONPNHKP, 1f, LMMAHNBNLCA, mNLCOEFAPKJ.JPIAPKLDCLH, lIHKKCJNFNI.PKOJJGANFBH, PGNKHAHKBGE), out var _);
+			}
+		}
+	}
+
+	public override void OnBehaviourPause(Playable GJIMKFDJNAL, FrameData CBJNHMPKKCN)
+	{
+		if (Application.isPlaying && PFJJHPBDKLG && CBJNHMPKKCN.effectivePlayState != PlayState.Playing && LMMAHNBNLCA && Singleton<HAMNFKMOPPG>.Instance.MHEANADOCDM(NHGCACJKGEC) is MNLCOEFAPKJ { JILALONNJLE: GCDEMCOHMAH gCDEMCOHMAH })
+		{
+			gCDEMCOHMAH.BBKMBALAPPA();
+		}
+	}
+}

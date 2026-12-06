@@ -1,0 +1,4 @@
+public struct PIDIGEPHLBJ
+{
+	public EJGHFMGABIA NDLNINNCHLP;
+}

@@ -1,0 +1,149 @@
+using System.Collections.Generic;
+using CommonFrameWork;
+using DarkSpace;
+using GF2.Message;
+using UnityEngine;
+
+public class NKDJJMGAOHH : KJHCBGLKHPJ, IAOOPEPOJDO, HJMBKBNJAML
+{
+	private readonly List<GBBPDECDOOP> HGDPEKNAFGJ = new List<GBBPDECDOOP>();
+
+	private HEBCIGFNFDA BILHOKFJPFB;
+
+	private HEBCIGFNFDA CHNMGCPLJAO;
+
+	private HEBCIGFNFDA LHIEMCFBLFM;
+
+	private const float FEJMCIIBLIL = 0.02f;
+
+	private void OMDHAELCMPN()
+	{
+		string iPHKEPIABKB = "Assets/ArtsResource/Effect/Effect_sum/scene_darkzone/CarPointLineNumber.prefab";
+		LHIEMCFBLFM = new HEBCIGFNFDA(iPHKEPIABKB, PDGFKHGAFPH, BNGFCOCOOMJ: false);
+		LHIEMCFBLFM.CBBBACEDFIK();
+	}
+
+	public void BLNGDIDJHKD(bool ECACABAAFDJ)
+	{
+		LHIEMCFBLFM?.PCBBFPHFMNJ(ECACABAAFDJ);
+	}
+
+	private void NHNOEGDIKEM()
+	{
+		AEJCGNPMFAO kOAKOLGDPAL = DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.KOAKOLGDPAL;
+		string iPHKEPIABKB = "Assets/ArtsResource/Effect/Effect_sum/scene_darkzone/dz_line_circle.prefab";
+		List<IJEMNMAAECG.PAODPBGIJHF.FGMOCDJJDHA> list = new List<IJEMNMAAECG.PAODPBGIJHF.FGMOCDJJDHA>();
+		list.AddRange(kOAKOLGDPAL.KPNGOLPJMBL.HIHNBFEPBGL);
+		list.AddRange(kOAKOLGDPAL.KPNGOLPJMBL.NPIHHDIACMF);
+		foreach (IJEMNMAAECG.PAODPBGIJHF.FGMOCDJJDHA item in list)
+		{
+			GBBPDECDOOP gBBPDECDOOP = new GBBPDECDOOP(iPHKEPIABKB, item.BJHIGAPDGBP, GBPDMIAKLEP);
+			gBBPDECDOOP.CBBBACEDFIK();
+			HGDPEKNAFGJ?.Add(gBBPDECDOOP);
+		}
+	}
+
+	private void JOLHEEJALFC(DNJBEJGCEKM DKMPBDOFJNA)
+	{
+		if (DMAIBPDOCDD.BNNAOFANOEO.HOEMBIBGEPF != NODFEJPDEFA.DzRogue)
+		{
+			return;
+		}
+		BILHOKFJPFB?.BACGNJEFFDB();
+		CHNMGCPLJAO?.BACGNJEFFDB();
+		LHIEMCFBLFM?.BACGNJEFFDB();
+		foreach (GBBPDECDOOP item in HGDPEKNAFGJ)
+		{
+			item?.BACGNJEFFDB();
+		}
+	}
+
+	public void PMJGEMOPFGI(ref JHBBJCFBLBE IPGDKGJKDNO)
+	{
+		GNGCBBDALLC fJLCJIEGCKC = IPGDKGJKDNO.FJLCJIEGCKC;
+		if (fJLCJIEGCKC == GNGCBBDALLC.CarPointSelectPath)
+		{
+			CHNMGCPLJAO?.PCBBFPHFMNJ(!KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC));
+			BILHOKFJPFB?.PCBBFPHFMNJ(KBCCFPEPHBO.MEKONCAOKFG(IPGDKGJKDNO.BGHNGDJOPPC));
+		}
+	}
+
+	public override void Init()
+	{
+		Singleton<MessageSystemEx>.Instance.AddListener(2000045u, JOLHEEJALFC);
+	}
+
+	private void GBPDMIAKLEP(GBBPDECDOOP DAELCDDGJNM)
+	{
+		if (!DAELCDDGJNM.MPLBMOBPADA(out var BPNAMLNEDMJ))
+		{
+			BPNAMLNEDMJ.transform.SetParent(DarkGameRoot.Ins.DecoRoot.transform);
+			float y = DMAIBPDOCDD.JOFCDBFLMNO.CMDBLAMBGPC.GPIJGFCBHLF(DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.KOAKOLGDPAL, DAELCDDGJNM.EILOIEHMOBA);
+			Vector3 position = DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.IOJGNANLEHK + new Vector3(0f, 0.02f, 0f);
+			BPNAMLNEDMJ.transform.localScale = Vector3.one;
+			BPNAMLNEDMJ.transform.SetPositionAndRotation(position, Quaternion.Euler(new Vector3(0f, y, 0f)));
+		}
+	}
+
+	public void LBDLCCAFBDM(IKDBLFHJGFF IMKMEEMFBJP)
+	{
+		foreach (GBBPDECDOOP item in HGDPEKNAFGJ)
+		{
+			item.BACGNJEFFDB();
+		}
+		BILHOKFJPFB?.BACGNJEFFDB();
+		CHNMGCPLJAO?.BACGNJEFFDB();
+		LHIEMCFBLFM?.BACGNJEFFDB();
+	}
+
+	private void PDGFKHGAFPH(GameObject LLJMDMEOLKJ)
+	{
+		Vector3 position = DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.IOJGNANLEHK + Vector3.up * 0.02f;
+		LLJMDMEOLKJ.transform.position = position;
+		LLJMDMEOLKJ.transform.localScale = Vector3.one;
+		LLJMDMEOLKJ.GetComponent<DzCarPointPathNumberMono>().KEOGBGJAECA(DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.KOAKOLGDPAL, DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.ABHGOMNMEBF());
+	}
+
+	private void MOBJJINCAOO()
+	{
+		string iPHKEPIABKB = "Assets/ArtsResource/Effect/Effect_sum/scene_darkzone/dz_dio_Booster_02_03.prefab";
+		CHNMGCPLJAO = new HEBCIGFNFDA(iPHKEPIABKB, BHAELHNNBGC);
+		CHNMGCPLJAO.CBBBACEDFIK();
+		string iPHKEPIABKB2 = "Assets/ArtsResource/Effect/Effect_sum/scene_darkzone/dz_dio_Booster_0621.prefab";
+		BILHOKFJPFB = new HEBCIGFNFDA(iPHKEPIABKB2, BHAELHNNBGC, BNGFCOCOOMJ: false);
+		BILHOKFJPFB.CBBBACEDFIK();
+	}
+
+	public override void Destroy()
+	{
+		HGDPEKNAFGJ.Clear();
+		BILHOKFJPFB = null;
+		CHNMGCPLJAO = null;
+		LHIEMCFBLFM = null;
+		Singleton<MessageSystemEx>.Instance.RemoveListener(2000045u, JOLHEEJALFC);
+	}
+
+	public void HKNEPIEJNNK(IKDBLFHJGFF IMKMEEMFBJP)
+	{
+		if (!DMAIBPDOCDD.DBHMFICPLEC.FPIOIHDBDNE.IJPBNGKKNBN(JDHFEOIGKOI.DzBattleOverFail))
+		{
+			bool flag = DIMLPEDMIBI.MAOHHLJACDI.CNOBGOCOIDG.ABHGOMNMEBF().Count >= 2;
+			MOBJJINCAOO();
+			if (flag || LKPKEOCIFAI.FNDKCHDODEH.BFJOHGECIDP == 1)
+			{
+				NHNOEGDIKEM();
+			}
+			if (flag)
+			{
+				OMDHAELCMPN();
+			}
+		}
+	}
+
+	private void BHAELHNNBGC(GameObject LLJMDMEOLKJ)
+	{
+		LLJMDMEOLKJ.transform.SetParent(DIMLPEDMIBI.FMFKPIGFEJD);
+		LLJMDMEOLKJ.transform.localPosition = Vector3.zero;
+		LLJMDMEOLKJ.transform.localScale = Vector3.one;
+	}
+}

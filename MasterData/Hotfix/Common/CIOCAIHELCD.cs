@@ -1,0 +1,6 @@
+public struct CIOCAIHELCD
+{
+	public OOLEAKJDHNL NDLNINNCHLP;
+
+	public OGLGGHCHOLG PFKENCIONPL;
+}

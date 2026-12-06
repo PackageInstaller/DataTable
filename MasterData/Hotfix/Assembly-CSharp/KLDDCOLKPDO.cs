@@ -1,0 +1,18 @@
+using System;
+
+public interface KLDDCOLKPDO
+{
+	AOHIDBHLLJC PGCPEMEDFHF { get; }
+
+	bool HHDHKACBPJN { get; }
+
+	bool JGPFGEPBHFO { get; }
+
+	void DPKIFEBIKEK(NKLPIPAEHCL LHKIBIICEFP, Action JDLCKJFPOEO);
+
+	bool LCNHONFJENJ(NKLPIPAEHCL LHKIBIICEFP);
+
+	void HDMKMLKGCML();
+
+	void CIHOBLAFLGL();
+}

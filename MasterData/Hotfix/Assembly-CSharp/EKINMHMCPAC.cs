@@ -1,0 +1,87 @@
+using System;
+using CommonFrameWork;
+using UnityEngine;
+using UnityEngine.UI;
+using XLua.LuaUiBind;
+
+public class EKINMHMCPAC
+{
+	private uint LKJGADKBJFL;
+
+	private bool NJPDNNMEPIL;
+
+	private Action<EKINMHMCPAC> NLIPAOBFHFN;
+
+	public Transform IIOABMACGMK;
+
+	private LuaBindingNew EBPOFLJGDIC;
+
+	private Text ALECGJNLLNK;
+
+	private Text MDPHBEDHNFI;
+
+	private Text MIFDJNKHAEC;
+
+	private GFButton LFCEJKIJOEC;
+
+	private Image NIOMKCGHMCM;
+
+	private Animator KNLOEPNJDIK;
+
+	public void PKBKGFGNFBL(HOALBBIDICP AMMIMNMLBLG, Action<EKINMHMCPAC> NLIPAOBFHFN)
+	{
+		LKJGADKBJFL = AMMIMNMLBLG.BJHIGAPDGBP;
+		HNOIJIAPLAD dataById = LKPKEOCIFAI.KDDGNMEDEIO.GetDataById(AMMIMNMLBLG.GICFPAGICGE);
+		if (dataById != null)
+		{
+			ALECGJNLLNK.text = $"0{LKJGADKBJFL % 10}";
+			MDPHBEDHNFI.text = JPKBLHJDOAI.MEKONCAOKFG(dataById.MOLMKCBPIAH);
+			string text = string.Format(HOMJKCMHFCE.OEFJKLGKDEC(560035), Singleton<LMKIDGKIIJK>.Instance.MPPHKMCJMAF(LKJGADKBJFL), Singleton<LMKIDGKIIJK>.Instance.KEMCBHIADKE(LKJGADKBJFL));
+			MIFDJNKHAEC.text = text;
+			NIOMKCGHMCM.sprite = APCFNMEIDEM.AFDBCCAENOM(AMMIMNMLBLG.EIBCBJCHNMN);
+			bool value = (NJPDNNMEPIL = Singleton<LMKIDGKIIJK>.Instance.IGEOKNILOCF(LKJGADKBJFL));
+			KNLOEPNJDIK.SetBool("Bool", value);
+		}
+		this.NLIPAOBFHFN = NLIPAOBFHFN;
+	}
+
+	public void MHEEICBDOEE()
+	{
+	}
+
+	public EKINMHMCPAC(Transform IIHMKDNGOAA)
+	{
+		CABFAEFNFJI(IIHMKDNGOAA);
+		MHCKECCEIAH.DCCGIKDBLPO(LFCEJKIJOEC).onClick = PDCMPJBAACP;
+	}
+
+	public void AGHHMENBCAK(bool IDJOLHPECMD)
+	{
+		IIOABMACGMK.gameObject.JMHGAPHAOEO(IDJOLHPECMD);
+	}
+
+	private void PDCMPJBAACP(GameObject PJIBLJBPEAO)
+	{
+		if (NJPDNNMEPIL)
+		{
+			Singleton<KOOODOBOGBA>.Instance.MOEEIJKEIHH(LODPNJFOIBN.UISimCombatMythicSeasonInfoPanel, LKJGADKBJFL);
+		}
+		else
+		{
+			PDOCNHDPILG.LMNJKPJOPIG(560036);
+		}
+		NLIPAOBFHFN?.Invoke(this);
+	}
+
+	private void CABFAEFNFJI(Transform IIHMKDNGOAA)
+	{
+		IIOABMACGMK = IIHMKDNGOAA;
+		EBPOFLJGDIC = IIHMKDNGOAA.GetComponent<LuaBindingNew>();
+		ALECGJNLLNK = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num");
+		MDPHBEDHNFI = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Title");
+		MIFDJNKHAEC = EBPOFLJGDIC.GMBACJEEACH<Text>("mText_Num_1");
+		LFCEJKIJOEC = EBPOFLJGDIC.GMBACJEEACH<GFButton>("mBtn_ChapterInfo");
+		NIOMKCGHMCM = EBPOFLJGDIC.GMBACJEEACH<Image>("mImg_Enemy");
+		KNLOEPNJDIK = EBPOFLJGDIC.GMBACJEEACH<Animator>("mAnimator_Root");
+	}
+}
