@@ -1,0 +1,88 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "pic":"长嘴怪鸟"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_738"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_763"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_8"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_764", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_765", "trigger":202, "type":0, "norepeat":0},{"key":"MessageStringKey_766", "trigger":203, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_767"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_767"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_767"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_768"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_769", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_770", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_771", "trigger":206, "type":0, "norepeat":0}]}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "pic":"艳彩发妖"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "pic":"艳彩发妖"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "pic":"艳彩发妖"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_768"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_772", "trigger":207, "type":0, "norepeat":0},{"key":"MessageStringKey_773", "trigger":208, "type":0, "norepeat":0},{"key":"MessageStringKey_774", "trigger":209, "type":0, "norepeat":0}]}
+
+[#TRIGGER]207
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_775"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]208
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_775"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]209
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_775"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_776"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_777"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_778"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_779"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_780"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_781"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":99}

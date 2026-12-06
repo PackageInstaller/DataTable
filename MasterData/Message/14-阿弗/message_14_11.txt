@@ -1,0 +1,94 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4419"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_468", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_4420", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4421"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4422"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4423"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4424"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4425"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4426"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4427"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4428"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4429"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4430"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_4431", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_4432", "trigger":204, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4433"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4434"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4435"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4436"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4437"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_622"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4438"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4439"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4440"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4441"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4442"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_4443", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_4444", "trigger":206, "type":0, "norepeat":0}]}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4445"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4446"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4447"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "emo":"鲨鲨哭"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_1264", "portrait":"阿弗_01", "context":"MessageStringKey_4448"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3831"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

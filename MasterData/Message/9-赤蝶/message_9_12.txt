@@ -1,0 +1,73 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_1240"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4259"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_4260", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_4261", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4262"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4263"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4264"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4265"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4266"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4267"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4268"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_10"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4269"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4270"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_4271", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_4272", "trigger":204, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_2638"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4273"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4274"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4275"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4276"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4277"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4278"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4279"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4280"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4281"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1194", "portrait":"赤蝶_01", "context":"MessageStringKey_4282"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4283"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#GOTO]{"trigger":99}

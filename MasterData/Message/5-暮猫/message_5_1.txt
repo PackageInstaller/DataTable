@@ -1,0 +1,83 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_362"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_363"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_364"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_365"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_366"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_367", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_368", "trigger":202, "type":0, "norepeat":0},{"key":"MessageStringKey_369", "trigger":203, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_370"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_371", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_372", "trigger":205, "type":0, "norepeat":0}]}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_373"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_374"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_375"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_10"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_376", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]205
+[#SYSTEM]{"context":"MessageStringKey_376", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_377"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_8"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_378"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_379"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#SYSTEM]{"context":"MessageStringKey_376", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_380"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_8"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_378"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_379"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_381"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_382"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_378"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_383"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_384"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_376", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_361", "portrait":"暮猫_01", "context":"MessageStringKey_385"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_386", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":99}

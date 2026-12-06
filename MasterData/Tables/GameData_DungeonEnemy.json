@@ -1,0 +1,772 @@
+[
+  {
+    "ID": 1,
+    "icon": "飞锤普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_1",
+    "_desc": [
+      "DungeonEnemy__desc1_1",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 2,
+    "icon": "黑矮星普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_2",
+    "_desc": [
+      "DungeonEnemy__desc1_2",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 3,
+    "icon": "飞锤精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_3",
+    "_desc": [
+      "DungeonEnemy__desc1_1",
+      "DungeonEnemy__desc2_2",
+      ""
+    ]
+  },
+  {
+    "ID": 4,
+    "icon": "黑矮星精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_4",
+    "_desc": [
+      "DungeonEnemy__desc1_2",
+      "DungeonEnemy__desc2_4",
+      ""
+    ]
+  },
+  {
+    "ID": 5,
+    "icon": "飞锤精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_5",
+    "_desc": [
+      "DungeonEnemy__desc1_1",
+      "DungeonEnemy__desc2_2",
+      ""
+    ]
+  },
+  {
+    "ID": 6,
+    "icon": "黑矮星精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_6",
+    "_desc": [
+      "DungeonEnemy__desc1_2",
+      "DungeonEnemy__desc2_4",
+      ""
+    ]
+  },
+  {
+    "ID": 7,
+    "icon": "缚失人普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_7",
+    "_desc": [
+      "DungeonEnemy__desc1_7",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 8,
+    "icon": "缚失人精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_8",
+    "_desc": [
+      "DungeonEnemy__desc1_8",
+      "DungeonEnemy__desc2_8",
+      "DungeonEnemy__desc3_8"
+    ]
+  },
+  {
+    "ID": 9,
+    "icon": "缚失人精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_9",
+    "_desc": [
+      "DungeonEnemy__desc1_8",
+      "DungeonEnemy__desc2_8",
+      "DungeonEnemy__desc3_8"
+    ]
+  },
+  {
+    "ID": 10,
+    "icon": "深渊鸟普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_10",
+    "_desc": [
+      "DungeonEnemy__desc1_3",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 11,
+    "icon": "深渊鸟精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_11",
+    "_desc": [
+      "DungeonEnemy__desc1_3",
+      "DungeonEnemy__desc2_5",
+      ""
+    ]
+  },
+  {
+    "ID": 12,
+    "icon": "深渊鸟守底",
+    "type": 4,
+    "_name": "DungeonEnemy__name_12",
+    "_desc": [
+      "DungeonEnemy__desc1_3",
+      "DungeonEnemy__desc2_5",
+      ""
+    ]
+  },
+  {
+    "ID": 13,
+    "icon": "失雨人普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_13",
+    "_desc": [
+      "DungeonEnemy__desc1_4",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 14,
+    "icon": "失雨人精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_14",
+    "_desc": [
+      "DungeonEnemy__desc1_4",
+      "DungeonEnemy__desc2_14",
+      ""
+    ]
+  },
+  {
+    "ID": 15,
+    "icon": "失雨人守底",
+    "type": 4,
+    "_name": "DungeonEnemy__name_15",
+    "_desc": [
+      "DungeonEnemy__desc1_4",
+      "DungeonEnemy__desc2_14",
+      ""
+    ]
+  },
+  {
+    "ID": 16,
+    "icon": "照匪普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_16",
+    "_desc": [
+      "DungeonEnemy__desc1_5",
+      "DungeonEnemy__desc2_7",
+      "DungeonEnemy__desc3_2"
+    ]
+  },
+  {
+    "ID": 17,
+    "icon": "照匪精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_17",
+    "_desc": [
+      "DungeonEnemy__desc1_5",
+      "DungeonEnemy__desc2_7",
+      "DungeonEnemy__desc3_2"
+    ]
+  },
+  {
+    "ID": 18,
+    "icon": "照匪精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_18",
+    "_desc": [
+      "DungeonEnemy__desc1_5",
+      "DungeonEnemy__desc2_7",
+      "DungeonEnemy__desc3_2"
+    ]
+  },
+  {
+    "ID": 19,
+    "icon": "捷特（喷溅）普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_19",
+    "_desc": [
+      "DungeonEnemy__desc1_6",
+      "DungeonEnemy__desc2_19",
+      ""
+    ]
+  },
+  {
+    "ID": 20,
+    "icon": "捷特（喷溅）精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_20",
+    "_desc": [
+      "DungeonEnemy__desc1_6",
+      "DungeonEnemy__desc2_20",
+      "DungeonEnemy__desc3_3"
+    ]
+  },
+  {
+    "ID": 21,
+    "icon": "捷特（喷溅）守底",
+    "type": 4,
+    "_name": "DungeonEnemy__name_21",
+    "_desc": [
+      "DungeonEnemy__desc1_6",
+      "DungeonEnemy__desc2_20",
+      "DungeonEnemy__desc3_3"
+    ]
+  },
+  {
+    "ID": 22,
+    "icon": "加速毒刺普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_22",
+    "_desc": [
+      "DungeonEnemy__desc1_22",
+      "DungeonEnemy__desc2_10",
+      ""
+    ]
+  },
+  {
+    "ID": 23,
+    "icon": "加速毒刺精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_23",
+    "_desc": [
+      "DungeonEnemy__desc1_22",
+      "DungeonEnemy__desc2_10",
+      "DungeonEnemy__desc3_4"
+    ]
+  },
+  {
+    "ID": 24,
+    "icon": "加速毒刺精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_24",
+    "_desc": [
+      "DungeonEnemy__desc1_22",
+      "DungeonEnemy__desc2_10",
+      ""
+    ]
+  },
+  {
+    "ID": 25,
+    "icon": "囚徒普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_25",
+    "_desc": [
+      "DungeonEnemy__desc1_25",
+      "DungeonEnemy__desc2_25",
+      ""
+    ]
+  },
+  {
+    "ID": 26,
+    "icon": "囚徒精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_26",
+    "_desc": [
+      "DungeonEnemy__desc1_25",
+      "DungeonEnemy__desc2_25",
+      ""
+    ]
+  },
+  {
+    "ID": 27,
+    "icon": "囚徒精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_27",
+    "_desc": [
+      "DungeonEnemy__desc1_25",
+      "DungeonEnemy__desc2_25",
+      ""
+    ]
+  },
+  {
+    "ID": 28,
+    "icon": "卡梅拉普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_28",
+    "_desc": [
+      "DungeonEnemy__desc1_28",
+      "DungeonEnemy__desc2_12",
+      ""
+    ]
+  },
+  {
+    "ID": 29,
+    "icon": "卡梅拉精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_29",
+    "_desc": [
+      "DungeonEnemy__desc1_28",
+      "DungeonEnemy__desc2_12",
+      "DungeonEnemy__desc3_5"
+    ]
+  },
+  {
+    "ID": 30,
+    "icon": "卡梅拉精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_30",
+    "_desc": [
+      "DungeonEnemy__desc1_28",
+      "DungeonEnemy__desc2_12",
+      "DungeonEnemy__desc3_5"
+    ]
+  },
+  {
+    "ID": 31,
+    "icon": "导疫兽普通",
+    "type": 2,
+    "_name": "DungeonEnemy__name_31",
+    "_desc": [
+      "DungeonEnemy__desc1_31",
+      "DungeonEnemy__desc2_13",
+      ""
+    ]
+  },
+  {
+    "ID": 32,
+    "icon": "导疫兽精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_32",
+    "_desc": [
+      "DungeonEnemy__desc1_31",
+      "DungeonEnemy__desc2_13",
+      "DungeonEnemy__desc3_32"
+    ]
+  },
+  {
+    "ID": 33,
+    "icon": "导疫兽精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_33",
+    "_desc": [
+      "DungeonEnemy__desc1_31",
+      "DungeonEnemy__desc2_13",
+      "DungeonEnemy__desc3_32"
+    ]
+  },
+  {
+    "ID": 34,
+    "icon": "盾卫精英",
+    "type": 3,
+    "_name": "DungeonEnemy__name_34",
+    "_desc": [
+      "DungeonEnemy__desc1_11",
+      "DungeonEnemy__desc2_34",
+      "DungeonEnemy__desc3_7"
+    ]
+  },
+  {
+    "ID": 35,
+    "icon": "盾卫精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_35",
+    "_desc": [
+      "DungeonEnemy__desc1_11",
+      "DungeonEnemy__desc2_34",
+      "DungeonEnemy__desc3_7"
+    ]
+  },
+  {
+    "ID": 36,
+    "icon": "boss_黄金公主",
+    "type": 4,
+    "_name": "DungeonEnemy__name_36",
+    "_desc": [
+      "DungeonEnemy__desc1_12",
+      "DungeonEnemy__desc2_15",
+      "DungeonEnemy__desc3_36"
+    ]
+  },
+  {
+    "ID": 37,
+    "icon": "boss_铁皮人约翰",
+    "type": 4,
+    "_name": "DungeonEnemy__name_37",
+    "_desc": [
+      "DungeonEnemy__desc1_37",
+      "DungeonEnemy__desc2_37",
+      "DungeonEnemy__desc3_37"
+    ]
+  },
+  {
+    "ID": 38,
+    "icon": "boss_小丑",
+    "type": 4,
+    "_name": "DungeonEnemy__name_38",
+    "_desc": [
+      "DungeonEnemy__desc1_14",
+      "DungeonEnemy__desc2_17",
+      "DungeonEnemy__desc3_10"
+    ]
+  },
+  {
+    "ID": 39,
+    "icon": "boss_陆航",
+    "type": 4,
+    "_name": "DungeonEnemy__name_39",
+    "_desc": [
+      "DungeonEnemy__desc1_15",
+      "DungeonEnemy__desc2_18",
+      "DungeonEnemy__desc3_11"
+    ]
+  },
+  {
+    "ID": 40,
+    "icon": "boss_爆轰客",
+    "type": 4,
+    "_name": "DungeonEnemy__name_40",
+    "_desc": [
+      "DungeonEnemy__desc1_40",
+      "DungeonEnemy__desc2_40",
+      "DungeonEnemy__desc3_12"
+    ]
+  },
+  {
+    "ID": 41,
+    "icon": "boss_利奥人形",
+    "type": 4,
+    "_name": "DungeonEnemy__name_41",
+    "_desc": [
+      "DungeonEnemy__desc1_17",
+      "DungeonEnemy__desc2_41",
+      "DungeonEnemy__desc3_13"
+    ]
+  },
+  {
+    "ID": 42,
+    "icon": "boss_利奥",
+    "type": 4,
+    "_name": "DungeonEnemy__name_41",
+    "_desc": [
+      "DungeonEnemy__desc1_18",
+      "DungeonEnemy__desc2_21",
+      "DungeonEnemy__desc3_14"
+    ]
+  },
+  {
+    "ID": 43,
+    "icon": "安东尼",
+    "type": 3,
+    "_name": "DungeonEnemy__name_43",
+    "_desc": [
+      "DungeonEnemy__desc1_43",
+      "DungeonEnemy__desc2_43",
+      "DungeonEnemy__desc3_15"
+    ]
+  },
+  {
+    "ID": 44,
+    "icon": "莫妮卡_冰",
+    "type": 3,
+    "_name": "DungeonEnemy__name_44",
+    "_desc": [
+      "DungeonEnemy__desc1_20",
+      "DungeonEnemy__desc2_23",
+      "DungeonEnemy__desc3_44"
+    ]
+  },
+  {
+    "ID": 100,
+    "icon": "boss_爆轰客",
+    "type": 4,
+    "_name": "DungeonEnemy__name_100",
+    "_desc": [
+      "DungeonEnemy__desc1_40",
+      "DungeonEnemy__desc2_40",
+      "DungeonEnemy__desc3_12"
+    ]
+  },
+  {
+    "ID": 101,
+    "icon": "boss_黄金公主",
+    "type": 4,
+    "_name": "DungeonEnemy__name_45",
+    "_desc": [
+      "DungeonEnemy__desc1_12",
+      "DungeonEnemy__desc2_15",
+      "DungeonEnemy__desc3_36"
+    ]
+  },
+  {
+    "ID": 102,
+    "icon": "boss_陆航",
+    "type": 4,
+    "_name": "DungeonEnemy__name_46",
+    "_desc": [
+      "DungeonEnemy__desc1_15",
+      "DungeonEnemy__desc2_18",
+      "DungeonEnemy__desc3_11"
+    ]
+  },
+  {
+    "ID": 103,
+    "icon": "boss_小丑",
+    "type": 4,
+    "_name": "DungeonEnemy__name_47",
+    "_desc": [
+      "DungeonEnemy__desc1_14",
+      "DungeonEnemy__desc2_17",
+      "DungeonEnemy__desc3_10"
+    ]
+  },
+  {
+    "ID": 151,
+    "icon": "捷特（喷溅）精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_21",
+    "_desc": [
+      "DungeonEnemy__desc1_6",
+      "DungeonEnemy__desc2_20",
+      "DungeonEnemy__desc3_3"
+    ]
+  },
+  {
+    "ID": 152,
+    "icon": "卡梅拉精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_30",
+    "_desc": [
+      "DungeonEnemy__desc1_28",
+      "DungeonEnemy__desc2_12",
+      "DungeonEnemy__desc3_5"
+    ]
+  },
+  {
+    "ID": 153,
+    "icon": "缚失人精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_9",
+    "_desc": [
+      "DungeonEnemy__desc1_7",
+      "DungeonEnemy__desc2_153",
+      ""
+    ]
+  },
+  {
+    "ID": 154,
+    "icon": "照匪精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_18",
+    "_desc": [
+      "DungeonEnemy__desc1_5",
+      "DungeonEnemy__desc2_7",
+      "DungeonEnemy__desc3_2"
+    ]
+  },
+  {
+    "ID": 155,
+    "icon": "飞锤精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_5",
+    "_desc": [
+      "DungeonEnemy__desc1_2",
+      "DungeonEnemy__desc2_2",
+      ""
+    ]
+  },
+  {
+    "ID": 156,
+    "icon": "黑矮星精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_6",
+    "_desc": [
+      "DungeonEnemy__desc1_2",
+      "DungeonEnemy__desc2_156",
+      ""
+    ]
+  },
+  {
+    "ID": 157,
+    "icon": "失雨人守底",
+    "type": 4,
+    "_name": "DungeonEnemy__name_15",
+    "_desc": [
+      "DungeonEnemy__desc1_4",
+      "DungeonEnemy__desc2_14",
+      ""
+    ]
+  },
+  {
+    "ID": 158,
+    "icon": "导疫兽精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_33",
+    "_desc": [
+      "DungeonEnemy__desc1_31",
+      "DungeonEnemy__desc2_13",
+      "DungeonEnemy__desc3_6"
+    ]
+  },
+  {
+    "ID": 159,
+    "icon": "深渊鸟守底",
+    "type": 4,
+    "_name": "DungeonEnemy__name_12",
+    "_desc": [
+      "DungeonEnemy__desc1_3",
+      "DungeonEnemy__desc2_5",
+      ""
+    ]
+  },
+  {
+    "ID": 160,
+    "icon": "盾卫精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_35",
+    "_desc": [
+      "DungeonEnemy__desc1_11",
+      "DungeonEnemy__desc2_34",
+      "DungeonEnemy__desc3_7"
+    ]
+  },
+  {
+    "ID": 161,
+    "icon": "囚徒精英",
+    "type": 4,
+    "_name": "DungeonEnemy__name_27",
+    "_desc": [
+      "DungeonEnemy__desc1_25",
+      "DungeonEnemy__desc2_25",
+      ""
+    ]
+  },
+  {
+    "ID": 162,
+    "icon": "boss_红绿灯",
+    "type": 4,
+    "_name": "DungeonEnemy__name_48",
+    "_desc": [
+      "DungeonEnemy__desc1_21",
+      "DungeonEnemy__desc2_24",
+      "DungeonEnemy__desc3_17"
+    ]
+  },
+  {
+    "ID": 163,
+    "icon": "boss_女武神",
+    "type": 4,
+    "_name": "DungeonEnemy__name_163",
+    "_desc": [
+      "DungeonEnemy__desc1_163",
+      "DungeonEnemy__desc2_163",
+      "DungeonEnemy__desc3_163"
+    ]
+  },
+  {
+    "ID": 164,
+    "icon": "boss_赤蝶",
+    "type": 4,
+    "_name": "DungeonEnemy__name_164",
+    "_desc": [
+      "DungeonEnemy__desc1_164",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 165,
+    "icon": "boss_暮猫",
+    "type": 4,
+    "_name": "DungeonEnemy__name_165",
+    "_desc": [
+      "DungeonEnemy__desc1_165",
+      "",
+      ""
+    ]
+  },
+  {
+    "ID": 166,
+    "icon": "boss_盲盒巨人",
+    "type": 4,
+    "_name": "DungeonEnemy__name_166",
+    "_desc": [
+      "DungeonEnemy__desc1_166",
+      "DungeonEnemy__desc2_166",
+      "DungeonEnemy__desc3_166"
+    ]
+  },
+  {
+    "ID": 167,
+    "icon": "boss_黄金公主",
+    "type": 4,
+    "_name": "DungeonEnemy__name_45",
+    "_desc": [
+      "DungeonEnemy__desc1_167",
+      "DungeonEnemy__desc2_167",
+      "DungeonEnemy__desc3_167"
+    ]
+  },
+  {
+    "ID": 168,
+    "icon": "boss_铁皮人约翰",
+    "type": 4,
+    "_name": "DungeonEnemy__name_37",
+    "_desc": [
+      "DungeonEnemy__desc1_168",
+      "DungeonEnemy__desc2_168",
+      ""
+    ]
+  },
+  {
+    "ID": 169,
+    "icon": "boss_小丑",
+    "type": 4,
+    "_name": "DungeonEnemy__name_47",
+    "_desc": [
+      "DungeonEnemy__desc1_169",
+      "DungeonEnemy__desc2_169",
+      "DungeonEnemy__desc3_169"
+    ]
+  },
+  {
+    "ID": 170,
+    "icon": "boss_红绿灯",
+    "type": 4,
+    "_name": "DungeonEnemy__name_48",
+    "_desc": [
+      "DungeonEnemy__desc1_170",
+      "DungeonEnemy__desc2_170",
+      "DungeonEnemy__desc3_170"
+    ]
+  },
+  {
+    "ID": 171,
+    "icon": "安东尼",
+    "type": 4,
+    "_name": "DungeonEnemy__name_43",
+    "_desc": [
+      "DungeonEnemy__desc1_43",
+      "DungeonEnemy__desc2_43",
+      "DungeonEnemy__desc3_15"
+    ]
+  },
+  {
+    "ID": 172,
+    "icon": "苏珊_01",
+    "type": 4,
+    "_name": "DungeonEnemy__name_172",
+    "_desc": [
+      "DungeonEnemy__desc1_165",
+      "",
+      ""
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+namespace GameLogic;
+
+public enum EnumActivitySubType
+{
+	FiveDays = 1,
+	Tower = 2,
+	Rogue = 3,
+	Level = 4,
+	Guide = 5,
+	SignIn = 6,
+	SevenDays = 7,
+	MainLine = 8,
+	DailyDungeonDrop = 9,
+	SuitDungeonDrop = 10,
+	CareerDungeonDrop = 11,
+	RougeDungeonDrop = 12,
+	BattlePass = 16,
+	FirstRecharge = 17,
+	MaiQiSign = 13,
+	Exploer = 21,
+	Rotation = 23,
+	Circuit = 24,
+	Consume = 25,
+	ActivityRecharge = 26,
+	Character = 1001,
+	CharacterSup = 1002,
+	CharacterDrama = 1011,
+	CharacterTask = 1021,
+	CharacterDailyTask = 1022,
+	CharacterShop = 1031,
+	CharacterCatalog = 1041,
+	CharacterCollect = 1051,
+	CharacterExtra = 1061,
+	CharacterBoss = 1071,
+	CharacterExplore = 1081,
+	CharacterGacha = 1091
+}

@@ -1,0 +1,51 @@
+namespace GameLogic.WorldModule;
+
+public enum EnumDungeonEndConditionType
+{
+	[DungeonEndConditionType(true, true, 1)]
+	BossDie = 1,
+	[DungeonEndConditionType(true, true, 2)]
+	GroupDie = 2,
+	[DungeonEndConditionType(true, true, 3)]
+	BehaviacWin = 3,
+	[DungeonEndConditionType(true, true, 21)]
+	DDGWin = 21,
+	[DungeonEndConditionType(true, true, 23)]
+	TimeOk = 23,
+	[DungeonEndConditionType(true, true, 24)]
+	TriggerWin = 24,
+	[DungeonEndConditionType(true, true, 24)]
+	PlayerDieWin = 25,
+	[DungeonEndConditionType(false, true, 4)]
+	ParryNumber = 4,
+	[DungeonEndConditionType(false, true, 5)]
+	ComboNumber = 5,
+	[DungeonEndConditionType(false, true, 6)]
+	FloatNumber = 6,
+	[DungeonEndConditionType(false, true, 7)]
+	OugiUseNumber = 7,
+	[DungeonEndConditionType(false, true, 8)]
+	KillEnemyInSec = 8,
+	[DungeonEndConditionType(false, true, 9)]
+	DamageInSec = 9,
+	[DungeonEndConditionType(false, false, 10)]
+	DeathCharacterNumber = 10,
+	[DungeonEndConditionType(false, false, 11)]
+	BeHitNumber = 11,
+	[DungeonEndConditionType(false, false, 12)]
+	BePunchBack = 12,
+	[DungeonEndConditionType(false, false, 13)]
+	BeHitByTrap = 13,
+	[DungeonEndConditionType(false, false, 15)]
+	PlayerDie = 15,
+	[DungeonEndConditionType(false, false, 16)]
+	TimeOut = 16,
+	[DungeonEndConditionType(false, false, 18)]
+	PlayerCancel = 18,
+	[DungeonEndConditionType(false, false, 19)]
+	BaseDestroy = 19,
+	[DungeonEndConditionType(false, false, 20)]
+	RedDie = 20,
+	[DungeonEndConditionType(false, false, 22)]
+	DDGFail = 22
+}

@@ -1,0 +1,127 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_738"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3103"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_3104", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_3105", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3106"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3107"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3108"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3109"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3110"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3111"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3112"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_3113", "trigger":203, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3114"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3115"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3116"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3117"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3118"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3119"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3120"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_3121", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_3122", "trigger":205, "type":0, "norepeat":0}]}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3123"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_8"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3124"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3125"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3126"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3127"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3128"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3129"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3130"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#SYSTEM]{"context":"MessageStringKey_3131", "end":0}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_3132", "end":0}
+[#WAIT]{"click":0, "delay":2, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_738"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3133"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3134"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3135"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":304}
+
+[#TRIGGER]304
+[#SELECT]{"context":[{"key":"MessageStringKey_3136", "trigger":206, "type":0, "norepeat":0},{"key":"MessageStringKey_3137", "trigger":207, "type":0, "norepeat":0}]}
+
+[#TRIGGER]206
+[#GOTO]{"trigger":105}
+
+[#TRIGGER]207
+[#GOTO]{"trigger":105}
+
+[#TRIGGER]105
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3138"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3139"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3140"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3141"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3142"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3143"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3144"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_694", "portrait":"羽生枫_01", "context":"MessageStringKey_3145"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "emo":"流泪祈祷"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

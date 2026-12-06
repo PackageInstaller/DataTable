@@ -1,0 +1,91 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1972"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_1973", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_1974", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1975"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1976"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1977"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1978"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1979"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1980"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1981"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1982"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1983"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1984"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_1985", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_1986", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_1987", "trigger":205, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1988"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1989"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1990"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1991"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1992"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_1993", "trigger":206, "type":0, "norepeat":0},{"key":"MessageStringKey_1994", "trigger":207, "type":0, "norepeat":0}]}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1995"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]207
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1996"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1997"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1998"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_1999"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_2000"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_2001"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2002"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_111", "portrait":"利奥_01", "context":"MessageStringKey_2003"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

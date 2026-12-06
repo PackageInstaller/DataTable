@@ -1,0 +1,1577 @@
+[
+  {
+    "ID": 1,
+    "name": "GLOBAL_CONFIG_BUDDY_STATE_2",
+    "desc": "关闭的buddy",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 2,
+    "name": "GLOBAL_CONFIG_BUDDY_STATE_1",
+    "desc": "开放的buddy",
+    "value": 0,
+    "valueStr": "1_2_3_4_5_6_7_8_9_10_11_12_13_14_15_16_17_18_19_20_22"
+  },
+  {
+    "ID": 3,
+    "name": "GLOBAL_CONFIG_LEVEL_COMBO_SCORE",
+    "desc": "关卡连击单位分值",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 4,
+    "name": "GLOBAL_CONFIG_LEVEL_HIT_SCORE",
+    "desc": "关卡受击单位分值（扣分）",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 5,
+    "name": "GLOBAL_CONFIG_LEVEL_CLEAR_TIME_SCORE",
+    "desc": "关卡通关剩余时间单位分值",
+    "value": 10,
+    "valueStr": ""
+  },
+  {
+    "ID": 6,
+    "name": "GLOBAL_CONFIG_COMBO_TIME",
+    "desc": "连击持续有效时间",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 7,
+    "name": "GLOBAL_CONFIG_FRIEND_GIFT_MAX",
+    "desc": "每天赠送友情点最大数量",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 8,
+    "name": "GLOBAL_CONFIG_FRIEND_NUM_MAX",
+    "desc": "好友最大数量",
+    "value": 30,
+    "valueStr": ""
+  },
+  {
+    "ID": 9,
+    "name": "GLOBAL_CONFIG_FRIEND_APPLY_NUM_MAX",
+    "desc": "好友申请最大数量",
+    "value": 30,
+    "valueStr": ""
+  },
+  {
+    "ID": 10,
+    "name": "GLOBAL_CONFIG_FRIEND_BLACK_NUM_MAX",
+    "desc": "好友黑名单最大数量",
+    "value": 50,
+    "valueStr": ""
+  },
+  {
+    "ID": 11,
+    "name": "GLOBAL_CONFIG_WEB_URL",
+    "desc": "WEB_URL",
+    "value": 0,
+    "valueStr": "http://baidu.com"
+  },
+  {
+    "ID": 12,
+    "name": "GLOBAL_CONFIG_QP_HOLDTIME",
+    "desc": "QP冻结时间",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 13,
+    "name": "GLOBAL_CONFIG_WEAKEN_BUFFID",
+    "desc": "通用虚弱状态 BUFFID",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 14,
+    "name": "GLOBAL_CONFIG_WEAKEN_BUFFGROUPID",
+    "desc": "通用虚弱状态 BUFFGROUPID",
+    "value": 1,
+    "valueStr": ""
+  },
+  {
+    "ID": 15,
+    "name": "GLOBAL_CONFIG_QTEREADY_BUFFID",
+    "desc": "通用QTE标记BUFFID",
+    "value": 6,
+    "valueStr": ""
+  },
+  {
+    "ID": 16,
+    "name": "GLOBAL_CONFIG_ELEMENTSHIELD_COSTRATIO_RESIST",
+    "desc": "通用元素护盾消耗抵抗比例",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 17,
+    "name": "GLOBAL_CONFIG_ELEMENTSHIELD_COSTRATIO_NORMAL",
+    "desc": "通用元素护盾消耗常规比例",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 18,
+    "name": "GLOBAL_CONFIG_SWITCHSKILL_BUFFGROUP",
+    "desc": "换人时释放出场技能附加buff组",
+    "value": 2003,
+    "valueStr": ""
+  },
+  {
+    "ID": 19,
+    "name": "GLOBAL_CONFIG_FORCEFIELD_CUSTOMSETTINGS_ATTENUATIONFIX",
+    "desc": "（力场相关）力场衰减值的生效倍率（暂定为0.5）",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 20,
+    "name": "GLOBAL_CONFIG_FORCEFIELD_CUSTOMSETTINGS_SPEEDFIX",
+    "desc": "（力场相关）速率修正值，保证力场内目标移动速度一定大于1（暂定为CW_ref^2的2倍）",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 21,
+    "name": "GLOBAL_CONFIG_FORCEFIELD_CUSTOMSETTINGS_WEIGHTFIX",
+    "desc": "（力场相关）限制力场对重量较轻目标造成影响的基准值，防止重量过轻的目标被力场影响表现过快（暂定为50）",
+    "value": 50,
+    "valueStr": ""
+  },
+  {
+    "ID": 22,
+    "name": "GLOBAL_CONFIG_CHARACTER_WEIGHT_MIN",
+    "desc": "角色重量最小值",
+    "value": 1,
+    "valueStr": ""
+  },
+  {
+    "ID": 23,
+    "name": "GLOBAL_CONFIG_TERMINATE_BUFFID",
+    "desc": "通用自杀BUFFID",
+    "value": 35,
+    "valueStr": ""
+  },
+  {
+    "ID": 24,
+    "name": "GLOBAL_CONFIG_GACHA_BANNER_URL",
+    "desc": "扭蛋机标题图片",
+    "value": 0,
+    "valueStr": "gacha_banner"
+  },
+  {
+    "ID": 25,
+    "name": "GLOBAL_CONFIG_COMBATER_SWITCH_BUFF",
+    "desc": "战场切换BUFF ID",
+    "value": 10100,
+    "valueStr": ""
+  },
+  {
+    "ID": 26,
+    "name": "GLOBAL_CONFIG_COMBATER_SWITCH_BUFF_TIME",
+    "desc": "战场切换BUFF 时长",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 27,
+    "name": "GLOBAL_CONFIG_ALL_DAY_REFRESH_TIME",
+    "desc": "所有功能每天统一的刷新时间点",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 28,
+    "name": "GLOBAL_CONFIG_ITEM_STAMINIA1",
+    "desc": "体力道具1",
+    "value": 101,
+    "valueStr": "100103"
+  },
+  {
+    "ID": 29,
+    "name": "GLOBAL_CONFIG_ITEM_STAMINIA2",
+    "desc": "体力道具2",
+    "value": 102,
+    "valueStr": ""
+  },
+  {
+    "ID": 30,
+    "name": "GLOBAL_CONFIG_ITEM_STAMINIA3",
+    "desc": "体力道具3",
+    "value": 103,
+    "valueStr": ""
+  },
+  {
+    "ID": 31,
+    "name": "GLOBAL_CONFIG_RENAME_ITEM",
+    "desc": "改名消耗的道具ID和数量（ID | NUM）",
+    "value": 0,
+    "valueStr": "5|0"
+  },
+  {
+    "ID": 32,
+    "name": "GLOBAL_CONFIG_COMBATRANK_OPEN_AFTERLEVEL",
+    "desc": "战斗评级在通关指定关卡后开启",
+    "value": 100005,
+    "valueStr": ""
+  },
+  {
+    "ID": 33,
+    "name": "GLOBAL_CONFIG_AISUPPORT_ALMOSTRPENOUGH",
+    "desc": "辅助战斗AI判断怒气差多少到满值",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 34,
+    "name": "GLOBAL_CONFIG_AISUPPORT_ALMOSTSTAMINAENOUGH",
+    "desc": "辅助战斗AI判断蓄力值差多少到满值",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 35,
+    "name": "GLOBAL_CONFIG_COMBATER_RESPAWN_BUFF",
+    "desc": "战场复活BUFF ID",
+    "value": 10121,
+    "valueStr": ""
+  },
+  {
+    "ID": 36,
+    "name": "GLOBAL_CONFIG_COMBATER_RESPAWN_BUFF_TIME",
+    "desc": "战场复活BUFF 时长",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 37,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaLag",
+    "desc": "（暂无使用）角色处于行动状态时，pathlag的变化量",
+    "value": 70000,
+    "valueStr": ""
+  },
+  {
+    "ID": 38,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaLagInSmooth",
+    "desc": "（暂无使用）角色从待机状态切换到行动状态时，镜头的LagSmooth参数",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 39,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaFIXInSmooth",
+    "desc": "（暂无使用）角色从待机状态切换到行动状态时，镜头的TransformSmooth参数",
+    "value": 12000,
+    "valueStr": ""
+  },
+  {
+    "ID": 40,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaYOffset",
+    "desc": "（暂无使用）角色处于行动状态时，镜头Y轴的变化量",
+    "value": 1500,
+    "valueStr": ""
+  },
+  {
+    "ID": 41,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaXRotate",
+    "desc": "（暂无使用）角色处于行动状态时，镜头X轴的旋转变化量",
+    "value": 80000,
+    "valueStr": ""
+  },
+  {
+    "ID": 42,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaLagLeaveSmooth",
+    "desc": "（暂无使用）角色从行动状态切换到待机状态时，镜头的LagSmooth参数",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 43,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_DeltaFIXLeaveSmooth",
+    "desc": "（暂无使用）角色从行动状态切换到待机状态时，镜头的TransformSmoothSmooth参数",
+    "value": 12000,
+    "valueStr": ""
+  },
+  {
+    "ID": 44,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_ACTIVE_LeaveSwitchTime",
+    "desc": "（暂无使用）角色从行动状态切换到待机状态时，镜头需要维持在行动状态多少秒",
+    "value": 70000,
+    "valueStr": ""
+  },
+  {
+    "ID": 45,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaLag",
+    "desc": "（暂无使用）角色处于战斗状态时，pathlag的变化量",
+    "value": 100000,
+    "valueStr": ""
+  },
+  {
+    "ID": 46,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaLagInSmooth",
+    "desc": "（暂无使用）角色从待机状态、行动状态切换到战斗状态时，镜头的LagSmooth参数",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 47,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaFIXInSmooth",
+    "desc": "（暂无使用）角色从待机状态、行动状态切换到战斗状态时，镜头的TransformSmooth参数",
+    "value": 12000,
+    "valueStr": ""
+  },
+  {
+    "ID": 48,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaYOffset",
+    "desc": "（暂无使用）角色处于战斗状态时，镜头Y轴的变化量",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 49,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaXRotate",
+    "desc": "（暂无使用）角色处于战斗状态时，镜头X轴的旋转变化量",
+    "value": 140000,
+    "valueStr": ""
+  },
+  {
+    "ID": 50,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaLagOutSmooth",
+    "desc": "（暂无使用）角色从战斗状态切换到行动状态时，镜头的LagSmooth参数",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 51,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaFIXOutSmooth",
+    "desc": "（暂无使用）角色从战斗状态切换到行动状态时，镜头的TransformSmooth参数",
+    "value": 12000,
+    "valueStr": ""
+  },
+  {
+    "ID": 52,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_OutSwitchTime",
+    "desc": "（暂无使用）角色从战斗状态切换到行动状态时，镜头需要维持在战斗状态多少秒",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 53,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaLagLeaveSmooth",
+    "desc": "（暂无使用）角色从战斗状态切换到待机状态时，镜头的LagSmooth参数",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 54,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_DeltaFIXLeaveSmooth",
+    "desc": "（暂无使用）角色从战斗状态切换到待机状态时，镜头的TransformSmooth参数",
+    "value": 12000,
+    "valueStr": ""
+  },
+  {
+    "ID": 55,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_BATTLE_LeaveSwitchTime",
+    "desc": "（暂无使用）角色从战斗状态切换到待机状态时，镜头需要维持在战斗状态多少秒",
+    "value": 300000,
+    "valueStr": ""
+  },
+  {
+    "ID": 56,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_SKILL_OffsetRatioMin",
+    "desc": "（暂无使用）在启用焦点动态调整功能后，根据当前屏幕大小，按该参数比例计算出摄像机的停止移动距离（边界半径占屏幕的比例）；若怪物的屏幕距离小于停止移动距离，则摄像机不产生偏移",
+    "value": 2500,
+    "valueStr": ""
+  },
+  {
+    "ID": 57,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_SKILL_OffsetRatioMax",
+    "desc": "（暂无使用）在启用焦点动态调整功能后，根据当前屏幕大小，按该参数比例计算出摄像机的移动边界（边界到屏幕边缘的比例）；若怪物仍在视野外，摄像机不再增加偏移值",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 58,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_SKILL_OffsetSmooth",
+    "desc": "（暂无使用）在启用焦点动态调整功能后，摄像机按照以该参数为速度产生偏移",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 59,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_SKILL_SwitchTime",
+    "desc": "（暂无使用）角色从技能状态切换到待机、移动、战斗状态时，需经过技能状态设置的等待时间后，才匀速缓慢过渡到对应状态的镜头参数",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 60,
+    "name": "GLOBAL_CONFIG_Kd",
+    "desc": "无视防御阈值",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 61,
+    "name": "GLOBAL_CONFIG_Ks",
+    "desc": "（怪物当前剩余护盾值！=0时）护盾加防御系数",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 62,
+    "name": "GLOBAL_CONFIG_Kc",
+    "desc": "暴击概率上限",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 63,
+    "name": "GLOBAL_CONFIG_HIT_EFFECT_INVINCIBLE",
+    "desc": "持有无敌buff的角色受击时播放指定特效",
+    "value": 0,
+    "valueStr": "Prefab/Effect/Effect_Character_Invincible_hit"
+  },
+  {
+    "ID": 64,
+    "name": "GLOBAL_CONFIG_HIT_EFFECT_HP_SHELL",
+    "desc": "持有护盾buff的角色受击时播放指定特效",
+    "value": 0,
+    "valueStr": "Prefab/Effect/Effect_Character_Shield_hit"
+  },
+  {
+    "ID": 65,
+    "name": "GLOBAL_CONFIG_SWITCH_CD",
+    "desc": "（单个角色下场后到再次上场间隔，出场技也要等）换人CD",
+    "value": 30000,
+    "valueStr": ""
+  },
+  {
+    "ID": 66,
+    "name": "GLOBAL_CONFIG_STAGE_SWITCH_CD",
+    "desc": "（释放角色出场技时造成场下角色都进入上场CD，出场技也要等）公共上场CD",
+    "value": 30000,
+    "valueStr": ""
+  },
+  {
+    "ID": 67,
+    "name": "GLOBAL_CONFIG_MAIL_LIMIT_COUNT",
+    "desc": "邮件最大数量",
+    "value": 99,
+    "valueStr": "99"
+  },
+  {
+    "ID": 68,
+    "name": "GLOBAL_CONFIG_MAIL_EX_TIME",
+    "desc": "邮件有效期时间戳",
+    "value": 90,
+    "valueStr": "90"
+  },
+  {
+    "ID": 69,
+    "name": "GLOBAL_CONFIG_RPCHARGE_SWITCHIN_RATIO",
+    "desc": "吃到怒气球时，上阵角色获得怒气的回复比例（最终回复量 = 怒气球回复量 * 充能效率 * 回复比例）",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 70,
+    "name": "GLOBAL_CONFIG_RPCHARGE_SWITCHOUT_RATIO",
+    "desc": "吃到怒气球时，下阵角色获得怒气的回复比例（最终回复量 = 怒气球回复量 * 充能效率 * 回复比例）",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 71,
+    "name": "GLOBAL_CONFIG_END_SLOW_SCALE",
+    "desc": "通关慢放的缩放比例（万分比）",
+    "value": 2000,
+    "valueStr": ""
+  },
+  {
+    "ID": 72,
+    "name": "GLOBAL_CONFIG_END_SLOW_SCALE_LENGTH_MAX",
+    "desc": "通关慢放的最长时间（万分比秒）",
+    "value": 30000,
+    "valueStr": ""
+  },
+  {
+    "ID": 73,
+    "name": "GLOBAL_CONFIG_END_SLOW_SCALE_LENGTH_MIN",
+    "desc": "通关慢放的最短时间（万分比秒）",
+    "value": 15000,
+    "valueStr": ""
+  },
+  {
+    "ID": 74,
+    "name": "GLOBAL_CONFIG_LEVELMONSTERCONTROLLER_SEARCHTIME",
+    "desc": "通用关卡监管者AI循环间隔（万分比秒）",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 75,
+    "name": "GLOBAL_CONFIG_SHOW_GIRL_IDLE_TIME",
+    "desc": "看板娘闲置表演时间间隔",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 76,
+    "name": "GLOBAL_CONFIG_ATTACKTIP_THRESHOLD",
+    "desc": "长按索敌标记保持角度（/10000）（上一次标记结果存在，并且标记方向与当前索敌方向夹角小于保持角度时，保留上一次索敌标记结果）",
+    "value": 100000,
+    "valueStr": ""
+  },
+  {
+    "ID": 77,
+    "name": "GLOBAL_CONFIG_LONGPRESS_MARK_ANGLE",
+    "desc": "（暂无使用）长按专用索敌标记角度（/10000）（覆盖基础索敌标记）",
+    "value": 250000,
+    "valueStr": ""
+  },
+  {
+    "ID": 78,
+    "name": "GLOBAL_CONFIG_LONGPRESS_MARK_RANGE",
+    "desc": "（暂无使用）长按专用索敌标记半径（/10000）（覆盖基础索敌标记）",
+    "value": 100000,
+    "valueStr": ""
+  },
+  {
+    "ID": 79,
+    "name": "GLOBAL_CONFIG_LONGPRESS_DIRCTRL_ACTIVE_LENGTH",
+    "desc": "长按操作识别旋转箭头朝向条件（/10000）（长按并拖拽摇杆距离大于该值时，才能旋转蓄力箭头）",
+    "value": 1000000,
+    "valueStr": ""
+  },
+  {
+    "ID": 80,
+    "name": "GLOBAL_CONFIG_LONGPRESS_MOVE_SENSITIVITY",
+    "desc": "长按箭头旋转灵敏度（/10000）",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 81,
+    "name": "GLOBAL_CONFIG_LONGPRESS_SWITCH_ANGLE",
+    "desc": "长按箭头切换最大角度（/10000）",
+    "value": 250000,
+    "valueStr": ""
+  },
+  {
+    "ID": 82,
+    "name": "GLOBAL_CONFIG_STUNNING_MAX_OVERLAP",
+    "desc": "震慑类型的所有buff总共最大叠加层数",
+    "value": 3,
+    "valueStr": ""
+  },
+  {
+    "ID": 83,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_NUM_LIMIT",
+    "desc": "装备星级对应的词条数上限（1星|2星|3，星以此类推）",
+    "value": 0,
+    "valueStr": "4|4|4|4|4|4"
+  },
+  {
+    "ID": 84,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_UP_LEVEL",
+    "desc": "达到对应的等级提升词条",
+    "value": 0,
+    "valueStr": "4|7|10|13|16|19"
+  },
+  {
+    "ID": 85,
+    "name": "GLOBAL_CONFIG_ELEMENT_ENDURE_BUFF_GROUP_FIRE",
+    "desc": "元素附着状态（火）buffGroupID",
+    "value": 200100,
+    "valueStr": ""
+  },
+  {
+    "ID": 86,
+    "name": "GLOBAL_CONFIG_ELEMENT_ENDURE_BUFF_GROUP_THUNDER",
+    "desc": "元素附着状态（电）buffGroupID",
+    "value": 200200,
+    "valueStr": ""
+  },
+  {
+    "ID": 87,
+    "name": "GLOBAL_CONFIG_ELEMENT_ENDURE_BUFF_GROUP_ICE",
+    "desc": "元素附着状态（冰）buffGroupID",
+    "value": 200300,
+    "valueStr": ""
+  },
+  {
+    "ID": 88,
+    "name": "GLOBAL_CONFIG_ELEMENT_ENDURE_BUFF_GROUP_WIND",
+    "desc": "元素附着状态（风）buffGroupID",
+    "value": 200400,
+    "valueStr": ""
+  },
+  {
+    "ID": 89,
+    "name": "GLOBAL_CONFIG_SUIT_STAGE",
+    "desc": "魂迹套装阶段数量",
+    "value": 0,
+    "valueStr": "2|4"
+  },
+  {
+    "ID": 90,
+    "name": "GLOBAL_CONFIG_CAMERA_012_OFFSET",
+    "desc": "相机012的偏移值限制上下左右（从中间往四周偏移）",
+    "value": 0,
+    "valueStr": "150|150|150|150"
+  },
+  {
+    "ID": 91,
+    "name": "GLOBAL_CONFIG_AISUPPORT_DODGEBUFFALIAS",
+    "desc": "辅助战斗极限闪避Buff别名",
+    "value": 0,
+    "valueStr": "AISupportDodge"
+  },
+  {
+    "ID": 92,
+    "name": "GLOBAL_CONFIG_START_TUTORIAL",
+    "desc": "新角色的初期新手引导ID",
+    "value": 0,
+    "valueStr": "1011"
+  },
+  {
+    "ID": 93,
+    "name": "GLOBAL_CONFIG_BUFF_ALIAS_IGNORE_NORMAL_ATTACK_CHECK",
+    "desc": "普攻输入检测时判断是否为指定别名buff拉起的action",
+    "value": 0,
+    "valueStr": "BuffInvoke"
+  },
+  {
+    "ID": 94,
+    "name": "GLOBAL_CONFIG_ELEMENT_ENDURE_EFFICIENCY",
+    "desc": "",
+    "value": 0,
+    "valueStr": "10000|10000|10000|10000|10000"
+  },
+  {
+    "ID": 95,
+    "name": "GLOBAL_CONFIG_CAMERA_012_LONG_PRESS_LAG",
+    "desc": "",
+    "value": 70000,
+    "valueStr": ""
+  },
+  {
+    "ID": 96,
+    "name": "GLOBAL_CONFIG_SHOW_GIRL_LIST",
+    "desc": "看板娘系统，列表展示角色id",
+    "value": 0,
+    "valueStr": "1|2|3|4|5|6|7|8|9|10|11|12|13|15|16|17|19|20"
+  },
+  {
+    "ID": 97,
+    "name": "GLOBAL_CONFIG_MONTHLY_CARD_ITEMS",
+    "desc": "月卡每日的奖励",
+    "value": 0,
+    "valueStr": "5;100|102;3"
+  },
+  {
+    "ID": 98,
+    "name": "GLOBAL_CONFIG_MONTH_CARD_REWARD",
+    "desc": "购买月卡立即获得的奖励",
+    "value": 0,
+    "valueStr": "1;300"
+  },
+  {
+    "ID": 99,
+    "name": "GLOBAL_CONFIG_CHARACTER_LARGE_SIZE",
+    "desc": "角色预览界面放大倍率万分比",
+    "value": 13000,
+    "valueStr": ""
+  },
+  {
+    "ID": 100,
+    "name": "GLOBAL_CONFIG_OPEN_FILT_SUIT_GROUP",
+    "desc": "开放筛选的徽章套装",
+    "value": 0,
+    "valueStr": "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23"
+  },
+  {
+    "ID": 101,
+    "name": "GLOBAL_CONFIG_K1",
+    "desc": "伤害计算公式常量1",
+    "value": 15,
+    "valueStr": ""
+  },
+  {
+    "ID": 102,
+    "name": "GLOBAL_CONFIG_K2",
+    "desc": "伤害计算公式常量2",
+    "value": 100,
+    "valueStr": ""
+  },
+  {
+    "ID": 103,
+    "name": "GLOBAL_CONFIG_ADVANCE_ATTRIBUTE_SHOW",
+    "desc": "进阶属性在属性面板的显示",
+    "value": 0,
+    "valueStr": "4|8|9|20|21|30|31|10|11|12|13|16|17|18|19|44|45"
+  },
+  {
+    "ID": 104,
+    "name": "GLOBAL_CONFIG_HPBAR_RECYCLE_DURATION",
+    "desc": "怪物死亡后血条消失时间",
+    "value": 3000,
+    "valueStr": ""
+  },
+  {
+    "ID": 105,
+    "name": "GLOBAL_CONFIG_EXP_CONVERT_GOLD_CORE",
+    "desc": "记忆升级所需经验换算金币系数(万分比)",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 106,
+    "name": "GLOBAL_CONFIG_EXP_CONVERT_GOLD_CHARACTER",
+    "desc": "角色升级所需经验换算金币系数(万分比)",
+    "value": 5000,
+    "valueStr": ""
+  },
+  {
+    "ID": 107,
+    "name": "GLOBAL_CONFIG_EXP_CONVERT_GOLD_SUIT",
+    "desc": "魂迹升级所需经验换算金币系数(万分比)",
+    "value": 400000,
+    "valueStr": ""
+  },
+  {
+    "ID": 108,
+    "name": "GLOBAL_CONFIG_PLAYER_MAX_STAMINA",
+    "desc": "角色可拥有最大体力",
+    "value": 999,
+    "valueStr": ""
+  },
+  {
+    "ID": 109,
+    "name": "GLOBAL_CONFIG_ROGUE_RANK_REWARD",
+    "desc": "",
+    "value": 0,
+    "valueStr": "5;6|9;10|12;11|8;7"
+  },
+  {
+    "ID": 110,
+    "name": "GLOBAL_CONFIG_DUNGEON_MONSTERCONTROLLER_REMOVELIST_BUFFALIAS",
+    "desc": "关卡怪物导演移除异常状态怪物buff别名",
+    "value": 0,
+    "valueStr": "Freezing;Imprison;Vertigo"
+  },
+  {
+    "ID": 111,
+    "name": "GLOBAL_CONFIG_ROGUE_REVIVE_NEED",
+    "desc": "复活所需要消耗的代币数量",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 112,
+    "name": "GLOBAL_CONFIG_ROGUE_PLUGIN_FRESH_COST",
+    "desc": "肉鸽词条刷新消耗",
+    "value": 20,
+    "valueStr": ""
+  },
+  {
+    "ID": 113,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_FOV",
+    "desc": "关卡相机-FOV",
+    "value": 60,
+    "valueStr": ""
+  },
+  {
+    "ID": 114,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_CLIPPINGPLANES_NEAR",
+    "desc": "关卡相机-近景裁剪（万分比）",
+    "value": 1000,
+    "valueStr": ""
+  },
+  {
+    "ID": 115,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_CLIPPINGPLANES_FAR",
+    "desc": "关卡相机-远景裁剪（万分比）",
+    "value": 10000000,
+    "valueStr": ""
+  },
+  {
+    "ID": 116,
+    "name": "GLOBAL_CONFIG_LEVELCAMERA_CULLINGMASK",
+    "desc": "关卡相机-遮罩剔除",
+    "value": 0,
+    "valueStr": "CustomUL_Modal;Scene3;Character0;Effect0;Camera;Scene0;Scene1;Scene2;Character1;CharacterSpecial;render_3;Effect1;render_2"
+  },
+  {
+    "ID": 117,
+    "name": "GLOBAL_CONFIG_CHARACTER_SHOWANIM_DURATION",
+    "desc": "角色出场动画时长",
+    "value": 20000,
+    "valueStr": ""
+  },
+  {
+    "ID": 118,
+    "name": "GLOBAL_CONFIG_ELEMENT_CONVERT_LEVEL_RATE",
+    "desc": "元素等级转化率",
+    "value": 200000,
+    "valueStr": ""
+  },
+  {
+    "ID": 119,
+    "name": "GLOBAL_CONFIG_DUNGEONELEMENTCONDITION_SATISFY_01",
+    "desc": "关卡弱点满足条件数量*1，附加buff组",
+    "value": 201,
+    "valueStr": ""
+  },
+  {
+    "ID": 120,
+    "name": "GLOBAL_CONFIG_DUNGEONELEMENTCONDITION_SATISFY_02",
+    "desc": "关卡弱点满足条件数量*2，附加buff组",
+    "value": 202,
+    "valueStr": ""
+  },
+  {
+    "ID": 121,
+    "name": "GLOBAL_CONFIG_DUNGEONELEMENTCONDITION_SATISFY_03",
+    "desc": "关卡弱点满足条件数量*3，附加buff组",
+    "value": 203,
+    "valueStr": ""
+  },
+  {
+    "ID": 122,
+    "name": "GLOBAL_CONFIG_DUNGEONELEMENTCONDITION_SATISFY_04",
+    "desc": "关卡弱点满足条件数量*4，附加buff组",
+    "value": 204,
+    "valueStr": ""
+  },
+  {
+    "ID": 123,
+    "name": "GLOBAL_CONFIG_SCENEUI_SCALE_MIN",
+    "desc": "场景UI最大缩放",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 124,
+    "name": "GLOBAL_CONFIG_SCENEUI_SCALE_MAX",
+    "desc": "场景UI最小缩放",
+    "value": 10000,
+    "valueStr": ""
+  },
+  {
+    "ID": 125,
+    "name": "GLOBAL_CONFIG_SCENEUI_SCALE_DISTANCE_MIN",
+    "desc": "场景UI缩放最小距离",
+    "value": 140000,
+    "valueStr": ""
+  },
+  {
+    "ID": 126,
+    "name": "GLOBAL_CONFIG_SCENEUI_SCALE_DISTANCE_MAX",
+    "desc": "场景UI缩放最大距离",
+    "value": 240000,
+    "valueStr": ""
+  },
+  {
+    "ID": 127,
+    "name": "GLOBAL_CONFIG_ROGUE_TUTORIAL_CHARACTER_1",
+    "desc": "GLOBAL_CONFIG_ROGUE_TUTORIAL_CHARACTER_1",
+    "value": 1,
+    "valueStr": "50000101|50000102|50000103"
+  },
+  {
+    "ID": 128,
+    "name": "GLOBAL_CONFIG_ROGUE_TUTORIAL_CHARACTER_2",
+    "desc": "GLOBAL_CONFIG_ROGUE_TUTORIAL_CHARACTER_2",
+    "value": 6,
+    "valueStr": "50000104|50000105|50000106"
+  },
+  {
+    "ID": 129,
+    "name": "GLOBAL_CONFIG_ABYSS_LEVEL_RANGE",
+    "desc": "深渊等级段（左闭右开）",
+    "value": 0,
+    "valueStr": "1|5|10|20"
+  },
+  {
+    "ID": 130,
+    "name": "GLOBAL_CONFIG_DUNGEON_FAIL_TIP_SORT",
+    "desc": "关卡失败提示排序",
+    "value": 0,
+    "valueStr": "0|1|2|3|4|5|6|7"
+  },
+  {
+    "ID": 131,
+    "name": "GLOBAL_CONFIG_DUNGEON_FAIL_TIP_COUNT",
+    "desc": "关卡失败提示数",
+    "value": 4,
+    "valueStr": ""
+  },
+  {
+    "ID": 132,
+    "name": "GLOBAL_CONFIG_DUNGEON_FAIL_INTENSITY_RATE",
+    "desc": "关卡失败强度比率",
+    "value": 0,
+    "valueStr": "0.7|0.85|999999"
+  },
+  {
+    "ID": 133,
+    "name": "GLOBAL_CONFIG_RENAME_TIME_INTERVAL",
+    "desc": "修改名称间隔时间",
+    "value": 180,
+    "valueStr": ""
+  },
+  {
+    "ID": 134,
+    "name": "GLOBAL_CONFIG_NAME_LENGTH_MIN",
+    "desc": "名字最小长度",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 135,
+    "name": "GLOBAL_CONFIG_NAME_LENGTH_MAX",
+    "desc": "名字最大长度",
+    "value": 8,
+    "valueStr": ""
+  },
+  {
+    "ID": 136,
+    "name": "GLOBAL_CONFIG_SIGN_LENGTH_MIN",
+    "desc": "签名字数最小长度",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 137,
+    "name": "GLOBAL_CONFIG_SIGN_LENGTH_MAX",
+    "desc": "签名字数最大长度",
+    "value": 38,
+    "valueStr": ""
+  },
+  {
+    "ID": 138,
+    "name": "GLOBAL_CONFIG_BATTLE_LOCK_PARAM",
+    "desc": "手动锁定统一参数（索敌标记范围半径）",
+    "value": 9,
+    "valueStr": ""
+  },
+  {
+    "ID": 139,
+    "name": "GLOBAL_CONFIG_ELEMENTSTATE_DAMAGEFACTOR_BURNING",
+    "desc": "元素效果-灼烧伤害系数",
+    "value": 2000,
+    "valueStr": ""
+  },
+  {
+    "ID": 140,
+    "name": "GLOBAL_CONFIG_ELEMENTSTATE_DAMAGEFACTOR_SHOCKING",
+    "desc": "元素效果-感电伤害系数",
+    "value": 2000,
+    "valueStr": ""
+  },
+  {
+    "ID": 141,
+    "name": "GLOBAL_CONFIG_ELEMENTSTATE_DAMAGEFACTOR_BLOWING",
+    "desc": "元素效果-共鸣伤害系数",
+    "value": 4000,
+    "valueStr": ""
+  },
+  {
+    "ID": 142,
+    "name": "GLOBAL_CONFIG_GACHA_HISTORY_SIZE",
+    "desc": "抽卡记录最大记录条数",
+    "value": 300,
+    "valueStr": ""
+  },
+  {
+    "ID": 143,
+    "name": "GLOBAL_CONFIG_HOLD_UP_HP_LOW_RATIO",
+    "desc": "holdup怪血量低于多少时触发剧情，万分比表示",
+    "value": 2000,
+    "valueStr": ""
+  },
+  {
+    "ID": 144,
+    "name": "GLOBAL_CONFIG_LIKE_EXP_DAILY_MAX",
+    "desc": "每个角色单日获得经验的上限值",
+    "value": 300,
+    "valueStr": ""
+  },
+  {
+    "ID": 145,
+    "name": "GLOBAL_CONFIG_HOLD_UP_DIALOG_DELAY",
+    "desc": "holdup对话延迟时间，万分比",
+    "value": 15000,
+    "valueStr": ""
+  },
+  {
+    "ID": 146,
+    "name": "GLOBAL_CONFIG_HOLD_UP_ENTER_DELAY",
+    "desc": "出现holdup对话的延迟时间，万分比",
+    "value": 23000,
+    "valueStr": ""
+  },
+  {
+    "ID": 147,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_1",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200411|200412|200413|200414|200415"
+  },
+  {
+    "ID": 148,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_2",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200421|200422|200423|200424|200425"
+  },
+  {
+    "ID": 149,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_3",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200431|200432|200433|200434|200435"
+  },
+  {
+    "ID": 150,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_4",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200441|200442|200443|200444|200445"
+  },
+  {
+    "ID": 151,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_5",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200451|200452|200453|200454|200455"
+  },
+  {
+    "ID": 152,
+    "name": "GLOBAL_CONFIG_CAREER_DUNGEON_ID_LIST_6",
+    "desc": "",
+    "value": 0,
+    "valueStr": "200461|200462|200463|200464|200465"
+  },
+  {
+    "ID": 153,
+    "name": "GLOBAL_CONFIG_RPCHARGE_EFFECTMAP_0",
+    "desc": "小怒气球回复量阈值及资源对应",
+    "value": 500,
+    "valueStr": "Bullet_BattleRecourse_rp_s"
+  },
+  {
+    "ID": 154,
+    "name": "GLOBAL_CONFIG_RPCHARGE_EFFECTMAP_1",
+    "desc": "中怒气球回复量阈值及资源对应",
+    "value": 501,
+    "valueStr": "Bullet_BattleRecourse_rp_m"
+  },
+  {
+    "ID": 155,
+    "name": "GLOBAL_CONFIG_RPCHARGE_EFFECTMAP_2",
+    "desc": "大怒气球回复量阈值及资源对应",
+    "value": 502,
+    "valueStr": "Bullet_BattleRecourse_rp_l"
+  },
+  {
+    "ID": 156,
+    "name": "GLOBAL_CONFIG_HPCHARGE_EFFECTMAP_0",
+    "desc": "小生命球回复量阈值及资源对应",
+    "value": 3600,
+    "valueStr": "Bullet_BattleRecourse_hp_s"
+  },
+  {
+    "ID": 157,
+    "name": "GLOBAL_CONFIG_HPCHARGE_EFFECTMAP_1",
+    "desc": "中生命球回复量阈值及资源对应",
+    "value": 3601,
+    "valueStr": "Bullet_BattleRecourse_hp_m"
+  },
+  {
+    "ID": 158,
+    "name": "GLOBAL_CONFIG_HPCHARGE_EFFECTMAP_2",
+    "desc": "大生命球回复量阈值及资源对应",
+    "value": 3602,
+    "valueStr": "Bullet_BattleRecourse_hp_l"
+  },
+  {
+    "ID": 159,
+    "name": "GLOBAL_CONFIG_SLPCHARGE_EFFECTMAP_0",
+    "desc": "小异能球回复量阈值及资源对应",
+    "value": 3800,
+    "valueStr": "Bullet_BattleRecourse_slp_s"
+  },
+  {
+    "ID": 160,
+    "name": "GLOBAL_CONFIG_SLPCHARGE_EFFECTMAP_1",
+    "desc": "中异能球回复量阈值及资源对应",
+    "value": 3801,
+    "valueStr": "Bullet_BattleRecourse_slp_m"
+  },
+  {
+    "ID": 161,
+    "name": "GLOBAL_CONFIG_SLPCHARGE_EFFECTMAP_2",
+    "desc": "大异能球回复量阈值及资源对应",
+    "value": 3802,
+    "valueStr": "Bullet_BattleRecourse_slp_l"
+  },
+  {
+    "ID": 162,
+    "name": "GLOBAL_CONFIG_DAILY_BOSS_PREVIEW_REWARD_6",
+    "desc": "魂迹boss预览奖励",
+    "value": 0,
+    "valueStr": "15|4|18"
+  },
+  {
+    "ID": 163,
+    "name": "GLOBAL_CONFIG_DAILY_BOSS_PREVIEW_REWARD_7",
+    "desc": "魂迹boss预览奖励",
+    "value": 0,
+    "valueStr": "16|3|19"
+  },
+  {
+    "ID": 164,
+    "name": "GLOBAL_CONFIG_DAILY_BOSS_PREVIEW_REWARD_8",
+    "desc": "魂迹boss预览奖励",
+    "value": 0,
+    "valueStr": "13|1|20"
+  },
+  {
+    "ID": 165,
+    "name": "GLOBAL_CONFIG_DAILY_BOSS_PREVIEW_REWARD_9",
+    "desc": "魂迹boss预览奖励",
+    "value": 0,
+    "valueStr": "14|2|17"
+  },
+  {
+    "ID": 166,
+    "name": "GLOBAL_CONFIG_DAILY_DUNGEON_PREVIEW_REWARD_1",
+    "desc": "人物经验本",
+    "value": 0,
+    "valueStr": "411"
+  },
+  {
+    "ID": 167,
+    "name": "GLOBAL_CONFIG_DAILY_DUNGEON_PREVIEW_REWARD_2",
+    "desc": "记忆经验本",
+    "value": 0,
+    "valueStr": "403|402|401"
+  },
+  {
+    "ID": 168,
+    "name": "GLOBAL_CONFIG_DAILY_DUNGEON_PREVIEW_REWARD_3",
+    "desc": "金币本",
+    "value": 0,
+    "valueStr": "2"
+  },
+  {
+    "ID": 169,
+    "name": "GLOBAL_CONFIG_DAILY_DUNGEON_PREVIEW_REWARD_4",
+    "desc": "---",
+    "value": 0,
+    "valueStr": "2"
+  },
+  {
+    "ID": 170,
+    "name": "GLOBAL_CONFIG_DAILY_DUNGEON_PREVIEW_REWARD_5",
+    "desc": "技能本",
+    "value": 0,
+    "valueStr": "475|474|473|472|471"
+  },
+  {
+    "ID": 171,
+    "name": "GLOBAL_CONFIG_SETTING_DAMAGE_TEXT_SCALE",
+    "desc": "",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 172,
+    "name": "GLOBAL_CONFIG_ROGUE_SHOP_FRESH_COST",
+    "desc": "肉鸽商店刷新消耗",
+    "value": 50,
+    "valueStr": ""
+  },
+  {
+    "ID": 173,
+    "name": "GLOBAL_CONFIG_HOLDUP_OPEN_LEVEL",
+    "desc": "HoldUp开启等级",
+    "value": 999,
+    "valueStr": ""
+  },
+  {
+    "ID": 174,
+    "name": "GLOBAL_CONFIG_DUNGEONMECHANISM_COLDDOWNTRIGGERBUFFID",
+    "desc": "关卡机关解除冷却状态标记buff",
+    "value": 70800002,
+    "valueStr": ""
+  },
+  {
+    "ID": 175,
+    "name": "GLOBAL_CONFIG_HOLD_UP_TUTORIAL_ID",
+    "desc": "HoldUp战斗引导的ID",
+    "value": 3002,
+    "valueStr": ""
+  },
+  {
+    "ID": 176,
+    "name": "GLOBAL_CONFIG_HOLD_UP_GUIDE_ID",
+    "desc": "HoldUp战斗引导的提示ID",
+    "value": 7,
+    "valueStr": ""
+  },
+  {
+    "ID": 177,
+    "name": "GLOBAL_CONFIG_HOLD_UP_GUIDE_NUM",
+    "desc": "HoldUp战斗引导的提示NUM",
+    "value": 0,
+    "valueStr": ""
+  },
+  {
+    "ID": 178,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_HITPAUSE_SCALE",
+    "desc": "玩家角色受击顿帧缩放比例（万分比）",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 179,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_HITPAUSE_TIME",
+    "desc": "玩家角色受击顿帧缩放时长（万分比）",
+    "value": 3000,
+    "valueStr": ""
+  },
+  {
+    "ID": 180,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_LAUNCHPAUSE_SCALE",
+    "desc": "玩家角色击飞顿帧缩放比例（万分比）",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 181,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_LAUNCHPAUSE_TIME",
+    "desc": "玩家角色击飞顿帧缩放时长（万分比）",
+    "value": 3000,
+    "valueStr": ""
+  },
+  {
+    "ID": 182,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_ENHANCEDPAUSE_SCALE",
+    "desc": "玩家角色重击顿帧缩放比例（万分比）",
+    "value": 500,
+    "valueStr": ""
+  },
+  {
+    "ID": 183,
+    "name": "GLOBAL_CONFIG_PLAYERROLE_ENHANCEDPAUSE_TIME",
+    "desc": "玩家角色重击顿帧缩放时长（万分比）",
+    "value": 3000,
+    "valueStr": ""
+  },
+  {
+    "ID": 184,
+    "name": "GLOBAL_CONFIG_ROGUE_RANK_DAILY_TIMES",
+    "desc": "肉鸽常规奖励次数",
+    "value": 30,
+    "valueStr": ""
+  },
+  {
+    "ID": 185,
+    "name": "GLOBAL_CONFIG_MAX_VALUE",
+    "desc": "商店单次购买最大限制",
+    "value": 99,
+    "valueStr": ""
+  },
+  {
+    "ID": 186,
+    "name": "GLOBAL_CONFIG_ACTIVITY_POINT_DUNGEON",
+    "desc": "活动门票上限",
+    "value": 4,
+    "valueStr": ""
+  },
+  {
+    "ID": 187,
+    "name": "GLOBAL_CONFIG_ACTIVITY_TICKET_DUNGEON",
+    "desc": "活动门票ID",
+    "value": 200012,
+    "valueStr": ""
+  },
+  {
+    "ID": 188,
+    "name": "GLOBAL_CONFIG_TOUGHNESS_ARMORBUFF",
+    "desc": "怪物韧性基础霸体buff ID",
+    "value": 20250,
+    "valueStr": ""
+  },
+  {
+    "ID": 189,
+    "name": "GLOBAL_CONFIG_TOUGHNESS_WEAK_BUFFGROUP",
+    "desc": "怪物失衡状态buffgroup",
+    "value": 3,
+    "valueStr": ""
+  },
+  {
+    "ID": 190,
+    "name": "GLOBAL_CONFIG_TOUGHNESS_BUFFALIAS",
+    "desc": "怪物韧性buff别名",
+    "value": 0,
+    "valueStr": "toughness_state"
+  },
+  {
+    "ID": 191,
+    "name": "GLOBAL_CONFIG_TW_SERVICE_URL",
+    "desc": "繁体客服地址",
+    "value": 0,
+    "valueStr": "https://www.facebook.com/2024wonderworld"
+  },
+  {
+    "ID": 192,
+    "name": "GLOBAL_CONFIG_TW_SERVICE_MAIL",
+    "desc": "繁体客服邮件",
+    "value": 0,
+    "valueStr": "mailto:wonderworld@kunpan.com"
+  },
+  {
+    "ID": 193,
+    "name": "GLOBAL_CONFIG_CN_SERVICE",
+    "desc": "简体客服地址",
+    "value": 0,
+    "valueStr": "https://wpa1.qq.com/yBVS4Wz9?_type=wpa&qidian=true"
+  },
+  {
+    "ID": 194,
+    "name": "GLOBAL_CONFIG_COMMON_EVALUATE",
+    "desc": "通用评价",
+    "value": 0,
+    "valueStr": "21"
+  },
+  {
+    "ID": 195,
+    "name": "GLOBAL_CONFIG_WANTED_NUM",
+    "desc": "悬赏-随机关卡数（格式：每日池简单关卡数;每日池普通关卡数;每日池困难关卡数|心彩池简单关卡数;心彩池普通关卡数;心彩池困难关卡数）",
+    "value": 0,
+    "valueStr": "1;1;1|1;1;1"
+  },
+  {
+    "ID": 196,
+    "name": "GLOBAL_CONFIG_WANTED_TRAITS_NUM",
+    "desc": "悬赏-随机特性数（格式：特效池ID;抽取数量|特效池ID;抽取数量）",
+    "value": 0,
+    "valueStr": "1;1|2;1|3;1"
+  },
+  {
+    "ID": 197,
+    "name": "GLOBAL_CONFIG_WANTED_POST_NUM",
+    "desc": "悬赏-每天挑战次数（格式：日常类型挑战次数|心彩类型挑战次数）",
+    "value": 0,
+    "valueStr": "3|3"
+  },
+  {
+    "ID": 198,
+    "name": "GLOBAL_CONFIG_WANTED_ROLL_NUM",
+    "desc": "悬赏-每天重刷次数",
+    "value": 10,
+    "valueStr": ""
+  },
+  {
+    "ID": 199,
+    "name": "GLOBAL_CONFIG_EXPLORE_DIALOG_DURATION",
+    "desc": "探索对话持续时间",
+    "value": 6000,
+    "valueStr": ""
+  },
+  {
+    "ID": 200,
+    "name": "GLOBAL_CONFIG_EXPLORE_DIALOG_SELECT_DURATION",
+    "desc": "探索对话选择持续时间",
+    "value": 2000,
+    "valueStr": ""
+  },
+  {
+    "ID": 201,
+    "name": "GLOBAL_CONFIG_ACTIVITY_COIN",
+    "desc": "角色活动货币列表",
+    "value": 0,
+    "valueStr": "10001;300001|10101;300002|10201;300003|10301;300005|10401;300006|10501;300007|10601;300008|10701;300009|10801;300010|10901;300011|11101;300012|11201;300013|11301;300014|11401;300015|11501;300016|11701;300018|11801;300019"
+  },
+  {
+    "ID": 202,
+    "name": "GLOBAL_CONFIG_BULLETHITPAUSE_PRIORITY",
+    "desc": "子弹打击顿帧优先级",
+    "value": 7,
+    "valueStr": ""
+  },
+  {
+    "ID": 203,
+    "name": "GLOBAL_CONFIG_TW_SERVICE_DISCORD",
+    "desc": "繁体Discord",
+    "value": 0,
+    "valueStr": "https://discord.com/invite/tykeanQbXm"
+  },
+  {
+    "ID": 204,
+    "name": "GLOBAL_CONFIG_EQUIP_SWITCH_DIFFICULT_CONDITION",
+    "desc": "心彩切换困难按钮显示条件",
+    "value": 10,
+    "valueStr": ""
+  },
+  {
+    "ID": 205,
+    "name": "GLOBAL_CONFIG_DUNGEON_DAILY_LIMIT_I",
+    "desc": "心彩工坊困难本每日共用挑战次数",
+    "value": 3,
+    "valueStr": ""
+  },
+  {
+    "ID": 206,
+    "name": "GLOBAL_CONFIG_ACTIVITY_TICKET",
+    "desc": "角色活动门票列表",
+    "value": 0,
+    "valueStr": "10002;200001|10102;200002|10302;200003|10402;200004|10502;200005|10602;200006|10702;200007|10802;200008|10902;200009|11102;200010|11202;200011|11302;200012|11402;200013|11502;200014|11702;200016|11802;200017|11905;20106"
+  },
+  {
+    "ID": 207,
+    "name": "GLOBAL_CONFIG_DAILY_BOSS_PREVIEW_REWARD_12",
+    "desc": "魂迹boss预览奖励",
+    "value": 0,
+    "valueStr": "21|22|23"
+  },
+  {
+    "ID": 208,
+    "name": "GLOBAL_CONFIG_SIGN_OVERLAP_MAX_DAY",
+    "desc": "可叠加每日签到，可领取天数",
+    "value": 188,
+    "valueStr": ""
+  },
+  {
+    "ID": 209,
+    "name": "GLOBAL_CONFIG_SIGN_OVERLAP_DAYILY_REWARD_ID",
+    "desc": "可叠加每日签到，每日奖励道具ID",
+    "value": 203,
+    "valueStr": ""
+  },
+  {
+    "ID": 210,
+    "name": "GLOBAL_CONFIG_SIGN_OVERLAP_DAYILY_REWARD_NUM",
+    "desc": "可叠加每日签到，每日奖励道具数量",
+    "value": 10,
+    "valueStr": ""
+  },
+  {
+    "ID": 211,
+    "name": "GLOBAL_CONFIG_SHOP_FIRST_RECHARGE_ID",
+    "desc": "萌新首充ID",
+    "value": 200001,
+    "valueStr": ""
+  },
+  {
+    "ID": 212,
+    "name": "GLOBAL_CONFIG_SHOP_LUXURY_GIFT_ID",
+    "desc": "豪华赠礼ID",
+    "value": 20110,
+    "valueStr": ""
+  },
+  {
+    "ID": 213,
+    "name": "GLOBAL_SIGNIN_OVERLAP_START_TIMESTAMP",
+    "desc": "叠加签到(188)，开始计算的时间戳（秒）",
+    "value": 1761080400,
+    "valueStr": ""
+  },
+  {
+    "ID": 214,
+    "name": "GLOBAL_CONFIG_TAPTAP_SIGN",
+    "desc": "TapTap签到",
+    "value": 0,
+    "valueStr": "https://www.taptap.cn/events/game-sign/3j5pxg2p?utm_medium=rep&utm_source=rep_svaenm92aey_h5url9747&lrsinal=MobileView"
+  },
+  {
+    "ID": 215,
+    "name": "GLOBAL_CONFIG_STREETFIGHT_DAILY_LIMIT",
+    "desc": "街头争霸单日恢复次数",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 216,
+    "name": "GLOBAL_CONFIG_STREETFIGHT_TOTAL_LIMIT",
+    "desc": "街头争霸总恢复次数上限",
+    "value": 5,
+    "valueStr": ""
+  },
+  {
+    "ID": 217,
+    "name": "GLOBAL_CONFIG_STREETFIGHT_TICKET",
+    "desc": "街头争霸门票",
+    "value": 11,
+    "valueStr": ""
+  },
+  {
+    "ID": 218,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_ECHO_NUM_LIMIT",
+    "desc": "装备星级对应的回响词条数上限（1星|2星|3，星以此类推）",
+    "value": 0,
+    "valueStr": "0|0|0|1|2|3"
+  },
+  {
+    "ID": 219,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_ECHO_LOCK_COST",
+    "desc": "心彩回响锁定的消耗",
+    "value": 0,
+    "valueStr": "802;1"
+  },
+  {
+    "ID": 220,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_ECHO_REROLL_COST",
+    "desc": "心彩回响Reroll的消耗",
+    "value": 0,
+    "valueStr": "801;10|2;10000"
+  },
+  {
+    "ID": 221,
+    "name": "GLOBAL_CONFIG_SUIT_ENTRY_ECHO_ADD_COST",
+    "desc": "心彩解锁槽位的消耗",
+    "value": 0,
+    "valueStr": "804;1"
+  },
+  {
+    "ID": 222,
+    "name": "GLOBAL_CONFIG_REWARD_SHARING_01",
+    "desc": "分享奖励01",
+    "value": 0,
+    "valueStr": "203;5|2;20000"
+  },
+  {
+    "ID": 223,
+    "name": "GLOBAL_CONFIG_REWARD_SHARING_02",
+    "desc": "分享奖励02",
+    "value": 0,
+    "valueStr": "101;2|5;100"
+  },
+  {
+    "ID": 224,
+    "name": "GLOBAL_CONFIG_NEW_GIFT_PACKS_AVAILABLE",
+    "desc": "礼包上新展示",
+    "value": 0,
+    "valueStr": "2026-07-01-10:00:00_2026-08-01-10:00:00_20905_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20906_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20901_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20902_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20903_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20904_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20907_34;2;3|2026-07-01-10:00:00_2026-08-01-10:00:00_20908_34;2;3"
+  },
+  {
+    "ID": 225,
+    "name": "GLOBAL_CONFIG_GACHA_DAILY_LIMIT_BIND",
+    "desc": "卡池设置单日抽取上限",
+    "value": 0,
+    "valueStr": "89;900001|90;900002|91;900003|64;900004|1;900005|92;900006|93;900007|94;900008|95;900009|96;900010|97;900011|98;900012|99;900013|100;900014"
+  }
+]

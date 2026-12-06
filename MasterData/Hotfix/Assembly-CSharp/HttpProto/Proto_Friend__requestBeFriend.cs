@@ -1,0 +1,26 @@
+using System;
+using UnityEngine;
+
+namespace HttpProto;
+
+[Serializable]
+public class Proto_Friend__requestBeFriend : Proto_Base
+{
+	private delegate void delegateCreateForm(int in_userId);
+
+	public static string GetUrl(params object[] in_strArgs)
+	{
+		return string.Format("/user/friend/apply" + SessionVarify.Get(), in_strArgs);
+	}
+
+	public Proto_Friend__requestBeFriend()
+	{
+		_delegateCreateForm = new delegateCreateForm(createForm);
+	}
+
+	private void createForm(int in_userId)
+	{
+		_form = new WWWForm();
+		AddValue("friendId", in_userId.ToString());
+	}
+}

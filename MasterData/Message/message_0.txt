@@ -1,0 +1,65 @@
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "context":"喂！"}
+[#WAIT]{"delay":2.1}
+
+
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "context":"{#PLAYERNAME}"}
+[#WAIT]{"click":1}
+
+
+
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "pic":"审讯-蕾妮"}
+[#WAIT]{"click":1}
+
+
+
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "context":"点评点评，这图帅不帅？"}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "emo":"XXX"}
+[#WAIT]{"click":1}
+[#SELECT]{"context":[{"key":"帅毙了！", "trigger":1}, {"key":"这图有内容吗？！！！还有我不叫喂！", "trigger":2}]}
+
+[#SYSTEM]{"end":1}
+
+
+
+
+
+[#TRIGGER]1
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "context":"帅毙了"}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "context":"眼光不错，给你个红包"}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "gift":{"state":1, "desc":"XXX", "trigger":3, "reward":1}}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "context":"谢谢阿ser"}
+[#WAIT]{"click":1}
+
+
+
+
+[#TRIGGER]2
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "context":"这图有内容吗？！！！"}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":0, "name":"蕾妮", "portrait":"筱蕾01", "context":"我觉得你眼睛有问题，给你挂个号吧！"}
+[#WAIT]{"click":1}
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "context":"捏紧坨子！"}
+[#WAIT]{"click":1}
+[#SELECT]{"emo":[{"key":"XXX", "trigger":4}, {"key":"XXX", "trigger":5}]}
+
+
+[#TRIGGER]3
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "gift":{"state":2, "desc":"XXX"}}
+[#SYSTEM]{"context":"你已领取蕾妮的红包"}
+
+
+[#TRIGGER]4
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "emo":"XXX"}
+
+
+[#TRIGGER]5
+[#DIALOG]{"self":1, "name":"{#PLAYERNAME}", "portrait":"{#PLAYERPORT}", "emo":"XXX"}
+
+
+
+
+

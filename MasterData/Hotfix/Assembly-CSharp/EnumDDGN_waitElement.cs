@@ -1,0 +1,26 @@
+public enum EnumDDGN_waitElement
+{
+	CharacterGroupEmpty,
+	CharacterGroupAndAliasKilled,
+	WaitTime,
+	GroupNumber,
+	CharacterIdDie,
+	TriggerComplete,
+	CharacterIdHpRatio,
+	CharacterIdUseSkill,
+	EnemyKill,
+	LongPressAttackCount,
+	UIClose,
+	WaitOperation,
+	TriggerCounter,
+	GuideCompleted,
+	StartBuff,
+	ElementReaction,
+	WaitSkill,
+	Hit,
+	AutoBattle,
+	ExploreTriggerId,
+	ExploreMarkProgress,
+	ExploreDialogEnd,
+	End
+}

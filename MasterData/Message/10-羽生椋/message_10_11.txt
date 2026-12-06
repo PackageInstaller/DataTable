@@ -1,0 +1,41 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3278"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3279"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_3280", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_3281", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3282"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3283"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3284"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3285"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3286"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_3287", "trigger":203, "type":0, "norepeat":0}]}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3288"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_762", "portrait":"羽生椋_01", "context":"MessageStringKey_3289"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_3290"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

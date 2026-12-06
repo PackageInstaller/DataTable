@@ -1,0 +1,497 @@
+[
+  {
+    "ID": 1011,
+    "name": "抽卡引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;",
+      ""
+    ],
+    "autoNextId": "1021",
+    "priority": 0
+  },
+  {
+    "ID": 1021,
+    "name": "编队引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_GachaResult;1",
+      "4;2;"
+    ],
+    "autoNextId": "1031",
+    "priority": 0
+  },
+  {
+    "ID": 1031,
+    "name": "主线1-1引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Team;1",
+      "4;2;"
+    ],
+    "autoNextId": "1041",
+    "priority": 0
+  },
+  {
+    "ID": 1041,
+    "name": "主线1-2引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Team;1|3;100101;1",
+      "4;2;|3;100101;1"
+    ],
+    "autoNextId": "1051",
+    "priority": 0
+  },
+  {
+    "ID": 1051,
+    "name": "角色升级引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100102;1",
+      "4;2;|3;100102;1"
+    ],
+    "autoNextId": "1052",
+    "priority": 0
+  },
+  {
+    "ID": 1052,
+    "name": "启行指南引导1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_GrowUp;1|2;UI_UpgradeResult;0|3;100103;0",
+      "4;2;|3;100103;0"
+    ],
+    "autoNextId": "1053|1061",
+    "priority": 0
+  },
+  {
+    "ID": 1053,
+    "name": "启行指南引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Task;1|2;UIPop_RewardList;0|2;UpgradeResult;0",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 1061,
+    "name": "主线1-3引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Task;1|2;UIPop_RewardList;0|2;UpgradeResult;0",
+      "4;2;"
+    ],
+    "autoNextId": "1071",
+    "priority": 0
+  },
+  {
+    "ID": 1071,
+    "name": "主线1-4引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Team;1|3;100103;1",
+      "4;2;|3;100103;1"
+    ],
+    "autoNextId": "1103",
+    "priority": 0
+  },
+  {
+    "ID": 1081,
+    "name": "【废弃】引导1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100104;1",
+      "4;2;"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 1091,
+    "name": "记忆升级引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100104;1",
+      "4;2;|3;100104;1"
+    ],
+    "autoNextId": "1101",
+    "priority": 0
+  },
+  {
+    "ID": 1101,
+    "name": "记忆穿戴引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_CoreStrength;1|2;UI_UpgradeResult;0",
+      "4;2;"
+    ],
+    "autoNextId": "1102",
+    "priority": 0
+  },
+  {
+    "ID": 1102,
+    "name": "邮件领取引导【滑稽】",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_CoreEquip;1|2;UI_UpgradeResult;0|2;UI_CoreStrength;0",
+      "4;2;"
+    ],
+    "autoNextId": "2011|2062|2072|2021|2041|2051|2053|2061|2081|2031|3002|2073",
+    "priority": 0
+  },
+  {
+    "ID": 1103,
+    "name": "领取阶段性奖励引导1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100104;1",
+      "4;2;|3;100104;1"
+    ],
+    "autoNextId": "1104|1091",
+    "priority": 0
+  },
+  {
+    "ID": 1104,
+    "name": "领取阶段性奖励引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UIPop_DungeonStageReward;1|2;UIPop_RewardList;0",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2011,
+    "name": "EX关卡引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100108;1|12;100151;",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2031,
+    "name": "徽章4件套穿戴升级引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "3;100199;1|2;UI_ChapterChoose;1",
+      "4;2;|3;100199;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2073,
+    "name": "虹蚀空间",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1|3;100202;1",
+      "4;2;|3;100202;1"
+    ],
+    "autoNextId": "2100",
+    "priority": 0
+  },
+  {
+    "ID": 2072,
+    "name": "深渊引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "1;25;|11;19;",
+      "2;UI_Abyss;1|1;25"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2021,
+    "name": "日常玩法引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100110;1|11;11;",
+      "2;UI_DailyDungeon;1|3;100110;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2041,
+    "name": "职业玩法引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100204;1|11;47;",
+      "2;UI_CareerDungeon;1|3;100204;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2051,
+    "name": "无尽列车引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100116;1|11;20;",
+      "2;UI_Tower;1|3;100116;1"
+    ],
+    "autoNextId": "2052",
+    "priority": 0
+  },
+  {
+    "ID": 2052,
+    "name": "无尽列车引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Train;1|3;301001;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2053,
+    "name": "缘分引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100116;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2061,
+    "name": "心彩本引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100216;1|11;21;",
+      "2;UI_DailyBoss;1|3;100216;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2062,
+    "name": "派遣引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100208;1|11;49;",
+      "2;UI_Dispatch;1|3;100208;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2081,
+    "name": "肉鸽引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "4;2;|3;100312;1|11;18;",
+      "2;UI_Rogue;1|3;100312;1"
+    ],
+    "autoNextId": "2082",
+    "priority": 0
+  },
+  {
+    "ID": 2082,
+    "name": "初始选择词条引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1001;",
+      ""
+    ],
+    "autoNextId": "2083",
+    "priority": 0
+  },
+  {
+    "ID": 2083,
+    "name": "普通战斗事件引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1002;",
+      ""
+    ],
+    "autoNextId": "2084",
+    "priority": 0
+  },
+  {
+    "ID": 2084,
+    "name": "胜利后选择词条引导-蓝",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1002;|3;501101^501151;1|2;UIPop_RogueChooseMarvel;1",
+      ""
+    ],
+    "autoNextId": "2085",
+    "priority": 0
+  },
+  {
+    "ID": 2085,
+    "name": "精英战斗事件引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1003;",
+      ""
+    ],
+    "autoNextId": "2086",
+    "priority": 0
+  },
+  {
+    "ID": 2086,
+    "name": "胜利后选择词条引导-紫",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1003;|3;501152^501102;1|2;UIPop_RogueChooseMarvel;1",
+      ""
+    ],
+    "autoNextId": "2087",
+    "priority": 0
+  },
+  {
+    "ID": 2087,
+    "name": "商店引导1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1005;|2;UIPop_RoguePluginGet;0|2;UI_RogueChooseEvent;0|2;UI_Dungeon;0",
+      ""
+    ],
+    "autoNextId": "2088|2091",
+    "priority": 0
+  },
+  {
+    "ID": 2088,
+    "name": "商店引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueShop;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2091,
+    "name": "徽章2件套引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "8;1;0|2;UI_RogueSettle;1",
+      "8;1;0|4;2;"
+    ],
+    "autoNextId": "2092",
+    "priority": 0
+  },
+  {
+    "ID": 2092,
+    "name": "肉鸽天赋引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Rogue;1",
+      ""
+    ],
+    "autoNextId": "2094|2096|2097",
+    "priority": 0
+  },
+  {
+    "ID": 2093,
+    "name": "【废弃】引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Rogue;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2094,
+    "name": "肉鸽套装引导1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UIPop_RogueSuitActive;1",
+      ""
+    ],
+    "autoNextId": "2095",
+    "priority": 0
+  },
+  {
+    "ID": 2095,
+    "name": "肉鸽套装引导2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueChooseRoom;1|9;1105;|2;UIPop_RoguePluginGet;0",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2096,
+    "name": "肉鸽奖励引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_RogueBonusReward;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2097,
+    "name": "肉鸽中角色阵亡引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_Dungeon;0|2;UI_RogueEntrance;0|2;UI_RogueChallengeDetail;0|2;UI_RogueChooseRoom;1|2;UIPop_RoguePluginGet;0|2;UIPop_RogueChooseMarvel;0|10;;",
+      "4;2;|10;;"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 3000,
+    "name": "hold  up-1",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UIPop_HoldUpTaskAppear;1",
+      ""
+    ],
+    "autoNextId": "3001",
+    "priority": 0
+  },
+  {
+    "ID": 3001,
+    "name": "hold up-2",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_DungeonEntrance;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 3002,
+    "name": "hold  up-3",
+    "updateCheck": 1,
+    "_startCondition": [
+      "2;UI_HoldUpChoose;1",
+      ""
+    ],
+    "autoNextId": "",
+    "priority": 0
+  },
+  {
+    "ID": 2100,
+    "name": "虹蚀200日常资源本引导",
+    "updateCheck": 1,
+    "_startCondition": [
+      "3;8100020;1|5;1;",
+      "4;2;|3;8100020;1"
+    ],
+    "autoNextId": "",
+    "priority": 0
+  }
+]

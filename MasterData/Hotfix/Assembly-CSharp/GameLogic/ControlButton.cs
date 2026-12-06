@@ -1,0 +1,35 @@
+namespace GameLogic;
+
+public enum ControlButton
+{
+	Void = -1,
+	A = 0,
+	B = 1,
+	Y = 2,
+	X = 3,
+	RB = 4,
+	LB = 5,
+	LT = 6,
+	RT = 7,
+	RS = 8,
+	LS = 9,
+	U = 10,
+	D = 11,
+	L = 12,
+	R = 13,
+	Start = 14,
+	Menu = 15,
+	Max = 16,
+	Passive = 100,
+	UnUse = 101,
+	ChangeCharacter = 201,
+	PlayerHP = 202,
+	BossHP = 203,
+	DungeonTime = 204,
+	LongDungeon = 205,
+	Combo = 2106,
+	PlayerHead = 207,
+	PropertyUp = 208,
+	ChangeTeam = 209,
+	BattleAssist = 210
+}

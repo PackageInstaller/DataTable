@@ -1,0 +1,105 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_7597"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4780"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4781"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_4782", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_4783", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4784"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4785"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4786"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4787"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4788"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4784"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4785"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4786"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4787"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4788"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_4789", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_4790", "trigger":204, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4791"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4792"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4793"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4794"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4795"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4796"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4797"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4798"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4799"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4800"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_4801", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_4802", "trigger":206, "type":0, "norepeat":0}]}
+
+[#TRIGGER]205
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]206
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4803"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "emo":"震惊"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4804"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "emo":"尬笑"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4805"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4806"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4807"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4808"}
+[#WAIT]{"click":0, "delay":2, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4809"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "emo":"鲨鲨无语"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4810"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "emo":"流泪祈祷"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

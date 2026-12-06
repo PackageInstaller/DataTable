@@ -1,0 +1,95 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_284"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_285", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_286", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_287"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_288"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_287"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_289"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_290"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_291", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_2434", "trigger":204, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_293"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_294"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_295"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_296"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_297"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_298"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_299"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_300"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_301"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_302"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_303"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_304", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_305", "trigger":206, "type":0, "norepeat":0},{"key":"MessageStringKey_306", "trigger":207, "type":0, "norepeat":0}]}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_307"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_307"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]207
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_307"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_308"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":304}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_309", "trigger":208, "type":0, "norepeat":0},{"key":"MessageStringKey_310", "trigger":209, "type":0, "norepeat":0}]}
+
+[#TRIGGER]208
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_311"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":99}
+
+[#TRIGGER]209
+[#DIALOG]{"self":0, "name":"MessageStringKey_283", "portrait":"夏洛特_01", "context":"MessageStringKey_311"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":99}

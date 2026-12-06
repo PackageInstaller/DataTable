@@ -1,0 +1,968 @@
+[
+  {
+    "ID": 1,
+    "_name": "EquipSuitGroup__name_1",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_1",
+    "icon": "狂欢沙锤",
+    "_trait": [
+      "6;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200101"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "101511|101512|101513|101514",
+    "show_item": "30001|31001|32001|33001"
+  },
+  {
+    "ID": 2,
+    "_name": "EquipSuitGroup__name_2",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_2",
+    "icon": "秩序的执行者",
+    "_trait": [
+      "4;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200201"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "102511|102512|102513|102514",
+    "show_item": "30002|31002|32002|33002"
+  },
+  {
+    "ID": 3,
+    "_name": "EquipSuitGroup__name_3",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_3",
+    "icon": "惩戒发条",
+    "_trait": [
+      "30;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "103511|103512|103513|103514",
+    "show_item": "30003|31003|32003|33003"
+  },
+  {
+    "ID": 4,
+    "_name": "EquipSuitGroup__name_4",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_4",
+    "icon": "虹光皇冠",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200401"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "104511|104512|104513|104514",
+    "show_item": "30004|31004|32004|33004"
+  },
+  {
+    "ID": 5,
+    "_name": "EquipSuitGroup__name_5",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_5",
+    "icon": "禁锢手铐",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "1200501|1200502|1200503",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "105511|105512",
+    "show_item": "30005|31005|32005|33005"
+  },
+  {
+    "ID": 6,
+    "_name": "EquipSuitGroup__name_6",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_6",
+    "icon": "迷失羽翅",
+    "_trait": [
+      "5;1000",
+      ""
+    ],
+    "_skillId": [
+      "1200601|1200602|1200603",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "106511|106512",
+    "show_item": "30006|31006|32006|33006"
+  },
+  {
+    "ID": 7,
+    "_name": "EquipSuitGroup__name_7",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_7",
+    "icon": "隐忍刻刀",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1200701|1200702|1200703|1200704",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "107511|107512",
+    "show_item": "30007|31007|32007|33007"
+  },
+  {
+    "ID": 8,
+    "_name": "EquipSuitGroup__name_8",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_8",
+    "icon": "残缺爱伞",
+    "_trait": [
+      "44;2000",
+      ""
+    ],
+    "_skillId": [
+      "1200801|1200802|1200803",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "108511|108512",
+    "show_item": "30008|31008|32008|33008"
+  },
+  {
+    "ID": 9,
+    "_name": "EquipSuitGroup__name_9",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_9",
+    "icon": "自负礼帽",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1200901|1200902|1200903|1200904",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "109511|109512",
+    "show_item": "30009|31009|32009|33009"
+  },
+  {
+    "ID": 10,
+    "_name": "EquipSuitGroup__name_10",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_10",
+    "icon": "聒噪面具",
+    "_trait": [
+      "45;2000",
+      ""
+    ],
+    "_skillId": [
+      "1201001|1201002|1201003",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "110511|110512",
+    "show_item": "30010|31010|32010|33010"
+  },
+  {
+    "ID": 11,
+    "_name": "EquipSuitGroup__name_11",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_11",
+    "icon": "真我秀发",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1201101|1201102",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "111511|111512",
+    "show_item": "30011|31011|32011|33011"
+  },
+  {
+    "ID": 12,
+    "_name": "EquipSuitGroup__name_12",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_12",
+    "icon": "疯狂着色",
+    "_trait": [
+      "21;1000",
+      ""
+    ],
+    "_skillId": [
+      "1201201|1201202|1201203",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "112511|112512",
+    "show_item": "30012|31012|32012|33012"
+  },
+  {
+    "ID": 13,
+    "_name": "EquipSuitGroup__name_13",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_13",
+    "icon": "欢愉之袍",
+    "_trait": [
+      "19;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "113511|113512|113513|113514",
+    "show_item": "30013|31013|32013|33013"
+  },
+  {
+    "ID": 14,
+    "_name": "EquipSuitGroup__name_14",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_14",
+    "icon": "寒夜的稻草人",
+    "_trait": [
+      "18;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ";120140100"
+    ],
+    "synthetic_item": "114511|114512|114513|114514",
+    "show_item": "30014|31014|32014|33014"
+  },
+  {
+    "ID": 15,
+    "_name": "EquipSuitGroup__name_15",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_15",
+    "icon": "炽心钻戒",
+    "_trait": [
+      "16;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ";120150100|;120150200"
+    ],
+    "synthetic_item": "115511|115512|115513|115514",
+    "show_item": "30015|31015|32015|33015"
+  },
+  {
+    "ID": 16,
+    "_name": "EquipSuitGroup__name_16",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_16",
+    "icon": "电磁齿轮",
+    "_trait": [
+      "17;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201601"
+    ],
+    "_bulletMechId": [
+      "",
+      ";120160100"
+    ],
+    "synthetic_item": "116511|116512|116513|116514",
+    "show_item": "30016|31016|32016|33016"
+  },
+  {
+    "ID": 17,
+    "_name": "EquipSuitGroup__name_17",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_17",
+    "icon": "锐利的三只眼",
+    "_trait": [
+      "21;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201801"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "117511|117512|117513|117514",
+    "show_item": "30017|31017|32017|33017"
+  },
+  {
+    "ID": 18,
+    "_name": "EquipSuitGroup__name_18",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_18",
+    "icon": "初生玫瑰",
+    "_trait": [
+      "5;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201901"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "118511|118512|118513|118514",
+    "show_item": "30018|31018|32018|33018"
+  },
+  {
+    "ID": 19,
+    "_name": "EquipSuitGroup__name_19",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_19",
+    "icon": "机巧防壁",
+    "_trait": [
+      "7;1500",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202001"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "119511|119512|119513|119514",
+    "show_item": "30019|31019|32019|33019"
+  },
+  {
+    "ID": 20,
+    "_name": "EquipSuitGroup__name_20",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_20",
+    "icon": "惊奇礼物",
+    "_trait": [
+      "25;1500",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201701"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "120511|120512|120513|120514",
+    "show_item": "30020|31020|32020|33020"
+  },
+  {
+    "ID": 21,
+    "_name": "EquipSuitGroup__name_21",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_21",
+    "icon": "影刃",
+    "_trait": [
+      "6;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202101"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "121511|121512|121513|121514",
+    "show_item": "30021|31021|32021|33021"
+  },
+  {
+    "ID": 22,
+    "_name": "EquipSuitGroup__name_22",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_22",
+    "icon": "掌中奇策",
+    "_trait": [
+      "30;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202201"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "122511|122512|122513|122514",
+    "show_item": "30022|31022|32022|33022"
+  },
+  {
+    "ID": 23,
+    "_name": "EquipSuitGroup__name_23",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_23",
+    "icon": "权术统御",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "123511|123512|123513|123514",
+    "show_item": "30023|31023|32023|33023"
+  },
+  {
+    "ID": 24,
+    "_name": "EquipSuitGroup__name_1",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_1",
+    "icon": "狂欢沙锤",
+    "_trait": [
+      "6;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200101"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "101611|101612|101613|101614",
+    "show_item": "34001"
+  },
+  {
+    "ID": 25,
+    "_name": "EquipSuitGroup__name_2",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_2",
+    "icon": "秩序的执行者",
+    "_trait": [
+      "4;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200201"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "102611|102612|102613|102614",
+    "show_item": "34002"
+  },
+  {
+    "ID": 26,
+    "_name": "EquipSuitGroup__name_3",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_3",
+    "icon": "惩戒发条",
+    "_trait": [
+      "30;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "103611|103612|103613|103614",
+    "show_item": "34003"
+  },
+  {
+    "ID": 27,
+    "_name": "EquipSuitGroup__name_4",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_4",
+    "icon": "虹光皇冠",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1200401"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "104611|104612|104613|104614",
+    "show_item": "34004"
+  },
+  {
+    "ID": 28,
+    "_name": "EquipSuitGroup__name_5",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_5",
+    "icon": "禁锢手铐",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "1200501|1200502|1200503",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "105611|105612",
+    "show_item": "34005"
+  },
+  {
+    "ID": 29,
+    "_name": "EquipSuitGroup__name_6",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_6",
+    "icon": "迷失羽翅",
+    "_trait": [
+      "5;1000",
+      ""
+    ],
+    "_skillId": [
+      "1200601|1200602|1200603",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "106611|106612",
+    "show_item": "34006"
+  },
+  {
+    "ID": 30,
+    "_name": "EquipSuitGroup__name_7",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_7",
+    "icon": "隐忍刻刀",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1200701|1200702|1200703|1200704",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "107611|107612",
+    "show_item": "34007"
+  },
+  {
+    "ID": 31,
+    "_name": "EquipSuitGroup__name_8",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_8",
+    "icon": "残缺爱伞",
+    "_trait": [
+      "44;2000",
+      ""
+    ],
+    "_skillId": [
+      "1200801|1200802|1200803",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "108611|108612",
+    "show_item": "34008"
+  },
+  {
+    "ID": 32,
+    "_name": "EquipSuitGroup__name_9",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_9",
+    "icon": "自负礼帽",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1200901|1200902|1200903|1200904",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "109611|109612",
+    "show_item": "34009"
+  },
+  {
+    "ID": 33,
+    "_name": "EquipSuitGroup__name_10",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_10",
+    "icon": "聒噪面具",
+    "_trait": [
+      "45;2000",
+      ""
+    ],
+    "_skillId": [
+      "1201001|1201002|1201003",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "110611|110612",
+    "show_item": "34010"
+  },
+  {
+    "ID": 34,
+    "_name": "EquipSuitGroup__name_11",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_11",
+    "icon": "真我秀发",
+    "_trait": [
+      "",
+      ""
+    ],
+    "_skillId": [
+      "1201101|1201102",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "111611|111612",
+    "show_item": "34011"
+  },
+  {
+    "ID": 35,
+    "_name": "EquipSuitGroup__name_12",
+    "type": 2,
+    "_desc": "EquipSuitGroup__desc_12",
+    "icon": "疯狂着色",
+    "_trait": [
+      "21;1000",
+      ""
+    ],
+    "_skillId": [
+      "1201201|1201202|1201203",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "112611|112612",
+    "show_item": "34012"
+  },
+  {
+    "ID": 36,
+    "_name": "EquipSuitGroup__name_13",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_13",
+    "icon": "欢愉之袍",
+    "_trait": [
+      "19;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "113611|113612|113613|113614",
+    "show_item": "34013"
+  },
+  {
+    "ID": 37,
+    "_name": "EquipSuitGroup__name_14",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_14",
+    "icon": "寒夜的稻草人",
+    "_trait": [
+      "18;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ";120140100"
+    ],
+    "synthetic_item": "114611|114612|114613|114614",
+    "show_item": "34014"
+  },
+  {
+    "ID": 38,
+    "_name": "EquipSuitGroup__name_15",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_15",
+    "icon": "炽心钻戒",
+    "_trait": [
+      "16;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      ""
+    ],
+    "_bulletMechId": [
+      "",
+      ";120150100|;120150200"
+    ],
+    "synthetic_item": "115611|115612|115613|115614",
+    "show_item": "34015"
+  },
+  {
+    "ID": 39,
+    "_name": "EquipSuitGroup__name_16",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_16",
+    "icon": "电磁齿轮",
+    "_trait": [
+      "17;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201601"
+    ],
+    "_bulletMechId": [
+      "",
+      ";120160100"
+    ],
+    "synthetic_item": "116611|116612|116613|116614",
+    "show_item": "34016"
+  },
+  {
+    "ID": 40,
+    "_name": "EquipSuitGroup__name_17",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_17",
+    "icon": "锐利的三只眼",
+    "_trait": [
+      "21;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201801"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "117611|117612|117613|117614",
+    "show_item": "34017"
+  },
+  {
+    "ID": 41,
+    "_name": "EquipSuitGroup__name_18",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_18",
+    "icon": "初生玫瑰",
+    "_trait": [
+      "5;2000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201901"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "118611|118612|118613|118614",
+    "show_item": "34018"
+  },
+  {
+    "ID": 42,
+    "_name": "EquipSuitGroup__name_19",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_19",
+    "icon": "机巧防壁",
+    "_trait": [
+      "7;1500",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202001"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "119611|119612|119613|119614",
+    "show_item": "34019"
+  },
+  {
+    "ID": 43,
+    "_name": "EquipSuitGroup__name_20",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_20",
+    "icon": "惊奇礼物",
+    "_trait": [
+      "25;1500",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1201701"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "120611|120612|120613|120614",
+    "show_item": "34020"
+  },
+  {
+    "ID": 44,
+    "_name": "EquipSuitGroup__name_21",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_21",
+    "icon": "影刃",
+    "_trait": [
+      "6;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202101"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "121611|121612|121613|121614",
+    "show_item": "34021"
+  },
+  {
+    "ID": 45,
+    "_name": "EquipSuitGroup__name_22",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_22",
+    "icon": "掌中奇策",
+    "_trait": [
+      "30;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202201"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "122611|122612|122613|122614",
+    "show_item": "34022"
+  },
+  {
+    "ID": 46,
+    "_name": "EquipSuitGroup__name_23",
+    "type": 1,
+    "_desc": "EquipSuitGroup__desc_23",
+    "icon": "权术统御",
+    "_trait": [
+      "20;1000",
+      ""
+    ],
+    "_skillId": [
+      "",
+      "1202301"
+    ],
+    "_bulletMechId": [
+      "",
+      ""
+    ],
+    "synthetic_item": "123611|123612|123613|123614",
+    "show_item": "34023"
+  }
+]

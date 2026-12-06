@@ -1,0 +1,162 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+[AddComponentMenu("NGUI/Internal/Debug")]
+public class NGUIDebug : MonoBehaviour
+{
+	private static bool mRayDebug = false;
+
+	private static List<string> mLines = new List<string>();
+
+	private static NGUIDebug mInstance = null;
+
+	public static bool debugRaycast
+	{
+		get
+		{
+			return mRayDebug;
+		}
+		set
+		{
+			mRayDebug = value;
+			if (value && Application.isPlaying)
+			{
+				CreateInstance();
+			}
+		}
+	}
+
+	public static void CreateInstance()
+	{
+		if (mInstance == null)
+		{
+			GameObject gameObject = new GameObject("_NGUI Debug");
+			mInstance = gameObject.AddComponent<NGUIDebug>();
+			Object.DontDestroyOnLoad(gameObject);
+		}
+	}
+
+	private static void LogString(string text)
+	{
+		if (Application.isPlaying)
+		{
+			if (mLines.Count > 20)
+			{
+				mLines.RemoveAt(0);
+			}
+			mLines.Add(text);
+			CreateInstance();
+		}
+	}
+
+	public static void Log(params object[] objs)
+	{
+		string text = "";
+		for (int i = 0; i < objs.Length; i++)
+		{
+			text = ((i != 0) ? (text + ", " + objs[i].ToString()) : (text + objs[i].ToString()));
+		}
+		LogString(text);
+	}
+
+	public static void Log(string s)
+	{
+		if (!string.IsNullOrEmpty(s))
+		{
+			string[] array = s.Split('\n');
+			for (int i = 0; i < array.Length; i++)
+			{
+				LogString(array[i]);
+			}
+		}
+	}
+
+	public static void Clear()
+	{
+		mLines.Clear();
+	}
+
+	public static void DrawBounds(Bounds b)
+	{
+		_ = b.center;
+		_ = b.center - b.extents;
+		_ = b.center + b.extents;
+	}
+
+	private void OnGUI()
+	{
+		Rect position = new Rect(5f, 5f, 1000f, 22f);
+		if (mRayDebug)
+		{
+			string text = "Scheme: " + UICamera.currentScheme;
+			GUI.color = Color.black;
+			GUI.Label(position, text);
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, text);
+			position.y += 18f;
+			position.x++;
+			text = "Hover: " + NGUITools.GetHierarchy(UICamera.hoveredObject).Replace("\"", "");
+			GUI.color = Color.black;
+			GUI.Label(position, text);
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, text);
+			position.y += 18f;
+			position.x++;
+			text = "Selection: " + NGUITools.GetHierarchy(UICamera.selectedObject).Replace("\"", "");
+			GUI.color = Color.black;
+			GUI.Label(position, text);
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, text);
+			position.y += 18f;
+			position.x++;
+			text = "Controller: " + NGUITools.GetHierarchy(UICamera.controllerNavigationObject).Replace("\"", "");
+			GUI.color = Color.black;
+			GUI.Label(position, text);
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, text);
+			position.y += 18f;
+			position.x++;
+			text = "Active events: " + UICamera.CountInputSources();
+			if (UICamera.disableController)
+			{
+				text += ", disabled controller";
+			}
+			if (UICamera.ignoreControllerInput)
+			{
+				text += ", ignore controller";
+			}
+			if (UICamera.inputHasFocus)
+			{
+				text += ", input focus";
+			}
+			GUI.color = Color.black;
+			GUI.Label(position, text);
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, text);
+			position.y += 18f;
+			position.x++;
+		}
+		int i = 0;
+		for (int count = mLines.Count; i < count; i++)
+		{
+			GUI.color = Color.black;
+			GUI.Label(position, mLines.get_Item(i));
+			position.y--;
+			position.x--;
+			GUI.color = Color.white;
+			GUI.Label(position, mLines.get_Item(i));
+			position.y += 18f;
+			position.x++;
+		}
+	}
+}

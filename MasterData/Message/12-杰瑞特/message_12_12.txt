@@ -1,0 +1,109 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2591"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2592"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2593"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_2594", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_2595", "trigger":202, "type":0, "norepeat":0},{"key":"MessageStringKey_2596", "trigger":203, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2597"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2598"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2599"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2600"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2601"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2602"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2603"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2604"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2605"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_2606", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_2607", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_2608", "trigger":206, "type":0, "norepeat":0}]}
+
+[#TRIGGER]204
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2609"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2610"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]205
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2611"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2612"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2613"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]206
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2609"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2610"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2614"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2615"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_2616", "trigger":207, "type":0, "norepeat":0},{"key":"MessageStringKey_2617", "trigger":208, "type":0, "norepeat":0},{"key":"MessageStringKey_2618", "trigger":209, "type":0, "norepeat":0}]}
+
+[#TRIGGER]207
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2619"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2620"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]208
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2621"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]209
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2622"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2623"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2624"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2625"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2626"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_430", "portrait":"杰瑞特_01", "context":"MessageStringKey_2627"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2628"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

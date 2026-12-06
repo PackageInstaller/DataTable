@@ -1,0 +1,90 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2816"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2817"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2818"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_2819", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_2820", "trigger":202, "type":0, "norepeat":0},{"key":"MessageStringKey_2821", "trigger":203, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2822"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2823"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2824"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2825"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2826"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_2827", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_2828", "trigger":205, "type":0, "norepeat":0},{"key":"MessageStringKey_2829", "trigger":206, "type":0, "norepeat":0}]}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2830"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2831"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2832"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2833"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2834"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2835"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2836"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2837"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2838"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2839"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_2840", "trigger":207, "type":0, "norepeat":0},{"key":"MessageStringKey_2841", "trigger":208, "type":0, "norepeat":0}]}
+
+[#TRIGGER]207
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2842"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]208
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2843"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2844"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_529", "portrait":"瑞贝卡_01", "context":"MessageStringKey_2845"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2846"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

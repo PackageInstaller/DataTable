@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--EXPORTED BY TOOL, DON'T MODIFY IT!-->
+<agents version="1" signature="1228521495">
+  <agent type="GameLogic::GameModules::CombatModule::DCombatCore" base="behaviac::Agent" signature="2007938476">
+    <properties>
+      <property name="AILoopCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AILoopSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AtkCDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AtkCDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AttackCDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AttackCDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AttackCountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="AttAllowedWaitCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="ComboCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="CounterTemp" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DecisionCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DecisionNumRandom" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DecisionPriority" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DefCDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DefCDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DustBuffGroup" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="DustConfigSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="InitAILoopCost" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isAddHP" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isAfterChange" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isAttackReady" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isAttackSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsBorn" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isChangeReady" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isComboCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isComboSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsHighPriority" type="bool" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isInDust" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isInDustLv" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isManual" type="bool" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsManualCount" type="int" member="true" static="true" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsPreSkill" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsRunTo" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isSkill05Ready" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isStageActCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsStageChange" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isSummonPre" type="bool" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="isWeak" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="IsWeakened" type="bool" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="LastBias" type="UnityEngine::Vector3" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SelfGroupName" type="string" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SelfRoleID" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SequenceNum" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill01CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill01CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill01CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill02CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill02CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill02CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill03CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill03CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill03CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill04CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill04CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill04CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill05CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill05CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill05CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill06CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill06CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill06CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill07CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill07CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill07CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill08CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill08CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill08CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill09CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill09CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill09CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill10CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill10CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill10CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill11CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill11CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill11CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill12CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill12CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill12CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill13CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill13CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill13CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill14CDCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill14CDSet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="Skill14CountFix" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SkillChose" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SkillFixTemp" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SkillLength" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SkillNum" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="skillStandbyCount" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="skillStandbySet" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SummonLimit" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SummonNum" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="SummonSkillIndex" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+      <property name="WatchOnNumRandom" type="int" member="true" static="false" agent="GameLogic::GameModules::CombatModule::DCombatCore" />
+    </properties>
+  </agent>
+  <agent type="GameLogic::GameModules::StoryModule::DramaAgent" base="behaviac::Agent" signature="3889541676">
+    <properties>
+      <property name="ChoosedDialogBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="ChoosedTelestoryBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="isWorldSwitchEffectON" type="int" member="true" static="true" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber02" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber03" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+    </properties>
+  </agent>
+  <agent type="GameLogic::GameModules::StoryModule::DramaSelectorAgent" base="behaviac::Agent" signature="2654374267">
+    <properties>
+      <property name="ChoosedDialogBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaSelectorAgent" />
+      <property name="ChoosedTelestoryBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaSelectorAgent" />
+      <property name="RandomNumber" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaSelectorAgent" />
+    </properties>
+  </agent>
+  <agent type="NpcBubble" base="GameLogic::GameModules::StoryModule::DramaAgent" signature="3031130186">
+    <properties>
+      <property name="ChoosedDialogBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="ChoosedTelestoryBranchIdx" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="isWorldSwitchEffectON" type="int" member="true" static="true" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber02" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+      <property name="RandomNumber03" type="int" member="true" static="false" agent="GameLogic::GameModules::StoryModule::DramaAgent" />
+    </properties>
+  </agent>
+  <agent type="DungeonMonsterController" base="behaviac::Agent" signature="2415279419">
+    <properties>
+      <property name="CanAttMonCounter" type="int" member="false" static="false" defaultvalue="0" />
+      <property name="CanAttMonInterval" type="int" member="false" static="false" defaultvalue="0" />
+      <property name="CanAttMonNum" type="int" member="false" static="false" defaultvalue="0" />
+      <property name="IsControllerInitial" type="bool" member="false" static="false" defaultvalue="false" />
+    </properties>
+  </agent>
+</agents>

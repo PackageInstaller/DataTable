@@ -1,0 +1,6 @@
+using GameLogic.Data;
+using GameLogic.GameModules.PlayerModule;
+
+namespace GameLogic;
+
+public delegate void Signal_Character__chooseBuddy(GameData_CharacterPlayer in_buddyData, Buddy in_buddy);

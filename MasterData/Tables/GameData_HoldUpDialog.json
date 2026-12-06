@@ -1,0 +1,3622 @@
+[
+  {
+    "ID": 1,
+    "DialogId": 10011,
+    "OptionDialogId": 100111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_1",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_1",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 2,
+    "DialogId": 10011,
+    "OptionDialogId": 100112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_2",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_2",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 3,
+    "DialogId": 10012,
+    "OptionDialogId": 100121,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_3",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_3",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 4,
+    "DialogId": 10012,
+    "OptionDialogId": 100122,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_4",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_4",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 5,
+    "DialogId": 10021,
+    "OptionDialogId": 100211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_5",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_5",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 6,
+    "DialogId": 10021,
+    "OptionDialogId": 100212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_6",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_6",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 7,
+    "DialogId": 10022,
+    "OptionDialogId": 100221,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_7",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_7",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 8,
+    "DialogId": 10022,
+    "OptionDialogId": 100222,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_8",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_8",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 9,
+    "DialogId": 10031,
+    "OptionDialogId": 100311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_9",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_9",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 10,
+    "DialogId": 10031,
+    "OptionDialogId": 100312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_10",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_10",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 11,
+    "DialogId": 10032,
+    "OptionDialogId": 100321,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_11",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_11",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 12,
+    "DialogId": 10032,
+    "OptionDialogId": 100322,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_12",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_12",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 13,
+    "DialogId": 10041,
+    "OptionDialogId": 100411,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_13",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_13",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 14,
+    "DialogId": 10041,
+    "OptionDialogId": 100412,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_14",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_14",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 15,
+    "DialogId": 10042,
+    "OptionDialogId": 100421,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_15",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_15",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 16,
+    "DialogId": 10042,
+    "OptionDialogId": 100422,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_16",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_16",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 17,
+    "DialogId": 10051,
+    "OptionDialogId": 100511,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_17",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_17",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 18,
+    "DialogId": 10051,
+    "OptionDialogId": 100512,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_18",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_18",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 19,
+    "DialogId": 10052,
+    "OptionDialogId": 100521,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_19",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_19",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 20,
+    "DialogId": 10052,
+    "OptionDialogId": 100522,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_20",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_20",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 21,
+    "DialogId": 11051,
+    "OptionDialogId": 110511,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_21",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_21",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 22,
+    "DialogId": 11051,
+    "OptionDialogId": 110512,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_22",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_22",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 23,
+    "DialogId": 12021,
+    "OptionDialogId": 120211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_23",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_23",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 24,
+    "DialogId": 12021,
+    "OptionDialogId": 120212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_24",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_24",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 25,
+    "DialogId": 13011,
+    "OptionDialogId": 130111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_25",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_25",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 26,
+    "DialogId": 13011,
+    "OptionDialogId": 130112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_26",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_26",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 27,
+    "DialogId": 14031,
+    "OptionDialogId": 140311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_27",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_27",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 28,
+    "DialogId": 14031,
+    "OptionDialogId": 140312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_28",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_28",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 29,
+    "DialogId": 15041,
+    "OptionDialogId": 150411,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_29",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_29",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 30,
+    "DialogId": 15041,
+    "OptionDialogId": 150412,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_30",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_30",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 31,
+    "DialogId": 16011,
+    "OptionDialogId": 160111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_31",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_31",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 32,
+    "DialogId": 16011,
+    "OptionDialogId": 160112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_32",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_32",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 33,
+    "DialogId": 20011,
+    "OptionDialogId": 200111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_33",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_33",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 34,
+    "DialogId": 20011,
+    "OptionDialogId": 200112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_34",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_34",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 35,
+    "DialogId": 20012,
+    "OptionDialogId": 200121,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_35",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_35",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 36,
+    "DialogId": 20012,
+    "OptionDialogId": 200122,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_36",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_36",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 37,
+    "DialogId": 20021,
+    "OptionDialogId": 200211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_37",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_37",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 38,
+    "DialogId": 20021,
+    "OptionDialogId": 200212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_38",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_38",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 39,
+    "DialogId": 20022,
+    "OptionDialogId": 200221,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_39",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_39",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 40,
+    "DialogId": 20022,
+    "OptionDialogId": 200222,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_40",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_40",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 41,
+    "DialogId": 20031,
+    "OptionDialogId": 200311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_41",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_41",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 42,
+    "DialogId": 20031,
+    "OptionDialogId": 200312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_42",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_42",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 43,
+    "DialogId": 20032,
+    "OptionDialogId": 200321,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_43",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_43",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 44,
+    "DialogId": 20032,
+    "OptionDialogId": 200322,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_44",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_44",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 45,
+    "DialogId": 20041,
+    "OptionDialogId": 200411,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_45",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_45",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 46,
+    "DialogId": 20041,
+    "OptionDialogId": 200412,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_46",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_46",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 47,
+    "DialogId": 20042,
+    "OptionDialogId": 200421,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_47",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_47",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 48,
+    "DialogId": 20042,
+    "OptionDialogId": 200422,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_48",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_48",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 49,
+    "DialogId": 20051,
+    "OptionDialogId": 200511,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_49",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_49",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 50,
+    "DialogId": 20051,
+    "OptionDialogId": 200512,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_50",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_50",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 51,
+    "DialogId": 20052,
+    "OptionDialogId": 200521,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_51",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_51",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 52,
+    "DialogId": 20052,
+    "OptionDialogId": 200522,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_52",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_52",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 53,
+    "DialogId": 21011,
+    "OptionDialogId": 210111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_53",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_53",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 54,
+    "DialogId": 21011,
+    "OptionDialogId": 210112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_54",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_54",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 55,
+    "DialogId": 22031,
+    "OptionDialogId": 220311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_55",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_55",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 56,
+    "DialogId": 22031,
+    "OptionDialogId": 220312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_56",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_56",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 57,
+    "DialogId": 23021,
+    "OptionDialogId": 230211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_45",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_57",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 58,
+    "DialogId": 23021,
+    "OptionDialogId": 230212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_58",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_58",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 59,
+    "DialogId": 30011,
+    "OptionDialogId": 300111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_59",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_59",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 60,
+    "DialogId": 30011,
+    "OptionDialogId": 300112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_60",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_60",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 61,
+    "DialogId": 30012,
+    "OptionDialogId": 300121,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_61",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_61",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 62,
+    "DialogId": 30012,
+    "OptionDialogId": 300122,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_62",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_62",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 63,
+    "DialogId": 30021,
+    "OptionDialogId": 300211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_63",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_63",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 64,
+    "DialogId": 30021,
+    "OptionDialogId": 300212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_64",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_64",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 65,
+    "DialogId": 30022,
+    "OptionDialogId": 300221,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_65",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_65",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 66,
+    "DialogId": 30022,
+    "OptionDialogId": 300222,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_66",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_66",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 67,
+    "DialogId": 30031,
+    "OptionDialogId": 300311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_67",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_67",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 68,
+    "DialogId": 30031,
+    "OptionDialogId": 300312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_68",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_68",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 69,
+    "DialogId": 30032,
+    "OptionDialogId": 300321,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_69",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_69",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 70,
+    "DialogId": 30032,
+    "OptionDialogId": 300322,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_70",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_70",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 71,
+    "DialogId": 30041,
+    "OptionDialogId": 300411,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_71",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_71",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 72,
+    "DialogId": 30041,
+    "OptionDialogId": 300412,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_72",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_72",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 73,
+    "DialogId": 30042,
+    "OptionDialogId": 300421,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_73",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_73",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 74,
+    "DialogId": 30042,
+    "OptionDialogId": 300422,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_74",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_74",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 75,
+    "DialogId": 30051,
+    "OptionDialogId": 300511,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_75",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_75",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 76,
+    "DialogId": 30051,
+    "OptionDialogId": 300512,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_76",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_76",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 77,
+    "DialogId": 30052,
+    "OptionDialogId": 300521,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_77",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_77",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 78,
+    "DialogId": 30052,
+    "OptionDialogId": 300522,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_78",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_78",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 79,
+    "DialogId": 31051,
+    "OptionDialogId": 310511,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_79",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_79",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 80,
+    "DialogId": 31051,
+    "OptionDialogId": 310512,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_80",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_80",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 81,
+    "DialogId": 32021,
+    "OptionDialogId": 320211,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_81",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_81",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 82,
+    "DialogId": 32021,
+    "OptionDialogId": 320212,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_82",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_82",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 83,
+    "DialogId": 33041,
+    "OptionDialogId": 330411,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_83",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_83",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 84,
+    "DialogId": 33041,
+    "OptionDialogId": 330412,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_84",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_84",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 85,
+    "DialogId": 34031,
+    "OptionDialogId": 340311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_85",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_85",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 86,
+    "DialogId": 34031,
+    "OptionDialogId": 340312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_86",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_86",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 87,
+    "DialogId": 35011,
+    "OptionDialogId": 350111,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_87",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_87",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 88,
+    "DialogId": 35011,
+    "OptionDialogId": 350112,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_88",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_88",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 89,
+    "DialogId": 36031,
+    "OptionDialogId": 360311,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_89",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_89",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 90,
+    "DialogId": 36031,
+    "OptionDialogId": 360312,
+    "DialogReward": 0,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_90",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_90",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 91,
+    "DialogId": 100111,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_91",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_91",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_2"
+  },
+  {
+    "ID": 92,
+    "DialogId": 100111,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_92",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_92",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_3"
+  },
+  {
+    "ID": 93,
+    "DialogId": 100111,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_93",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_93",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_4"
+  },
+  {
+    "ID": 94,
+    "DialogId": 100112,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_94",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_94",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_5"
+  },
+  {
+    "ID": 95,
+    "DialogId": 100112,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_95",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_95",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_6"
+  },
+  {
+    "ID": 96,
+    "DialogId": 100112,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_96",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_96",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_7"
+  },
+  {
+    "ID": 97,
+    "DialogId": 100121,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_97",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_97",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_8"
+  },
+  {
+    "ID": 98,
+    "DialogId": 100121,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_98",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_98",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_9"
+  },
+  {
+    "ID": 99,
+    "DialogId": 100121,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_99",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_99",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_10"
+  },
+  {
+    "ID": 100,
+    "DialogId": 100122,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_100",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_100",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_11"
+  },
+  {
+    "ID": 101,
+    "DialogId": 100122,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_101",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_101",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_12"
+  },
+  {
+    "ID": 102,
+    "DialogId": 100122,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_102",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_102",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_13"
+  },
+  {
+    "ID": 103,
+    "DialogId": 100211,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_103",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_103",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_14"
+  },
+  {
+    "ID": 104,
+    "DialogId": 100211,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_104",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_104",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_15"
+  },
+  {
+    "ID": 105,
+    "DialogId": 100211,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_105",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_105",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_16"
+  },
+  {
+    "ID": 106,
+    "DialogId": 100212,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_106",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_106",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_17"
+  },
+  {
+    "ID": 107,
+    "DialogId": 100212,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_107",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_107",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_18"
+  },
+  {
+    "ID": 108,
+    "DialogId": 100212,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_108",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_108",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_19"
+  },
+  {
+    "ID": 109,
+    "DialogId": 100221,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_109",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_109",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_20"
+  },
+  {
+    "ID": 110,
+    "DialogId": 100221,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_110",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_110",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_21"
+  },
+  {
+    "ID": 111,
+    "DialogId": 100221,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_111",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_111",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_22"
+  },
+  {
+    "ID": 112,
+    "DialogId": 100222,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_112",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_112",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_23"
+  },
+  {
+    "ID": 113,
+    "DialogId": 100222,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_113",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_113",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_24"
+  },
+  {
+    "ID": 114,
+    "DialogId": 100222,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_114",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_114",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_25"
+  },
+  {
+    "ID": 115,
+    "DialogId": 100311,
+    "OptionDialogId": 0,
+    "DialogReward": 36,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_115",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_115",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_26"
+  },
+  {
+    "ID": 116,
+    "DialogId": 100311,
+    "OptionDialogId": 0,
+    "DialogReward": 22,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_116",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_116",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_27"
+  },
+  {
+    "ID": 117,
+    "DialogId": 100311,
+    "OptionDialogId": 0,
+    "DialogReward": 8,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_117",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_117",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_28"
+  },
+  {
+    "ID": 118,
+    "DialogId": 100312,
+    "OptionDialogId": 0,
+    "DialogReward": 8,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_118",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_118",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_29"
+  },
+  {
+    "ID": 119,
+    "DialogId": 100312,
+    "OptionDialogId": 0,
+    "DialogReward": 22,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_119",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_119",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_30"
+  },
+  {
+    "ID": 120,
+    "DialogId": 100312,
+    "OptionDialogId": 0,
+    "DialogReward": 36,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_120",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_120",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_31"
+  },
+  {
+    "ID": 121,
+    "DialogId": 100321,
+    "OptionDialogId": 0,
+    "DialogReward": 8,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_121",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_121",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_32"
+  },
+  {
+    "ID": 122,
+    "DialogId": 100321,
+    "OptionDialogId": 0,
+    "DialogReward": 36,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_122",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_122",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_33"
+  },
+  {
+    "ID": 123,
+    "DialogId": 100321,
+    "OptionDialogId": 0,
+    "DialogReward": 22,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_123",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_123",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_34"
+  },
+  {
+    "ID": 124,
+    "DialogId": 100322,
+    "OptionDialogId": 0,
+    "DialogReward": 22,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_124",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_124",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_35"
+  },
+  {
+    "ID": 125,
+    "DialogId": 100322,
+    "OptionDialogId": 0,
+    "DialogReward": 8,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_125",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_125",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_36"
+  },
+  {
+    "ID": 126,
+    "DialogId": 100322,
+    "OptionDialogId": 0,
+    "DialogReward": 36,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_126",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_126",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_37"
+  },
+  {
+    "ID": 127,
+    "DialogId": 100411,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_127",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_127",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_38"
+  },
+  {
+    "ID": 128,
+    "DialogId": 100411,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_128",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_128",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_39"
+  },
+  {
+    "ID": 129,
+    "DialogId": 100411,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_129",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_129",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_40"
+  },
+  {
+    "ID": 130,
+    "DialogId": 100412,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_130",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_130",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_41"
+  },
+  {
+    "ID": 131,
+    "DialogId": 100412,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_131",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_131",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_42"
+  },
+  {
+    "ID": 132,
+    "DialogId": 100412,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_132",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_132",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_43"
+  },
+  {
+    "ID": 133,
+    "DialogId": 100421,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_133",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_133",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_44"
+  },
+  {
+    "ID": 134,
+    "DialogId": 100421,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_134",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_134",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_45"
+  },
+  {
+    "ID": 135,
+    "DialogId": 100421,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_135",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_135",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_46"
+  },
+  {
+    "ID": 136,
+    "DialogId": 100422,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_136",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_136",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_47"
+  },
+  {
+    "ID": 137,
+    "DialogId": 100422,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_137",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_137",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_48"
+  },
+  {
+    "ID": 138,
+    "DialogId": 100422,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_138",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_138",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_49"
+  },
+  {
+    "ID": 139,
+    "DialogId": 100511,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_139",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_139",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_50"
+  },
+  {
+    "ID": 140,
+    "DialogId": 100511,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_140",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_140",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_51"
+  },
+  {
+    "ID": 141,
+    "DialogId": 100511,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_141",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_141",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_52"
+  },
+  {
+    "ID": 142,
+    "DialogId": 100512,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_142",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_142",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_53"
+  },
+  {
+    "ID": 143,
+    "DialogId": 100512,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_143",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_143",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_54"
+  },
+  {
+    "ID": 144,
+    "DialogId": 100512,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_144",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_144",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_55"
+  },
+  {
+    "ID": 145,
+    "DialogId": 100521,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_145",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_145",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_56"
+  },
+  {
+    "ID": 146,
+    "DialogId": 100521,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_146",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_146",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_57"
+  },
+  {
+    "ID": 147,
+    "DialogId": 100521,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_147",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_147",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_58"
+  },
+  {
+    "ID": 148,
+    "DialogId": 100522,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_148",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_148",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_59"
+  },
+  {
+    "ID": 149,
+    "DialogId": 100522,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_149",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_149",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_60"
+  },
+  {
+    "ID": 150,
+    "DialogId": 100522,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_150",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_150",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_61"
+  },
+  {
+    "ID": 151,
+    "DialogId": 110511,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_151",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_151",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_62"
+  },
+  {
+    "ID": 152,
+    "DialogId": 110511,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_152",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_152",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_63"
+  },
+  {
+    "ID": 153,
+    "DialogId": 110511,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_153",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_153",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_64"
+  },
+  {
+    "ID": 154,
+    "DialogId": 110512,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_154",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_154",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_65"
+  },
+  {
+    "ID": 155,
+    "DialogId": 110512,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_155",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_155",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_66"
+  },
+  {
+    "ID": 156,
+    "DialogId": 110512,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_156",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_156",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_67"
+  },
+  {
+    "ID": 157,
+    "DialogId": 120211,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_157",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_157",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_157"
+  },
+  {
+    "ID": 158,
+    "DialogId": 120211,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_158",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_158",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_158"
+  },
+  {
+    "ID": 159,
+    "DialogId": 120211,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_159",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_159",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_159"
+  },
+  {
+    "ID": 160,
+    "DialogId": 120212,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_160",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_160",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_160"
+  },
+  {
+    "ID": 161,
+    "DialogId": 120212,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_161",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_161",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_161"
+  },
+  {
+    "ID": 162,
+    "DialogId": 120212,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_162",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_162",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_162"
+  },
+  {
+    "ID": 163,
+    "DialogId": 130111,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_163",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_163",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_163"
+  },
+  {
+    "ID": 164,
+    "DialogId": 130111,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_164",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_164",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_164"
+  },
+  {
+    "ID": 165,
+    "DialogId": 130111,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_165",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_165",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_165"
+  },
+  {
+    "ID": 166,
+    "DialogId": 130112,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_166",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_166",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_166"
+  },
+  {
+    "ID": 167,
+    "DialogId": 130112,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_167",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_167",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_167"
+  },
+  {
+    "ID": 168,
+    "DialogId": 130112,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_168",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_168",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_168"
+  },
+  {
+    "ID": 169,
+    "DialogId": 140311,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_169",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_169",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_169"
+  },
+  {
+    "ID": 170,
+    "DialogId": 140311,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_170",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_170",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_170"
+  },
+  {
+    "ID": 171,
+    "DialogId": 140311,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_171",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_171",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_171"
+  },
+  {
+    "ID": 172,
+    "DialogId": 140312,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_172",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_172",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_172"
+  },
+  {
+    "ID": 173,
+    "DialogId": 140312,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_173",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_173",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_173"
+  },
+  {
+    "ID": 174,
+    "DialogId": 140312,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_174",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_174",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_174"
+  },
+  {
+    "ID": 175,
+    "DialogId": 150411,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_175",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_175",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_175"
+  },
+  {
+    "ID": 176,
+    "DialogId": 150411,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_176",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_176",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_176"
+  },
+  {
+    "ID": 177,
+    "DialogId": 150411,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_177",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_177",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_177"
+  },
+  {
+    "ID": 178,
+    "DialogId": 150412,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_178",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_178",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_178"
+  },
+  {
+    "ID": 179,
+    "DialogId": 150412,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_179",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_179",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_179"
+  },
+  {
+    "ID": 180,
+    "DialogId": 150412,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_180",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_180",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_180"
+  },
+  {
+    "ID": 181,
+    "DialogId": 160111,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_181",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_181",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_181"
+  },
+  {
+    "ID": 182,
+    "DialogId": 160111,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_182",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_182",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_182"
+  },
+  {
+    "ID": 183,
+    "DialogId": 160111,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_183",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_183",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_183"
+  },
+  {
+    "ID": 184,
+    "DialogId": 160112,
+    "OptionDialogId": 0,
+    "DialogReward": 35,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_184",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_184",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_184"
+  },
+  {
+    "ID": 185,
+    "DialogId": 160112,
+    "OptionDialogId": 0,
+    "DialogReward": 21,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_185",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_185",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_185"
+  },
+  {
+    "ID": 186,
+    "DialogId": 160112,
+    "OptionDialogId": 0,
+    "DialogReward": 7,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_186",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_186",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_186"
+  },
+  {
+    "ID": 187,
+    "DialogId": 200111,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_187",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_187",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_187"
+  },
+  {
+    "ID": 188,
+    "DialogId": 200111,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_188",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_188",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_188"
+  },
+  {
+    "ID": 189,
+    "DialogId": 200111,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_189",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_189",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_189"
+  },
+  {
+    "ID": 190,
+    "DialogId": 200112,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_190",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_190",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_190"
+  },
+  {
+    "ID": 191,
+    "DialogId": 200112,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_191",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_191",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_191"
+  },
+  {
+    "ID": 192,
+    "DialogId": 200112,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_192",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_192",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_192"
+  },
+  {
+    "ID": 193,
+    "DialogId": 200121,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_193",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_193",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_193"
+  },
+  {
+    "ID": 194,
+    "DialogId": 200121,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_194",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_194",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_194"
+  },
+  {
+    "ID": 195,
+    "DialogId": 200121,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_195",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_195",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_195"
+  },
+  {
+    "ID": 196,
+    "DialogId": 200122,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_196",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_196",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_196"
+  },
+  {
+    "ID": 197,
+    "DialogId": 200122,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_197",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_197",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_197"
+  },
+  {
+    "ID": 198,
+    "DialogId": 200122,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_198",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_198",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_198"
+  },
+  {
+    "ID": 199,
+    "DialogId": 200211,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_199",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_199",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_199"
+  },
+  {
+    "ID": 200,
+    "DialogId": 200211,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_200",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_200",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_200"
+  },
+  {
+    "ID": 201,
+    "DialogId": 200211,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_201",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_201",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_201"
+  },
+  {
+    "ID": 202,
+    "DialogId": 200212,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_202",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_202",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_202"
+  },
+  {
+    "ID": 203,
+    "DialogId": 200212,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_203",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_203",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_203"
+  },
+  {
+    "ID": 204,
+    "DialogId": 200212,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_204",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_204",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_204"
+  },
+  {
+    "ID": 205,
+    "DialogId": 200221,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_205",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_205",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_205"
+  },
+  {
+    "ID": 206,
+    "DialogId": 200221,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_206",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_206",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_206"
+  },
+  {
+    "ID": 207,
+    "DialogId": 200221,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_207",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_207",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_207"
+  },
+  {
+    "ID": 208,
+    "DialogId": 200222,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_208",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_208",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_208"
+  },
+  {
+    "ID": 209,
+    "DialogId": 200222,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_209",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_209",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_209"
+  },
+  {
+    "ID": 210,
+    "DialogId": 200222,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_210",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_210",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_210"
+  },
+  {
+    "ID": 211,
+    "DialogId": 200311,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_211",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_211",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_211"
+  },
+  {
+    "ID": 212,
+    "DialogId": 200311,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_212",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_212",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_212"
+  },
+  {
+    "ID": 213,
+    "DialogId": 200311,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_213",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_213",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_213"
+  },
+  {
+    "ID": 214,
+    "DialogId": 200312,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_214",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_214",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_214"
+  },
+  {
+    "ID": 215,
+    "DialogId": 200312,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_215",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_215",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_215"
+  },
+  {
+    "ID": 216,
+    "DialogId": 200312,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_216",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_216",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_216"
+  },
+  {
+    "ID": 217,
+    "DialogId": 200321,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_217",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_217",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_217"
+  },
+  {
+    "ID": 218,
+    "DialogId": 200321,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_218",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_218",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_218"
+  },
+  {
+    "ID": 219,
+    "DialogId": 200321,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_219",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_219",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_219"
+  },
+  {
+    "ID": 220,
+    "DialogId": 200322,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_220",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_220",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_220"
+  },
+  {
+    "ID": 221,
+    "DialogId": 200322,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_221",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_221",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_221"
+  },
+  {
+    "ID": 222,
+    "DialogId": 200322,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_222",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_222",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_222"
+  },
+  {
+    "ID": 223,
+    "DialogId": 200411,
+    "OptionDialogId": 0,
+    "DialogReward": 6,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_223",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_223",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_223"
+  },
+  {
+    "ID": 224,
+    "DialogId": 200411,
+    "OptionDialogId": 0,
+    "DialogReward": 20,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_224",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_224",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_224"
+  },
+  {
+    "ID": 225,
+    "DialogId": 200411,
+    "OptionDialogId": 0,
+    "DialogReward": 34,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_225",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_225",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_225"
+  },
+  {
+    "ID": 226,
+    "DialogId": 200412,
+    "OptionDialogId": 0,
+    "DialogReward": 6,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_226",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_226",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_226"
+  },
+  {
+    "ID": 227,
+    "DialogId": 200412,
+    "OptionDialogId": 0,
+    "DialogReward": 20,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_227",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_227",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_227"
+  },
+  {
+    "ID": 228,
+    "DialogId": 200412,
+    "OptionDialogId": 0,
+    "DialogReward": 34,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_228",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_228",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_228"
+  },
+  {
+    "ID": 229,
+    "DialogId": 200421,
+    "OptionDialogId": 0,
+    "DialogReward": 6,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_229",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_229",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_229"
+  },
+  {
+    "ID": 230,
+    "DialogId": 200421,
+    "OptionDialogId": 0,
+    "DialogReward": 20,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_230",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_230",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_230"
+  },
+  {
+    "ID": 231,
+    "DialogId": 200421,
+    "OptionDialogId": 0,
+    "DialogReward": 34,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_231",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_231",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_231"
+  },
+  {
+    "ID": 232,
+    "DialogId": 200422,
+    "OptionDialogId": 0,
+    "DialogReward": 6,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_232",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_232",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_232"
+  },
+  {
+    "ID": 233,
+    "DialogId": 200422,
+    "OptionDialogId": 0,
+    "DialogReward": 20,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_233",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_233",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_233"
+  },
+  {
+    "ID": 234,
+    "DialogId": 200422,
+    "OptionDialogId": 0,
+    "DialogReward": 34,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_234",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_234",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_234"
+  },
+  {
+    "ID": 235,
+    "DialogId": 200511,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_235",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_235",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_235"
+  },
+  {
+    "ID": 236,
+    "DialogId": 200511,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_236",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_236",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_236"
+  },
+  {
+    "ID": 237,
+    "DialogId": 200511,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_237",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_237",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_237"
+  },
+  {
+    "ID": 238,
+    "DialogId": 200512,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_238",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_238",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_238"
+  },
+  {
+    "ID": 239,
+    "DialogId": 200512,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_239",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_239",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_239"
+  },
+  {
+    "ID": 240,
+    "DialogId": 200512,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_240",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_240",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_240"
+  },
+  {
+    "ID": 241,
+    "DialogId": 200521,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_241",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_241",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_241"
+  },
+  {
+    "ID": 242,
+    "DialogId": 200521,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_242",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_242",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_242"
+  },
+  {
+    "ID": 243,
+    "DialogId": 200521,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_243",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_243",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_243"
+  },
+  {
+    "ID": 244,
+    "DialogId": 200522,
+    "OptionDialogId": 0,
+    "DialogReward": 10,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_244",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_244",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_244"
+  },
+  {
+    "ID": 245,
+    "DialogId": 200522,
+    "OptionDialogId": 0,
+    "DialogReward": 24,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_245",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_245",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_245"
+  },
+  {
+    "ID": 246,
+    "DialogId": 200522,
+    "OptionDialogId": 0,
+    "DialogReward": 38,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_246",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_246",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_246"
+  },
+  {
+    "ID": 247,
+    "DialogId": 210111,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_247",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_247",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_247"
+  },
+  {
+    "ID": 248,
+    "DialogId": 210111,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_248",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_248",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_248"
+  },
+  {
+    "ID": 249,
+    "DialogId": 210111,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_249",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_249",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_249"
+  },
+  {
+    "ID": 250,
+    "DialogId": 210112,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_250",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_250",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_250"
+  },
+  {
+    "ID": 251,
+    "DialogId": 210112,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_251",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_251",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_251"
+  },
+  {
+    "ID": 252,
+    "DialogId": 210112,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_252",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_252",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_252"
+  },
+  {
+    "ID": 253,
+    "DialogId": 220311,
+    "OptionDialogId": 0,
+    "DialogReward": 14,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_253",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_253",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_253"
+  },
+  {
+    "ID": 254,
+    "DialogId": 220311,
+    "OptionDialogId": 0,
+    "DialogReward": 28,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_254",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_254",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_254"
+  },
+  {
+    "ID": 255,
+    "DialogId": 220311,
+    "OptionDialogId": 0,
+    "DialogReward": 42,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_255",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_255",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_255"
+  },
+  {
+    "ID": 256,
+    "DialogId": 220312,
+    "OptionDialogId": 0,
+    "DialogReward": 14,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_256",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_256",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_256"
+  },
+  {
+    "ID": 257,
+    "DialogId": 220312,
+    "OptionDialogId": 0,
+    "DialogReward": 42,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_257",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_257",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_257"
+  },
+  {
+    "ID": 258,
+    "DialogId": 220312,
+    "OptionDialogId": 0,
+    "DialogReward": 28,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_258",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_258",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_258"
+  },
+  {
+    "ID": 259,
+    "DialogId": 230211,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_259",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_259",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_259"
+  },
+  {
+    "ID": 260,
+    "DialogId": 230211,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_260",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_260",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_260"
+  },
+  {
+    "ID": 261,
+    "DialogId": 230211,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_261",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_261",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_261"
+  },
+  {
+    "ID": 262,
+    "DialogId": 230212,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_262",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_262",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_262"
+  },
+  {
+    "ID": 263,
+    "DialogId": 230212,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_263",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_263",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_263"
+  },
+  {
+    "ID": 264,
+    "DialogId": 230212,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_264",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_264",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_264"
+  },
+  {
+    "ID": 265,
+    "DialogId": 300111,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_265",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_265",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_265"
+  },
+  {
+    "ID": 266,
+    "DialogId": 300111,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_266",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_266",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_266"
+  },
+  {
+    "ID": 267,
+    "DialogId": 300111,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_267",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_267",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_267"
+  },
+  {
+    "ID": 268,
+    "DialogId": 300112,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_268",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_268",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_265"
+  },
+  {
+    "ID": 269,
+    "DialogId": 300112,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_266",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_269",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_266"
+  },
+  {
+    "ID": 270,
+    "DialogId": 300112,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_267",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_270",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_267"
+  },
+  {
+    "ID": 271,
+    "DialogId": 300121,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_271",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_271",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_271"
+  },
+  {
+    "ID": 272,
+    "DialogId": 300121,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_272",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_272",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_272"
+  },
+  {
+    "ID": 273,
+    "DialogId": 300121,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_273",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_273",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_273"
+  },
+  {
+    "ID": 274,
+    "DialogId": 300122,
+    "OptionDialogId": 0,
+    "DialogReward": 3,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_274",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_274",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_274"
+  },
+  {
+    "ID": 275,
+    "DialogId": 300122,
+    "OptionDialogId": 0,
+    "DialogReward": 17,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_275",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_275",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_275"
+  },
+  {
+    "ID": 276,
+    "DialogId": 300122,
+    "OptionDialogId": 0,
+    "DialogReward": 31,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_276",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_276",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_276"
+  },
+  {
+    "ID": 277,
+    "DialogId": 300211,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_277",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_277",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_277"
+  },
+  {
+    "ID": 278,
+    "DialogId": 300211,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_278",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_278",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_278"
+  },
+  {
+    "ID": 279,
+    "DialogId": 300211,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_279",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_279",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_279"
+  },
+  {
+    "ID": 280,
+    "DialogId": 300212,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_280",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_280",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_280"
+  },
+  {
+    "ID": 281,
+    "DialogId": 300212,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_281",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_281",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_281"
+  },
+  {
+    "ID": 282,
+    "DialogId": 300212,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_282",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_282",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_282"
+  },
+  {
+    "ID": 283,
+    "DialogId": 300221,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_283",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_283",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_283"
+  },
+  {
+    "ID": 284,
+    "DialogId": 300221,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_284",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_284",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_284"
+  },
+  {
+    "ID": 285,
+    "DialogId": 300221,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_285",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_285",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_285"
+  },
+  {
+    "ID": 286,
+    "DialogId": 300222,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_286",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_286",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_286"
+  },
+  {
+    "ID": 287,
+    "DialogId": 300222,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_287",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_287",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_287"
+  },
+  {
+    "ID": 288,
+    "DialogId": 300222,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_288",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_288",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_288"
+  },
+  {
+    "ID": 289,
+    "DialogId": 300311,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_289",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_289",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_289"
+  },
+  {
+    "ID": 290,
+    "DialogId": 300311,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_290",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_290",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_290"
+  },
+  {
+    "ID": 291,
+    "DialogId": 300311,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_291",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_291",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_291"
+  },
+  {
+    "ID": 292,
+    "DialogId": 300312,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_292",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_292",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_292"
+  },
+  {
+    "ID": 293,
+    "DialogId": 300312,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_293",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_293",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_293"
+  },
+  {
+    "ID": 294,
+    "DialogId": 300312,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_294",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_294",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_294"
+  },
+  {
+    "ID": 295,
+    "DialogId": 300321,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_295",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_295",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_295"
+  },
+  {
+    "ID": 296,
+    "DialogId": 300321,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_296",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_296",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_296"
+  },
+  {
+    "ID": 297,
+    "DialogId": 300321,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_297",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_297",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_297"
+  },
+  {
+    "ID": 298,
+    "DialogId": 300322,
+    "OptionDialogId": 0,
+    "DialogReward": 11,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_298",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_298",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_298"
+  },
+  {
+    "ID": 299,
+    "DialogId": 300322,
+    "OptionDialogId": 0,
+    "DialogReward": 25,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_299",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_299",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_299"
+  },
+  {
+    "ID": 300,
+    "DialogId": 300322,
+    "OptionDialogId": 0,
+    "DialogReward": 39,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_300",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_300",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_300"
+  },
+  {
+    "ID": 301,
+    "DialogId": 300411,
+    "OptionDialogId": 0,
+    "DialogReward": 4,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_301",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_301",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_301"
+  },
+  {
+    "ID": 302,
+    "DialogId": 300411,
+    "OptionDialogId": 0,
+    "DialogReward": 18,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_302",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_302",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_302"
+  },
+  {
+    "ID": 303,
+    "DialogId": 300411,
+    "OptionDialogId": 0,
+    "DialogReward": 32,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_303",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_303",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_303"
+  },
+  {
+    "ID": 304,
+    "DialogId": 300412,
+    "OptionDialogId": 0,
+    "DialogReward": 4,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_304",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_304",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_304"
+  },
+  {
+    "ID": 305,
+    "DialogId": 300412,
+    "OptionDialogId": 0,
+    "DialogReward": 18,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_305",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_305",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_305"
+  },
+  {
+    "ID": 306,
+    "DialogId": 300412,
+    "OptionDialogId": 0,
+    "DialogReward": 32,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_306",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_306",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_306"
+  },
+  {
+    "ID": 307,
+    "DialogId": 300421,
+    "OptionDialogId": 0,
+    "DialogReward": 4,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_307",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_307",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_307"
+  },
+  {
+    "ID": 308,
+    "DialogId": 300421,
+    "OptionDialogId": 0,
+    "DialogReward": 18,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_308",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_308",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_308"
+  },
+  {
+    "ID": 309,
+    "DialogId": 300421,
+    "OptionDialogId": 0,
+    "DialogReward": 32,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_309",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_309",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_309"
+  },
+  {
+    "ID": 310,
+    "DialogId": 300422,
+    "OptionDialogId": 0,
+    "DialogReward": 4,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_310",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_310",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_310"
+  },
+  {
+    "ID": 311,
+    "DialogId": 300422,
+    "OptionDialogId": 0,
+    "DialogReward": 18,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_311",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_311",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_311"
+  },
+  {
+    "ID": 312,
+    "DialogId": 300422,
+    "OptionDialogId": 0,
+    "DialogReward": 32,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_312",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_312",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_312"
+  },
+  {
+    "ID": 313,
+    "DialogId": 300511,
+    "OptionDialogId": 0,
+    "DialogReward": 5,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_313",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_313",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_313"
+  },
+  {
+    "ID": 314,
+    "DialogId": 300511,
+    "OptionDialogId": 0,
+    "DialogReward": 19,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_314",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_314",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_314"
+  },
+  {
+    "ID": 315,
+    "DialogId": 300511,
+    "OptionDialogId": 0,
+    "DialogReward": 33,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_315",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_315",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_315"
+  },
+  {
+    "ID": 316,
+    "DialogId": 300512,
+    "OptionDialogId": 0,
+    "DialogReward": 5,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_316",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_316",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_316"
+  },
+  {
+    "ID": 317,
+    "DialogId": 300512,
+    "OptionDialogId": 0,
+    "DialogReward": 19,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_317",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_317",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_317"
+  },
+  {
+    "ID": 318,
+    "DialogId": 300512,
+    "OptionDialogId": 0,
+    "DialogReward": 33,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_318",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_318",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_318"
+  },
+  {
+    "ID": 319,
+    "DialogId": 300521,
+    "OptionDialogId": 0,
+    "DialogReward": 5,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_319",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_319",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_319"
+  },
+  {
+    "ID": 320,
+    "DialogId": 300521,
+    "OptionDialogId": 0,
+    "DialogReward": 19,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_320",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_320",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_320"
+  },
+  {
+    "ID": 321,
+    "DialogId": 300521,
+    "OptionDialogId": 0,
+    "DialogReward": 33,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_321",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_321",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_321"
+  },
+  {
+    "ID": 322,
+    "DialogId": 300522,
+    "OptionDialogId": 0,
+    "DialogReward": 5,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_322",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_322",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_322"
+  },
+  {
+    "ID": 323,
+    "DialogId": 300522,
+    "OptionDialogId": 0,
+    "DialogReward": 19,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_323",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_323",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_323"
+  },
+  {
+    "ID": 324,
+    "DialogId": 300522,
+    "OptionDialogId": 0,
+    "DialogReward": 33,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_324",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_324",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_324"
+  },
+  {
+    "ID": 325,
+    "DialogId": 310511,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_325",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_325",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_325"
+  },
+  {
+    "ID": 326,
+    "DialogId": 310511,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_326",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_326",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_326"
+  },
+  {
+    "ID": 327,
+    "DialogId": 310511,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_327",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_327",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_327"
+  },
+  {
+    "ID": 328,
+    "DialogId": 310512,
+    "OptionDialogId": 0,
+    "DialogReward": 12,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_328",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_328",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_328"
+  },
+  {
+    "ID": 329,
+    "DialogId": 310512,
+    "OptionDialogId": 0,
+    "DialogReward": 26,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_329",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_329",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_329"
+  },
+  {
+    "ID": 330,
+    "DialogId": 310512,
+    "OptionDialogId": 0,
+    "DialogReward": 40,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_330",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_330",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_327"
+  },
+  {
+    "ID": 331,
+    "DialogId": 320211,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_331",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_331",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_331"
+  },
+  {
+    "ID": 332,
+    "DialogId": 320211,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_332",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_332",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_332"
+  },
+  {
+    "ID": 333,
+    "DialogId": 320211,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_333",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_333",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_333"
+  },
+  {
+    "ID": 334,
+    "DialogId": 320212,
+    "OptionDialogId": 0,
+    "DialogReward": 13,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_334",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_334",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_334"
+  },
+  {
+    "ID": 335,
+    "DialogId": 320212,
+    "OptionDialogId": 0,
+    "DialogReward": 27,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_335",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_335",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_335"
+  },
+  {
+    "ID": 336,
+    "DialogId": 320212,
+    "OptionDialogId": 0,
+    "DialogReward": 41,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_336",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_336",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_336"
+  },
+  {
+    "ID": 337,
+    "DialogId": 330411,
+    "OptionDialogId": 0,
+    "DialogReward": 14,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_337",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_337",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_337"
+  },
+  {
+    "ID": 338,
+    "DialogId": 330411,
+    "OptionDialogId": 0,
+    "DialogReward": 28,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_338",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_338",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_338"
+  },
+  {
+    "ID": 339,
+    "DialogId": 330411,
+    "OptionDialogId": 0,
+    "DialogReward": 42,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_339",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_339",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_339"
+  },
+  {
+    "ID": 340,
+    "DialogId": 330412,
+    "OptionDialogId": 0,
+    "DialogReward": 14,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_340",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_340",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_340"
+  },
+  {
+    "ID": 341,
+    "DialogId": 330412,
+    "OptionDialogId": 0,
+    "DialogReward": 28,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_341",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_341",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_341"
+  },
+  {
+    "ID": 342,
+    "DialogId": 330412,
+    "OptionDialogId": 0,
+    "DialogReward": 42,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_342",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_342",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_342"
+  },
+  {
+    "ID": 343,
+    "DialogId": 340311,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_343",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_343",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_343"
+  },
+  {
+    "ID": 344,
+    "DialogId": 340311,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_344",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_344",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_344"
+  },
+  {
+    "ID": 345,
+    "DialogId": 340311,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_345",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_345",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_345"
+  },
+  {
+    "ID": 346,
+    "DialogId": 340312,
+    "OptionDialogId": 0,
+    "DialogReward": 9,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_346",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_346",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_346"
+  },
+  {
+    "ID": 347,
+    "DialogId": 340312,
+    "OptionDialogId": 0,
+    "DialogReward": 23,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_347",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_347",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_347"
+  },
+  {
+    "ID": 348,
+    "DialogId": 340312,
+    "OptionDialogId": 0,
+    "DialogReward": 37,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_348",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_348",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_348"
+  },
+  {
+    "ID": 349,
+    "DialogId": 350111,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_349",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_349",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_349"
+  },
+  {
+    "ID": 350,
+    "DialogId": 350111,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_350",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_350",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_350"
+  },
+  {
+    "ID": 351,
+    "DialogId": 350111,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_351",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_351",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_351"
+  },
+  {
+    "ID": 352,
+    "DialogId": 350112,
+    "OptionDialogId": 0,
+    "DialogReward": 15,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_352",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_352",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_352"
+  },
+  {
+    "ID": 353,
+    "DialogId": 350112,
+    "OptionDialogId": 0,
+    "DialogReward": 29,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_353",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_353",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_353"
+  },
+  {
+    "ID": 354,
+    "DialogId": 350112,
+    "OptionDialogId": 0,
+    "DialogReward": 43,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_354",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_354",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_354"
+  },
+  {
+    "ID": 355,
+    "DialogId": 360311,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_355",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_355",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_355"
+  },
+  {
+    "ID": 356,
+    "DialogId": 360311,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_356",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_356",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_356"
+  },
+  {
+    "ID": 357,
+    "DialogId": 360311,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_357",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_357",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_357"
+  },
+  {
+    "ID": 358,
+    "DialogId": 360312,
+    "OptionDialogId": 0,
+    "DialogReward": 16,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_358",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_358",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_358"
+  },
+  {
+    "ID": 359,
+    "DialogId": 360312,
+    "OptionDialogId": 0,
+    "DialogReward": 30,
+    "DialogChooseQuality": 1,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_359",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_359",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_359"
+  },
+  {
+    "ID": 360,
+    "DialogId": 360312,
+    "OptionDialogId": 0,
+    "DialogReward": 44,
+    "DialogChooseQuality": 0,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_360",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_360",
+    "_DialogTextEnd": "HoldUpDialog__dialog_text_end_360"
+  },
+  {
+    "ID": 361,
+    "DialogId": 90011,
+    "OptionDialogId": 0,
+    "DialogReward": 1,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_361",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_361",
+    "_DialogTextEnd": ""
+  },
+  {
+    "ID": 362,
+    "DialogId": 90011,
+    "OptionDialogId": 0,
+    "DialogReward": 2,
+    "DialogChooseQuality": 2,
+    "_DialogOptionText": "HoldUpDialog__dialog_option_text_362",
+    "_DialogTextAfter": "HoldUpDialog__dialog_text_after_361",
+    "_DialogTextEnd": ""
+  }
+]

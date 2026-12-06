@@ -1,0 +1,100 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4841"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"emo":[{"key":"没眼看", "trigger":201, "type":1, "norepeat":0},{"key":"啊？", "trigger":202, "type":1, "norepeat":0}]}
+
+[#TRIGGER]201
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4842"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4843"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4844"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4845"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"emo":[{"key":"流泪祈祷", "trigger":203, "type":1, "norepeat":0},{"key":"鲨鲨高兴", "trigger":204, "type":1, "norepeat":0}]}
+
+[#TRIGGER]203
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4846"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4847"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"emo":[{"key":"鲨鲨无语", "trigger":205, "type":1, "norepeat":0},{"key":"震惊", "trigger":206, "type":1, "norepeat":0}]}
+
+[#TRIGGER]205
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]206
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4848"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4849"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4850"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4851"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":304}
+
+[#TRIGGER]304
+[#SELECT]{"context":[{"key":"MessageStringKey_4852", "trigger":207, "type":0, "norepeat":0},{"key":"MessageStringKey_4853", "trigger":208, "type":0, "norepeat":0}]}
+
+[#TRIGGER]207
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4854"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4855"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4856"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":105}
+
+[#TRIGGER]208
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4857"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":105}
+
+[#TRIGGER]105
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4858"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_1373"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4860"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4861"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "emo":"鲨鲨哭"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4862"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4863"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4864"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_620", "portrait":"维诺斯_01", "context":"MessageStringKey_4865"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4866"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

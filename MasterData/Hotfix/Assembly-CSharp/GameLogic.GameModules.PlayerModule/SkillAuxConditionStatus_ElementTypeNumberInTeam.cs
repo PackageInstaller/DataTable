@@ -1,0 +1,48 @@
+using System.Collections.Generic;
+using Framework.Helper;
+using GameLogic.GameModules.CombatModule;
+using GameLogic.Helper;
+using UnityEngine;
+
+namespace GameLogic.GameModules.PlayerModule;
+
+public class SkillAuxConditionStatus_ElementTypeNumberInTeam : SkillAuxConditionStatus
+{
+	private string _type = "";
+
+	private int _number;
+
+	public override bool Init(List<string> in_listConditionParam)
+	{
+		if (_paramCount == 3)
+		{
+			_type = in_listConditionParam.get_Item(1);
+			_number = in_listConditionParam.get_Item(2).ToInt();
+			return true;
+		}
+		return false;
+	}
+
+	public override bool Check(DCombater in_selfNotNull, DCombater in_invoker, DCombater in_suffer, long[] in_extraParamLong, Vector3? in_extraParamVector3, string in_extraParamString)
+	{
+		if (_paramCount == 3)
+		{
+			int num = 0;
+			DCombatTeam manualCombatTeam = Singleton<DCombatManager>.Get().GetManualCombatTeam();
+			if (manualCombatTeam != null)
+			{
+				List<Member> members = manualCombatTeam.Members;
+				for (int i = 0; i < members.Count; i++)
+				{
+					Member member = members.get_Item(i);
+					if (member != null && member.bindChar != null && member.bindChar.Data != null && member.bindChar.Data.element_type.Contains(_type))
+					{
+						num++;
+					}
+				}
+			}
+			return num == _number;
+		}
+		return false;
+	}
+}

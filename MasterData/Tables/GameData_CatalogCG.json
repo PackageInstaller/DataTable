@@ -1,0 +1,611 @@
+[
+  {
+    "ID": 1,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_1",
+    "_des": "CatalogCG__des_1",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/CG-00-02"
+  },
+  {
+    "ID": 2,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_2",
+    "_des": "CatalogCG__des_2",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/蒙面人"
+  },
+  {
+    "ID": 3,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_3",
+    "_des": "CatalogCG__des_3",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/蕾妮救援"
+  },
+  {
+    "ID": 4,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_4",
+    "_des": "CatalogCG__des_4",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/安慰的拥抱_{PlayerSex}"
+  },
+  {
+    "ID": 5,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_5",
+    "_des": "CatalogCG__des_5",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/初遇夏洛特"
+  },
+  {
+    "ID": 6,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_6",
+    "_des": "CatalogCG__des_6",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/初遇雪莉娅"
+  },
+  {
+    "ID": 7,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_7",
+    "_des": "CatalogCG__des_7",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/终魇自爆"
+  },
+  {
+    "ID": 8,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_8",
+    "_des": "CatalogCG__des_8",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/克里斯蒂阻挡"
+  },
+  {
+    "ID": 9,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_9",
+    "_des": "CatalogCG__des_9",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/牺牲者"
+  },
+  {
+    "ID": 10,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_10",
+    "_des": "CatalogCG__des_10",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/课题研究"
+  },
+  {
+    "ID": 11,
+    "dungeonId": 100101,
+    "_name": "CatalogCG__name_11",
+    "_des": "CatalogCG__des_11",
+    "texture": "Naninovel/Backgrounds/CG/CG_00/CG-00-23"
+  },
+  {
+    "ID": 12,
+    "dungeonId": 100103,
+    "_name": "CatalogCG__name_12",
+    "_des": "CatalogCG__des_12",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/飙车_{PlayerSex}"
+  },
+  {
+    "ID": 13,
+    "dungeonId": 100105,
+    "_name": "CatalogCG__name_13",
+    "_des": "CatalogCG__des_13",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/卢卡斯下跪"
+  },
+  {
+    "ID": 14,
+    "dungeonId": 100109,
+    "_name": "CatalogCG__name_14",
+    "_des": "CatalogCG__des_14",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/冰箱里的女人"
+  },
+  {
+    "ID": 15,
+    "dungeonId": 100199,
+    "_name": "CatalogCG__name_15",
+    "_des": "CatalogCG__des_15",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/CG-01-19"
+  },
+  {
+    "ID": 16,
+    "dungeonId": 100199,
+    "_name": "CatalogCG__name_16",
+    "_des": "CatalogCG__des_16",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/营救蕾妮02"
+  },
+  {
+    "ID": 17,
+    "dungeonId": 100199,
+    "_name": "CatalogCG__name_17",
+    "_des": "CatalogCG__des_17",
+    "texture": "Naninovel/Backgrounds/CG/CG_01/CG-01-06_{PlayerSex}"
+  },
+  {
+    "ID": 18,
+    "dungeonId": 100201,
+    "_name": "CatalogCG__name_18",
+    "_des": "CatalogCG__des_18",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/深海铁皮人"
+  },
+  {
+    "ID": 19,
+    "dungeonId": 100201,
+    "_name": "CatalogCG__name_19",
+    "_des": "CatalogCG__des_19",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/初遇杰瑞特"
+  },
+  {
+    "ID": 20,
+    "dungeonId": 100203,
+    "_name": "CatalogCG__name_20",
+    "_des": "CatalogCG__des_20",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/货轮上的艾琳"
+  },
+  {
+    "ID": 21,
+    "dungeonId": 100206,
+    "_name": "CatalogCG__name_21",
+    "_des": "CatalogCG__des_21",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/CG-02-08"
+  },
+  {
+    "ID": 22,
+    "dungeonId": 100212,
+    "_name": "CatalogCG__name_22",
+    "_des": "CatalogCG__des_22",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/CG-02-05"
+  },
+  {
+    "ID": 23,
+    "dungeonId": 100212,
+    "_name": "CatalogCG__name_23",
+    "_des": "CatalogCG__des_23",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/CG-02-09(2)"
+  },
+  {
+    "ID": 24,
+    "dungeonId": 100299,
+    "_name": "CatalogCG__name_24",
+    "_des": "CatalogCG__des_24",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/深海鲸鱼"
+  },
+  {
+    "ID": 25,
+    "dungeonId": 100299,
+    "_name": "CatalogCG__name_25",
+    "_des": "CatalogCG__des_25",
+    "texture": "Naninovel/Backgrounds/CG/CG_02/鲸鱼舞会"
+  },
+  {
+    "ID": 26,
+    "dungeonId": 100301,
+    "_name": "CatalogCG__name_26",
+    "_des": "CatalogCG__des_26",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/花车秀-黛比"
+  },
+  {
+    "ID": 27,
+    "dungeonId": 100301,
+    "_name": "CatalogCG__name_27",
+    "_des": "CatalogCG__des_27",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/花车秀-小丑"
+  },
+  {
+    "ID": 28,
+    "dungeonId": 100305,
+    "_name": "CatalogCG__name_28",
+    "_des": "CatalogCG__des_28",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/舞台秀-黛比"
+  },
+  {
+    "ID": 29,
+    "dungeonId": 100305,
+    "_name": "CatalogCG__name_29",
+    "_des": "CatalogCG__des_29",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/舞台秀-小丑"
+  },
+  {
+    "ID": 30,
+    "dungeonId": 100311,
+    "_name": "CatalogCG__name_30",
+    "_des": "CatalogCG__des_30",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/雪莉娅抱紧夏洛特1"
+  },
+  {
+    "ID": 31,
+    "dungeonId": 100313,
+    "_name": "CatalogCG__name_31",
+    "_des": "CatalogCG__des_31",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/真理挑战_{PlayerSex}"
+  },
+  {
+    "ID": 32,
+    "dungeonId": 100317,
+    "_name": "CatalogCG__name_32",
+    "_des": "CatalogCG__des_32",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/蒂姆的时光1"
+  },
+  {
+    "ID": 33,
+    "dungeonId": 100317,
+    "_name": "CatalogCG__name_33",
+    "_des": "CatalogCG__des_33",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/蒂姆的时光2"
+  },
+  {
+    "ID": 34,
+    "dungeonId": 100317,
+    "_name": "CatalogCG__name_34",
+    "_des": "CatalogCG__des_34",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/蒂姆的时光3"
+  },
+  {
+    "ID": 35,
+    "dungeonId": 100317,
+    "_name": "CatalogCG__name_35",
+    "_des": "CatalogCG__des_35",
+    "texture": "Naninovel/Backgrounds/CG/CG_03/蒂姆的时光4"
+  },
+  {
+    "ID": 36,
+    "dungeonId": 100401,
+    "_name": "CatalogCG__name_36",
+    "_des": "CatalogCG__des_36",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/兄弟决裂"
+  },
+  {
+    "ID": 37,
+    "dungeonId": 100403,
+    "_name": "CatalogCG__name_37",
+    "_des": "CatalogCG__des_37",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/利奥战败"
+  },
+  {
+    "ID": 38,
+    "dungeonId": 100409,
+    "_name": "CatalogCG__name_38",
+    "_des": "CatalogCG__des_38",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/CG-04-03-1"
+  },
+  {
+    "ID": 39,
+    "dungeonId": 100409,
+    "_name": "CatalogCG__name_39",
+    "_des": "CatalogCG__des_39",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/麦琪挡车"
+  },
+  {
+    "ID": 40,
+    "dungeonId": 100413,
+    "_name": "CatalogCG__name_40",
+    "_des": "CatalogCG__des_40",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/审讯-杰瑞特"
+  },
+  {
+    "ID": 41,
+    "dungeonId": 100413,
+    "_name": "CatalogCG__name_41",
+    "_des": "CatalogCG__des_41",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/审讯-夏洛特"
+  },
+  {
+    "ID": 42,
+    "dungeonId": 100413,
+    "_name": "CatalogCG__name_42",
+    "_des": "CatalogCG__des_42",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/审讯-蕾妮"
+  },
+  {
+    "ID": 43,
+    "dungeonId": 100413,
+    "_name": "CatalogCG__name_43",
+    "_des": "CatalogCG__des_43",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/审讯-主角_{PlayerSex}"
+  },
+  {
+    "ID": 44,
+    "dungeonId": 100413,
+    "_name": "CatalogCG__name_44",
+    "_des": "CatalogCG__des_44",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/审讯-麦琪"
+  },
+  {
+    "ID": 45,
+    "dungeonId": 100417,
+    "_name": "CatalogCG__name_45",
+    "_des": "CatalogCG__des_45",
+    "texture": "Naninovel/Backgrounds/CG/CG_04/萨克雷重伤"
+  },
+  {
+    "ID": 46,
+    "dungeonId": 100501,
+    "_name": "CatalogCG__name_46",
+    "_des": "CatalogCG__des_46",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-03底图"
+  },
+  {
+    "ID": 47,
+    "dungeonId": 100501,
+    "_name": "CatalogCG__name_47",
+    "_des": "CatalogCG__des_47",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-01"
+  },
+  {
+    "ID": 48,
+    "dungeonId": 100507,
+    "_name": "CatalogCG__name_48",
+    "_des": "CatalogCG__des_48",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-02-2"
+  },
+  {
+    "ID": 49,
+    "dungeonId": 100513,
+    "_name": "CatalogCG__name_49",
+    "_des": "CatalogCG__des_49",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-04-2"
+  },
+  {
+    "ID": 50,
+    "dungeonId": 100519,
+    "_name": "CatalogCG__name_50",
+    "_des": "CatalogCG__des_50",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-05_{PlayerSex}"
+  },
+  {
+    "ID": 51,
+    "dungeonId": 100519,
+    "_name": "CatalogCG__name_51",
+    "_des": "CatalogCG__des_51",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-06_{PlayerSex}"
+  },
+  {
+    "ID": 52,
+    "dungeonId": 100519,
+    "_name": "CatalogCG__name_52",
+    "_des": "CatalogCG__des_52",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-07_{PlayerSex}"
+  },
+  {
+    "ID": 53,
+    "dungeonId": 100519,
+    "_name": "CatalogCG__name_53",
+    "_des": "CatalogCG__des_53",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-12"
+  },
+  {
+    "ID": 54,
+    "dungeonId": 100519,
+    "_name": "CatalogCG__name_54",
+    "_des": "CatalogCG__des_54",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/萨克雷魔化"
+  },
+  {
+    "ID": 55,
+    "dungeonId": 100521,
+    "_name": "CatalogCG__name_55",
+    "_des": "CatalogCG__des_55",
+    "texture": "Naninovel/Backgrounds/CG/CG_05/CG-05-08"
+  },
+  {
+    "ID": 56,
+    "dungeonId": 800101,
+    "_name": "CatalogCG__name_56",
+    "_des": "CatalogCG__des_56",
+    "texture": "Naninovel/Backgrounds/CG/CG_MQ/CG-MQ-02"
+  },
+  {
+    "ID": 57,
+    "dungeonId": 100601,
+    "_name": "CatalogCG__name_57",
+    "_des": "CatalogCG__des_57",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/CG-06-10"
+  },
+  {
+    "ID": 58,
+    "dungeonId": 100603,
+    "_name": "CatalogCG__name_58",
+    "_des": "CatalogCG__des_58",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/CG-06-11"
+  },
+  {
+    "ID": 59,
+    "dungeonId": 100603,
+    "_name": "CatalogCG__name_59",
+    "_des": "CatalogCG__des_59",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/枫-首胜"
+  },
+  {
+    "ID": 60,
+    "dungeonId": 100603,
+    "_name": "CatalogCG__name_60",
+    "_des": "CatalogCG__des_60",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/正面刺你"
+  },
+  {
+    "ID": 61,
+    "dungeonId": 100607,
+    "_name": "CatalogCG__name_61",
+    "_des": "CatalogCG__des_61",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/夏洛特-躺平"
+  },
+  {
+    "ID": 62,
+    "dungeonId": 100607,
+    "_name": "CatalogCG__name_62",
+    "_des": "CatalogCG__des_62",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/夏洛特-躺平-尖叫"
+  },
+  {
+    "ID": 63,
+    "dungeonId": 100609,
+    "_name": "CatalogCG__name_63",
+    "_des": "CatalogCG__des_63",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/CG-06-13"
+  },
+  {
+    "ID": 64,
+    "dungeonId": 100609,
+    "_name": "CatalogCG__name_64",
+    "_des": "CatalogCG__des_64",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/CG-06-14"
+  },
+  {
+    "ID": 65,
+    "dungeonId": 100613,
+    "_name": "CatalogCG__name_65",
+    "_des": "CatalogCG__des_65",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/挨骂-枫"
+  },
+  {
+    "ID": 66,
+    "dungeonId": 100613,
+    "_name": "CatalogCG__name_66",
+    "_des": "CatalogCG__des_66",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/挨骂-椋"
+  },
+  {
+    "ID": 67,
+    "dungeonId": 100613,
+    "_name": "CatalogCG__name_67",
+    "_des": "CatalogCG__des_67",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/挨骂-穗"
+  },
+  {
+    "ID": 68,
+    "dungeonId": 100617,
+    "_name": "CatalogCG__name_68",
+    "_des": "CatalogCG__des_68",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/枫-废墟之上"
+  },
+  {
+    "ID": 69,
+    "dungeonId": 100623,
+    "_name": "CatalogCG__name_69",
+    "_des": "CatalogCG__des_69",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/主宰全特效"
+  },
+  {
+    "ID": 70,
+    "dungeonId": 100699,
+    "_name": "CatalogCG__name_70",
+    "_des": "CatalogCG__des_70",
+    "texture": "Naninovel/Backgrounds/CG/CG_06/CG-06-09"
+  },
+  {
+    "ID": 71,
+    "dungeonId": 800201,
+    "_name": "CatalogCG__name_71",
+    "_des": "CatalogCG__des_71",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-01"
+  },
+  {
+    "ID": 72,
+    "dungeonId": 800201,
+    "_name": "CatalogCG__name_72",
+    "_des": "CatalogCG__des_72",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-02"
+  },
+  {
+    "ID": 73,
+    "dungeonId": 800201,
+    "_name": "CatalogCG__name_73",
+    "_des": "CatalogCG__des_73",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-03"
+  },
+  {
+    "ID": 74,
+    "dungeonId": 800201,
+    "_name": "CatalogCG__name_74",
+    "_des": "CatalogCG__des_74",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-05"
+  },
+  {
+    "ID": 75,
+    "dungeonId": 800205,
+    "_name": "CatalogCG__name_75",
+    "_des": "CatalogCG__des_75",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-10"
+  },
+  {
+    "ID": 76,
+    "dungeonId": 800211,
+    "_name": "CatalogCG__name_76",
+    "_des": "CatalogCG__des_76",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-11"
+  },
+  {
+    "ID": 77,
+    "dungeonId": 800211,
+    "_name": "CatalogCG__name_77",
+    "_des": "CatalogCG__des_77",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-11(2)"
+  },
+  {
+    "ID": 78,
+    "dungeonId": 800217,
+    "_name": "CatalogCG__name_78",
+    "_des": "CatalogCG__des_78",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-13"
+  },
+  {
+    "ID": 79,
+    "dungeonId": 800221,
+    "_name": "CatalogCG__name_79",
+    "_des": "CatalogCG__des_79",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-18"
+  },
+  {
+    "ID": 80,
+    "dungeonId": 800227,
+    "_name": "CatalogCG__name_80",
+    "_des": "CatalogCG__des_80",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-19"
+  },
+  {
+    "ID": 81,
+    "dungeonId": 800233,
+    "_name": "CatalogCG__name_81",
+    "_des": "CatalogCG__des_81",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-23"
+  },
+  {
+    "ID": 82,
+    "dungeonId": 800233,
+    "_name": "CatalogCG__name_82",
+    "_des": "CatalogCG__des_82",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-23-2"
+  },
+  {
+    "ID": 83,
+    "dungeonId": 800233,
+    "_name": "CatalogCG__name_83",
+    "_des": "CatalogCG__des_83",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-24"
+  },
+  {
+    "ID": 84,
+    "dungeonId": 800233,
+    "_name": "CatalogCG__name_84",
+    "_des": "CatalogCG__des_84",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-25"
+  },
+  {
+    "ID": 85,
+    "dungeonId": 800299,
+    "_name": "CatalogCG__name_85",
+    "_des": "CatalogCG__des_85",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-26"
+  },
+  {
+    "ID": 86,
+    "dungeonId": 800299,
+    "_name": "CatalogCG__name_86",
+    "_des": "CatalogCG__des_86",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-26-2"
+  },
+  {
+    "ID": 87,
+    "dungeonId": 800299,
+    "_name": "CatalogCG__name_87",
+    "_des": "CatalogCG__des_87",
+    "texture": "Naninovel/Backgrounds/CG/CG_HDdarby/CG-DB-27"
+  }
+]

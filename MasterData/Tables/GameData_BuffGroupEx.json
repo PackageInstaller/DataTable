@@ -1,0 +1,8241 @@
+[
+  {
+    "ID": 1,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "怪物虚弱"
+  },
+  {
+    "ID": 2,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "怪物护盾"
+  },
+  {
+    "ID": 3,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "怪物失衡状态"
+  },
+  {
+    "ID": 101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - D"
+  },
+  {
+    "ID": 102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - C"
+  },
+  {
+    "ID": 103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - B"
+  },
+  {
+    "ID": 104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - A"
+  },
+  {
+    "ID": 105,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - S"
+  },
+  {
+    "ID": 199,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "战斗评级奖励 - OD"
+  },
+  {
+    "ID": 201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（玩家）关卡弱点满足条件数量*1，附加buff组"
+  },
+  {
+    "ID": 202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（玩家）关卡弱点满足条件数量*2，附加buff组"
+  },
+  {
+    "ID": 203,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（玩家）关卡弱点满足条件数量*3，附加buff组"
+  },
+  {
+    "ID": 204,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（玩家）关卡弱点满足条件数量*4，附加buff组"
+  },
+  {
+    "ID": 301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物）关卡弱点满足条件数量*1，附加buff组"
+  },
+  {
+    "ID": 302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物）关卡弱点满足条件数量*2，附加buff组"
+  },
+  {
+    "ID": 303,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物）关卡弱点满足条件数量*3，附加buff组"
+  },
+  {
+    "ID": 304,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物）关卡弱点满足条件数量*4，附加buff组"
+  },
+  {
+    "ID": 1001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "子弹时间对我方角色的强化"
+  },
+  {
+    "ID": 2001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（期间角色停止update）（仅限有cutin的大招action使用）"
+  },
+  {
+    "ID": 2002,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（大招，出场技）"
+  },
+  {
+    "ID": 2003,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（换人期间的保护buff）"
+  },
+  {
+    "ID": 2004,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（更新反击目标）"
+  },
+  {
+    "ID": 2005,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（角色反击效果）"
+  },
+  {
+    "ID": 2006,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "角色通用buff组（CE特调出场技）"
+  },
+  {
+    "ID": 10001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）怪物近战预警（红光 + timescale）"
+  },
+  {
+    "ID": 10101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）小怪-虚弱奖励（异能点 + 战斗评级）"
+  },
+  {
+    "ID": 10102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）精英-虚弱奖励（异能点 + 战斗评级）"
+  },
+  {
+    "ID": 10103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）关底Boss-虚弱奖励（异能点 + 战斗评级）"
+  },
+  {
+    "ID": 10104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）Boss-虚弱奖励（异能点 + 战斗评级）"
+  },
+  {
+    "ID": 20101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）小怪"
+  },
+  {
+    "ID": 20102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）精英"
+  },
+  {
+    "ID": 20103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）关底Boss"
+  },
+  {
+    "ID": 20104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）Boss"
+  },
+  {
+    "ID": 20201,
+    "_groupName": "BuffGroup__group_name_20301",
+    "_groupEffect": "BuffGroup__group_effect_20301",
+    "icon": "BuffIcon_火免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_火"
+  },
+  {
+    "ID": 20202,
+    "_groupName": "BuffGroup__group_name_20302",
+    "_groupEffect": "BuffGroup__group_effect_20302",
+    "icon": "BuffIcon_雷免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_雷"
+  },
+  {
+    "ID": 20203,
+    "_groupName": "BuffGroup__group_name_20303",
+    "_groupEffect": "BuffGroup__group_effect_20303",
+    "icon": "BuffIcon_冰免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_冰"
+  },
+  {
+    "ID": 20204,
+    "_groupName": "BuffGroup__group_name_20304",
+    "_groupEffect": "BuffGroup__group_effect_20304",
+    "icon": "BuffIcon_风免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_风"
+  },
+  {
+    "ID": 20301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）怪物保持元素状态_火"
+  },
+  {
+    "ID": 20302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）怪物保持元素状态_雷"
+  },
+  {
+    "ID": 20303,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）怪物保持元素状态_冰"
+  },
+  {
+    "ID": 20304,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（怪物通用机制）怪物保持元素状态_风"
+  },
+  {
+    "ID": 30101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（物件通用机制）可破坏物件自带状态-免疫元素、控制、属性增减；霸体；高亮"
+  },
+  {
+    "ID": 200100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素状态buff组）燃烧"
+  },
+  {
+    "ID": 200200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素状态buff组）感电"
+  },
+  {
+    "ID": 200300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素状态buff组）寒冷"
+  },
+  {
+    "ID": 200400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素状态buff组）共鸣"
+  },
+  {
+    "ID": 210100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）炎爆（燃烧+燃烧）：伤害判定"
+  },
+  {
+    "ID": 210200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）过载（燃烧+感电）：伤害判定"
+  },
+  {
+    "ID": 210300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）融化（燃烧+寒冷）：伤害判定"
+  },
+  {
+    "ID": 210400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）焰风（燃烧+共鸣）：伤害判定"
+  },
+  {
+    "ID": 220100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）过载（感电+燃烧）：伤害判定"
+  },
+  {
+    "ID": 220200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）闪电（感电+感电）：伤害判定"
+  },
+  {
+    "ID": 220300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）超导（感电+寒冷）：伤害判定"
+  },
+  {
+    "ID": 220400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）电弧（感电+共鸣）：伤害判定"
+  },
+  {
+    "ID": 230100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）融化（寒冷+燃烧）：伤害判定"
+  },
+  {
+    "ID": 230200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）超导（寒冷+感电）：伤害判定"
+  },
+  {
+    "ID": 230300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰冻（寒冷+寒冷）：伤害判定"
+  },
+  {
+    "ID": 230400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰霰（寒冷+共鸣）：伤害判定"
+  },
+  {
+    "ID": 240100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）焰风（共鸣+燃烧）：伤害判定"
+  },
+  {
+    "ID": 240200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）电弧（共鸣+感电）：伤害判定"
+  },
+  {
+    "ID": 240300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰霰（共鸣+寒冷）：伤害判定"
+  },
+  {
+    "ID": 240400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）旋风（共鸣+共鸣）：伤害判定"
+  },
+  {
+    "ID": 211100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）炎爆（燃烧+燃烧）：效果判定"
+  },
+  {
+    "ID": 211200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）过载（燃烧+感电）：效果判定"
+  },
+  {
+    "ID": 211300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）融化（燃烧+寒冷）：效果判定"
+  },
+  {
+    "ID": 211400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）焰风（燃烧+共鸣）：效果判定"
+  },
+  {
+    "ID": 221100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）过载（感电+燃烧）：效果判定"
+  },
+  {
+    "ID": 221200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）闪电（感电+感电）：效果判定"
+  },
+  {
+    "ID": 221300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）超导（感电+寒冷）：效果判定"
+  },
+  {
+    "ID": 221400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）电弧（感电+共鸣）：效果判定"
+  },
+  {
+    "ID": 231100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）融化（寒冷+燃烧）：效果判定"
+  },
+  {
+    "ID": 231200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）超导（寒冷+感电）：效果判定"
+  },
+  {
+    "ID": 231300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰冻（寒冷+寒冷）：效果判定"
+  },
+  {
+    "ID": 231400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰霰（寒冷+共鸣）：效果判定"
+  },
+  {
+    "ID": 241100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）焰风（共鸣+燃烧）：效果判定"
+  },
+  {
+    "ID": 241200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）电弧（共鸣+感电）：效果判定"
+  },
+  {
+    "ID": 241300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）冰霰（共鸣+寒冷）：效果判定"
+  },
+  {
+    "ID": 241400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（元素反应buff组）旋风（共鸣+共鸣）：效果判定"
+  },
+  {
+    "ID": 310100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英怪物护盾"
+  },
+  {
+    "ID": 310200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（火）：抗性光环标记 + 火属性伤害减免 + 火元素积累效率衰减"
+  },
+  {
+    "ID": 310300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（雷）：抗性光环标记 + 雷属性伤害减免 + 雷元素积累效率衰减"
+  },
+  {
+    "ID": 310400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（冰）：抗性光环标记 + 冰属性伤害减免 + 冰元素积累效率衰减"
+  },
+  {
+    "ID": 310500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（风）：抗性光环标记 + 风属性伤害减免 + 风元素积累效率衰减"
+  },
+  {
+    "ID": 310600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（火）：创建抗性光环领域"
+  },
+  {
+    "ID": 310700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（雷）：创建抗性光环领域"
+  },
+  {
+    "ID": 310800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（冰）：创建抗性光环领域"
+  },
+  {
+    "ID": 310900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领抗性光环（风）：创建抗性光环领域"
+  },
+  {
+    "ID": 311000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领腐蚀光环_我方角色位于精英怪周围3米半径范围内时，会每秒持续扣减生命"
+  },
+  {
+    "ID": 311100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领腐蚀光环_创建腐蚀光环领域"
+  },
+  {
+    "ID": 311200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领灵能领域_创建5米范围的光环buff区域，领域外的角色对领域内的怪物造成的伤害降低50%"
+  },
+  {
+    "ID": 311300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领灵能领域_创建灵能领域"
+  },
+  {
+    "ID": 311400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领治愈光环_治愈光环标记buff + 治疗效果"
+  },
+  {
+    "ID": 311500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领治愈光环_创建治愈光环"
+  },
+  {
+    "ID": 311600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领治愈连线_治愈连线效果_每秒回复15%血量"
+  },
+  {
+    "ID": 311700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领治愈连线_创建治愈连线领域"
+  },
+  {
+    "ID": 311800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领分摊连线_连线覆盖范围"
+  },
+  {
+    "ID": 311900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（通用怪物机制）精英首领分摊连线_任何怪物受到的伤害都由所有相连单位均摊"
+  },
+  {
+    "ID": 410100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（特殊个体）特殊个体逃跑"
+  },
+  {
+    "ID": 10000100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（角色通用机制）角色上场被动进入关卡时附加"
+  },
+  {
+    "ID": 10000101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（角色通用机制）角色上场被动进入关卡时附加buff组_01"
+  },
+  {
+    "ID": 10000102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（角色通用机制）角色上场被动进入关卡时附加buff组_02"
+  },
+  {
+    "ID": 10010100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）筱蕾01_极限闪避效果"
+  },
+  {
+    "ID": 10010200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）筱蕾01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10020100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）艾琳01_极限闪避效果"
+  },
+  {
+    "ID": 10020200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）艾琳01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10021100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）艾琳01_根据当前剩余怒气值，提高普通攻击和蓄力攻击的伤害，每1%怒气可提高0.5%造成的伤害，最高50%"
+  },
+  {
+    "ID": 10030100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）霞01_极限闪避效果"
+  },
+  {
+    "ID": 10030200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）霞01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10031000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）霞01-大招效果"
+  },
+  {
+    "ID": 10031100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）霞01-解除大招基础的buff（大招变身+ 雷属性伤害加成）"
+  },
+  {
+    "ID": 10031200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）霞01-满蓄力值释放的蓄力攻击命中后返还30%蓄力值"
+  },
+  {
+    "ID": 10031300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-1）霞01_评价S以上时，获得20%全元素伤害加成"
+  },
+  {
+    "ID": 10031400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）霞01_下一个角色上场后，延迟触发给场下队友附加清除继承效果buff"
+  },
+  {
+    "ID": 10031500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）霞01_离场时让队友继承突破2加成buff"
+  },
+  {
+    "ID": 10031600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制C-3）霞_01_对于任意元素附着中的敌人，造成的所有伤害提高10%"
+  },
+  {
+    "ID": 10031700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破5效果）霞01_释放奥义后前4次强化蓄力攻击不会消耗蓄力值"
+  },
+  {
+    "ID": 10040100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）雪莉雅01_极限闪避效果"
+  },
+  {
+    "ID": 10040200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）雪莉雅01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10041100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）雪莉雅01_大招基础效果组合(给己方回血 + 回场下角色异能点)"
+  },
+  {
+    "ID": 10041200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（基础被动效果）雪莉雅01_触发异元素反应时，己方全体获得20%攻击力加成，持续15秒"
+  },
+  {
+    "ID": 10041300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-2）雪莉雅01_首次受到致命伤害时不会死亡，并回复20%生命值，且造成的伤害提高xxx"
+  },
+  {
+    "ID": 10050100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）伊莎贝拉01_极限闪避效果"
+  },
+  {
+    "ID": 10050200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）伊莎贝拉01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10051100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）伊莎贝拉01_开启大招时附加机制buff"
+  },
+  {
+    "ID": 10051200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）伊莎贝拉01_大招范围内，每次敌人触发火属性相关元素反应时，触发一次火焰爆发，造成伤害，且延长2秒大招持续时长，同时队伍所有角色获得一层『解算』效果，单次奥义持续时间内最多触发5次"
+  },
+  {
+    "ID": 10051300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破2效果）伊莎贝拉_01_开战立即获得2层『解算』，且『解算』提高的反应增幅效果变为12%"
+  },
+  {
+    "ID": 10051400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破3效果）伊莎贝拉_01_使用特技可以获得2层『解算』"
+  },
+  {
+    "ID": 10051500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破5效果）伊莎贝拉_01_每一层『解算』还将使暮猫自身攻击力和反应增幅额外提高10%"
+  },
+  {
+    "ID": 10051600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）伊莎贝拉_01_（附加被动）处于燃烧状态的怪物攻击力降低10%"
+  },
+  {
+    "ID": 10060100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）维诺斯01_极限闪避效果"
+  },
+  {
+    "ID": 10060200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）维诺斯01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10061100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）维诺斯01_被命中的敌人会向周围其他敌人释放1次闪电链，并且可以弹射2次"
+  },
+  {
+    "ID": 10061200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）维诺斯_01_我方全体的防御穿透提高，数值相当于维诺斯当前共振增幅总值的24%，每当风格评级发生变化时，这个加成数值才会更新"
+  },
+  {
+    "ID": 10061300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）维诺斯_01_奥义的闪电链的触发间隔降低到1秒"
+  },
+  {
+    "ID": 10070100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）夏季萌01_极限闪避效果"
+  },
+  {
+    "ID": 10070200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）夏季萌01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10071100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）夏季萌01_每次我方角色发动出场技，黛比获得1层『应援』，最多6层。『应援』：提高黛比15%的攻击力，永久持续"
+  },
+  {
+    "ID": 10071200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）夏季萌01_『应援』的层数上限提高到10，战斗开始时黛比立即获得4层『应援』"
+  },
+  {
+    "ID": 10071300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（天赋机制A-3）夏季萌01_每次释放支援技，额外获得10怒气，奥义的冷却时间降低2秒"
+  },
+  {
+    "ID": 10071400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（天赋机制B-3）夏季萌01_奥义消耗的怒气增加20%，伤害提升20%"
+  },
+  {
+    "ID": 10071500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（天赋机制C-1）夏季萌01_自身离场后，下一名上场的角色攻击力增加30%，持续5秒，每15秒最多触发一次"
+  },
+  {
+    "ID": 10071600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）夏季萌_01_夏季萌攻击标记目标"
+  },
+  {
+    "ID": 10080100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）伍尔芙_01_极限闪避效果"
+  },
+  {
+    "ID": 10080200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）伍尔芙_01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10081100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）伍尔芙_01_生成护盾（更换前台角色不会消失），吸收相当于伍尔芙当前防御*80%+200的伤害的护盾，持续20秒。护盾消失时（被打破，持续时间结束，被刷新均算）爆炸，对周围敌人造成伍尔芙当前防御*150%+350的风属性伤害"
+  },
+  {
+    "ID": 10081200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）伍尔芙_01_我方全体角色持有护盾类增益时，受到的伤害降低20%，伍尔芙自己则额外降低20%"
+  },
+  {
+    "ID": 10081300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）伍尔芙_01_施加的护盾爆炸时，会为前台角色回复生命，数值为前台角色最大生命的5%+伍尔芙当前防御*50%"
+  },
+  {
+    "ID": 10081400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）伍尔芙_01_套一层buff组，防止每次附加护盾都加在自己身上"
+  },
+  {
+    "ID": 10090100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）林蝶夕01_极限闪避效果"
+  },
+  {
+    "ID": 10090200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）林蝶夕01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10091100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-2）林蝶夕01_触发双火反应时，使本次燃烧状态持续时间增加20%，燃烧伤害增加40%"
+  },
+  {
+    "ID": 10091200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-1）林蝶夕_01_自身周围5米内敌人少于2名时，造成的伤害提升20%"
+  },
+  {
+    "ID": 10100100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）滕羽01_极限闪避效果"
+  },
+  {
+    "ID": 10100200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）滕羽01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10100300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-3）滕羽_01_队伍中雷属性和冰属性角色元素精通提高10%"
+  },
+  {
+    "ID": 10110100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）婕米奈01_极限闪避效果"
+  },
+  {
+    "ID": 10110200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）婕米奈01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10110300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）婕米奈01_触发子弹时间后提高自身20%攻击力，持续5秒，且短时间内可以直接衔接普攻第四段"
+  },
+  {
+    "ID": 10110400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）婕米奈_01_音波领域：每次使用普攻、重击和特技，都会引发音波震荡，对周围敌人造成伤害，且立触发范围内的音符"
+  },
+  {
+    "ID": 10120100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）杰瑞特01_极限闪避效果"
+  },
+  {
+    "ID": 10120200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）杰瑞特01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10120300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）杰瑞特01_强化期间触发的共鸣伤害和旋风伤害增加100%"
+  },
+  {
+    "ID": 10120400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）杰瑞特01_下一个出场角色释放出场技时，获得30%风元素和火元素伤害加成，持续8秒"
+  },
+  {
+    "ID": 10120500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）杰瑞特01_下一个出场角色出场时，清除此时场下队友增益效果"
+  },
+  {
+    "ID": 10130100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）诗音01_极限闪避效果"
+  },
+  {
+    "ID": 10130200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）诗音01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10130300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破3效果）诗音01_使用支援技后可直接获得3枚冰晶，且可以直接衔接派生攻击"
+  },
+  {
+    "ID": 10130400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）诗音01_完美闪避直接获得2枚冰晶，且可以直接衔接派生攻击"
+  },
+  {
+    "ID": 10130500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破2效果）诗音01_派生攻击命中的敌人，额外降低10%全属性抗性，持续6秒"
+  },
+  {
+    "ID": 10130600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（大招基础效果）诗音01_标记奥义领域内敌方目标+全属性抗性降低10%"
+  },
+  {
+    "ID": 10130700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（突破3效果）诗音01_派生攻击命中的敌人，风元素抗性和冰元素抗性额外降低20%"
+  },
+  {
+    "ID": 10130800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（蓄力基础效果）诗音01_使用蓄力2段后可直接获得1枚冰晶"
+  },
+  {
+    "ID": 10130900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（蓄力基础效果）诗音01_使用蓄力3段后可直接获得2枚冰晶"
+  },
+  {
+    "ID": 10131000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）诗音01_使用CD技后可直接获得2枚冰晶"
+  },
+  {
+    "ID": 10131100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破01）诗音01_处于后台时，每10秒获得1枚冰晶"
+  },
+  {
+    "ID": 10140100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）阿尔弗雷德01_极限闪避效果"
+  },
+  {
+    "ID": 10140200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）阿尔弗雷德01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10141100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）阿尔弗雷德_01_对敌人每次造成伤害增加音浪护盾吸收量，数值相当于阿弗当前防御的30%"
+  },
+  {
+    "ID": 10141200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）阿尔弗雷德_01_旋转时每1击命中敌人时，对敌人每次造成伤害增加音浪护盾吸收量，数值相当于阿弗当前防御的50%"
+  },
+  {
+    "ID": 10141300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）阿尔弗雷德_01_最后1击命中敌人时，对敌人每次造成伤害增加音浪护盾吸收量，数值相当于阿弗当前防御的200%"
+  },
+  {
+    "ID": 10141400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）阿尔弗雷德_01_护盾持续期间，前台角色霸体，并且每秒额外获得5%蓄力值，造成的伤害提高20%"
+  },
+  {
+    "ID": 10141500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）阿尔弗雷德_01_阿弗发动出场技时，生成音浪护盾（更换前台角色不会消失，如果此时已有音浪护盾则重新生成）"
+  },
+  {
+    "ID": 10141600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破3效果）阿尔弗雷德_01_阿弗处于后台时，当前台队友受到致命伤害时，免疫该伤害"
+  },
+  {
+    "ID": 10141700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破3效果）阿尔弗雷德_01_1场战斗限1次，阿弗处于后台时，当前台队友受到致命伤害时，清空当前角色的协同值，然后阿弗无视条件释放出场技"
+  },
+  {
+    "ID": 10141800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破5效果）阿尔弗雷德_01_音浪护盾使前台角色全属性伤害加成提高40%"
+  },
+  {
+    "ID": 10141900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破5效果）阿尔弗雷德_01_（附加与移除）音浪护盾使前台角色全属性伤害加成提高40%"
+  },
+  {
+    "ID": 10150100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）秦渊卓01_极限闪避效果"
+  },
+  {
+    "ID": 10150200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）秦渊卓01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10151100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）秦渊卓01_发动时扣减50%的当前生命值，兽形态下拥有霸体，并且被强化的招式可以为利奥积攒『兽印记』（最多叠加30层）"
+  },
+  {
+    "ID": 10151200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）秦渊卓01_解除变身"
+  },
+  {
+    "ID": 10151300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（突破2效果）秦渊卓01_释放奥义会消耗70%当前生命值，但是获得15%最大生命值的护盾，且暴击伤害额外提升30%，持续到奥义结束"
+  },
+  {
+    "ID": 10151400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-1）秦渊卓01_首次受到致命伤害时不会死亡，并回复20%生命值，且造成的伤害提高xxx，持续xx秒"
+  },
+  {
+    "ID": 10151500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-2）秦渊卓01_释放奥义后立即获得100%蓄力充能，蓄力攻击造成的伤害增加10%"
+  },
+  {
+    "ID": 10151600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）秦渊卓01_兽形态期间每击杀1个敌人，额外获得3个『兽印记』"
+  },
+  {
+    "ID": 10151700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（普攻基础效果）秦渊卓01_变身后：普攻最后1段命中敌人获得3个『兽印记』"
+  },
+  {
+    "ID": 10151800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）秦渊卓01_变身后：每次特技第2段攻击命中首个敌人时，获得5个『兽印记』（5-1）"
+  },
+  {
+    "ID": 10151900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）秦渊卓01_变身后：每次特技第2段攻击之后每额外击中1个敌人，获得1个『兽印记』"
+  },
+  {
+    "ID": 10152000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）秦渊卓01_利奥每有10%已损失生命，获得4%攻击和防御加成，最多提升28%"
+  },
+  {
+    "ID": 10152100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）秦渊卓01_兽化状态下，利奥每有10%已损失生命，额外获得4%攻击和防御加成，最多提升28%"
+  },
+  {
+    "ID": 10152200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破2效果）秦渊卓01_开启奥义时，立即获得5层『兽印记』并且重置特技冷却"
+  },
+  {
+    "ID": 10152300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（出场技基础效果）秦渊卓_01_消耗30%当前生命值，且15秒内造成的伤害提高20%"
+  },
+  {
+    "ID": 10152400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破3效果）秦渊卓_01_兽形态下，利奥的暴击率提高15%，生命掠夺的回复效果提高50%"
+  },
+  {
+    "ID": 10160100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）夏洛特01_极限闪避效果"
+  },
+  {
+    "ID": 10160200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）夏洛特01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10161000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（暂无使用）（CD技基础效果）夏洛特01_每一枚命中的弹幕都将使队伍所有角色获得15%雷属性和冰属性伤害加成，持续15秒"
+  },
+  {
+    "ID": 10161100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）夏洛特01_突刺给命中目标附加标记并记录层数"
+  },
+  {
+    "ID": 10161200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）夏洛特01_终结技审判给标记目标附加伤害和移除标记"
+  },
+  {
+    "ID": 10161300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-1）夏洛特01_评价S以上时，获得20%全元素伤害加成"
+  },
+  {
+    "ID": 10161400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制C-1）夏洛特_01_自身周围5米内敌人少于1名时，造成的伤害提升20%"
+  },
+  {
+    "ID": 10161500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制C-3）夏洛特_01_场面上被标记的敌人数量越少，终结技造成的伤害提高"
+  },
+  {
+    "ID": 10170100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）麦琪01_极限闪避效果"
+  },
+  {
+    "ID": 10170200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）麦琪01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10171100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）麦琪01_创建鲨鱼子弹ABC（10s）"
+  },
+  {
+    "ID": 10171200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）麦琪01_鲨鱼持续期间，前台角色抗打断能力提升（霸体等级+1）；前台角色特技冷却速度加快100%；前台角色每次释放特技，获得『咬咬』增益，持续4秒（此增益视为由麦琪施加，并且受麦琪的增益时间延长属性加成）"
+  },
+  {
+    "ID": 10171300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破2效果）麦琪01_创建鲨鱼子弹ABC（16s）"
+  },
+  {
+    "ID": 10171400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-2）麦琪01_首次受到致命伤害时不会死亡，并回复20%生命值，且造成的伤害提高20%，持续5秒"
+  },
+  {
+    "ID": 10171500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-2）麦琪01_完美闪避降低特技冷却时间3秒，且可以直接衔接普攻4&特技4"
+  },
+  {
+    "ID": 10171600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）麦琪01_『护体』：获得霸体（只要有1层就有霸体），并且每层提高持有者10%伤害减免"
+  },
+  {
+    "ID": 10171700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）麦琪01_（附加被动）在场角色每次受到直接攻击（只看走bullet的伤害，毒圈类走buff的不算），移除自身1层『护体』；『护体』消失时，清除自身护体相关增益"
+  },
+  {
+    "ID": 10171800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）麦琪触发子弹时间立刻获得1次特技使用次数，并且可以直接衔接特技4普攻4"
+  },
+  {
+    "ID": 10171900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破5效果）麦琪_01_麦琪自身每次因受到攻击损失『护体』层数时，有30%几率回复1次特技使用次数，且5秒内自身造成的所有伤害提高50%"
+  },
+  {
+    "ID": 10180100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）曜01_极限闪避效果"
+  },
+  {
+    "ID": 10180200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）曜01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10181100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）曜_01_每4秒自动回复1格狙击能量"
+  },
+  {
+    "ID": 10181200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（CD技基础效果）曜_01_狙击模式下受到伤害降低20%，且拥有绝对霸体"
+  },
+  {
+    "ID": 10181300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）曜_01_使用奥义后获得2格狙击能量，并且前两次狙击的元素附着量提高2倍"
+  },
+  {
+    "ID": 10181400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）曜_01_每1层破绽可使敌人获得以下效果：受到来自曜的所有伤害提高20%，降低5%全属性抗性，防御力降低5%"
+  },
+  {
+    "ID": 10181500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）曜_01_敌人身上发生元素反应时，可以延长3秒持续时间，最多通过这种方式延长4次"
+  },
+  {
+    "ID": 10190100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）苏珊01_极限闪避效果"
+  },
+  {
+    "ID": 10190200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）苏珊01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10191100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制B-3）苏珊_01_普攻第3、4段的蓄力槽获取基础数值提高50%"
+  },
+  {
+    "ID": 10191200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）苏珊_01_持有裁标记期间，普通攻击和重击造成冰属性伤害，霸体等级提高1级"
+  },
+  {
+    "ID": 10200100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）茅莹01_极限闪避效果"
+  },
+  {
+    "ID": 10200200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）茅莹01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10201100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）茅莹_01_茅莹攻击标记目标（普通）"
+  },
+  {
+    "ID": 10201200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）茅莹_01_茅莹攻击标记目标（强化）"
+  },
+  {
+    "ID": 10201300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）茅莹_01_茅莹治疗前台目标（普通）"
+  },
+  {
+    "ID": 10201400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）茅莹_01_茅莹治疗前台目标（强化）"
+  },
+  {
+    "ID": 10201500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破1效果）茅莹_01_在小鬼身上创建debuff区域"
+  },
+  {
+    "ID": 10220100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）莱拉01_极限闪避效果"
+  },
+  {
+    "ID": 10220200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）莱拉01_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 10220300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础效果）莱拉01_出场自带"
+  },
+  {
+    "ID": 10221100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（大招基础效果）莱拉01_使敌人攻击力降低，获得的生命回复效果降低"
+  },
+  {
+    "ID": 10221200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）莱拉01_护盾效果"
+  },
+  {
+    "ID": 10221300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（基础被动效果）莱拉01_基础被动相关aux"
+  },
+  {
+    "ID": 10221400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破2效果）莱拉01_释放重击吸收星钻时，每一枚超出上限的星钻使莱拉反应增幅提高10%，攻击力提高5%，最多叠加5层，持续10秒"
+  },
+  {
+    "ID": 10221500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（突破4效果）莱拉01_奥义范围内己方暴击伤害提高30%，且每秒产生一枚星钻"
+  },
+  {
+    "ID": 10221600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（天赋机制A-3）莱拉01_治愈、毁灭和干涉职业角色的元素效能提高15%"
+  },
+  {
+    "ID": 10221700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（蓄力基础效果）莱拉01_提前获得星能后的自锁"
+  },
+  {
+    "ID": 10230100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）蕾妮02_极限闪避效果"
+  },
+  {
+    "ID": 10230200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（极限闪避）蕾妮02_辅助战斗极限闪避效果"
+  },
+  {
+    "ID": 200101101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）深渊鸟主线关卡01等级01"
+  },
+  {
+    "ID": 200201101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）几何体主线关卡01等级01"
+  },
+  {
+    "ID": 200301101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）失雨人主线关卡01等级01"
+  },
+  {
+    "ID": 200401101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）喷漆女主线关卡01等级01"
+  },
+  {
+    "ID": 200501101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）缚失人主线关卡01等级01"
+  },
+  {
+    "ID": 200601101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）导疫兽主线关卡01等级01"
+  },
+  {
+    "ID": 200701101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）照匪主线关卡01等级01"
+  },
+  {
+    "ID": 200801101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）囚球恶徒主线关卡01等级01"
+  },
+  {
+    "ID": 200901101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）加速尖刺主线关卡01等级01"
+  },
+  {
+    "ID": 201001101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）卡梅拉主线关卡01等级01"
+  },
+  {
+    "ID": 201101101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）飞锤主线关卡01等级01"
+  },
+  {
+    "ID": 201201101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）熊猫打手主线关卡01等级01"
+  },
+  {
+    "ID": 300101101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英深渊鸟主线关卡01等级01"
+  },
+  {
+    "ID": 300201101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英几何体主线关卡01等级01"
+  },
+  {
+    "ID": 300301101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英失雨人主线关卡01等级01"
+  },
+  {
+    "ID": 300401101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英喷漆女主线关卡01等级01"
+  },
+  {
+    "ID": 300501101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英缚失人主线关卡01等级01"
+  },
+  {
+    "ID": 300601101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英导疫兽主线关卡01等级01"
+  },
+  {
+    "ID": 300701101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英照匪主线关卡01等级01"
+  },
+  {
+    "ID": 300801101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英囚球恶徒主线关卡01等级01"
+  },
+  {
+    "ID": 300901101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英加速尖刺主线关卡01等级01"
+  },
+  {
+    "ID": 301001101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英卡梅拉主线关卡01等级01"
+  },
+  {
+    "ID": 301101101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英飞锤主线关卡01等级01"
+  },
+  {
+    "ID": 301201101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英熊猫打手主线关卡01等级01"
+  },
+  {
+    "ID": 301301101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英盾卫主线关卡01等级01"
+  },
+  {
+    "ID": 301401101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英莫妮卡-冰主线关卡01等级01"
+  },
+  {
+    "ID": 301501101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英莫妮卡-火主线关卡01等级01"
+  },
+  {
+    "ID": 301601101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）精英安东尼奥主线关卡01等级01"
+  },
+  {
+    "ID": 400101101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）铁皮人约翰主线关卡01等级01"
+  },
+  {
+    "ID": 400201101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）陆航（半灵）主线关卡01等级01"
+  },
+  {
+    "ID": 400301101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）陆航（魇灵）主线关卡01等级01"
+  },
+  {
+    "ID": 400401101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）小丑主线关卡01等级01"
+  },
+  {
+    "ID": 400501101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）红绿灯主线关卡01等级01"
+  },
+  {
+    "ID": 400601101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）黄金公主主线关卡01等级01"
+  },
+  {
+    "ID": 400701101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）爆轰客主线关卡01等级01"
+  },
+  {
+    "ID": 400801101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）秦渊卓主线关卡01等级01"
+  },
+  {
+    "ID": 501000100,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000100",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低1%"
+  },
+  {
+    "ID": 501000101,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000101",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低2%"
+  },
+  {
+    "ID": 501000102,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000102",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低3%"
+  },
+  {
+    "ID": 501000103,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000103",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低4%"
+  },
+  {
+    "ID": 501000104,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000104",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低5%"
+  },
+  {
+    "ID": 501000105,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000105",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低6%"
+  },
+  {
+    "ID": 501000106,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000106",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低7%"
+  },
+  {
+    "ID": 501000107,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000107",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低8%"
+  },
+  {
+    "ID": 501000108,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000108",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低9%"
+  },
+  {
+    "ID": 501000109,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000109",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色01）玩家角色防御力降低10%"
+  },
+  {
+    "ID": 501000200,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000200",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低4%"
+  },
+  {
+    "ID": 501000201,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000201",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低8%"
+  },
+  {
+    "ID": 501000202,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000202",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低12%"
+  },
+  {
+    "ID": 501000203,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000203",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低16%"
+  },
+  {
+    "ID": 501000204,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000204",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低20%"
+  },
+  {
+    "ID": 501000205,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000205",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低24%"
+  },
+  {
+    "ID": 501000206,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000206",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低28%"
+  },
+  {
+    "ID": 501000207,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000207",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低32%"
+  },
+  {
+    "ID": 501000208,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000208",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低36%"
+  },
+  {
+    "ID": 501000209,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000209",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色02）玩家角色暴击伤害降低40%"
+  },
+  {
+    "ID": 501000300,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000300",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低2%"
+  },
+  {
+    "ID": 501000301,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000301",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低4%"
+  },
+  {
+    "ID": 501000302,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000302",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低6%"
+  },
+  {
+    "ID": 501000303,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000303",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低8%"
+  },
+  {
+    "ID": 501000304,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000304",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低10%"
+  },
+  {
+    "ID": 501000305,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000305",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低12%"
+  },
+  {
+    "ID": 501000306,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000306",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低14%"
+  },
+  {
+    "ID": 501000307,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000307",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低16%"
+  },
+  {
+    "ID": 501000308,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000308",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低18%"
+  },
+  {
+    "ID": 501000309,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000309",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色03）玩家角色暴击率降低20%"
+  },
+  {
+    "ID": 501000400,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000400",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低1%"
+  },
+  {
+    "ID": 501000401,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000401",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低2%"
+  },
+  {
+    "ID": 501000402,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000402",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低3%"
+  },
+  {
+    "ID": 501000403,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000403",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低4%"
+  },
+  {
+    "ID": 501000404,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000404",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低5%"
+  },
+  {
+    "ID": 501000405,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000405",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低6%"
+  },
+  {
+    "ID": 501000406,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000406",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低7%"
+  },
+  {
+    "ID": 501000407,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000407",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低8%"
+  },
+  {
+    "ID": 501000408,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000408",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低9%"
+  },
+  {
+    "ID": 501000409,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000409",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色04）玩家角色能量回复率降低10%"
+  },
+  {
+    "ID": 501000500,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000500",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低1%"
+  },
+  {
+    "ID": 501000501,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000501",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低2%"
+  },
+  {
+    "ID": 501000502,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000502",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低3%"
+  },
+  {
+    "ID": 501000503,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000503",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低4%"
+  },
+  {
+    "ID": 501000504,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000504",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低5%"
+  },
+  {
+    "ID": 501000505,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000505",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低6%"
+  },
+  {
+    "ID": 501000506,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000506",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低7%"
+  },
+  {
+    "ID": 501000507,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000507",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低8%"
+  },
+  {
+    "ID": 501000508,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000508",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低9%"
+  },
+  {
+    "ID": 501000509,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000509",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色05）玩家角色攻击力降低10%"
+  },
+  {
+    "ID": 501000600,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000600",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低1%"
+  },
+  {
+    "ID": 501000601,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000601",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低2%"
+  },
+  {
+    "ID": 501000602,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000602",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低3%"
+  },
+  {
+    "ID": 501000603,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000603",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低4%"
+  },
+  {
+    "ID": 501000604,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000604",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低5%"
+  },
+  {
+    "ID": 501000605,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000605",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低6%"
+  },
+  {
+    "ID": 501000606,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000606",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低7%"
+  },
+  {
+    "ID": 501000607,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000607",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低8%"
+  },
+  {
+    "ID": 501000608,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000608",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低9%"
+  },
+  {
+    "ID": 501000609,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501000609",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_角色06）玩家角色怒气回复率降低10%"
+  },
+  {
+    "ID": 501100010,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100010",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_01）X评级状态内，特技冷却时间缩短50%"
+  },
+  {
+    "ID": 501100020,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100020",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_02）X评级状态内，奥义冷却时间缩短50%"
+  },
+  {
+    "ID": 501100030,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100030",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_03）X评级状态内，玩家造成的伤害由场上所有敌人均分负担"
+  },
+  {
+    "ID": 501100031,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_03）X评级状态内，玩家造成的伤害由场上所有敌人均分负担"
+  },
+  {
+    "ID": 501100040,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100040",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_04）虹境时间内，特技冷却时间缩短40%"
+  },
+  {
+    "ID": 501100050,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100050",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_05）虹境时间内，奥义冷却时间缩短40%"
+  },
+  {
+    "ID": 501100060,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100060",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_06）评价S以上时，特技冷却时间缩短30%"
+  },
+  {
+    "ID": 501100070,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100070",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_07）评价S以上时，奥义冷却时间缩短30%"
+  },
+  {
+    "ID": 501100080,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100080",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_08）评价A以上时，特技冷却时间缩短20%"
+  },
+  {
+    "ID": 501100090,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100090",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_09）评价A以上时，奥义冷却时间缩短20%"
+  },
+  {
+    "ID": 501100100,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100100",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_10）小队成员普通攻击合计命中25次，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_10）小队成员普通攻击合计命中25次，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100110,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100110",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_11）小队成员普通攻击合计命中25次，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 501100111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_11）小队成员普通攻击合计命中25次，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 501100120,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100120",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_12）小队成员合计触发3次虹境时间，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100121,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_12）小队成员合计触发3次虹境时间，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100130,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100130",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_13）小队成员合计触发3次虹境时间，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 501100131,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_13）小队成员合计触发3次虹境时间，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 501100140,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100140",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_14）小队成员合计触发5次同虹共振或异虹共振，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100141,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_14）小队成员合计触发5次同虹共振或异虹共振，生成一个风眼持续吸引敌人，风眼持续5秒，每10秒可以触发一次。"
+  },
+  {
+    "ID": 501100150,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_501100150",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_15）小队成员合计触发5次同虹共振或异虹共振，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 501100151,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（虹蚀空间额外关卡环境_角色_15）小队成员合计触发5次同虹共振或异虹共振，全队获得一个10%生命的护盾，护盾持续5秒，10秒才能触发一次。"
+  },
+  {
+    "ID": 502000100,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000100",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短3%"
+  },
+  {
+    "ID": 502000101,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000101",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短6%"
+  },
+  {
+    "ID": 502000102,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000102",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短9%"
+  },
+  {
+    "ID": 502000103,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000103",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短12%"
+  },
+  {
+    "ID": 502000104,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000104",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短15%"
+  },
+  {
+    "ID": 502000105,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000105",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短18%"
+  },
+  {
+    "ID": 502000106,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000106",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短21%"
+  },
+  {
+    "ID": 502000107,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000107",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短24%"
+  },
+  {
+    "ID": 502000108,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000108",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短27%"
+  },
+  {
+    "ID": 502000109,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000109",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物01）敌人负面效果持续时间缩短30%"
+  },
+  {
+    "ID": 502000200,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000200",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升1%"
+  },
+  {
+    "ID": 502000201,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000201",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升2%"
+  },
+  {
+    "ID": 502000202,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000202",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升3%"
+  },
+  {
+    "ID": 502000203,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000203",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升4%"
+  },
+  {
+    "ID": 502000204,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000204",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升5%"
+  },
+  {
+    "ID": 502000205,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000205",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升6%"
+  },
+  {
+    "ID": 502000206,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000206",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升7%"
+  },
+  {
+    "ID": 502000207,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000207",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升8%"
+  },
+  {
+    "ID": 502000208,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000208",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升9%"
+  },
+  {
+    "ID": 502000209,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000209",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物02）敌人物理属性伤害减免上升10%"
+  },
+  {
+    "ID": 502000300,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000300",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升1%"
+  },
+  {
+    "ID": 502000301,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000301",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升2%"
+  },
+  {
+    "ID": 502000302,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000302",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升3%"
+  },
+  {
+    "ID": 502000303,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000303",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升4%"
+  },
+  {
+    "ID": 502000304,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000304",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升5%"
+  },
+  {
+    "ID": 502000305,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000305",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升6%"
+  },
+  {
+    "ID": 502000306,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000306",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升7%"
+  },
+  {
+    "ID": 502000307,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000307",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升8%"
+  },
+  {
+    "ID": 502000308,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000308",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升9%"
+  },
+  {
+    "ID": 502000309,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000309",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物03）敌人全体抗性上升10%"
+  },
+  {
+    "ID": 502000400,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000400",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升1%"
+  },
+  {
+    "ID": 502000401,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000401",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升2%"
+  },
+  {
+    "ID": 502000402,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000402",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升3%"
+  },
+  {
+    "ID": 502000403,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000403",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升4%"
+  },
+  {
+    "ID": 502000404,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000404",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升5%"
+  },
+  {
+    "ID": 502000405,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000405",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升6%"
+  },
+  {
+    "ID": 502000406,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000406",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升7%"
+  },
+  {
+    "ID": 502000407,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000407",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升8%"
+  },
+  {
+    "ID": 502000408,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000408",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升9%"
+  },
+  {
+    "ID": 502000409,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000409",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物04）敌人防御上升10%"
+  },
+  {
+    "ID": 502000500,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000500",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升1%"
+  },
+  {
+    "ID": 502000501,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000501",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升2%"
+  },
+  {
+    "ID": 502000502,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000502",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升3%"
+  },
+  {
+    "ID": 502000503,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000503",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升4%"
+  },
+  {
+    "ID": 502000504,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000504",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升5%"
+  },
+  {
+    "ID": 502000505,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000505",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升6%"
+  },
+  {
+    "ID": 502000506,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000506",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升7%"
+  },
+  {
+    "ID": 502000507,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000507",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升8%"
+  },
+  {
+    "ID": 502000508,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000508",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升9%"
+  },
+  {
+    "ID": 502000509,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000509",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物05）敌人生命上升10%"
+  },
+  {
+    "ID": 502000600,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000600",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加1%"
+  },
+  {
+    "ID": 502000601,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000601",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加2%"
+  },
+  {
+    "ID": 502000602,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000602",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加3%"
+  },
+  {
+    "ID": 502000603,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000603",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加4%"
+  },
+  {
+    "ID": 502000604,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000604",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加5%"
+  },
+  {
+    "ID": 502000605,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000605",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加6%"
+  },
+  {
+    "ID": 502000606,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000606",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加7%"
+  },
+  {
+    "ID": 502000607,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000607",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加8%"
+  },
+  {
+    "ID": 502000608,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000608",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加9%"
+  },
+  {
+    "ID": 502000609,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_502000609",
+    "icon": "",
+    "groupDesc": "（虹蚀空间关卡环境_怪物06）敌人攻击力增加10%"
+  },
+  {
+    "ID": 503010101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）日常本-金币-01-玩家角色debuff（扣血）"
+  },
+  {
+    "ID": 503020101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（腐蚀区域）日常本-武器经验-01-检测场上怪物数量附加霸体和减伤80%"
+  },
+  {
+    "ID": 506000100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_新手引导）玩家给场上怪物附加对应元素状态，并延长持续时间到无限"
+  },
+  {
+    "ID": 506000200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_新手引导）关卡给玩家附加元素状态教程被动buff"
+  },
+  {
+    "ID": 506100100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_01）发动支援技时，我方全体反应增幅提高15%，持续10秒，最多叠加3层"
+  },
+  {
+    "ID": 506100200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_02）异虹共振对敌人造成伤害时，降低参与共振的两个属性20%的抗性，持续5秒"
+  },
+  {
+    "ID": 506100300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_03）用于记录及继承前一个元素状态"
+  },
+  {
+    "ID": 506100400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_03）每次触发异元素反应，怪物身上原本存在的元素附着有30%几率不会被消耗掉，并且刷新其持续时长"
+  },
+  {
+    "ID": 506100500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_04）（附加被动）在场角色每次可以产生虹光量积攒的hit均额外产生2点积攒值"
+  },
+  {
+    "ID": 506100600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_05）我方角色造成伤害时，额外追加相当前生命值5%的附加伤害（在最终伤害上添加固定值，不额外显示一段伤害）"
+  },
+  {
+    "ID": 506100700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_06）在场角色生命值为满的时候，每1.5秒额外获得2点怒气值"
+  },
+  {
+    "ID": 506100800,
+    "_groupName": "BuffGroup__group_name_506100800",
+    "_groupEffect": "BuffGroup__group_effect_506100800",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_07）普通攻击暴击率提高30%"
+  },
+  {
+    "ID": 506100900,
+    "_groupName": "BuffGroup__group_name_506100900",
+    "_groupEffect": "BuffGroup__group_effect_506100900",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_08）特技冷却时间降低50%"
+  },
+  {
+    "ID": 506101000,
+    "_groupName": "BuffGroup__group_name_506101000",
+    "_groupEffect": "BuffGroup__group_effect_506101000",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_09）蓄力攻击造成的伤害提高30%"
+  },
+  {
+    "ID": 506101100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_10）角色怒气回复效率提高50%"
+  },
+  {
+    "ID": 506101200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_11）对处于定身对处于定身和脆弱状态下的敌人暴击率提升25%"
+  },
+  {
+    "ID": 506101300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_12）玩家在场上获得25%全局增伤，但每秒都会受到dot，每15秒dot频率会提升一次，换人重置频率"
+  },
+  {
+    "ID": 506101301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_12）玩家在场上获得25%全局增伤，但每秒都会受到dot，每15秒dot频率会提升一次，换人重置频率"
+  },
+  {
+    "ID": 506101302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_12）玩家在场上获得25%全局增伤，但每秒都会受到dot，每15秒dot频率会提升一次，换人重置频率"
+  },
+  {
+    "ID": 506101303,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_12）玩家在场上获得25%全局增伤，但每秒都会受到dot，每15秒dot频率会提升一次，换人重置频率"
+  },
+  {
+    "ID": 506101400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_13）通过协同召唤出场的角色获得8秒的50%全局增伤"
+  },
+  {
+    "ID": 506101500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_14）持有同虹强化印记(强元素)的怪物会降低60%的对应抗性"
+  },
+  {
+    "ID": 506101501,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_14）持有同虹强化印记(强元素)的怪物会降低60%的对应抗性"
+  },
+  {
+    "ID": 506101600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_15）同虹反应会使虹镜时间CD减少8秒"
+  },
+  {
+    "ID": 506101700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_16）角色攻击命中持有任意强化印记的怪物时会额外回复2点怒气"
+  },
+  {
+    "ID": 506101800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_17）上场的三个角色属性种类为1/2/3种时，协同值的回复效率提升10%/15%/20%"
+  },
+  {
+    "ID": 506101900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_18）上场角色属性种类每有2/3种重复时，伤害提升20%/30%"
+  },
+  {
+    "ID": 506102000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_19）玩家角色禁用奥义和特技"
+  },
+  {
+    "ID": 506102100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_20）玩家在虹镜时间内暴击率提升100%"
+  },
+  {
+    "ID": 506102200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_21）玩家在场上每秒损失3%的生命值"
+  },
+  {
+    "ID": 506102300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_22）玩家在场上每秒损失2%的生命值"
+  },
+  {
+    "ID": 506102400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_22）玩家在场上每秒损失1%的生命值"
+  },
+  {
+    "ID": 506102500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_24）玩家闪避反击命中EX12去除无敌盾"
+  },
+  {
+    "ID": 506102600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_24）玩家闪避反击命中EX12去除无敌盾-去除无敌盾和附加恢复buff"
+  },
+  {
+    "ID": 506102700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_25）EX13击杀特定怪物获得一层荆棘机制buff"
+  },
+  {
+    "ID": 506102800,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506102800",
+    "icon": "BuffIcon_造成伤害增加",
+    "groupDesc": "（关卡环境_角色_26）EX14玩家无法释放技能和奥义-击杀一个小怪可无效效果8s-初始附加"
+  },
+  {
+    "ID": 506102900,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506102900",
+    "icon": "BuffIcon_造成伤害增加",
+    "groupDesc": "（关卡环境_角色_26）EX14玩家无法释放技能和奥义-击杀一个小怪可无效效果8s-去除禁令"
+  },
+  {
+    "ID": 506103000,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103000",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "（关卡环境_角色_26）EX14玩家无法释放技能和奥义-击杀一个小怪可无效效果8s-恢复禁令"
+  },
+  {
+    "ID": 506103100,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103100",
+    "icon": "BuffIcon_虹能提高",
+    "groupDesc": "（关卡环境_角色_27）被蓄力攻击命中的敌人会收到40%额外增伤，持续5秒，每8秒可以触发一次"
+  },
+  {
+    "ID": 506103200,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103200",
+    "icon": "BuffIcon_暴击率up",
+    "groupDesc": "（关卡环境_角色_28）角色每次释放特技会获得20%攻击增幅，持续5秒，最大可叠加5层"
+  },
+  {
+    "ID": 506103300,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103300",
+    "icon": "BuffIcon_造成伤害增加",
+    "groupDesc": "（关卡环境_角色_29）持有任意护盾时玩家角色伤害额外提高20%"
+  },
+  {
+    "ID": 506103400,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103400",
+    "icon": "BuffIcon_造成伤害增加",
+    "groupDesc": "（关卡环境_角色_30）每次角色轮切上场时前15秒获得额外25%增伤"
+  },
+  {
+    "ID": 506103500,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103500",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "（关卡环境_角色_31）同一角色在场上每停留10秒评价值获取效率会提升20%，最高100%"
+  },
+  {
+    "ID": 506103600,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103600",
+    "icon": "BuffIcon_虹能提高",
+    "groupDesc": "（关卡环境_角色_32）来自玩家角色的治疗效果会额外提供10点怒气值，该效果每6秒触发一次"
+  },
+  {
+    "ID": 506103700,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506103700",
+    "icon": "BuffIcon_暴击率up",
+    "groupDesc": "（关卡环境_角色_33）虹镜时间内玩家攻击必暴击"
+  },
+  {
+    "ID": 506103800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_34）在场角色血量越接近100%，攻击力提升越高，最高30%；受击会导致8秒内上述攻击力加成消失"
+  },
+  {
+    "ID": 506103801,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_34）在场角色血量越接近100%，攻击力提升越高，最高30%；受击会导致8秒内上述攻击力加成消失-受击取消"
+  },
+  {
+    "ID": 506103802,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_34）在场角色血量越接近100%，攻击力提升越高，最高30%；受击会导致8秒内上述攻击力加成消失-恢复加成"
+  },
+  {
+    "ID": 506103900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_35）触发完美闪避后6秒内暴击率提升100%；子弹时间CD拉长至30s"
+  },
+  {
+    "ID": 506104000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_36）角色在场时每6秒攻击力提升10%，最大60%；角色在场时每6秒全属性抗性减少10%，最大70%"
+  },
+  {
+    "ID": 506104001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_36）角色在场时每6秒攻击力提升10%，最大60%；角色在场时每6秒全属性抗性减少10%，最大70%"
+  },
+  {
+    "ID": 506104100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_37）出场技命中敌人时可提供50%元素效能加成，持续15秒;玩家角色出场后每秒减血3%"
+  },
+  {
+    "ID": 506104200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_38）治疗效果每次生效会提供10点额外怒气值;被怪物攻击命中会导致无法受到治疗，持续6s"
+  },
+  {
+    "ID": 506104300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_39）被荆棘束缚住的角色10秒内无法累计协同值"
+  },
+  {
+    "ID": 506104400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_40）被Boss任意攻击命中3次后会被变成黄金，无法进行换人外任何操作，持续15秒，黄金角色下场后12s内无法再出场"
+  },
+  {
+    "ID": 506104401,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_40）被Boss任意攻击命中3次后会被变成黄金，无法进行换人外任何操作，持续15秒，黄金角色下场后12s内无法再出场"
+  },
+  {
+    "ID": 506104500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_41）大芯片组：每击杀一只怪物恢复玩家20%生命值"
+  },
+  {
+    "ID": 506104600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_42）大芯片组：每次评价等级提升可立即刷新子弹时间CD"
+  },
+  {
+    "ID": 506104700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_43）大芯片组：角色每持续在场20秒暴击伤害提升100%，最高300%，换人重置"
+  },
+  {
+    "ID": 506104701,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_43）大芯片组：角色每持续在场20秒暴击伤害提升100%，最高300%，换人重置"
+  },
+  {
+    "ID": 506104800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_44）大芯片组：出场技本身的元素效能提升500%"
+  },
+  {
+    "ID": 506104900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_45）大芯片组：每次受到治疗时暴击伤害提升150%，持续5秒"
+  },
+  {
+    "ID": 506105000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_46）大芯片组：持有护盾时免疫控制效果"
+  },
+  {
+    "ID": 506105100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_47）大芯片组：闪避反击命中会降低怪物50%防御力，持续8秒"
+  },
+  {
+    "ID": 506105200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_48）小芯片组：协同值累计效率提升100%"
+  },
+  {
+    "ID": 506105300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_49）小芯片组：元素增幅提升50%"
+  },
+  {
+    "ID": 506105400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_50）小芯片组：重击蓄力效率提升100%"
+  },
+  {
+    "ID": 506105500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_51）小芯片组：暴击伤害提升150%"
+  },
+  {
+    "ID": 506105600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_52）小芯片组：暴击率提升25%"
+  },
+  {
+    "ID": 506105700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_53）小芯片组：生命上限提升20%"
+  },
+  {
+    "ID": 506105800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_54）小芯片组：护盾抵抗一次debuff效果，该机制每10秒可触发一次"
+  },
+  {
+    "ID": 506105900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_55）小芯片组：防御力提升100%"
+  },
+  {
+    "ID": 506106000,
+    "_groupName": "BuffGroup__group_name_506106600",
+    "_groupEffect": "BuffGroup__group_effect_506106600",
+    "icon": "BuffIcon_腐蚀",
+    "groupDesc": "（关卡环境_角色_56）小芯片组：护盾值提升150%"
+  },
+  {
+    "ID": 506106100,
+    "_groupName": "BuffGroup__group_name_506106700",
+    "_groupEffect": "BuffGroup__group_effect_506106700",
+    "icon": "BuffIcon_攻击down",
+    "groupDesc": "（关卡环境_角色_57）小芯片组：治疗效果提升150%"
+  },
+  {
+    "ID": 506106200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_58）小芯片组：治疗效果会立即驱散玩家角色一个debuff，该机制每10秒可触发一次"
+  },
+  {
+    "ID": 506106300,
+    "_groupName": "BuffGroup__group_name_506106900",
+    "_groupEffect": "BuffGroup__group_effect_506106900",
+    "icon": "BuffIcon_虚弱",
+    "groupDesc": "（关卡环境_角色_59）小芯片组：增益buff时间延长50%"
+  },
+  {
+    "ID": 506106400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_60）小芯片组：治疗效果提供额外30%元素增幅加成，持续6秒"
+  },
+  {
+    "ID": 506106600,
+    "_groupName": "BuffGroup__group_name_506106600",
+    "_groupEffect": "BuffGroup__group_effect_506106600",
+    "icon": "BuffIcon_腐蚀",
+    "groupDesc": "（关卡环境_角色_61）腐蚀:被怪物任意攻击命中都会使队伍全体角色被附加腐蚀效果，每秒损失2%生命值，持续10秒，可被驱散（不会使角色生命值低于1点）"
+  },
+  {
+    "ID": 506106700,
+    "_groupName": "BuffGroup__group_name_506106700",
+    "_groupEffect": "BuffGroup__group_effect_506106700",
+    "icon": "BuffIcon_攻击down",
+    "groupDesc": "（关卡环境_角色_62）虚弱：进入战斗全队角色被附加虚弱效果，攻击力降低50%，可被驱散"
+  },
+  {
+    "ID": 506106800,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506107000",
+    "icon": "BuffIcon_眩晕",
+    "groupDesc": "（关卡环境_角色_63）轮换关卡-简单模式"
+  },
+  {
+    "ID": 506106900,
+    "_groupName": "BuffGroup__group_name_506106900",
+    "_groupEffect": "BuffGroup__group_effect_506106900",
+    "icon": "BuffIcon_虚弱",
+    "groupDesc": "（关卡环境_角色_64）触发风元素相关反应时，降低目标参加反应元素40%的抗性，持续6秒"
+  },
+  {
+    "ID": 506106901,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_64）触发风元素相关反应时，降低目标参加反应元素40%的抗性，持续6秒"
+  },
+  {
+    "ID": 506106902,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_64）触发风元素相关反应时，降低目标参加反应元素40%的抗性，持续6秒"
+  },
+  {
+    "ID": 506106903,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_64）触发风元素相关反应时，降低目标参加反应元素40%的抗性，持续6秒"
+  },
+  {
+    "ID": 506107000,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506107000",
+    "icon": "BuffIcon_眩晕",
+    "groupDesc": "（关卡环境_角色_65）能量过载    累计触发3次异位反应会对全场敌人造成场上当前角色生命值*500%的物理伤害"
+  },
+  {
+    "ID": 506107100,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506107100",
+    "icon": "",
+    "groupDesc": "（关卡环境_角色_66）每一次造成重击伤害，使重击伤害提高20%，最高叠加4层，持续6秒"
+  },
+  {
+    "ID": 506200100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_01）敌人被附加的负面效果持续时间增加50%，攻击力增加50%"
+  },
+  {
+    "ID": 506200200,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506200200",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_02）敌人每次受到某种属性的伤害，提升2%对应属性的抗性，持续1秒，最多叠加20层"
+  },
+  {
+    "ID": 506200300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_03）给队友附加回血buff后自杀"
+  },
+  {
+    "ID": 506200400,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506200400",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_03）死亡时，剩余敌人获得持续回复效果，每秒回复2%生命值，持续10秒"
+  },
+  {
+    "ID": 506200500,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506200500",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_04）反击雷电-携带者被攻击时会释放雷电反击攻击者"
+  },
+  {
+    "ID": 506200600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_05）3s内同一敌人受到2次雷霆直接被秒杀。"
+  },
+  {
+    "ID": 506200700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_06）怪物每秒回复30%的血量。"
+  },
+  {
+    "ID": 506200800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_07）怪物巡逻-玩家在索敌范围内滞留多久被发现"
+  },
+  {
+    "ID": 506200900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_07）怪物巡逻-巡逻状态机制封装"
+  },
+  {
+    "ID": 506201000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_08）场上怪物数量越多，怪物伤害越高，每只怪物额外增加20%的伤害-为怪物附加bulletmech机制"
+  },
+  {
+    "ID": 506201100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_09）自带无敌护盾，受到地刺伤害时无敌护盾破碎，破碎后20秒后恢复——初始附加"
+  },
+  {
+    "ID": 506201200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_09）自带无敌护盾，受到地刺伤害时无敌护盾破碎，破碎后20秒后恢复——取消无敌盾和准备恢复"
+  },
+  {
+    "ID": 506201300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_09）自带无敌护盾，受到地刺伤害时无敌护盾破碎，破碎后20秒后恢复——恢复无敌盾"
+  },
+  {
+    "ID": 506201400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_10）初始全抗都满。"
+  },
+  {
+    "ID": 506201500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_10）初始全抗都满——套层娃"
+  },
+  {
+    "ID": 506201600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_11）怪物受到火雷反应伤害后，在3秒内免疫所有元素状态的附加"
+  },
+  {
+    "ID": 506201700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_12）Boss常规状态下无敌，在虹镜时间内会解除无敌状态，无法驱散"
+  },
+  {
+    "ID": 506201800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_13）自带无敌护盾，受到地刺伤害时无敌护盾破碎"
+  },
+  {
+    "ID": 506201900,
+    "_groupName": "BuffGroup__group_name_506201900",
+    "_groupEffect": "BuffGroup__group_effect_506201900",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_14）获得30%全局抗性"
+  },
+  {
+    "ID": 506202000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_15）获得30%伤害提升"
+  },
+  {
+    "ID": 506202100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_16）获得绝对霸体"
+  },
+  {
+    "ID": 506202200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_17）区域内怪物获得40%增伤，击杀怪物获得双倍怒气球"
+  },
+  {
+    "ID": 506202300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_18）进入死亡区时Boss获得每秒3%血量回复，持续10秒"
+  },
+  {
+    "ID": 506202400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_19）进入死亡区时Boss获得30%增伤，持续10秒"
+  },
+  {
+    "ID": 506202500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_20）怪物免疫玩家伤害，可被地刺驱散，驱散20s后恢复-初始附加"
+  },
+  {
+    "ID": 506202600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_20）怪物免疫玩家伤害，可被地刺驱散，驱散20s后恢复-取消伤害免疫"
+  },
+  {
+    "ID": 506202700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_20）怪物免疫玩家伤害，可被地刺驱散，驱散20s后恢复-恢复伤害免疫效果"
+  },
+  {
+    "ID": 506202800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_21）Boss身边1.5m范围内持续1s将大幅降低移动速度。"
+  },
+  {
+    "ID": 506202900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_22）血量高于40%时提供50%伤害减免（可驱散），buff消失30s后会自行恢复"
+  },
+  {
+    "ID": 506203000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_22）血量高于40%时提供50%伤害减免（可驱散），buff消失30s后会自行恢复-清除加成"
+  },
+  {
+    "ID": 506203100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_22）血量高于40%时提供50%伤害减免（可驱散），buff消失30s后会自行恢复-恢复buff组"
+  },
+  {
+    "ID": 506203200,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_506203700",
+    "icon": "BuffIcon_虚弱",
+    "groupDesc": "（关卡环境_怪物_23）携带者可免疫拦截关卡关底的强制死亡"
+  },
+  {
+    "ID": 506203300,
+    "_groupName": "BuffGroup__group_name_506203800",
+    "_groupEffect": "BuffGroup__group_effect_506203800",
+    "icon": "BuffIcon_流血",
+    "groupDesc": "（关卡环境_怪物_24）EX12-Boss常规状态下无敌，能被闪避反击破除无敌-无敌状态"
+  },
+  {
+    "ID": 506203400,
+    "_groupName": "BuffGroup__group_name_506203900",
+    "_groupEffect": "BuffGroup__group_effect_506203900",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "（关卡环境_怪物_24）EX12-Boss常规状态下无敌，能被闪避反击破除无敌-无敌状态"
+  },
+  {
+    "ID": 506203500,
+    "_groupName": "BuffGroup__group_name_506204000",
+    "_groupEffect": "BuffGroup__group_effect_506204000",
+    "icon": "BuffIcon_吸血",
+    "groupDesc": "（关卡环境_怪物_25）EX13怪物减伤50%，攻击带有护盾的玩家受到荆棘buff伤害"
+  },
+  {
+    "ID": 506203600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_26）创建buff组，统一管理全属性抗性降低效果"
+  },
+  {
+    "ID": 506203700,
+    "_groupName": "BuffGroup__group_name_506204100",
+    "_groupEffect": "BuffGroup__group_effect_506204100",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_26）每多一个debuff会让怪物全属性抗性降低10%，上限60%"
+  },
+  {
+    "ID": 506203800,
+    "_groupName": "BuffGroup__group_name_506204200",
+    "_groupEffect": "BuffGroup__group_effect_506204200",
+    "icon": "BuffIcon_引力",
+    "groupDesc": "（关卡环境_怪物_27）重伤：怪物命中不受护盾保护的角色时，使其进入重伤状态，每秒损失4%生命值，持续5秒，可被驱散（不会使角色生命值低于1点）"
+  },
+  {
+    "ID": 506203900,
+    "_groupName": "BuffGroup__group_name_506204300",
+    "_groupEffect": "BuffGroup__group_effect_506204300",
+    "icon": "BuffIcon_受到伤害降低",
+    "groupDesc": "（关卡环境_怪物_28）强防：怪物防御力提高200%，无法驱散，每一个负面效果使怪物防御力降低100%，最多叠加2层"
+  },
+  {
+    "ID": 506204000,
+    "_groupName": "BuffGroup__group_name_506204400",
+    "_groupEffect": "BuffGroup__group_effect_506204400",
+    "icon": "BuffIcon_受到伤害降低",
+    "groupDesc": "（关卡环境_怪物_29）嗜血：敌人每30秒会给自己添加嗜血效果，期间每次命中角色会回复5%生命值，可被驱散"
+  },
+  {
+    "ID": 506204001,
+    "_groupName": "BuffGroup__group_name_506204500",
+    "_groupEffect": "BuffGroup__group_effect_506204500",
+    "icon": "BuffIcon_反伤",
+    "groupDesc": "（关卡环境_怪物_29）嗜血：敌人每30秒会给自己添加嗜血效果，期间每次命中角色会回复5%生命值，可被驱散"
+  },
+  {
+    "ID": 506204100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_30）斥力：精英怪物会持续向外产生斥力，将角色推开，持续5秒；内置5秒冷却时间"
+  },
+  {
+    "ID": 506204200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_31）引力：精英怪物会持续向内产生引力，将角色吸引过去，持续5秒；内置5秒冷却时间"
+  },
+  {
+    "ID": 506204300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_32）庇护：任意精英存活时，小怪受到的伤害降低80%，且精英怪物每次受到1hit，都会额外损失2%生命值"
+  },
+  {
+    "ID": 506204400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_33）喽啰：任意小怪存活时，精英怪物受到的伤害降低80%"
+  },
+  {
+    "ID": 506204500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_34）反伤：怪物给自己添加荆棘护甲，角色每次直接命中怪物，会受到1%最大生命值的反弹伤害，持续5秒，冷却10秒，可被驱散"
+  },
+  {
+    "ID": 506204501,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_34）反伤：怪物给自己添加荆棘护甲，角色每次直接命中怪物，会受到1%最大生命值的反弹伤害，持续5秒，冷却10秒，可被驱散"
+  },
+  {
+    "ID": 506204600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_35）烧蚀之痕：处于燃烧状态下的敌人，防御降低40%，受到的火属性伤害提高30%"
+  },
+  {
+    "ID": 506204601,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_35）烧蚀之痕：处于燃烧状态下的敌人，防御降低40%，受到的火属性伤害提高30%"
+  },
+  {
+    "ID": 506204700,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506204700",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_36）死亡时为队友附加全伤害减免30%的效果，持续3秒，可叠加3层。"
+  },
+  {
+    "ID": 506204701,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_36）死亡时为队友附加全伤害减免30%的效果，持续3秒，可叠加3层。"
+  },
+  {
+    "ID": 506204800,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506204800",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_37）常驻火、雷、冰、风四种虹能中的一种，并对其免疫，每8秒切换一次。"
+  },
+  {
+    "ID": 506204801,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_火免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_火"
+  },
+  {
+    "ID": 506204802,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_雷免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_雷"
+  },
+  {
+    "ID": 506204803,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_冰免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_冰"
+  },
+  {
+    "ID": 506204804,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_风免疫",
+    "groupDesc": "（怪物通用机制）（初始化）怪物保持元素状态_风"
+  },
+  {
+    "ID": 506204900,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506204900",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_38）怪物成功攻击玩家并造成伤害后提高自身30%攻击力和30%全伤害减免，持续5秒，可叠加3次。"
+  },
+  {
+    "ID": 506204901,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_38）怪物成功攻击玩家并造成伤害后提高自身30%攻击力和30%全伤害减免，持续5秒，可叠加。"
+  },
+  {
+    "ID": 506205000,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506205000",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_39）怪物死亡后延迟1秒爆炸并对周围造成不分敌我的范围伤害，降低15%的生命值。"
+  },
+  {
+    "ID": 506205100,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506205100",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_40）怪物常规状态拥有20%全伤害减免效果，虹境时间内移除效果。"
+  },
+  {
+    "ID": 506205200,
+    "_groupName": "BuffGroup_group_name_Eclipse",
+    "_groupEffect": "BuffGroup__group_effect_506205200",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_41）怪物常驻50%全元素抗性，受到一次同虹共振或异虹共振后降低20%全元素抗性，持续10秒，最多3层。"
+  },
+  {
+    "ID": 506205201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_怪物_41）怪物常驻50%全元素抗性，受到一次同虹共振或异虹共振后降低20%全元素抗性，持续10秒，最多3层。"
+  },
+  {
+    "ID": 506300100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_公共_01）单位免疫EX3自动行走雷的爆炸效果"
+  },
+  {
+    "ID": 600050110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 600050111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 600050112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 600050113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 600050114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 600050115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【3星援护01】生命值低于[ff8560]30%[-]时，防御力和攻击力提高[ff8560]4%[-]"
+  },
+  {
+    "ID": 630070110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630070111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630070112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630070113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630070114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630070115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅01】专（维诺斯·通用奥义增伤）释放奥义后，下一名上场的角色释放的奥义伤害增加30%，再次换人后效果消失"
+  },
+  {
+    "ID": 630080110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630080111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630080112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630080113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630080114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630080115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（伍尔芙·低血量减伤回血）战斗中自身首次低于60%生命值时，恢复己方全体20%生命值，且使己方全体受到的伤害降低20%，持续20秒"
+  },
+  {
+    "ID": 630110110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630110111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630110112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630110113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630110114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630110115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉03】专（艾琳·换人减抗）自身通过协同值召唤支援角色时，使周围[ff8560]4[-]米内敌人全属性抗性降低[ff8560]10%[-]，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630170110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170210,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170211,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170212,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170213,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170214,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170215,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170310,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170311,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170312,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170313,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170314,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630170315,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星增幅03】月（黛比·奥义随机增伤）怒气回复效率提高10%；释放奥义时，使己方全体获得随机一个以下效果：攻击力提高30%，暴击伤害提高30%，反应增幅提高50%，再次释放奥义时刷新效果，持续20秒"
+  },
+  {
+    "ID": 630190110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630190111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630190112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630190113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630190114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630190115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星干涉05】专（诗音·攻击负面叠暴击）命中减速、定身、冻结状态的敌人，增加自身[ff8560]1.5%[-]暴击率，每[ff8560]0.5[-]秒最多触发一次，最多叠加[ff8560]8[-]层，持续[ff8560]8[-]秒"
+  },
+  {
+    "ID": 630220110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220210,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220211,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220212,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220213,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220214,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630220215,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星援护02】专（阿弗·受击护盾）防御力提高[ff8560]6%[-]；在场下超过15秒，出场后防御力额外提高20%，持续5秒"
+  },
+  {
+    "ID": 630230110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 630230111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 630230112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 630230113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 630230114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 630230115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【4星治愈03】专（茅莹·召唤）召唤物的元素效能和治疗效果提高15%"
+  },
+  {
+    "ID": 660030110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660030111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660030112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660030113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660030114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660030115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星毁灭01】专（杰瑞特·多目标）元素效能提高[ff8560]8%[-]；每触发一次同元素反应，自身反应增幅提高10%，攻击力提高10%，持续6秒，最多叠加4层"
+  },
+  {
+    "ID": 660050110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星援护01】专（阿弗·防御力 奥义）防御力提高[ff8560]12%[-]；队伍任意角色生命值低于40%时，己方全体防御力额外提高15%"
+  },
+  {
+    "ID": 660060110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660060111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660060112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660060113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660060114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660060115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星治愈01】专（茅莹）怒气回复效率提高[ff8560]4%[-]；自身触发任意元素反应时，队伍所有角色获得增益：生命值提高10%，暴击伤害增加[ff8560]7%[-]，反应增幅增加[ff8560]7%[-]，持续[ff8560]20[-]秒"
+  },
+  {
+    "ID": 660070110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660070111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660070112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660070113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660070114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660070115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星超能02】专（羽生枫·奥义强化特技和蓄力）暴击伤害提高[ff8560]15%[-]；使用奥义后，提升自身[ff8560]30%[-]特技和蓄力技伤害，且每秒回复10%蓄力值，持续[ff8560]15[-]秒"
+  },
+  {
+    "ID": 660110110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 660110111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 660110112,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 660110113,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 660110114,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 660110115,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【5星增幅03】专（夏季萌）怒气回复效率提高[ff8560]4%[-]；每次造成克制伤害，队伍所有角色怒气回复效率提高[ff8560]4%[-]，攻击力提高[ff8560]4%[-]，持续[ff8560]30[-]秒，可叠加[ff8560]8[-]层；"
+  },
+  {
+    "ID": 700011100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "攻击套：通过支援技出场后，普通攻击和蓄力攻击造成的伤害提高20%，持续8秒。"
+  },
+  {
+    "ID": 700041100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "虹光皇冠：触发元素附着或元素反应时，获得10QTE值，每4秒最多触发一次"
+  },
+  {
+    "ID": 700061100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "纯辅套：角色的能量回复率高于25%时，全队攻击提高8%-延迟生效buff"
+  },
+  {
+    "ID": 700181100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【锐利的三只眼】触发异元素反应后降低敌人全属性10%抗性，持续4秒-延迟生效buff"
+  },
+  {
+    "ID": 700221100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【心彩】掌中奇策：释放奥义后，队伍全体角色角色获得1级霸体，最大生命值提高15%，持续20秒；"
+  },
+  {
+    "ID": 700231100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【心彩】权术统御：进入战斗后，队伍所有角色获得50虹能值，提高20%的攻击力和40%的元素增幅，持续20秒；"
+  },
+  {
+    "ID": 710001100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0蕾妮1-1】蕾妮的奥义命中敌人后，降低命中敌人10%的全属性抗性，持续8秒。"
+  },
+  {
+    "ID": 710003100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0艾琳1-1】艾琳触发同虹共振和异虹共振时，填充特技和奥义3%的冷却进度。"
+  },
+  {
+    "ID": 710003200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0艾琳1-1】艾琳触发同虹共振和异虹共振时，填充特技和奥义3%的冷却进度。"
+  },
+  {
+    "ID": 710006100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0羽生枫1-2】羽生枫的枫胧奥义·雷切释放时提高自己8%的雷虹穿透效果，持续到奥义效果结束。"
+  },
+  {
+    "ID": 710013100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0黛比1-1】黛比释放出场技、特技、奥义、蓄力重击的时候均可提高自身3%的暴击率和10%的暴击伤害，可叠加，持续5秒。"
+  },
+  {
+    "ID": 710013200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0黛比1-1】黛比释放出场技、特技、奥义、蓄力重击的时候均可提高自身3%的暴击率和10%的暴击伤害，可叠加，持续5秒。"
+  },
+  {
+    "ID": 710016100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0伍尔芙1-2】伍尔夫强化重击命中的敌人，降低5%的全属性抗性，持续10秒。"
+  },
+  {
+    "ID": 710017100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0伍尔芙1-2】伍尔夫强化重击命中的敌人，降低5%的全属性抗性，持续10秒。"
+  },
+  {
+    "ID": 710019100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0羽生椋1-1】羽生椋特技最后一击命中的敌人，降低4%的全属性抗性，持续15秒。"
+  },
+  {
+    "ID": 710020100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0羽生椋1-2】羽生椋释放出场技、重击、奥义均可填充8%的特技冷却进度。"
+  },
+  {
+    "ID": 710023100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0羽生椋1-2】羽生椋释放出场技、重击、奥义均可填充8%的特技冷却进度。"
+  },
+  {
+    "ID": 710025100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0诗音1-1】诗音在虹境时间内提高10%的冰虹穿透。"
+  },
+  {
+    "ID": 710027100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0阿尔弗雷德1-1】阿弗使用特技后，小队全员提高5%的全属性伤害加成，持续10秒。"
+  },
+  {
+    "ID": 710029100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0利奥1-1】利奥的生命低于50%时，每次攻击可以回复3%造成伤害的生命值。"
+  },
+  {
+    "ID": 710030100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0利奥1-2】利奥在狂兽状态下，提高10%的火虹穿透。"
+  },
+  {
+    "ID": 710030200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0利奥1-2】利奥在狂兽状态下，提高10%的火虹穿透。"
+  },
+  {
+    "ID": 710037100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0苏珊1-1】苏珊的核心技能艺术感知的加成效果提高10%。"
+  },
+  {
+    "ID": 710038100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0苏珊1-2】苏珊在虹境时间内暴击率提高8%，暴击伤害提高16%。"
+  },
+  {
+    "ID": 710038200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0苏珊1-2】苏珊在虹境时间内暴击率提高8%，暴击伤害提高16%。"
+  },
+  {
+    "ID": 710039100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0茅莹1-1】茅莹奥义·一掷乾坤后提高全队5%的全属性伤害，并降低10%所受伤害，持续10秒"
+  },
+  {
+    "ID": 710040100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0茅莹1-2】茅莹的召唤物汤圆攻击符所命中敌人，降低5%全属性抗性，持续5秒。"
+  },
+  {
+    "ID": 710041100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0莱拉1-1】莱拉每获得一枚星钻，回复1点虹能，并填充1%的奥义冷却进度。"
+  },
+  {
+    "ID": 710042100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间0莱拉1-2】莱拉在虹境时间内提高10%的火虹穿透。"
+  },
+  {
+    "ID": 711001100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】评价A及以上时，怒气回复速度提升2%。"
+  },
+  {
+    "ID": 711002100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】评价A及以上时，全伤害额外提升1%；"
+  },
+  {
+    "ID": 711003100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 711004100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 711005100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】生命低于30%时受到伤害降低3%"
+  },
+  {
+    "ID": 711006100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】生命大于90%时全伤害提升2%"
+  },
+  {
+    "ID": 711009100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】异虹共振后降低命中敌人1%的全抗，持续3秒，可叠加20层"
+  },
+  {
+    "ID": 711012100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】同虹共振后降低命中敌人1%的全抗，持续3秒，可叠加20层"
+  },
+  {
+    "ID": 711016100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间1】虹镜时间内造成的伤害提高2%"
+  },
+  {
+    "ID": 712001100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】评价A及以上时，怒气回复速度提升2%。"
+  },
+  {
+    "ID": 712002100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】评价A及以上时，全伤害额外提升1%；"
+  },
+  {
+    "ID": 712003100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 712004100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 712005100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】生命低于50%时受到伤害降低3%"
+  },
+  {
+    "ID": 712006100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】生命大于90%时全伤害提升2%"
+  },
+  {
+    "ID": 712009100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】异虹共振后降低命中敌人3%的全抗，持续4秒，可叠加20层"
+  },
+  {
+    "ID": 712012100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】同虹共振后降低命中敌人3%的全抗，持续4秒，可叠加20层"
+  },
+  {
+    "ID": 712016100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间2】虹镜时间内造成的伤害提高4%"
+  },
+  {
+    "ID": 713001100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】评价A及以上时，怒气回复速度提升2%。"
+  },
+  {
+    "ID": 713002100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】评价A及以上时，全伤害额外提升1%；"
+  },
+  {
+    "ID": 713003100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 713004100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】评价A及以上时，暴击率额外提升2%；"
+  },
+  {
+    "ID": 713005100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】生命低于50%时受到伤害降低3%"
+  },
+  {
+    "ID": 713006100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】生命大于90%时全伤害提升2%"
+  },
+  {
+    "ID": 713009100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】异虹共振后降低命中敌人5%的全抗，持续5秒，可叠加20层"
+  },
+  {
+    "ID": 713012100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】异虹共振后降低命中敌人2%的全抗，持续5秒。"
+  },
+  {
+    "ID": 713016100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "【虹蚀空间3】虹镜时间内造成的伤害提高6%"
+  },
+  {
+    "ID": 800100100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-11_战斗开始时，初始评价即为S，但是评价衰减惩罚提高20%"
+  },
+  {
+    "ID": 800100200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-12_战斗中，敌人掉落2倍数量的怒气球，但是怒气球不再为场下角色提供回复"
+  },
+  {
+    "ID": 800100300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-16_战斗中角色的攻击，防御，生命，暴击各提高5%"
+  },
+  {
+    "ID": 800100400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-16_每拥有1种不同类型的套装效果（橙卡）战斗中角色的攻击，防御，生命，暴击各提高5%"
+  },
+  {
+    "ID": 800100500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-17_延时附加buff，用于触发怪物aux行为树"
+  },
+  {
+    "ID": 800100600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-17_给怪物附加aux及标记buff"
+  },
+  {
+    "ID": 800100700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-17_关卡敌人的弱点抗性额外降低20%，但是非弱点抗性提升30%"
+  },
+  {
+    "ID": 800100800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-19_给怪物附加buff效果"
+  },
+  {
+    "ID": 800100900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-19_所有小怪的生命值提高30%，所有精英和BOSS的生命值降低15%"
+  },
+  {
+    "ID": 800101000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-20_给怪物附加buff效果"
+  },
+  {
+    "ID": 800101100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-20_所有小怪的生命值降低30%，所有精英和BOSS的生命值提高15%"
+  },
+  {
+    "ID": 800101200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）奇物_编号-10_每拥有100代币，我方全体造成的伤害提高15%"
+  },
+  {
+    "ID": 800200100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_01-2_玩法中角色生命提高100，攻击力提高30，防御提高25"
+  },
+  {
+    "ID": 800200200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_02-1_角色生命提高100"
+  },
+  {
+    "ID": 800200300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_02-2_角色攻击提高30"
+  },
+  {
+    "ID": 800200400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_02-3_角色防御提高20"
+  },
+  {
+    "ID": 800200500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_04-1_角色生命提高100"
+  },
+  {
+    "ID": 800200600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_04-2_角色攻击提高30"
+  },
+  {
+    "ID": 800200700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_04-3_角色防御提高20"
+  },
+  {
+    "ID": 800200800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_06-1_角色生命提高100"
+  },
+  {
+    "ID": 800200900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_06-2_角色攻击提高30"
+  },
+  {
+    "ID": 800201000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_06-3_角色防御提高20"
+  },
+  {
+    "ID": 800201100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_08-1_角色暴击率提高4%"
+  },
+  {
+    "ID": 800201200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_08-2_角色初始怒气提高20点"
+  },
+  {
+    "ID": 800201300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_08-3_角色暴击伤害提高8%"
+  },
+  {
+    "ID": 800201400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_10-1_角色生命提高150"
+  },
+  {
+    "ID": 800201500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_10-2_角色攻击提高45"
+  },
+  {
+    "ID": 800201600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_10-3_角色防御提高30"
+  },
+  {
+    "ID": 800201700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_12-1_角色生命提高150"
+  },
+  {
+    "ID": 800201800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_12-2_角色攻击提高45"
+  },
+  {
+    "ID": 800201900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_12-3_角色防御提高30"
+  },
+  {
+    "ID": 800202000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_14-1_角色生命提高150"
+  },
+  {
+    "ID": 800202100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_14-2_角色攻击提高45"
+  },
+  {
+    "ID": 800202200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_14-3_角色防御提高30"
+  },
+  {
+    "ID": 800202300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_16-1_角色暴击率提高6%"
+  },
+  {
+    "ID": 800202400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_16-2_角色初始怒气提高30点"
+  },
+  {
+    "ID": 800202500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_16-3_角色暴击伤害提高12%"
+  },
+  {
+    "ID": 800202600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_18-1_角色生命提高200"
+  },
+  {
+    "ID": 800202700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_18-2_角色攻击提高60"
+  },
+  {
+    "ID": 800202800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_18-3_角色防御提高40"
+  },
+  {
+    "ID": 800202900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_20-1_角色生命提高200"
+  },
+  {
+    "ID": 800203000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_20-2_角色攻击提高60"
+  },
+  {
+    "ID": 800203100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_20-3_角色防御提高40"
+  },
+  {
+    "ID": 800203200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_22-1_角色生命提高200"
+  },
+  {
+    "ID": 800203300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_22-2_角色攻击提高60"
+  },
+  {
+    "ID": 800203400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_22-3_角色防御提高40"
+  },
+  {
+    "ID": 800203500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_24-1_角色暴击率提高8%"
+  },
+  {
+    "ID": 800203600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_24-2_角色初始怒气提高50点"
+  },
+  {
+    "ID": 800203700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）天赋_24-3_角色暴击伤害提高16%"
+  },
+  {
+    "ID": 800300101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_01_战斗中每累计触发8次同元素反应，在场角色会发动特殊攻击，造成1200%倍率的物理伤害（全屏）并由在场所有敌人分摊"
+  },
+  {
+    "ID": 800300102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_02_战斗中每累计触发7次同元素反应，在场角色会发动特殊攻击，造成1500%倍率的物理伤害（全屏）并由在场所有敌人分摊"
+  },
+  {
+    "ID": 800300103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_03_战斗中每累计触发6次同元素反应，在场角色会发动特殊攻击，造成1800%倍率的物理伤害（全屏）并由在场所有敌人分摊"
+  },
+  {
+    "ID": 800300104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_04_战斗中每累计触发5次同元素反应，在场角色会发动特殊攻击，造成2100%倍率的物理伤害（全屏）并由在场所有敌人分摊"
+  },
+  {
+    "ID": 800300200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_01_异元素反应发动时，50%几率追加1次等同于在场角色属性的同元素反应"
+  },
+  {
+    "ID": 800300300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_02_对怪物施加元素附着时，50%几率同时也对10米范围内随机一个其他怪物施加相同的元素附着"
+  },
+  {
+    "ID": 800300301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_02_（附加被动）对怪物施加元素附着时，50%几率同时也对10米范围内随机一个其他怪物施加相同的元素附着（火）"
+  },
+  {
+    "ID": 800300302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_02_（附加被动）对怪物施加元素附着时，50%几率同时也对10米范围内随机一个其他怪物施加相同的元素附着（雷）"
+  },
+  {
+    "ID": 800300303,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_02_（附加被动）对怪物施加元素附着时，50%几率同时也对10米范围内随机一个其他怪物施加相同的元素附着（冰）"
+  },
+  {
+    "ID": 800300304,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_02_（附加被动）对怪物施加元素附着时，50%几率同时也对10米范围内随机一个其他怪物施加相同的元素附着（风）"
+  },
+  {
+    "ID": 800300400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_紫_03_对怪物发动同元素反应时，30%几率令其额外受到一个随机其他属性的同元素反应（此反应伤害来源为在场角色，且不再额外触发此机制效果）"
+  },
+  {
+    "ID": 800300500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_蓝_01_爆炎效果会额外给敌人附加『灼伤』效果（无限时长），每1层可以令该敌人身上的灼烧伤害基础倍率提高40%，最多提高200%"
+  },
+  {
+    "ID": 800300600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_蓝_02_轰雷效果会额外给敌人附加『通解』效果（无限时长），每1层可以令该敌人身上的感电基础倍率提高40%，最高提高200%"
+  },
+  {
+    "ID": 800300700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_蓝_03_冰封效果会额外给敌人附加『深寒』效果（无限时长），每1层可以让敌人身上的寒冷减速效果提高20%，最多提高100%"
+  },
+  {
+    "ID": 800300800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_蓝_04_暴风效果会额外给敌人附加『旋涡』效果（无限时长），每1层可以让敌人身上的共鸣发生频率提高40%，最多提高200%"
+  },
+  {
+    "ID": 800300900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_蓝_05_在场角色每次可以产生元素量积攒的hit均额外产生2点积攒值（不受元素精通影响，固定附加）"
+  },
+  {
+    "ID": 800301000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_01_每有1个同虹效果BUFF，元素精通提高5%，最多提高30%"
+  },
+  {
+    "ID": 800301100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_02_每次触发同元素反应，在场角色恢复30%蓄力槽"
+  },
+  {
+    "ID": 800301200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_03_持有元素附着的敌人，造成的伤害降低12%"
+  },
+  {
+    "ID": 800301300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_04_每次发动同元素反应，全队角色该属性伤害加成提高10%，最多叠加5次，持续10秒"
+  },
+  {
+    "ID": 800301400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_05_触发同元素反应后，降低该怪物对应属性8%抗性，持续5秒，可叠加3次"
+  },
+  {
+    "ID": 800301500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_06_同元素反应发动时，角色获得5点异能"
+  },
+  {
+    "ID": 800301600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_白_07_对精英敌人和BOSS发动攻击时，元素精通额外提高25%"
+  },
+  {
+    "ID": 800301700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_01_战斗中每累计触发8次同元素反应，在场角色会发动特殊攻击，造成1200%倍率的物理伤害（全屏）并由在场所有敌人分摊，且队伍所有人反应增幅提高20%，持续10秒"
+  },
+  {
+    "ID": 800301800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_02_战斗中每累计触发7次同元素反应，在场角色会发动特殊攻击，造成1500%倍率的物理伤害（全屏）并由在场所有敌人分摊，且队伍所有人反应增幅提高40%，持续10秒"
+  },
+  {
+    "ID": 800301900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_03_战斗中每累计触发6次同元素反应，在场角色会发动特殊攻击，造成1800%倍率的物理伤害（全屏）并由在场所有敌人分摊，且队伍所有人反应增幅提高60%，持续10秒"
+  },
+  {
+    "ID": 800302000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）同虹词条_橙_04_战斗中每累计触发5次同元素反应，在场角色会发动特殊攻击，造成2100%倍率的物理伤害（全屏）并由在场所有敌人分摊，且队伍所有人反应增幅提高80%，持续10秒"
+  },
+  {
+    "ID": 800400001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Overload_damageLightning"
+  },
+  {
+    "ID": 800400002,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Melt_damageIce"
+  },
+  {
+    "ID": 800400003,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Blast_damageFire"
+  },
+  {
+    "ID": 800400004,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Overload_damageFire"
+  },
+  {
+    "ID": 800400005,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Superconductivity_damageIce"
+  },
+  {
+    "ID": 800400006,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Arc_damageLightning"
+  },
+  {
+    "ID": 800400007,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Melt_damageFire"
+  },
+  {
+    "ID": 800400008,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Superconductivity_damageLightning"
+  },
+  {
+    "ID": 800400009,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Graupel_damageIce"
+  },
+  {
+    "ID": 800400010,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Blast_damageFire"
+  },
+  {
+    "ID": 800400011,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Arc_damageLightning"
+  },
+  {
+    "ID": 800400012,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_隐形怪复制异元素反应伤害Graupel_damageIce"
+  },
+  {
+    "ID": 800400100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（附加被动）玩家召唤隐形怪相关被动"
+  },
+  {
+    "ID": 800400201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_过载（燃烧+感电）"
+  },
+  {
+    "ID": 800400202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_融化（燃烧+寒冷）"
+  },
+  {
+    "ID": 800400203,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_焰风（燃烧+共鸣）"
+  },
+  {
+    "ID": 800400204,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_过载（感电+燃烧）"
+  },
+  {
+    "ID": 800400205,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_超导（感电+寒冷）"
+  },
+  {
+    "ID": 800400206,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_电弧（感电+共鸣）"
+  },
+  {
+    "ID": 800400207,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_融化（寒冷+燃烧）"
+  },
+  {
+    "ID": 800400208,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_超导（寒冷+感电）"
+  },
+  {
+    "ID": 800400209,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_冰霰（寒冷+共鸣）"
+  },
+  {
+    "ID": 800400210,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_焰风（共鸣+燃烧）"
+  },
+  {
+    "ID": 800400211,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_电弧（共鸣+感电）"
+  },
+  {
+    "ID": 800400212,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（延迟附加）用于标记发生了异元素反应_冰霰（共鸣+寒冷）"
+  },
+  {
+    "ID": 800400301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（附加被动）玩家告知隐形怪异元素反应类型标记buff"
+  },
+  {
+    "ID": 800400302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装通用_（附加被动）玩家告知隐形怪异元素反应类型标记buff"
+  },
+  {
+    "ID": 800400401,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装_lv1_每个角色登场后发动的第一次异元素反应后，会在每间隔6秒后的相同位置再次发动，但是伤害倍率以及造成的BUFF时长降低60%，切换角色后该效果消失"
+  },
+  {
+    "ID": 800400402,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装_lv2_每个角色登场后发动的第一次异元素反应后，会在每间隔5.5秒后的相同位置再次发动，但是伤害倍率以及造成的BUFF时长降低50%，切换角色后该效果消失"
+  },
+  {
+    "ID": 800400403,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装_lv3_每个角色登场后发动的第一次异元素反应后，会在每间隔5秒后的相同位置再次发动，但是伤害倍率以及造成的BUFF时长降低40%，切换角色后该效果消失"
+  },
+  {
+    "ID": 800400404,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_套装_lv4_每个角色登场后发动的第一次异元素反应后，会在每间隔4.5秒后的相同位置再次发动，但是伤害倍率以及造成的BUFF时长降低30%，切换角色后该效果消失"
+  },
+  {
+    "ID": 800400501,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（火雷元素），给火雷元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400502,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（火冰元素），给火冰元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400503,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（火风元素），给火风元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400504,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（雷冰元素），给雷冰元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400505,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（雷风元素），给雷风元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400506,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时（冰风元素），给冰风元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_01_发生异元素反应时，给对应两种元素属性的角色恢复5点怒气"
+  },
+  {
+    "ID": 800400700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_02_异元素反应发动时，参与反应上个元素附着剩余时间每有1秒，异元素反应的伤害额外提高3%"
+  },
+  {
+    "ID": 800400800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_紫_03_异元素反应每次发动，在场角色的子弹时间的冷却时间减少1秒"
+  },
+  {
+    "ID": 800400900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_01_火属性角色元素精通提高30%"
+  },
+  {
+    "ID": 800401000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_02_雷属性角色元素精通提高30%"
+  },
+  {
+    "ID": 800401100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_03_冰属性角色元素精通提高30%"
+  },
+  {
+    "ID": 800401200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_04_风属性角色元素精通提高30%"
+  },
+  {
+    "ID": 800401300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_05_每次触发异元素反应，存储并恢复原本存在的元素状态buff"
+  },
+  {
+    "ID": 800401400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_蓝_05_每次触发异元素反应，怪物身上原本存在的元素附着有30%几率不会被消耗掉，并且刷新其持续时长"
+  },
+  {
+    "ID": 800401500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_01_每有1个异虹效果BUFF，反应增幅提高5%，最多提高30%"
+  },
+  {
+    "ID": 800401600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_02_每次触发异元素反应，我方全体角色暴击率提高15%，持续8秒"
+  },
+  {
+    "ID": 800401700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_03_每经过3秒，待机角色异能槽增加5点"
+  },
+  {
+    "ID": 800401800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_04_以异元素反应击败敌人时，在场角色立即获得15点异能槽"
+  },
+  {
+    "ID": 800401900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_05_处于子弹时间期间，异能槽获得量提高50%"
+  },
+  {
+    "ID": 800402000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_06_发动支援技时，我方全体反应增幅提高15%，持续10秒，最多叠加3层"
+  },
+  {
+    "ID": 800402100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_白_07_异元素反应对敌人造成伤害时，降低参与反应属性20%的抗性，持续5秒"
+  },
+  {
+    "ID": 800402200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_01_每次发动异元素反应，在场角色提高10%暴击率和20%暴击伤害，持续3秒"
+  },
+  {
+    "ID": 800402201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_02_每次发动异元素反应，在场角色提高20%暴击率和40%暴击伤害，持续3秒"
+  },
+  {
+    "ID": 800402202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_03_每次发动异元素反应，在场角色提高30%暴击率和60%暴击伤害，持续3秒"
+  },
+  {
+    "ID": 800402203,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）异虹词条_橙_04_每次发动异元素反应，在场角色提高40%暴击率和80%暴击伤害，持续3秒"
+  },
+  {
+    "ID": 800500100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV1_回复35%最大生命值，并且获得每秒回复2%最大生命值的BUFF，持续5秒"
+  },
+  {
+    "ID": 800500200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV1_在场角色释放奥义时，回复35%最大生命值，并且获得每秒回复2%最大生命值的BUFF，持续5秒。每18秒可以触发一次"
+  },
+  {
+    "ID": 800500300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV2_回复40%最大生命值，并且获得每秒回复3%最大生命值的BUFF，持续5秒"
+  },
+  {
+    "ID": 800500400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV2_在场角色释放奥义时，回复40%最大生命值，并且获得每秒回复2%最大生命值的BUFF，持续5秒。每18秒可以触发一次"
+  },
+  {
+    "ID": 800500500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV3_回复45%最大生命值，并且获得每秒回复4%最大生命值的BUFF，持续5秒"
+  },
+  {
+    "ID": 800500600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV3_在场角色释放奥义时，回复45%最大生命值，并且获得每秒回复2%最大生命值的BUFF，持续5秒。每18秒可以触发一次"
+  },
+  {
+    "ID": 800500700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV4_回复50%最大生命值，并且获得每秒回复5%最大生命值的BUFF，持续5秒"
+  },
+  {
+    "ID": 800500800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_套装（橙）LV4_在场角色释放奥义时，回复50%最大生命值，并且获得每秒回复2%最大生命值的BUFF，持续5秒。每18秒可以触发一次"
+  },
+  {
+    "ID": 800500900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_紫_01_我方角受到攻击时，从攻击来源产生一个10点怒气的怒气球，此效果每6秒只能触发1次"
+  },
+  {
+    "ID": 800501000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_紫_02_1级霸体，并且使受到的伤害降低10%"
+  },
+  {
+    "ID": 800501100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_紫_02_我方角获得1级霸体，并且使受到的伤害降低10%"
+  },
+  {
+    "ID": 800501200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_紫_03_获得生命回复时，对周围10米范围内的随机1个敌人造成相当于回复生命量500%的物理伤害"
+  },
+  {
+    "ID": 800501300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_蓝_01_自身造成伤害时，额外追加相当前生命值5%的附加伤害（在最终伤害上添加固定值，不额外显示一段伤害）"
+  },
+  {
+    "ID": 800501400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_蓝_02_在场角生命值为满的时候，受到的伤害降低30%"
+  },
+  {
+    "ID": 800501500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_蓝_03_在场角生命值为满的时候，每1.5秒额外获得2点怒气值"
+  },
+  {
+    "ID": 800501600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_蓝_04_在场角生命值为满的时候，每1.5秒获得4点异能值"
+  },
+  {
+    "ID": 800501700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_蓝_05_在场角生命值为满的时候，特技冷却速度加快30%"
+  },
+  {
+    "ID": 800501800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_01_每有一个生存BUFF，角最大生命提高5%，最多提高30%"
+  },
+  {
+    "ID": 800501900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_02_我方角受到来自精英和BOSS的攻击时，受到的伤害降低15%"
+  },
+  {
+    "ID": 800502000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_03_待机角每秒回复2%最大生命值"
+  },
+  {
+    "ID": 800502100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_04_所有我方角子弹时间的冷却缩短3秒"
+  },
+  {
+    "ID": 800502200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_05_获得怒气球的时候，也会恢复最大生命的10%"
+  },
+  {
+    "ID": 800502300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_06_开场时附加触发次数统计+锁血"
+  },
+  {
+    "ID": 800502400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_06_恢复最大生命值的30%+可触发次数-1"
+  },
+  {
+    "ID": 800502500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_06_1场战斗限1次，我方任意角受到致命伤害的时候，不会损失生命，而是恢复最大生命值的30%"
+  },
+  {
+    "ID": 800502600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）生命词条_白_07_我方角每损失10%生命，防御提高8%"
+  },
+  {
+    "ID": 800600100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv1_助战角色现在可以释放奥义"
+  },
+  {
+    "ID": 800600200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv1_给助战角色附加效果buff"
+  },
+  {
+    "ID": 800600300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv2_助战角色现在可以释放奥义，并且奥义的冷却减少20%，特技的冷却减少20%，怒气回复量提高25%"
+  },
+  {
+    "ID": 800600400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv2_给助战角色附加效果buff"
+  },
+  {
+    "ID": 800600500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv3_助战角色现在可以释放奥义，并且奥义的冷却减少30%，特技的冷却减少30%，怒气回复量提高45%"
+  },
+  {
+    "ID": 800600600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv3_给助战角色附加效果buff"
+  },
+  {
+    "ID": 800600700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv4_助战角色现在可以释放奥义，并且奥义的冷却减少40%，特技的冷却减少40%，怒气回复量提高65%"
+  },
+  {
+    "ID": 800600800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_橙_lv4_给助战角色附加效果buff"
+  },
+  {
+    "ID": 800600900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_紫_01_助战角色会优先成为怪物攻击的目标，并且受到的伤害降低20%"
+  },
+  {
+    "ID": 800601000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_紫_02_助战角色获得1层『战意』（无限持续），每层提高3%攻击和3%防御，最多获得60%攻击和60%防御"
+  },
+  {
+    "ID": 800601100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_紫_02_助战角色每次使用技能时（不包含普攻），获得1层『战意』（无限持续），每层提高造成3%攻击力和3%防御，最多获得60%攻击力和60%防御"
+  },
+  {
+    "ID": 800601200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_紫_03_助战角色生命低于50%时，每2秒回复最大生命值的5%"
+  },
+  {
+    "ID": 800601300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_01_助战角色对BOSS造成100%额外的护盾伤害"
+  },
+  {
+    "ID": 800601400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_02_玩家角色发动特技后，助战角色的特技冷却减少2秒"
+  },
+  {
+    "ID": 800601500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_03_玩家角色发动奥义后，助战角色获得20点怒气"
+  },
+  {
+    "ID": 800601600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_04_玩家角色发动瞬发蓄力后，助战角色蓄力槽立刻充满"
+  },
+  {
+    "ID": 800601601,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_04_玩家角色发动瞬发蓄力后，助战角色蓄力槽立刻充满,并且提高50%蓄力技能伤害，持续5秒"
+  },
+  {
+    "ID": 800601700,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_蓝_05_玩家角色发动支援技后，助战角色获得其最大生命值10%的护盾，持续10s"
+  },
+  {
+    "ID": 800601800,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_01_每有一个助战系BUFF，助战角色的攻击力提高5%"
+  },
+  {
+    "ID": 800601900,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_02_助战角色的暴击率提高20%"
+  },
+  {
+    "ID": 800602000,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_03_助战角色的暴击伤害提高40%"
+  },
+  {
+    "ID": 800602100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_04_助战角色周围半径10米内的敌人防御下降20%"
+  },
+  {
+    "ID": 800602200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_05_助战角色周围半径10米内的敌人攻击力下降15%"
+  },
+  {
+    "ID": 800602300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_06_助战角色与我方所有上阵角色每有一个相同属性，其元素精通提高10%"
+  },
+  {
+    "ID": 800602400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（肉鸽）助战词条_白_07_助战角色与我方所有上阵角色每有一个不同属性，其反应增幅提高10%"
+  },
+  {
+    "ID": 912100100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（小怪）加速尖刺自爆准备"
+  },
+  {
+    "ID": 922070100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）导疫兽强化领域"
+  },
+  {
+    "ID": 922100100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）加速尖刺自爆准备"
+  },
+  {
+    "ID": 922150100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）莫妮卡-冰-强化"
+  },
+  {
+    "ID": 922150200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）莫妮卡-冰-受击影响技能3和技能2中断"
+  },
+  {
+    "ID": 922150300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）莫妮卡-冰-被传送对象的表现"
+  },
+  {
+    "ID": 922150400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（精英）莫妮卡-冰-生成中断强化技能的buff"
+  },
+  {
+    "ID": 940010101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）秦渊卓进入生气状态"
+  },
+  {
+    "ID": 940010201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）秦渊卓进入失控状态"
+  },
+  {
+    "ID": 940020101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）怪物护盾（爆轰客专属）"
+  },
+  {
+    "ID": 940030101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）红绿灯清除身上的亮灯表现"
+  },
+  {
+    "ID": 940030200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）红绿灯给玩家附加计数调整被动"
+  },
+  {
+    "ID": 940030300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）红绿灯G3大招雷电场效果"
+  },
+  {
+    "ID": 940030400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）红绿灯-高难模式-二阶段部分技能直接进入禁令"
+  },
+  {
+    "ID": 940030500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）红绿灯-高难模式-被闪避反击命中"
+  },
+  {
+    "ID": 940040100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）女武神冰封触发buff附加寒冷效果"
+  },
+  {
+    "ID": 940040200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）女武神冰封buff在玩家没有寒冷效果时附加寒冷效果"
+  },
+  {
+    "ID": 940040300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）女武神冰封buff在玩家没有寒冷效果时附加寒冷效果"
+  },
+  {
+    "ID": 940050100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-能量球触发锁血"
+  },
+  {
+    "ID": 940050200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-非虚弱期间状态"
+  },
+  {
+    "ID": 940050300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-虚弱期间状态"
+  },
+  {
+    "ID": 940050400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-反击技能命中累计计数"
+  },
+  {
+    "ID": 940050500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-召唤物预警表现"
+  },
+  {
+    "ID": 940050600,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）盲盒boss-残血立刻虚弱"
+  },
+  {
+    "ID": 940060101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）黄金公主-高难模式-命中玩家附加"
+  },
+  {
+    "ID": 940060201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）黄金公主-高难模式-触发变黄金机制"
+  },
+  {
+    "ID": 940060202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（BOSS）黄金公主-高难模式-黄金机制结束"
+  },
+  {
+    "ID": 950010100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）即死区"
+  },
+  {
+    "ID": 950020100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_区域内指定元素状态）在机关范围内，给自身附加机关指定元素状态（查询机关的关卡设置信息）"
+  },
+  {
+    "ID": 950020200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_区域内指定元素状态）在机关范围内，在触发元素反应后，清除一次自身所有元素状态"
+  },
+  {
+    "ID": 950030100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）守护物件-激活"
+  },
+  {
+    "ID": 950040100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）冰罐-爆炸领域效果"
+  },
+  {
+    "ID": 950040200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）冰罐-爆炸领域效果-免疫火场的持续伤害"
+  },
+  {
+    "ID": 950050100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）火罐-爆炸领域效果"
+  },
+  {
+    "ID": 950050200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）火罐-爆炸领域效果-免疫冰场的减速"
+  },
+  {
+    "ID": 950050300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）油桶-模式切换-TypeEX10-爆炸对双方造成10%的生命伤害"
+  },
+  {
+    "ID": 950060100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）雷罐-爆炸领域效果"
+  },
+  {
+    "ID": 950060200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）喷火-模式切换-TypeEX10-每0.5秒造成1%的伤害"
+  },
+  {
+    "ID": 950070100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）冰冻装置-场地附加"
+  },
+  {
+    "ID": 950070200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）冰冻装置-延时附加标记"
+  },
+  {
+    "ID": 950070300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）冰冻装置-SJ-附加3秒冰冻和40%的受到伤害提高"
+  },
+  {
+    "ID": 950080100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）大冰场"
+  },
+  {
+    "ID": 950090100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关）地刺-开始工作"
+  },
+  {
+    "ID": 950110100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）冰罐-模式切换-TypeEX9"
+  },
+  {
+    "ID": 950110101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）冰罐-区域效果-TypeEX9"
+  },
+  {
+    "ID": 950120100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）火罐-模式切换-TypeEX9"
+  },
+  {
+    "ID": 950120101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）火罐-区域效果-TypeEX9"
+  },
+  {
+    "ID": 950130100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）雷罐-模式切换-TypeEX9"
+  },
+  {
+    "ID": 950130101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）雷罐-区域效果-TypeEX9"
+  },
+  {
+    "ID": 950170100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）自动贩卖机-模式1-虹镜时间冷却缩短75%"
+  },
+  {
+    "ID": 950170200,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）自动贩卖机-模式2-每秒恢复2%生命，持续20秒"
+  },
+  {
+    "ID": 950170300,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）自动贩卖机-模式3-提供完全霸体，持续30秒"
+  },
+  {
+    "ID": 950170400,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）自动贩卖机-模式4-提供移动速度增加"
+  },
+  {
+    "ID": 950170500,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）自动贩卖机-模式5-提供30%护盾"
+  },
+  {
+    "ID": 950180100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）地刺-模式切换-TypeEX10"
+  },
+  {
+    "ID": 950220100,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）气球-模式切换-TypeEX9"
+  },
+  {
+    "ID": 950220101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "",
+    "groupDesc": "（关卡环境_机关_专用）气球-区域效果-TypeEX9"
+  },
+  {
+    "ID": 1001001510,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001001510",
+    "icon": "BuffIcon_时空",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001001520,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001001520",
+    "icon": "BuffIcon_护盾",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001001530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000100153",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001002530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000100253",
+    "icon": "BuffIcon_感电",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001003520,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001003520",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001003530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001003530",
+    "icon": "BuffIcon_流血",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001004510,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001004510",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001004520,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001004520",
+    "icon": "BuffIcon_造成伤害增加",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001004530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001004530",
+    "icon": "BuffIcon_受到治疗效果上升",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001005510,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001005510",
+    "icon": "BuffIcon_受到伤害降低",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001005520,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001005520",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001005530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001005530",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001006240,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001006240",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001006510,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001006510",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001006520,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001006520",
+    "icon": "BuffIcon_反伤",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1001006530,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1001006530",
+    "icon": "BuffIcon_沉默",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000400101,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000400101",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000400201,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000400201",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000400301,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000400301",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000400401,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000400401",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000400501,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000400501",
+    "icon": "BuffIcon_防御up",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900101,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900101",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900102,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900102",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900103,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900103",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900104,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900104",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900105,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900105",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900106,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900106",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900107,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900107",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900108,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900108",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900109,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900109",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900110,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900110",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900111,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900111",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1000900112,
+    "_groupName": "",
+    "_groupEffect": "BuffGroup__group_effect_1000900112",
+    "icon": "BuffIcon_通用减益",
+    "groupDesc": "关卡环境显示用"
+  },
+  {
+    "ID": 1100000101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "青铜勇者的印记，印记效果：攻击力+5%"
+  },
+  {
+    "ID": 1100000102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "白银勇者的印记，印记效果：攻击力+10%"
+  },
+  {
+    "ID": 1100000103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "珍珠勇者的印记，印记效果：攻击力+15%"
+  },
+  {
+    "ID": 1100000104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "黄金勇者的印记，印记效果：攻击力+20%"
+  },
+  {
+    "ID": 1100000105,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "钻石勇者的印记，印记效果：攻击力+25%"
+  },
+  {
+    "ID": 1100000106,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "大师的印记，印记效果：攻击力+30%"
+  },
+  {
+    "ID": 1100000107,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "王者的印记，印记效果：攻击力+40%"
+  },
+  {
+    "ID": 1100000108,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "王者的印记——前10名，印记效果：攻击力+50%"
+  },
+  {
+    "ID": 1100000109,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "季军印记，印记效果：攻击力+53%"
+  },
+  {
+    "ID": 1100000110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "亚军印记，印记效果：攻击力+56%"
+  },
+  {
+    "ID": 1100000111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_攻击up",
+    "groupDesc": "冠军印记，印记效果：攻击力+60%"
+  },
+  {
+    "ID": 1100000201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "青铜勇者的印记，印记效果：火属性增伤+5%"
+  },
+  {
+    "ID": 1100000202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "白银勇者的印记，印记效果：火属性增伤+10%"
+  },
+  {
+    "ID": 1100000203,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "珍珠勇者的印记，印记效果：火属性增伤+15%"
+  },
+  {
+    "ID": 1100000204,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "黄金勇者的印记，印记效果：火属性增伤+20%"
+  },
+  {
+    "ID": 1100000205,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "钻石勇者的印记，印记效果：火属性增伤+25%"
+  },
+  {
+    "ID": 1100000206,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "大师的印记，印记效果：火属性增伤+30%"
+  },
+  {
+    "ID": 1100000207,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "王者的印记，印记效果：火属性增伤+40%"
+  },
+  {
+    "ID": 1100000208,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "王者的印记——前10名，印记效果：火属性增伤+50%"
+  },
+  {
+    "ID": 1100000209,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "季军印记，印记效果：火属性增伤+60%"
+  },
+  {
+    "ID": 1100000210,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "亚军印记，印记效果：火属性增伤+70%"
+  },
+  {
+    "ID": 1100000211,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_灼烧",
+    "groupDesc": "冠军印记，印记效果：火属性增伤+80%"
+  },
+  {
+    "ID": 1100000301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_暴击率up",
+    "groupDesc": "2026年春节印记，印记效果：暴击率+10%"
+  },
+  {
+    "ID": 1100000302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_暴击伤害up",
+    "groupDesc": "2026年元宵印记，印记效果：暴击伤害+100%"
+  },
+  {
+    "ID": 1100000401,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：风属性增伤+5%"
+  },
+  {
+    "ID": 1100000402,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：风属性增伤+10%"
+  },
+  {
+    "ID": 1100000403,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：风属性增伤+15%"
+  },
+  {
+    "ID": 1100000404,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：风属性增伤+20%"
+  },
+  {
+    "ID": 1100000405,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：风属性增伤+25%"
+  },
+  {
+    "ID": 1100000406,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：风属性增伤+30%"
+  },
+  {
+    "ID": 1100000407,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：风属性增伤+40%"
+  },
+  {
+    "ID": 1100000408,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：风属性增伤+50%"
+  },
+  {
+    "ID": 1100000409,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：风属性增伤+60%"
+  },
+  {
+    "ID": 1100000410,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：风属性增伤+70%"
+  },
+  {
+    "ID": 1100000411,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：风属性增伤+80%"
+  },
+  {
+    "ID": 1100000501,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：冰属性增伤+5%"
+  },
+  {
+    "ID": 1100000502,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：冰属性增伤+10%"
+  },
+  {
+    "ID": 1100000503,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：冰属性增伤+15%"
+  },
+  {
+    "ID": 1100000504,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：冰属性增伤+20%"
+  },
+  {
+    "ID": 1100000505,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：冰属性增伤+25%"
+  },
+  {
+    "ID": 1100000506,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：冰属性增伤+30%"
+  },
+  {
+    "ID": 1100000507,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：冰属性增伤+40%"
+  },
+  {
+    "ID": 1100000508,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：冰属性增伤+50%"
+  },
+  {
+    "ID": 1100000509,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：冰属性增伤+60%"
+  },
+  {
+    "ID": 1100000510,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：冰属性增伤+70%"
+  },
+  {
+    "ID": 1100000511,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：冰属性增伤+80%"
+  },
+  {
+    "ID": 1100000601,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：雷属性增伤+5%"
+  },
+  {
+    "ID": 1100000602,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：雷属性增伤+10%"
+  },
+  {
+    "ID": 1100000603,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：雷属性增伤+15%"
+  },
+  {
+    "ID": 1100000604,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：雷属性增伤+20%"
+  },
+  {
+    "ID": 1100000605,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：雷属性增伤+25%"
+  },
+  {
+    "ID": 1100000606,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：雷属性增伤+30%"
+  },
+  {
+    "ID": 1100000607,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：雷属性增伤+40%"
+  },
+  {
+    "ID": 1100000608,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：雷属性增伤+50%"
+  },
+  {
+    "ID": 1100000609,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：雷属性增伤+60%"
+  },
+  {
+    "ID": 1100000610,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：雷属性增伤+70%"
+  },
+  {
+    "ID": 1100000611,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：雷属性增伤+80%"
+  },
+  {
+    "ID": 1100000701,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：普攻增伤+10%"
+  },
+  {
+    "ID": 1100000702,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：普攻增伤+20%"
+  },
+  {
+    "ID": 1100000703,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：普攻增伤+30%"
+  },
+  {
+    "ID": 1100000704,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：普攻增伤+40%"
+  },
+  {
+    "ID": 1100000705,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：普攻增伤+50%"
+  },
+  {
+    "ID": 1100000706,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：普攻增伤+60%"
+  },
+  {
+    "ID": 1100000707,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：普攻增伤+80%"
+  },
+  {
+    "ID": 1100000708,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：普攻增伤+100%"
+  },
+  {
+    "ID": 1100000709,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：普攻增伤+120%"
+  },
+  {
+    "ID": 1100000710,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：普攻增伤+140%"
+  },
+  {
+    "ID": 1100000711,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：普攻增伤+160%"
+  },
+  {
+    "ID": 1100000801,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：特技增伤+10%"
+  },
+  {
+    "ID": 1100000802,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：特技增伤+20%"
+  },
+  {
+    "ID": 1100000803,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：特技增伤+30%"
+  },
+  {
+    "ID": 1100000804,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：特技增伤+40%"
+  },
+  {
+    "ID": 1100000805,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：特技增伤+50%"
+  },
+  {
+    "ID": 1100000806,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：特技增伤+60%"
+  },
+  {
+    "ID": 1100000807,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：特技增伤+80%"
+  },
+  {
+    "ID": 1100000808,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：特技增伤+100%"
+  },
+  {
+    "ID": 1100000809,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：特技增伤+120%"
+  },
+  {
+    "ID": 1100000810,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：特技增伤+140%"
+  },
+  {
+    "ID": 1100000811,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：特技增伤+160%"
+  },
+  {
+    "ID": 1100300801,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：奥义增伤+10%"
+  },
+  {
+    "ID": 1100300802,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：奥义增伤+20%"
+  },
+  {
+    "ID": 1100300803,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：奥义增伤+30%"
+  },
+  {
+    "ID": 1100300804,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：奥义增伤+40%"
+  },
+  {
+    "ID": 1100300805,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：奥义增伤+50%"
+  },
+  {
+    "ID": 1100300806,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：奥义增伤+60%"
+  },
+  {
+    "ID": 1100300807,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：奥义增伤+80%"
+  },
+  {
+    "ID": 1100300808,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：奥义增伤+100%"
+  },
+  {
+    "ID": 1100300809,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：奥义增伤+120%"
+  },
+  {
+    "ID": 1100300810,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：奥义增伤+140%"
+  },
+  {
+    "ID": 1100300811,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：奥义增伤+160%"
+  },
+  {
+    "ID": 1100000901,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：出场技增伤+10%"
+  },
+  {
+    "ID": 1100000902,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：出场技增伤+20%"
+  },
+  {
+    "ID": 1100000903,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：出场技增伤+30%"
+  },
+  {
+    "ID": 1100000904,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：出场技增伤+40%"
+  },
+  {
+    "ID": 1100000905,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：出场技增伤+50%"
+  },
+  {
+    "ID": 1100000906,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：出场技增伤+60%"
+  },
+  {
+    "ID": 1100000907,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：出场技增伤+80%"
+  },
+  {
+    "ID": 1100000908,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：出场技增伤+100%"
+  },
+  {
+    "ID": 1100000909,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：出场技增伤+120%"
+  },
+  {
+    "ID": 1100000910,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：出场技增伤+140%"
+  },
+  {
+    "ID": 1100000911,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：出场技增伤+160%"
+  },
+  {
+    "ID": 1100001001,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：元素反应增幅+5%"
+  },
+  {
+    "ID": 1100001002,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：元素反应增幅+10%"
+  },
+  {
+    "ID": 1100001003,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：元素反应增幅+15%"
+  },
+  {
+    "ID": 1100001004,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：元素反应增幅+20%"
+  },
+  {
+    "ID": 1100001005,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：元素反应增幅+25%"
+  },
+  {
+    "ID": 1100001006,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：元素反应增幅+30%"
+  },
+  {
+    "ID": 1100001007,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：元素反应增幅+40%"
+  },
+  {
+    "ID": 1100001008,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：元素反应增幅+50%"
+  },
+  {
+    "ID": 1100001009,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：元素反应增幅+60%"
+  },
+  {
+    "ID": 1100001010,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：元素反应增幅+70%"
+  },
+  {
+    "ID": 1100001011,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：元素反应增幅+80%"
+  },
+  {
+    "ID": 1100001101,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：暴击+2.5%"
+  },
+  {
+    "ID": 1100001102,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：暴击+5%"
+  },
+  {
+    "ID": 1100001103,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：暴击+7.5%"
+  },
+  {
+    "ID": 1100001104,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：暴击+10%"
+  },
+  {
+    "ID": 1100001105,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：暴击+12.5%"
+  },
+  {
+    "ID": 1100001106,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：暴击+15%"
+  },
+  {
+    "ID": 1100001107,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：暴击+20%"
+  },
+  {
+    "ID": 1100001108,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：暴击+25%"
+  },
+  {
+    "ID": 1100001109,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：暴击+30%"
+  },
+  {
+    "ID": 1100001110,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：暴击+35%"
+  },
+  {
+    "ID": 1100001111,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：暴击+40%"
+  },
+  {
+    "ID": 1100001201,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：攻击力+10%"
+  },
+  {
+    "ID": 1100001202,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：攻击力+15%"
+  },
+  {
+    "ID": 1100001203,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：攻击力+20%"
+  },
+  {
+    "ID": 1100001204,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：攻击力+25%"
+  },
+  {
+    "ID": 1100001205,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：攻击力+30%"
+  },
+  {
+    "ID": 1100001206,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：攻击力+40%"
+  },
+  {
+    "ID": 1100001207,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：攻击力+50%"
+  },
+  {
+    "ID": 1100001208,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：攻击力+60%"
+  },
+  {
+    "ID": 1100001209,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：攻击力+65%"
+  },
+  {
+    "ID": 1100001210,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：攻击力+70%"
+  },
+  {
+    "ID": 1100001211,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：攻击力+80%"
+  },
+  {
+    "ID": 1100001301,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：攻击力+10%"
+  },
+  {
+    "ID": 1100001302,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：攻击力+15%"
+  },
+  {
+    "ID": 1100001303,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：攻击力+20%"
+  },
+  {
+    "ID": 1100001304,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：攻击力+25%"
+  },
+  {
+    "ID": 1100001305,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：攻击力+30%"
+  },
+  {
+    "ID": 1100001306,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：攻击力+40%"
+  },
+  {
+    "ID": 1100001307,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：攻击力+50%"
+  },
+  {
+    "ID": 1100001308,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：攻击力+60%"
+  },
+  {
+    "ID": 1100001309,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：攻击力+65%"
+  },
+  {
+    "ID": 1100001310,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：攻击力+70%"
+  },
+  {
+    "ID": 1100001311,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：攻击力+80%"
+  },
+  {
+    "ID": 1100001401,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：雷属性增伤+7.5%"
+  },
+  {
+    "ID": 1100001402,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：雷属性增伤+15%"
+  },
+  {
+    "ID": 1100001403,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：雷属性增伤+22.5%"
+  },
+  {
+    "ID": 1100001404,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：雷属性增伤+30%"
+  },
+  {
+    "ID": 1100001405,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：雷属性增伤+37.5%"
+  },
+  {
+    "ID": 1100001406,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：雷属性增伤+45%"
+  },
+  {
+    "ID": 1100001407,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：雷属性增伤+60%"
+  },
+  {
+    "ID": 1100001408,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：雷属性增伤+75%"
+  },
+  {
+    "ID": 1100001409,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：雷属性增伤+90%"
+  },
+  {
+    "ID": 1100001410,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：雷属性增伤+105%"
+  },
+  {
+    "ID": 1100001411,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：雷属性增伤+120%"
+  },
+  {
+    "ID": 1100001501,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：火属性增伤+7.5%"
+  },
+  {
+    "ID": 1100001502,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：火属性增伤+15%"
+  },
+  {
+    "ID": 1100001503,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：火属性增伤+22.5%"
+  },
+  {
+    "ID": 1100001504,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：火属性增伤+30%"
+  },
+  {
+    "ID": 1100001505,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：火属性增伤+37.5%"
+  },
+  {
+    "ID": 1100001506,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：火属性增伤+45%"
+  },
+  {
+    "ID": 1100001507,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：火属性增伤+60%"
+  },
+  {
+    "ID": 1100001508,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：火属性增伤+75%"
+  },
+  {
+    "ID": 1100001509,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：火属性增伤+90%"
+  },
+  {
+    "ID": 1100001510,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：火属性增伤+105%"
+  },
+  {
+    "ID": 1100001511,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：火属性增伤+120%"
+  },
+  {
+    "ID": 1100001601,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "青铜勇者的印记，印记效果：冰属性增伤+7.5%"
+  },
+  {
+    "ID": 1100001602,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "白银勇者的印记，印记效果：冰属性增伤+15%"
+  },
+  {
+    "ID": 1100001603,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "珍珠勇者的印记，印记效果：冰属性增伤+22.5%"
+  },
+  {
+    "ID": 1100001604,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "黄金勇者的印记，印记效果：冰属性增伤+30%"
+  },
+  {
+    "ID": 1100001605,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "钻石勇者的印记，印记效果：冰属性增伤+37.5%"
+  },
+  {
+    "ID": 1100001606,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "大师的印记，印记效果：冰属性增伤+45%"
+  },
+  {
+    "ID": 1100001607,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记，印记效果：冰属性增伤+60%"
+  },
+  {
+    "ID": 1100001608,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "王者的印记——前10名，印记效果：冰属性增伤+75%"
+  },
+  {
+    "ID": 1100001609,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "季军印记，印记效果：冰属性增伤+90%"
+  },
+  {
+    "ID": 1100001610,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "亚军印记，印记效果：冰属性增伤+105%"
+  },
+  {
+    "ID": 1100001611,
+    "_groupName": "",
+    "_groupEffect": "",
+    "icon": "BuffIcon_通用增益",
+    "groupDesc": "冠军印记，印记效果：冰属性增伤+120%"
+  }
+]

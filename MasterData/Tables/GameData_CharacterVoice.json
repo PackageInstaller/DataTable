@@ -1,0 +1,4662 @@
+[
+  {
+    "ID": 1,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_04",
+    "_words": "CharacterVoice_text_1"
+  },
+  {
+    "ID": 2,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_05",
+    "_words": "CharacterVoice_text_2"
+  },
+  {
+    "ID": 3,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_06",
+    "_words": "CharacterVoice_text_3"
+  },
+  {
+    "ID": 4,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_01",
+    "_words": "CharacterVoice_text_4"
+  },
+  {
+    "ID": 5,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_02",
+    "_words": "CharacterVoice_text_5"
+  },
+  {
+    "ID": 6,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_Idle_03",
+    "_words": "CharacterVoice_text_6"
+  },
+  {
+    "ID": 7,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_02_L",
+    "_words": "CharacterVoice_text_7"
+  },
+  {
+    "ID": 8,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_01",
+    "_words": "CharacterVoice_text_8"
+  },
+  {
+    "ID": 9,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_02",
+    "_words": "CharacterVoice_text_9"
+  },
+  {
+    "ID": 10,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_05",
+    "_words": "CharacterVoice_text_10"
+  },
+  {
+    "ID": 11,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_06",
+    "_words": "CharacterVoice_text_11"
+  },
+  {
+    "ID": 12,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_07",
+    "_words": "CharacterVoice_text_12"
+  },
+  {
+    "ID": 13,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_10",
+    "_words": "CharacterVoice_text_13"
+  },
+  {
+    "ID": 14,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_LN_MainInterface_11",
+    "_words": "CharacterVoice_text_14"
+  },
+  {
+    "ID": 15,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YXL_Skill_01_Release",
+    "_words": "CharacterVoice_text_15"
+  },
+  {
+    "ID": 16,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YXL_Skill_03_Release",
+    "_words": "CharacterVoice_text_16"
+  },
+  {
+    "ID": 17,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YXL_Skill_04_Release",
+    "_words": "CharacterVoice_text_17"
+  },
+  {
+    "ID": 18,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_LN_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_18"
+  },
+  {
+    "ID": 19,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_LN_Victory_Reuse",
+    "_words": "CharacterVoice_text_19"
+  },
+  {
+    "ID": 20,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_LN_Fail_Reuse",
+    "_words": "CharacterVoice_text_20"
+  },
+  {
+    "ID": 21,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_18",
+    "_words": "CharacterVoice_text_21"
+  },
+  {
+    "ID": 22,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_19",
+    "_words": "CharacterVoice_text_22"
+  },
+  {
+    "ID": 23,
+    "charaId": 1,
+    "owner": "蕾妮",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_LN_MainInterface_20",
+    "_words": "CharacterVoice_text_23"
+  },
+  {
+    "ID": 24,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_01",
+    "_words": "CharacterVoice_text_24"
+  },
+  {
+    "ID": 25,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_02",
+    "_words": "CharacterVoice_text_25"
+  },
+  {
+    "ID": 26,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_05",
+    "_words": "CharacterVoice_text_26"
+  },
+  {
+    "ID": 27,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_03",
+    "_words": "CharacterVoice_text_27"
+  },
+  {
+    "ID": 28,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_04",
+    "_words": "CharacterVoice_text_28"
+  },
+  {
+    "ID": 29,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_Idle_06",
+    "_words": "CharacterVoice_text_29"
+  },
+  {
+    "ID": 30,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_02_L",
+    "_words": "CharacterVoice_text_30"
+  },
+  {
+    "ID": 31,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_01",
+    "_words": "CharacterVoice_text_31"
+  },
+  {
+    "ID": 32,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_02",
+    "_words": "CharacterVoice_text_32"
+  },
+  {
+    "ID": 33,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_05",
+    "_words": "CharacterVoice_text_33"
+  },
+  {
+    "ID": 34,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_06",
+    "_words": "CharacterVoice_text_34"
+  },
+  {
+    "ID": 35,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_07",
+    "_words": "CharacterVoice_text_35"
+  },
+  {
+    "ID": 36,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_10",
+    "_words": "CharacterVoice_text_36"
+  },
+  {
+    "ID": 37,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_AL_MainInterface_11",
+    "_words": "CharacterVoice_text_37"
+  },
+  {
+    "ID": 38,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AL_Skill_01_Release",
+    "_words": "CharacterVoice_text_38"
+  },
+  {
+    "ID": 39,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AL_Skill_03_Release",
+    "_words": "CharacterVoice_text_39"
+  },
+  {
+    "ID": 40,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AL_Skill_04_Release",
+    "_words": "CharacterVoice_text_40"
+  },
+  {
+    "ID": 41,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_AL_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_41"
+  },
+  {
+    "ID": 42,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_AL_Victory_Reuse",
+    "_words": "CharacterVoice_text_42"
+  },
+  {
+    "ID": 43,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_AL_Fail_Reuse",
+    "_words": "CharacterVoice_text_43"
+  },
+  {
+    "ID": 44,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_18",
+    "_words": "CharacterVoice_text_44"
+  },
+  {
+    "ID": 45,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_19",
+    "_words": "CharacterVoice_text_45"
+  },
+  {
+    "ID": 46,
+    "charaId": 2,
+    "owner": "艾琳",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_AL_MainInterface_20",
+    "_words": "CharacterVoice_text_46"
+  },
+  {
+    "ID": 47,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_01",
+    "_words": "CharacterVoice_text_47"
+  },
+  {
+    "ID": 48,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_02",
+    "_words": "CharacterVoice_text_48"
+  },
+  {
+    "ID": 49,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_03",
+    "_words": "CharacterVoice_text_49"
+  },
+  {
+    "ID": 50,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_04",
+    "_words": "CharacterVoice_text_50"
+  },
+  {
+    "ID": 51,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_06",
+    "_words": "CharacterVoice_text_51"
+  },
+  {
+    "ID": 52,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_Idle_05",
+    "_words": "CharacterVoice_text_52"
+  },
+  {
+    "ID": 53,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_02_L",
+    "_words": "CharacterVoice_text_53"
+  },
+  {
+    "ID": 54,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_01",
+    "_words": "CharacterVoice_text_54"
+  },
+  {
+    "ID": 55,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_02",
+    "_words": "CharacterVoice_text_55"
+  },
+  {
+    "ID": 56,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_05",
+    "_words": "CharacterVoice_text_56"
+  },
+  {
+    "ID": 57,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_06",
+    "_words": "CharacterVoice_text_57"
+  },
+  {
+    "ID": 58,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_07",
+    "_words": "CharacterVoice_text_58"
+  },
+  {
+    "ID": 59,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_10",
+    "_words": "CharacterVoice_text_59"
+  },
+  {
+    "ID": 60,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_YSF_MainInterface_11",
+    "_words": "CharacterVoice_text_60"
+  },
+  {
+    "ID": 61,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_X_Skill_01_Release_Magic",
+    "_words": "CharacterVoice_text_61"
+  },
+  {
+    "ID": 62,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_X_Skill_03_Release",
+    "_words": "CharacterVoice_text_62"
+  },
+  {
+    "ID": 63,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_X_Skill_04_Release",
+    "_words": "CharacterVoice_text_63"
+  },
+  {
+    "ID": 64,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_YSF_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_64"
+  },
+  {
+    "ID": 65,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_YSF_Victory_Reuse",
+    "_words": "CharacterVoice_text_65"
+  },
+  {
+    "ID": 66,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_YSF_Fail_Reuse",
+    "_words": "CharacterVoice_text_66"
+  },
+  {
+    "ID": 67,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_18",
+    "_words": "CharacterVoice_text_67"
+  },
+  {
+    "ID": 68,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_19",
+    "_words": "CharacterVoice_text_68"
+  },
+  {
+    "ID": 69,
+    "charaId": 3,
+    "owner": "羽生枫",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_YSF_MainInterface_20",
+    "_words": "CharacterVoice_text_69"
+  },
+  {
+    "ID": 70,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_01",
+    "_words": "CharacterVoice_text_70"
+  },
+  {
+    "ID": 71,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_02",
+    "_words": "CharacterVoice_text_71"
+  },
+  {
+    "ID": 72,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_03",
+    "_words": "CharacterVoice_text_72"
+  },
+  {
+    "ID": 73,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_04",
+    "_words": "CharacterVoice_words_73"
+  },
+  {
+    "ID": 74,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_05",
+    "_words": "CharacterVoice_text_74"
+  },
+  {
+    "ID": 75,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_Idle_06",
+    "_words": "CharacterVoice_text_75"
+  },
+  {
+    "ID": 76,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_02_L",
+    "_words": "CharacterVoice_text_76"
+  },
+  {
+    "ID": 77,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_01",
+    "_words": "CharacterVoice_text_77"
+  },
+  {
+    "ID": 78,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_02",
+    "_words": "CharacterVoice_text_78"
+  },
+  {
+    "ID": 79,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_05",
+    "_words": "CharacterVoice_text_79"
+  },
+  {
+    "ID": 80,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_06",
+    "_words": "CharacterVoice_text_80"
+  },
+  {
+    "ID": 81,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_07",
+    "_words": "CharacterVoice_text_81"
+  },
+  {
+    "ID": 82,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_10",
+    "_words": "CharacterVoice_text_77"
+  },
+  {
+    "ID": 83,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_XLY_MainInterface_11",
+    "_words": "CharacterVoice_text_82"
+  },
+  {
+    "ID": 84,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLY_Skill_01_Release",
+    "_words": "CharacterVoice_text_84"
+  },
+  {
+    "ID": 85,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLY_Skill_03_Release",
+    "_words": "CharacterVoice_words_85"
+  },
+  {
+    "ID": 86,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLY_Skill_04_Release",
+    "_words": "CharacterVoice_text_86"
+  },
+  {
+    "ID": 87,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_XLY_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_87"
+  },
+  {
+    "ID": 88,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_XLY_Victory_Reuse",
+    "_words": "CharacterVoice_text_88"
+  },
+  {
+    "ID": 89,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_XLY_Fail_Reuse",
+    "_words": "CharacterVoice_text_89"
+  },
+  {
+    "ID": 90,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_18",
+    "_words": "CharacterVoice_text_90"
+  },
+  {
+    "ID": 91,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_19",
+    "_words": "CharacterVoice_words_91"
+  },
+  {
+    "ID": 92,
+    "charaId": 4,
+    "owner": "雪莉娅",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_XLY_MainInterface_20",
+    "_words": "CharacterVoice_text_92"
+  },
+  {
+    "ID": 93,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_01",
+    "_words": "CharacterVoice_text_93"
+  },
+  {
+    "ID": 94,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_02",
+    "_words": "CharacterVoice_text_94"
+  },
+  {
+    "ID": 95,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_05",
+    "_words": "CharacterVoice_text_95"
+  },
+  {
+    "ID": 96,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_03",
+    "_words": "CharacterVoice_text_96"
+  },
+  {
+    "ID": 97,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_04",
+    "_words": "CharacterVoice_text_97"
+  },
+  {
+    "ID": 98,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_Idle_06",
+    "_words": "CharacterVoice_text_98"
+  },
+  {
+    "ID": 99,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_01_L",
+    "_words": "CharacterVoice_text_99"
+  },
+  {
+    "ID": 100,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_01",
+    "_words": "CharacterVoice_text_100"
+  },
+  {
+    "ID": 101,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_02",
+    "_words": "CharacterVoice_text_101"
+  },
+  {
+    "ID": 102,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_05",
+    "_words": "CharacterVoice_text_102"
+  },
+  {
+    "ID": 103,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_06",
+    "_words": "CharacterVoice_text_103"
+  },
+  {
+    "ID": 104,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_07",
+    "_words": "CharacterVoice_text_104"
+  },
+  {
+    "ID": 105,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_10",
+    "_words": "CharacterVoice_text_105"
+  },
+  {
+    "ID": 106,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_MM_MainInterface_11",
+    "_words": "CharacterVoice_text_106"
+  },
+  {
+    "ID": 107,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YSBL_Skill_01_Release",
+    "_words": "CharacterVoice_text_107"
+  },
+  {
+    "ID": 108,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YSBL_Skill_03_Release",
+    "_words": "CharacterVoice_text_108"
+  },
+  {
+    "ID": 109,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_YSBL_Skill_04_Release",
+    "_words": "CharacterVoice_text_109"
+  },
+  {
+    "ID": 110,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_MM_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_110"
+  },
+  {
+    "ID": 111,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_MM_Victory_Reuse",
+    "_words": "CharacterVoice_text_111"
+  },
+  {
+    "ID": 112,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_MM_Fail_Reuse",
+    "_words": "CharacterVoice_text_112"
+  },
+  {
+    "ID": 113,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_113",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_18",
+    "_words": "CharacterVoice_text_113"
+  },
+  {
+    "ID": 114,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_19",
+    "_words": "CharacterVoice_text_114"
+  },
+  {
+    "ID": 115,
+    "charaId": 5,
+    "owner": "暮猫",
+    "_name": "CharacterVoice_name_115",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_MM_MainInterface_20",
+    "_words": "CharacterVoice_text_115"
+  },
+  {
+    "ID": 116,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_Idle_02",
+    "_words": "CharacterVoice_words_116"
+  },
+  {
+    "ID": 117,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_Idle_03",
+    "_words": "CharacterVoice_words_117"
+  },
+  {
+    "ID": 118,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_4",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_Idle_04",
+    "_words": "CharacterVoice_words_118"
+  },
+  {
+    "ID": 119,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_5",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_Idle_05",
+    "_words": "CharacterVoice_words_119"
+  },
+  {
+    "ID": 120,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_7",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_02_L",
+    "_words": "CharacterVoice_words_120"
+  },
+  {
+    "ID": 121,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_8",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_01",
+    "_words": "CharacterVoice_words_121"
+  },
+  {
+    "ID": 122,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_9",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_02",
+    "_words": "CharacterVoice_words_122"
+  },
+  {
+    "ID": 123,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_05",
+    "_words": "CharacterVoice_words_123"
+  },
+  {
+    "ID": 124,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_06",
+    "_words": "CharacterVoice_words_124"
+  },
+  {
+    "ID": 125,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_07",
+    "_words": "CharacterVoice_words_125"
+  },
+  {
+    "ID": 126,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_10",
+    "_words": "CharacterVoice_words_126"
+  },
+  {
+    "ID": 127,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_WNS_MainInterface_11",
+    "_words": "CharacterVoice_words_127"
+  },
+  {
+    "ID": 128,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_15",
+    "scene": 13,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WNS_Skill_01",
+    "_words": "CharacterVoice_words_128"
+  },
+  {
+    "ID": 129,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_16",
+    "scene": 14,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WNS_Skill_03",
+    "_words": "CharacterVoice_words_129"
+  },
+  {
+    "ID": 130,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_17",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WNS_Skill_04",
+    "_words": "CharacterVoice_words_130"
+  },
+  {
+    "ID": 131,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_18",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Voice/Voice_WNS_BeHit03_Reuse",
+    "_words": "CharacterVoice_words_131"
+  },
+  {
+    "ID": 132,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_19",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Voice/Voice_WNS_Victory_Reuse",
+    "_words": "CharacterVoice_words_132"
+  },
+  {
+    "ID": 133,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_WNS_Fail_Reuse",
+    "_words": "CharacterVoice_words_133"
+  },
+  {
+    "ID": 134,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_21",
+    "scene": 18,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_18",
+    "_words": "CharacterVoice_words_134"
+  },
+  {
+    "ID": 135,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_22",
+    "scene": 19,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_19",
+    "_words": "CharacterVoice_words_135"
+  },
+  {
+    "ID": 136,
+    "charaId": 6,
+    "owner": "维诺斯",
+    "_name": "CharacterVoice_name_23",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_WNS_MainInterface_20",
+    "_words": "CharacterVoice_words_136"
+  },
+  {
+    "ID": 137,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_04",
+    "_words": "CharacterVoice_text_139"
+  },
+  {
+    "ID": 138,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_05",
+    "_words": "CharacterVoice_text_140"
+  },
+  {
+    "ID": 139,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_06",
+    "_words": "CharacterVoice_text_141"
+  },
+  {
+    "ID": 140,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_01",
+    "_words": "CharacterVoice_text_142"
+  },
+  {
+    "ID": 141,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_02",
+    "_words": "CharacterVoice_text_143"
+  },
+  {
+    "ID": 142,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Idle_03",
+    "_words": "CharacterVoice_words_142"
+  },
+  {
+    "ID": 143,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_Maininterface_02_L",
+    "_words": "CharacterVoice_text_145"
+  },
+  {
+    "ID": 144,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_01",
+    "_words": "CharacterVoice_text_146"
+  },
+  {
+    "ID": 145,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_02",
+    "_words": "CharacterVoice_text_147"
+  },
+  {
+    "ID": 146,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_05",
+    "_words": "CharacterVoice_text_148"
+  },
+  {
+    "ID": 147,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_06",
+    "_words": "CharacterVoice_text_149"
+  },
+  {
+    "ID": 148,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_07",
+    "_words": "CharacterVoice_text_150"
+  },
+  {
+    "ID": 149,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_10",
+    "_words": "CharacterVoice_text_151"
+  },
+  {
+    "ID": 150,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_DB_MainInterface_11",
+    "_words": "CharacterVoice_text_152"
+  },
+  {
+    "ID": 151,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XJM_Skill_01_Release",
+    "_words": "CharacterVoice_text_153"
+  },
+  {
+    "ID": 152,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XJM_Skill_03_Release",
+    "_words": "CharacterVoice_text_154"
+  },
+  {
+    "ID": 153,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XJM_Skill_04_Release",
+    "_words": "CharacterVoice_text_155"
+  },
+  {
+    "ID": 154,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_DB_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_156"
+  },
+  {
+    "ID": 155,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_DB_Victory_Reuse",
+    "_words": "CharacterVoice_text_157"
+  },
+  {
+    "ID": 156,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_DB_Fail_Reuse",
+    "_words": "CharacterVoice_text_158"
+  },
+  {
+    "ID": 157,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_18",
+    "_words": "CharacterVoice_text_159"
+  },
+  {
+    "ID": 158,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_19",
+    "_words": "CharacterVoice_text_160"
+  },
+  {
+    "ID": 159,
+    "charaId": 7,
+    "owner": "黛比",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_DB_MainInterface_20",
+    "_words": "CharacterVoice_text_161"
+  },
+  {
+    "ID": 160,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_Idle_02",
+    "_words": "CharacterVoice_text_163"
+  },
+  {
+    "ID": 161,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_Idle_03",
+    "_words": "CharacterVoice_text_164"
+  },
+  {
+    "ID": 162,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_Idle_04",
+    "_words": "CharacterVoice_text_165"
+  },
+  {
+    "ID": 163,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_5",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_Idle_05",
+    "_words": "CharacterVoice_text_166"
+  },
+  {
+    "ID": 164,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_7",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_02_L",
+    "_words": "CharacterVoice_text_168"
+  },
+  {
+    "ID": 165,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_8",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_01",
+    "_words": "CharacterVoice_text_169"
+  },
+  {
+    "ID": 166,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_9",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_02",
+    "_words": "CharacterVoice_text_170"
+  },
+  {
+    "ID": 167,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_05",
+    "_words": "CharacterVoice_text_171"
+  },
+  {
+    "ID": 168,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_06",
+    "_words": "CharacterVoice_text_172"
+  },
+  {
+    "ID": 169,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_07",
+    "_words": "CharacterVoice_words_169"
+  },
+  {
+    "ID": 170,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_10",
+    "_words": "CharacterVoice_text_174"
+  },
+  {
+    "ID": 171,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_WRF_MainInterface_11",
+    "_words": "CharacterVoice_text_175"
+  },
+  {
+    "ID": 172,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_15",
+    "scene": 14,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WEF_Skill_01",
+    "_words": "CharacterVoice_text_176"
+  },
+  {
+    "ID": 173,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_16",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WEF_Skill_03",
+    "_words": "CharacterVoice_text_177"
+  },
+  {
+    "ID": 174,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_17",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_WEF_Skill_04",
+    "_words": "CharacterVoice_text_178"
+  },
+  {
+    "ID": 175,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_18",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Voice/Voice_WRF_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_179"
+  },
+  {
+    "ID": 176,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_19",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_WRF_Victory_Reuse",
+    "_words": "CharacterVoice_text_180"
+  },
+  {
+    "ID": 177,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_WRF_Fail_Reuse",
+    "_words": "CharacterVoice_text_181"
+  },
+  {
+    "ID": 178,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_21",
+    "scene": 19,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_18",
+    "_words": "CharacterVoice_text_182"
+  },
+  {
+    "ID": 179,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_22",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_19",
+    "_words": "CharacterVoice_text_183"
+  },
+  {
+    "ID": 180,
+    "charaId": 8,
+    "owner": "伍尔芙",
+    "_name": "CharacterVoice_name_23",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_WRF_MainInterface_20",
+    "_words": "CharacterVoice_text_184"
+  },
+  {
+    "ID": 181,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_01",
+    "_words": "CharacterVoice_text_185"
+  },
+  {
+    "ID": 182,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_02",
+    "_words": "CharacterVoice_text_186"
+  },
+  {
+    "ID": 183,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_05",
+    "_words": "CharacterVoice_text_187"
+  },
+  {
+    "ID": 184,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_03",
+    "_words": "CharacterVoice_text_188"
+  },
+  {
+    "ID": 185,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_04",
+    "_words": "CharacterVoice_text_189"
+  },
+  {
+    "ID": 186,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Idle_06",
+    "_words": "CharacterVoice_text_190"
+  },
+  {
+    "ID": 187,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Maininterface_02_L",
+    "_words": "CharacterVoice_text_191"
+  },
+  {
+    "ID": 188,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_01",
+    "_words": "CharacterVoice_text_192"
+  },
+  {
+    "ID": 189,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_Maininterface_02",
+    "_words": "CharacterVoice_text_193"
+  },
+  {
+    "ID": 190,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_05",
+    "_words": "CharacterVoice_words_190"
+  },
+  {
+    "ID": 191,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_06",
+    "_words": "CharacterVoice_text_195"
+  },
+  {
+    "ID": 192,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_07",
+    "_words": "CharacterVoice_text_196"
+  },
+  {
+    "ID": 193,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_10",
+    "_words": "CharacterVoice_text_197"
+  },
+  {
+    "ID": 194,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_CD_MainInterface_11",
+    "_words": "CharacterVoice_text_198"
+  },
+  {
+    "ID": 195,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_LDX_Skill_01_Release_01",
+    "_words": "CharacterVoice_text_199"
+  },
+  {
+    "ID": 196,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_LDX_Skill_03_Release",
+    "_words": "CharacterVoice_text_200"
+  },
+  {
+    "ID": 197,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_LDX_Skill_04_Release",
+    "_words": "CharacterVoice_text_201"
+  },
+  {
+    "ID": 198,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_CD_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_202"
+  },
+  {
+    "ID": 199,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_CD_Victory_Reuse",
+    "_words": "CharacterVoice_words_199"
+  },
+  {
+    "ID": 200,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_CD_Fail_Reuse",
+    "_words": "CharacterVoice_text_204"
+  },
+  {
+    "ID": 201,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_18",
+    "_words": "CharacterVoice_words_201"
+  },
+  {
+    "ID": 202,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_19",
+    "_words": "CharacterVoice_text_206"
+  },
+  {
+    "ID": 203,
+    "charaId": 9,
+    "owner": "赤蝶",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_CD_MainInterface_20",
+    "_words": "CharacterVoice_words_203"
+  },
+  {
+    "ID": 204,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_05",
+    "_words": "CharacterVoice_text_208"
+  },
+  {
+    "ID": 205,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_02",
+    "_words": "CharacterVoice_text_209"
+  },
+  {
+    "ID": 206,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_03",
+    "_words": "CharacterVoice_text_210"
+  },
+  {
+    "ID": 207,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_04",
+    "_words": "CharacterVoice_text_211"
+  },
+  {
+    "ID": 208,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_01",
+    "_words": "CharacterVoice_text_212"
+  },
+  {
+    "ID": 209,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_Idle_06",
+    "_words": "CharacterVoice_text_213"
+  },
+  {
+    "ID": 210,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_02_L",
+    "_words": "CharacterVoice_text_214"
+  },
+  {
+    "ID": 211,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_01",
+    "_words": "CharacterVoice_text_215"
+  },
+  {
+    "ID": 212,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_02",
+    "_words": "CharacterVoice_text_216"
+  },
+  {
+    "ID": 213,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_05",
+    "_words": "CharacterVoice_text_217"
+  },
+  {
+    "ID": 214,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_06",
+    "_words": "CharacterVoice_text_218"
+  },
+  {
+    "ID": 215,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_07",
+    "_words": "CharacterVoice_text_219"
+  },
+  {
+    "ID": 216,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_10",
+    "_words": "CharacterVoice_text_220"
+  },
+  {
+    "ID": 217,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_YSL_MainInterface_11",
+    "_words": "CharacterVoice_words_217"
+  },
+  {
+    "ID": 218,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_TY_Skill_01_Release",
+    "_words": "CharacterVoice_text_222"
+  },
+  {
+    "ID": 219,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_TY_Skill_03_Release",
+    "_words": "CharacterVoice_text_223"
+  },
+  {
+    "ID": 220,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_TY_Skill_04_Release",
+    "_words": "CharacterVoice_text_224"
+  },
+  {
+    "ID": 221,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_YSL_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_225"
+  },
+  {
+    "ID": 222,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_YSL_Victory_Reuse",
+    "_words": "CharacterVoice_text_226"
+  },
+  {
+    "ID": 223,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_YSL_Fail_Reuse",
+    "_words": "CharacterVoice_text_227"
+  },
+  {
+    "ID": 224,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_18",
+    "_words": "CharacterVoice_text_228"
+  },
+  {
+    "ID": 225,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_19",
+    "_words": "CharacterVoice_text_229"
+  },
+  {
+    "ID": 226,
+    "charaId": 10,
+    "owner": "羽生椋",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_YSL_MainInterface_20",
+    "_words": "CharacterVoice_text_230"
+  },
+  {
+    "ID": 227,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_01",
+    "_words": "CharacterVoice_text_231"
+  },
+  {
+    "ID": 228,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_02",
+    "_words": "CharacterVoice_text_232"
+  },
+  {
+    "ID": 229,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_05",
+    "_words": "CharacterVoice_text_233"
+  },
+  {
+    "ID": 230,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_03",
+    "_words": "CharacterVoice_text_234"
+  },
+  {
+    "ID": 231,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_04",
+    "_words": "CharacterVoice_text_235"
+  },
+  {
+    "ID": 232,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_Idle_06",
+    "_words": "CharacterVoice_text_236"
+  },
+  {
+    "ID": 233,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_02_L",
+    "_words": "CharacterVoice_text_237"
+  },
+  {
+    "ID": 234,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_01",
+    "_words": "CharacterVoice_text_238"
+  },
+  {
+    "ID": 235,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_02",
+    "_words": "CharacterVoice_text_239"
+  },
+  {
+    "ID": 236,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_05",
+    "_words": "CharacterVoice_text_240"
+  },
+  {
+    "ID": 237,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_06",
+    "_words": "CharacterVoice_text_241"
+  },
+  {
+    "ID": 238,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_07",
+    "_words": "CharacterVoice_text_242"
+  },
+  {
+    "ID": 239,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_10",
+    "_words": "CharacterVoice_text_243"
+  },
+  {
+    "ID": 240,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_RBK_MainInterface_11",
+    "_words": "CharacterVoice_words_240"
+  },
+  {
+    "ID": 241,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JMN_Skill_01_Release",
+    "_words": "CharacterVoice_text_245"
+  },
+  {
+    "ID": 242,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JMN_Skill_03_Release",
+    "_words": "CharacterVoice_text_246"
+  },
+  {
+    "ID": 243,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JMN_Skill_04_Release",
+    "_words": "CharacterVoice_words_243"
+  },
+  {
+    "ID": 244,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_RBK_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_248"
+  },
+  {
+    "ID": 245,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_RBK_Victory_Reuse",
+    "_words": "CharacterVoice_words_245"
+  },
+  {
+    "ID": 246,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_RBK_Fail_Reuse",
+    "_words": "CharacterVoice_text_250"
+  },
+  {
+    "ID": 247,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_18",
+    "_words": "CharacterVoice_words_247"
+  },
+  {
+    "ID": 248,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_19",
+    "_words": "CharacterVoice_words_248"
+  },
+  {
+    "ID": 249,
+    "charaId": 11,
+    "owner": "瑞贝卡",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_RBK_MainInterface_20",
+    "_words": "CharacterVoice_words_249"
+  },
+  {
+    "ID": 250,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_01",
+    "_words": "CharacterVoice_text_254"
+  },
+  {
+    "ID": 251,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_02",
+    "_words": "CharacterVoice_text_255"
+  },
+  {
+    "ID": 252,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_03",
+    "_words": "CharacterVoice_text_256"
+  },
+  {
+    "ID": 253,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_04",
+    "_words": "CharacterVoice_text_257"
+  },
+  {
+    "ID": 254,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_05",
+    "_words": "CharacterVoice_text_258"
+  },
+  {
+    "ID": 255,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Idle_06",
+    "_words": "CharacterVoice_text_259"
+  },
+  {
+    "ID": 256,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_Maininterface_02_L",
+    "_words": "CharacterVoice_text_260"
+  },
+  {
+    "ID": 257,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_01",
+    "_words": "CharacterVoice_text_261"
+  },
+  {
+    "ID": 258,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_02",
+    "_words": "CharacterVoice_text_262"
+  },
+  {
+    "ID": 259,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_05",
+    "_words": "CharacterVoice_text_263"
+  },
+  {
+    "ID": 260,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_06",
+    "_words": "CharacterVoice_text_264"
+  },
+  {
+    "ID": 261,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_07",
+    "_words": "CharacterVoice_text_265"
+  },
+  {
+    "ID": 262,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_10",
+    "_words": "CharacterVoice_words_262"
+  },
+  {
+    "ID": 263,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_JRT_MainInterface_11",
+    "_words": "CharacterVoice_text_267"
+  },
+  {
+    "ID": 264,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JRT_Skill_01_Release",
+    "_words": "CharacterVoice_text_268"
+  },
+  {
+    "ID": 265,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JRT_Skill_03_Release",
+    "_words": "CharacterVoice_text_269"
+  },
+  {
+    "ID": 266,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_JRT_Skill_04_Release",
+    "_words": "CharacterVoice_text_270"
+  },
+  {
+    "ID": 267,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_JRT_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_271"
+  },
+  {
+    "ID": 268,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_JRT_Victory_Reuse",
+    "_words": "CharacterVoice_text_272"
+  },
+  {
+    "ID": 269,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_JRT_Fail_Reuse",
+    "_words": "CharacterVoice_text_273"
+  },
+  {
+    "ID": 270,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_18",
+    "_words": "CharacterVoice_text_274"
+  },
+  {
+    "ID": 271,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_19",
+    "_words": "CharacterVoice_text_275"
+  },
+  {
+    "ID": 272,
+    "charaId": 12,
+    "owner": "杰瑞特",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_JRT_MainInterface_20",
+    "_words": "CharacterVoice_text_276"
+  },
+  {
+    "ID": 273,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_04",
+    "_words": "CharacterVoice_text_277"
+  },
+  {
+    "ID": 274,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_05",
+    "_words": "CharacterVoice_text_278"
+  },
+  {
+    "ID": 275,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_06",
+    "_words": "CharacterVoice_text_279"
+  },
+  {
+    "ID": 276,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_01",
+    "_words": "CharacterVoice_text_280"
+  },
+  {
+    "ID": 277,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_02",
+    "_words": "CharacterVoice_text_281"
+  },
+  {
+    "ID": 278,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Idle_03",
+    "_words": "CharacterVoice_text_282"
+  },
+  {
+    "ID": 279,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_Maininterface_02_L",
+    "_words": "CharacterVoice_text_283"
+  },
+  {
+    "ID": 280,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_01",
+    "_words": "CharacterVoice_text_284"
+  },
+  {
+    "ID": 281,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_02",
+    "_words": "CharacterVoice_text_285"
+  },
+  {
+    "ID": 282,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_05",
+    "_words": "CharacterVoice_text_286"
+  },
+  {
+    "ID": 283,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_06",
+    "_words": "CharacterVoice_text_287"
+  },
+  {
+    "ID": 284,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_07",
+    "_words": "CharacterVoice_text_288"
+  },
+  {
+    "ID": 285,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_10",
+    "_words": "CharacterVoice_text_289"
+  },
+  {
+    "ID": 286,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_GHSY_MainInterface_11",
+    "_words": "CharacterVoice_text_290"
+  },
+  {
+    "ID": 287,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SY_Skill_01_Release",
+    "_words": "CharacterVoice_text_291"
+  },
+  {
+    "ID": 288,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SY_Skill_03_Release",
+    "_words": "CharacterVoice_text_292"
+  },
+  {
+    "ID": 289,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SY_Skill_04_Release",
+    "_words": "CharacterVoice_text_293"
+  },
+  {
+    "ID": 290,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_GHSY_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_294"
+  },
+  {
+    "ID": 291,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_GHSY_Victory_Reuse",
+    "_words": "CharacterVoice_text_295"
+  },
+  {
+    "ID": 292,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_GHSY_Fail_Reuse",
+    "_words": "CharacterVoice_text_296"
+  },
+  {
+    "ID": 293,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_18",
+    "_words": "CharacterVoice_text_297"
+  },
+  {
+    "ID": 294,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_19",
+    "_words": "CharacterVoice_text_298"
+  },
+  {
+    "ID": 295,
+    "charaId": 13,
+    "owner": "古河诗音",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_GHSY_MainInterface_20",
+    "_words": "CharacterVoice_text_299"
+  },
+  {
+    "ID": 296,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_05",
+    "_words": "CharacterVoice_words_296"
+  },
+  {
+    "ID": 297,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_06",
+    "_words": "CharacterVoice_text_301"
+  },
+  {
+    "ID": 298,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_07",
+    "_words": "CharacterVoice_text_302"
+  },
+  {
+    "ID": 299,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_10",
+    "_words": "CharacterVoice_text_303"
+  },
+  {
+    "ID": 300,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_AF_MainInterface_11",
+    "_words": "CharacterVoice_text_304"
+  },
+  {
+    "ID": 301,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_15",
+    "scene": 6,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AEFLD_Skill_01_Release",
+    "_words": "CharacterVoice_text_305"
+  },
+  {
+    "ID": 302,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_16",
+    "scene": 5,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AEFLD_Skill_03_Release",
+    "_words": "CharacterVoice_text_306"
+  },
+  {
+    "ID": 303,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_17",
+    "scene": 10,
+    "combat": 1,
+    "voice": "Sound_Role/Role_AEFLD_Skill_04_Release",
+    "_words": "CharacterVoice_text_307"
+  },
+  {
+    "ID": 304,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_18",
+    "scene": 11,
+    "combat": 1,
+    "voice": "Voice/Voice_AF_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_308"
+  },
+  {
+    "ID": 305,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_19",
+    "scene": 12,
+    "combat": 1,
+    "voice": "Voice/Voice_AF_Victory_Reuse",
+    "_words": "CharacterVoice_words_305"
+  },
+  {
+    "ID": 306,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_AF_Fail_Reuse",
+    "_words": "CharacterVoice_text_310"
+  },
+  {
+    "ID": 307,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_21",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_18",
+    "_words": "CharacterVoice_text_311"
+  },
+  {
+    "ID": 308,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_22",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_19",
+    "_words": "CharacterVoice_words_308"
+  },
+  {
+    "ID": 309,
+    "charaId": 14,
+    "owner": "阿尔弗雷德",
+    "_name": "CharacterVoice_name_23",
+    "scene": 15,
+    "combat": 0,
+    "voice": "Voice/Voice_AF_MainInterface_20",
+    "_words": "CharacterVoice_text_313"
+  },
+  {
+    "ID": 310,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_01",
+    "_words": "CharacterVoice_text_314"
+  },
+  {
+    "ID": 311,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_02",
+    "_words": "CharacterVoice_words_311"
+  },
+  {
+    "ID": 312,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_05",
+    "_words": "CharacterVoice_text_316"
+  },
+  {
+    "ID": 313,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_03",
+    "_words": "CharacterVoice_text_317"
+  },
+  {
+    "ID": 314,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_04",
+    "_words": "CharacterVoice_text_318"
+  },
+  {
+    "ID": 315,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_Idle_06",
+    "_words": "CharacterVoice_text_319"
+  },
+  {
+    "ID": 316,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_02_L",
+    "_words": "CharacterVoice_text_320"
+  },
+  {
+    "ID": 317,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_01",
+    "_words": "CharacterVoice_text_321"
+  },
+  {
+    "ID": 318,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_02",
+    "_words": "CharacterVoice_text_322"
+  },
+  {
+    "ID": 319,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_05",
+    "_words": "CharacterVoice_text_323"
+  },
+  {
+    "ID": 320,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_06",
+    "_words": "CharacterVoice_text_324"
+  },
+  {
+    "ID": 321,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_07",
+    "_words": "CharacterVoice_text_325"
+  },
+  {
+    "ID": 322,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_10",
+    "_words": "CharacterVoice_text_326"
+  },
+  {
+    "ID": 323,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_LA_MainInterface_11",
+    "_words": "CharacterVoice_text_327"
+  },
+  {
+    "ID": 324,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_324",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_QYZ_Skill_01_Release",
+    "_words": "CharacterVoice_text_328"
+  },
+  {
+    "ID": 325,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_329",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_QYZ_Morph_Skill_01_Release",
+    "_words": "CharacterVoice_text_329"
+  },
+  {
+    "ID": 326,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_328",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_QYZ_Morph_Skill_03_Release",
+    "_words": "CharacterVoice_text_330"
+  },
+  {
+    "ID": 327,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_16",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Sound_Role/Role_QYZ_Skill_03_Release",
+    "_words": "CharacterVoice_text_331"
+  },
+  {
+    "ID": 328,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_17",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Sound_Role/Role_QYZ_Skill_04_Release",
+    "_words": "CharacterVoice_text_332"
+  },
+  {
+    "ID": 329,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_18",
+    "scene": 20,
+    "combat": 1,
+    "voice": "Voice/Voice_LA_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_333"
+  },
+  {
+    "ID": 330,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_19",
+    "scene": 21,
+    "combat": 1,
+    "voice": "Voice/Voice_LA_Victory_Reuse",
+    "_words": "CharacterVoice_text_334"
+  },
+  {
+    "ID": 331,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_LA_Fail_Reuse",
+    "_words": "CharacterVoice_text_335"
+  },
+  {
+    "ID": 332,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_21",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_18",
+    "_words": "CharacterVoice_words_332"
+  },
+  {
+    "ID": 333,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_22",
+    "scene": 23,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_19",
+    "_words": "CharacterVoice_text_337"
+  },
+  {
+    "ID": 334,
+    "charaId": 15,
+    "owner": "利奥",
+    "_name": "CharacterVoice_name_23",
+    "scene": 24,
+    "combat": 0,
+    "voice": "Voice/Voice_LA_MainInterface_20",
+    "_words": "CharacterVoice_text_338"
+  },
+  {
+    "ID": 335,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_01",
+    "_words": "CharacterVoice_text_339"
+  },
+  {
+    "ID": 336,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_02",
+    "_words": "CharacterVoice_text_340"
+  },
+  {
+    "ID": 337,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_06",
+    "_words": "CharacterVoice_text_341"
+  },
+  {
+    "ID": 338,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_03",
+    "_words": "CharacterVoice_text_342"
+  },
+  {
+    "ID": 339,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_04",
+    "_words": "CharacterVoice_text_343"
+  },
+  {
+    "ID": 340,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Idle_05",
+    "_words": "CharacterVoice_text_344"
+  },
+  {
+    "ID": 341,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_Maininterface_02_L",
+    "_words": "CharacterVoice_text_345"
+  },
+  {
+    "ID": 342,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_01",
+    "_words": "CharacterVoice_text_346"
+  },
+  {
+    "ID": 343,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_02",
+    "_words": "CharacterVoice_text_347"
+  },
+  {
+    "ID": 344,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_05",
+    "_words": "CharacterVoice_text_348"
+  },
+  {
+    "ID": 345,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_06",
+    "_words": "CharacterVoice_text_349"
+  },
+  {
+    "ID": 346,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_07",
+    "_words": "CharacterVoice_text_350"
+  },
+  {
+    "ID": 347,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_10",
+    "_words": "CharacterVoice_text_351"
+  },
+  {
+    "ID": 348,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_XLT_MainInterface_11",
+    "_words": "CharacterVoice_text_352"
+  },
+  {
+    "ID": 349,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLT_Skill_01_Release",
+    "_words": "CharacterVoice_text_353"
+  },
+  {
+    "ID": 350,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLT_Skill_03_Release",
+    "_words": "CharacterVoice_text_354"
+  },
+  {
+    "ID": 351,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_XLT_Skill_04_Release",
+    "_words": "CharacterVoice_text_355"
+  },
+  {
+    "ID": 352,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_XLT_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_356"
+  },
+  {
+    "ID": 353,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_XLT_Victory_Reuse",
+    "_words": "CharacterVoice_text_357"
+  },
+  {
+    "ID": 354,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_XLT_Fail_Reuse",
+    "_words": "CharacterVoice_words_354"
+  },
+  {
+    "ID": 355,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_18",
+    "_words": "CharacterVoice_text_359"
+  },
+  {
+    "ID": 356,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_19",
+    "_words": "CharacterVoice_text_360"
+  },
+  {
+    "ID": 357,
+    "charaId": 16,
+    "owner": "夏洛特",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_XLT_MainInterface_20",
+    "_words": "CharacterVoice_text_361"
+  },
+  {
+    "ID": 358,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_03",
+    "_words": "CharacterVoice_words_358"
+  },
+  {
+    "ID": 359,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_05",
+    "_words": "CharacterVoice_words_359"
+  },
+  {
+    "ID": 360,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_06",
+    "_words": "CharacterVoice_words_360"
+  },
+  {
+    "ID": 361,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_01",
+    "_words": "CharacterVoice_text_365"
+  },
+  {
+    "ID": 362,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_02",
+    "_words": "CharacterVoice_text_366"
+  },
+  {
+    "ID": 363,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_Idle_04",
+    "_words": "CharacterVoice_text_367"
+  },
+  {
+    "ID": 364,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_02_L",
+    "_words": "CharacterVoice_text_368"
+  },
+  {
+    "ID": 365,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_01",
+    "_words": "CharacterVoice_text_369"
+  },
+  {
+    "ID": 366,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_02",
+    "_words": "CharacterVoice_text_370"
+  },
+  {
+    "ID": 367,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_05",
+    "_words": "CharacterVoice_text_371"
+  },
+  {
+    "ID": 368,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_06",
+    "_words": "CharacterVoice_text_372"
+  },
+  {
+    "ID": 369,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_07",
+    "_words": "CharacterVoice_text_373"
+  },
+  {
+    "ID": 370,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_10",
+    "_words": "CharacterVoice_words_370"
+  },
+  {
+    "ID": 371,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_MQ_MainInterface_11",
+    "_words": "CharacterVoice_text_375"
+  },
+  {
+    "ID": 372,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MQ_Skill_01_01",
+    "_words": "CharacterVoice_text_376"
+  },
+  {
+    "ID": 373,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MQ_Skill_03_Release",
+    "_words": "CharacterVoice_text_377"
+  },
+  {
+    "ID": 374,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MQ_Skill_04_Release",
+    "_words": "CharacterVoice_text_378"
+  },
+  {
+    "ID": 375,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_MQ_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_379"
+  },
+  {
+    "ID": 376,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "Voice/Voice_MQ_Victory_Reuse",
+    "_words": "CharacterVoice_text_380"
+  },
+  {
+    "ID": 377,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_MQ_Fail_Reuse",
+    "_words": "CharacterVoice_text_381"
+  },
+  {
+    "ID": 378,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_18",
+    "_words": "CharacterVoice_text_382"
+  },
+  {
+    "ID": 379,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_19",
+    "_words": "CharacterVoice_words_379"
+  },
+  {
+    "ID": 380,
+    "charaId": 17,
+    "owner": "麦琪",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "Voice/Voice_MQ_MainInterface_20",
+    "_words": "CharacterVoice_text_384"
+  },
+  {
+    "ID": 381,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_Idle_01",
+    "_words": "CharacterVoice_text_385"
+  },
+  {
+    "ID": 382,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_Idle_03",
+    "_words": "CharacterVoice_text_387"
+  },
+  {
+    "ID": 383,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_5",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_Idle_05",
+    "_words": "CharacterVoice_text_389"
+  },
+  {
+    "ID": 384,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_6",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_Idle_06",
+    "_words": "CharacterVoice_text_390"
+  },
+  {
+    "ID": 385,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_7",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_02_L",
+    "_words": "CharacterVoice_text_391"
+  },
+  {
+    "ID": 386,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_8",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_01",
+    "_words": "CharacterVoice_text_392"
+  },
+  {
+    "ID": 387,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_9",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_02",
+    "_words": "CharacterVoice_text_393"
+  },
+  {
+    "ID": 388,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_05",
+    "_words": "CharacterVoice_text_394"
+  },
+  {
+    "ID": 389,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_06",
+    "_words": "CharacterVoice_text_395"
+  },
+  {
+    "ID": 390,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_07",
+    "_words": "CharacterVoice_text_396"
+  },
+  {
+    "ID": 391,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_10",
+    "_words": "CharacterVoice_text_397"
+  },
+  {
+    "ID": 392,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_Y_MainInterface_11",
+    "_words": "CharacterVoice_text_398"
+  },
+  {
+    "ID": 393,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_15",
+    "scene": 14,
+    "combat": 1,
+    "voice": "Sound_Role/Role_Y_Skill_01",
+    "_words": "CharacterVoice_text_399"
+  },
+  {
+    "ID": 394,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_16",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_Y_Skill_03_Release",
+    "_words": "CharacterVoice_text_400"
+  },
+  {
+    "ID": 395,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_17",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_Y_Skill_04_Release",
+    "_words": "CharacterVoice_text_401"
+  },
+  {
+    "ID": 396,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_18",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Voice/Voice_Y_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_402"
+  },
+  {
+    "ID": 397,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_19",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_Y_Victory_Reuse",
+    "_words": "CharacterVoice_words_397"
+  },
+  {
+    "ID": 398,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_Y_Fail_Reuse",
+    "_words": "CharacterVoice_text_404"
+  },
+  {
+    "ID": 399,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_21",
+    "scene": 19,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_18",
+    "_words": "CharacterVoice_text_405"
+  },
+  {
+    "ID": 400,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_22",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_19",
+    "_words": "CharacterVoice_text_406"
+  },
+  {
+    "ID": 401,
+    "charaId": 18,
+    "owner": "曜",
+    "_name": "CharacterVoice_name_23",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_Y_MainInterface_20",
+    "_words": "CharacterVoice_text_407"
+  },
+  {
+    "ID": 402,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_Idle_01",
+    "_words": "CharacterVoice_words_402"
+  },
+  {
+    "ID": 403,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_Idle_02",
+    "_words": "CharacterVoice_text_410"
+  },
+  {
+    "ID": 404,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_Idle_04",
+    "_words": "CharacterVoice_words_404"
+  },
+  {
+    "ID": 405,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_5",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_Idle_05",
+    "_words": "CharacterVoice_text_412"
+  },
+  {
+    "ID": 406,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_7",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_02_L",
+    "_words": "CharacterVoice_text_414"
+  },
+  {
+    "ID": 407,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_8",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_01",
+    "_words": "CharacterVoice_text_415"
+  },
+  {
+    "ID": 408,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_9",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_02",
+    "_words": "CharacterVoice_text_416"
+  },
+  {
+    "ID": 409,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_05",
+    "_words": "CharacterVoice_text_417"
+  },
+  {
+    "ID": 410,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_06",
+    "_words": "CharacterVoice_text_418"
+  },
+  {
+    "ID": 411,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_07",
+    "_words": "CharacterVoice_text_419"
+  },
+  {
+    "ID": 412,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_10",
+    "_words": "CharacterVoice_text_420"
+  },
+  {
+    "ID": 413,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_SS_MainInterface_11",
+    "_words": "CharacterVoice_text_421"
+  },
+  {
+    "ID": 414,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_15",
+    "scene": 14,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SS_Skill_01",
+    "_words": "CharacterVoice_text_422"
+  },
+  {
+    "ID": 415,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_16",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SS_Skill_03_Release",
+    "_words": "CharacterVoice_text_423"
+  },
+  {
+    "ID": 416,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_17",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_SS_Skill_03_Explode",
+    "_words": "CharacterVoice_text_424"
+  },
+  {
+    "ID": 417,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_18",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Voice/Voice_SS_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_425"
+  },
+  {
+    "ID": 418,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_19",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_SS_Victory_Reuse",
+    "_words": "CharacterVoice_words_418"
+  },
+  {
+    "ID": 419,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_SS_Fail_Reuse",
+    "_words": "CharacterVoice_text_427"
+  },
+  {
+    "ID": 420,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_21",
+    "scene": 19,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_18",
+    "_words": "CharacterVoice_text_428"
+  },
+  {
+    "ID": 421,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_22",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_19",
+    "_words": "CharacterVoice_text_429"
+  },
+  {
+    "ID": 422,
+    "charaId": 19,
+    "owner": "苏珊",
+    "_name": "CharacterVoice_name_23",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_SS_MainInterface_20",
+    "_words": "CharacterVoice_words_422"
+  },
+  {
+    "ID": 423,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_Idle_02",
+    "_words": "CharacterVoice_text_432"
+  },
+  {
+    "ID": 424,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_Idle_03",
+    "_words": "CharacterVoice_words_424"
+  },
+  {
+    "ID": 425,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_Idle_04",
+    "_words": "CharacterVoice_text_434"
+  },
+  {
+    "ID": 426,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_5",
+    "scene": 13,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_Idle_05",
+    "_words": "CharacterVoice_words_426"
+  },
+  {
+    "ID": 427,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_7",
+    "scene": 10,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_02_L",
+    "_words": "CharacterVoice_text_437"
+  },
+  {
+    "ID": 428,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_8",
+    "scene": 11,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_01",
+    "_words": "CharacterVoice_words_428"
+  },
+  {
+    "ID": 429,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_9",
+    "scene": 12,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_02",
+    "_words": "CharacterVoice_text_439"
+  },
+  {
+    "ID": 430,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_05",
+    "_words": "CharacterVoice_text_440"
+  },
+  {
+    "ID": 431,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_06",
+    "_words": "CharacterVoice_text_441"
+  },
+  {
+    "ID": 432,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_07",
+    "_words": "CharacterVoice_words_432"
+  },
+  {
+    "ID": 433,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_10",
+    "_words": "CharacterVoice_text_443"
+  },
+  {
+    "ID": 434,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "Voice/Voice_MY_MainInterface_11",
+    "_words": "CharacterVoice_text_444"
+  },
+  {
+    "ID": 435,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_15",
+    "scene": 14,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MY_Skill_01",
+    "_words": "CharacterVoice_text_445"
+  },
+  {
+    "ID": 436,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_16",
+    "scene": 15,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MY_Skill_03_Release",
+    "_words": "CharacterVoice_text_446"
+  },
+  {
+    "ID": 437,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_17",
+    "scene": 16,
+    "combat": 1,
+    "voice": "Sound_Role/Role_MY_Skill_04_Release",
+    "_words": "CharacterVoice_text_447"
+  },
+  {
+    "ID": 438,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_18",
+    "scene": 17,
+    "combat": 1,
+    "voice": "Voice/Voice_MY_BeHit03_Reuse",
+    "_words": "CharacterVoice_text_448"
+  },
+  {
+    "ID": 439,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_19",
+    "scene": 18,
+    "combat": 1,
+    "voice": "Voice/Voice_MY_Victory_Reuse",
+    "_words": "CharacterVoice_words_439"
+  },
+  {
+    "ID": 440,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "Voice/Voice_MY_Fail_Reuse",
+    "_words": "CharacterVoice_text_450"
+  },
+  {
+    "ID": 441,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_21",
+    "scene": 19,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_18",
+    "_words": "CharacterVoice_words_441"
+  },
+  {
+    "ID": 442,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_22",
+    "scene": 20,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_19",
+    "_words": "CharacterVoice_text_452"
+  },
+  {
+    "ID": 443,
+    "charaId": 20,
+    "owner": "茅莹",
+    "_name": "CharacterVoice_name_23",
+    "scene": 21,
+    "combat": 0,
+    "voice": "Voice/Voice_MY_MainInterface_20",
+    "_words": "CharacterVoice_text_453"
+  },
+  {
+    "ID": 444,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_1",
+    "scene": 0,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_444"
+  },
+  {
+    "ID": 445,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_2",
+    "scene": 1,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_445"
+  },
+  {
+    "ID": 446,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_3",
+    "scene": 5,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_446"
+  },
+  {
+    "ID": 447,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_4",
+    "scene": 6,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_447"
+  },
+  {
+    "ID": 448,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_5",
+    "scene": 14,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_448"
+  },
+  {
+    "ID": 449,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_6",
+    "scene": 10,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_449"
+  },
+  {
+    "ID": 450,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_7",
+    "scene": 11,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_450"
+  },
+  {
+    "ID": 451,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_8",
+    "scene": 12,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_451"
+  },
+  {
+    "ID": 452,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_9",
+    "scene": 13,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_452"
+  },
+  {
+    "ID": 453,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_10",
+    "scene": 2,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_453"
+  },
+  {
+    "ID": 454,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_11",
+    "scene": 3,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_454"
+  },
+  {
+    "ID": 455,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_12",
+    "scene": 4,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_455"
+  },
+  {
+    "ID": 456,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_13",
+    "scene": 9,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_456"
+  },
+  {
+    "ID": 457,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_14",
+    "scene": 7,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_457"
+  },
+  {
+    "ID": 458,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_15",
+    "scene": 15,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_458"
+  },
+  {
+    "ID": 459,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_16",
+    "scene": 16,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_459"
+  },
+  {
+    "ID": 460,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_17",
+    "scene": 17,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_460"
+  },
+  {
+    "ID": 461,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_18",
+    "scene": 18,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_461"
+  },
+  {
+    "ID": 462,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_19",
+    "scene": 19,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_462"
+  },
+  {
+    "ID": 463,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_20",
+    "scene": 8,
+    "combat": 1,
+    "voice": "",
+    "_words": "CharacterVoice_words_463"
+  },
+  {
+    "ID": 464,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_21",
+    "scene": 20,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_464"
+  },
+  {
+    "ID": 465,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_22",
+    "scene": 21,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_465"
+  },
+  {
+    "ID": 466,
+    "charaId": 22,
+    "owner": "莱拉",
+    "_name": "CharacterVoice_name_23",
+    "scene": 22,
+    "combat": 0,
+    "voice": "",
+    "_words": "CharacterVoice_words_466"
+  }
+]

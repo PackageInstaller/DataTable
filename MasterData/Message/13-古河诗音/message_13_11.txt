@@ -1,0 +1,93 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2116"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2117"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_2118", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_2119", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2120"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2121"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2122"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2123"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_3948"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2125"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2126"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_2127", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_3952", "trigger":204, "type":0, "norepeat":0},{"key":"MessageStringKey_2129", "trigger":205, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2130"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2131"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2132"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_2133"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2134"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]205
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2135"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2136"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":103}
+
+[#TRIGGER]103
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2137"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2138"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":303}
+
+[#TRIGGER]303
+[#SELECT]{"context":[{"key":"MessageStringKey_2139", "trigger":206, "type":0, "norepeat":0},{"key":"MessageStringKey_2140", "trigger":207, "type":0, "norepeat":0}]}
+
+[#TRIGGER]206
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2141"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2142"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2143"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]207
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2144"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2145"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2146"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":104}
+
+[#TRIGGER]104
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2147"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_200", "portrait":"古河诗音_01", "context":"MessageStringKey_2148"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+
+[#TRIGGER]99

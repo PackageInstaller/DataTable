@@ -1,0 +1,587 @@
+[
+  {
+    "ID": 1,
+    "rare": 2,
+    "level": 1,
+    "needExp": 30,
+    "offerExp": 30,
+    "costItem": "2;1200",
+    "decompose": "421;1"
+  },
+  {
+    "ID": 2,
+    "rare": 2,
+    "level": 2,
+    "needExp": 60,
+    "offerExp": 54,
+    "costItem": "2;2400",
+    "decompose": "421;1"
+  },
+  {
+    "ID": 3,
+    "rare": 2,
+    "level": 3,
+    "needExp": 120,
+    "offerExp": 102,
+    "costItem": "2;4800",
+    "decompose": "421;3"
+  },
+  {
+    "ID": 4,
+    "rare": 2,
+    "level": 4,
+    "needExp": 180,
+    "offerExp": 198,
+    "costItem": "2;7200",
+    "decompose": "422;3"
+  },
+  {
+    "ID": 5,
+    "rare": 2,
+    "level": 5,
+    "needExp": 300,
+    "offerExp": 342,
+    "costItem": "2;12000",
+    "decompose": "422;5"
+  },
+  {
+    "ID": 6,
+    "rare": 2,
+    "level": 6,
+    "needExp": 420,
+    "offerExp": 582,
+    "costItem": "2;16800",
+    "decompose": "423;3"
+  },
+  {
+    "ID": 7,
+    "rare": 2,
+    "level": 7,
+    "needExp": 0,
+    "offerExp": 918,
+    "costItem": "",
+    "decompose": "423;6"
+  },
+  {
+    "ID": 8,
+    "rare": 3,
+    "level": 1,
+    "needExp": 40,
+    "offerExp": 60,
+    "costItem": "2;1600",
+    "decompose": "421;2"
+  },
+  {
+    "ID": 9,
+    "rare": 3,
+    "level": 2,
+    "needExp": 80,
+    "offerExp": 92,
+    "costItem": "2;3200",
+    "decompose": "421;3"
+  },
+  {
+    "ID": 10,
+    "rare": 3,
+    "level": 3,
+    "needExp": 160,
+    "offerExp": 156,
+    "costItem": "2;6400",
+    "decompose": "421;5"
+  },
+  {
+    "ID": 11,
+    "rare": 3,
+    "level": 4,
+    "needExp": 240,
+    "offerExp": 284,
+    "costItem": "2;9600",
+    "decompose": "422;4"
+  },
+  {
+    "ID": 12,
+    "rare": 3,
+    "level": 5,
+    "needExp": 400,
+    "offerExp": 476,
+    "costItem": "2;16000",
+    "decompose": "422;7"
+  },
+  {
+    "ID": 13,
+    "rare": 3,
+    "level": 6,
+    "needExp": 560,
+    "offerExp": 796,
+    "costItem": "2;22400",
+    "decompose": "422;13"
+  },
+  {
+    "ID": 14,
+    "rare": 3,
+    "level": 7,
+    "needExp": 720,
+    "offerExp": 1244,
+    "costItem": "2;28800",
+    "decompose": "423;8"
+  },
+  {
+    "ID": 15,
+    "rare": 3,
+    "level": 8,
+    "needExp": 1040,
+    "offerExp": 1820,
+    "costItem": "2;41600",
+    "decompose": "423;12"
+  },
+  {
+    "ID": 16,
+    "rare": 3,
+    "level": 9,
+    "needExp": 1360,
+    "offerExp": 2652,
+    "costItem": "2;54400",
+    "decompose": "423;17"
+  },
+  {
+    "ID": 17,
+    "rare": 3,
+    "level": 10,
+    "needExp": 0,
+    "offerExp": 3740,
+    "costItem": "",
+    "decompose": "423;25"
+  },
+  {
+    "ID": 18,
+    "rare": 4,
+    "level": 1,
+    "needExp": 45,
+    "offerExp": 150,
+    "costItem": "2;1800",
+    "decompose": "421;5"
+  },
+  {
+    "ID": 19,
+    "rare": 4,
+    "level": 2,
+    "needExp": 90,
+    "offerExp": 186,
+    "costItem": "2;3600",
+    "decompose": "421;6"
+  },
+  {
+    "ID": 20,
+    "rare": 4,
+    "level": 3,
+    "needExp": 180,
+    "offerExp": 258,
+    "costItem": "2;5400",
+    "decompose": "421;8"
+  },
+  {
+    "ID": 21,
+    "rare": 4,
+    "level": 4,
+    "needExp": 270,
+    "offerExp": 402,
+    "costItem": "2;7200",
+    "decompose": "422;6"
+  },
+  {
+    "ID": 22,
+    "rare": 4,
+    "level": 5,
+    "needExp": 450,
+    "offerExp": 618,
+    "costItem": "2;9000",
+    "decompose": "422;10"
+  },
+  {
+    "ID": 23,
+    "rare": 4,
+    "level": 6,
+    "needExp": 630,
+    "offerExp": 978,
+    "costItem": "2;10800",
+    "decompose": "423;6"
+  },
+  {
+    "ID": 24,
+    "rare": 4,
+    "level": 7,
+    "needExp": 810,
+    "offerExp": 1482,
+    "costItem": "2;14400",
+    "decompose": "423;10"
+  },
+  {
+    "ID": 25,
+    "rare": 4,
+    "level": 8,
+    "needExp": 1170,
+    "offerExp": 2130,
+    "costItem": "2;18000",
+    "decompose": "423;14"
+  },
+  {
+    "ID": 26,
+    "rare": 4,
+    "level": 9,
+    "needExp": 1530,
+    "offerExp": 3066,
+    "costItem": "2;28800",
+    "decompose": "423;20"
+  },
+  {
+    "ID": 27,
+    "rare": 4,
+    "level": 10,
+    "needExp": 1890,
+    "offerExp": 4290,
+    "costItem": "2;39600",
+    "decompose": "423;28"
+  },
+  {
+    "ID": 28,
+    "rare": 4,
+    "level": 11,
+    "needExp": 2430,
+    "offerExp": 4902,
+    "costItem": "2;50400",
+    "decompose": "423;32"
+  },
+  {
+    "ID": 29,
+    "rare": 4,
+    "level": 12,
+    "needExp": 2970,
+    "offerExp": 5658,
+    "costItem": "2;68400",
+    "decompose": "423;37"
+  },
+  {
+    "ID": 30,
+    "rare": 4,
+    "level": 13,
+    "needExp": 0,
+    "offerExp": 6630,
+    "costItem": "",
+    "decompose": "423;44"
+  },
+  {
+    "ID": 31,
+    "rare": 5,
+    "level": 1,
+    "needExp": 50,
+    "offerExp": 200,
+    "costItem": "2;2000",
+    "decompose": "422;3"
+  },
+  {
+    "ID": 32,
+    "rare": 5,
+    "level": 2,
+    "needExp": 100,
+    "offerExp": 240,
+    "costItem": "2;4000",
+    "decompose": "422;4"
+  },
+  {
+    "ID": 33,
+    "rare": 5,
+    "level": 3,
+    "needExp": 200,
+    "offerExp": 320,
+    "costItem": "2;8000",
+    "decompose": "422;5"
+  },
+  {
+    "ID": 34,
+    "rare": 5,
+    "level": 4,
+    "needExp": 300,
+    "offerExp": 480,
+    "costItem": "2;12000",
+    "decompose": "422;8"
+  },
+  {
+    "ID": 35,
+    "rare": 5,
+    "level": 5,
+    "needExp": 500,
+    "offerExp": 720,
+    "costItem": "2;20000",
+    "decompose": "422;12"
+  },
+  {
+    "ID": 36,
+    "rare": 5,
+    "level": 6,
+    "needExp": 700,
+    "offerExp": 1120,
+    "costItem": "2;28000",
+    "decompose": "423;7"
+  },
+  {
+    "ID": 37,
+    "rare": 5,
+    "level": 7,
+    "needExp": 900,
+    "offerExp": 1680,
+    "costItem": "2;36000",
+    "decompose": "423;11"
+  },
+  {
+    "ID": 38,
+    "rare": 5,
+    "level": 8,
+    "needExp": 1300,
+    "offerExp": 2400,
+    "costItem": "2;52000",
+    "decompose": "423;16"
+  },
+  {
+    "ID": 39,
+    "rare": 5,
+    "level": 9,
+    "needExp": 1700,
+    "offerExp": 3440,
+    "costItem": "2;68000",
+    "decompose": "423;23"
+  },
+  {
+    "ID": 40,
+    "rare": 5,
+    "level": 10,
+    "needExp": 2100,
+    "offerExp": 4800,
+    "costItem": "2;84000",
+    "decompose": "423;32"
+  },
+  {
+    "ID": 41,
+    "rare": 5,
+    "level": 11,
+    "needExp": 2700,
+    "offerExp": 5640,
+    "costItem": "2;108000",
+    "decompose": "423;37"
+  },
+  {
+    "ID": 42,
+    "rare": 5,
+    "level": 12,
+    "needExp": 3300,
+    "offerExp": 6720,
+    "costItem": "2;132000",
+    "decompose": "423;45"
+  },
+  {
+    "ID": 43,
+    "rare": 5,
+    "level": 13,
+    "needExp": 4000,
+    "offerExp": 8040,
+    "costItem": "2;160000",
+    "decompose": "423;53"
+  },
+  {
+    "ID": 44,
+    "rare": 5,
+    "level": 14,
+    "needExp": 5000,
+    "offerExp": 8840,
+    "costItem": "2;200000",
+    "decompose": "423;59"
+  },
+  {
+    "ID": 45,
+    "rare": 5,
+    "level": 15,
+    "needExp": 6000,
+    "offerExp": 9840,
+    "costItem": "2;240000",
+    "decompose": "423;65"
+  },
+  {
+    "ID": 46,
+    "rare": 5,
+    "level": 16,
+    "needExp": 0,
+    "offerExp": 11040,
+    "costItem": "",
+    "decompose": "423;73"
+  },
+  {
+    "ID": 47,
+    "rare": 6,
+    "level": 1,
+    "needExp": 60,
+    "offerExp": 240,
+    "costItem": "2;2400",
+    "decompose": "423;4"
+  },
+  {
+    "ID": 48,
+    "rare": 6,
+    "level": 2,
+    "needExp": 120,
+    "offerExp": 288,
+    "costItem": "2;4800",
+    "decompose": "423;5"
+  },
+  {
+    "ID": 49,
+    "rare": 6,
+    "level": 3,
+    "needExp": 240,
+    "offerExp": 384,
+    "costItem": "2;9600",
+    "decompose": "423;7"
+  },
+  {
+    "ID": 50,
+    "rare": 6,
+    "level": 4,
+    "needExp": 360,
+    "offerExp": 576,
+    "costItem": "2;14400",
+    "decompose": "423;10"
+  },
+  {
+    "ID": 51,
+    "rare": 6,
+    "level": 5,
+    "needExp": 600,
+    "offerExp": 864,
+    "costItem": "2;24000",
+    "decompose": "423;15"
+  },
+  {
+    "ID": 52,
+    "rare": 6,
+    "level": 6,
+    "needExp": 840,
+    "offerExp": 1344,
+    "costItem": "2;33600",
+    "decompose": "424;8"
+  },
+  {
+    "ID": 53,
+    "rare": 6,
+    "level": 7,
+    "needExp": 1080,
+    "offerExp": 2016,
+    "costItem": "2;43200",
+    "decompose": "424;12"
+  },
+  {
+    "ID": 54,
+    "rare": 6,
+    "level": 8,
+    "needExp": 1560,
+    "offerExp": 2880,
+    "costItem": "2;62400",
+    "decompose": "424;18"
+  },
+  {
+    "ID": 55,
+    "rare": 6,
+    "level": 9,
+    "needExp": 2040,
+    "offerExp": 4128,
+    "costItem": "2;81600",
+    "decompose": "424;26"
+  },
+  {
+    "ID": 56,
+    "rare": 6,
+    "level": 10,
+    "needExp": 2520,
+    "offerExp": 5760,
+    "costItem": "2;100800",
+    "decompose": "424;36"
+  },
+  {
+    "ID": 57,
+    "rare": 6,
+    "level": 11,
+    "needExp": 3240,
+    "offerExp": 6768,
+    "costItem": "2;129600",
+    "decompose": "424;42"
+  },
+  {
+    "ID": 58,
+    "rare": 6,
+    "level": 12,
+    "needExp": 3960,
+    "offerExp": 8064,
+    "costItem": "2;158400",
+    "decompose": "424;51"
+  },
+  {
+    "ID": 59,
+    "rare": 6,
+    "level": 13,
+    "needExp": 4800,
+    "offerExp": 9648,
+    "costItem": "2;192000",
+    "decompose": "424;60"
+  },
+  {
+    "ID": 60,
+    "rare": 6,
+    "level": 14,
+    "needExp": 6000,
+    "offerExp": 11568,
+    "costItem": "2;240000",
+    "decompose": "424;67"
+  },
+  {
+    "ID": 61,
+    "rare": 6,
+    "level": 15,
+    "needExp": 7200,
+    "offerExp": 13968,
+    "costItem": "2;288000",
+    "decompose": "424;73"
+  },
+  {
+    "ID": 62,
+    "rare": 6,
+    "level": 16,
+    "needExp": 9000,
+    "offerExp": 15408,
+    "costItem": "2;360000",
+    "decompose": "424;82"
+  },
+  {
+    "ID": 63,
+    "rare": 6,
+    "level": 17,
+    "needExp": 10800,
+    "offerExp": 17208,
+    "costItem": "2;432000",
+    "decompose": "424;92"
+  },
+  {
+    "ID": 64,
+    "rare": 6,
+    "level": 18,
+    "needExp": 12600,
+    "offerExp": 19368,
+    "costItem": "2;504000",
+    "decompose": "424;102"
+  },
+  {
+    "ID": 65,
+    "rare": 6,
+    "level": 19,
+    "needExp": 0,
+    "offerExp": 21888,
+    "costItem": "",
+    "decompose": "424;115"
+  }
+]

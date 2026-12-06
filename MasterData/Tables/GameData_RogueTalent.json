@@ -1,0 +1,386 @@
+[
+  {
+    "ID": 5,
+    "pic": "解锁套装",
+    "_name": "RogueTalent__name_1",
+    "parent": "",
+    "cost": 50,
+    "_desc": "RogueTalent__desc_1"
+  },
+  {
+    "ID": 2,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "5",
+    "cost": 40,
+    "_desc": "RogueTalent__desc_2"
+  },
+  {
+    "ID": 3,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "5",
+    "cost": 40,
+    "_desc": "RogueTalent__desc_3"
+  },
+  {
+    "ID": 4,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "5",
+    "cost": 40,
+    "_desc": "RogueTalent__desc_4"
+  },
+  {
+    "ID": 1,
+    "pic": "全面强化",
+    "_name": "RogueTalent__name_5",
+    "parent": "2|3|4",
+    "cost": 30,
+    "_desc": "RogueTalent__desc_5"
+  },
+  {
+    "ID": 6,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "1",
+    "cost": 65,
+    "_desc": "RogueTalent__desc_2"
+  },
+  {
+    "ID": 7,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "1",
+    "cost": 65,
+    "_desc": "RogueTalent__desc_3"
+  },
+  {
+    "ID": 8,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "1",
+    "cost": 65,
+    "_desc": "RogueTalent__desc_4"
+  },
+  {
+    "ID": 17,
+    "pic": "重置",
+    "_name": "RogueTalent__name_6",
+    "parent": "6|7|8",
+    "cost": 170,
+    "_desc": "RogueTalent__desc_6"
+  },
+  {
+    "ID": 10,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "17",
+    "cost": 100,
+    "_desc": "RogueTalent__desc_2"
+  },
+  {
+    "ID": 11,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "17",
+    "cost": 100,
+    "_desc": "RogueTalent__desc_3"
+  },
+  {
+    "ID": 12,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "17",
+    "cost": 100,
+    "_desc": "RogueTalent__desc_4"
+  },
+  {
+    "ID": 13,
+    "pic": "解锁套装",
+    "_name": "RogueTalent__name_1",
+    "parent": "10|11|12",
+    "cost": 120,
+    "_desc": "RogueTalent__desc_7"
+  },
+  {
+    "ID": 14,
+    "pic": "暴击率",
+    "_name": "RogueTalent__name_7",
+    "parent": "13",
+    "cost": 145,
+    "_desc": "RogueTalent__desc_8"
+  },
+  {
+    "ID": 15,
+    "pic": "初始怒气",
+    "_name": "RogueTalent__name_8",
+    "parent": "13",
+    "cost": 145,
+    "_desc": "RogueTalent__desc_9"
+  },
+  {
+    "ID": 16,
+    "pic": "暴击伤害",
+    "_name": "RogueTalent__name_9",
+    "parent": "13",
+    "cost": 145,
+    "_desc": "RogueTalent__desc_10"
+  },
+  {
+    "ID": 9,
+    "pic": "初始可选BUFF",
+    "_name": "RogueTalent__name_10",
+    "parent": "14|15|16",
+    "cost": 80,
+    "_desc": "RogueTalent__desc_11"
+  },
+  {
+    "ID": 18,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "9",
+    "cost": 200,
+    "_desc": "RogueTalent__desc_12"
+  },
+  {
+    "ID": 19,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "9",
+    "cost": 200,
+    "_desc": "RogueTalent__desc_13"
+  },
+  {
+    "ID": 20,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "9",
+    "cost": 200,
+    "_desc": "RogueTalent__desc_14"
+  },
+  {
+    "ID": 21,
+    "pic": "解锁套装",
+    "_name": "RogueTalent__name_1",
+    "parent": "18|19|20",
+    "cost": 230,
+    "_desc": "RogueTalent__desc_15"
+  },
+  {
+    "ID": 22,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "21",
+    "cost": 270,
+    "_desc": "RogueTalent__desc_12"
+  },
+  {
+    "ID": 23,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "21",
+    "cost": 270,
+    "_desc": "RogueTalent__desc_13"
+  },
+  {
+    "ID": 24,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "21",
+    "cost": 270,
+    "_desc": "RogueTalent__desc_14"
+  },
+  {
+    "ID": 25,
+    "pic": "初始可选BUFF",
+    "_name": "RogueTalent__name_10",
+    "parent": "22|23|24",
+    "cost": 310,
+    "_desc": "RogueTalent__desc_16"
+  },
+  {
+    "ID": 26,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "25",
+    "cost": 350,
+    "_desc": "RogueTalent__desc_12"
+  },
+  {
+    "ID": 27,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "25",
+    "cost": 350,
+    "_desc": "RogueTalent__desc_13"
+  },
+  {
+    "ID": 28,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "25",
+    "cost": 350,
+    "_desc": "RogueTalent__desc_14"
+  },
+  {
+    "ID": 29,
+    "pic": "解锁套装",
+    "_name": "RogueTalent__name_1",
+    "parent": "26|27|28",
+    "cost": 400,
+    "_desc": "RogueTalent__desc_17"
+  },
+  {
+    "ID": 30,
+    "pic": "暴击率",
+    "_name": "RogueTalent__name_7",
+    "parent": "29",
+    "cost": 450,
+    "_desc": "RogueTalent__desc_18"
+  },
+  {
+    "ID": 31,
+    "pic": "初始怒气",
+    "_name": "RogueTalent__name_8",
+    "parent": "29",
+    "cost": 450,
+    "_desc": "RogueTalent__desc_19"
+  },
+  {
+    "ID": 32,
+    "pic": "暴击伤害",
+    "_name": "RogueTalent__name_9",
+    "parent": "29",
+    "cost": 450,
+    "_desc": "RogueTalent__desc_20"
+  },
+  {
+    "ID": 33,
+    "pic": "初始代币",
+    "_name": "RogueTalent__name_11",
+    "parent": "30|31|32",
+    "cost": 500,
+    "_desc": "RogueTalent__desc_21"
+  },
+  {
+    "ID": 34,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "33",
+    "cost": 550,
+    "_desc": "RogueTalent__desc_22"
+  },
+  {
+    "ID": 35,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "33",
+    "cost": 550,
+    "_desc": "RogueTalent__desc_23"
+  },
+  {
+    "ID": 36,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "33",
+    "cost": 550,
+    "_desc": "RogueTalent__desc_24"
+  },
+  {
+    "ID": 37,
+    "pic": "初始代币",
+    "_name": "RogueTalent__name_11",
+    "parent": "34|35|36",
+    "cost": 600,
+    "_desc": "RogueTalent__desc_25"
+  },
+  {
+    "ID": 38,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "37",
+    "cost": 650,
+    "_desc": "RogueTalent__desc_22"
+  },
+  {
+    "ID": 39,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "37",
+    "cost": 650,
+    "_desc": "RogueTalent__desc_23"
+  },
+  {
+    "ID": 40,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "37",
+    "cost": 650,
+    "_desc": "RogueTalent__desc_24"
+  },
+  {
+    "ID": 41,
+    "pic": "奇物多选",
+    "_name": "RogueTalent__name_12",
+    "parent": "38|39|40",
+    "cost": 700,
+    "_desc": "RogueTalent__desc_26"
+  },
+  {
+    "ID": 42,
+    "pic": "生命值",
+    "_name": "RogueTalent__name_2",
+    "parent": "41",
+    "cost": 800,
+    "_desc": "RogueTalent__desc_22"
+  },
+  {
+    "ID": 43,
+    "pic": "攻击力",
+    "_name": "RogueTalent__name_3",
+    "parent": "41",
+    "cost": 800,
+    "_desc": "RogueTalent__desc_23"
+  },
+  {
+    "ID": 44,
+    "pic": "防御力",
+    "_name": "RogueTalent__name_4",
+    "parent": "41",
+    "cost": 800,
+    "_desc": "RogueTalent__desc_24"
+  },
+  {
+    "ID": 45,
+    "pic": "初始可选BUFF",
+    "_name": "RogueTalent__name_10",
+    "parent": "42|43|44",
+    "cost": 900,
+    "_desc": "RogueTalent__desc_27"
+  },
+  {
+    "ID": 46,
+    "pic": "暴击率",
+    "_name": "RogueTalent__name_7",
+    "parent": "45",
+    "cost": 1000,
+    "_desc": "RogueTalent__desc_28"
+  },
+  {
+    "ID": 47,
+    "pic": "初始怒气",
+    "_name": "RogueTalent__name_8",
+    "parent": "45",
+    "cost": 1000,
+    "_desc": "RogueTalent__desc_29"
+  },
+  {
+    "ID": 48,
+    "pic": "暴击伤害",
+    "_name": "RogueTalent__name_9",
+    "parent": "45",
+    "cost": 1000,
+    "_desc": "RogueTalent__desc_30"
+  }
+]

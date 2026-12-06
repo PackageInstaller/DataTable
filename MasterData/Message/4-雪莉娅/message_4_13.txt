@@ -1,0 +1,76 @@
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4703"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4704"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4705"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":301}
+
+[#TRIGGER]301
+[#SELECT]{"context":[{"key":"MessageStringKey_4706", "trigger":201, "type":0, "norepeat":0},{"key":"MessageStringKey_4707", "trigger":202, "type":0, "norepeat":0}]}
+
+[#TRIGGER]201
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]202
+[#GOTO]{"trigger":102}
+
+[#TRIGGER]102
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4708"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4709"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4710"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4711"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_6503"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4713"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4714"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#GOTO]{"trigger":302}
+
+[#TRIGGER]302
+[#SELECT]{"context":[{"key":"MessageStringKey_4715", "trigger":203, "type":0, "norepeat":0},{"key":"MessageStringKey_4716", "trigger":204, "type":0, "norepeat":0}]}
+
+[#TRIGGER]203
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4717"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4718"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4719"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4720"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4721"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4722"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4723"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_1392", "end":0}
+[#WAIT]{"click":0, "delay":2, "think":0}
+
+[#TRIGGER]99
+
+[#TRIGGER]204
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4725"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4726"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4727"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4728"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4729"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":0, "name":"MessageStringKey_1367", "portrait":"雪莉娅_01", "context":"MessageStringKey_4730"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#DIALOG]{"self":1, "name":"MessageStringKey_738", "portrait":"{#PLAYERPORT}", "context":"MessageStringKey_4731"}
+[#WAIT]{"click":1, "delay":0, "think":0}
+[#SYSTEM]{"context":"MessageStringKey_1392", "end":0}
+[#WAIT]{"click":0, "delay":2, "think":0}
+
+[#TRIGGER]99

@@ -1,0 +1,50 @@
+[
+  {
+    "ID": 1,
+    "gameId": 1,
+    "startDialogue": 1021,
+    "endDialogue": 1026,
+    "clueIcon": "箭头",
+    "cluePosition": "-322;446",
+    "clueFake": 1,
+    "clueBefore": 1022,
+    "clueAfter": 0,
+    "bgTexture": "旧街"
+  },
+  {
+    "ID": 2,
+    "gameId": 1,
+    "startDialogue": 0,
+    "endDialogue": 0,
+    "clueIcon": "路牌",
+    "cluePosition": "479;-234",
+    "clueFake": 1,
+    "clueBefore": 1023,
+    "clueAfter": 0,
+    "bgTexture": ""
+  },
+  {
+    "ID": 3,
+    "gameId": 1,
+    "startDialogue": 0,
+    "endDialogue": 0,
+    "clueIcon": "纸箱",
+    "cluePosition": "56;-536",
+    "clueFake": 1,
+    "clueBefore": 1024,
+    "clueAfter": 0,
+    "bgTexture": ""
+  },
+  {
+    "ID": 4,
+    "gameId": 1,
+    "startDialogue": 0,
+    "endDialogue": 0,
+    "clueIcon": "自行车",
+    "cluePosition": "443;-476",
+    "clueFake": 1,
+    "clueBefore": 1025,
+    "clueAfter": 0,
+    "bgTexture": ""
+  }
+]
