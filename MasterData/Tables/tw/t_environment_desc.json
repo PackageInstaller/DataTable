@@ -1,0 +1,142 @@
+[
+  {
+    "key": 0,
+    "type": 1,
+    "id": 0,
+    "name": "正常",
+    "desc": "無，正常情況"
+  },
+  {
+    "key": 1,
+    "type": 1,
+    "id": 1,
+    "name": "晴天",
+    "desc": "晴天"
+  },
+  {
+    "key": 2,
+    "type": 1,
+    "id": 2,
+    "name": "雨",
+    "desc": "雨"
+  },
+  {
+    "key": 3,
+    "type": 1,
+    "id": 3,
+    "name": "暴風雨",
+    "desc": "暴風雨"
+  },
+  {
+    "key": 4,
+    "type": 1,
+    "id": 4,
+    "name": "雪",
+    "desc": "雪"
+  },
+  {
+    "key": 5,
+    "type": 1,
+    "id": 5,
+    "name": "暴風雪",
+    "desc": "暴風雪"
+  },
+  {
+    "key": 6,
+    "type": 1,
+    "id": 6,
+    "name": "沙塵暴",
+    "desc": "地面單位的移動力<color=#dc4e07>-1</color>，空中單位的移動力<color=#dc4e07>-2</color>，所有單位的射程<color=#dc4e07>-1</color>。"
+  },
+  {
+    "key": 7,
+    "type": 2,
+    "id": 0,
+    "name": "寒帶",
+    "desc": "單位在此環境下結束行動，會被疊加<color=#dc4e07>1</color>層<color=#0080ff>寒冷</color>狀態，並根據疊加層數受到每層<color=#dc4e07>2%</color>耐久和質量盾總量的凍傷。滿<color=#dc4e07>5</color>層時，受到攻擊會立即觸發<color=#dc4e07>1</color>次雙倍的凍傷，隨後移除所有<color=#0080ff>寒冷</color>層數。"
+  },
+  {
+    "key": 8,
+    "type": 2,
+    "id": 1,
+    "name": "溫帶",
+    "desc": "溫帶"
+  },
+  {
+    "key": 9,
+    "type": 2,
+    "id": 2,
+    "name": "熱帶",
+    "desc": "單位在此環境下結束行動，會被隨機疊加<color=#dc4e07>1-2</color>層<color=#0080ff>炎熱</color>狀態，疊加滿<color=#dc4e07>6</color>層時觸發<color=#0080ff>暈眩</color>狀態，持續<color=#dc4e07>1</color>回合。"
+  },
+  {
+    "key": 10,
+    "type": 3,
+    "id": 0,
+    "name": "平原",
+    "desc": "平原"
+  },
+  {
+    "key": 11,
+    "type": 3,
+    "id": 1,
+    "name": "山地",
+    "desc": "山地"
+  },
+  {
+    "key": 12,
+    "type": 3,
+    "id": 2,
+    "name": "森林",
+    "desc": "森林"
+  },
+  {
+    "key": 13,
+    "type": 3,
+    "id": 3,
+    "name": "沙漠",
+    "desc": "沙漠"
+  },
+  {
+    "key": 14,
+    "type": 3,
+    "id": 4,
+    "name": "泥濘",
+    "desc": "泥濘"
+  },
+  {
+    "key": 15,
+    "type": 3,
+    "id": 5,
+    "name": "海洋",
+    "desc": "海洋"
+  },
+  {
+    "key": 16,
+    "type": 3,
+    "id": 6,
+    "name": "天空",
+    "desc": "天空"
+  },
+  {
+    "key": 17,
+    "type": 4,
+    "id": 0,
+    "name": "日間",
+    "desc": "日間"
+  },
+  {
+    "key": 18,
+    "type": 4,
+    "id": 1,
+    "name": "夜間",
+    "desc": "夜間"
+  },
+  {
+    "key": 19,
+    "type": 4,
+    "id": 2,
+    "name": "深夜",
+    "desc": "攻擊時有<color=#dc4e07>10%-30%</color>幾率無法擊中目標，視野<color=#dc4e07>-2</color>。"
+  }
+]

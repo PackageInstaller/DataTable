@@ -1,0 +1,74 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "player_add_buff": "139",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】戦闘開始後、<color=#0080ff>不屈</color>状態を獲得する。"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "player_add_buff": "361",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】行動終了時、耐久とマスシールドの最大値の合計の<color=#dc4e07>30％</color>を回復する。"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "player_add_buff": "162",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】戦闘開始後、<color=#0080ff>疾風迅雷</color>状態を獲得する。"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "player_add_buff": "366",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】移動<color=#dc4e07>+1</color>。"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "player_add_buff": "367",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】移動射程<color=#dc4e07>+1</color>。"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "player_add_buff": "459",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【味方に有効】単体アクティブ攻撃でダメージを与えた場合、自分の耐久値（優先）及びマスシールドを回復、回復量は与えるダメージの<color=#dc4e07>30％</color>。"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "player_add_buff": "",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "511",
+    "desc": ""
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "player_add_buff": "162_2",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": ""
+  }
+]

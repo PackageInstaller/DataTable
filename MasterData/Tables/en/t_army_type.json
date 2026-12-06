@@ -1,0 +1,443 @@
+[
+  {
+    "key": 0,
+    "type": 0,
+    "specify": 2,
+    "name": "Heavy Tank",
+    "desc": "Mainstay ground unit, adepting at protecting allies and taking damage. Equipped with powerful fire and protection, but with poor mobility, mainly used for defense and siege."
+  },
+  {
+    "key": 1,
+    "type": 0,
+    "specify": 1,
+    "name": "Medium Tank",
+    "desc": "Versatile ground unit, adepting at coordinating with allied units for multiple attacks. With balanced performance, mainly used for offensive operations."
+  },
+  {
+    "key": 2,
+    "type": 0,
+    "specify": 0,
+    "name": "Light Tank",
+    "desc": "Mobile ground unit, adepting at countering anti-tank and artillery long-range fire units. With excellent mobility, but weaker fire and protection, mainly used for flanking and raid operations."
+  },
+  {
+    "key": 3,
+    "type": 1,
+    "specify": 2,
+    "name": "Heavy Panzerjäger (Tank Destroyer)",
+    "desc": "Sniper-type ground unit, adepting at dealing with heavily armored units. With excellent armor piercing and strong fire, strong protection, mainly used for defense and long-range sniping operations."
+  },
+  {
+    "key": 4,
+    "type": 1,
+    "specify": 1,
+    "name": "Medium Panzerjäger (Tank Destroyer)",
+    "desc": "Sniper-type ground unit, adepting at dealing with heavily armored units. Equipped with excellent armor piercing and strong fire, with average protection and mobility, mainly used for defensive and long-range sniping operations."
+  },
+  {
+    "key": 5,
+    "type": 1,
+    "specify": 0,
+    "name": "Light Panzerjäger (Tank Destroyer)",
+    "desc": "Sniper-type ground unit, good at dealing with heavily armored units. With excellent armor piercing and strong fire, and high mobility, mainly used for defense and long-range sniping operations."
+  },
+  {
+    "key": 6,
+    "type": 2,
+    "specify": 2,
+    "name": "Heavy Self-Propelled Gun",
+    "desc": "Fire support ground unit, adepting at area suppression and fortification strikes. Requiring to be set up before firing, with blind spots in the attack range, powerful fire, but weak armor and mobility, mainly used for causing area damage."
+  },
+  {
+    "key": 7,
+    "type": 2,
+    "specify": 0,
+    "name": "Light Self-Propelled Gun",
+    "desc": "Fire support ground unit, adepting at area suppression and striking fortifications. Requiring to be set up before firing, with blind spots in the attack range, strong fire, good mobility, but weak armor, mainly used for causing area damage."
+  },
+  {
+    "key": 8,
+    "type": 2,
+    "specify": 1,
+    "name": "Medium Self-Propelled Gun",
+    "desc": ""
+  },
+  {
+    "key": 9,
+    "type": 3,
+    "specify": 2,
+    "name": "Heavy Anti-Aircraft Gun",
+    "desc": "Anti-aircraft ground unit, proficient in indirect fire against heavy air units, and can also engage ground units with direct fire. Requiring to be set up before firing, equipped with strong fire and armor piercing, but with weak armor."
+  },
+  {
+    "key": 10,
+    "type": 3,
+    "specify": 1,
+    "name": "Medium Anti-Aircraft Gun",
+    "desc": ""
+  },
+  {
+    "key": 11,
+    "type": 3,
+    "specify": 0,
+    "name": "Light Anti-Aircraft Gun",
+    "desc": "Anti-air defense ground unit, adepting at creating barrages with indirect fire against light air units, and can also engage ground units with direct fire. With strong mobility and protection, mainly used for defending against enemy air forces."
+  },
+  {
+    "key": 12,
+    "type": 4,
+    "specify": 0,
+    "name": "Light Bergepanzer (Recovery Vehicle)",
+    "desc": "Recovery support unit, good at recovering damage and managing status. It can recover the Mass Shield and durability of ground allied units, as well as clear negative statuses, mainly used for team recovery and support."
+  },
+  {
+    "key": 13,
+    "type": 4,
+    "specify": 1,
+    "name": "Medium Bergepanzer (Recovery Vehicle)",
+    "desc": "Recovery support unit, proficient in moving targets and recovering damage. It can recover the Mass Shield and durability of ground allied units, and have special abilities like towing targets, mainly used for team recovery and support."
+  },
+  {
+    "key": 14,
+    "type": 4,
+    "specify": 2,
+    "name": "Heavy Bergepanzer (Recovery Vehicle)",
+    "desc": "Recovery support unit, good at moving targets and recovering damage. It can recover the Mass Shield and durability of ground allied units, with strong towing capabilities, mainly used for team recovery and support."
+  },
+  {
+    "key": 15,
+    "type": 5,
+    "specify": 0,
+    "name": "Light Fighter Aircraft",
+    "desc": "Maneuverable air unit, good at engaging heavy fighters and attack aircraft. With excellent mobility and accuracy, average fire, but poor protection, mainly used to fight for the air domination."
+  },
+  {
+    "key": 16,
+    "type": 5,
+    "specify": 1,
+    "name": "Medium Fighter Aircraft",
+    "desc": ""
+  },
+  {
+    "key": 17,
+    "type": 5,
+    "specify": 2,
+    "name": "Heavy Fighter Aircraft",
+    "desc": "Offensive air unit, proficient in engaging bombers and other heavy air units. With strong fire, robust protection, but weak mobility, mainly used for intercepting bombers."
+  },
+  {
+    "key": 18,
+    "type": 6,
+    "specify": 2,
+    "name": "Heavy Attack Aircraft",
+    "desc": "Ground-assassin air unit, good at engaging high-threat ground units. Equipped with powerful fire and armor piercing, strong protection, but with weak mobility, mainly used for hunting high-value ground targets."
+  },
+  {
+    "key": 19,
+    "type": 6,
+    "specify": 1,
+    "name": "Medium Attack Aircraft",
+    "desc": ""
+  },
+  {
+    "key": 20,
+    "type": 6,
+    "specify": 0,
+    "name": "Light Attack Aircraft",
+    "desc": "Ground-assassin air unit, proficient in engaging high-threat ground units. With strong fire and armor piercing, weak protection, but higher mobility, mainly used for hunting high-value ground targets."
+  },
+  {
+    "key": 21,
+    "type": 7,
+    "specify": 0,
+    "name": "Light Bomber",
+    "desc": ""
+  },
+  {
+    "key": 22,
+    "type": 7,
+    "specify": 1,
+    "name": "Medium Bomber",
+    "desc": "Ranged area air-to-ground air unit, good at causing damage to ground units within range. Strong fire, weak mobility and armor piercing, mainly used for area ground strikes, cannot perform regular attacks actively, but can use counterattacks to deal with air threats."
+  },
+  {
+    "key": 23,
+    "type": 7,
+    "specify": 2,
+    "name": "Heavy Bomber",
+    "desc": "Area air-to-ground air unit, proficient in causing massive damage to ground units over a large area. With powerful fire, weak mobility and armor piercing, mainly used for large-scale ground strikes, cannot perform regular attacks actively, but can use counterattacks to deal with air threats."
+  },
+  {
+    "key": 24,
+    "type": 8,
+    "specify": 0,
+    "name": "Light Recovery Aircraft",
+    "desc": ""
+  },
+  {
+    "key": 25,
+    "type": 8,
+    "specify": 2,
+    "name": "Heavy Recovery Aircraft",
+    "desc": ""
+  },
+  {
+    "key": 26,
+    "type": 8,
+    "specify": 1,
+    "name": "Medium Recovery Aircraft",
+    "desc": "Support air unit, good at helping allied units quickly cross complex terrain and provide various support. With no attack capability, it can carry one ground unit for simultaneous movement, mainly used for cross-terrain transportation, recovery, and team support."
+  },
+  {
+    "key": 27,
+    "type": 9,
+    "specify": 0,
+    "name": "Destroyer",
+    "desc": "-"
+  },
+  {
+    "key": 28,
+    "type": 9,
+    "specify": 1,
+    "name": "Destroyer",
+    "desc": "-"
+  },
+  {
+    "key": 29,
+    "type": 9,
+    "specify": 2,
+    "name": "Destroyer",
+    "desc": "-"
+  },
+  {
+    "key": 30,
+    "type": 10,
+    "specify": 0,
+    "name": "Cruiser",
+    "desc": "-"
+  },
+  {
+    "key": 31,
+    "type": 10,
+    "specify": 1,
+    "name": "Cruiser",
+    "desc": "-"
+  },
+  {
+    "key": 32,
+    "type": 10,
+    "specify": 2,
+    "name": "Cruiser",
+    "desc": "-"
+  },
+  {
+    "key": 33,
+    "type": 11,
+    "specify": 0,
+    "name": "Battleship",
+    "desc": "-"
+  },
+  {
+    "key": 34,
+    "type": 11,
+    "specify": 1,
+    "name": "Battleship",
+    "desc": "-"
+  },
+  {
+    "key": 35,
+    "type": 11,
+    "specify": 2,
+    "name": "Battleship",
+    "desc": "-"
+  },
+  {
+    "key": 36,
+    "type": 12,
+    "specify": 0,
+    "name": "Aircraft Carrier",
+    "desc": "-"
+  },
+  {
+    "key": 37,
+    "type": 12,
+    "specify": 1,
+    "name": "Aircraft Carrier",
+    "desc": "-"
+  },
+  {
+    "key": 38,
+    "type": 12,
+    "specify": 2,
+    "name": "Aircraft Carrier",
+    "desc": "-"
+  },
+  {
+    "key": 39,
+    "type": 13,
+    "specify": 0,
+    "name": "Submarine",
+    "desc": "-"
+  },
+  {
+    "key": 40,
+    "type": 13,
+    "specify": 1,
+    "name": "Submarine",
+    "desc": "-"
+  },
+  {
+    "key": 41,
+    "type": 13,
+    "specify": 2,
+    "name": "Submarine",
+    "desc": "-"
+  },
+  {
+    "key": 42,
+    "type": 14,
+    "specify": 0,
+    "name": "Special Warship",
+    "desc": "-"
+  },
+  {
+    "key": 43,
+    "type": 14,
+    "specify": 1,
+    "name": "Special Warship",
+    "desc": "[object Object]"
+  },
+  {
+    "key": 44,
+    "type": 14,
+    "specify": 2,
+    "name": "Special Warship",
+    "desc": "-"
+  },
+  {
+    "key": 45,
+    "type": 15,
+    "specify": 2,
+    "name": "Special Ground Unit",
+    "desc": ""
+  },
+  {
+    "key": 46,
+    "type": 15,
+    "specify": 1,
+    "name": "Special Ground Unit",
+    "desc": "-"
+  },
+  {
+    "key": 47,
+    "type": 15,
+    "specify": 0,
+    "name": "Special Ground Unit",
+    "desc": "-"
+  },
+  {
+    "key": 48,
+    "type": 16,
+    "specify": 0,
+    "name": "Command Vehicle",
+    "desc": "-"
+  },
+  {
+    "key": 49,
+    "type": 16,
+    "specify": 1,
+    "name": "Command Vehicle",
+    "desc": "-"
+  },
+  {
+    "key": 50,
+    "type": 16,
+    "specify": 2,
+    "name": "Command Vehicle",
+    "desc": "-"
+  },
+  {
+    "key": 51,
+    "type": 17,
+    "specify": 1,
+    "name": "Turret",
+    "desc": "-"
+  },
+  {
+    "key": 52,
+    "type": 17,
+    "specify": 0,
+    "name": "Turret",
+    "desc": ""
+  },
+  {
+    "key": 53,
+    "type": 17,
+    "specify": 2,
+    "name": "Turret",
+    "desc": ""
+  },
+  {
+    "key": 54,
+    "type": 19,
+    "specify": 0,
+    "name": "Light Transport Aircraft",
+    "desc": "-"
+  },
+  {
+    "key": 55,
+    "type": 19,
+    "specify": 1,
+    "name": "Medium Transport Aircraft",
+    "desc": "Support air unit, adepting at helping allied units quickly traverse complex terrain and provide various forms of assistance. With no offensive capability, it can carry one ground unit for simultaneous movement, primarily used for cross-terrain transportation, recovery, and team support."
+  },
+  {
+    "key": 56,
+    "type": 19,
+    "specify": 2,
+    "name": "Heavy Transport Aircraft",
+    "desc": "-"
+  },
+  {
+    "key": 57,
+    "type": 20,
+    "specify": 0,
+    "name": "地形车",
+    "desc": ""
+  },
+  {
+    "key": 58,
+    "type": 20,
+    "specify": 1,
+    "name": "地形车",
+    "desc": ""
+  },
+  {
+    "key": 59,
+    "type": 20,
+    "specify": 2,
+    "name": "地形车",
+    "desc": ""
+  },
+  {
+    "key": 60,
+    "type": 21,
+    "specify": 0,
+    "name": "人形单位",
+    "desc": ""
+  },
+  {
+    "key": 61,
+    "type": 21,
+    "specify": 1,
+    "name": "人形单位",
+    "desc": ""
+  },
+  {
+    "key": 62,
+    "type": 21,
+    "specify": 2,
+    "name": "人形单位",
+    "desc": ""
+  }
+]

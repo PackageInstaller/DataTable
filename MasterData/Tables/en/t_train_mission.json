@@ -1,0 +1,178 @@
+[
+  {
+    "key": "0",
+    "id": "1",
+    "desc": "Complete the course [Attack Range]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001001",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001001"
+  },
+  {
+    "key": "1",
+    "id": "2",
+    "desc": "Destroy 1 obstacle",
+    "active_on_create": "1",
+    "condition_type": 40,
+    "param": "1",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001002"
+  },
+  {
+    "key": "2",
+    "id": "3",
+    "desc": "Complete all the content of the course [Ultimate Skill: Charge]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001005,0001006",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001005;8_1_0001006"
+  },
+  {
+    "key": "3",
+    "id": "4",
+    "desc": "Use [Speed Up] for 3 times in total",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20094",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002002;8_2_0002001"
+  },
+  {
+    "key": "4",
+    "id": "5",
+    "desc": "Use [Chained] to destroy 1 enemy",
+    "active_on_create": "1",
+    "condition_type": 44,
+    "param": "1",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002004"
+  },
+  {
+    "key": "5",
+    "id": "6",
+    "desc": "Use [Support] to block 3 attacks",
+    "active_on_create": "1",
+    "condition_type": 45,
+    "param": "3",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002006;8_2_0002005"
+  },
+  {
+    "key": "6",
+    "id": "7",
+    "desc": "Complete all the content of [Tank Destroyer: Fire Range] without taking any damage",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "1;0002007,0002008",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002008;8_2_0002007"
+  },
+  {
+    "key": "7",
+    "id": "8",
+    "desc": "Complete the course [Tank Destroyer: Alert]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002009",
+    "award": "3-3003-10;2-1063-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002009"
+  },
+  {
+    "key": "8",
+    "id": "9",
+    "desc": "Complete the course [Tank Destroyer: Ambush 2]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002011",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002011"
+  },
+  {
+    "key": "9",
+    "id": "10",
+    "desc": "Destroy 10 enemies or obstacles in total",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "10",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2;8_3"
+  },
+  {
+    "key": "10",
+    "id": "11",
+    "desc": "Complete the course [Air Defense Vehicle: Alert 2]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002015",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002015"
+  },
+  {
+    "key": "11",
+    "id": "12",
+    "desc": "Armored Recovery Vehicle suvives and complete relavant courses",
+    "active_on_create": "1",
+    "condition_type": 42,
+    "param": "3;1018",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002018;8_2_0002017;8_2_0002016"
+  },
+  {
+    "key": "12",
+    "id": "13",
+    "desc": "Destroy 15 enemies or obstacles in total",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "15",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3;8_2;8_1"
+  },
+  {
+    "key": "13",
+    "id": "14",
+    "desc": "Use [Interception] for 3 times",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20108",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003004;8_3_0003003"
+  },
+  {
+    "key": "14",
+    "id": "15",
+    "desc": "Trigger [Storm] to move 3 additional times",
+    "active_on_create": "1",
+    "condition_type": 46,
+    "param": "3;101",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003006;8_3_0003005"
+  },
+  {
+    "key": "15",
+    "id": "16",
+    "desc": "Complete the course [Bomber: Cruise]",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0003009",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003009"
+  }
+]

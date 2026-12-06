@@ -1,0 +1,122 @@
+[
+  {
+    "key": "0",
+    "id": "0",
+    "name": "Daily 1",
+    "desc": "Pass any Main Line Level for 1 time",
+    "condition_type": 9,
+    "param": "1#8;5;2;11;4;9;14;15;12;13",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "1",
+    "id": "1",
+    "name": "Daily 2",
+    "desc": "Pass any Resource Stage for 1 time",
+    "condition_type": 17,
+    "param": "1#1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "5",
+    "active_mission": "-1"
+  },
+  {
+    "key": "2",
+    "id": "2",
+    "name": "Daily 3",
+    "desc": "Defeat the Boss in Main Line Level for 1 time",
+    "condition_type": 13,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "3",
+    "id": "3",
+    "name": "Daily 4",
+    "desc": "Destroy 2 enemies in total",
+    "condition_type": 14,
+    "param": "2",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "4",
+    "id": "4",
+    "name": "Daily 5",
+    "desc": "Complete Sweep for 1 time",
+    "condition_type": 15,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "5",
+    "id": "5",
+    "name": "Daily 6",
+    "desc": "Complete Transfer for 1 time",
+    "condition_type": 12,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "8",
+    "goto_param": "2",
+    "active_mission": "-1"
+  },
+  {
+    "key": "6",
+    "id": "6",
+    "name": "Daily 7",
+    "desc": "Consume 50 Stamina in total",
+    "condition_type": 16,
+    "param": "50",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "7",
+    "id": "7",
+    "name": "Daily 8",
+    "desc": "Consume 1000 Nation Coins in total",
+    "condition_type": 10,
+    "param": "4001;1000",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "8",
+    "id": "8",
+    "name": "Daily 9",
+    "desc": "Complete Training of a member for 1 time",
+    "condition_type": 33,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "9",
+    "id": "9",
+    "name": "",
+    "desc": "",
+    "condition_type": 37,
+    "param": "1#11",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "11",
+    "active_mission": "-1"
+  }
+]

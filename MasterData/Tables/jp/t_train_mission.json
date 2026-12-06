@@ -1,0 +1,178 @@
+[
+  {
+    "key": "0",
+    "id": "1",
+    "desc": "教程：「攻撃範囲」をクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001001",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001001"
+  },
+  {
+    "key": "1",
+    "id": "2",
+    "desc": "障害物を1つ破壊",
+    "active_on_create": "1",
+    "condition_type": 40,
+    "param": "1",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001002"
+  },
+  {
+    "key": "2",
+    "id": "3",
+    "desc": "教程：「決戦スキルチャージ」で全てのステージをクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001005,0001006",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001005;8_1_0001006"
+  },
+  {
+    "key": "3",
+    "id": "4",
+    "desc": "累計で「加速」を3回使用",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20094",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002002;8_2_0002001"
+  },
+  {
+    "key": "4",
+    "id": "5",
+    "desc": "「連携」で敵を1体撃破",
+    "active_on_create": "1",
+    "condition_type": 44,
+    "param": "1",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002004"
+  },
+  {
+    "key": "5",
+    "id": "6",
+    "desc": "「援護」で攻撃を3回引き受ける",
+    "active_on_create": "1",
+    "condition_type": 45,
+    "param": "3",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002006;8_2_0002005"
+  },
+  {
+    "key": "6",
+    "id": "7",
+    "desc": "無傷で「駆逐戦車　射程」ステージを全てクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "1;0002007,0002008",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002008;8_2_0002007"
+  },
+  {
+    "key": "7",
+    "id": "8",
+    "desc": "教程：「駆逐戦車　警戒」をクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002009",
+    "award": "3-3003-10;2-1063-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002009"
+  },
+  {
+    "key": "8",
+    "id": "9",
+    "desc": "教程：「駆逐戦車　待伏せ2」をクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002011",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002011"
+  },
+  {
+    "key": "9",
+    "id": "10",
+    "desc": "累計で10体の敵や障害物を撃破",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "10",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2;8_3"
+  },
+  {
+    "key": "10",
+    "id": "11",
+    "desc": "教程：「対空砲　警戒2」をクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002015",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002015"
+  },
+  {
+    "key": "11",
+    "id": "12",
+    "desc": "装甲回収車を生存させた状態で全ての教程ステージをクリア",
+    "active_on_create": "1",
+    "condition_type": 42,
+    "param": "3;1018",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002018;8_2_0002017;8_2_0002016"
+  },
+  {
+    "key": "12",
+    "id": "13",
+    "desc": "累計で15体の敵や障害物を撃破",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "15",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3;8_2;8_1"
+  },
+  {
+    "key": "13",
+    "id": "14",
+    "desc": "「迎撃」を3回使用",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20108",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003004;8_3_0003003"
+  },
+  {
+    "key": "14",
+    "id": "15",
+    "desc": "「強撃」を発動させ、3回再移動する",
+    "active_on_create": "1",
+    "condition_type": 46,
+    "param": "3;101",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003006;8_3_0003005"
+  },
+  {
+    "key": "15",
+    "id": "16",
+    "desc": "教程：「爆撃機　巡航」をクリア",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0003009",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003009"
+  }
+]

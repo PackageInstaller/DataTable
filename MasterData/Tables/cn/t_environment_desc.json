@@ -1,0 +1,142 @@
+[
+  {
+    "key": 0,
+    "type": 1,
+    "id": 0,
+    "name": "正常",
+    "desc": "无，正常情况"
+  },
+  {
+    "key": 1,
+    "type": 1,
+    "id": 1,
+    "name": "晴天",
+    "desc": "晴天"
+  },
+  {
+    "key": 2,
+    "type": 1,
+    "id": 2,
+    "name": "雨",
+    "desc": "雨"
+  },
+  {
+    "key": 3,
+    "type": 1,
+    "id": 3,
+    "name": "暴风雨",
+    "desc": "暴风雨"
+  },
+  {
+    "key": 4,
+    "type": 1,
+    "id": 4,
+    "name": "雪",
+    "desc": "雪"
+  },
+  {
+    "key": 5,
+    "type": 1,
+    "id": 5,
+    "name": "暴风雪",
+    "desc": "暴风雪"
+  },
+  {
+    "key": 6,
+    "type": 1,
+    "id": 6,
+    "name": "沙尘暴",
+    "desc": "地面单位的移动力<color=#dc4e07>-1</color>，空中单位的移动力<color=#dc4e07>-2</color>，所有单位的射程<color=#dc4e07>-1</color>。"
+  },
+  {
+    "key": 7,
+    "type": 2,
+    "id": 0,
+    "name": "寒带",
+    "desc": "单位在此环境下结束行动，会被叠加<color=#dc4e07>1</color>层<color=#0080ff>寒冷</color>状态，并根据叠加层数受到每层<color=#dc4e07>2%</color>耐久和质量盾总量的冻伤。满<color=#dc4e07>5</color>层时，受到攻击会立即触发<color=#dc4e07>1</color>次双倍的冻伤，随后移除所有<color=#0080ff>寒冷</color>层数。"
+  },
+  {
+    "key": 8,
+    "type": 2,
+    "id": 1,
+    "name": "温带",
+    "desc": "温带"
+  },
+  {
+    "key": 9,
+    "type": 2,
+    "id": 2,
+    "name": "热带",
+    "desc": "单位在此环境下结束行动，会被随机叠加<color=#dc4e07>1-2</color>层<color=#0080ff>炎热</color>状态，叠加满<color=#dc4e07>6</color>层时触发<color=#0080ff>晕眩</color>状态，持续<color=#dc4e07>1</color>回合。"
+  },
+  {
+    "key": 10,
+    "type": 3,
+    "id": 0,
+    "name": "平原",
+    "desc": ""
+  },
+  {
+    "key": 11,
+    "type": 3,
+    "id": 1,
+    "name": "山地",
+    "desc": ""
+  },
+  {
+    "key": 12,
+    "type": 3,
+    "id": 2,
+    "name": "森林",
+    "desc": ""
+  },
+  {
+    "key": 13,
+    "type": 3,
+    "id": 3,
+    "name": "沙漠",
+    "desc": ""
+  },
+  {
+    "key": 14,
+    "type": 3,
+    "id": 4,
+    "name": "泥泞",
+    "desc": ""
+  },
+  {
+    "key": 15,
+    "type": 3,
+    "id": 5,
+    "name": "海洋",
+    "desc": ""
+  },
+  {
+    "key": 16,
+    "type": 3,
+    "id": 6,
+    "name": "天空",
+    "desc": ""
+  },
+  {
+    "key": 17,
+    "type": 4,
+    "id": 0,
+    "name": "日间",
+    "desc": ""
+  },
+  {
+    "key": 18,
+    "type": 4,
+    "id": 1,
+    "name": "夜间",
+    "desc": ""
+  },
+  {
+    "key": 19,
+    "type": 4,
+    "id": 2,
+    "name": "深夜",
+    "desc": "攻击时有<color=#dc4e07>10%-30%</color>几率无法击中目标，视野<color=#dc4e07>-2</color>。"
+  }
+]

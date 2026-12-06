@@ -1,0 +1,5051 @@
+[
+  {
+    "id": 1,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 3000,
+    "award_res": "4-4001-10000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 2,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 5000,
+    "award_res": "4-4001-15000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 3,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 8000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 4,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 12000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 5,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 17000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 6,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 23000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 7,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 30000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 8,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 37500,
+    "award_res": "4-4002-10;8-8988-1",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 9,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 45000,
+    "award_res": "4-4002-20;8-8988-1",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 10,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 52500,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 11,
+    "boss_id": 1,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 60000,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 12,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 5400,
+    "award_res": "4-4001-15000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 13,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 9000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 14,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 14400,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 15,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 21600,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 16,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 30600,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 17,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 41400,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 18,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 54000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 19,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 67500,
+    "award_res": "4-4002-20;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 20,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 81000,
+    "award_res": "4-4002-30;8-8988-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 21,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 94500,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 22,
+    "boss_id": 1,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 108000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 23,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 7500,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 24,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 12500,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 25,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 20000,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 26,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 30000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 27,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 42500,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 28,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 57500,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 29,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 75000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 30,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 93750,
+    "award_res": "4-4002-30;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 31,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 112500,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 32,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 131250,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 33,
+    "boss_id": 1,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 34,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 3000,
+    "award_res": "4-4001-10000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 35,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 5000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 36,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 8000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 37,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 12000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 38,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 17000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 39,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 23000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 40,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 30000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 41,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 37500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 42,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 45000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 43,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 52500,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 44,
+    "boss_id": 2,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 60000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 45,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 4500,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 46,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 7500,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 47,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 12000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 48,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 18000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 49,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 25500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 50,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 34500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 51,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 45000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 52,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 56250,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 53,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 67500,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 54,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 78750,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 55,
+    "boss_id": 2,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 90000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 56,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 57,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 10000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 58,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 16000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 59,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-35000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 60,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 34000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 61,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 46000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 62,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 60000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 63,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 75000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 64,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 90000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 65,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 105000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 66,
+    "boss_id": 2,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-50",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 67,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 3000,
+    "award_res": "4-4001-10000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 68,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 5000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 69,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 8000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 70,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 12000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 71,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 17000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 72,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 23000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 73,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 30000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 74,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 37500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 75,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 45000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 76,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 52500,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 77,
+    "boss_id": 3,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 60000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 78,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 4500,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 79,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 7500,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 80,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 12000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 81,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 18000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 82,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 25500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 83,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 34500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 84,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 45000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 85,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 56250,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 86,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 67500,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 87,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 78750,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 88,
+    "boss_id": 3,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 90000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 89,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 90,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 10000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 91,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 16000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 92,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-35000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 93,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 34000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 94,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 46000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 95,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 60000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 96,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 75000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 97,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 90000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 98,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 105000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 99,
+    "boss_id": 3,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-50",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 100,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-10000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 101,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 12000,
+    "award_res": "4-4001-15000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 102,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 18000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 103,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 104,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 32000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 105,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 40000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 106,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 50000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 107,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 62500,
+    "award_res": "4-4002-10;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 108,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 75000,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 109,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 87500,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 110,
+    "boss_id": 4,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 100000,
+    "award_res": "4-4002-20;8-8990-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 111,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 12000,
+    "award_res": "4-4001-15000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 112,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 24000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 113,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 36000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 114,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48000,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 115,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 64000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 116,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 80000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 117,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 100000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 118,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 125000,
+    "award_res": "4-4002-20;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 119,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 150000,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 120,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 175000,
+    "award_res": "4-4002-30;8-8990-1",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 121,
+    "boss_id": 4,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 200000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 122,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 18000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 123,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 36000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 124,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 54000,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 125,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 72000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 126,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 96000,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 127,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 120000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 128,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 150000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 129,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 187500,
+    "award_res": "4-4002-30;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 130,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 225000,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 131,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 262500,
+    "award_res": "4-4002-30;8-8990-2",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 132,
+    "boss_id": 4,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 133,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-10000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 134,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 12000,
+    "award_res": "4-4001-15000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 135,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 18000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 136,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 137,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 32000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 138,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 40000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 139,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 50000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 140,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 62500,
+    "award_res": "4-4002-10;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 141,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 75000,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 142,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 87500,
+    "award_res": "4-4002-20;8-8989-1",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 143,
+    "boss_id": 5,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 100000,
+    "award_res": "4-4002-20;8-8990-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 144,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 10800,
+    "award_res": "4-4001-15000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 145,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 21600,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 146,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 32400,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 147,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 43200,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 148,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 57600,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 149,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 72000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 150,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 90000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 151,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 112500,
+    "award_res": "4-4002-20;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 152,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 135000,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 153,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 157500,
+    "award_res": "4-4002-30;8-8990-1",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 154,
+    "boss_id": 5,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 180000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 155,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 15000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 156,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 30000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 157,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 45000,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 158,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 60000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 159,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 80000,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 160,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 100000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 161,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 125000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 162,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 156250,
+    "award_res": "4-4002-30;8-8988-2",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 163,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 187500,
+    "award_res": "4-4002-30;8-8989-2",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 164,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 218750,
+    "award_res": "4-4002-30;8-8990-2",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 165,
+    "boss_id": 5,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 250000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 166,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-10000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 167,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 12000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 168,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 18000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 169,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 170,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 32000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 171,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 40000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 172,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 50000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 173,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 62500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 174,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 75000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 175,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 87500,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 176,
+    "boss_id": 6,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 100000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 177,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 178,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 18000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 179,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 27000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 180,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 36000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 181,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 48000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 182,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 60000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 183,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 75000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 184,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 93750,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 185,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 112500,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 186,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 131250,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 187,
+    "boss_id": 6,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 188,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 12000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 189,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 24000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 190,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 36000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 191,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 48000,
+    "award_res": "4-4001-35000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 192,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 64000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 193,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 80000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 194,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 100000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 195,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 125000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 196,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 150000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 197,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 175000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 198,
+    "boss_id": 6,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 200000,
+    "award_res": "4-4002-50",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 199,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 6000,
+    "award_res": "4-4001-10000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 200,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 12000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 201,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 18000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 202,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 24000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 203,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 32000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 204,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 40000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 205,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 50000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 206,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 62500,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 207,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 75000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 208,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 87500,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 209,
+    "boss_id": 7,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 100000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 210,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-15000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 211,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 18000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 212,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 27000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 213,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 36000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 214,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 48000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 215,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 60000,
+    "award_res": "4-4002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 216,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 75000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 217,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 93750,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 218,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 112500,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 219,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 131250,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 220,
+    "boss_id": 7,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 221,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 12000,
+    "award_res": "4-4001-20000",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 222,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 24000,
+    "award_res": "4-4001-25000",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 223,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 36000,
+    "award_res": "4-4001-30000",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 224,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 48000,
+    "award_res": "4-4001-35000",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 225,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 64000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 226,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 80000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 227,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 100000,
+    "award_res": "4-4002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 228,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 125000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 229,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 150000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 230,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 175000,
+    "award_res": "4-4002-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 231,
+    "boss_id": 7,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 200000,
+    "award_res": "4-4002-50",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 232,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-10000;3-3004-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 233,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 15000,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 234,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 21000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 235,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 27000,
+    "award_res": "4-4001-25000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 236,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 35000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 237,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 42500,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 238,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 55000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 239,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 70000,
+    "award_res": "4-4002-10;4-4009-15",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 240,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 85000,
+    "award_res": "4-4002-20;4-4009-15",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 241,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 100000,
+    "award_res": "4-4002-20;4-4009-20",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 242,
+    "boss_id": 50,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-20;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 243,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 16200,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 244,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 27000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 245,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 37800,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 246,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48600,
+    "award_res": "4-4001-30000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 247,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 63000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 248,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 76500,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 249,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 99000,
+    "award_res": "4-4002-20;3-3004-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 250,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 126000,
+    "award_res": "4-4002-20;4-4009-20",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 251,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 153000,
+    "award_res": "4-4002-30;4-4009-25",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 252,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 180000,
+    "award_res": "4-4002-30;4-4009-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 253,
+    "boss_id": 50,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 216000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 254,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 22500,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 255,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 37500,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 256,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 52500,
+    "award_res": "4-4001-30000;3-3004-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 257,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 67500,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 258,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 87500,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 259,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 106250,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 260,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 137500,
+    "award_res": "4-4002-20;3-3004-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 261,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 175000,
+    "award_res": "4-4002-20;4-4009-35",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 262,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 212500,
+    "award_res": "4-4002-30;4-4009-35",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 263,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 250000,
+    "award_res": "4-4002-30;4-4009-50",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 264,
+    "boss_id": 50,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 265,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-10000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 266,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 15000,
+    "award_res": "4-4001-15000;3-3001-5",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 267,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 21000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 268,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 27000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 269,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 35000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 270,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 42500,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 271,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 55000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 272,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 70000,
+    "award_res": "4-4002-10;4-4010-18",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 273,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 85000,
+    "award_res": "4-4002-20;4-4010-24",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 274,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 100000,
+    "award_res": "4-4002-20;4-4010-30",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 275,
+    "boss_id": 51,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-20;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 276,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 16200,
+    "award_res": "4-4001-15000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 277,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 27000,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 278,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 37800,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 279,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48600,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 280,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 63000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 281,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 76500,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 282,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 99000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 283,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 126000,
+    "award_res": "4-4002-20;4-4010-24",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 284,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 153000,
+    "award_res": "4-4002-30;4-4010-30",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 285,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 180000,
+    "award_res": "4-4002-30;4-4010-36",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 286,
+    "boss_id": 51,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 216000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 287,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 22500,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 288,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 37500,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 289,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 52500,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 290,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 67500,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 291,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 87500,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 292,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 106250,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 293,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 137500,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 294,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 175000,
+    "award_res": "4-4002-30;4-4010-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 295,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 212500,
+    "award_res": "4-4002-30;4-4010-36",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 296,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 250000,
+    "award_res": "4-4002-30;4-4010-42",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 297,
+    "boss_id": 51,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 298,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 12500,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 299,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 20000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 300,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 27500,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 301,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 35000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 302,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 45000,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 303,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 55000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 304,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 70000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 305,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 87500,
+    "award_res": "4-4002-30;4-4009-35",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 306,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 105000,
+    "award_res": "4-4002-30;4-4009-35",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 307,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 125000,
+    "award_res": "4-4002-30;4-4009-50",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 308,
+    "boss_id": 11,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 309,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 12500,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 310,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 20000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 311,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 27500,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 312,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 35000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 313,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 45000,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 314,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 55000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 315,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 70000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 316,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 87500,
+    "award_res": "4-4002-30;4-4010-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 317,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 105000,
+    "award_res": "4-4002-30;4-4010-36",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 318,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 125000,
+    "award_res": "4-4002-30;4-4010-42",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 319,
+    "boss_id": 12,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 320,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 12500,
+    "award_res": "4-4001-20000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 321,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 20000,
+    "award_res": "4-4001-25000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 322,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 27500,
+    "award_res": "4-4001-30000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 323,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 35000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 324,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 45000,
+    "award_res": "4-4002-20;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 325,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 55000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 326,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 70000,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 327,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 87500,
+    "award_res": "4-4002-30;4-4010-30",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 328,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 105000,
+    "award_res": "4-4002-30;4-4010-36",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 329,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 125000,
+    "award_res": "4-4002-30;4-4010-42",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 330,
+    "boss_id": 13,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 150000,
+    "award_res": "4-4002-50;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 331,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-10000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 332,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 15000,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 333,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 21000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 334,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 27000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 335,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 35000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 336,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 42500,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 337,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 55000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 338,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 70000,
+    "award_res": "4-4002-10;4-4013-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 339,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 85000,
+    "award_res": "4-4002-20;4-4013-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 340,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 100000,
+    "award_res": "4-4002-20;4-4013-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 341,
+    "boss_id": 52,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-20;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 342,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 16200,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 343,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 27000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 344,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 37800,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 345,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48600,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 346,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 63000,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 347,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 76500,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 348,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 99000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 349,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 126000,
+    "award_res": "4-4002-20;4-4013-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 350,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 153000,
+    "award_res": "4-4002-30;4-4013-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 351,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 180000,
+    "award_res": "4-4002-30;4-4013-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 352,
+    "boss_id": 52,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 216000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 353,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 22500,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 354,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 37500,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 355,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 52500,
+    "award_res": "4-4001-30000;3-3001-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 356,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 67500,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 357,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 87500,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 358,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 106250,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 359,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 137500,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 360,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 175000,
+    "award_res": "4-4002-20;4-4013-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 361,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 212500,
+    "award_res": "4-4002-30;4-4013-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 362,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 250000,
+    "award_res": "4-4002-30;4-4013-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 363,
+    "boss_id": 52,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 364,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-10000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 365,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 15000,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 366,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 21000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 367,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 27000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 368,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 35000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 369,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 42500,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 370,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 55000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 371,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 70000,
+    "award_res": "4-4002-10;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 372,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 85000,
+    "award_res": "4-4002-20;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 373,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 100000,
+    "award_res": "4-4002-20;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 374,
+    "boss_id": 53,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-20;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 375,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 16200,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 376,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 27000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 377,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 37800,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 378,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48600,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 379,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 63000,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 380,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 76500,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 381,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 99000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 382,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 126000,
+    "award_res": "4-4002-20;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 383,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 153000,
+    "award_res": "4-4002-30;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 384,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 180000,
+    "award_res": "4-4002-30;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 385,
+    "boss_id": 53,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 216000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 386,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 22500,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 387,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 37500,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 388,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 52500,
+    "award_res": "4-4001-30000;3-3001-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 389,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 67500,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 390,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 87500,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 391,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 106250,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 392,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 137500,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 393,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 175000,
+    "award_res": "4-4002-20;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 394,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 212500,
+    "award_res": "4-4002-30;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 395,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 250000,
+    "award_res": "4-4002-30;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 396,
+    "boss_id": 53,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 397,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 9000,
+    "award_res": "4-4001-10000;3-3001-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 398,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 15000,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 399,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 21000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 400,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 27000,
+    "award_res": "4-4001-25000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 401,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 35000,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 402,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 42500,
+    "award_res": "4-4002-10;3-3002-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 403,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 55000,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 404,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 70000,
+    "award_res": "4-4002-10;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 405,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 85000,
+    "award_res": "4-4002-20;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 406,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 100000,
+    "award_res": "4-4002-20;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 407,
+    "boss_id": 54,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 120000,
+    "award_res": "4-4002-20;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 408,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 16200,
+    "award_res": "4-4001-15000;3-3001-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 409,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 27000,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 410,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 37800,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 411,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 48600,
+    "award_res": "4-4001-30000;5-5001-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 412,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 63000,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 413,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 76500,
+    "award_res": "4-4002-10;3-3002-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 414,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 99000,
+    "award_res": "4-4002-20;3-3002-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 415,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 126000,
+    "award_res": "4-4002-20;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 416,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 153000,
+    "award_res": "4-4002-30;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 417,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 180000,
+    "award_res": "4-4002-30;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 418,
+    "boss_id": 54,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 216000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 419,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 22500,
+    "award_res": "4-4001-20000;3-3001-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 420,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 37500,
+    "award_res": "4-4001-25000;3-3001-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 421,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 52500,
+    "award_res": "4-4001-30000;3-3001-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 422,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 67500,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 423,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 87500,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 424,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 106250,
+    "award_res": "4-4002-10;3-3002-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 425,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 137500,
+    "award_res": "4-4002-20;3-3002-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 426,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 175000,
+    "award_res": "4-4002-20;4-4014-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 427,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 212500,
+    "award_res": "4-4002-30;4-4014-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 428,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 250000,
+    "award_res": "4-4002-30;4-4014-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 429,
+    "boss_id": 54,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 300000,
+    "award_res": "4-4002-30;9-9001-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 430,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 18000,
+    "award_res": "4-4001-10000;3-3004-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 431,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 30000,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 432,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 42000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 433,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 54000,
+    "award_res": "4-4001-25000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 434,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 70000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 435,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 85000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 436,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 110000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 437,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 140000,
+    "award_res": "4-4002-10;4-4015-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 438,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 170000,
+    "award_res": "4-4002-20;4-4015-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 439,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 200000,
+    "award_res": "4-4002-20;4-4015-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 440,
+    "boss_id": 55,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 240000,
+    "award_res": "4-4002-20;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 441,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 32400,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 442,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 54000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 443,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 75600,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 444,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 97200,
+    "award_res": "4-4001-30000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 445,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 126000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 446,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 153000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 447,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 198000,
+    "award_res": "4-4002-20;3-3004-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 448,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 252000,
+    "award_res": "4-4002-20;4-4015-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 449,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 306000,
+    "award_res": "4-4002-30;4-4015-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 450,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 360000,
+    "award_res": "4-4002-30;4-4015-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 451,
+    "boss_id": 55,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 432000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 452,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 45000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 453,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 75000,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 454,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 105000,
+    "award_res": "4-4001-30000;3-3004-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 455,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 135000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 456,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 175000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 457,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 212500,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 458,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 275000,
+    "award_res": "4-4002-20;3-3004-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 459,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 350000,
+    "award_res": "4-4002-20;4-4015-3",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 460,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 425000,
+    "award_res": "4-4002-30;4-4015-5",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 461,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 500000,
+    "award_res": "4-4002-30;4-4015-5",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 462,
+    "boss_id": 55,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 600000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 463,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 18000,
+    "award_res": "4-4001-10000;3-3004-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 464,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 30000,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 465,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 42000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 466,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 54000,
+    "award_res": "4-4001-25000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 467,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 70000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 468,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 85000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 469,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 110000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 470,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 140000,
+    "award_res": "4-4002-10;4-4016-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 471,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 170000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 472,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 200000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 473,
+    "boss_id": 56,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 240000,
+    "award_res": "4-4002-20;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 474,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 32400,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 475,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 54000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 476,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 75600,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 477,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 97200,
+    "award_res": "4-4001-30000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 478,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 126000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 479,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 153000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 480,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 198000,
+    "award_res": "4-4002-20;3-3004-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 481,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 252000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 482,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 306000,
+    "award_res": "4-4002-30;4-4016-70",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 483,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 360000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 484,
+    "boss_id": 56,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 432000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 485,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 45000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 486,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 75000,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 487,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 105000,
+    "award_res": "4-4001-30000;3-3004-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 488,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 135000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 489,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 175000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 490,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 212500,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 491,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 275000,
+    "award_res": "4-4002-20;3-3004-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 492,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 350000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 493,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 425000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 494,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 500000,
+    "award_res": "4-4002-30;4-4016-90",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 495,
+    "boss_id": 56,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 600000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 496,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 18000,
+    "award_res": "4-4001-10000;3-3004-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 497,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 30000,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 498,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 42000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 499,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 54000,
+    "award_res": "4-4001-25000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 500,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 70000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 501,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 85000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 502,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 110000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 503,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 140000,
+    "award_res": "4-4002-10;4-4016-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 504,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 170000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 505,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 200000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 506,
+    "boss_id": 57,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 240000,
+    "award_res": "4-4002-20;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 507,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 32400,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 508,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 54000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 509,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 75600,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 510,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 97200,
+    "award_res": "4-4001-30000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 511,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 126000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 512,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 153000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 513,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 198000,
+    "award_res": "4-4002-20;3-3004-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 514,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 252000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 515,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 306000,
+    "award_res": "4-4002-30;4-4016-70",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 516,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 360000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 517,
+    "boss_id": 57,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 432000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 518,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 45000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 519,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 75000,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 520,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 105000,
+    "award_res": "4-4001-30000;3-3004-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 521,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 135000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 522,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 175000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 523,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 212500,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 524,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 275000,
+    "award_res": "4-4002-20;3-3004-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 525,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 350000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 526,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 425000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 527,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 500000,
+    "award_res": "4-4002-30;4-4016-90",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 528,
+    "boss_id": 57,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 600000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 529,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 1,
+    "need_score": 18000,
+    "award_res": "4-4001-10000;3-3004-10",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 530,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 2,
+    "need_score": 30000,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 531,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 3,
+    "need_score": 42000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 532,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 4,
+    "need_score": 54000,
+    "award_res": "4-4001-25000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 533,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 5,
+    "need_score": 70000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 534,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 6,
+    "need_score": 85000,
+    "award_res": "4-4002-10;3-3004-5",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 535,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 7,
+    "need_score": 110000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 536,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 8,
+    "need_score": 140000,
+    "award_res": "4-4002-10;4-4016-50",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 537,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 9,
+    "need_score": 170000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 538,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 10,
+    "need_score": 200000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 539,
+    "boss_id": 58,
+    "boss_level": 1,
+    "stage": 11,
+    "need_score": 240000,
+    "award_res": "4-4002-20;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 540,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 1,
+    "need_score": 32400,
+    "award_res": "4-4001-15000;3-3004-15",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 541,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 2,
+    "need_score": 54000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 542,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 3,
+    "need_score": 75600,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 543,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 4,
+    "need_score": 97200,
+    "award_res": "4-4001-30000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 544,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 5,
+    "need_score": 126000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 545,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 6,
+    "need_score": 153000,
+    "award_res": "4-4002-10;3-3004-8",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 546,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 7,
+    "need_score": 198000,
+    "award_res": "4-4002-20;3-3004-15",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 547,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 8,
+    "need_score": 252000,
+    "award_res": "4-4002-20;4-4016-60",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 548,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 9,
+    "need_score": 306000,
+    "award_res": "4-4002-30;4-4016-70",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 549,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 10,
+    "need_score": 360000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 550,
+    "boss_id": 58,
+    "boss_level": 2,
+    "stage": 11,
+    "need_score": 432000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  },
+  {
+    "id": 551,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 1,
+    "need_score": 45000,
+    "award_res": "4-4001-20000;3-3004-20",
+    "stage_img": "ui-zy-pftb-d"
+  },
+  {
+    "id": 552,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 2,
+    "need_score": 75000,
+    "award_res": "4-4001-25000;3-3004-25",
+    "stage_img": "ui-zy-pftb-d+"
+  },
+  {
+    "id": 553,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 3,
+    "need_score": 105000,
+    "award_res": "4-4001-30000;3-3004-30",
+    "stage_img": "ui-zy-pftb-c"
+  },
+  {
+    "id": 554,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 4,
+    "need_score": 135000,
+    "award_res": "4-4001-35000;5-5002-1",
+    "stage_img": "ui-zy-pftb-c+"
+  },
+  {
+    "id": 555,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 5,
+    "need_score": 175000,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b"
+  },
+  {
+    "id": 556,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 6,
+    "need_score": 212500,
+    "award_res": "4-4002-10;3-3004-10",
+    "stage_img": "ui-zy-pftb-b+"
+  },
+  {
+    "id": 557,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 7,
+    "need_score": 275000,
+    "award_res": "4-4002-20;3-3004-20",
+    "stage_img": "ui-zy-pftb-A"
+  },
+  {
+    "id": 558,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 8,
+    "need_score": 350000,
+    "award_res": "4-4002-20;4-4016-70",
+    "stage_img": "ui-zy-pftb-A+"
+  },
+  {
+    "id": 559,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 9,
+    "need_score": 425000,
+    "award_res": "4-4002-30;4-4016-80",
+    "stage_img": "ui-zy-pftb-s"
+  },
+  {
+    "id": 560,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 10,
+    "need_score": 500000,
+    "award_res": "4-4002-30;4-4016-90",
+    "stage_img": "ui-zy-pftb-ss"
+  },
+  {
+    "id": 561,
+    "boss_id": 58,
+    "boss_level": 3,
+    "stage": 11,
+    "need_score": 600000,
+    "award_res": "4-4002-30;9-9002-1",
+    "stage_img": "ui-zy-pftb-sss"
+  }
+]

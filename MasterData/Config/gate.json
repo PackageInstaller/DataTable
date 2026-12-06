@@ -1,0 +1,92 @@
+{
+  "serverModel": 0,
+  "state": "USE_INIT_CONFIG",
+  "fixingNotes": "日常维护公告**",
+  "updateConf": {
+    "editor_ios": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "editor_unknown": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "editor_android": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "bilibili_cn_android": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "editor_pc": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "wmsdk_cn_ios": {
+      "productVersion": "0",
+      "url": "none"
+    },
+    "wmsdk_cn_android": {
+      "productVersion": "1.18.8.1",
+      "url": "https://tap.cn/lE5f8FXrc"
+    },
+    "wmsdk_cn_taptap": {
+      "productVersion": "1.18.9.4",
+      "url": "https://tap.cn/lE5f8FXrc"
+    },
+    "wmsdk_cn_juliang": {
+      "productVersion": "1.18.9.3",
+      "url": "https://apps.bytesfield.com/download/basic/cur/98ee7b37d67842b21c9f1b4730ae427b0173aefa"
+    }
+  },
+  "switchConf": {},
+  "address": "http://sdk.server.trinitygears.cn:5660",
+  "isPrepareOpen": 0,
+  "prepareHotInfo": {
+    "ANDROID_IL2CPP": {
+      "dllVersion": 333,
+      "dllMD5": "6f339ac5d6e38173275dd4d5854dec70",
+      "dllDownloadUrls": "https://cdn.trinitygears.cn/auto/normal_copy/dlls/version_333/normal_copy_202506131527_333_WMHotRelease_310.dll",
+      "bundleVer": 336,
+      "bundleUrl": "https://cdn.trinitygears.cn/auto/normal_copy/abs/version_336/",
+      "injectFix": "",
+      "bundleRemoteUrl": "https://cdn.trinitygears.cn/auto/normal_copy/normal_copy_ANDROID_IL2CPP336_ab_remote.json"
+    },
+    "IOS_IL2CPP": {
+      "dllVersion": 332,
+      "dllMD5": "00c0fc1c15fd58d9127ec1f58ced345f",
+      "dllDownloadUrls": "https://cdn.trinitygears.cn/auto/normal_copy/dlls/version_332/normal_copy_202506131509_332_WMHotRelease_82.dll",
+      "bundleVer": 335,
+      "bundleUrl": "https://cdn.trinitygears.cn/auto/normal_copy/abs/version_335/",
+      "injectFix": "",
+      "bundleRemoteUrl": "https://cdn.trinitygears.cn/auto/normal_copy/normal_copy_IOS_IL2CPP335_ab_remote.json"
+    }
+  },
+  "hotConf": {
+    "ANDROID_IL2CPP": {
+      "dllVersion": 333,
+      "dllMD5": "6f339ac5d6e38173275dd4d5854dec70",
+      "dllDownloadUrls": "https://cdn.trinitygears.cn/auto/normal_copy/dlls/version_333/normal_copy_202506131527_333_WMHotRelease_310.dll",
+      "bundleVer": 336,
+      "bundleUrl": "https://cdn.trinitygears.cn/auto/normal_copy/abs/version_336/",
+      "injectFix": "",
+      "bundleRemoteUrl": "https://cdn.trinitygears.cn/auto/normal_copy/normal_copy_ANDROID_IL2CPP336_ab_remote.json"
+    },
+    "IOS_IL2CPP": {
+      "dllVersion": 332,
+      "dllMD5": "00c0fc1c15fd58d9127ec1f58ced345f",
+      "dllDownloadUrls": "https://cdn.trinitygears.cn/auto/normal_copy/dlls/version_332/normal_copy_202506131509_332_WMHotRelease_82.dll",
+      "bundleVer": 335,
+      "bundleUrl": "https://cdn.trinitygears.cn/auto/normal_copy/abs/version_335/",
+      "injectFix": "",
+      "bundleRemoteUrl": "https://cdn.trinitygears.cn/auto/normal_copy/normal_copy_IOS_IL2CPP335_ab_remote.json"
+    }
+  },
+  "prepareLibVersion": 1373,
+  "prepareDownloadUrls": "https://cdn.trinitygears.cn/auto/online_normal/staticlibs/staticlib_1373.wmbundle",
+  "staticLibVersion": 1373,
+  "staticDownloadUrls": "https://cdn.trinitygears.cn/auto/online_normal/staticlibs/staticlib_1373.wmbundle",
+  "whiteList": "15521273528;13883166571;18308457002;1228045861@qq.com;17364911201;1489573;17724013790;f78vz5DGtKWYMGNZAUr0sQ==;18613028727;3P3Jyf7pgAeRENpJUO1AAQ==;18688486878;524074810@qq.com;987660508@qq.com;136256382@qq.com;zhuzhuxia0704321@163.com;13422086740;zhuzhuxia0701234@163.com;1412233196@qq.com;664243310@qq.com;13729836620;49469837@qq.com;kwx013@163.com;2656723497@qq.com;bigzyj@qq.com;hcgwW5vl+6yWpRDbbNChsg==;PJch7lkhn0lz/woy0v1pvQ==;18665552813;1363469862@qq.com;19180557959;15198273474;13318002663;18923056595;13631376644;13760667389;13980032707;yadyda718@gmail.com;1543335317@qq.com;suitama@sina.com;channelmmc@126.com;17620939249;664238339@qq.com;18628326755;1054952352@qq.com;3350334983@qq.com;18089547386;376531047@qq.com;910572790@qq.com;13228104796",
+  "hotFixDeviceList": "85901e0298fa5fcd8fa337bf0f066129;4f331807c03ba0a224cbdcea918e1f14;31cee0ea499a00695439e99d7573f505;a29deb5cedcdbd54c86058c6c6714229;e838a78b3fe26fc34f948c077349a3ff;f615829139c67969ec939a7d257c26a7bdec2813;233d824dd7b94f67de77dba5151b1593;084c9e7e0cb69fe80aa9afbf18077f48;f5fff5a2e9d8b0f63818e34524ebb81944a5a2da;5ea555b6fe27335addf4c34d400ddbc59d9e9fe1;fa967d850dc32ad3555703e741f86d0a;7159b3c1189941b0614e4baf36700d94;fa24c2cc5406ce9d34d44596ba566213;76aaec921864808ad399babed0681cf490af971f;7effef5d89a0745995e64a593b0005955a9d5869;e422450bb5c0c895d604d6681d683af187ce5959;c7203ab274d97eca746a417b4155605f4506003e;e3c90a57bc210bc82ea3e7f48d067782;c59bb651940d38cdf118acaeacccc606;5600cd015229ef1cc8f97862f9159f3b;3ddfd4c99c3615e1f1662f90b94338fb;7a4fd05672d6898d210e9dcd5b44f982c5baa75d;ff93f6a0b287974525f30207eea8f92b28473a03;079624e424a40b1e1c372d468f2e2293;4d6fd5958289c170b62ba193b779db10;8ca56fa8da18b01554b8753904ccb0e7;5ecf38fd1395920e474684546158b608;b47e41600fd75f5529968deb10c8861c;8cd1c5e1b0f2721222a86aeb9675b1d98420b2e1;df09b4556ec38216c4625f941e40f8ba;b6f923d79ba712a8610ed2c039c98186;918e3bfad6110170ee1aa6f9a6327516"
+}

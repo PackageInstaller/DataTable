@@ -1,0 +1,101 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "Höss's Flexibility",
+    "score": 6,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40197,
+    "buff_str": "At the start of the battle, the damage of your light and medium ground units will be increased by <color=#55c44d>30%</color> for <color=#55c44d>3</color> turns.",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "Höss's Decisiveness",
+    "score": 8,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40198,
+    "buff_str": "At the start of the battle, the damage of your light and medium ground units will be increased by <color=#55c44d>20%</color> and the movement <color=#55c44d>+2</color> for <color=#55c44d>3</color> turns.",
+    "debuff_str": "The damage of your heavy ground units will be increased by <color=#da6329>20%</color>.",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "Höss's Severity",
+    "score": 10,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40199,
+    "buff_str": "At the start of the battle, the movement of your light and medium ground units <color=#55c44d>+1</color> for <color=#55c44d>2</color> turns.",
+    "debuff_str": "The damage of your heavy ground units will be increased by <color=#da6329>30%</color>.",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "Rath's Caution",
+    "score": 6,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40200,
+    "buff_str": "The armor of your medium and heavy ground units will be inceased by <color=#55c44d>30%</color>, and the fire of self-propelled gun will be increased by <color=#55c44d>30%</color>.",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "Rath's Sophistication",
+    "score": 8,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40201,
+    "buff_str": "The armor of your medium and heavy ground units will be increased by <color=#55c44d>20%</color>, and the fire of self-propelled gun will be increased by <color=#55c44d>20%</color>.",
+    "debuff_str": "The movement of your light ground units <color=#da6329>-1</color>.",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "Rath's Self-Conceit",
+    "score": 10,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40202,
+    "buff_str": "The armor of your heavy ground units will be increased by <color=#55c44d>10%</color>, and the fire of self-propelled gun will be increased by <color=#55c44d>10%</color>.",
+    "debuff_str": "The movement of your light ground units <color=#da6329>-2</color>.",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "Igor's Passion",
+    "score": 6,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40203,
+    "buff_str": "Friendly medium ground units will recover <color=#55c44d>30%</color> durability every <color=#55c44d>2</color> turns.",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "name": "Igor's Courage",
+    "score": 8,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40204,
+    "buff_str": "Your medium ground units will recover <color=#55c44d>20%</color> durability every <color=#55c44d>2</color> turns.",
+    "debuff_str": "At the end of each turn, your light and heavy ground units will have additional <color=#da6329>1</color> layer of the Heat status.",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 8,
+    "id": 9,
+    "name": "Igor's Arrogance",
+    "score": 10,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40205,
+    "buff_str": "Your medium ground units will reccover <color=#55c44d>10%</color> durability every <color=#55c44d>2</color> turns.",
+    "debuff_str": "At the end of each turn, your light and heavy ground units will have additional <color=#da6329>2</color> layers of the Heat status.",
+    "head_path": "ui-tx-ren3"
+  }
+]

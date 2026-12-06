@@ -1,0 +1,74 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "player_add_buff": "139",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】耐久降至<color=#dc4e07>0</color>时不会强制退场，立即回复<color=#dc4e07>10%</color>耐久（仅限1次）。"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "player_add_buff": "361",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】行动结束时，回复耐久与质量盾最大值总和的<color=#dc4e07>30%</color>。"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "player_add_buff": "162",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】击破敌方后可再次行动（仅限1次）。"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "player_add_buff": "366",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】移动<color=#dc4e07>+1</color>"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "player_add_buff": "367",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】射程<color=#dc4e07>+1</color>"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "player_add_buff": "459",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】单体主动攻击造成伤害后，回复自身耐久（优先）与质量盾，回复量为造成伤害的<color=#dc4e07>30%</color>。"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "player_add_buff": "",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "511",
+    "desc": "【双方生效】移动力<color=#dc4e07>+2</color>\n【敌方生效】火力大幅提高，耐久大幅减少"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "player_add_buff": "162_2",
+    "little_enemy_add_buff": "",
+    "boss_add_buff": "",
+    "all_add_buff": "",
+    "desc": "【我方生效】击破敌方后可再次行动（限2次）。\n【敌方生效】火力大幅提高，耐久大幅减少"
+  }
+]

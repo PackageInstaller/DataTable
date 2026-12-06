@@ -1,0 +1,57 @@
+[
+  {
+    "key": 0,
+    "id": 3,
+    "name": "Power Platform",
+    "lv": 1,
+    "desc": "Electricity is a prerequisite for the operation of the mining platform. Therefore, ensuring a stable output from the Power Platform is crucial for the Base's production.",
+    "sub_res": "4-4001-30000;5-5005-50;5-5007-100",
+    "add_power": 1,
+    "max_power": 1500,
+    "card_postion": 3
+  },
+  {
+    "key": 1,
+    "id": 3,
+    "name": "Power Platform",
+    "lv": 2,
+    "desc": "Electricity is a prerequisite for the operation of the mining platform. Therefore, ensuring a stable output from the Power Platform is crucial for the Base's production.",
+    "sub_res": "4-4001-65000;5-5005-80;5-5007-200",
+    "add_power": 2,
+    "max_power": 3000,
+    "card_postion": 5
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "Power Platform",
+    "lv": 3,
+    "desc": "Electricity is a prerequisite for the operation of the mining platform. Therefore, ensuring a stable output from the Power Platform is crucial for the Base's production.",
+    "sub_res": "4-4001-100000;5-5005-100;5-5007-300",
+    "add_power": 2,
+    "max_power": 3300,
+    "card_postion": 7
+  },
+  {
+    "key": 3,
+    "id": 3,
+    "name": "Power Platform",
+    "lv": 4,
+    "desc": "Electricity is a prerequisite for the operation of the mining platform. Therefore, ensuring a stable output from the Power Platform is crucial for the Base's production.",
+    "sub_res": "4-4001-150000;5-5005-100;5-5007-300",
+    "add_power": 3,
+    "max_power": 4500,
+    "card_postion": 8
+  },
+  {
+    "key": 4,
+    "id": 3,
+    "name": "Power Platform",
+    "lv": 5,
+    "desc": "Electricity is a prerequisite for the operation of the mining platform. Therefore, ensuring a stable output from the Power Platform is crucial for the Base's production.",
+    "sub_res": "",
+    "add_power": 3,
+    "max_power": 5000,
+    "card_postion": 9
+  }
+]

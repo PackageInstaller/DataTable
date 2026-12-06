@@ -1,0 +1,28 @@
+public enum ArmySoldier
+{
+	BlockUnit = -4,
+	AttackableDecoration = -3,
+	Undefined = -1,
+	LandTanks = 0,
+	LandCar = 1,
+	LandSelfGun = 2,
+	LandAntiAirGun = 3,
+	RepairVehicle = 4,
+	AirFighter = 5,
+	AirAttacker = 6,
+	AirBomber = 7,
+	AirSpecialUnit = 8,
+	SeaDestroyer = 9,
+	SeaCruiser = 10,
+	SeaBattleship = 11,
+	SeaCarrier = 12,
+	SeaSubmarine = 13,
+	SeaSpecialShip = 14,
+	LandSpecialUnit = 15,
+	CommandVehicle = 16,
+	Barbette = 17,
+	Commander = 18,
+	AirTransport = 19,
+	TerrainVehicle = 20,
+	Humanoid = 21
+}

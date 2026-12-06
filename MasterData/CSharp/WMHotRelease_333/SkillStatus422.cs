@@ -1,0 +1,36 @@
+public class SkillStatus422 : BaseSkillStatus
+{
+	private int _targetSillId = 10017;
+
+	public override void InitStatus(BaseUnitCtrl attacker, BaseUnitCtrl target, MapGridItemCtrl gridTarget, StatusData statusData, SkillStatusInfo statusInfo)
+	{
+		base.InitStatus(attacker, target, gridTarget, statusData, statusInfo);
+		_targetSillId = int.Parse(_statusInfo.ParamArr[0]);
+		InitEventListenerInfo(85, OnAfterActedAddBuff, this);
+	}
+
+	public override void Execute(PerformData performData)
+	{
+		base.Execute(performData);
+		AddEventListener(performData, 85);
+	}
+
+	public override void OnDisable(PerformData performData)
+	{
+		base.OnDisable(performData);
+		RemoveEventListener(performData, 85);
+	}
+
+	public void OnAfterActedAddBuff(int id, IParam param)
+	{
+		BattleUnitActEndAddBuff battleUnitActEndAddBuff = param as BattleUnitActEndAddBuff;
+		if (battleUnitActEndAddBuff.Type == PerformProcessType.Skill && battleUnitActEndAddBuff.ProcessAttacker.model.dynamicId == Target.model.dynamicId)
+		{
+			SkillCheckParam skillCheckParam = battleUnitActEndAddBuff.CheckParm as SkillCheckParam;
+			if (skillCheckParam.SkillInfo.ID == _targetSillId)
+			{
+				RawAddBuffCommand.CreateAndExcute(battleUnitActEndAddBuff.PerformData, Target, skillCheckParam.SkillTargets.get_Item(0), _statusInfo.AppendStatus.get_Item(0));
+			}
+		}
+	}
+}

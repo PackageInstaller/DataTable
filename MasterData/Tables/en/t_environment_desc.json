@@ -1,0 +1,142 @@
+[
+  {
+    "key": 0,
+    "type": 1,
+    "id": 0,
+    "name": "Normal",
+    "desc": "None, normal situation"
+  },
+  {
+    "key": 1,
+    "type": 1,
+    "id": 1,
+    "name": "Clear Day",
+    "desc": "Clear Day"
+  },
+  {
+    "key": 2,
+    "type": 1,
+    "id": 2,
+    "name": "Rain",
+    "desc": "Rain"
+  },
+  {
+    "key": 3,
+    "type": 1,
+    "id": 3,
+    "name": "Rainstorm",
+    "desc": "Rainstorm"
+  },
+  {
+    "key": 4,
+    "type": 1,
+    "id": 4,
+    "name": "Snow",
+    "desc": "Snow"
+  },
+  {
+    "key": 5,
+    "type": 1,
+    "id": 5,
+    "name": "",
+    "desc": ""
+  },
+  {
+    "key": 6,
+    "type": 1,
+    "id": 6,
+    "name": "Sandstorm",
+    "desc": "The movement of ground units <color=#dc4e07>-1</color>, the movement of air units <color=#dc4e07>-2</color>, and the fire range of all units <color=#dc4e07>-1</color>."
+  },
+  {
+    "key": 7,
+    "type": 2,
+    "id": 0,
+    "name": "Polar Climate",
+    "desc": "When a unit ends its action in this environment, it will be added with <color=#dc4e07>1</color> layer of the <color=#0080ff>Cold</color> status, and will receive <color=#dc4e07>2%</color> of the total durability and Mass Shield frostbite for each layer. When the unit reaches <color=#dc4e07>5</color> layers, it will immediately receive <color=#dc4e07>1</color> double frostbite when attacked, and then all <color=#0080ff>Cold</color> layers will be removed."
+  },
+  {
+    "key": 8,
+    "type": 2,
+    "id": 1,
+    "name": "Temperate Climate",
+    "desc": "Temperate Climate"
+  },
+  {
+    "key": 9,
+    "type": 2,
+    "id": 2,
+    "name": "Tropical Climate",
+    "desc": "When a unit ends its action in this environment, it will be randomly added with <color=#dc4e07>1-2</color> layers of the <color=#0080ff>Heat</color> status. When the maximum <color=#dc4e07>6</color> layers are added, the <color=#0080ff>Stunned</color> status will be triggered, which lasts for <color=#dc4e07>1</color> turn."
+  },
+  {
+    "key": 10,
+    "type": 3,
+    "id": 0,
+    "name": "Plain",
+    "desc": "Plain"
+  },
+  {
+    "key": 11,
+    "type": 3,
+    "id": 1,
+    "name": "Mountains",
+    "desc": "Mountains"
+  },
+  {
+    "key": 12,
+    "type": 3,
+    "id": 2,
+    "name": "Forest",
+    "desc": "Forest"
+  },
+  {
+    "key": 13,
+    "type": 3,
+    "id": 3,
+    "name": "Desert",
+    "desc": "Desert"
+  },
+  {
+    "key": 14,
+    "type": 3,
+    "id": 4,
+    "name": "Muddy",
+    "desc": "Muddy"
+  },
+  {
+    "key": 15,
+    "type": 3,
+    "id": 5,
+    "name": "Ocean",
+    "desc": "Ocean"
+  },
+  {
+    "key": 16,
+    "type": 3,
+    "id": 6,
+    "name": "Sky",
+    "desc": "Sky"
+  },
+  {
+    "key": 17,
+    "type": 4,
+    "id": 0,
+    "name": "Day",
+    "desc": "Day"
+  },
+  {
+    "key": 18,
+    "type": 4,
+    "id": 1,
+    "name": "Night",
+    "desc": "Night"
+  },
+  {
+    "key": 19,
+    "type": 4,
+    "id": 2,
+    "name": "Late Night",
+    "desc": "There is a <color=#dc4e07>10%-30%</color> chance of missing the target when attacking, and the field of view <color=#dc4e07>-2</color>."
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "atlas_name": "角色培養",
+    "guide_image": "ui-yd-jspy6;ui-yd-jspy7;ui-yd-jspy10",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jspy6"
+  },
+  {
+    "key": 9,
+    "id": 2,
+    "atlas_name": "角色訓練",
+    "guide_image": "ui-yd-jspy1;ui-yd-jspy1-1",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jspy1"
+  },
+  {
+    "key": 12,
+    "id": 3,
+    "atlas_name": "關於強化",
+    "guide_image": "ui-yd-jspy2;ui-yd-jspy2-2",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jspy2"
+  },
+  {
+    "key": 14,
+    "id": 4,
+    "atlas_name": "關於潛能",
+    "guide_image": "ui-yd-jspy4;ui-yd-jspy5",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jspy4"
+  },
+  {
+    "key": 15,
+    "id": 5,
+    "atlas_name": "關於技能",
+    "guide_image": "ui-yd-jspy3;ui-yd-jspy8",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jspy3"
+  },
+  {
+    "key": 18,
+    "id": 6,
+    "atlas_name": "更換副官",
+    "guide_image": "ui-yd-ghfg",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-ghfg"
+  },
+  {
+    "key": 22,
+    "id": 7,
+    "atlas_name": "成就",
+    "guide_image": "ui-yd-chengjiu",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-chengjiu"
+  },
+  {
+    "key": 24,
+    "id": 8,
+    "atlas_name": "好友",
+    "guide_image": "ui-yd-haoyou",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-haoyou"
+  },
+  {
+    "key": 32,
+    "id": 9,
+    "atlas_name": "基本操作",
+    "guide_image": "ui-yd-jj-jbcz1;ui-yd-jj-jbcz2;ui-yd-jj-jbcz3;ui-yd-jj-jbcz4;ui-yd-jj-jbcz5;ui-yd-jj-jbcz6;ui-yd-jj-jbcz7;ui-yd-jj-jbcz8",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jj-jbcz1"
+  },
+  {
+    "key": 35,
+    "id": 10,
+    "atlas_name": "運輸平台",
+    "guide_image": "ui-yd-jj-yspt1;ui-yd-jj-yspt2;ui-yd-jj-yspt3",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jj-yspt1"
+  },
+  {
+    "key": 39,
+    "id": 11,
+    "atlas_name": "更換服裝",
+    "guide_image": "ui-yd-ghpf",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-ghpf"
+  },
+  {
+    "key": 40,
+    "id": 12,
+    "atlas_name": "首頁",
+    "guide_image": "ui-yd-syfc",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-syfc"
+  },
+  {
+    "key": 41,
+    "id": 13,
+    "atlas_name": "排班中心",
+    "guide_image": "ui-yd-jj-pbzx1;ui-yd-jj-pbzx2;ui-yd-jj-pbzx3;ui-yd-jj-pbzx4;ui-yd-jj-pbzx5",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-jj-pbzx1"
+  },
+  {
+    "key": 42,
+    "id": 14,
+    "atlas_name": "戰鬥基本操作",
+    "guide_image": "ui-yd-zd-jbcz1;ui-yd-zd-jbcz2;ui-yd-zd-jbcz3;ui-yd-zd-jbcz4;ui-yd-zd-jbcz5;ui-yd-zd-jbcz6;ui-yd-zd-jbcz7;ui-yd-zd-jbcz8;ui-yd-zd-jbcz9;ui-yd-zd-jbcz10;ui-yd-zd-jbcz11",
+    "stage_unlock_param": "1;1;2;010101",
+    "stage_first_img": "ui-yd-zd-jbcz4"
+  },
+  {
+    "key": 43,
+    "id": 15,
+    "atlas_name": "戰場與加速",
+    "guide_image": "ui-yd-zd-zcyjs2;ui-yd-zd-zcyjs1",
+    "stage_unlock_param": "1;1;2;010102",
+    "stage_first_img": "ui-yd-zd-zcyjs2"
+  },
+  {
+    "key": 44,
+    "id": 16,
+    "atlas_name": "關於驅逐戰車",
+    "guide_image": "ui-yd-zd-gyjjc1;ui-yd-zd-gyjjc2",
+    "stage_unlock_param": "1;1;2;010103",
+    "stage_first_img": "ui-yd-zd-gyjjc1"
+  },
+  {
+    "key": 45,
+    "id": 17,
+    "atlas_name": "關於援護",
+    "guide_image": "ui-yd-zd-gyyh1;ui-yd-zd-gyyh2",
+    "stage_unlock_param": "1;1;2;010201",
+    "stage_first_img": "ui-yd-zd-gyyh1"
+  },
+  {
+    "key": 46,
+    "id": 18,
+    "atlas_name": "關於轟炸機",
+    "guide_image": "ui-yd-zd-gyjd3#ui-yd-zd-xhyhz1;ui-yd-zd-xhyhz2;ui-yd-zd-xhyhz3",
+    "stage_unlock_param": "1;1;2;020101#2;1;2;020202",
+    "stage_first_img": "ui-yd-zd-gyjd3#ui-yd-zd-xhyhz1"
+  },
+  {
+    "key": 47,
+    "id": 19,
+    "atlas_name": "關於機動",
+    "guide_image": "ui-yd-zd-gyjd1;ui-yd-zd-gyjd2",
+    "stage_unlock_param": "1;1;2;020102",
+    "stage_first_img": "ui-yd-zd-gyjd1"
+  },
+  {
+    "key": 48,
+    "id": 20,
+    "atlas_name": "關於攻擊機",
+    "guide_image": "ui-yd-zd-gygjj1;ui-yd-zd-gygjj2",
+    "stage_unlock_param": "1;1;2;020201",
+    "stage_first_img": "ui-yd-zd-gygjj1"
+  },
+  {
+    "key": 60,
+    "id": 21,
+    "atlas_name": "掃蕩",
+    "guide_image": "ui-yd-saodang",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-saodang"
+  },
+  {
+    "key": 64,
+    "id": 22,
+    "atlas_name": "支援角色",
+    "guide_image": "ui-yd-zyjs1;ui-yd-zyjs2;ui-yd-zyjs3",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-zyjs1"
+  },
+  {
+    "key": 65,
+    "id": 23,
+    "atlas_name": "關於戰場",
+    "guide_image": "ui-yd-zd-gyzc1#ui-yd-zd-gyzc2#ui-yd-zd-gyzc3#ui-yd-zd-gyzc4#ui-yd-zd-gyzc5;ui-yd-zd-gyzc6#ui-yd-zd-gyzc7#ui-yd-zd-gyzc8#ui-yd-zd-gyzc9#ui-yd-zd-gyzc10#ui-yd-zd-gyzc11#ui-yd-zd-gyjln#ui-yd-zd-gywtzh",
+    "stage_unlock_param": "1;1;2;010203#2;1;2;010301#3;1;2;010302#4;1;2;010303#5;1;2;010502#6;1;2;010503#7;1;2;010702#8;1;2;010803#9;1;2;010901#10;1;2;010903#11;4;5;4041601#12;4;5;4041603",
+    "stage_first_img": "ui-yd-zd-gyzc1#ui-yd-zd-gyzc2#ui-yd-zd-gyzc3#ui-yd-zd-gyzc4#ui-yd-zd-gyzc5#ui-yd-zd-gyzc7#ui-yd-zd-gyzc8#ui-yd-zd-gyzc9#ui-yd-zd-gyzc10#ui-yd-zd-gyzc11#ui-yd-zd-gyjln#ui-yd-zd-gywtzh"
+  },
+  {
+    "key": 66,
+    "id": 24,
+    "atlas_name": "關於戰鬥機",
+    "guide_image": "ui-yd-zd-gyzxggj1",
+    "stage_unlock_param": "1;1;2;020601",
+    "stage_first_img": "ui-yd-zd-gyzxggj1"
+  },
+  {
+    "key": 67,
+    "id": 25,
+    "atlas_name": "關於首領",
+    "guide_image": "gysl1;gysl2;gysl3#gysl4",
+    "stage_unlock_param": "1;1;2;010601#2;1;2;010903",
+    "stage_first_img": "gysl1#gysl4"
+  },
+  {
+    "key": 68,
+    "id": 26,
+    "atlas_name": "首領挑戰",
+    "guide_image": "ui-yd-zysltz1;ui-yd-zysltz2;ui-yd-zysltz3;ui-yd-zysltz4",
+    "stage_unlock_param": "",
+    "stage_first_img": "ui-yd-zysltz1"
+  },
+  {
+    "key": 69,
+    "id": 27,
+    "atlas_name": "關於戰爭迷霧",
+    "guide_image": "ui-yd-zd-zzmw1;ui-yd-zd-zzmw2;ui-yd-zd-zzmw3#ui-yd-zd-zzmw4",
+    "stage_unlock_param": "1;14;1;4030101#2;14;1;4030102",
+    "stage_first_img": "ui-yd-zd-zzmw1#ui-yd-zd-zzmw4"
+  },
+  {
+    "key": 70,
+    "id": 28,
+    "atlas_name": "關於雲層",
+    "guide_image": "ui-zd-gyyc-yc1",
+    "stage_unlock_param": "1;4;2;4020301",
+    "stage_first_img": "ui-zd-gyyc-yc1"
+  },
+  {
+    "key": 71,
+    "id": 29,
+    "atlas_name": "決戰技充能規則",
+    "guide_image": "ui-yd-zd-jbcz12",
+    "stage_unlock_param": "1;1;2;010101",
+    "stage_first_img": "ui-yd-zd-jbcz12"
+  }
+]

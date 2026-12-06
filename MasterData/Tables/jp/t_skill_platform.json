@@ -1,0 +1,65 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "体質強化",
+    "desc": "宿舎で休むとき、体力の回復時間が<color=#dc4e07>1</color>分減少する",
+    "platform_type": "4",
+    "skill_type": 1,
+    "skill_param": "1"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "リーダーシップ",
+    "desc": "管制センターで勤務するとき、体力の消耗が<color=#dc4e07>20％</color>軽減する",
+    "platform_type": "1",
+    "skill_type": 2,
+    "skill_param": "1;20"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "電気工事士",
+    "desc": "電力所で勤務するとき、体力の消耗が<color=#dc4e07>20％</color>軽減する",
+    "platform_type": "3",
+    "skill_type": 2,
+    "skill_param": "3;20"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "採掘者",
+    "desc": "採掘場で勤務するとき、体力の消耗が<color=#dc4e07>20％</color>軽減する",
+    "platform_type": "2",
+    "skill_type": 2,
+    "skill_param": "2;20"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "航海士",
+    "desc": "原油、石油製品の取引にかかる時間が<color=#dc4e07>10％</color>短縮する",
+    "platform_type": "6",
+    "skill_type": 3,
+    "skill_param": "6;10"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "交渉専門家",
+    "desc": "原油、石油製品の取引から得られる国連コインの収入が<color=#dc4e07>10％</color>増加する",
+    "platform_type": "6",
+    "skill_type": 4,
+    "skill_param": "6;4001;10"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "技術士",
+    "desc": "電力所で勤務するとき、1分間あたりの発電量が<color=#dc4e07>0.2</color>点増加する",
+    "platform_type": "3",
+    "skill_type": 5,
+    "skill_param": "0.2"
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "key": 0,
+    "soldier_id": 0,
+    "soldier_name": "坦克",
+    "line_priorities": "DX84#DX85#DX86",
+    "armytype_priorities": "1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 1,
+    "soldier_id": 1,
+    "soldier_name": "歼击车",
+    "line_priorities": "DX84;DX85#DX86",
+    "armytype_priorities": "1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 2,
+    "soldier_id": 2,
+    "soldier_name": "自行火炮",
+    "line_priorities": "DX84;DX85;DX86",
+    "armytype_priorities": "1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 3,
+    "soldier_id": 3,
+    "soldier_name": "防空车",
+    "line_priorities": "DX84#DX85#DX86",
+    "armytype_priorities": "2#1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 4,
+    "soldier_id": 4,
+    "soldier_name": "维修车",
+    "line_priorities": "DX84;DX85;DX86",
+    "armytype_priorities": "1",
+    "attack_enemy": 1
+  },
+  {
+    "key": 5,
+    "soldier_id": 5,
+    "soldier_name": "战斗机",
+    "line_priorities": "DX84#DX85#DX86",
+    "armytype_priorities": "2#1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 6,
+    "soldier_id": 6,
+    "soldier_name": "攻击机",
+    "line_priorities": "DX84#DX85#DX86",
+    "armytype_priorities": "1#2",
+    "attack_enemy": 0
+  },
+  {
+    "key": 7,
+    "soldier_id": 7,
+    "soldier_name": "轰炸机",
+    "line_priorities": "DX84;DX85;DX86",
+    "armytype_priorities": "1",
+    "attack_enemy": 0
+  },
+  {
+    "key": 8,
+    "soldier_id": 8,
+    "soldier_name": "特殊空中单位",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 9,
+    "soldier_id": 9,
+    "soldier_name": "驱逐舰",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 10,
+    "soldier_id": 10,
+    "soldier_name": "巡航舰",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 11,
+    "soldier_id": 11,
+    "soldier_name": "战列舰",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 12,
+    "soldier_id": 12,
+    "soldier_name": "航母",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 13,
+    "soldier_id": 13,
+    "soldier_name": "潜艇",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 14,
+    "soldier_id": 14,
+    "soldier_name": "特殊舰艇",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 15,
+    "soldier_id": 15,
+    "soldier_name": "特殊地面单位",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 16,
+    "soldier_id": 16,
+    "soldier_name": "指挥车",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 17,
+    "soldier_id": 17,
+    "soldier_name": "炮台",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 18,
+    "soldier_id": 18,
+    "soldier_name": "司令官",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 19,
+    "soldier_id": 19,
+    "soldier_name": "运输机",
+    "line_priorities": "DX84;DX85;DX86",
+    "armytype_priorities": "1;2",
+    "attack_enemy": 1
+  },
+  {
+    "key": 20,
+    "soldier_id": 20,
+    "soldier_name": "地形车（肉鸽模式里的）",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  },
+  {
+    "key": 21,
+    "soldier_id": 21,
+    "soldier_name": "人形单位",
+    "line_priorities": "",
+    "armytype_priorities": "",
+    "attack_enemy": 0
+  }
+]

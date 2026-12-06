@@ -1,0 +1,178 @@
+[
+  {
+    "key": "0",
+    "id": "1",
+    "desc": "完成教程【攻击范围】",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001001",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001001"
+  },
+  {
+    "key": "1",
+    "id": "2",
+    "desc": "击破1个障碍",
+    "active_on_create": "1",
+    "condition_type": 40,
+    "param": "1",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001002"
+  },
+  {
+    "key": "2",
+    "id": "3",
+    "desc": "完成教程【决战技 充能】所有内容",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0001005,0001006",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_1_0001005;8_1_0001006"
+  },
+  {
+    "key": "3",
+    "id": "4",
+    "desc": "累计使用3次【加速】",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20094",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002002;8_2_0002001"
+  },
+  {
+    "key": "4",
+    "id": "5",
+    "desc": "使用【连携】击破1名敌人",
+    "active_on_create": "1",
+    "condition_type": 44,
+    "param": "1",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002004"
+  },
+  {
+    "key": "5",
+    "id": "6",
+    "desc": "使用【援护】抵挡3次伤害",
+    "active_on_create": "1",
+    "condition_type": 45,
+    "param": "3",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002006;8_2_0002005"
+  },
+  {
+    "key": "6",
+    "id": "7",
+    "desc": "无伤完成【歼击车 射程】所有内容",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "1;0002007,0002008",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002008;8_2_0002007"
+  },
+  {
+    "key": "7",
+    "id": "8",
+    "desc": "完成教程【歼击车 警戒】",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002009",
+    "award": "3-3003-10;2-1063-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002009"
+  },
+  {
+    "key": "8",
+    "id": "9",
+    "desc": "完成教程【歼击车 伏击2】",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002011",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002011"
+  },
+  {
+    "key": "9",
+    "id": "10",
+    "desc": "累计击破10名敌人或障碍物",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "10",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_2;8_3"
+  },
+  {
+    "key": "10",
+    "id": "11",
+    "desc": "完成教程【防空车 警戒2】",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0002015",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002015"
+  },
+  {
+    "key": "11",
+    "id": "12",
+    "desc": "维修车存活并完成相关教程",
+    "active_on_create": "1",
+    "condition_type": 42,
+    "param": "3;1018",
+    "award": "3-3003-10;9-9001-1",
+    "active_mission": "-1",
+    "goto_param": "8_2_0002018;8_2_0002017;8_2_0002016"
+  },
+  {
+    "key": "12",
+    "id": "13",
+    "desc": "累计击破15名敌人或障碍物",
+    "active_on_create": "1",
+    "condition_type": 39,
+    "param": "15",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3;8_2;8_1"
+  },
+  {
+    "key": "13",
+    "id": "14",
+    "desc": "使用【截击】3次",
+    "active_on_create": "1",
+    "condition_type": 43,
+    "param": "3;20108",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003004;8_3_0003003"
+  },
+  {
+    "key": "14",
+    "id": "15",
+    "desc": "触发【强击】额外移动3次",
+    "active_on_create": "1",
+    "condition_type": 46,
+    "param": "3;101",
+    "award": "3-3003-10;3-3002-15",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003006;8_3_0003005"
+  },
+  {
+    "key": "15",
+    "id": "16",
+    "desc": "完成教程【轰炸机 巡航】",
+    "active_on_create": "1",
+    "condition_type": 38,
+    "param": "0;0003009",
+    "award": "3-3003-15;5-5002-1",
+    "active_mission": "-1",
+    "goto_param": "8_3_0003009"
+  }
+]

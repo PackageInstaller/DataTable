@@ -1,0 +1,74 @@
+[
+  {
+    "key": 0,
+    "id": 0,
+    "order": 1,
+    "shop_name": "Recommendations",
+    "icon_selected": "ui-cg-tjsp",
+    "icon_unselected": "ui-cg-tjsp",
+    "subtitle_name": "RECOMMEND",
+    "tabs": "16;1",
+    "prefab_path": "ScenePrefabs/Shop/RecommendGoods/RecommendGoods",
+    "isHide": "0"
+  },
+  {
+    "key": 1,
+    "id": 1,
+    "order": 5,
+    "shop_name": "Antimatter",
+    "icon_selected": "ui-cg-fwztbgl",
+    "icon_unselected": "ui-cg-fwztbzc",
+    "subtitle_name": "EXCHANGE",
+    "tabs": "4",
+    "prefab_path": "ScenePrefabs/Shop/AntimatterExchange/AntimatterExchange",
+    "isHide": "0"
+  },
+  {
+    "key": 2,
+    "id": 2,
+    "order": 2,
+    "shop_name": "Packs",
+    "icon_selected": "ui-cg-zhlbtbgl",
+    "icon_unselected": "ui-cg-zhlbtbzc",
+    "subtitle_name": "PACK",
+    "tabs": "17;13;18",
+    "prefab_path": "ScenePrefabs/Shop/GiftBag/GiftBagDialog",
+    "isHide": "0"
+  },
+  {
+    "key": 3,
+    "id": 3,
+    "order": 3,
+    "shop_name": "Outfits",
+    "icon_selected": "ui-cg-sszgtbgl",
+    "icon_unselected": "ui-cg-sszgtbzc",
+    "subtitle_name": "FASHION STORE",
+    "tabs": "32",
+    "prefab_path": "ScenePrefabs/Shop/SkinShop/SkinShopDialog",
+    "isHide": "0"
+  },
+  {
+    "key": 4,
+    "id": 4,
+    "order": 4,
+    "shop_name": "Medals",
+    "icon_selected": "ui-cg-jnzgl",
+    "icon_unselected": "ui-cg-jnzzc",
+    "subtitle_name": "BADGE REDEMPTION",
+    "tabs": "30;31",
+    "prefab_path": "ScenePrefabs/Shop/BadgeExchange/BadgeExchange",
+    "isHide": "0"
+  },
+  {
+    "key": 5,
+    "id": 5,
+    "order": 5,
+    "shop_name": "Set",
+    "icon_selected": "ui-cg-tj-icon1",
+    "icon_unselected": "ui-cg-tj-icon2",
+    "subtitle_name": "KIT EXCHANGE",
+    "tabs": "33",
+    "prefab_path": "ScenePrefabs/Shop/KitSellExchange/KitSellExchange",
+    "isHide": "1"
+  }
+]

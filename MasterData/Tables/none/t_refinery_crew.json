@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "cost_res": "5-5004-200",
+    "refinery_production": "5-5007-150",
+    "product_time": 360,
+    "cost_power": 130,
+    "unlock_lv": 1
+  },
+  {
+    "id": 2,
+    "cost_res": "5-5004-200;8-8988-1",
+    "refinery_production": "5-5005-50",
+    "product_time": 180,
+    "cost_power": 150,
+    "unlock_lv": 2
+  },
+  {
+    "id": 3,
+    "cost_res": "5-5004-200;5-5007-150;8-8989-1",
+    "refinery_production": "5-5002-1",
+    "product_time": 1200,
+    "cost_power": 200,
+    "unlock_lv": 3
+  },
+  {
+    "id": 4,
+    "cost_res": "5-5004-200;5-5007-150;8-8988-2",
+    "refinery_production": "4-4001-55000",
+    "product_time": 360,
+    "cost_power": 100,
+    "unlock_lv": 5
+  }
+]

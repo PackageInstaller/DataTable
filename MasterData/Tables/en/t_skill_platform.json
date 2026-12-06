@@ -1,0 +1,65 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "Bodybuilder",
+    "desc": "When resting on the Dormitory Platform, the Morale recovery time is reduced by <color=#dc4e07>1</color> minute per point.",
+    "platform_type": "4",
+    "skill_type": 1,
+    "skill_param": "1"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "Manager",
+    "desc": "When on duty at the Control Platform, the Morale consumption is reduced by <color=#dc4e07>20%</color>.",
+    "platform_type": "1",
+    "skill_type": 2,
+    "skill_param": "1;20"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "Electrician",
+    "desc": "When on duty at the Power Platform, the Morale consumption is reduced by <color=#dc4e07>20%</color>.",
+    "platform_type": "3",
+    "skill_type": 2,
+    "skill_param": "3;20"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "Miner",
+    "desc": "When on duty at the Mining Platform, the Morale consumption is reduced by <color=#dc4e07>20%</color>.",
+    "platform_type": "2",
+    "skill_type": 2,
+    "skill_param": "2;20"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "Navigator",
+    "desc": "The time required for Crude Oil Trade and Refined Oil Trade is reduced by <color=#dc4e07>10%</color>.",
+    "platform_type": "6",
+    "skill_type": 3,
+    "skill_param": "6;10"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "Negotiator",
+    "desc": "The Nation Coins earned from Crude Oil Trade and Refined Oil Trade are increased by <color=#dc4e07>10%</color>.",
+    "platform_type": "6",
+    "skill_type": 4,
+    "skill_param": "6;4001;10"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "Engineer",
+    "desc": "When on duty at the Power Platform, the power generation per minute is increased by <color=#dc4e07>0.2</color> points.",
+    "platform_type": "3",
+    "skill_type": 5,
+    "skill_param": "0.2"
+  }
+]

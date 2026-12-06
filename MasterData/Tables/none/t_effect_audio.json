@@ -1,0 +1,5224 @@
+[
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "c_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "c_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "c_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "c_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "c_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "c_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "c_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "c_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_In",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_In3",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_fire",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_littleBoom_In2_red",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "通用绑定",
+    "effect": "VFX_mijiBoom",
+    "audio": "c_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1001,
+    "idname": "VK4501H",
+    "effect": "VK4501_atk1_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1001,
+    "idname": "VK4501H",
+    "effect": "VK4501_skill01_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1001,
+    "idname": "VK4501H",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1001,
+    "idname": "VK4501H",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1001,
+    "idname": "VK4501H",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1002,
+    "idname": "He112B",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1002,
+    "idname": "He112B",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1002,
+    "idname": "He112B",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1003,
+    "idname": "M16",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1003,
+    "idname": "M16",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1004,
+    "idname": "BT5",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1004,
+    "idname": "BT5",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1004,
+    "idname": "BT5",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1004,
+    "idname": "BT5",
+    "effect": "VFX_ju4",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1005,
+    "idname": "SU76",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1005,
+    "idname": "SU76",
+    "effect": "VFX_qushe_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1005,
+    "idname": "SU76",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1006,
+    "idname": "MK1",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1006,
+    "idname": "MK1",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1006,
+    "idname": "MK1",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1008,
+    "idname": "JU88",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1008,
+    "idname": "JU88",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1008,
+    "idname": "JU88",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1008,
+    "idname": "JU88",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1011,
+    "idname": "ba88",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1011,
+    "idname": "ba88",
+    "effect": "VFX_littleBoom_In",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1011,
+    "idname": "ba88",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1011,
+    "idname": "ba88",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1016,
+    "idname": "M3Lee",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1016,
+    "idname": "M3Lee",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1017,
+    "idname": "F6F",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1017,
+    "idname": "F6F",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1017,
+    "idname": "F6F",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1017,
+    "idname": "F6F",
+    "effect": "VFX_ju5",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1018,
+    "idname": "huishouche",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1019,
+    "idname": "huixiong",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1019,
+    "idname": "huixiong",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1019,
+    "idname": "huixiong",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1019,
+    "idname": "huixiong",
+    "effect": "VFX_ju4",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1020,
+    "idname": "T50",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1020,
+    "idname": "T50",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1021,
+    "idname": "panxing",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1021,
+    "idname": "panxing",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1022,
+    "idname": "lankaisite",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1022,
+    "idname": "lankaisite",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "88pao_atk01_hit_01",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "88pao_atk01_hit_02",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "88pao_skill01_hit_01",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1023,
+    "idname": "88pao",
+    "effect": "88pao_skill01_hit_02",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1024,
+    "idname": "xuanfeng",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1024,
+    "idname": "xuanfeng",
+    "effect": "VFX_jipao_L_hurtRed",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1024,
+    "idname": "xuanfeng",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1024,
+    "idname": "xuanfeng",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1024,
+    "idname": "xuanfeng",
+    "effect": "VFX_fangkong_hurt_S2",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1026,
+    "idname": "97jian",
+    "effect": "VFX_littleBoom_In",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1026,
+    "idname": "97jian",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1026,
+    "idname": "97jian",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1026,
+    "idname": "97jian",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1027,
+    "idname": "ARL44",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1027,
+    "idname": "ARL44",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1028,
+    "idname": "ARLV39",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1028,
+    "idname": "ARLV39",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1029,
+    "idname": "Me410",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1029,
+    "idname": "Me410",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1029,
+    "idname": "Me410",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1029,
+    "idname": "Me410",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1030,
+    "idname": "sangdelan",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1030,
+    "idname": "sangdelan",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1031,
+    "idname": "T34",
+    "effect": "VFX_ju8",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1032,
+    "idname": "pe2",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1032,
+    "idname": "pe2",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_howitzer_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1032,
+    "idname": "pe2",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1033,
+    "idname": "P630",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1033,
+    "idname": "P630",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1033,
+    "idname": "P630",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1033,
+    "idname": "P630",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1034,
+    "idname": "IL2",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1035,
+    "idname": "t70",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1035,
+    "idname": "t70",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1035,
+    "idname": "t70",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1035,
+    "idname": "t70",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1036,
+    "idname": "T90",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1036,
+    "idname": "T90",
+    "effect": "VFX_jipao_L_hurtRed",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1037,
+    "idname": "zsu29",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1037,
+    "idname": "zsu29",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1037,
+    "idname": "zsu29",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1038,
+    "idname": "weixiu",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1039,
+    "idname": "baifuzhang",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1039,
+    "idname": "baifuzhang",
+    "effect": "baifuzhang_atk01_hit",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1039,
+    "idname": "baifuzhang",
+    "effect": "baifuzhang_skill01_hit",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1039,
+    "idname": "baifuzhang",
+    "effect": "baifuzhang_skill02_hit",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1039,
+    "idname": "baifuzhang",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_littleBoom_fire",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_mijiBoom",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_bigBoom",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1040,
+    "idname": "wenshi",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1041,
+    "idname": "T1E1",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1041,
+    "idname": "T1E1",
+    "effect": "VFX_ju5",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1042,
+    "idname": "4haotanke",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1042,
+    "idname": "4haotanke",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1042,
+    "idname": "4haotanke",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1043,
+    "idname": "Bf110",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1043,
+    "idname": "Bf110",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1043,
+    "idname": "Bf110",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1044,
+    "idname": "p47",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1044,
+    "idname": "p47",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1044,
+    "idname": "p47",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1045,
+    "idname": "1haojianjiche",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1045,
+    "idname": "1haojianjiche",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1046,
+    "idname": "t35",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1046,
+    "idname": "t35",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1046,
+    "idname": "t35",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1046,
+    "idname": "t35",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1047,
+    "idname": "gongyangfangkong",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1047,
+    "idname": "gongyangfangkong",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1047,
+    "idname": "gongyangfangkong",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1048,
+    "idname": "sishi",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1048,
+    "idname": "sishi",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1048,
+    "idname": "sishi",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1049,
+    "idname": "situer",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1049,
+    "idname": "situer",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1050,
+    "idname": "zhansun",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1050,
+    "idname": "zhansun",
+    "effect": "VFX_zhansun_tanfan_hurt",
+    "audio": "p_imp_sword_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1050,
+    "idname": "zhansun",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1051,
+    "idname": "M4A1",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1051,
+    "idname": "M4A1",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1051,
+    "idname": "M4A1",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1051,
+    "idname": "M4A1",
+    "effect": "VFX_ju4",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1052,
+    "idname": "yinghuochong",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1052,
+    "idname": "yinghuochong",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1052,
+    "idname": "yinghuochong",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1054,
+    "idname": "a26",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1054,
+    "idname": "a26",
+    "effect": "VFX_littleBoom_fire",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1054,
+    "idname": "a26",
+    "effect": "A26_skill01_hit_02",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1054,
+    "idname": "a26",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1056,
+    "idname": "lingshi",
+    "effect": "VFX_slash_S_hurt",
+    "audio": "p_imp_sword_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1058,
+    "idname": "liefeng",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_sword_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1059,
+    "idname": "kv2",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1059,
+    "idname": "kv2",
+    "effect": "KV2_atk01_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1059,
+    "idname": "kv2",
+    "effect": "KV2_skill1_hit_02",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1059,
+    "idname": "kv2",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1060,
+    "idname": "walunding",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1060,
+    "idname": "walunding",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1060,
+    "idname": "walunding",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1061,
+    "idname": "changgongshou",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1061,
+    "idname": "changgongshou",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1061,
+    "idname": "changgongshou",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1062,
+    "idname": "gongyang",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1062,
+    "idname": "gongyang",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 1062,
+    "idname": "gongyang",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1063,
+    "idname": "LangHuan",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1063,
+    "idname": "LangHuan",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1063,
+    "idname": "LangHuan",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1064,
+    "idname": "situyate",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1064,
+    "idname": "situyate",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1065,
+    "idname": "xiafei",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1065,
+    "idname": "xiafei",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1065,
+    "idname": "xiafei",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1065,
+    "idname": "xiafei",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1066,
+    "idname": "heibaoD",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1066,
+    "idname": "heibaoD",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1066,
+    "idname": "heibaoD",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1068,
+    "idname": "ye2",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1068,
+    "idname": "ye2",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1068,
+    "idname": "ye2",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1069,
+    "idname": "penhuo",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1069,
+    "idname": "penhuo",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_lance_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1069,
+    "idname": "penhuo",
+    "effect": "VFX_impact3_1",
+    "audio": "p_imp_lance_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1069,
+    "idname": "penhuo",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1069,
+    "idname": "penhuo",
+    "effect": "VFX_penhuo_hurt",
+    "audio": "p_imp_howitzer_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1070,
+    "idname": "hufeng",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1070,
+    "idname": "hufeng",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1070,
+    "idname": "hufeng",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1071,
+    "idname": "xiniu",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1071,
+    "idname": "xiniu",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1072,
+    "idname": "huangchong",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1072,
+    "idname": "huangchong",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1072,
+    "idname": "huangchong",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1073,
+    "idname": "chang12li",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1073,
+    "idname": "chang12li",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1073,
+    "idname": "chang12li",
+    "effect": "VFX_jianshe_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1073,
+    "idname": "chang12li",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "diyumao_atk01_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "diyumao_skill01_hit_1",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "diyumao_skill01_hit_2",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1076,
+    "idname": "m18diyumao",
+    "effect": "diyumao_skill02_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1077,
+    "idname": "p51",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1077,
+    "idname": "p51",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1077,
+    "idname": "p51",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1077,
+    "idname": "p51",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1080,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1080,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1080,
+    "idname": "",
+    "effect": "VFX_slash_S_hurt",
+    "audio": "p_imp_lance_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1080,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1081,
+    "idname": "3haotanke",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1081,
+    "idname": "3haotanke",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1081,
+    "idname": "3haotanke",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1084,
+    "idname": "is2",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1084,
+    "idname": "is2",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1084,
+    "idname": "is2",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1084,
+    "idname": "is2",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1084,
+    "idname": "is2",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1085,
+    "idname": "jianyu",
+    "effect": "VFX_littleBoom_In",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1085,
+    "idname": "jianyu",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1087,
+    "idname": "b4",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1087,
+    "idname": "b4",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1087,
+    "idname": "b4",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1087,
+    "idname": "b4",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1089,
+    "idname": "madierda",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1089,
+    "idname": "madierda",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1089,
+    "idname": "madierda",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1090,
+    "idname": "sbd3",
+    "effect": "VFX_littleBoom_In",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1090,
+    "idname": "sbd3",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1090,
+    "idname": "sbd3",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1090,
+    "idname": "sbd3",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1090,
+    "idname": "sbd3",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1092,
+    "idname": "huilingdun",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1092,
+    "idname": "huilingdun",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1092,
+    "idname": "huilingdun",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1093,
+    "idname": "Me163",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1093,
+    "idname": "Me163",
+    "effect": "Me163_skill01_hit_01",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1095,
+    "idname": "c47",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1097,
+    "idname": "liebao",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1097,
+    "idname": "liebao",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1097,
+    "idname": "liebao",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1100,
+    "idname": "situka",
+    "effect": "VFX_littleBoom_In",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1100,
+    "idname": "situka",
+    "effect": "VFX_bigBoom2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1100,
+    "idname": "situka",
+    "effect": "VFX_littleBoom_In3_1",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1100,
+    "idname": "situka",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1100,
+    "idname": "situka",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1101,
+    "idname": "sp0001",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1101,
+    "idname": "sp0001",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1108,
+    "idname": "bf109",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1108,
+    "idname": "bf109",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1108,
+    "idname": "bf109",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1108,
+    "idname": "bf109",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1108,
+    "idname": "bf109",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1113,
+    "idname": "B1bis",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1113,
+    "idname": "B1bis",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1118,
+    "idname": "huangfeng",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1118,
+    "idname": "huangfeng",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1118,
+    "idname": "huangfeng",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1118,
+    "idname": "huangfeng",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurtRed",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt_L",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt_S2",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 1126,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1128,
+    "idname": "G55",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1128,
+    "idname": "G55",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1128,
+    "idname": "G55",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1133,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1133,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1133,
+    "idname": "",
+    "effect": "VFX_feidinan_L_hurt_b",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1133,
+    "idname": "",
+    "effect": "VFX_feidinan_M_hurt_b",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1138,
+    "idname": "",
+    "effect": "F8F_Atk_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1138,
+    "idname": "",
+    "effect": "F8F_Atk2_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1138,
+    "idname": "",
+    "effect": "F8F_skill1_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1138,
+    "idname": "",
+    "effect": "F8F_skill2_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1141,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1141,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1141,
+    "idname": "",
+    "effect": "VFX_59shiS1_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_59shiS1_call",
+    "audio": "p_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_59shiS1_pc_die",
+    "audio": "p_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1142,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": ""
+  },
+  {
+    "id": 1142,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1142,
+    "idname": "",
+    "effect": "VFX_kaqiusha_Boom",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1143,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1143,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1143,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1966,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1967,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1967,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1968,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1968,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1968,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1970,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_sp0040_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1971,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1972,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1973,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1973,
+    "idname": "",
+    "effect": "VFX_mijiBoomWhitTrail",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": "0.5"
+  },
+  {
+    "id": 1974,
+    "idname": "",
+    "effect": "VK4501_atk1_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1974,
+    "idname": "",
+    "effect": "VK4501_skill01_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1975,
+    "idname": "",
+    "effect": "VK4501_atk1_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1975,
+    "idname": "",
+    "effect": "VK4501_skill01_hit",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1979,
+    "idname": "SP0022",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1980,
+    "idname": "SP0017",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1981,
+    "idname": "SP0018",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1982,
+    "idname": "SP0019",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1983,
+    "idname": "SP0023",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1983,
+    "idname": "SP0023",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1983,
+    "idname": "SP0023",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 1988,
+    "idname": "SP0012",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1988,
+    "idname": "SP0012",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1990,
+    "idname": "SP0011",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1990,
+    "idname": "SP0011",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1991,
+    "idname": "SP0010",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1992,
+    "idname": "SP0009",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1993,
+    "idname": "SP0008",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1994,
+    "idname": "SP0006",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1996,
+    "idname": "88paoA",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 1997,
+    "idname": "huangchong1",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2017,
+    "idname": "SP0022",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2017,
+    "idname": "SP0022",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2024,
+    "idname": "SP0005",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2031,
+    "idname": "SP0021",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 2036,
+    "idname": "SP0020",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2036,
+    "idname": "SP0020",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2036,
+    "idname": "SP0020",
+    "effect": "VFX_antitank_grenade",
+    "audio": "p_imp_howitzer_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2036,
+    "idname": "SP0020",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2036,
+    "idname": "SP0020",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2044,
+    "idname": "SP0024",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2047,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_mg_oneshot_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2050,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2051,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2053,
+    "idname": "",
+    "effect": "VFX_zhaomingdan2",
+    "audio": "p_imp_FlashBomb_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2054,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2054,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "p_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2056,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2057,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2057,
+    "idname": "",
+    "effect": "VFX_pc_die",
+    "audio": "npc_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2059,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2059,
+    "idname": "",
+    "effect": "VFX_flame_gun_hurt_S",
+    "audio": "p_imp_ejector_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2059,
+    "idname": "",
+    "effect": "VFX_pc_die",
+    "audio": "npc_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2063,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2063,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2063,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2092,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_mg_oneshot_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2103,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2104,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "p_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2118,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2119,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_mg_oneshot_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2121,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "p_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2122,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2123,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "p_imp_rktmissle_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2133,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2133,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2133,
+    "idname": "",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2133,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 2133,
+    "idname": "",
+    "effect": "VFX_SP0058_Boom",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 2134,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10001,
+    "idname": "MON0001",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10002,
+    "idname": "MON0002",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10003,
+    "idname": "MON0003",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10004,
+    "idname": "MON0004",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10005,
+    "idname": "MON0005",
+    "effect": "VFX_flame_gun_hurt_S",
+    "audio": "e_imp_ejector_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10007,
+    "idname": "MON0007",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10008,
+    "idname": "MON0008",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10009,
+    "idname": "MON0009",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10010,
+    "idname": "MON0010",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10011,
+    "idname": "MON0011",
+    "effect": "VFX_littleBoom_In",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10011,
+    "idname": "MON0011",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10012,
+    "idname": "MON0012",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10012,
+    "idname": "MON0012",
+    "effect": "VFX_flame_gun_hurt",
+    "audio": "e_imp_ejector_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10013,
+    "idname": "MON0013",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10013,
+    "idname": "MON0013",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10014,
+    "idname": "MON0014",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10016,
+    "idname": "MON0016",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10017,
+    "idname": "MON0017",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10017,
+    "idname": "MON0017",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_rktmissle_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10018,
+    "idname": "MON0018",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10019,
+    "idname": "MON0019",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_howitzer_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10020,
+    "idname": "MON0020",
+    "effect": "VFX_littleBoom_In",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10020,
+    "idname": "MON0020",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10021,
+    "idname": "MON0021",
+    "effect": "VFX_littleBoom_In3",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10021,
+    "idname": "MON0021",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10021,
+    "idname": "MON0021",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10021,
+    "idname": "MON0021",
+    "effect": "VFX_flame_gun_hurt",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10022,
+    "idname": "11330101",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10022,
+    "idname": "11330101",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10023,
+    "idname": "11430101",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10023,
+    "idname": "11430101",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10025,
+    "idname": "MON0025",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 10025,
+    "idname": "MON0025",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 10025,
+    "idname": "MON0025",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10026,
+    "idname": "MON0026",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10027,
+    "idname": "MON0027",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10028,
+    "idname": "MON0028",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10029,
+    "idname": "MON0029",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10031,
+    "idname": "MON0031",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_howitzer_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10032,
+    "idname": "MON0032",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10035,
+    "idname": "MON0035",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10036,
+    "idname": "MON0036",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10037,
+    "idname": "MON0037",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10038,
+    "idname": "MON0038",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10039,
+    "idname": "MON0039",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_howitzer_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10039,
+    "idname": "MON0039",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_howitzer_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10039,
+    "idname": "MON0039",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_howitzer_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10040,
+    "idname": "MON0040",
+    "effect": "VFX_zibao_hurt2",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10040,
+    "idname": "MON0040",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10042,
+    "idname": "MON0042",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10044,
+    "idname": "MON0044",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10046,
+    "idname": "MON0046",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10047,
+    "idname": "MON0047",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10047,
+    "idname": "MON0047",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10049,
+    "idname": "MON0049",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10050,
+    "idname": "MON0050",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10050,
+    "idname": "MON0050",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10052,
+    "idname": "MON0052",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_howitzer_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10053,
+    "idname": "MON0053",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10055,
+    "idname": "MON0055",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10055,
+    "idname": "MON0055",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10056,
+    "idname": "MON0056",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10057,
+    "idname": "MON0057",
+    "effect": "VFX_mijiBoom",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10059,
+    "idname": "31010301",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10059,
+    "idname": "31010301",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10064,
+    "idname": "10130302",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10065,
+    "idname": "10210303",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10066,
+    "idname": "10310303",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10067,
+    "idname": "10410303",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10067,
+    "idname": "10410303",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10068,
+    "idname": "10120303",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10068,
+    "idname": "10120303",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10070,
+    "idname": "10110102",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10071,
+    "idname": "10120102",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10072,
+    "idname": "10220102",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10073,
+    "idname": "10130102",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10074,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10075,
+    "idname": "10230101",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10075,
+    "idname": "10230101",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10076,
+    "idname": "10420103",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10076,
+    "idname": "10420103",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10076,
+    "idname": "10420103",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10076,
+    "idname": "10420103",
+    "effect": "VFX_fangkong_hurt_S",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10077,
+    "idname": "10420102",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10077,
+    "idname": "10420102",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10077,
+    "idname": "10420102",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10077,
+    "idname": "10420102",
+    "effect": "VFX_fangkong_hurt_S",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10078,
+    "idname": "10110404",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10079,
+    "idname": "10320101",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10080,
+    "idname": "20610101",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10081,
+    "idname": "40210101",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10081,
+    "idname": "40210101",
+    "effect": "VFX_qushe_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10083,
+    "idname": "20730101",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10084,
+    "idname": "MON0034",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10085,
+    "idname": "11430101",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10085,
+    "idname": "11430101",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10086,
+    "idname": "11330101",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10086,
+    "idname": "11330101",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10087,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10088,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10089,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10089,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10089,
+    "idname": "",
+    "effect": "VFX_20630401_Boom",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10090,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10091,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10092,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10093,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10093,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10094,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10094,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10095,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10096,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10097,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10098,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10098,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10099,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10099,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10100,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10101,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10102,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10103,
+    "idname": "",
+    "effect": "VFX_flame_gun_hurt_S",
+    "audio": "e_imp_ejector_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10104,
+    "idname": "",
+    "effect": "VFX_flame_gun_hurt_S",
+    "audio": "e_imp_ejector_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10105,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10106,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10107,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10108,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10109,
+    "idname": "",
+    "effect": "",
+    "audio": "",
+    "delay": ""
+  },
+  {
+    "id": 10110,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10111,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10112,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10113,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10114,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10115,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10116,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10117,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10118,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10119,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10120,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10120,
+    "idname": "",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10120,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10121,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10122,
+    "idname": "",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10122,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10123,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10123,
+    "idname": "",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10124,
+    "idname": "",
+    "effect": "VFX_littleBoom_In4",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10124,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10125,
+    "idname": "",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10125,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10125,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10126,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10126,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10127,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10127,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt_S",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10128,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10128,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt_S",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10129,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10130,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10131,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10132,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10132,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10133,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10134,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10135,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10135,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10136,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10136,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt2",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10139,
+    "idname": "",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10139,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10139,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10142,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10144,
+    "idname": "",
+    "effect": "VFX_littleBoom_fire",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10144,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10146,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10147,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10147,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10148,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10149,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10149,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10150,
+    "idname": "",
+    "effect": "VFX_BL004_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10150,
+    "idname": "",
+    "effect": "VFX_ju5",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 10151,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10152,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10153,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 10154,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt_short",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60001,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60002,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60003,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60003,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60004,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60004,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurtRed",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60004,
+    "idname": "",
+    "effect": "VFX_fangkong_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60005,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60005,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60005,
+    "idname": "",
+    "effect": "VFX_mijiBoomWhitTrail",
+    "audio": "p_imp_clusterbomb_n_Play",
+    "delay": "0.5"
+  },
+  {
+    "id": 60006,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60007,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60008,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60009,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60010,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60011,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60012,
+    "idname": "",
+    "effect": "VFX_littleBoom_In",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60012,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60013,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": ""
+  },
+  {
+    "id": 60013,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": ""
+  },
+  {
+    "id": 60014,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60014,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_m_Play",
+    "delay": ""
+  },
+  {
+    "id": 60015,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60015,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60017,
+    "idname": "",
+    "effect": "VFX_BL002_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60017,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt3_red",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60018,
+    "idname": "",
+    "effect": "VFX_BL015_atk_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60018,
+    "idname": "",
+    "effect": "VFX_BL015_sk1_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60018,
+    "idname": "",
+    "effect": "VFX_BL015_atk_trail",
+    "audio": "e_whoosh_60018_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60018,
+    "idname": "",
+    "effect": "VFX_stun_up",
+    "audio": "skill_revive_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60019,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60019,
+    "idname": "",
+    "effect": "VFX_flame_gun_hurt",
+    "audio": "e_imp_ejector_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60019,
+    "idname": "",
+    "effect": "VFX_littleBoom_In2",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60021,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 60021,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 60025,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.3"
+  },
+  {
+    "id": 60025,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.3"
+  },
+  {
+    "id": 60027,
+    "idname": "",
+    "effect": "VFX_littleBoom_In",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60027,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60028,
+    "idname": "",
+    "effect": "VFX_huopao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60028,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60029,
+    "idname": "",
+    "effect": "VFX_liudanpao_S_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60029,
+    "idname": "",
+    "effect": "VFX_liudanpao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60029,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60030,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60030,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60031,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60032,
+    "idname": "",
+    "effect": "VFX_BL015_atk_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60033,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurtRed",
+    "audio": "e_imp_mg_s_Play",
+    "delay": ""
+  },
+  {
+    "id": 60033,
+    "idname": "",
+    "effect": "VFX_flash_04_red",
+    "audio": "skill_flashmove_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60034,
+    "idname": "",
+    "effect": "VFX_BL015_atk_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60118,
+    "idname": "",
+    "effect": "panxing_atk_hit",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60118,
+    "idname": "",
+    "effect": "panxing_skill1_hit",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60118,
+    "idname": "",
+    "effect": "panxing_skill2_hit",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60119,
+    "idname": "",
+    "effect": "baifuzhang_atk01_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60119,
+    "idname": "",
+    "effect": "baifuzhang_skill01_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60119,
+    "idname": "",
+    "effect": "baifuzhang_skill02_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60120,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60120,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60121,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60121,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60122,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60122,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60122,
+    "idname": "",
+    "effect": "VFX_slash_S_hurt",
+    "audio": "p_imp_lance_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60123,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60123,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60123,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60124,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_clusterbomb_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 60124,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20002,
+    "idname": "",
+    "effect": "VFX_BL002_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": ""
+  },
+  {
+    "id": 20002,
+    "idname": "",
+    "effect": "VFX_BL002_S_fire_f",
+    "audio": "skill_enemy_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20003,
+    "idname": "",
+    "effect": "VFX_BL003_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20006,
+    "idname": "",
+    "effect": "VFX_BL009_hurt",
+    "audio": "p_imp_electric_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20006,
+    "idname": "",
+    "effect": "VFX_BL009_skill01_hurt",
+    "audio": "p_imp_electric_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20007,
+    "idname": "",
+    "effect": "VFX_BL013_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20008,
+    "idname": "",
+    "effect": "VFX_BL004_hurt",
+    "audio": "e_imp_bl004_n_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20009,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20009,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20010,
+    "idname": "",
+    "effect": "BL016_atk01_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20010,
+    "idname": "",
+    "effect": "BL016_skill01_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20010,
+    "idname": "",
+    "effect": "BL016_skill02_hit",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20010,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_enemy_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20011,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20011,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20014,
+    "idname": "",
+    "effect": "VFX_huopao_L_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 20014,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80001,
+    "idname": "",
+    "effect": "VFX_jipao_S_hurt",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80002,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80003,
+    "idname": "",
+    "effect": "VFX_BL003_S_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80006,
+    "idname": "",
+    "effect": "VFX_BL002_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80006,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt3_red",
+    "audio": "e_imp_mg_m_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80007,
+    "idname": "",
+    "effect": "VFX_BL015_atk_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80007,
+    "idname": "",
+    "effect": "VFX_BL015_sk1_hurt",
+    "audio": "e_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 80007,
+    "idname": "",
+    "effect": "VFX_BL015_atk_trail",
+    "audio": "e_whoosh_60018_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 80007,
+    "idname": "",
+    "effect": "VFX_stun_up",
+    "audio": "skill_revive_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90007,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 90008,
+    "idname": "",
+    "effect": "VFX_huopao_M_hurt",
+    "audio": "e_imp_artillery_l_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 90009,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt3_red",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 90009,
+    "idname": "",
+    "effect": "VFX_11240203_scan",
+    "audio": "skill_emp_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90011,
+    "idname": "",
+    "effect": "VFX_11240201_smoke",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90011,
+    "idname": "",
+    "effect": "VFX_dead_L",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90012,
+    "idname": "",
+    "effect": "VFX_11240201_smoke",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90012,
+    "idname": "",
+    "effect": "VFX_dead_L",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90013,
+    "idname": "",
+    "effect": "VFX_jipao_L_hurt3_red",
+    "audio": "e_imp_mg_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 90013,
+    "idname": "",
+    "effect": "VFX_11240203_skill1_hit",
+    "audio": "skill_emp_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90013,
+    "idname": "",
+    "effect": "VFX_dead_L",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_darkCall",
+    "audio": "e_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_darkCall_L",
+    "audio": "e_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_dead",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_Shield_crack",
+    "audio": "p_shieldexplo_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_Shield_crack_enemy",
+    "audio": "e_shieldexplo_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_skill_flash",
+    "audio": "skill_player_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_call",
+    "audio": "p_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_call 1",
+    "audio": "p_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_call 2",
+    "audio": "p_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_pc_die",
+    "audio": "p_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_pc_die2",
+    "audio": "npc_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_Die_explosion",
+    "audio": "npc_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "升级（临时）",
+    "effect": "shengji01",
+    "audio": "upgrade_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "hit",
+    "audio": "m_boilerexplo_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "O_Airship_engine_01_broken",
+    "audio": "m_boilerexplo_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "dige_zhiding",
+    "audio": "m_markedpoint_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_lianxie",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_jidong",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_jiasu",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_jingjie",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_qianghuahujia",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_bizhong",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_fengbaoshixing",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_fenzhan",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_handaishixing",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_humianmanbu",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_biaoji",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_zdxfu",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_yinni",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_smokebomb",
+    "audio": "skill_smokebomb_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "zzcg01",
+    "audio": "g_battle_win_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "zzsb01",
+    "audio": "g_battle_lose_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "screen",
+    "audio": "skill_opening_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "SelectGrid_warning_field_grid",
+    "audio": "m_warningyellow_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "SelectGrid_warning_fiield_dir",
+    "audio": "m_warningarrow_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "A_common_parachute",
+    "audio": "m_supplybox_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_box_appear",
+    "audio": "m_supplypoint_appear_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_box_disappear",
+    "audio": "m_supplypoint_disappear_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "ResCardItem",
+    "audio": "g_card_get_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "pot_smoke",
+    "audio": "g_gacha_jiangpin_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "skill_warning_1",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "skill_warning_2",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90007,
+    "idname": "",
+    "effect": "skill_warning_2",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90008,
+    "idname": "",
+    "effect": "skill_warning_2",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90009,
+    "idname": "",
+    "effect": "skill_warning_2",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "skill_warning_3",
+    "audio": "m_warningred_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_11240201_boom_2",
+    "audio": "e_imp_rktmissle_flyby_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90007,
+    "idname": "",
+    "effect": "VFX_11240201_boom_2",
+    "audio": "e_imp_rktmissle_flyby_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 90008,
+    "idname": "",
+    "effect": "VFX_11240201_boom_2",
+    "audio": "e_imp_rktmissle_flyby_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_ju4",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20009,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20010,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20011,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20012,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20013,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 20014,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60118,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60119,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60120,
+    "idname": "",
+    "effect": "VFX_ju4",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60120,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60121,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60122,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60123,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60124,
+    "idname": "",
+    "effect": "VFX_ju4_2",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60022,
+    "idname": "",
+    "effect": "VFX_ju8_purple",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 60025,
+    "idname": "",
+    "effect": "VFX_ju8_purple",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_ju5",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_wave02",
+    "audio": "e_imp_rktmissle_flyby_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_11240203_skill1_hit",
+    "audio": "p_imp_artillery_s_Play",
+    "delay": "0.2"
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "MopUpResItem",
+    "audio": "g_layer_reward_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "effect_RoleLevelUpAnimation",
+    "audio": "g_ui_Player_LevelUp_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "LevelUpTips",
+    "audio": "g_ui_Role_LevelUp_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_flash_orange",
+    "audio": "skill_enemy_flash_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_dead_L",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_11240201_smoke",
+    "audio": "e_dead_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_Shield_Repair_new",
+    "audio": "skill_energy_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_flash_04_red",
+    "audio": "skill_flashmove_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "VFX_BL004_darkCall_L",
+    "audio": "e_born_n_Play",
+    "delay": ""
+  },
+  {
+    "id": 0,
+    "idname": "",
+    "effect": "Vbuff_jizhonghuoli",
+    "audio": "skill_tip_n_Play",
+    "delay": ""
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "key": "0",
+    "id": "0",
+    "name": "周常1",
+    "desc": "通关任意主线关卡15次",
+    "condition_type": 9,
+    "param": "15#8;5;2;11;4;9;14;15;12;13",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "1",
+    "id": "1",
+    "name": "周常2",
+    "desc": "通关任意物资关卡10次",
+    "condition_type": 17,
+    "param": "1#10",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "5",
+    "active_mission": "-1"
+  },
+  {
+    "key": "2",
+    "id": "2",
+    "name": "周常3",
+    "desc": "在主线关卡中击破敌方首领3次",
+    "condition_type": 13,
+    "param": "3",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "3",
+    "id": "3",
+    "name": "周常4",
+    "desc": "累计击破8名敌人",
+    "condition_type": 14,
+    "param": "8",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "4",
+    "id": "4",
+    "name": "周常5",
+    "desc": "完成10次扫荡",
+    "condition_type": 15,
+    "param": "10",
+    "award": "4-4002-20;9-9001-1;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "6",
+    "id": "6",
+    "name": "周常6",
+    "desc": "累计登录游戏4次",
+    "condition_type": 64,
+    "param": "4",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "1",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "7",
+    "id": "7",
+    "name": "周常7",
+    "desc": "累计消耗500点体力",
+    "condition_type": 16,
+    "param": "500",
+    "award": "4-4002-20;9-9001-1;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "8",
+    "id": "8",
+    "name": "周常8",
+    "desc": "累计消费10000国联币",
+    "condition_type": 10,
+    "param": "4001;10000",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "9",
+    "id": "9",
+    "name": "周常9",
+    "desc": "凭纪念章在【商会】兑换任意物品1次",
+    "condition_type": 31,
+    "param": "1",
+    "award": "4-4002-20;5-5002-1;4-4001-8000",
+    "goto_type": "18",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "10",
+    "id": "10",
+    "name": "周常10",
+    "desc": "进行3次首领挑战",
+    "condition_type": 37,
+    "param": "3#11",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "11",
+    "active_mission": "-1"
+  }
+]

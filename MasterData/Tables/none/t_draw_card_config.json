@@ -1,0 +1,28 @@
+[
+  {
+    "id": 0,
+    "common_1_draw_cost": "4-4002-150",
+    "draw_1_dyq_cost": 150,
+    "draw_10_dyq_cost": 1500,
+    "awz_to_dyq_rate": 1,
+    "next_draw_free_card_time": -1,
+    "next_draw_card_time": 0,
+    "common_draw_card_times": 9999,
+    "pay_5star_add_weight_start_times": 50,
+    "pay_5star_each_add_weight": 35,
+    "pay_5star_sub_weight_sort": "t_3star_lib;t_2star_lib;t_1star_lib;t_4star_lib",
+    "pay_4star_each_add_weight": 0,
+    "pay_4star_sub_weight_sort": "t_3star_lib;t_2star_lib;t_1star_lib",
+    "common_4star_each_add_weight": 0,
+    "common_4star_sub_weight_sort": "t_3star_lib;t_2star_lib;t_1star_lib;t_5star_up_lib;t_5star_nonup_lib",
+    "pool_no_5star_max": 80,
+    "pool_no_4star_max": 10,
+    "pool_no_3star_max": 5,
+    "draw_card_mainscene_poster": "3;10;11;12;13;14;5;4;15;16;17;18;19;21;23;24;25;30;31;32;7;22;33;20;8;26;27;28;29;2",
+    "draw_card_scene_order": "3;10;11;12;13;14;5;4;15;21;16;17;18;19;23;24;25;30;31;32;7;22;33;20;8;26;27;28;29;2",
+    "trial_chapter_order": "19;10;11;12;13;14;5;4;7;8;16;17;18;20;22;23;3;15;21;24;25;26;27;33;30;31;32",
+    "common_card_totalTime": 150,
+    "target_pool_select_time": 3,
+    "target_pool_no_5star_max": 80
+  }
+]

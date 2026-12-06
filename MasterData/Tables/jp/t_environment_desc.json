@@ -1,0 +1,142 @@
+[
+  {
+    "key": 0,
+    "type": 1,
+    "id": 0,
+    "name": "正常",
+    "desc": "無し、正常"
+  },
+  {
+    "key": 1,
+    "type": 1,
+    "id": 1,
+    "name": "晴れ",
+    "desc": "晴れ"
+  },
+  {
+    "key": 2,
+    "type": 1,
+    "id": 2,
+    "name": "雨",
+    "desc": "雨"
+  },
+  {
+    "key": 3,
+    "type": 1,
+    "id": 3,
+    "name": "嵐",
+    "desc": "嵐"
+  },
+  {
+    "key": 4,
+    "type": 1,
+    "id": 4,
+    "name": "雪",
+    "desc": "雪"
+  },
+  {
+    "key": 5,
+    "type": 1,
+    "id": 5,
+    "name": "吹雪",
+    "desc": "吹雪"
+  },
+  {
+    "key": 6,
+    "type": 1,
+    "id": 6,
+    "name": "砂嵐",
+    "desc": "地上ユニットの移動力<color=#dc4e07>－1</color>、空中ユニットの移動力<color=#dc4e07>－2</color>、全てのユニットの射程<color=#dc4e07>－1</color>。"
+  },
+  {
+    "key": 7,
+    "type": 2,
+    "id": 0,
+    "name": "寒帯",
+    "desc": "寒帯環境で行動終了時に寒冷状態を<color=#dc4e07>1</color>層スタックし、最大<color=#dc4e07>5</color>層まで。スタック層の数による1層ごとにマスシールドと耐久値の総量の<color=#dc4e07>2％</color>の凍傷を受ける。<color=#dc4e07>5</color>層までスタック時に攻撃を受けると2倍の凍傷を発動させ、その後すべての寒冷状態を除去される。"
+  },
+  {
+    "key": 8,
+    "type": 2,
+    "id": 1,
+    "name": "温帯",
+    "desc": "温帯"
+  },
+  {
+    "key": 9,
+    "type": 2,
+    "id": 2,
+    "name": "熱帯",
+    "desc": "熱帯環境で行動終了時にランダムに<color=#dc4e07>1～2</color>層の<color=#0080ff>炎熱</color>状態をスタック。<color=#dc4e07>6</color>層までスタック時に<color=#0080ff>眩暈</color>状態を発動させ、<color=#dc4e07>1</color>ターン持続。"
+  },
+  {
+    "key": 10,
+    "type": 3,
+    "id": 0,
+    "name": "平原",
+    "desc": "平原"
+  },
+  {
+    "key": 11,
+    "type": 3,
+    "id": 1,
+    "name": "山地",
+    "desc": "山地"
+  },
+  {
+    "key": 12,
+    "type": 3,
+    "id": 2,
+    "name": "森林",
+    "desc": "森林"
+  },
+  {
+    "key": 13,
+    "type": 3,
+    "id": 3,
+    "name": "砂漠",
+    "desc": "砂漠"
+  },
+  {
+    "key": 14,
+    "type": 3,
+    "id": 4,
+    "name": "泥地",
+    "desc": "泥地"
+  },
+  {
+    "key": 15,
+    "type": 3,
+    "id": 5,
+    "name": "海",
+    "desc": "海"
+  },
+  {
+    "key": 16,
+    "type": 3,
+    "id": 6,
+    "name": "空",
+    "desc": "空"
+  },
+  {
+    "key": 17,
+    "type": 4,
+    "id": 0,
+    "name": "日中",
+    "desc": "日中"
+  },
+  {
+    "key": 18,
+    "type": 4,
+    "id": 1,
+    "name": "夜間",
+    "desc": "夜間"
+  },
+  {
+    "key": 19,
+    "type": 4,
+    "id": 2,
+    "name": "深夜",
+    "desc": "攻撃時<color=#dc4e07>10%-30%</color>の確率で標的に命中しない。視野<color=#dc4e07>－2</color>。"
+  }
+]

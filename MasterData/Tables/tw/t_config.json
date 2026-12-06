@@ -1,0 +1,162 @@
+[
+  {
+    "key": "test_key",
+    "value": "test_value",
+    "备注": ""
+  },
+  {
+    "key": "china_tips",
+    "value": "1",
+    "备注": ""
+  },
+  {
+    "key": "role_drawing",
+    "value": "[1004,1006,1005]",
+    "备注": ""
+  },
+  {
+    "key": "close_log_collector",
+    "value": "0",
+    "备注": "配置为1会关闭日志采集器(网易包会抓取所有Error和Exceotionri日志上传到后台，可能引起游戏卡顿)"
+  },
+  {
+    "key": "painting_drag_range_times_sj",
+    "value": "1.5",
+    "备注": "培养界面立绘拖拽范围是屏幕宽高的倍数，可配小数"
+  },
+  {
+    "key": "age_notice_text",
+    "value": "",
+    "备注": "登录页面的适龄提示内容"
+  },
+  {
+    "key": "card_fit_notice",
+    "value": "",
+    "备注": "契合度面板提示文字"
+  },
+  {
+    "key": "close_language_switch",
+    "value": "1",
+    "备注": "是否关闭登陆界面切换语言按钮,1表示关闭"
+  },
+  {
+    "key": "isOpenTestButton",
+    "value": "1",
+    "备注": "1为默认开启作弊按钮"
+  },
+  {
+    "key": "pay_ways",
+    "value": "",
+    "备注": "支付方式，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "operating_environment",
+    "value": "",
+    "备注": "运行环境，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "pay_limit",
+    "value": "",
+    "备注": "支付限额，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "customer_service",
+    "value": "e-mail : 1005@xz.com",
+    "备注": "客服联系，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "game_consulting",
+    "value": "",
+    "备注": "游戏咨询，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "pay_tips1",
+    "value": "",
+    "备注": "支付提示1，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "pay_tips2",
+    "value": "",
+    "备注": "支付提示2，日语包商法界面特有显示(目前可以只填日文)"
+  },
+  {
+    "key": "weekly_share_rewards",
+    "value": "4-4001-5000;4-4008-100",
+    "备注": "每周截屏分享奖励"
+  },
+  {
+    "key": "querySkuDetails",
+    "value": "ym.fwz6;ym.fwz30;ym.fwz68;ym.fwz128;ym.fwz328;ym.fwz648;ymbjx.tb3;ymbjx.tb1;ymbjx.tb6;ymbjx.hd011;ymbjx.hd01;ymbjx.hd03;ymbjx.hd07;ymbjx.tb9;ymbjx.tb8",
+    "备注": "网易谷歌后台配置的商品ID"
+  },
+  {
+    "key": "pc_client_resolutions",
+    "value": "3840*2160;2560*1600;2560*1440;2048*1536;2048*1152;1920*1440;1920*1200;1920*1080;1680*1050;1600*1200;1600*1024;1600*900;1440*1080;1440*900;1366*768;1360*768;1280*1024;1280*960;1280*800;1280*768;1280*720;1152*864;1024*768;800*600",
+    "备注": "PC客户端屏幕分辨率，每组的长宽用*号隔开，各组之间用;号隔开，分辨率从高到低"
+  },
+  {
+    "key": "guide_finish_mail_award_str",
+    "value": "4-4001-200000;9-9001-5;10-10002-1;9-9002-10",
+    "备注": "新手玩家引导抽卡结束后发放的欢迎邮件的资源，格式:a-b-c;a-b-c"
+  },
+  {
+    "key": "resha_afterbattle_opentime",
+    "value": "2025-3-13-10-35-00",
+    "备注": "热砂外传：战后回响，将军决断，热砂厨房解锁时间"
+  },
+  {
+    "key": "operational_self_numbering",
+    "value": "Ver.1.3",
+    "备注": "运营自编号"
+  },
+  {
+    "key": "rhinetiger_elite_opentime",
+    "value": "2024-12-9-11-00-00",
+    "备注": "猎歼时刻开放时间"
+  },
+  {
+    "key": "front_defense_two_opentime",
+    "value": "2025-4-1-15-30-00",
+    "备注": "战线防守第二轮开放时间"
+  },
+  {
+    "key": "target_escort_one_opentime",
+    "value": "2025-4-16-11-00-00",
+    "备注": "目标护送第一轮开放时间"
+  },
+  {
+    "key": "target_escort_two_opentime",
+    "value": "2025-4-16-11-00-00",
+    "备注": "目标护送第二轮开放时间"
+  },
+  {
+    "key": "delete_text",
+    "value": "\\n   您有權刪除當前使用的這個帳號。一旦您發出刪除該帳號的申請，您將擁有7天帳號處理期。\\n   在處理期內，您可以隨時登入該帳號，並取消刪除申請。8天帳號處理期結束後，該帳號的相關進度、遊戲數據，都將被永久刪除，因此，發出刪除申請前，請謹慎思考。\\n   帳號被刪除後，您依然可以聯繫客服，或發送至\\n   SERVICE@WONWAYDIGI.COM，諮詢相關事項。",
+    "备注": ""
+  },
+  {
+    "key": "copyrightInfo",
+    "value": "著作权人：广州海跃信息科技有限公司  出版单位：广东音像出版社有限公司  审批文号：国新出审〔2024〕1840号  出版物号：ISBN 978-7-498-13929-0  著作权登记号：2023SR1647378 <a href=\"https://beian.miit.gov.cn\">APP备案号:粤ICP备2022106248号-3A</a>",
+    "备注": "国内的版权信息配表"
+  },
+  {
+    "key": "midAutumn_festival_res",
+    "value": "4-4002-300",
+    "备注": "中秋签到奖品"
+  },
+  {
+    "key": "QQ_Id1",
+    "value": "3873391696",
+    "备注": "客服QQ1"
+  },
+  {
+    "key": "QQ_Id2",
+    "value": "3830407448",
+    "备注": "客服QQ2"
+  },
+  {
+    "key": "is_iOSAudit",
+    "value": "true",
+    "备注": "iOS审核开关"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "key": "0",
+    "id": 1,
+    "condition_type": 0,
+    "param": "5",
+    "sharer_reward": "4-4002-50",
+    "desc": "有5位好友輸入了招待碼"
+  },
+  {
+    "key": "1",
+    "id": 2,
+    "condition_type": 0,
+    "param": "10",
+    "sharer_reward": "4-4002-50",
+    "desc": "有10位好友輸入了招待碼"
+  },
+  {
+    "key": "2",
+    "id": 3,
+    "condition_type": 1,
+    "param": "15;1",
+    "sharer_reward": "4-4002-50",
+    "desc": "有1位被招待的好友達到15級"
+  },
+  {
+    "key": "3",
+    "id": 4,
+    "condition_type": 1,
+    "param": "15;2",
+    "sharer_reward": "4-4002-50",
+    "desc": "有2位被招待的好友達到15級"
+  }
+]

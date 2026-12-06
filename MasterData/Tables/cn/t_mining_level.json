@@ -1,0 +1,67 @@
+[
+  {
+    "key": 0,
+    "id": 2,
+    "lv": 1,
+    "name": "开采平台",
+    "desc": "附近海域存在丰富石油资源，通过平台上的先进设施，可以轻松采集油井下的原油。",
+    "sub_res": "4-4001-30000;5-5005-50;5-5007-100",
+    "production": 280,
+    "product_time": 360,
+    "cost_power": 1300,
+    "product_postion": 1,
+    "card_postion": 3
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "lv": 2,
+    "name": "开采平台",
+    "desc": "附近海域存在丰富石油资源，通过平台上的先进设施，可以轻松进行原油和其他资源的合成加工。",
+    "sub_res": "4-4001-65000;5-5005-80;5-5007-200",
+    "production": 280,
+    "product_time": 360,
+    "cost_power": 1300,
+    "product_postion": 2,
+    "card_postion": 5
+  },
+  {
+    "key": 2,
+    "id": 2,
+    "lv": 3,
+    "name": "开采平台",
+    "desc": "附近海域存在丰富石油资源，通过平台上的先进设施，可以轻松进行原油和其他资源的合成加工。",
+    "sub_res": "4-4001-100000;5-5005-100;5-5007-300",
+    "production": 300,
+    "product_time": 360,
+    "cost_power": 1300,
+    "product_postion": 2,
+    "card_postion": 7
+  },
+  {
+    "key": 3,
+    "id": 2,
+    "lv": 4,
+    "name": "开采平台",
+    "desc": "附近海域存在丰富石油资源，通过平台上的先进设施，可以轻松进行原油和其他资源的合成加工。",
+    "sub_res": "4-4001-150000;5-5005-100;5-5007-300",
+    "production": 300,
+    "product_time": 360,
+    "cost_power": 1300,
+    "product_postion": 3,
+    "card_postion": 8
+  },
+  {
+    "key": 4,
+    "id": 2,
+    "lv": 5,
+    "name": "开采平台",
+    "desc": "附近海域存在丰富石油资源，通过平台上的先进设施，可以轻松进行原油和其他资源的合成加工。",
+    "sub_res": "",
+    "production": 300,
+    "product_time": 360,
+    "cost_power": 1000,
+    "product_postion": 4,
+    "card_postion": 9
+  }
+]

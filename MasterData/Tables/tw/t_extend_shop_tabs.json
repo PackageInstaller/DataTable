@@ -1,0 +1,50 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "集中市場",
+    "is_open": 1,
+    "activity_id": 12,
+    "feature_unlock_id": 0
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "分散市場",
+    "is_open": 0,
+    "activity_id": 12,
+    "feature_unlock_id": 90
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "熱鍋亂燉",
+    "is_open": 1,
+    "activity_id": 26,
+    "feature_unlock_id": 0
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "豐餚滿足",
+    "is_open": 0,
+    "activity_id": 26,
+    "feature_unlock_id": 103
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "第一展館",
+    "is_open": 1,
+    "activity_id": 42,
+    "feature_unlock_id": 0
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "第二展館",
+    "is_open": 0,
+    "activity_id": 42,
+    "feature_unlock_id": 0
+  }
+]

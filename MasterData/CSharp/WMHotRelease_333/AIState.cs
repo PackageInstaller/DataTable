@@ -1,0 +1,25 @@
+public enum AIState
+{
+	None = -1,
+	AIActionState,
+	AIDeadState,
+	Max,
+	AIIdleState,
+	AISearchState,
+	AISearchMoveState,
+	AITeleportState,
+	AIStaticSelectState,
+	AIVirtualMoveState,
+	AIReadyIssueState,
+	AIReadyAttackState,
+	AIExtraActionReadyAttackState,
+	AIExtraMoveTeleportState,
+	AIExtraOnlyAttackTeleportState,
+	AIExtraMoveAndAttackTeleportState,
+	AIExtraActionTeleportState,
+	AITauntSearchState,
+	AIForceActionState,
+	Gun88mmExtraActionTeleportState,
+	SPG_ExtraActionTeleportState,
+	RepairVehicleExtraActionTeleportState
+}

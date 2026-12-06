@@ -1,0 +1,872 @@
+[
+  {
+    "id": "CAMERA_POS",
+    "name": "相机初始位置，已过时，新的直接在格子参数设置面板勾选",
+    "desc": "决定战场加载完毕后相机需要聚焦的位置",
+    "params_default": "0",
+    "comments": "已经过时，新的直接在格子参数设置面板上勾选相机初始位置选项",
+    "param_tip": "1.扫描效果中心位置,不设置则取格子位置(xyz逗号分隔)",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX00",
+    "name": "角色的有效攻击范围格子",
+    "desc": "决定战斗单位查找攻击目标的范围",
+    "params_default": "",
+    "comments": "只有带上这个标记的格子上才可能显示红色的攻击范围标记",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX01",
+    "name": "可通过/停留-陆军",
+    "desc": "允许陆军兵种通过或停留",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX02",
+    "name": "可通过/停留-海军",
+    "desc": "允许海军兵种通过或停留",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX03",
+    "name": "可通过/停留-空军",
+    "desc": "允许空军兵种通过或停留",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX04",
+    "name": "阻挡直射",
+    "desc": "能够阻挡直射",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX05",
+    "name": "可被攻击",
+    "desc": "该地格可被攻击",
+    "params_default": "100;DG01",
+    "comments": "1. 设置具体地格时，需指定其耐久值\n2. 若耐久值=0，称为“击毁”，则可变为另一种地格\n3. 设置具体地格时，需设置其被击毁后，变成哪种地格，但不能再变为该种地形\n4. 也会受到“爆炸”的影响",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX06",
+    "name": "可恢复HP",
+    "desc": "角色停留在此时，每回合可恢复一定的HP（耐久）",
+    "params_default": "10",
+    "comments": "1. 恢复直至达到该角色的HP上限\n2. 设置具体地格时，需指定其HP恢复值（每回合）\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.HP恢复值",
+    "param_tip_comment": "",
+    "grid": "dige_jiaxuedian"
+  },
+  {
+    "id": "DX07",
+    "name": "可恢复质量盾",
+    "desc": "角色停留在此时，每回合可恢复一定的质量盾",
+    "params_default": "10",
+    "comments": "1. 恢复直至达到该角色的质量盾上限\n2. 设置具体地格时，需指定其耐久恢复值（每回合）\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.质量盾恢复值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX08",
+    "name": "扣损HP",
+    "desc": "角色停留在此时，每回合将扣损一定的HP值",
+    "params_default": "10",
+    "comments": "1. 直至角色HP扣至0\n2. 若角色HP=0，则自动败退\n3. 设置具体地格时，需指定其HP扣损值（每回合）\n4. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.HP扣损值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX09",
+    "name": "扣损质量盾",
+    "desc": "角色停留在此时，每回合将扣损一定的质量盾",
+    "params_default": "10",
+    "comments": "1. 直至角色质量盾扣至0\n2. 设置具体地格时，需指定其质量盾扣损值（每回合）\n3. 若角色本身护甲值已=0，则停留时不作扣损\n4. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.质量盾扣损值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX10",
+    "name": "增强攻击",
+    "desc": "角色停留在此时，每回合将增加一定的攻击力",
+    "params_default": "10",
+    "comments": "1. 不论角色使用哪种武器，攻击力均可获得提升\n2. 设置具体地格时，需指定其攻击增强值（每回合）\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.攻击力提升值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX11",
+    "name": "增强防御",
+    "desc": "角色停留在此时，每回合将增加一定的防御力",
+    "params_default": "10",
+    "comments": "1. 设置具体地格时，需指定其防御增强值（每回合）\n2. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.防御力提升值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX12",
+    "name": "减弱攻击",
+    "desc": "角色停留在此时，每回合将减弱一定的攻击力",
+    "params_default": "10",
+    "comments": "1. 不论角色使用哪种武器，攻击力均被减弱\n2. 设置具体地格时，需指定其攻击减弱值（每回合）\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.攻击力减少值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX13",
+    "name": "减弱防御",
+    "desc": "角色停留在此时，每回合将减弱一定的防御力",
+    "params_default": "10",
+    "comments": "1. 设置具体地格时，需指定其防御减弱值（每回合）\n2. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.防御力减少值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX14",
+    "name": "增加移动",
+    "desc": "角色停留在此时，其十字方向均可增加若干格移动范围",
+    "params_default": "2",
+    "comments": "1 所谓十字方向，即以该格为轴心的同一行和同一列\n2. 设置具体地格时，需指定其移动增加值，即+n格\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.移动力提升值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX15",
+    "name": "减少移动",
+    "desc": "角色停留在此时，其十字方向均被减少若干格移动范围",
+    "params_default": "2",
+    "comments": "1. 设置具体地格时，需指定其移动减少值，即-n格\n2. 必须注意的是，不论减少值是多少，十字方向都必须保留1格移动值，也就是说，角色至少可以移动1格\n3. 若角色原本十字方向只能移动1格，则不受影响\n4. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.移动力减少值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX16",
+    "name": "自动攻击-对陆军",
+    "desc": "当任何势力的任何陆军角色停留在该格周边的8格时，每回合会受到该格一定的攻击",
+    "params_default": "10,0",
+    "comments": "1. 攻击为群体攻击\n2. 攻击不含穿甲功能，先扣损角色的护甲值，当角色护甲值=0时，再扣损HP\n3. 设置具体地格时，需指定其攻击值（每回合）\n4. 在设置角色时，需要特别设置该角色是否会受到该类地形的攻击",
+    "param_tip": "1.攻击力;2.目标势力id",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX17",
+    "name": "自动攻击-对海军",
+    "desc": "当任何势力的任何海军角色停留在该格周边的8格时，每回合会受到该格一定的攻击",
+    "params_default": "10,0",
+    "comments": "1. 攻击为群体攻击\n2. 攻击不含穿甲功能，先扣损角色的护甲值，当角色护甲值=0时，再扣损HP\n3. 设置具体地格时，需指定其攻击值（每回合）\n4. 在设置角色时，需要特别设置该角色是否会受到该类地形的攻击",
+    "param_tip": "1.攻击力;2.目标势力id",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX18",
+    "name": "自动攻击-对空军",
+    "desc": "当任何势力的任何空军角色停留在该格周边的8格时，每回合会受到该格一定的攻击",
+    "params_default": "10,0",
+    "comments": "1. 攻击为群体攻击\n2. 攻击不含穿甲功能，先扣损角色的护甲值，当角色护甲值=0时，再扣损HP\n3. 设置具体地格时，需指定其攻击值（每回合）\n4. 在设置角色时，需要特别设置该角色是否会受到该类地形的攻击",
+    "param_tip": "1.攻击力;2.目标势力id",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX19",
+    "name": "获得物品",
+    "desc": "当我方任一角色，战斗中首次到达该格时，\n可触发“获得物品”事件",
+    "params_default": "1,0,0",
+    "comments": "1. 当触发“获得物品”事件时，即判定我方达成了“获取某件物品”的条件\n2. 可在地图设置表中，具体设置该格物品的ID\n3. 一格只能设1件物品\n4. 要注意的是：虽然达成了“获取某件物品”的条件，但必须战斗胜利后，玩家才真正得到这件物品，若战斗失败（或遇到断线/闪退/关机等特殊情况，同样也视为战斗失败），则无法得到物件\n5. 战胜后，系统以奖励方式，让玩家真正得到该物品，因此，需要在战斗设置表中的胜利附加条件中，设置该物品为奖励\n6. 一场战斗中，当获得物品的角色离开后，即使再有其他角色到达该格，也不会再获得物品",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX20",
+    "name": "禁止攻击",
+    "desc": "我方不可攻击此格",
+    "params_default": "",
+    "comments": "1. 一旦受到我方攻击，则马上判定我方失败\n2. 若地图中有含有该类地形的格子，则失败附加条件中，必须设置对应的条件",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX21",
+    "name": "爆炸",
+    "desc": "当指定势力（-1表示任何势力）的任何角色到达此格时，马上触发爆炸：以此格为核心的九宫格，同时发生爆炸",
+    "params_default": "-1;10;10;DG01",
+    "comments": "1. 爆炸时，九宫格内的所有角色、可被攻击的地格，均同时发生扣损\n2. 不可被破坏的地形，不受爆炸影响\n3. 设置具体地格时，需指定其扣损的HP和质量盾 \n4. 一格该类地形，一场战斗里，只能爆炸一次，爆炸完成后，变为其他地格\n5. 设置具体地格时，需指定其爆炸之后变成哪种地格，但不能再变为该种地形",
+    "param_tip": "1.指定势力id(-1表示任何势力);\n2.扣损的HP;\n3.扣损的质量盾;\n4.指定爆炸的物料序号$decoration;\n5.指定物料爆炸后的物料$art",
+    "param_tip_comment": "$art 选择物料\n$decoration 指定序号的物料高亮",
+    "grid": ""
+  },
+  {
+    "id": "DX22",
+    "name": "引爆",
+    "desc": "当我方角色到达该格时，可马上让地图上另一个地格发生爆炸",
+    "params_default": "DG01;0,0,1,1;DG01;10;10",
+    "comments": "1. 当指定地格爆炸时，停留在上面的任何势力的任何角色，都会受到HP和护甲扣损\n2. 该地格只能引爆一次，爆炸后的地格，会变为另一种地格\n3. 在地图设置表中，当使用含该类地形的地格时，需设置会爆炸的地格ID，可设置一个或多个地格同时产生爆炸效果\n4. 同时，设置爆炸时对角色扣损的HP和护甲值\n5. 同时，设置被引爆的地格，爆炸后会变成哪种地形\n6. 设置剧情触发ID【地编不配置，配置到剧情表】",
+    "param_tip": "1.指定本地格引爆改变的物料序号$decoration;\n2.指定本地格引爆后显示的物料&art;\n3.指定发生爆炸的地格(多个用#分割)$grid;\n4.指定发生爆炸的物料序号(多个用",
+    "param_tip_comment": "$grid 指定地格高亮",
+    "grid": ""
+  },
+  {
+    "id": "DX23",
+    "name": "开锁",
+    "desc": "当我方角色到达该格时，会马上让地图上另一个含有“纯障碍物”的地格，变为可移动/停留的地形",
+    "params_default": "DG01;0,0;DG01",
+    "comments": "1. 一场战斗中，该地格只开锁一次，开锁后，指定地格不会再变回“纯障碍物”，\n2. 而后面若还有其他我方角色到达，也不会再引起开锁效果\n3. 再地图设置表中，当使用含该类地形的地格时，要设置会被开锁的地格ID\n参数格式 : 自己将变成的地格样式;解锁的地格,支持配置多个,成对出现,逗号分隔;解锁地格解锁后变成的地格样式",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX24",
+    "name": "地势抬高【废弃】",
+    "desc": "该地形，地势高度会比其他普通地形高若干个单位",
+    "params_default": "",
+    "comments": "1. 地势高度有3种：+1、+2、+3\n2. 设置具体地格时，需指明地势高度为哪一种\n3. 当处于包含此种地势的地格时，只能移向地势相同或地势相差为±1的相邻地格",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX25",
+    "name": "地势降低【废弃】",
+    "desc": "该地形，地势高度会比普通地形低若干格单位",
+    "params_default": "",
+    "comments": "1. 地势高度有3种：-1、-2、-3\n2. 设置具体地格时，需指明地势高度为哪一种\n3. 同样地，当处于包含此种地势的地格时，只能移向地势相同或地势相差为±1的相邻地格",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX26",
+    "name": "不可移动",
+    "desc": "当任何势力的任何角色，到达此格时，将被强制暂停移动1回合",
+    "params_default": "",
+    "comments": "1. 当下一回合，轮到该角色的势力行动阶段时，该角色不可移动\n2. 到第3个回合时，该角色可恢复移动\n3. 只对角色在该格停留的第2回合生效，第3回合及后面的回合，即使该角色继续停留在该格，都可以移动\n4. 当该角色离开此格，其他角色停留时，依然会对其他角色生效",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX27",
+    "name": "传送",
+    "desc": "当满足条件的角色到达此地格会被传送到对呀目的地",
+    "params_default": "0,0;-1;-1",
+    "comments": "",
+    "param_tip": "1.传送目的地;2.能触发的兵种，-1表示所有 多个,分割;3.能触发的军团，-1表示所有 多个,分割",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX28",
+    "name": "逃逸",
+    "desc": "当任何势力的任何角色，到达此格时，自动逃出战场",
+    "params_default": "",
+    "comments": "1. 要注意的是：逃逸，不同于败退，而是判定为成功撤离；逃逸的角色，不能算入败退人员数量\n2. 逃出战场的角色，不能再参与本场战斗",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX29",
+    "name": "剧情触发【废弃，放到剧情表配置】",
+    "desc": "当任何势力的任何角色，到达此格时，将触发指定的剧情脚本",
+    "params_default": "0",
+    "comments": "1. 在战斗设置表的剧情触发设置部分，具体设置该格将触发的脚本\n2. 一场战斗中，该格子只触发一次剧情，触发完成后，后续即使再有角色到达该格，都不会再触发剧情",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX30",
+    "name": "可通过，但不可停留-空军",
+    "desc": "允许空军通过，但不可停留",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX31",
+    "name": "普通增援点",
+    "desc": "选中后可以通过增援方式新拖入角色上场到该处",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX32",
+    "name": "特殊增援点",
+    "desc": "选中后可以通过增援方式新拖入角色上场到该处(有增援等级限制,可被势力间互相争夺)",
+    "params_default": "-1;0;0",
+    "comments": "参数: 初始占领方(-1:无, 1:己方, 2:敌方);占领回合;派军等待回合",
+    "param_tip": "1.初始占领方(-1:无, 1:己方, 2:敌方);2.占领回合;3.派军等待回合",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX33",
+    "name": "增加命中",
+    "desc": "角色停留在此时，每回合将增加一定的命中",
+    "params_default": "10",
+    "comments": "1. 不论角色使用哪种武器，命中均可获得提升\n2. 设置具体地格时，需指定其命中增强值（每回合）\n3. 当角色离开此地格时，该效果自动清除",
+    "param_tip": "1.命中提升值",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX34",
+    "name": "刷兵点",
+    "desc": "按配置要求定时创建敌方单位",
+    "params_default": "1;1;0;1",
+    "comments": "参数: \n第几回合开始刷兵;\n后续每隔几回合刷兵;\n兵的参数;\n是否提前一回合预警",
+    "param_tip": "1.第几回合开始刷兵;2.刷兵回合间隔(0表示只刷一次);3.兵的参数$unitParam;4.是否预警（0不 1是）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX35",
+    "name": "兵站",
+    "desc": "兵站被击毁后其关联的刷兵点不会再刷兵",
+    "params_default": "0",
+    "comments": "参数:关联的刷兵点坐标",
+    "param_tip": "1.关联的刷兵点坐标,多个用#分割$grid",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX36",
+    "name": "战略点",
+    "desc": "没回合结束时检查是否有单位占领此地",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX37",
+    "name": "NPC目标点",
+    "desc": "NPC需要前往的地方",
+    "params_default": "0",
+    "comments": "参数表示序号，有多个目标点时NPC需要按序号前往",
+    "param_tip": "1.NPC目标点序号",
+    "param_tip_comment": "",
+    "grid": "MarkGrid_Goal"
+  },
+  {
+    "id": "DX38",
+    "name": "NPC路径点",
+    "desc": "NPC只能在路径点上移动",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX39",
+    "name": "可破坏地形",
+    "desc": "被破坏后变成其他类型",
+    "params_default": "DX01;DX02;DX03;DX38",
+    "comments": "参数表示被破坏后格子要变成什么类型",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX40",
+    "name": "NPC初始位置",
+    "desc": "NPC救援模式NPC初始位置，周围格子有己方单位会激活AI",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX41",
+    "name": "追击单位初始位置",
+    "desc": "NPC救援模式追击单位初始位置，初始时禁用AI",
+    "params_default": "5",
+    "comments": "参数表示在没有被其他情况激活AI时第几回合开始激活AI",
+    "param_tip": "1.第几回合开始激活AI",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX42",
+    "name": "撤离点",
+    "desc": "NPC救援模式NPC需要前往的撤离点",
+    "params_default": "-1;0",
+    "comments": "能够在此位置进行撤离的军团",
+    "param_tip": "1.军团序号（-1表示都能触发,多个#分割）;2.撤离成功后积累的胜点/败点",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX43",
+    "name": "信标",
+    "desc": "单位到达格子时拾取信标",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX44",
+    "name": "信标放置点",
+    "desc": "信标需要到达的位置，信标到达后开始轰炸倒计时",
+    "params_default": "2",
+    "comments": "参数为轰炸倒计时回合数",
+    "param_tip": "1.轰炸倒计时回合数",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX45",
+    "name": "信标模式可破坏地形",
+    "desc": "被破坏后可通过，同时激活周围待机单位的AI",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX46",
+    "name": "新手关刷兵点",
+    "desc": "按配置要求定时创建敌方单位",
+    "params_default": "1;1;10001;0,0;0",
+    "comments": "参数: \n第几回合开始刷兵;\n后续每隔几回合刷兵;\n兵的卡牌参数;\n刷兵位置",
+    "param_tip": "1.指定第几回合开始刷兵;2.每隔多少个回合刷一次兵;3.刷兵的卡牌参数$unitParam;4.这一组刷兵点的位置(多个用#分割)$grid;5.单位初始朝向(0左,1右)",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX47",
+    "name": "新手关爆破点",
+    "desc": "指定角色到达后会在这里安放炸弹,回合结束后会让指定位置的建筑爆破",
+    "params_default": "1001;0,0#0,1;0,0",
+    "comments": "参数: \n指定能够安放炸弹的角色,到达此地格会进行炸弹安装表演;\n配置安放炸弹的地格范围;\n配置爆破点的地格;",
+    "param_tip": "1.指定安放炸弹的角色cardId(多个#分割)$card;2.安放炸弹的位置(多个#分割)$grid;3.指定爆破点地格坐标(多个#分割)$grid;",
+    "param_tip_comment": "$card",
+    "grid": ""
+  },
+  {
+    "id": "DX48",
+    "name": "可发起攻击",
+    "desc": "具体攻击方式由玩法决定,这里直接配置伤害值",
+    "params_default": "100",
+    "comments": "伤害值",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX49",
+    "name": "防线",
+    "desc": "战线防守模式中的防线",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX50",
+    "name": "物料改变",
+    "desc": "指定当前地格上的某个物料进行破坏的特效与破坏后显示的物料",
+    "params_default": "0",
+    "comments": "配置物料索引(其他信息包括破坏特效,音效,和破坏后的物料在t_decoration_destroy表中配置)",
+    "param_tip": "1.物料索引(多个#分割)$decoration",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX51",
+    "name": "触发胜利",
+    "desc": "当有角色到达这个地格时,触发战斗结算.(如果不指定角色,所有角色到达都可以触发,否则只是指定角色到达才能触发)",
+    "params_default": "0;0;0",
+    "comments": "0表示己方胜利 , 1表示己方失败, 2表示第三方",
+    "param_tip": "1.胜利方(0玩家阵营, 1敌人阵营);2.指定角色CardId(0表示不指定,多个#分割)$card;3.能触发结束的阵营(填阵营编号)",
+    "param_tip_comment": "",
+    "grid": "MarkGrid_Goal"
+  },
+  {
+    "id": "DX52",
+    "name": "地雷",
+    "desc": "当有角色到达这个地格时地雷爆炸(这个效果右角色技能添加到格子上，不用于地编配置)",
+    "params_default": "",
+    "comments": "这个效果右角色技能添加到格子上，不用于地编配置",
+    "param_tip": "这个效果右角色技能添加到格子上，不用于地编配置",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX54",
+    "name": "物资点",
+    "desc": "玩家角色移动到此处后,效果触发,如果本次战斗胜利,则能获取到物资点上的资源",
+    "params_default": "0;0",
+    "comments": "",
+    "param_tip": "1.id,是否已经领取的记录依据,奖励配置在关卡表中;2.指定能触发效果的角色CardId(多个#分割),0表示任意角色",
+    "param_tip_comment": "",
+    "grid": "dige_wuzidian"
+  },
+  {
+    "id": "DX55",
+    "name": "屏蔽区域",
+    "desc": "禁止进入和穿越",
+    "params_default": "1",
+    "comments": "参数：1表示玩家角色（包括友军） 2敌方角色",
+    "param_tip": "1.禁止的对象（1己方，2敌方）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX56",
+    "name": "剧情刷兵点",
+    "desc": "剧情中途触发的刷兵",
+    "params_default": "0",
+    "comments": "参数: 兵的参数",
+    "param_tip": "1.兵的参数$unitParam",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX57",
+    "name": "敌方逃逸点",
+    "desc": "敌方会尽全力向此处移动并逃逸,一旦逃逸即触发战斗失败",
+    "params_default": "0",
+    "comments": "参数：指定逃逸的角色",
+    "param_tip": "1.指定逃逸CardId(多个#分割),0表示所有$card",
+    "param_tip_comment": "$card",
+    "grid": ""
+  },
+  {
+    "id": "DX58",
+    "name": "绿洲",
+    "desc": "清除气候炎热叠加层数",
+    "params_default": "1",
+    "comments": "参数：周围几格范围生效",
+    "param_tip": "1.范围",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX59",
+    "name": "元件破坏后刷兵或刷物资点",
+    "desc": "被破坏后会刷一个怪出来或者一个物资点",
+    "params_default": "0;0",
+    "comments": "参数：兵的参数; 物资点参数",
+    "param_tip": "1.兵的参数$unitParam;2.补给箱id",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX60",
+    "name": "伏击点",
+    "desc": "踩上去后会触发指定刷兵点立即刷兵",
+    "params_default": "-1;0;1;0,0",
+    "comments": "参数：能触发的军团序号;能触发的具体卡牌;范围;指定刷兵点坐标",
+    "param_tip": "1.能触发的军团序号(-1表示所有,多个#分割);2.能触发的具体卡牌(0表示所有,多个#分割)$card;3.范围;4.指定刷兵点坐标(多个#分割)$grid",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX61",
+    "name": "房间开锁点",
+    "desc": "踩上去会开启解锁房间",
+    "params_default": "-1",
+    "comments": "参数：房间ID",
+    "param_tip": "1.房间号",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX62",
+    "name": "冰面(坚固)",
+    "desc": "移动结束后强行朝着最后的移动方向再移动一格",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX63",
+    "name": "冰面(脆弱)",
+    "desc": "上面有陆军单位被攻击时，会破坏，变成冰洞",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX64",
+    "name": "冰洞",
+    "desc": "不可通行，但上面停留的陆军单位会立即落水死亡",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX65",
+    "name": "单位占领",
+    "desc": "踩上去后会占领关联的元件或单位",
+    "params_default": "0,0;-1;0;0",
+    "comments": "参数：关联的元件所处坐标",
+    "param_tip": "1.单位坐标(多个#分割)$grid;2.能触发的军团（-1表示都能触发,多个#分割）;3.是否可反复生效（0：一次性，1：反复）;4.是否需要一直保持（0：不需要，1：需要）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX66",
+    "name": "定向风雪装置",
+    "desc": "占领后会立即清除占领方寒冷层数，并免疫暴风雪影响",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX67",
+    "name": "添加地格buff",
+    "desc": "添加地格buff",
+    "params_default": "0;-1;1",
+    "comments": "参数：1表示id,2表示duration,3表示次数",
+    "param_tip": "1.buff id;2.duration（-1:永久，N:持续N回合）;3.生效次数（0：无数次，N：N次）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX68",
+    "name": "积雪交互表现",
+    "desc": "积雪交互表现，纯特效表现，和逻辑无关",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX69",
+    "name": "临时修改属性",
+    "desc": "踩上去后属性变化，离开时修改还原",
+    "params_default": "0;0;-1",
+    "comments": "参数：属性类型;属性变化百分比",
+    "param_tip": "1.属性id;2.变化百分比，+加 -减;3.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX70",
+    "name": "回合触发伤害或回复并添加buff",
+    "desc": "大回合触发，造成伤害或回复，并给范围内添加buff",
+    "params_default": "0;0;-1;-1;10;0;0;1",
+    "comments": "参数：范围类型；范围大小；伤害or回复百分比；buffid;buff持续时间；叠加buff层数",
+    "param_tip": "1.范围类型 0:周围x圈  1:菱形x格;2.范围大小，0表示当前一格;3.指定军团，-1表示所有，多个用,分割;4.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割;5.百分比 -伤害 +回复;6.添加buffId，0:不添加;7.buff持续回合;8.叠加buff层数",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX71",
+    "name": "陷阱类buff",
+    "desc": "进入触发范围生效，并给周围满足条件的单位造成伤害或添加buff",
+    "params_default": "0;0;0;0;0;-1;-1;0;0;0;1",
+    "comments": "参数：比较多，具体看面板信息",
+    "param_tip": "1.是否为一次性的 0:可触发多次 1:一次性的;2.触发范围类型  0:周围x圈  1:菱形x格;3.触发范围大小 0表示当前所在格子，N表示N圈;4.效果范围类型 0:周围x圈  1:菱形x格;5.效果范围大小 0表示当前所在格子，N表示N圈;6.特定兵种 -1表示所有，0海 1陆 2空 多个逗号分割;7.指定军团，-1表示所有，多个用,分割;8.百分比伤害;9.添加buff的id 0表示不用附加buff;10.buff的持续时间;11.buff叠加层数",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX72",
+    "name": "元件爆炸buff",
+    "desc": "元件被破坏后爆炸，并对周围目标造成伤害，添加buff,给周围地格也添加buff",
+    "params_default": "0;0;-1;-1;0;0;0;1;0;0;1",
+    "comments": "参数：比较多，具体看面板信息",
+    "param_tip": "1.效果范围类型  0:周围x圈  1:菱形x格;2.效果范围大小  0表示当前所在格子，N表示N圈;3.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割;4.指定军团，-1表示所有，多个用,分割;5.百分比伤害;6.角色添加buff的id 0表示不用附加buff;7.角色buff的持续时间;8.角色buff叠加层数;9.地格上添加buff的id 0表示不用附加buff;10.地格buff的持续时间;11.地格buff叠加层数;",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX73",
+    "name": "装置占领buff",
+    "desc": "元件被占领后，给目标添加buff，一直生效，直到占领丢失才移除",
+    "params_default": "-1;-1;0;0;0",
+    "comments": "参数：比较多，具体看面板信息",
+    "param_tip": "1.目标是敌方或友方  -1表示不分敌我 0友方 1敌方;2.指定目标军团 -1不指定;3.添加buff的id 0表示不用附加buff;4.buff的持续时间;5.buff叠加层数;",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX74",
+    "name": "再行动装置",
+    "desc": "在上面行动结束后可以马上再行动一次",
+    "params_default": "-1;-1",
+    "comments": "",
+    "param_tip": "1.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割;2.指定目标军团 -1不指定",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX75",
+    "name": "伤害闪避",
+    "desc": "一定概率闪避受到的伤害",
+    "params_default": "100;1;-1",
+    "comments": "参数：闪避率",
+    "param_tip": "1.闪避率;2.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割;3.指定军团，-1表示所有，多个用,分割",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX76",
+    "name": "元件显隐时机",
+    "desc": "控制元件出现回合，消失回合",
+    "params_default": "1;0",
+    "comments": "参数：1.出现回合 2.消失回合",
+    "param_tip": "1.出现回合;2.消失回合(0表示不消失,N表示第N回合开始时消失)",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX77",
+    "name": "迷雾点亮装置",
+    "desc": "占领时提供小范围视野，点亮迷雾",
+    "params_default": "2",
+    "comments": "参数：范围大小（菱形）",
+    "param_tip": "1.范围大小（菱形）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX78",
+    "name": "预警伤害装置",
+    "desc": "触发生效回合时先显示预警范围，下一回合正式生效",
+    "params_default": "1;0;0;-1;-1;10;0;0;1",
+    "comments": "参数：比较多，具体看面板信息",
+    "param_tip": "1.生效开始回合数;2.范围类型 0:周围x圈  1:菱形x格;3.范围大小，0表示当前一格;4.指定军团，-1表示所有，多个用,分割;5.目标类别 -1表示所有，0海 1陆 2空 多个逗号分割;6.百分比 -伤害 +回复;7.添加buffId，0:不添加;8.buff持续回合;9.叠加buff层数",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX79",
+    "name": "胜点积累装置",
+    "desc": "踩上去后会积累胜点（或败点）",
+    "params_default": "1;0;0",
+    "comments": "参数：1胜点，2显示需要，3指定角色CardId",
+    "param_tip": "1.胜点（负数表示败点）;2.显示序号（从小到大逐个显示）;3.指定角色CardId(0表示不指定,多个#分割)$card;",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX80",
+    "name": "特殊刷兵点",
+    "desc": "敌人剩余数满足一定条件触发刷兵，且可以刷多次，每次怪物数据单独配置",
+    "params_default": "1;0",
+    "comments": "参数：波次；怪物数据",
+    "param_tip": "1.波次;2.怪物数据$unitParam",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX81",
+    "name": "特殊阻挡点",
+    "desc": "可配置单方面阻挡射击",
+    "params_default": "-1;-1;-1",
+    "comments": "参数：1.阻挡的攻击类型  2.阻挡的军种  3.例外的区域id",
+    "param_tip": "1.阻挡的射击方式（-1所有，0直射，1曲射）;2.阻挡的军种（-1所有，0海，1陆，2空，多个用#分割）;3.例外的区域id(-1表示全部没有列外全部阻挡，多个用#分割）",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX82",
+    "name": "元件切换机关",
+    "desc": "可指定一批地格上的元件在机关触发时进行切换",
+    "params_default": "0;0;-1;-1;0;0;0;0;0",
+    "comments": "参数：比较多，具体看面板信息",
+    "param_tip": "1.指定切换地格，多个#分割$grid;2.切换后的元件id;3.可触发的目标类型，-1所有，0海，1陆，2空 多个逗号分割;4.指定军团，-1所有，多个逗号分割;5.触发类型 （0触发型 1占领型）;6.占领型的触发时机（0立即触发，N表示几回合后触发);7.触发型的触发次数 0无数次;8.指定触发地格类型 0:当前地格 1:指定坐标,多个#分割 2.周围N格;9.指定触发地格参数",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX83",
+    "name": "火堆",
+    "desc": "清除寒带气候的寒冷叠加层数",
+    "params_default": "1",
+    "comments": "参数：周围几格范围生效",
+    "param_tip": "1.范围",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX84",
+    "name": "前线",
+    "desc": "高级战争对碰模式：前线",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX85",
+    "name": "中线",
+    "desc": "高级战争对碰模式：中线",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  },
+  {
+    "id": "DX86",
+    "name": "后线",
+    "desc": "高级战争对碰模式：后线",
+    "params_default": "",
+    "comments": "",
+    "param_tip": "",
+    "param_tip_comment": "",
+    "grid": ""
+  }
+]

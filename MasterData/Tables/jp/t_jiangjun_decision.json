@@ -1,0 +1,101 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "フックスのしなやかさ",
+    "score": 6,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40197,
+    "buff_str": "作戦開始時、味方の軽装型と中装型地上ユニットの与えるダメージが<color=#dc4e07>30％</color>アップ、<color=#dc4e07>3</color>ターン持続。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "フックスの決断力",
+    "score": 8,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40198,
+    "buff_str": "作戦開始時、味方の軽装型と中装型地上ユニットの与えるダメージが<color=#dc4e07>20％</color>アップ、移動<color=#dc4e07>+2</color>、<color=#dc4e07>3</color>ターン持続。",
+    "debuff_str": "味方の重装型地上ユニットの受けるダメージが<color=#dc4e07>20％</color>アップ",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "フックスの厳しさ",
+    "score": 10,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40199,
+    "buff_str": "作戦開始時、味方の軽装型と中装型地上ユニットの移動<color=#dc4e07>+1</color>、<color=#dc4e07>2</color>ターン持続。",
+    "debuff_str": "味方の重装型地上ユニットの受けるダメージが<color=#dc4e07>30％</color>アップ",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "ラトの慎重さ",
+    "score": 6,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40200,
+    "buff_str": "味方の中装型と重装型地上ユニットの防御が<color=#dc4e07>30％</color>アップ、自走砲の火力が<color=#dc4e07>30％</color>アップ。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "ラトの洗練さ",
+    "score": 8,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40201,
+    "buff_str": "味方の中装型と重装型地上ユニットの防御が<color=#dc4e07>20％</color>アップ、自走砲の火力が<color=#dc4e07>20％</color>アップ。",
+    "debuff_str": "味方の軽装型地上ユニットの移動<color=#dc4e07>-1</color>。",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "ラトのエゴ",
+    "score": 10,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40202,
+    "buff_str": "味方の重装型地上ユニットの防御が<color=#dc4e07>10％</color>アップ、自走砲の火力が<color=#dc4e07>10％</color>アップ。",
+    "debuff_str": "味方の軽装型地上ユニットの移動<color=#dc4e07>-2</color>。",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "イーゴリの熱血",
+    "score": 6,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40203,
+    "buff_str": "味方の中装型地上ユニットは<color=#55c44d>2</color>ターンごとに耐久が<color=#dc4e07>30％</color>回復。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "name": "イーゴリの大胆さ",
+    "score": 8,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40204,
+    "buff_str": "味方の中装型地上ユニットは<color=#55c44d>2</color>ターンごとに耐久が<color=#dc4e07>20％</color>回復。",
+    "debuff_str": "ターン終了時、味方の軽装型と重装型地上ユニットは、追加で炎熱状態を<color=#da6329>1</color>スタック。",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 8,
+    "id": 9,
+    "name": "イーゴリの傲慢",
+    "score": 10,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40205,
+    "buff_str": "味方の中装型地上ユニットは<color=#55c44d>2</color>ターンごとに耐久が<color=#dc4e07>10％</color>回復。",
+    "debuff_str": "ターン終了時、味方の軽装型と重装型地上ユニットは、追加で炎熱状態を<color=#da6329>2</color>スタック。",
+    "head_path": "ui-tx-ren3"
+  }
+]

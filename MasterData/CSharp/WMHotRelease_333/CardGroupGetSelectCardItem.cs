@@ -1,0 +1,1 @@
+public delegate CardGroupSelectedCardItemCtrl CardGroupGetSelectCardItem();

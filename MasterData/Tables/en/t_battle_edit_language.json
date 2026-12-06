@@ -1,0 +1,592 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "label": "Replenishment Box"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "label": "The P.L.O.N's important supply. It must be protected from damage"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "label": "Supply Crate"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "label": "Your units will receive additional rewards upon reaching this location"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "label": "Goal Point"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "label": "Mission success confirmed upon the arrival of your designated units at this location"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "label": "Shot Point"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "label": "The commander can destroy nearby devices upon staying at this location"
+  },
+  {
+    "key": 8,
+    "id": 9,
+    "label": "Railway Vehicle"
+  },
+  {
+    "key": 9,
+    "id": 10,
+    "label": "Protect the Railway Vehicle from enemy destruction"
+  },
+  {
+    "key": 10,
+    "id": 11,
+    "label": "Damaged Guardrail"
+  },
+  {
+    "key": 11,
+    "id": 12,
+    "label": "A Damaged Guardrail that blocks movement. You can pass through it after attacking it for <color=#dc4e07>1</color> time"
+  },
+  {
+    "key": 12,
+    "id": 13,
+    "label": "Guardrail"
+  },
+  {
+    "key": 13,
+    "id": 14,
+    "label": "A Guardrail that blocks movement. You can pass through it after attacking it for <color=#dc4e07>2</color> times"
+  },
+  {
+    "key": 14,
+    "id": 15,
+    "label": "Enemy Reinforcement Point"
+  },
+  {
+    "key": 15,
+    "id": 16,
+    "label": "Every once in a while, a small number of enemy reinforcements will appear from this location"
+  },
+  {
+    "key": 16,
+    "id": 17,
+    "label": "Reinforcement Beacon"
+  },
+  {
+    "key": 17,
+    "id": 18,
+    "label": "Every once in a while, a large number of enemy reinforcements will appear around the Beacon"
+  },
+  {
+    "key": 18,
+    "id": 19,
+    "label": "Enemy Evacuation Point"
+  },
+  {
+    "key": 19,
+    "id": 20,
+    "label": "When the enemy reaches this point, you will fail the battle"
+  },
+  {
+    "key": 20,
+    "id": 21,
+    "label": "Quicksand"
+  },
+  {
+    "key": 21,
+    "id": 22,
+    "label": "There may be enemies ambushing in the Quicksand. Non-light ground units will consume an additional <color=#dc4e07>1</color> point of movement when passing through the Quicksand; air units are not affected"
+  },
+  {
+    "key": 22,
+    "id": 23,
+    "label": "Sandpile"
+  },
+  {
+    "key": 23,
+    "id": 24,
+    "label": "Sandpile that block progress can be passed after attacking. At the same time, supplies or ambushes of enemies may be hidden in the Sandpile"
+  },
+  {
+    "key": 24,
+    "id": 25,
+    "label": "Oasis"
+  },
+  {
+    "key": 25,
+    "id": 26,
+    "label": "Stay within the Oasis to avoid the negative impact of the <color=#0080ff>Tropical</color> Environment on team members, and the Heat status is reset to zero"
+  },
+  {
+    "key": 26,
+    "id": 27,
+    "label": "Retreat Point"
+  },
+  {
+    "key": 27,
+    "id": 28,
+    "label": "The enemies are fleeing there at full speed, stop them!"
+  },
+  {
+    "key": 28,
+    "id": 29,
+    "label": "Final Defense Line"
+  },
+  {
+    "key": 29,
+    "id": 30,
+    "label": "The enemy's Osprey-class reinforcements are trying to break through the defense and launch a fatal attack on the HMS Hood. They must be intercepted!"
+  },
+  {
+    "key": 30,
+    "id": 31,
+    "label": "Friendly Extraction Point"
+  },
+  {
+    "key": 31,
+    "id": 32,
+    "label": "Protect friendly units from evacuating the battlefield from here"
+  },
+  {
+    "key": 32,
+    "id": 33,
+    "label": "Shoal"
+  },
+  {
+    "key": 33,
+    "id": 34,
+    "label": "Heavy ground units cannot move in the Shoal. Non-heavy ground units consume more movement when moving in the Shoal; air units are not affected"
+  },
+  {
+    "key": 34,
+    "id": 35,
+    "label": "Enemy Evacuation & Call-For-Help Point"
+  },
+  {
+    "key": 35,
+    "id": 36,
+    "label": "Certain enemy units will evacuate the battlefield and call in massive reinforcements when they arrive here, so try to stop them!"
+  },
+  {
+    "key": 36,
+    "id": 37,
+    "label": "Detection Point"
+  },
+  {
+    "key": 37,
+    "id": 38,
+    "label": "Stay here to expose some enemies lurking in the Quicksand in advance. If used properly, it may have unexpected results?"
+  },
+  {
+    "key": 38,
+    "id": 39,
+    "label": "Hidden Path"
+  },
+  {
+    "key": 39,
+    "id": 40,
+    "label": "The \"Door\" of the Rogue mode, for testing"
+  },
+  {
+    "key": 40,
+    "id": 41,
+    "label": "Remaining Supplies"
+  },
+  {
+    "key": 41,
+    "id": 42,
+    "label": "There may be leftover baggage in the package. Attack <color=#dc4e07>1</color> time before removing the package."
+  },
+  {
+    "key": 42,
+    "id": 43,
+    "label": "Snows"
+  },
+  {
+    "key": 43,
+    "id": 44,
+    "label": "Heavy ground units ignore the effects of the Snows Terrain, and other ground units consume more movement when moving; air units are not affected."
+  },
+  {
+    "key": 44,
+    "id": 45,
+    "label": "Fire Point"
+  },
+  {
+    "key": 45,
+    "id": 46,
+    "label": "When you are at a Fire Point, the fire is increased by <color=#dc4e07>50%</color>. The effect will be removed after leaving"
+  },
+  {
+    "key": 46,
+    "id": 47,
+    "label": "Protection Point"
+  },
+  {
+    "key": 47,
+    "id": 48,
+    "label": "When stationed, your protection can be increased by <color=#dc4e07>50%</color>. The effect will be removed after leaving"
+  },
+  {
+    "key": 48,
+    "id": 49,
+    "label": "Fire Suppression Point"
+  },
+  {
+    "key": 49,
+    "id": 50,
+    "label": "When stationed, your fire can be reduced by <color=#dc4e07>50%</color>. The effect will be removed after leaving"
+  },
+  {
+    "key": 50,
+    "id": 51,
+    "label": "Protection Suppression Point"
+  },
+  {
+    "key": 51,
+    "id": 52,
+    "label": "When stationed, your protection can be reduced by <color=#dc4e07>50%</color>. The effect will be removed after leaving"
+  },
+  {
+    "key": 52,
+    "id": 53,
+    "label": "Grass Thicket"
+  },
+  {
+    "key": 53,
+    "id": 54,
+    "label": "When in the Grass Thicket and being attacked, there is a certain chance that you will <color=#0080ff>dodge</color> the attack"
+  },
+  {
+    "key": 54,
+    "id": 55,
+    "label": "Recovery Station"
+  },
+  {
+    "key": 55,
+    "id": 56,
+    "label": "After being located at a Recovery Station, a certain percentage of the durability and Mass Shield can be recovered at the beginning of the next turn."
+  },
+  {
+    "key": 56,
+    "id": 57,
+    "label": "Flame Emitter"
+  },
+  {
+    "key": 57,
+    "id": 58,
+    "label": "When stopped, the unit will suffer certain damage at the beginning of the next turn and add the <color=#0080ff>Burning</color> status"
+  },
+  {
+    "key": 58,
+    "id": 59,
+    "label": "Icing Device"
+  },
+  {
+    "key": 59,
+    "id": 60,
+    "label": "When stopped, the unit will suffer certain damage at the beginning of the next turn and add the <color=#0080ff>Iced</color> status"
+  },
+  {
+    "key": 60,
+    "id": 61,
+    "label": "Trap"
+  },
+  {
+    "key": 61,
+    "id": 62,
+    "label": "When a ground unit enters a Trap, the <color=#0080ff>Immobilization</color> status wll be exerted immediately"
+  },
+  {
+    "key": 62,
+    "id": 63,
+    "label": "Spike Trap"
+  },
+  {
+    "key": 63,
+    "id": 64,
+    "label": "When a ground unit enters a Spike Trap, it will immediately cause a certain amount of damage and exert the <color=#0080ff>Immobilization</color> status"
+  },
+  {
+    "key": 64,
+    "id": 65,
+    "label": "Landmine"
+  },
+  {
+    "key": 65,
+    "id": 66,
+    "label": "When a ground unit steps on a Landmine, it will cause certain damage to all ground units within <color=#dc4e07>1</color> circle nearby"
+  },
+  {
+    "key": 66,
+    "id": 67,
+    "label": "Naval Mine"
+  },
+  {
+    "key": 67,
+    "id": 68,
+    "label": "When triggered, it will cause certain damage to all ground or water units within 1 circle nearby"
+  },
+  {
+    "key": 68,
+    "id": 69,
+    "label": "Gasoline Barrel"
+  },
+  {
+    "key": 69,
+    "id": 70,
+    "label": "Attack it to make the Gasoline Barrel explode, causing certain damage to all ground units within <color=#dc4e07>1</color> circle nearby and exerting the <color=#0080ff>Burning</color> status"
+  },
+  {
+    "key": 70,
+    "id": 71,
+    "label": "Ammo Box"
+  },
+  {
+    "key": 71,
+    "id": 72,
+    "label": "Attack it to make the Ammo Box explode, causing certain damage to all ground units within <color=#dc4e07>1</color> circle nearby"
+  },
+  {
+    "key": 72,
+    "id": 73,
+    "label": "Liquid Nitrogen Barrel"
+  },
+  {
+    "key": 73,
+    "id": 74,
+    "label": "Attack it to make the Liquid Nitrogen Barrel explode, causing certain damage to all ground units within <color=#dc4e07>9</color> squares nearby and exerting the <color=#0080ff>Frozen</color> status"
+  },
+  {
+    "key": 74,
+    "id": 75,
+    "label": "Re-action Device"
+  },
+  {
+    "key": 75,
+    "id": 76,
+    "label": "You will immediately get an action opportunity when you stay here"
+  },
+  {
+    "key": 76,
+    "id": 77,
+    "label": "One-way Teleport"
+  },
+  {
+    "key": 77,
+    "id": 78,
+    "label": "Units that stop here will be teleported to an unknown location"
+  },
+  {
+    "key": 78,
+    "id": 79,
+    "label": "Two-way Teleport"
+  },
+  {
+    "key": 79,
+    "id": 80,
+    "label": "Units that stop here will be teleported to another teleport point"
+  },
+  {
+    "key": 80,
+    "id": 81,
+    "label": "Smoke Generator"
+  },
+  {
+    "key": 81,
+    "id": 82,
+    "label": "The device will be activated immediately after the ground unit enters, and the units hidden in the smoke will not be attacked"
+  },
+  {
+    "key": 82,
+    "id": 83,
+    "label": "Airship Engine Core"
+  },
+  {
+    "key": 83,
+    "id": 84,
+    "label": "The Engine Core of the Zeppelin airship has a complex structure and only Commander can successfully destroy it"
+  },
+  {
+    "key": 84,
+    "id": 85,
+    "label": "Hidden Wave-Clearing Point (for land use)"
+  },
+  {
+    "key": 85,
+    "id": 86,
+    "label": "A Wave-Clearing Point visible only in the ground editor, used on land"
+  },
+  {
+    "key": 86,
+    "id": 87,
+    "label": "Hidden Wave-Clearing Point (for navy use)"
+  },
+  {
+    "key": 87,
+    "id": 88,
+    "label": "A Wave-Clearing Point visible only in the ground editor, used at sea"
+  },
+  {
+    "key": 88,
+    "id": 89,
+    "label": "Ruins"
+  },
+  {
+    "key": 89,
+    "id": 90,
+    "label": "The dilapidated wall blocks the way forward. It can be completely destroyed after attacking <color=#dc4e07>2</color> times"
+  },
+  {
+    "key": 90,
+    "id": 91,
+    "label": "Enemy Evacuation Point"
+  },
+  {
+    "key": 91,
+    "id": 92,
+    "label": "Enemy units will evacuate the battlefield when they reach this point"
+  },
+  {
+    "key": 92,
+    "id": 93,
+    "label": "Clouds"
+  },
+  {
+    "key": 93,
+    "id": 94,
+    "label": "When an air unit in the Clouds is fighting, there is a 30% chance to initiate a <color=#0080ff>Dodge</color> status (prioritizes other dodge effects for settlement)"
+  },
+  {
+    "key": 94,
+    "id": 95,
+    "label": "Air Defense Alert Area"
+  },
+  {
+    "key": 95,
+    "id": 96,
+    "label": "At the beginning of each turn, the ground air defense forces will cover the area with air defense fire, ignoring dodge and causing certain damage to all air units in the area"
+  },
+  {
+    "key": 96,
+    "id": 97,
+    "label": "Jamming Device"
+  },
+  {
+    "key": 97,
+    "id": 98,
+    "label": "At the beginning of each turn, the Jamming Device will cause a small amount of damage to all air units within 1 circle around it and exert 1 layer of <color=#0080ff>Propulsion Obstacle</color>"
+  },
+  {
+    "key": 98,
+    "id": 99,
+    "label": "Lighting Balloon"
+  },
+  {
+    "key": 99,
+    "id": 100,
+    "label": "When your own unit is adjacent to it, you can light it up and illuminate the surrounding 5 squares area"
+  },
+  {
+    "key": 100,
+    "id": 101,
+    "label": "Signal Collection Point"
+  },
+  {
+    "key": 101,
+    "id": 102,
+    "label": "Wellington will go here to collect the signal, please provide protection for her"
+  },
+  {
+    "key": 102,
+    "id": 103,
+    "label": "Charging Point"
+  },
+  {
+    "key": 103,
+    "id": 104,
+    "label": "When your unit stops here, immediately recharge the ultimate skill to full (one-time, invalid for units that are already fully charged)"
+  },
+  {
+    "key": 104,
+    "id": 105,
+    "label": "Circuit Controller"
+  },
+  {
+    "key": 105,
+    "id": 106,
+    "label": "When your unit arrives, the power status of the Bailey Bridge can be switched"
+  },
+  {
+    "key": 106,
+    "id": 107,
+    "label": "Bailey Bridge"
+  },
+  {
+    "key": 107,
+    "id": 108,
+    "label": "Ground units cannot pass through while powered"
+  },
+  {
+    "key": 108,
+    "id": 109,
+    "label": "Generic Objective Marker (this name is not displayed)"
+  },
+  {
+    "key": 109,
+    "id": 110,
+    "label": "A general target point without logic, only an artistic expression, usually used with components that trigger effects when approached (this description is not displayed)"
+  },
+  {
+    "key": 110,
+    "id": 111,
+    "label": "Bonfire"
+  },
+  {
+    "key": 111,
+    "id": 112,
+    "label": "Stay within the Bonfire range to avoid the negative impact of the <color=#0080ff>Polar Climate</color> Environment on team members and clear the accumulated <color=#0080ff>Cold</color> status"
+  },
+  {
+    "key": 112,
+    "id": 113,
+    "label": ""
+  },
+  {
+    "key": 113,
+    "id": 114,
+    "label": ""
+  },
+  {
+    "key": 114,
+    "id": 115,
+    "label": "泥泞地带"
+  },
+  {
+    "key": 115,
+    "id": 116,
+    "label": "轻型地面单位经过时，额外消耗<color=#dc4e07>1</color>点移动力；非轻型地面单位经过时，额外消耗<color=#dc4e07>2</color>点移动力；空中单位不受影响"
+  },
+  {
+    "key": 116,
+    "id": 117,
+    "label": "碎裂围墙"
+  },
+  {
+    "key": 117,
+    "id": 118,
+    "label": "碎裂的墙壁摇摇欲坠，攻击<color=#dc4e07>1</color>次后可被彻底破坏"
+  }
+]

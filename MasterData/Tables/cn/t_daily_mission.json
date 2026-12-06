@@ -1,0 +1,122 @@
+[
+  {
+    "key": "0",
+    "id": "0",
+    "name": "日常1",
+    "desc": "通关任意主线关卡1次",
+    "condition_type": 9,
+    "param": "1#8;5;2;11;4;9;14;15;12;13",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "1",
+    "id": "1",
+    "name": "日常2",
+    "desc": "通关任意物资关卡1次",
+    "condition_type": 17,
+    "param": "1#1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "5",
+    "active_mission": "-1"
+  },
+  {
+    "key": "2",
+    "id": "2",
+    "name": "日常3",
+    "desc": "在主线关卡中击破敌方首领1次",
+    "condition_type": 13,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "3",
+    "id": "3",
+    "name": "日常4",
+    "desc": "累计击破2名敌人",
+    "condition_type": 14,
+    "param": "2",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "4",
+    "id": "4",
+    "name": "日常5",
+    "desc": "完成1次扫荡",
+    "condition_type": 15,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "5",
+    "id": "5",
+    "name": "日常6",
+    "desc": "完成1次调动",
+    "condition_type": 12,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "8",
+    "goto_param": "2",
+    "active_mission": "-1"
+  },
+  {
+    "key": "6",
+    "id": "6",
+    "name": "日常7",
+    "desc": "累计消耗50点体力",
+    "condition_type": 16,
+    "param": "50",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "7",
+    "id": "7",
+    "name": "日常8",
+    "desc": "累计消费1000国联币",
+    "condition_type": 10,
+    "param": "4001;1000",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "8",
+    "id": "8",
+    "name": "日常9",
+    "desc": "完成1次队员训练",
+    "condition_type": 33,
+    "param": "1",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "9",
+    "id": "9",
+    "name": "日常10",
+    "desc": "进行1次首领挑战",
+    "condition_type": 37,
+    "param": "1#11",
+    "award": "4-4002-15;7-7001-300;4-4001-5000",
+    "goto_type": "19",
+    "goto_param": "11",
+    "active_mission": "-1"
+  }
+]

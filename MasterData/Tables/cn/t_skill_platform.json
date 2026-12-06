@@ -1,0 +1,65 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "强体质",
+    "desc": "在宿舍平台休息时，每点精神恢复时间减少<color=#dc4e07>1</color>分钟",
+    "platform_type": "4",
+    "skill_type": 1,
+    "skill_param": "1"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "管理层",
+    "desc": "在控制平台值班时，精神消耗可减少<color=#dc4e07>20%</color>",
+    "platform_type": "1",
+    "skill_type": 2,
+    "skill_param": "1;20"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "机电工",
+    "desc": "在电力平台值班时，精神消耗可减少<color=#dc4e07>20%</color>",
+    "platform_type": "3",
+    "skill_type": 2,
+    "skill_param": "3;20"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "开采者",
+    "desc": "在开采平台值班时，精神消耗可减少<color=#dc4e07>20%</color>",
+    "platform_type": "2",
+    "skill_type": 2,
+    "skill_param": "2;20"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "航海员",
+    "desc": "原油贸易、成品油贸易所需时间缩短<color=#dc4e07>10%</color>",
+    "platform_type": "6",
+    "skill_type": 3,
+    "skill_param": "6;10"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "谈判家",
+    "desc": "原油贸易、成品油贸易的国联币收益提高<color=#dc4e07>10%</color>",
+    "platform_type": "6",
+    "skill_type": 4,
+    "skill_param": "6;4001;10"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "工程师",
+    "desc": "在电力平台值班时，每分钟发电量提高<color=#dc4e07>0.2</color>点",
+    "platform_type": "3",
+    "skill_type": 5,
+    "skill_param": "0.2"
+  }
+]

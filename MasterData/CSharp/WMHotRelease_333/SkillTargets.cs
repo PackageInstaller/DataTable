@@ -1,0 +1,22 @@
+public enum SkillTargets
+{
+	None,
+	Self,
+	SkillRange,
+	FriendsOrEnmies,
+	SudokuRange,
+	SpecialRange,
+	AttackRange,
+	Grids,
+	TargetArmyType,
+	IncludeDecoration,
+	TargetSoldierType,
+	TargetSpecifyType,
+	CrossRange,
+	MoveRange,
+	HadBuff,
+	RectRange,
+	IsSummoned,
+	AlreadyActed,
+	TargetDefenceArea
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "霍斯的灵活",
+    "score": 6,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40197,
+    "buff_str": "战斗开始时，我方轻型和中型地面单位伤害提高<color=#55c44d>30%</color>，持续<color=#55c44d>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "霍斯的果断",
+    "score": 8,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40198,
+    "buff_str": "战斗开始时，我方轻型和中型地面单位伤害提高<color=#55c44d>20%</color>，移动<color=#55c44d>+2</color>，持续<color=#55c44d>3</color>回合。",
+    "debuff_str": "我方重型地面单位受到伤害提高<color=#da6329>20%</color>。",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "霍斯的严苛",
+    "score": 10,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40199,
+    "buff_str": "战斗开始时，我方轻型和中型地面单位移动<color=#55c44d>+1</color>，持续<color=#55c44d>2</color>回合。",
+    "debuff_str": "我方重型地面单位受到伤害提高<color=#da6329>30%</color>。",
+    "head_path": "ui-tx-ren2"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "拉特的谨慎",
+    "score": 6,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40200,
+    "buff_str": "我方中型和重型地面单位防护提高<color=#55c44d>30%</color>，自行火炮火力提高<color=#55c44d>30%</color>。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "拉特的老练",
+    "score": 8,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40201,
+    "buff_str": "我方中型和重型地面单位防护提高<color=#55c44d>20%</color>，自行火炮火力提高<color=#55c44d>20%</color>。",
+    "debuff_str": "我方轻型地面单位移动<color=#da6329>-1</color>。",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "拉特的自负",
+    "score": 10,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40202,
+    "buff_str": "战斗开始时我方重型地面单位，防护提高<color=#55c44d>10%</color>。\n我方自走炮火力提高<color=#55c44d>10%</color>。",
+    "debuff_str": "我方轻型地面单位移动<color=#da6329>-2</color>。",
+    "head_path": "ui-tx-ren1"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "伊戈尔的热血",
+    "score": 6,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40203,
+    "buff_str": "我方中型地面单位每<color=#55c44d>2</color>回合恢复<color=#55c44d>30%</color>耐久。",
+    "debuff_str": "",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "name": "伊戈尔的胆识",
+    "score": 8,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40204,
+    "buff_str": "我方中型地面单位每<color=#55c44d>2</color>回合恢复<color=#55c44d>20%</color>耐久。",
+    "debuff_str": "我方轻型和重型地面单位每回合结束时，额外叠加<color=#da6329>1</color>层炎热状态。",
+    "head_path": "ui-tx-ren3"
+  },
+  {
+    "key": 8,
+    "id": 9,
+    "name": "伊戈尔的傲慢",
+    "score": 10,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40205,
+    "buff_str": "我方中型地面单位每<color=#55c44d>2</color>回合恢复<color=#55c44d>10%</color>耐久。",
+    "debuff_str": "我方轻型和重型地面单位每回合结束时，额外叠加<color=#da6329>2</color>层炎热状态。",
+    "head_path": "ui-tx-ren3"
+  }
+]

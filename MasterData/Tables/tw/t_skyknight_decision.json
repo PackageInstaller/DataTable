@@ -1,0 +1,101 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "視距測量",
+    "score": 10,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40211,
+    "buff_str": "戰鬥開始時，我方單位獲得<color=#dc4e07>5</color>層<color=#0080ff>精準強化</color>狀態，持續<color=#dc4e07>2</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_1"
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "多層預警",
+    "score": 8,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40212,
+    "buff_str": "戰鬥開始時，我方單位獲得<color=#dc4e07>1</color>層<color=#0080ff>堅韌</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_1"
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "情報針對",
+    "score": 6,
+    "belong_jiangjun": 1,
+    "add_skill_id": 40213,
+    "buff_str": "戰鬥開始時，我方單位獲得<color=#dc4e07>1</color>層<color=#0080ff>熱血</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_1"
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "高規格航空燃油",
+    "score": 10,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40214,
+    "buff_str": "戰鬥開始時，我方輕型戰鬥機單位獲得<color=#dc4e07>3</color>層<color=#0080ff>機動強化</color>狀態，持續<color=#dc4e07>2</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_2"
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "空氣刹車襟翼",
+    "score": 8,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40215,
+    "buff_str": "戰鬥開始時，我方輕型戰鬥機單位獲得<color=#0080ff>空氣刹車襟翼</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_2"
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "自動陀螺瞄具",
+    "score": 6,
+    "belong_jiangjun": 2,
+    "add_skill_id": 40216,
+    "buff_str": "戰鬥開始時，我方輕型戰鬥機單位獲得<color=#0080ff>必中</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_2"
+  },
+  {
+    "key": 6,
+    "id": 7,
+    "name": "附加結構裝甲",
+    "score": 10,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40217,
+    "buff_str": "戰鬥開始時，我方重型戰鬥機單位獲得<color=#dc4e07>5</color>層<color=#0080ff>防護強化</color>狀態，持續<color=#dc4e07>2</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_3"
+  },
+  {
+    "key": 7,
+    "id": 8,
+    "name": "重型機砲彈鏈",
+    "score": 8,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40218,
+    "buff_str": "戰鬥開始時，我方重型戰鬥機單位獲得<color=#0080ff>重型機砲彈鏈</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_3"
+  },
+  {
+    "key": 8,
+    "id": 9,
+    "name": "注水加力裝置",
+    "score": 6,
+    "belong_jiangjun": 3,
+    "add_skill_id": 40219,
+    "buff_str": "戰鬥開始時，我方重型戰鬥機獲得<color=#dc4e07>1</color>層<color=#0080ff>推進強化</color>狀態和<color=#dc4e07>3</color>層<color=#0080ff>機動強化</color>狀態，持續<color=#dc4e07>3</color>回合。",
+    "debuff_str": "",
+    "head_path": "sky_buff_3"
+  }
+]

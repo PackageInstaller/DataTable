@@ -1,0 +1,3 @@
+public class ChattingPanelCtrl : HotBehaviour
+{
+}

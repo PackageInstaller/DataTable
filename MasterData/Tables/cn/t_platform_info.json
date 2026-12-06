@@ -1,0 +1,50 @@
+[
+  {
+    "key": 0,
+    "id": 1,
+    "name": "控制中心",
+    "max_duty_num": 9,
+    "child_platform_num": 0,
+    "child_max_duty_num": 0
+  },
+  {
+    "key": 1,
+    "id": 2,
+    "name": "开采平台",
+    "max_duty_num": 9,
+    "child_platform_num": 4,
+    "child_max_duty_num": 0
+  },
+  {
+    "key": 2,
+    "id": 3,
+    "name": "电力平台",
+    "max_duty_num": 9,
+    "child_platform_num": 0,
+    "child_max_duty_num": 0
+  },
+  {
+    "key": 3,
+    "id": 4,
+    "name": "宿舍平台",
+    "max_duty_num": 9,
+    "child_platform_num": 0,
+    "child_max_duty_num": 0
+  },
+  {
+    "key": 4,
+    "id": 5,
+    "name": "精炼平台",
+    "max_duty_num": 0,
+    "child_platform_num": 4,
+    "child_max_duty_num": 1
+  },
+  {
+    "key": 5,
+    "id": 6,
+    "name": "运输平台",
+    "max_duty_num": 0,
+    "child_platform_num": 4,
+    "child_max_duty_num": 2
+  }
+]

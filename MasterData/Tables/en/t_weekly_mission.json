@@ -1,0 +1,122 @@
+[
+  {
+    "key": "0",
+    "id": "0",
+    "name": "Weekly 1",
+    "desc": "Pass any different Main Line Levels for 15 times",
+    "condition_type": 9,
+    "param": "15#8;5;2;11;4;9;14;15;12;13",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "1",
+    "id": "1",
+    "name": "Weekly 2",
+    "desc": "Pass any different Resource Stages for 10 times",
+    "condition_type": 17,
+    "param": "1#10",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "5",
+    "active_mission": "-1"
+  },
+  {
+    "key": "2",
+    "id": "2",
+    "name": "Weekly 3",
+    "desc": "Defeat the Boss in Main Line Levels for 3 times",
+    "condition_type": 13,
+    "param": "3",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "3",
+    "id": "3",
+    "name": "Weekly 4",
+    "desc": "Destroy 8 enemies in total",
+    "condition_type": 14,
+    "param": "8",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "4",
+    "id": "4",
+    "name": "Weekly 5",
+    "desc": "Complete the Sweep for 10 times",
+    "condition_type": 15,
+    "param": "10",
+    "award": "4-4002-20;9-9001-1;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "6",
+    "id": "6",
+    "name": "Weekly 6",
+    "desc": "Log in for 4 times in total",
+    "condition_type": 64,
+    "param": "4",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "1",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "7",
+    "id": "7",
+    "name": "Weekly 7",
+    "desc": "Consume 500 Stamina",
+    "condition_type": 16,
+    "param": "500",
+    "award": "4-4002-20;9-9001-1;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "1",
+    "active_mission": "-1"
+  },
+  {
+    "key": "8",
+    "id": "8",
+    "name": "Weekly 8",
+    "desc": "Consume 10000 Nation Coins",
+    "condition_type": 10,
+    "param": "4001;10000",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "2",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "9",
+    "id": "9",
+    "name": "Weekly 9",
+    "desc": "Exchange any item at the [Shop] 2 times with Medals",
+    "condition_type": 31,
+    "param": "1",
+    "award": "4-4002-20;5-5002-1;4-4001-8000",
+    "goto_type": "18",
+    "goto_param": "0",
+    "active_mission": "-1"
+  },
+  {
+    "key": "10",
+    "id": "10",
+    "name": "",
+    "desc": "",
+    "condition_type": 37,
+    "param": "3#11",
+    "award": "4-4002-20;3-3002-30;4-4001-8000",
+    "goto_type": "19",
+    "goto_param": "11",
+    "active_mission": "-1"
+  }
+]
