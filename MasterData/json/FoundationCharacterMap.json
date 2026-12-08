@@ -159,6 +159,14 @@
     "Action": "house_show",
     "NoRotation": []
   },
+  "A0142": {
+    "Id": "A0142",
+    "ClickSound": [],
+    "Move": "house_move",
+    "Idle": "house_idle",
+    "Action": "house_show",
+    "NoRotation": []
+  },
   "A0144": {
     "Id": "A0144",
     "ClickSound": [],
@@ -672,6 +680,14 @@
     "Action": "house_show",
     "NoRotation": []
   },
+  "S0186": {
+    "Id": "S0186",
+    "ClickSound": [],
+    "Move": "house_move",
+    "Idle": "house_idle",
+    "Action": "house_show",
+    "NoRotation": []
+  },
   "V0006": {
     "Id": "V0006",
     "ClickSound": [],
@@ -914,6 +930,14 @@
   },
   "V0177": {
     "Id": "V0177",
+    "ClickSound": [],
+    "Move": "house_move",
+    "Idle": "house_idle",
+    "Action": "house_show",
+    "NoRotation": []
+  },
+  "V0187": {
+    "Id": "V0187",
     "ClickSound": [],
     "Move": "house_move",
     "Idle": "house_idle",

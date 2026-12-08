@@ -28899,6 +28899,1451 @@
     "talentType": 1,
     "colorClass": 0
   },
+  "A014200": {
+    "id": "A014200",
+    "namelan": "characterlan_characterTalent_namelan_A014200",
+    "namelanText": "等级上限·初始",
+    "descriptionlan": "",
+    "name": "等级上限·初始",
+    "des": "",
+    "characterId": "A0142",
+    "index": 0,
+    "requireLevel": 0,
+    "requireStar": 0,
+    "requireCoin": null,
+    "requireItems": null,
+    "requireTalent": [],
+    "talentBankId": "T1047",
+    "defaultActive": 1,
+    "talentOption": [
+      "T1069",
+      "T1045",
+      "T1023"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014201": {
+    "id": "A014201",
+    "namelan": "characterlan_characterTalent_namelan_A014201",
+    "namelanText": "被动二·解锁",
+    "descriptionlan": "",
+    "name": "被动二·解锁",
+    "des": "",
+    "characterId": "A0142",
+    "index": 1,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1021",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014200"
+    ],
+    "talentBankId": "T1005",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014202": {
+    "id": "A014202",
+    "namelan": "characterlan_characterTalent_namelan_A014202",
+    "namelanText": "被动一·强化二",
+    "descriptionlan": "",
+    "name": "被动一·强化二",
+    "des": "",
+    "characterId": "A0142",
+    "index": 2,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1021",
+        "count": 5
+      },
+      {
+        "id": "1068",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014201"
+    ],
+    "talentBankId": "T1003",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014203": {
+    "id": "A014203",
+    "namelan": "characterlan_characterTalent_namelan_A014203",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 3,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1021",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014200"
+    ],
+    "talentBankId": "T1312",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014204": {
+    "id": "A014204",
+    "namelan": "characterlan_characterTalent_namelan_A014204",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 4,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1021",
+        "count": 5
+      },
+      {
+        "id": "1068",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014203"
+    ],
+    "talentBankId": "T1313",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014205": {
+    "id": "A014205",
+    "namelan": "characterlan_characterTalent_namelan_A014205",
+    "namelanText": "15级上限突破",
+    "descriptionlan": "",
+    "name": "15级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 5,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 10
+      },
+      {
+        "id": "1022",
+        "count": 10
+      },
+      {
+        "id": "1068",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "A014200"
+    ],
+    "talentBankId": "T1011",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1077",
+      "T1059",
+      "T1033"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 12000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014206": {
+    "id": "A014206",
+    "namelan": "characterlan_characterTalent_namelan_A014206",
+    "namelanText": "绝技·强化二",
+    "descriptionlan": "",
+    "name": "绝技·强化二",
+    "des": "",
+    "characterId": "A0142",
+    "index": 6,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1022",
+        "count": 5
+      },
+      {
+        "id": "1076",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "A014202",
+      "A014205"
+    ],
+    "talentBankId": "T1001",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014207": {
+    "id": "A014207",
+    "namelan": "characterlan_characterTalent_namelan_A014207",
+    "namelanText": "被动二·强化二",
+    "descriptionlan": "",
+    "name": "被动二·强化二",
+    "des": "",
+    "characterId": "A0142",
+    "index": 7,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1022",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "A014206"
+    ],
+    "talentBankId": "T1006",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014208": {
+    "id": "A014208",
+    "namelan": "characterlan_characterTalent_namelan_A014208",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 8,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1022",
+        "count": 5
+      },
+      {
+        "id": "1076",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "A014204",
+      "A014205"
+    ],
+    "talentBankId": "T1314",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014209": {
+    "id": "A014209",
+    "namelan": "characterlan_characterTalent_namelan_A014209",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 9,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1022",
+        "count": 5
+      },
+      {
+        "id": "1061",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014208"
+    ],
+    "talentBankId": "T1315",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014210": {
+    "id": "A014210",
+    "namelan": "characterlan_characterTalent_namelan_A014210",
+    "namelanText": "30级上限突破",
+    "descriptionlan": "",
+    "name": "30级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 10,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 8
+      },
+      {
+        "id": "1023",
+        "count": 8
+      },
+      {
+        "id": "1077",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "A014205"
+    ],
+    "talentBankId": "T1012",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1107",
+      "T1075",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014211": {
+    "id": "A014211",
+    "namelan": "characterlan_characterTalent_namelan_A014211",
+    "namelanText": "被动三·解锁",
+    "descriptionlan": "",
+    "name": "被动三·解锁",
+    "des": "",
+    "characterId": "A0142",
+    "index": 11,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1023",
+        "count": 5
+      },
+      {
+        "id": "1081",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "A014207",
+      "A014210"
+    ],
+    "talentBankId": "T1008",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014212": {
+    "id": "A014212",
+    "namelan": "characterlan_characterTalent_namelan_A014212",
+    "namelanText": "被动一·强化三",
+    "descriptionlan": "",
+    "name": "被动一·强化三",
+    "des": "",
+    "characterId": "A0142",
+    "index": 12,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1023",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014210",
+      "A014211"
+    ],
+    "talentBankId": "T1004",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014213": {
+    "id": "A014213",
+    "namelan": "characterlan_characterTalent_namelan_A014213",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 13,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1023",
+        "count": 5
+      },
+      {
+        "id": "1081",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "A014209",
+      "A014210"
+    ],
+    "talentBankId": "T1316",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014214": {
+    "id": "A014214",
+    "namelan": "characterlan_characterTalent_namelan_A014214",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 14,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1023",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 8
+      },
+      {
+        "id": "1065",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "A014210",
+      "A014213"
+    ],
+    "talentBankId": "T1317",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014215": {
+    "id": "A014215",
+    "namelan": "characterlan_characterTalent_namelan_A014215",
+    "namelanText": "50级上限突破",
+    "descriptionlan": "",
+    "name": "50级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 15,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1070",
+        "count": 4
+      },
+      {
+        "id": "1062",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014210"
+    ],
+    "talentBankId": "T1013",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1023",
+      "T1059",
+      "T1033"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014216": {
+    "id": "A014216",
+    "namelan": "characterlan_characterTalent_namelan_A014216",
+    "namelanText": "被动三·强化二",
+    "descriptionlan": "",
+    "name": "被动三·强化二",
+    "des": "",
+    "characterId": "A0142",
+    "index": 16,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1066",
+        "count": 5
+      },
+      {
+        "id": "1082",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014212",
+      "A014215"
+    ],
+    "talentBankId": "T1009",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014217": {
+    "id": "A014217",
+    "namelan": "characterlan_characterTalent_namelan_A014217",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 17,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 4
+      },
+      {
+        "id": "1078",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014214",
+      "A014215"
+    ],
+    "talentBankId": "T1318",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014218": {
+    "id": "A014218",
+    "namelan": "characterlan_characterTalent_namelan_A014218",
+    "namelanText": "精研",
+    "descriptionlan": "",
+    "name": "精研",
+    "des": "",
+    "characterId": "A0142",
+    "index": 18,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1070",
+        "count": 7
+      },
+      {
+        "id": "1066",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "A014215"
+    ],
+    "talentBankId": "T1048",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1107",
+      "T1035",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "9142002",
+    "talentType": 2,
+    "colorClass": 0
+  },
+  "A014219": {
+    "id": "A014219",
+    "namelan": "characterlan_characterTalent_namelan_A014219",
+    "namelanText": "绝技·强化三",
+    "descriptionlan": "",
+    "name": "绝技·强化三",
+    "des": "",
+    "characterId": "A0142",
+    "index": 19,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1066",
+        "count": 3
+      },
+      {
+        "id": "1062",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014216",
+      "A014218"
+    ],
+    "talentBankId": "T1002",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014220": {
+    "id": "A014220",
+    "namelan": "characterlan_characterTalent_namelan_A014220",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 20,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1024",
+        "count": 5
+      },
+      {
+        "id": "1074",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014217",
+      "A014218"
+    ],
+    "talentBankId": "T1319",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014221": {
+    "id": "A014221",
+    "namelan": "characterlan_characterTalent_namelan_A014221",
+    "namelanText": "70级上限突破",
+    "descriptionlan": "",
+    "name": "70级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 21,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1083",
+        "count": 3
+      },
+      {
+        "id": "1071",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014218"
+    ],
+    "talentBankId": "T1104",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1034",
+      "T1098",
+      "T1057"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014222": {
+    "id": "A014222",
+    "namelan": "characterlan_characterTalent_namelan_A014222",
+    "namelanText": "被动二·强化三",
+    "descriptionlan": "",
+    "name": "被动二·强化三",
+    "des": "",
+    "characterId": "A0142",
+    "index": 22,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1071",
+        "count": 3
+      },
+      {
+        "id": "1067",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "A014219",
+      "A014221"
+    ],
+    "talentBankId": "T1007",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014223": {
+    "id": "A014223",
+    "namelan": "characterlan_characterTalent_namelan_A014223",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 23,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1067",
+        "count": 2
+      },
+      {
+        "id": "1083",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "A014220",
+      "A014221"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014224": {
+    "id": "A014224",
+    "namelan": "characterlan_characterTalent_namelan_A014224",
+    "namelanText": "90级上限突破",
+    "descriptionlan": "",
+    "name": "90级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 24,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1087",
+        "count": 2
+      },
+      {
+        "id": "1088",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014221"
+    ],
+    "talentBankId": "T1014",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014225": {
+    "id": "A014225",
+    "namelan": "characterlan_characterTalent_namelan_A014225",
+    "namelanText": "被动三·强化三",
+    "descriptionlan": "",
+    "name": "被动三·强化三",
+    "des": "",
+    "characterId": "A0142",
+    "index": 25,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1084",
+        "count": 2
+      },
+      {
+        "id": "1086",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "A014222",
+      "A014224"
+    ],
+    "talentBankId": "T1010",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014226": {
+    "id": "A014226",
+    "namelan": "characterlan_characterTalent_namelan_A014226",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 26,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1025",
+        "count": 5
+      },
+      {
+        "id": "1088",
+        "count": 2
+      },
+      {
+        "id": "1089",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "A014223",
+      "A014224"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014227": {
+    "id": "A014227",
+    "namelan": "characterlan_characterTalent_namelan_A014227",
+    "namelanText": "100级上限突破",
+    "descriptionlan": "",
+    "name": "100级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 27,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1025",
+        "count": 6
+      },
+      {
+        "id": "1088",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014224"
+    ],
+    "talentBankId": "T1367",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014228": {
+    "id": "A014228",
+    "namelan": "characterlan_characterTalent_namelan_A014228",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 28,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 8
+      },
+      {
+        "id": "1025",
+        "count": 4
+      },
+      {
+        "id": "1088",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "A014227",
+      "A014226"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014229": {
+    "id": "A014229",
+    "namelan": "characterlan_characterTalent_namelan_A014229",
+    "namelanText": "110级上限突破",
+    "descriptionlan": "",
+    "name": "110级上限突破",
+    "des": "",
+    "characterId": "A0142",
+    "index": 29,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 18
+      },
+      {
+        "id": "1025",
+        "count": 9
+      },
+      {
+        "id": "1088",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "A014227"
+    ],
+    "talentBankId": "T1368",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "A014230": {
+    "id": "A014230",
+    "namelan": "characterlan_characterTalent_namelan_A014230",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "A0142",
+    "index": 30,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1025",
+        "count": 6
+      },
+      {
+        "id": "1088",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "A014229",
+      "A014228"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
   "A014400": {
     "id": "A014400",
     "namelan": "characterlan_characterTalent_namelan_A014400",
@@ -106929,6 +108374,1451 @@
     "talentType": 1,
     "colorClass": 0
   },
+  "S018600": {
+    "id": "S018600",
+    "namelan": "characterlan_characterTalent_namelan_S018600",
+    "namelanText": "等级上限·初始",
+    "descriptionlan": "",
+    "name": "等级上限·初始",
+    "des": "",
+    "characterId": "S0186",
+    "index": 0,
+    "requireLevel": 0,
+    "requireStar": 0,
+    "requireCoin": null,
+    "requireItems": null,
+    "requireTalent": [],
+    "talentBankId": "T1047",
+    "defaultActive": 1,
+    "talentOption": [
+      "T1069",
+      "T1045",
+      "T1023"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018601": {
+    "id": "S018601",
+    "namelan": "characterlan_characterTalent_namelan_S018601",
+    "namelanText": "被动二·解锁",
+    "descriptionlan": "",
+    "name": "被动二·解锁",
+    "des": "",
+    "characterId": "S0186",
+    "index": 1,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1041",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018600"
+    ],
+    "talentBankId": "T1005",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018602": {
+    "id": "S018602",
+    "namelan": "characterlan_characterTalent_namelan_S018602",
+    "namelanText": "被动一·强化二",
+    "descriptionlan": "",
+    "name": "被动一·强化二",
+    "des": "",
+    "characterId": "S0186",
+    "index": 2,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1041",
+        "count": 5
+      },
+      {
+        "id": "1072",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018601"
+    ],
+    "talentBankId": "T1003",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018603": {
+    "id": "S018603",
+    "namelan": "characterlan_characterTalent_namelan_S018603",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 3,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1041",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018600"
+    ],
+    "talentBankId": "T1312",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018604": {
+    "id": "S018604",
+    "namelan": "characterlan_characterTalent_namelan_S018604",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 4,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1041",
+        "count": 5
+      },
+      {
+        "id": "1080",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018603"
+    ],
+    "talentBankId": "T1313",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018605": {
+    "id": "S018605",
+    "namelan": "characterlan_characterTalent_namelan_S018605",
+    "namelanText": "15级上限突破",
+    "descriptionlan": "",
+    "name": "15级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 5,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 10
+      },
+      {
+        "id": "1042",
+        "count": 10
+      },
+      {
+        "id": "1060",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018600"
+    ],
+    "talentBankId": "T1011",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1077",
+      "T1059",
+      "T1033"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 12000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018606": {
+    "id": "S018606",
+    "namelan": "characterlan_characterTalent_namelan_S018606",
+    "namelanText": "绝技·强化二",
+    "descriptionlan": "",
+    "name": "绝技·强化二",
+    "des": "",
+    "characterId": "S0186",
+    "index": 6,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1042",
+        "count": 5
+      },
+      {
+        "id": "1072",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018602",
+      "S018605"
+    ],
+    "talentBankId": "T1001",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018607": {
+    "id": "S018607",
+    "namelan": "characterlan_characterTalent_namelan_S018607",
+    "namelanText": "被动二·强化二",
+    "descriptionlan": "",
+    "name": "被动二·强化二",
+    "des": "",
+    "characterId": "S0186",
+    "index": 7,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1042",
+        "count": 5
+      },
+      {
+        "id": "1081",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "S018606"
+    ],
+    "talentBankId": "T1006",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018608": {
+    "id": "S018608",
+    "namelan": "characterlan_characterTalent_namelan_S018608",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 8,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1042",
+        "count": 5
+      },
+      {
+        "id": "1060",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "S018604",
+      "S018605"
+    ],
+    "talentBankId": "T1314",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018609": {
+    "id": "S018609",
+    "namelan": "characterlan_characterTalent_namelan_S018609",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 9,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1042",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018608"
+    ],
+    "talentBankId": "T1315",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018610": {
+    "id": "S018610",
+    "namelan": "characterlan_characterTalent_namelan_S018610",
+    "namelanText": "30级上限突破",
+    "descriptionlan": "",
+    "name": "30级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 10,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 8
+      },
+      {
+        "id": "1043",
+        "count": 8
+      },
+      {
+        "id": "1061",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018605"
+    ],
+    "talentBankId": "T1012",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1119",
+      "T1105",
+      "T1061"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018611": {
+    "id": "S018611",
+    "namelan": "characterlan_characterTalent_namelan_S018611",
+    "namelanText": "被动三·解锁",
+    "descriptionlan": "",
+    "name": "被动三·解锁",
+    "des": "",
+    "characterId": "S0186",
+    "index": 11,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1043",
+        "count": 5
+      },
+      {
+        "id": "1069",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "S018607",
+      "S018610"
+    ],
+    "talentBankId": "T1008",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018612": {
+    "id": "S018612",
+    "namelan": "characterlan_characterTalent_namelan_S018612",
+    "namelanText": "被动一·强化三",
+    "descriptionlan": "",
+    "name": "被动一·强化三",
+    "des": "",
+    "characterId": "S0186",
+    "index": 12,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1043",
+        "count": 5
+      },
+      {
+        "id": "1065",
+        "count": 7
+      },
+      {
+        "id": "1061",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "S018610",
+      "S018611"
+    ],
+    "talentBankId": "T1004",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018613": {
+    "id": "S018613",
+    "namelan": "characterlan_characterTalent_namelan_S018613",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 13,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1043",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018609",
+      "S018610"
+    ],
+    "talentBankId": "T1316",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018614": {
+    "id": "S018614",
+    "namelan": "characterlan_characterTalent_namelan_S018614",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 14,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1043",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 6
+      },
+      {
+        "id": "1069",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "S018610",
+      "S018613"
+    ],
+    "talentBankId": "T1317",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018615": {
+    "id": "S018615",
+    "namelan": "characterlan_characterTalent_namelan_S018615",
+    "namelanText": "50级上限突破",
+    "descriptionlan": "",
+    "name": "50级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 15,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 4
+      },
+      {
+        "id": "1082",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018610"
+    ],
+    "talentBankId": "T1013",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1105",
+      "T1059",
+      "T1023"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018616": {
+    "id": "S018616",
+    "namelan": "characterlan_characterTalent_namelan_S018616",
+    "namelanText": "被动三·强化二",
+    "descriptionlan": "",
+    "name": "被动三·强化二",
+    "des": "",
+    "characterId": "S0186",
+    "index": 16,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1074",
+        "count": 4
+      },
+      {
+        "id": "1070",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018612",
+      "S018615"
+    ],
+    "talentBankId": "T1009",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018617": {
+    "id": "S018617",
+    "namelan": "characterlan_characterTalent_namelan_S018617",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 17,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1074",
+        "count": 5
+      },
+      {
+        "id": "1066",
+        "count": 4
+      }
+    ],
+    "requireTalent": [
+      "S018614",
+      "S018615"
+    ],
+    "talentBankId": "T1318",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018618": {
+    "id": "S018618",
+    "namelan": "characterlan_characterTalent_namelan_S018618",
+    "namelanText": "精研",
+    "descriptionlan": "",
+    "name": "精研",
+    "des": "",
+    "characterId": "S0186",
+    "index": 18,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1074",
+        "count": 8
+      },
+      {
+        "id": "1078",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "S018615"
+    ],
+    "talentBankId": "T1048",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1057",
+      "T1119",
+      "T1120"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "9186002",
+    "talentType": 2,
+    "colorClass": 0
+  },
+  "S018619": {
+    "id": "S018619",
+    "namelan": "characterlan_characterTalent_namelan_S018619",
+    "namelanText": "绝技·强化三",
+    "descriptionlan": "",
+    "name": "绝技·强化三",
+    "des": "",
+    "characterId": "S0186",
+    "index": 19,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 4
+      },
+      {
+        "id": "1070",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018616",
+      "S018618"
+    ],
+    "talentBankId": "T1002",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018620": {
+    "id": "S018620",
+    "namelan": "characterlan_characterTalent_namelan_S018620",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 20,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1044",
+        "count": 5
+      },
+      {
+        "id": "1070",
+        "count": 5
+      },
+      {
+        "id": "1082",
+        "count": 4
+      }
+    ],
+    "requireTalent": [
+      "S018617",
+      "S018618"
+    ],
+    "talentBankId": "T1319",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018621": {
+    "id": "S018621",
+    "namelan": "characterlan_characterTalent_namelan_S018621",
+    "namelanText": "70级上限突破",
+    "descriptionlan": "",
+    "name": "70级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 21,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1063",
+        "count": 2
+      },
+      {
+        "id": "1075",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018618"
+    ],
+    "talentBankId": "T1104",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1103",
+      "T1057",
+      "T1034"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018622": {
+    "id": "S018622",
+    "namelan": "characterlan_characterTalent_namelan_S018622",
+    "namelanText": "被动二·强化三",
+    "descriptionlan": "",
+    "name": "被动二·强化三",
+    "des": "",
+    "characterId": "S0186",
+    "index": 22,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1067",
+        "count": 2
+      },
+      {
+        "id": "1083",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "S018619",
+      "S018621"
+    ],
+    "talentBankId": "T1007",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018623": {
+    "id": "S018623",
+    "namelan": "characterlan_characterTalent_namelan_S018623",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 23,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1063",
+        "count": 3
+      },
+      {
+        "id": "1071",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018620",
+      "S018621"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018624": {
+    "id": "S018624",
+    "namelan": "characterlan_characterTalent_namelan_S018624",
+    "namelanText": "90级上限突破",
+    "descriptionlan": "",
+    "name": "90级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 24,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1085",
+        "count": 3
+      },
+      {
+        "id": "1087",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018621"
+    ],
+    "talentBankId": "T1014",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1105",
+      "T1098",
+      "T1120"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018625": {
+    "id": "S018625",
+    "namelan": "characterlan_characterTalent_namelan_S018625",
+    "namelanText": "被动三·强化三",
+    "descriptionlan": "",
+    "name": "被动三·强化三",
+    "des": "",
+    "characterId": "S0186",
+    "index": 25,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1085",
+        "count": 3
+      },
+      {
+        "id": "1089",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "S018622",
+      "S018624"
+    ],
+    "talentBankId": "T1010",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018626": {
+    "id": "S018626",
+    "namelan": "characterlan_characterTalent_namelan_S018626",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 26,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1045",
+        "count": 5
+      },
+      {
+        "id": "1089",
+        "count": 3
+      },
+      {
+        "id": "1088",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "S018623",
+      "S018624"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018627": {
+    "id": "S018627",
+    "namelan": "characterlan_characterTalent_namelan_S018627",
+    "namelanText": "100级上限突破",
+    "descriptionlan": "",
+    "name": "100级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 27,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1045",
+        "count": 6
+      },
+      {
+        "id": "1084",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018624"
+    ],
+    "talentBankId": "T1367",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018628": {
+    "id": "S018628",
+    "namelan": "characterlan_characterTalent_namelan_S018628",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 28,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 8
+      },
+      {
+        "id": "1045",
+        "count": 4
+      },
+      {
+        "id": "1084",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "S018627",
+      "S018626"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018629": {
+    "id": "S018629",
+    "namelan": "characterlan_characterTalent_namelan_S018629",
+    "namelanText": "110级上限突破",
+    "descriptionlan": "",
+    "name": "110级上限突破",
+    "des": "",
+    "characterId": "S0186",
+    "index": 29,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 18
+      },
+      {
+        "id": "1045",
+        "count": 9
+      },
+      {
+        "id": "1084",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "S018627"
+    ],
+    "talentBankId": "T1368",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "S018630": {
+    "id": "S018630",
+    "namelan": "characterlan_characterTalent_namelan_S018630",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "S0186",
+    "index": 30,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1045",
+        "count": 6
+      },
+      {
+        "id": "1084",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "S018629",
+      "S018628"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
   "V000600": {
     "id": "V000600",
     "namelan": "characterlan_characterTalent_namelan_V000600",
@@ -148823,6 +151713,1451 @@
     "requireTalent": [
       "V017729",
       "V017728"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018700": {
+    "id": "V018700",
+    "namelan": "characterlan_characterTalent_namelan_V018700",
+    "namelanText": "等级上限·初始",
+    "descriptionlan": "",
+    "name": "等级上限·初始",
+    "des": "",
+    "characterId": "V0187",
+    "index": 0,
+    "requireLevel": 0,
+    "requireStar": 0,
+    "requireCoin": null,
+    "requireItems": null,
+    "requireTalent": [],
+    "talentBankId": "T1047",
+    "defaultActive": 1,
+    "talentOption": [
+      "T1069",
+      "T1045",
+      "T1023"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018701": {
+    "id": "V018701",
+    "namelan": "characterlan_characterTalent_namelan_V018701",
+    "namelanText": "被动二·解锁",
+    "descriptionlan": "",
+    "name": "被动二·解锁",
+    "des": "",
+    "characterId": "V0187",
+    "index": 1,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1011",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018700"
+    ],
+    "talentBankId": "T1005",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018702": {
+    "id": "V018702",
+    "namelan": "characterlan_characterTalent_namelan_V018702",
+    "namelanText": "被动一·强化二",
+    "descriptionlan": "",
+    "name": "被动一·强化二",
+    "des": "",
+    "characterId": "V0187",
+    "index": 2,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1051",
+        "count": 5
+      },
+      {
+        "id": "1011",
+        "count": 5
+      },
+      {
+        "id": "1068",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "V018701"
+    ],
+    "talentBankId": "T1003",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018703": {
+    "id": "V018703",
+    "namelan": "characterlan_characterTalent_namelan_V018703",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 3,
+    "requireLevel": 1,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 1000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1011",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018700"
+    ],
+    "talentBankId": "T1312",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018704": {
+    "id": "V018704",
+    "namelan": "characterlan_characterTalent_namelan_V018704",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 4,
+    "requireLevel": 10,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 2000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1011",
+        "count": 5
+      },
+      {
+        "id": "1068",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018703"
+    ],
+    "talentBankId": "T1313",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018705": {
+    "id": "V018705",
+    "namelan": "characterlan_characterTalent_namelan_V018705",
+    "namelanText": "15级上限突破",
+    "descriptionlan": "",
+    "name": "15级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 5,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 10
+      },
+      {
+        "id": "1012",
+        "count": 10
+      },
+      {
+        "id": "1076",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018700"
+    ],
+    "talentBankId": "T1011",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1077",
+      "T1059",
+      "T1033"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 12000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018706": {
+    "id": "V018706",
+    "namelan": "characterlan_characterTalent_namelan_V018706",
+    "namelanText": "绝技·强化二",
+    "descriptionlan": "",
+    "name": "绝技·强化二",
+    "des": "",
+    "characterId": "V0187",
+    "index": 6,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1012",
+        "count": 5
+      },
+      {
+        "id": "1060",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "V018702",
+      "V018705"
+    ],
+    "talentBankId": "T1001",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018707": {
+    "id": "V018707",
+    "namelan": "characterlan_characterTalent_namelan_V018707",
+    "namelanText": "被动二·强化二",
+    "descriptionlan": "",
+    "name": "被动二·强化二",
+    "des": "",
+    "characterId": "V0187",
+    "index": 7,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1052",
+        "count": 5
+      },
+      {
+        "id": "1012",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "V018706"
+    ],
+    "talentBankId": "T1006",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018708": {
+    "id": "V018708",
+    "namelan": "characterlan_characterTalent_namelan_V018708",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 8,
+    "requireLevel": 15,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 4000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1012",
+        "count": 5
+      },
+      {
+        "id": "1060",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "V018704",
+      "V018705"
+    ],
+    "talentBankId": "T1314",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018709": {
+    "id": "V018709",
+    "namelan": "characterlan_characterTalent_namelan_V018709",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 9,
+    "requireLevel": 20,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 6000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1012",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "V018708"
+    ],
+    "talentBankId": "T1315",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018710": {
+    "id": "V018710",
+    "namelan": "characterlan_characterTalent_namelan_V018710",
+    "namelanText": "30级上限突破",
+    "descriptionlan": "",
+    "name": "30级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 10,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 8
+      },
+      {
+        "id": "1013",
+        "count": 8
+      },
+      {
+        "id": "1073",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "V018705"
+    ],
+    "talentBankId": "T1012",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1107",
+      "T1075",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018711": {
+    "id": "V018711",
+    "namelan": "characterlan_characterTalent_namelan_V018711",
+    "namelanText": "被动三·解锁",
+    "descriptionlan": "",
+    "name": "被动三·解锁",
+    "des": "",
+    "characterId": "V0187",
+    "index": 11,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1013",
+        "count": 5
+      },
+      {
+        "id": "1081",
+        "count": 6
+      }
+    ],
+    "requireTalent": [
+      "V018707",
+      "V018710"
+    ],
+    "talentBankId": "T1008",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018712": {
+    "id": "V018712",
+    "namelan": "characterlan_characterTalent_namelan_V018712",
+    "namelanText": "被动一·强化三",
+    "descriptionlan": "",
+    "name": "被动一·强化三",
+    "des": "",
+    "characterId": "V0187",
+    "index": 12,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1053",
+        "count": 5
+      },
+      {
+        "id": "1013",
+        "count": 5
+      },
+      {
+        "id": "1077",
+        "count": 8
+      },
+      {
+        "id": "1073",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018710",
+      "V018711"
+    ],
+    "talentBankId": "T1004",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018713": {
+    "id": "V018713",
+    "namelan": "characterlan_characterTalent_namelan_V018713",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 13,
+    "requireLevel": 30,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 8000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1013",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "V018709",
+      "V018710"
+    ],
+    "talentBankId": "T1316",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018714": {
+    "id": "V018714",
+    "namelan": "characterlan_characterTalent_namelan_V018714",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 14,
+    "requireLevel": 40,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 10000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1013",
+        "count": 5
+      },
+      {
+        "id": "1073",
+        "count": 5
+      },
+      {
+        "id": "1061",
+        "count": 7
+      }
+    ],
+    "requireTalent": [
+      "V018710",
+      "V018713"
+    ],
+    "talentBankId": "T1317",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018715": {
+    "id": "V018715",
+    "namelan": "characterlan_characterTalent_namelan_V018715",
+    "namelanText": "50级上限突破",
+    "descriptionlan": "",
+    "name": "50级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 15,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 3
+      },
+      {
+        "id": "1078",
+        "count": 4
+      }
+    ],
+    "requireTalent": [
+      "V018710"
+    ],
+    "talentBankId": "T1013",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1023",
+      "T1059",
+      "T1033"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018716": {
+    "id": "V018716",
+    "namelan": "characterlan_characterTalent_namelan_V018716",
+    "namelanText": "被动三·强化二",
+    "descriptionlan": "",
+    "name": "被动三·强化二",
+    "des": "",
+    "characterId": "V0187",
+    "index": 16,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018712",
+      "V018715"
+    ],
+    "talentBankId": "T1009",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018717": {
+    "id": "V018717",
+    "namelan": "characterlan_characterTalent_namelan_V018717",
+    "namelanText": "物防·强化",
+    "descriptionlan": "",
+    "name": "物防·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 17,
+    "requireLevel": 50,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 15000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018714",
+      "V018715"
+    ],
+    "talentBankId": "T1318",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018718": {
+    "id": "V018718",
+    "namelan": "characterlan_characterTalent_namelan_V018718",
+    "namelanText": "精研",
+    "descriptionlan": "",
+    "name": "精研",
+    "des": "",
+    "characterId": "V0187",
+    "index": 18,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 7
+      },
+      {
+        "id": "1074",
+        "count": 8
+      }
+    ],
+    "requireTalent": [
+      "V018715"
+    ],
+    "talentBankId": "T1048",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1107",
+      "T1035",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 36000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "9187002",
+    "talentType": 2,
+    "colorClass": 0
+  },
+  "V018719": {
+    "id": "V018719",
+    "namelan": "characterlan_characterTalent_namelan_V018719",
+    "namelanText": "绝技·强化三",
+    "descriptionlan": "",
+    "name": "绝技·强化三",
+    "des": "",
+    "characterId": "V0187",
+    "index": 19,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1054",
+        "count": 5
+      },
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1082",
+        "count": 4
+      },
+      {
+        "id": "1078",
+        "count": 4
+      }
+    ],
+    "requireTalent": [
+      "V018716",
+      "V018718"
+    ],
+    "talentBankId": "T1002",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018720": {
+    "id": "V018720",
+    "namelan": "characterlan_characterTalent_namelan_V018720",
+    "namelanText": "素防·强化",
+    "descriptionlan": "",
+    "name": "素防·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 20,
+    "requireLevel": 60,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 20000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1014",
+        "count": 5
+      },
+      {
+        "id": "1078",
+        "count": 5
+      },
+      {
+        "id": "1062",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018717",
+      "V018718"
+    ],
+    "talentBankId": "T1319",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018721": {
+    "id": "V018721",
+    "namelan": "characterlan_characterTalent_namelan_V018721",
+    "namelanText": "70级上限突破",
+    "descriptionlan": "",
+    "name": "70级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 21,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1079",
+        "count": 3
+      },
+      {
+        "id": "1063",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "V018718"
+    ],
+    "talentBankId": "T1104",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1034",
+      "T1098",
+      "T1057"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018722": {
+    "id": "V018722",
+    "namelan": "characterlan_characterTalent_namelan_V018722",
+    "namelanText": "被动二·强化三",
+    "descriptionlan": "",
+    "name": "被动二·强化三",
+    "des": "",
+    "characterId": "V0187",
+    "index": 22,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1079",
+        "count": 3
+      },
+      {
+        "id": "1075",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018719",
+      "V018721"
+    ],
+    "talentBankId": "T1007",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018723": {
+    "id": "V018723",
+    "namelan": "characterlan_characterTalent_namelan_V018723",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 23,
+    "requireLevel": 70,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 25000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1075",
+        "count": 2
+      },
+      {
+        "id": "1063",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018720",
+      "V018721"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018724": {
+    "id": "V018724",
+    "namelan": "characterlan_characterTalent_namelan_V018724",
+    "namelanText": "90级上限突破",
+    "descriptionlan": "",
+    "name": "90级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 24,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1088",
+        "count": 3
+      },
+      {
+        "id": "1086",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018721"
+    ],
+    "talentBankId": "T1014",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018725": {
+    "id": "V018725",
+    "namelan": "characterlan_characterTalent_namelan_V018725",
+    "namelanText": "被动三·强化三",
+    "descriptionlan": "",
+    "name": "被动三·强化三",
+    "des": "",
+    "characterId": "V0187",
+    "index": 25,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1055",
+        "count": 5
+      },
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1084",
+        "count": 3
+      },
+      {
+        "id": "1089",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018722",
+      "V018724"
+    ],
+    "talentBankId": "T1010",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018726": {
+    "id": "V018726",
+    "namelan": "characterlan_characterTalent_namelan_V018726",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 26,
+    "requireLevel": 90,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 30000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1015",
+        "count": 5
+      },
+      {
+        "id": "1085",
+        "count": 3
+      },
+      {
+        "id": "1086",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018723",
+      "V018724"
+    ],
+    "talentBankId": "T1321",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018727": {
+    "id": "V018727",
+    "namelan": "characterlan_characterTalent_namelan_V018727",
+    "namelanText": "100级上限突破",
+    "descriptionlan": "",
+    "name": "100级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 27,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1015",
+        "count": 6
+      },
+      {
+        "id": "1085",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018724"
+    ],
+    "talentBankId": "T1367",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 1,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018728": {
+    "id": "V018728",
+    "namelan": "characterlan_characterTalent_namelan_V018728",
+    "namelanText": "攻击·强化",
+    "descriptionlan": "",
+    "name": "攻击·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 28,
+    "requireLevel": 100,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 40000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 8
+      },
+      {
+        "id": "1015",
+        "count": 4
+      },
+      {
+        "id": "1085",
+        "count": 2
+      }
+    ],
+    "requireTalent": [
+      "V018727",
+      "V018726"
+    ],
+    "talentBankId": "T1320",
+    "defaultActive": 0,
+    "talentOption": [],
+    "talentOptionReset": null,
+    "pointIcon": "",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018729": {
+    "id": "V018729",
+    "namelan": "characterlan_characterTalent_namelan_V018729",
+    "namelanText": "110级上限突破",
+    "descriptionlan": "",
+    "name": "110级上限突破",
+    "des": "",
+    "characterId": "V0187",
+    "index": 29,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 18
+      },
+      {
+        "id": "1015",
+        "count": 9
+      },
+      {
+        "id": "1085",
+        "count": 5
+      }
+    ],
+    "requireTalent": [
+      "V018727"
+    ],
+    "talentBankId": "T1368",
+    "defaultActive": 0,
+    "talentOption": [
+      "T1108",
+      "T1057",
+      "T1105"
+    ],
+    "talentOptionReset": [
+      {
+        "id": "3",
+        "count": 48000
+      }
+    ],
+    "pointIcon": "res_1",
+    "pointCount": 0,
+    "rewardItemId": "",
+    "talentType": 1,
+    "colorClass": 0
+  },
+  "V018730": {
+    "id": "V018730",
+    "namelan": "characterlan_characterTalent_namelan_V018730",
+    "namelanText": "生命·强化",
+    "descriptionlan": "",
+    "name": "生命·强化",
+    "des": "",
+    "characterId": "V0187",
+    "index": 30,
+    "requireLevel": 110,
+    "requireStar": 0,
+    "requireCoin": [
+      {
+        "id": "3",
+        "count": 50000
+      }
+    ],
+    "requireItems": [
+      {
+        "id": "1093",
+        "count": 12
+      },
+      {
+        "id": "1015",
+        "count": 6
+      },
+      {
+        "id": "1085",
+        "count": 3
+      }
+    ],
+    "requireTalent": [
+      "V018729",
+      "V018728"
     ],
     "talentBankId": "T1321",
     "defaultActive": 0,

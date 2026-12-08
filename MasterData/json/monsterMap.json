@@ -42375,6 +42375,95 @@
       "1-20-19"
     ]
   },
+  "69101_ZLZ110101": {
+    "id": "69101_ZLZ110101",
+    "NameLan": "monsterLan_monster_nameLan_69101_ZLZ110101",
+    "NameLanText": "地土",
+    "monsterModel": "BD001",
+    "modelType": "1",
+    "monsterSkin": "BD00102",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 1,
+    "attribution": "69101_ZLZ110101",
+    "gender": 0,
+    "skills": [
+      [
+        "BD00171",
+        "1"
+      ],
+      [
+        "BD00172",
+        "1"
+      ],
+      [
+        "BD00181",
+        "1"
+      ],
+      [
+        "BD00182",
+        "1"
+      ],
+      [
+        "BD00183",
+        "1"
+      ],
+      [
+        "BD00184",
+        "1"
+      ],
+      [
+        "BD00185",
+        "1"
+      ],
+      [
+        "BD00186",
+        "1"
+      ],
+      [
+        "BD00187",
+        "1"
+      ],
+      [
+        "BD00188",
+        "1"
+      ],
+      [
+        "BD00189",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "BD00191",
+        "1"
+      ],
+      [
+        "BD00192",
+        "1"
+      ],
+      [
+        "BD00193",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69101_ZLZ110101",
+    "monsterDesLanText": "曲解降临，来自大地的扭曲化身出现在眼前，踏碎来古市的街道。下型体拱卫而出，大地震颤，天崩地裂，该巨型曲解似乎拥有支配大地的力量……",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69101_ZLZ110101",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "Square,2",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "40",
+      "1-5-30",
+      "6-6-10",
+      "1-20-19"
+    ]
+  },
   "69111_ZLZ800301": {
     "id": "69111_ZLZ800301",
     "NameLan": "monsterLan_monster_nameLan_69111_ZLZ800301",
@@ -42394,6 +42483,47 @@
     "monsterDesLanText": "火婴所召唤的载具，无生命反应，遵从火婴的指令行动。",
     "type": 1,
     "monsterTagLan": "monsterLan_monster_monsterTagLan_69111_ZLZ800301",
+    "monsterTagLanText": "远程;混合",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "40",
+      "1-5-30",
+      "6-6-16",
+      "1-20-19"
+    ]
+  },
+  "69112_ZLZ110301": {
+    "id": "69112_ZLZ110301",
+    "NameLan": "monsterLan_monster_nameLan_69112_ZLZ110301",
+    "NameLanText": "烈焰之乘",
+    "monsterModel": "CD013",
+    "modelType": "1",
+    "monsterSkin": "CD01301",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 1,
+    "attribution": "69112_ZLZ110301",
+    "gender": 0,
+    "skills": [
+      [
+        "CD01302",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CD01305",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69112_ZLZ110301",
+    "monsterDesLanText": "火婴所召唤的载具，无生命反应，遵从火婴的指令行动。",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69112_ZLZ110301",
     "monsterTagLanText": "远程;混合",
     "tipsDesLan": "",
     "size": "",
@@ -42991,6 +43121,258 @@
       "1-20-19"
     ]
   },
+  "69201_ZLZ110201": {
+    "id": "69201_ZLZ110201",
+    "NameLan": "monsterLan_monster_nameLan_69201_ZLZ110201",
+    "NameLanText": "衔刀灵犬.盈",
+    "monsterModel": "CV006",
+    "modelType": "1",
+    "monsterSkin": "CV00601",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69201_ZLZ110201",
+    "gender": 0,
+    "skills": [
+      [
+        "CV00601",
+        "1"
+      ],
+      [
+        "CV00602",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CV00603",
+        "1"
+      ],
+      [
+        "CV00605",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69201_ZLZ110201",
+    "monsterDesLanText": "衔着利刃的犬形怪物，有着细犬般的敏捷与力量，能使用曲解之力限制敌人的移动，具有盈的能力",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69201_ZLZ110201",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69201_ZLZ110301": {
+    "id": "69201_ZLZ110301",
+    "NameLan": "monsterLan_monster_nameLan_69201_ZLZ110301",
+    "NameLanText": "火婴",
+    "monsterModel": "BV003",
+    "modelType": "1",
+    "monsterSkin": "BV00301",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69201_ZLZ110301",
+    "gender": 0,
+    "skills": [
+      [
+        "BV00321",
+        "1"
+      ],
+      [
+        "BV00322",
+        "1"
+      ],
+      [
+        "BV00323",
+        "1"
+      ],
+      [
+        "BV00324",
+        "1"
+      ],
+      [
+        "BV00325",
+        "1"
+      ],
+      [
+        "BV00326",
+        "1"
+      ],
+      [
+        "BV00327",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "BV00331",
+        "1"
+      ],
+      [
+        "BV00333",
+        "1"
+      ],
+      [
+        "BV00334",
+        "1"
+      ],
+      [
+        "BV00335",
+        "1"
+      ],
+      [
+        "BV00341",
+        "1"
+      ],
+      [
+        "BV00342",
+        "1"
+      ],
+      [
+        "BV00343",
+        "1"
+      ],
+      [
+        "BV00353",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69201_ZLZ110301",
+    "monsterDesLanText": "曲解降临，来自火焰的扭曲化身出现在眼前，爆炸吞噬基金会分部废墟。下型体拱卫而出，烈火燃烧，灼烤如狱，该曲解似乎拥有掌控火焰的力量……",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69201_ZLZ110301",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69201_ZLZ110311": {
+    "id": "69201_ZLZ110311",
+    "NameLan": "monsterLan_monster_nameLan_69201_ZLZ110311",
+    "NameLanText": "玄甲魂将·朱",
+    "monsterModel": "EV053",
+    "modelType": "1",
+    "monsterSkin": "EV05301",
+    "AIConfigId": "EV05301",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69201_ZLZ110311",
+    "gender": 0,
+    "skills": [
+      [
+        "EV05301",
+        "1"
+      ],
+      [
+        "EV05302",
+        "1"
+      ],
+      [
+        "EV05311",
+        "1"
+      ],
+      [
+        "EV05321",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "EV05304",
+        "1"
+      ],
+      [
+        "EV05305",
+        "1"
+      ],
+      [
+        "EV05307",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69201_ZLZ110311",
+    "monsterDesLanText": "深埋于将军冢下的玄甲，受曲解力量的影响，异变成手持巨剑的怪物。它们盔甲齐备，盔帽红缨，战力不可小觑。",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69201_ZLZ110311",
+    "monsterTagLanText": "近战;属性偷取",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "150",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69201_ZLZ110321": {
+    "id": "69201_ZLZ110321",
+    "NameLan": "monsterLan_monster_nameLan_69201_ZLZ110321",
+    "NameLanText": "衔刀灵犬.盈",
+    "monsterModel": "CV006",
+    "modelType": "1",
+    "monsterSkin": "CV00601",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69201_ZLZ110321",
+    "gender": 0,
+    "skills": [
+      [
+        "CV00601",
+        "1"
+      ],
+      [
+        "CV00602",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CV00603",
+        "1"
+      ],
+      [
+        "CV00605",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69201_ZLZ110321",
+    "monsterDesLanText": "衔着利刃的犬形怪物，有着细犬般的敏捷与力量，能使用曲解之力限制敌人的移动，具有盈的能力",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69201_ZLZ110321",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
   "69201_ZLZ600201": {
     "id": "69201_ZLZ600201",
     "NameLan": "monsterLan_monster_nameLan_69201_ZLZ600201",
@@ -43291,6 +43673,79 @@
       "1-20-19"
     ]
   },
+  "69201_ZSLB1006": {
+    "id": "69201_ZSLB1006",
+    "NameLan": "monsterLan_monster_nameLan_69201_ZSLB1006",
+    "NameLanText": "寄蛊傀",
+    "monsterModel": "BV015",
+    "modelType": "1",
+    "monsterSkin": "BV01501",
+    "AIConfigId": "BV01501",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69201_ZSLB1006",
+    "gender": 0,
+    "skills": [
+      [
+        "BV01501",
+        "1"
+      ],
+      [
+        "BV01502",
+        "1"
+      ],
+      [
+        "BV01511",
+        "1"
+      ],
+      [
+        "BV01521",
+        "1"
+      ],
+      [
+        "BV01522",
+        "1"
+      ],
+      [
+        "BV01523",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "BV01503",
+        "1"
+      ],
+      [
+        "BV01504",
+        "1"
+      ],
+      [
+        "BV01505",
+        "1"
+      ],
+      [
+        "BV01506",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69201_ZSLB1006",
+    "monsterDesLanText": "于西南深山中尘存千年的神秘蛊虫被曲解之力包裹，化茧，然后蜕变出了这等类人的怪物。\n此曲解背生单翅，首有三角，瓜似鹰雕。据基金会分析，母蛊寄宿在其右眼之中，得之可制蛊解。",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69201_ZSLB1006",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
   "69202_TT100120": {
     "id": "69202_TT100120",
     "NameLan": "monsterLan_monster_nameLan_69202_ZLZ600202",
@@ -43339,6 +43794,165 @@
     "helpId": "",
     "threat": [
       "150",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69202_ZLZ110201": {
+    "id": "69202_ZLZ110201",
+    "NameLan": "monsterLan_monster_nameLan_69202_ZLZ110201",
+    "NameLanText": "衔刀灵犬.亏",
+    "monsterModel": "CV006",
+    "modelType": "1",
+    "monsterSkin": "CV00601",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69202_ZLZ110201",
+    "gender": 0,
+    "skills": [
+      [
+        "CV00601",
+        "1"
+      ],
+      [
+        "CV00602",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CV00603",
+        "1"
+      ],
+      [
+        "CV00606",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69202_ZLZ110201",
+    "monsterDesLanText": "衔着利刃的犬形怪物，有着细犬般的敏捷与力量，能使用曲解之力限制敌人的移动，具有亏的能力",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69202_ZLZ110201",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69202_ZLZ110311": {
+    "id": "69202_ZLZ110311",
+    "NameLan": "monsterLan_monster_nameLan_69202_ZLZ110311",
+    "NameLanText": "玄甲魂将·紫",
+    "monsterModel": "EV054",
+    "modelType": "1",
+    "monsterSkin": "EV05401",
+    "AIConfigId": "EV05401",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69202_ZLZ110311",
+    "gender": 0,
+    "skills": [
+      [
+        "EV05401",
+        "1"
+      ],
+      [
+        "EV05402",
+        "1"
+      ],
+      [
+        "EV05411",
+        "1"
+      ],
+      [
+        "EV05421",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "EV05404",
+        "1"
+      ],
+      [
+        "EV05405",
+        "1"
+      ],
+      [
+        "EV05407",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69202_ZLZ110311",
+    "monsterDesLanText": "深埋于将军冢下的玄甲，受曲解力量的影响，异变成手持巨剑的怪物。它们盔甲齐备，盔帽紫缨，战力不可小觑。",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69202_ZLZ110311",
+    "monsterTagLanText": "近战;构素",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "150",
+      "1-5-40",
+      "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69202_ZLZ110321": {
+    "id": "69202_ZLZ110321",
+    "NameLan": "monsterLan_monster_nameLan_69202_ZLZ110321",
+    "NameLanText": "衔刀灵犬.亏",
+    "monsterModel": "CV006",
+    "modelType": "1",
+    "monsterSkin": "CV00601",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 2,
+    "attribution": "69202_ZLZ110321",
+    "gender": 0,
+    "skills": [
+      [
+        "CV00601",
+        "1"
+      ],
+      [
+        "CV00602",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CV00603",
+        "1"
+      ],
+      [
+        "CV00606",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69202_ZLZ110321",
+    "monsterDesLanText": "衔着利刃的犬形怪物，有着细犬般的敏捷与力量，能使用曲解之力限制敌人的移动，具有亏的能力",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69202_ZLZ110321",
+    "monsterTagLanText": "近战;物理",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "100",
       "1-5-40",
       "6-7-20",
       "1-20-19"
@@ -43798,6 +44412,59 @@
       "1-20-19"
     ]
   },
+  "69211_ZLZ110301": {
+    "id": "69211_ZLZ110301",
+    "NameLan": "monsterLan_monster_nameLan_69211_ZLZ110301",
+    "NameLanText": "烈焰之乘",
+    "monsterModel": "CD013",
+    "modelType": "1",
+    "monsterSkin": "CD01301",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 1,
+    "job": 1,
+    "attribution": "69211_ZLZ110301",
+    "gender": 0,
+    "skills": [
+      [
+        "CD01301",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "CD01303",
+        "1"
+      ],
+      [
+        "CD01304",
+        "1"
+      ],
+      [
+        "CD01314",
+        "1"
+      ],
+      [
+        "CD01305",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69211_ZLZ110301",
+    "monsterDesLanText": "火婴所召唤的载具，无生命反应，遵从火婴的指令行动。",
+    "type": 1,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69211_ZLZ110301",
+    "monsterTagLanText": "远程;混合",
+    "tipsDesLan": "",
+    "size": "",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "40",
+      "1-5-30",
+      "6-6-16",
+      "1-20-19"
+    ]
+  },
   "69211_ZLZ800301": {
     "id": "69211_ZLZ800301",
     "NameLan": "monsterLan_monster_nameLan_69211_ZLZ800301",
@@ -43982,6 +44649,192 @@
       "100",
       "1-5-40",
       "6-7-20",
+      "1-20-19"
+    ]
+  },
+  "69401_ZLZ110201": {
+    "id": "69401_ZLZ110201",
+    "NameLan": "monsterLan_monster_nameLan_69401_ZLZ110201",
+    "NameLanText": "天月",
+    "monsterModel": "BW002",
+    "modelType": "1",
+    "monsterSkin": "BW00201",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 2,
+    "job": 4,
+    "attribution": "69401_ZLZ110201",
+    "gender": 0,
+    "skills": [
+      [
+        "BW00202",
+        "1"
+      ],
+      [
+        "BW00222",
+        "1"
+      ],
+      [
+        "BW00241",
+        "1"
+      ],
+      [
+        "BW00242",
+        "1"
+      ],
+      [
+        "BW00232",
+        "1"
+      ],
+      [
+        "BW00251",
+        "1"
+      ],
+      [
+        "BW00252",
+        "1"
+      ],
+      [
+        "BW00261",
+        "1"
+      ],
+      [
+        "BW00262",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "BW00204",
+        "1"
+      ],
+      [
+        "BW00205",
+        "1"
+      ],
+      [
+        "BW00223",
+        "1"
+      ],
+      [
+        "BW00233",
+        "1"
+      ],
+      [
+        "BW00206",
+        "1"
+      ],
+      [
+        "BW00207",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69401_ZLZ110201",
+    "monsterDesLanText": "曲解降临，来自月亮的扭曲化身出现在眼前，将列车笼罩于暴雨之中。下型体拱卫而出，猩红明月，急雨如刀，该曲解似乎会根据月亮的月盈月亏展现出不同的破坏力……",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69401_ZLZ110201",
+    "monsterTagLanText": "远程;构素",
+    "tipsDesLan": "",
+    "size": "Square,3",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "50",
+      "1-3-50",
+      "4-5-20",
+      "1-20-19"
+    ]
+  },
+  "69401_ZLZ110321": {
+    "id": "69401_ZLZ110321",
+    "NameLan": "monsterLan_monster_nameLan_69401_ZLZ110321",
+    "NameLanText": "天月",
+    "monsterModel": "BW002",
+    "modelType": "1",
+    "monsterSkin": "BW00201",
+    "AIConfigId": "",
+    "counterproperty": 2,
+    "attacktype": 2,
+    "job": 4,
+    "attribution": "69401_ZLZ110321",
+    "gender": 0,
+    "skills": [
+      [
+        "BW00202",
+        "1"
+      ],
+      [
+        "BW00222",
+        "1"
+      ],
+      [
+        "BW00241",
+        "1"
+      ],
+      [
+        "BW00242",
+        "1"
+      ],
+      [
+        "BW00232",
+        "1"
+      ],
+      [
+        "BW00251",
+        "1"
+      ],
+      [
+        "BW00252",
+        "1"
+      ],
+      [
+        "BW00261",
+        "1"
+      ],
+      [
+        "BW00262",
+        "1"
+      ]
+    ],
+    "passiveskills": [
+      [
+        "BW00204",
+        "1"
+      ],
+      [
+        "BW00205",
+        "1"
+      ],
+      [
+        "BW00223",
+        "1"
+      ],
+      [
+        "BW00233",
+        "1"
+      ],
+      [
+        "BW00206",
+        "1"
+      ],
+      [
+        "BW00207",
+        "1"
+      ]
+    ],
+    "monsterDesLan": "monsterLan_monster_monsterDesLan_69401_ZLZ110321",
+    "monsterDesLanText": "曲解降临，来自月亮的扭曲化身出现在眼前，将列车笼罩于暴雨之中。下型体拱卫而出，猩红明月，急雨如刀，该曲解似乎会根据月亮的月盈月亏展现出不同的破坏力……",
+    "type": 2,
+    "monsterTagLan": "monsterLan_monster_monsterTagLan_69401_ZLZ110321",
+    "monsterTagLanText": "远程;构素",
+    "tipsDesLan": "",
+    "size": "Square,3",
+    "hideShowinfo": false,
+    "helpId": "",
+    "threat": [
+      "50",
+      "1-3-50",
+      "4-5-20",
       "1-20-19"
     ]
   },

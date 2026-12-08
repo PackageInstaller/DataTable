@@ -32022,6 +32022,1290 @@
       ]
     ]
   },
+  "A0142031": {
+    "HeroId": "A0142",
+    "GroupId": "A014203",
+    "Level": 1,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420301",
+    "NameLanText": "锋锐星石",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420301",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>1</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2}",
+    "Name": "锋锐星石",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,0,1"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142032": {
+    "HeroId": "A0142",
+    "GroupId": "A014203",
+    "Level": 2,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420302",
+    "NameLanText": "锋锐星石",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420302",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>2</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2}",
+    "Name": "锋锐星石",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,1,3"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142033": {
+    "HeroId": "A0142",
+    "GroupId": "A014203",
+    "Level": 3,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420303",
+    "NameLanText": "锋锐星石",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420303",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>3</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2}",
+    "Name": "锋锐星石",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,2,5"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A014203ex1": {
+    "HeroId": "A0142",
+    "GroupId": "A014203ex",
+    "Level": 1,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A014203ex01",
+    "NameLanText": "锋锐星石-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A014203ex01",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>2</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2ex}",
+    "Name": "锋锐星石-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203ex",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,0,1"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_A0142_03_EX"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A014203ex2": {
+    "HeroId": "A0142",
+    "GroupId": "A014203ex",
+    "Level": 2,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A014203ex02",
+    "NameLanText": "锋锐星石-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A014203ex02",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>4</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2ex}",
+    "Name": "锋锐星石-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203ex",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,1,3"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_A0142_03_EX"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A014203ex3": {
+    "HeroId": "A0142",
+    "GroupId": "A014203ex",
+    "Level": 3,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A014203ex03",
+    "NameLanText": "锋锐星石-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A014203ex03",
+    "DescriptionLanText": "进入战斗后，自身暴击率提升至<color=#158bdb>2</color>倍；\n自身每回合开始时，若自身暴击率超过<color=#158bdb>100%</color>，则暴击率每超出<color=#158bdb>1%</color>，使自身造成的物理伤害提高<color=#158bdb>1%</color>，此效果持续至该回合结束；\n自身对受击敌方单位造成技能伤害前，使其获得<color=#158bdb>6</color>层<color=#ff6724>细磨</color>状态。{Buff_A0142_M_2ex}",
+    "Name": "锋锐星石-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014203ex",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_03_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,2,5"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_A0142_03_EX"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142041": {
+    "HeroId": "A0142",
+    "GroupId": "A014204",
+    "Level": 1,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420401",
+    "NameLanText": "精研细磨",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420401",
+    "DescriptionLanText": "自身使用职业技能进入蓄力时，使技能范围内的敌方全体获得<color=#ff6724>磨石</color>状态，并使自身在<color=#158bdb>2</color>回合内暴击率增加<color=#158bdb>[Effect1Para,3]%</color>；\n自身职业技能的<color=#158bdb>1</color>次蓄力时间内，若敌方全体<color=#ff6724>细磨</color>状态累计消耗至<color=#158bdb>[Effect1Para,2]</color>层，则自身立即获得额外回合<color=#158bdb>1</color>次。{Buff_A0142_M_1}",
+    "Name": "精研细磨",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014204",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_04_S1,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,1,5,20"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142042": {
+    "HeroId": "A0142",
+    "GroupId": "A014204",
+    "Level": 2,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420402",
+    "NameLanText": "精研细磨",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420402",
+    "DescriptionLanText": "自身使用职业技能进入蓄力时，使技能范围内的敌方全体获得<color=#ff6724>磨石</color>状态，并使自身在<color=#158bdb>2</color>回合内暴击率增加<color=#158bdb>[Effect1Para,3]%</color>；\n自身职业技能的<color=#158bdb>1</color>次蓄力时间内，若敌方全体<color=#ff6724>细磨</color>状态累计消耗至<color=#158bdb>[Effect1Para,2]</color>层，则自身立即获得额外回合<color=#158bdb>1</color>次。{Buff_A0142_M_1}",
+    "Name": "精研细磨",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014204",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_04_S1,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,1,4,30"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142043": {
+    "HeroId": "A0142",
+    "GroupId": "A014204",
+    "Level": 3,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420403",
+    "NameLanText": "精研细磨",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420403",
+    "DescriptionLanText": "自身使用职业技能进入蓄力时，使技能范围内的敌方全体获得<color=#ff6724>磨石</color>状态，并使自身在<color=#158bdb>2</color>回合内暴击率增加<color=#158bdb>[Effect1Para,3]%</color>；\n自身职业技能的<color=#158bdb>1</color>次蓄力时间内，若敌方全体<color=#ff6724>细磨</color>状态累计消耗至<color=#158bdb>[Effect1Para,2]</color>层，则自身立即获得额外回合<color=#158bdb>1</color>次。{Buff_A0142_M_1}",
+    "Name": "精研细磨",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014204",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_04_S1,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,1,3,40"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142051": {
+    "HeroId": "A0142",
+    "GroupId": "A014205",
+    "Level": 1,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420501",
+    "NameLanText": "澜沧遗洞",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420501",
+    "DescriptionLanText": "自身防御穿透提高<color=#158bdb>[Effect1Para,1]%</color>；\n自身使用职业技能后，获得<color=#158bdb>1</color>点能量；\n自身每回合开始时，若自身<color=#158bdb>周围2格</color>之外的地块存在敌方单位，则自身造成的暴击伤害提高<color=#158bdb>[Effect1Para,2]%</color>，职业技能造成的伤害提升<color=#158bdb>0.5</color>倍，此效果持续至该回合结束。",
+    "Name": "澜沧遗洞",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014205",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_05_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,30,30"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142052": {
+    "HeroId": "A0142",
+    "GroupId": "A014205",
+    "Level": 2,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420502",
+    "NameLanText": "澜沧遗洞",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420502",
+    "DescriptionLanText": "自身防御穿透提高<color=#158bdb>[Effect1Para,1]%</color>；\n自身使用职业技能后，获得<color=#158bdb>1</color>点能量；\n自身每回合开始时，若自身<color=#158bdb>周围2格</color>之外的地块存在敌方单位，则自身造成的暴击伤害提高<color=#158bdb>[Effect1Para,2]%</color>，职业技能造成的伤害提升<color=#158bdb>0.5</color>倍，此效果持续至该回合结束。",
+    "Name": "澜沧遗洞",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014205",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_05_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,40,45"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "A0142053": {
+    "HeroId": "A0142",
+    "GroupId": "A014205",
+    "Level": 3,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_A01420503",
+    "NameLanText": "澜沧遗洞",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_A01420503",
+    "DescriptionLanText": "自身防御穿透提高<color=#158bdb>[Effect1Para,1]%</color>；\n自身使用职业技能后，获得<color=#158bdb>1</color>点能量；\n自身每回合开始时，若自身<color=#158bdb>周围2格</color>之外的地块存在敌方单位，则自身造成的暴击伤害提高<color=#158bdb>[Effect1Para,2]%</color>，职业技能造成的伤害提升<color=#158bdb>0.5</color>倍，此效果持续至该回合结束。",
+    "Name": "澜沧遗洞",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_A014205",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_A0142_05_S1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,50,60"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
   "A0144031": {
     "HeroId": "A0144",
     "GroupId": "A014403",
@@ -55386,9 +56670,7 @@
       [
         "Effect3Para,string,"
       ],
-      [
-        "Effect3Tips,string,"
-      ],
+      "[Effect3Tips,string,[buff,-1]]",
       [
         "Effect4,string,"
       ],
@@ -168766,6 +170048,113 @@
       ]
     ]
   },
+  "S0087061": {
+    "HeroId": "S0087",
+    "GroupId": "S008706",
+    "Level": 1,
+    "Type": 6,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S00870601",
+    "NameLanText": "竹贝贝",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S00870601",
+    "DescriptionLanText": "自身为<color=#ff6724>孙子兵法</color>状态时：\n常击每消耗<color=#158bdb>1</color>枚<color=#ff6724>礼弹</color>，则友方全体战略单位获得<color=#158bdb>1</color>层<color=#ff6724>童趣回忆</color>状态；\n受到银雀山汉简常击的敌方单位若在该回合内被击败或累计受到<color=#158bdb>2</color>次警戒攻击，则使银雀山汉简<color=#158bdb>周围3格</color>的敌方全体获得<color=#ff6724>将义</color>状态。\n\n自身为<color=#ff6724>孙膑兵法</color>状态时：\n自身对处于<color=#ff6724>将义</color>状态的敌方单位进行警戒攻击时，对其造成的伤害提高<color=#158bdb>50%</color>，该次攻击后，自身获得持续<color=#158bdb>1</color>回合<color=#ff6724>虚实</color>状态；\n处于<color=#ff6724>将义</color>状态的敌方单位被击败或累计受到<color=#158bdb>2</color>次警戒攻击时，银雀山汉简获得额外行动<color=#158bdb>1</color>次，此效果每轮次最多可触发<color=#158bdb>1</color>次。{Buff_S0087_HZ_6_1}",
+    "Name": "竹贝贝",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0087_HZ_A"
+      ],
+      [
+        "Effect1Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0087_HZ_B"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
   "S008706npc011": {
     "HeroId": "S0087",
     "GroupId": "S008706npc01",
@@ -172809,7 +174198,7 @@
         "Effect4Tips,string,"
       ],
       [
-        "Effect5,string,"
+        "Effect5,string,Buff_S0186_AI1"
       ],
       [
         "Effect5Para,string,"
@@ -173990,6 +175379,113 @@
       ],
       [
         "Effect5Para,string,2"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0123061": {
+    "HeroId": "S0123",
+    "GroupId": "S012306",
+    "Level": 1,
+    "Type": 6,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01230601",
+    "NameLanText": "世上最小的海",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01230601",
+    "DescriptionLanText": "使用绝技时，自身额外填充<color=#158bdb>2</color>枚<color=#ff6724>礼弹</color>，并使选定的友方单位获得持续<color=#158bdb>2</color>回合的<color=#ff6724>小小画框</color>状态；\n我方任意单位进行警戒攻击前，若海水江崖炉<color=#ff6724>礼弹</color>数量大于等于<color=#158bdb>3</color>，则海水江崖炉额外消耗<color=#158bdb>1</color>枚<color=#ff6724>礼弹</color>，使受击敌方单位受到的该次警戒攻击伤害提高<color=#158bdb>30%</color>；\n被动技能<color=#ff6724>安定</color>效果更新：海水江崖炉填充<color=#ff6724>礼弹</color>概率变为<color=#158bdb>100%</color>，且能量回复效果无触发次数限制；\n自身可对当前生命值为<color=#158bdb>100%</color>的友方单位进行警戒治疗；\n自身对友方单位进行任意治疗后，若该单位当前生命值为<color=#158bdb>100%</color>，则使其获得<color=#ff6724>无尽海</color>状态。{Buff_S0123_hz_2}{Buff_S0123_hz_5_2}",
+    "Name": "世上最小的海",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S012306",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0123_hz_all"
+      ],
+      [
+        "Effect1Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0123_hz_all_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_S0123_hz_5,#1,#2,#3,#4,#5"
+      ],
+      [
+        "Effect3Para,string,2,9999,15|300,Overlap,3"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
       ],
       [
         "Effect5Tips,string,"
@@ -188950,6 +190446,1290 @@
       ],
       [
         "Effect5,string,Buff_S0181_17"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186031": {
+    "HeroId": "S0186",
+    "GroupId": "S018603",
+    "Level": 1,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860301",
+    "NameLanText": "羽焰腾燃",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860301",
+    "DescriptionLanText": "友方任意单位填充<color=#ff6724>礼弹</color>时，金翅鸟获得<color=#158bdb>1</color>层<color=#ff6724>焰羽</color>状态；\n自身进行警戒攻击时，若<color=#ff6724>礼弹</color>数量不低于<color=#158bdb>4</color>枚，则攻击后自身获得<color=#158bdb>1</color>点能量；\n自身使用绝技后，职业技能冷却时间减少<color=#158bdb>1</color>回合。{Buff_S0186_3_C}",
+    "Name": "羽焰腾燃",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018603",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_3,#1"
+      ],
+      [
+        "Effect1Para,string,10"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186032": {
+    "HeroId": "S0186",
+    "GroupId": "S018603",
+    "Level": 2,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860302",
+    "NameLanText": "羽焰腾燃",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860302",
+    "DescriptionLanText": "友方任意单位填充<color=#ff6724>礼弹</color>时，金翅鸟获得<color=#158bdb>1</color>层<color=#ff6724>焰羽</color>状态；\n自身进行警戒攻击时，若<color=#ff6724>礼弹</color>数量不低于<color=#158bdb>4</color>枚，则攻击后自身获得<color=#158bdb>1</color>点能量；\n自身使用绝技后，职业技能冷却时间减少<color=#158bdb>1</color>回合。{Buff_S0186_3_C}",
+    "Name": "羽焰腾燃",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018603",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_3,#1"
+      ],
+      [
+        "Effect1Para,string,15"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186033": {
+    "HeroId": "S0186",
+    "GroupId": "S018603",
+    "Level": 3,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860303",
+    "NameLanText": "羽焰腾燃",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860303",
+    "DescriptionLanText": "友方任意单位填充<color=#ff6724>礼弹</color>时，金翅鸟获得<color=#158bdb>1</color>层<color=#ff6724>焰羽</color>状态；\n自身进行警戒攻击时，若<color=#ff6724>礼弹</color>数量不低于<color=#158bdb>4</color>枚，则攻击后自身获得<color=#158bdb>1</color>点能量；\n自身使用绝技后，职业技能冷却时间减少<color=#158bdb>1</color>回合。{Buff_S0186_3_C}",
+    "Name": "羽焰腾燃",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018603",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_3,#1"
+      ],
+      [
+        "Effect1Para,string,20"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186041": {
+    "HeroId": "S0186",
+    "GroupId": "S018604",
+    "Level": 1,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860401",
+    "NameLanText": "剔透水玉",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860401",
+    "DescriptionLanText": "进入战斗后，自身<color=#ff6724>礼弹</color>最大容量增加<color=#158bdb>1</color>枚，自身防御穿透提高<color=#158bdb>30%</color>。",
+    "Name": "剔透水玉",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018604",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_4_1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,30,1"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186042": {
+    "HeroId": "S0186",
+    "GroupId": "S018604",
+    "Level": 2,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860402",
+    "NameLanText": "剔透水玉",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860402",
+    "DescriptionLanText": "进入战斗后，自身<color=#ff6724>礼弹</color>最大容量增加<color=#158bdb>2</color>枚，自身防御穿透提高<color=#158bdb>40%</color>。",
+    "Name": "剔透水玉",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018604",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_4_1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,40,2"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186043": {
+    "HeroId": "S0186",
+    "GroupId": "S018604",
+    "Level": 3,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860403",
+    "NameLanText": "剔透水玉",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860403",
+    "DescriptionLanText": "进入战斗后，自身<color=#ff6724>礼弹</color>最大容量增加<color=#158bdb>3</color>枚，自身防御穿透提高<color=#158bdb>50%</color>。",
+    "Name": "剔透水玉",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018604",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_4_1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,50,3"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186051": {
+    "HeroId": "S0186",
+    "GroupId": "S018605",
+    "Level": 1,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860501",
+    "NameLanText": "永栖云岭",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860501",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>2</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>3</color>倍。",
+    "Name": "永栖云岭",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5,#1"
+      ],
+      [
+        "Effect1Para,string,3"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5_10,#1"
+      ],
+      [
+        "Effect2Para,string,2"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186052": {
+    "HeroId": "S0186",
+    "GroupId": "S018605",
+    "Level": 2,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860502",
+    "NameLanText": "永栖云岭",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860502",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>3</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>4.5</color>倍。",
+    "Name": "永栖云岭",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5,#1"
+      ],
+      [
+        "Effect1Para,string,4.5"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5_10,#1"
+      ],
+      [
+        "Effect2Para,string,3"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S0186053": {
+    "HeroId": "S0186",
+    "GroupId": "S018605",
+    "Level": 3,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S01860503",
+    "NameLanText": "永栖云岭",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S01860503",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>6</color>倍。",
+    "Name": "永栖云岭",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5,#1"
+      ],
+      [
+        "Effect1Para,string,6"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5_10,#1"
+      ],
+      [
+        "Effect2Para,string,4"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S018605ex1": {
+    "HeroId": "S0186",
+    "GroupId": "S018605ex",
+    "Level": 1,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S018605ex01",
+    "NameLanText": "永栖云岭-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S018605ex01",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>5</color>枚<color=#ff6724>礼弹</color>；\n使用职业技能后，额外填充<color=#158bdb>3</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>4</color>倍。",
+    "Name": "永栖云岭-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5ex,#1"
+      ],
+      [
+        "Effect1Para,string,4"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5ex_10,#1"
+      ],
+      [
+        "Effect2Para,string,5"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_S0186_5ex_11,#1"
+      ],
+      [
+        "Effect3Para,string,3"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S018605ex2": {
+    "HeroId": "S0186",
+    "GroupId": "S018605ex",
+    "Level": 2,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S018605ex02",
+    "NameLanText": "永栖云岭-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S018605ex02",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>6</color>枚<color=#ff6724>礼弹</color>；\n使用职业技能后，额外填充<color=#158bdb>3</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>6</color>倍。",
+    "Name": "永栖云岭-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5ex,#1"
+      ],
+      [
+        "Effect1Para,string,6"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5ex_10,#1"
+      ],
+      [
+        "Effect2Para,string,6"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_S0186_5ex_11,#1"
+      ],
+      [
+        "Effect3Para,string,3"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "S018605ex3": {
+    "HeroId": "S0186",
+    "GroupId": "S018605ex",
+    "Level": 3,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_S018605ex03",
+    "NameLanText": "永栖云岭-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_S018605ex03",
+    "DescriptionLanText": "使用绝技后，自身填充<color=#158bdb>7</color>枚<color=#ff6724>礼弹</color>；\n使用职业技能后，额外填充<color=#158bdb>3</color>枚<color=#ff6724>礼弹</color>；\n自身进行警戒攻击时，单次攻击可消耗<color=#158bdb>4</color>枚<color=#ff6724>礼弹</color>，使该次攻击造成的伤害提升至<color=#158bdb>8</color>倍。",
+    "Name": "永栖云岭-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_S018605",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_S0186_5ex,#1"
+      ],
+      [
+        "Effect1Para,string,8"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_S0186_5ex_10,#1"
+      ],
+      [
+        "Effect2Para,string,7"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_S0186_5ex_11,#1"
+      ],
+      [
+        "Effect3Para,string,3"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
       ],
       [
         "Effect5Para,string,"
@@ -216465,10 +219245,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,70"
       ],
       [
         "Effect3Tips,string,"
@@ -216572,10 +219352,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,70"
       ],
       [
         "Effect3Tips,string,"
@@ -216679,10 +219459,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,70"
       ],
       [
         "Effect3Tips,string,"
@@ -216786,10 +219566,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6ex,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,100"
       ],
       [
         "Effect3Tips,string,"
@@ -216893,10 +219673,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6ex,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,100"
       ],
       [
         "Effect3Tips,string,"
@@ -217000,10 +219780,10 @@
         "Effect2Tips,string,"
       ],
       [
-        "Effect3,string,"
+        "Effect3,string,Buff_V0064_hz_6ex,#1"
       ],
       [
-        "Effect3Para,string,"
+        "Effect3Para,string,100"
       ],
       [
         "Effect3Tips,string,"
@@ -217019,6 +219799,113 @@
       ],
       [
         "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0064061": {
+    "HeroId": "V0064",
+    "GroupId": "V006406",
+    "Level": 1,
+    "Type": 6,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V00640601",
+    "NameLanText": "盐雕麻将",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V00640601",
+    "DescriptionLanText": "进入战斗后，自身暴击率增加<color=#158bdb>40%</color>，贯穿率增加<color=#158bdb>40%</color>，暴击伤害提高<color=#158bdb>40%</color>；\n自身造成的常击伤害、连击伤害提升至<color=#158bdb>4</color>倍，技能伤害提升至<color=#158bdb>2</color>倍；\n敌方全体单位每累计消耗<color=#158bdb>4</color>层<color=#ff6724>脆弱</color>状态，使制盐砖获得<color=#158bdb>1</color>点能量；\n敌方任意单位每累计获得<color=#158bdb>2</color>层<color=#ff6724>脆弱</color>状态，使该单位获得<color=#ff6724>点炮</color>状态；\n使用绝技前，使自身<color=#158bdb>周围2格</color>的敌方全体获得<color=#ff6724>点炮</color>状态和<color=#158bdb>1</color>层<color=#ff6724>脆弱</color>状态；\n使用绝技后，自身获得再行动<color=#158bdb>1</color>次；\n使用职业技能后，自身移动力增加<color=#158bdb>2</color>且可以穿过阻挡自身的敌方单位，此效果持续至自身该次行动结束；\n被动技能<color=#ff6724>云蒸雾蔚</color>的冷却时间减少效果触发概率额外提高<color=#158bdb>20%</color>。{Buff_V0064_hz_5}",
+    "Name": "盐雕麻将",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V006406",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0064_hz_1"
+      ],
+      [
+        "Effect1Para,string,21"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0064_hz_2"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0064_hz_3"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0064_hz_4"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,Buff_V0064_hz_7"
       ],
       [
         "Effect5Para,string,"
@@ -244475,6 +247362,1290 @@
       ],
       [
         "Effect5Para,string,140,6,-6"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187031": {
+    "HeroId": "V0187",
+    "GroupId": "V018703",
+    "Level": 1,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870301",
+    "NameLanText": "鳞生银翼",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870301",
+    "DescriptionLanText": "每当我方器者由于自身技能效果消耗生命值时，银摩竭获得<color=#158bdb>1</color>层<color=#ff6724>化龙愿</color>状态；\n<color=#ff6724>化龙愿</color>状态每叠加至<color=#158bdb>8</color>层时，消耗全部该状态，使自身按顺序获得不同阶段的<color=#ff6724>龙形</color>状态；\n自身获得任意阶段的<color=#ff6724>龙形</color>状态时，使自身立即获得额外回合<color=#158bdb>1</color>次，此效果每轮次最多可触发<color=#158bdb>3</color>次；\n<color=#ff6724>龙形·一</color>、<color=#ff6724>龙形·二</color>和<color=#ff6724>龙形·三</color>状态可叠加；\n每轮次开始前，清空自身全部<color=#ff6724>化龙愿</color>状态并使<color=#ff6724>龙形</color>状态按倒序减少<color=#158bdb>1</color>个阶段。\n{Buff_V0187_PassiveSkillA_Buff2}{Buff_V0187_PassiveSkillA_Buff3}{Buff_V0187_PassiveSkillA_Buff4}",
+    "Name": "鳞生银翼",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillA_Transmit1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,3,1"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillA_Transmit2,#1,#2"
+      ],
+      [
+        "Effect2Para,string,10,120"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillA_Transmit3,#1"
+      ],
+      [
+        "Effect3Para,string,30"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillA"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187032": {
+    "HeroId": "V0187",
+    "GroupId": "V018703",
+    "Level": 2,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870302",
+    "NameLanText": "鳞生银翼",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870302",
+    "DescriptionLanText": "每当我方器者由于自身技能效果消耗生命值时，银摩竭获得<color=#158bdb>1</color>层<color=#ff6724>化龙愿</color>状态；\n<color=#ff6724>化龙愿</color>状态每叠加至<color=#158bdb>8</color>层时，消耗全部该状态，使自身按顺序获得不同阶段的<color=#ff6724>龙形</color>状态；\n自身获得任意阶段的<color=#ff6724>龙形</color>状态时，使自身立即获得额外回合<color=#158bdb>1</color>次，此效果每轮次最多可触发<color=#158bdb>3</color>次；\n<color=#ff6724>龙形·一</color>、<color=#ff6724>龙形·二</color>和<color=#ff6724>龙形·三</color>状态可叠加；\n每轮次开始前，清空自身全部<color=#ff6724>化龙愿</color>状态并使<color=#ff6724>龙形</color>状态按倒序减少<color=#158bdb>1</color>个阶段。\n{Buff_V0187_PassiveSkillA_Buff2}{Buff_V0187_PassiveSkillA_Buff3}{Buff_V0187_PassiveSkillA_Buff4}",
+    "Name": "鳞生银翼",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillA_Transmit1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,4,2"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillA_Transmit2,#1,#2"
+      ],
+      [
+        "Effect2Para,string,15,180"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillA_Transmit3,#1"
+      ],
+      [
+        "Effect3Para,string,40"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillA"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187033": {
+    "HeroId": "V0187",
+    "GroupId": "V018703",
+    "Level": 3,
+    "Type": 3,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870303",
+    "NameLanText": "鳞生银翼",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870303",
+    "DescriptionLanText": "每当我方器者由于自身技能效果消耗生命值时，银摩竭获得<color=#158bdb>1</color>层<color=#ff6724>化龙愿</color>状态；\n<color=#ff6724>化龙愿</color>状态每叠加至<color=#158bdb>8</color>层时，消耗全部该状态，使自身按顺序获得不同阶段的<color=#ff6724>龙形</color>状态；\n自身获得任意阶段的<color=#ff6724>龙形</color>状态时，使自身立即获得额外回合<color=#158bdb>1</color>次，此效果每轮次最多可触发<color=#158bdb>3</color>次；\n<color=#ff6724>龙形·一</color>、<color=#ff6724>龙形·二</color>和<color=#ff6724>龙形·三</color>状态可叠加；\n每轮次开始前，清空自身全部<color=#ff6724>化龙愿</color>状态并使<color=#ff6724>龙形</color>状态按倒序减少<color=#158bdb>1</color>个阶段。\n{Buff_V0187_PassiveSkillA_Buff2}{Buff_V0187_PassiveSkillA_Buff3}{Buff_V0187_PassiveSkillA_Buff4}",
+    "Name": "鳞生银翼",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillA_Transmit1,#1,#2"
+      ],
+      [
+        "Effect1Para,string,5,3"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillA_Transmit2,#1,#2"
+      ],
+      [
+        "Effect2Para,string,20,240"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillA_Transmit3,#1"
+      ],
+      [
+        "Effect3Para,string,50"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillA"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187041": {
+    "HeroId": "V0187",
+    "GroupId": "V018704",
+    "Level": 1,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870501",
+    "NameLanText": "祥纹鎏金",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870501",
+    "DescriptionLanText": "进入战斗后，自身攻击力提高，数值为最大生命值的<color=#158bdb>[Effect1Para,1]%</color>，此数值跟随自身最大生命值变化而变化；\n自身每次行动前，刷新属性增益类状态的持续时间；\n自身进行常击前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n自身职业技能造成伤害前，使受击敌方单位获得<color=#158bdb>2</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n处于<color=#ff6724>船员</color>状态的友方单位造成额外伤害前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位行动结束时，若其位于银摩竭的<color=#158bdb>周围1格</color>内，则使银摩竭获得<color=#ff6724>驰桂海·帆</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位，若其<color=#ff6724>掌舵</color>状态叠加至<color=#158bdb>6</color>层，则银摩竭获得<color=#ff6724>驰桂海·帆</color>状态，此效果每个敌方单位每轮次最多可触发<color=#158bdb>1</color>次。\n{Buff_V0187_PassiveSkillC_Buff1}{Buff_V0187_PassiveSkillC_Buff2}{Buff_V0187_PassiveSkillC_Buff3}",
+    "Name": "祥纹鎏金",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018705",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillC_Transmit1,#1"
+      ],
+      [
+        "Effect1Para,string,20"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillC"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187042": {
+    "HeroId": "V0187",
+    "GroupId": "V018704",
+    "Level": 2,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870502",
+    "NameLanText": "祥纹鎏金",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870502",
+    "DescriptionLanText": "进入战斗后，自身攻击力提高，数值为最大生命值的<color=#158bdb>[Effect1Para,1]%</color>，此数值跟随自身最大生命值变化而变化；\n自身每次行动前，刷新属性增益类状态的持续时间；\n自身进行常击前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n自身职业技能造成伤害前，使受击敌方单位获得<color=#158bdb>2</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n处于<color=#ff6724>船员</color>状态的友方单位造成额外伤害前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位行动结束时，若其位于银摩竭的<color=#158bdb>周围1格</color>内，则使银摩竭获得<color=#ff6724>驰桂海·帆</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位，若其<color=#ff6724>掌舵</color>状态叠加至<color=#158bdb>6</color>层，则银摩竭获得<color=#ff6724>驰桂海·帆</color>状态，此效果每个敌方单位每轮次最多可触发<color=#158bdb>1</color>次。\n{Buff_V0187_PassiveSkillC_Buff1}{Buff_V0187_PassiveSkillC_Buff2}{Buff_V0187_PassiveSkillC_Buff3}",
+    "Name": "祥纹鎏金",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018705",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillC_Transmit1,#1"
+      ],
+      [
+        "Effect1Para,string,25"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillC"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187043": {
+    "HeroId": "V0187",
+    "GroupId": "V018704",
+    "Level": 3,
+    "Type": 4,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870503",
+    "NameLanText": "祥纹鎏金",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870503",
+    "DescriptionLanText": "进入战斗后，自身攻击力提高，数值为最大生命值的<color=#158bdb>[Effect1Para,1]%</color>，此数值跟随自身最大生命值变化而变化；\n自身每次行动前，刷新属性增益类状态的持续时间；\n自身进行常击前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n自身职业技能造成伤害前，使受击敌方单位获得<color=#158bdb>2</color>层<color=#ff6724>掌舵</color>和<color=#ff6724>酩酊</color>状态；\n处于<color=#ff6724>船员</color>状态的友方单位造成额外伤害前，使受击敌方单位获得<color=#158bdb>1</color>层<color=#ff6724>掌舵</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位行动结束时，若其位于银摩竭的<color=#158bdb>周围1格</color>内，则使银摩竭获得<color=#ff6724>驰桂海·帆</color>状态；\n处于<color=#ff6724>酩酊</color>状态的敌方单位，若其<color=#ff6724>掌舵</color>状态叠加至<color=#158bdb>6</color>层，则银摩竭获得<color=#ff6724>驰桂海·帆</color>状态，此效果每个敌方单位每轮次最多可触发<color=#158bdb>1</color>次。\n{Buff_V0187_PassiveSkillC_Buff1}{Buff_V0187_PassiveSkillC_Buff2}{Buff_V0187_PassiveSkillC_Buff3}",
+    "Name": "祥纹鎏金",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018705",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillC_Transmit1,#1"
+      ],
+      [
+        "Effect1Para,string,30"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillC"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187051": {
+    "HeroId": "V0187",
+    "GroupId": "V018705",
+    "Level": 1,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870401",
+    "NameLanText": "翻江酒船",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870401",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}",
+    "Name": "翻江酒船",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018704",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,150"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,150"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,150"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,150"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187052": {
+    "HeroId": "V0187",
+    "GroupId": "V018705",
+    "Level": 2,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870402",
+    "NameLanText": "翻江酒船",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870402",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}",
+    "Name": "翻江酒船",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018704",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,225"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,225"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,225"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,225"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V0187053": {
+    "HeroId": "V0187",
+    "GroupId": "V018705",
+    "Level": 3,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V01870403",
+    "NameLanText": "翻江酒船",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V01870403",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}",
+    "Name": "翻江酒船",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018704",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,300"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,300"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,300"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,300"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V018705ex1": {
+    "HeroId": "V0187",
+    "GroupId": "V018705ex",
+    "Level": 1,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V018703ex01",
+    "NameLanText": "翻江酒船-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V018703ex01",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n当自身处于<color=#ff6724>龙形·三</color>状态时，若使用绝技后触发<color=#ff6724>錾花</color>状态，则自身行动后立即获得<color=#ff6724>驰桂海·舵</color>状态。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}{Buff_V0187_PassiveSkillAex_Buff1}",
+    "Name": "翻江酒船-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,150"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,150"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,150"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,150"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,Buff_V0187_PassiveSkillAex_1"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V018705ex2": {
+    "HeroId": "V0187",
+    "GroupId": "V018705ex",
+    "Level": 2,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V018703ex02",
+    "NameLanText": "翻江酒船-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V018703ex02",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n当自身处于<color=#ff6724>龙形·三</color>状态时，若使用绝技后触发<color=#ff6724>錾花</color>状态，则自身行动后立即获得<color=#ff6724>驰桂海·舵</color>状态。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}{Buff_V0187_PassiveSkillAex_Buff1}",
+    "Name": "翻江酒船-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,225"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,225"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,225"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,225"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,Buff_V0187_PassiveSkillAex_1"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "V018705ex3": {
+    "HeroId": "V0187",
+    "GroupId": "V018705ex",
+    "Level": 3,
+    "Type": 5,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_V018703ex03",
+    "NameLanText": "翻江酒船-超群",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_V018703ex03",
+    "DescriptionLanText": "进入战斗后，首个由于自身技能效果消耗生命值的友方器者获得<color=#ff6724>船员</color>状态；\n银摩竭位于<color=#ff6724>船员</color>状态友方单位的<color=#158bdb>周围4格</color>时：银摩竭受到伤害前，处于<color=#ff6724>船员</color>状态的友方单位消耗自身当前生命值的<color=#158bdb>5%</color>，使自身获得<color=#158bdb>1</color>层<color=#ff6724>鱼龙船</color>状态，并使银摩竭在受到伤害前回复已损失生命值的<color=#158bdb>50%</color>。\n当自身处于<color=#ff6724>龙形·三</color>状态时，若使用绝技后触发<color=#ff6724>錾花</color>状态，则自身行动后立即获得<color=#ff6724>驰桂海·舵</color>状态。\n{Buff_V0187_PassiveSkillB_Buff1}{Buff_V0187_PassiveSkillB_Buff3}{Buff_V0187_PassiveSkillB_Buff4}{Buff_V0187_PassiveSkillAex_Buff1}",
+    "Name": "翻江酒船-超群",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_V018703",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_V0187_PassiveSkillB,#1"
+      ],
+      [
+        "Effect1Para,string,300"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,Buff_V0187_PassiveSkillB_4,#1"
+      ],
+      [
+        "Effect2Para,string,300"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,Buff_V0187_PassiveSkillB_1,#1"
+      ],
+      [
+        "Effect3Para,string,300"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,Buff_V0187_PassiveSkillB_3,#1"
+      ],
+      [
+        "Effect4Para,string,300"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,Buff_V0187_PassiveSkillAex_1"
+      ],
+      [
+        "Effect5Para,string,"
       ],
       [
         "Effect5Tips,string,"
@@ -290322,6 +294493,113 @@
       ],
       [
         "Effect1Para,string,40"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Selector,string,Passive,Source"
+      ]
+    ]
+  },
+  "W0165061": {
+    "HeroId": "W0165",
+    "GroupId": "W016506",
+    "Level": 1,
+    "Type": 6,
+    "IsConceal": false,
+    "NameLan": "SkillLan_PassiveSkill_NameLan_W01650601",
+    "NameLanText": "藕断丝连",
+    "DescriptionLan": "SkillLan_PassiveSkill_DescriptionLan_W01650601",
+    "DescriptionLanText": "被自身随行的友方单位生命偷取率增加<color=#158bdb>5%</color>，移动力增加<color=#158bdb>2</color>；\n被自身随行的友方单位进行常击和回击前，使该单位<color=#158bdb>周围3圈</color>的敌方全体受到的常击伤害和回击伤害提高<color=#158bdb>20%</color>，效果持续至该回合结束；\n自身使用绝技后，使<color=#158bdb>周围2格</color>内的友方全体获得<color=#158bdb>1</color>层持续<color=#158bdb>2</color>回合的<color=#ff6724>铁甲</color>和<color=#ff6724>裳衫</color>状态；\n被动技能<color=#ff6724>薄如蝉翼</color>的触发额外构素伤害的限制变为每回合最多触发<color=#158bdb>1</color>次；\n被动技能<color=#ff6724>轻若烟雾</color>中，自身获得<color=#ff6724>烟雾</color>状态的限制时间消除；\n我方器者每获得<color=#158bdb>1</color>层<color=#ff6724>蚕丝</color>状态，则使其造成的物理伤害增加<color=#158bdb>10%</color>，此效果最多可触发<color=#158bdb>3</color>次，持续2轮次。",
+    "Name": "藕断丝连",
+    "SkillTag": "SkillLan_SkillTag0",
+    "SkillTagText": "被动触发",
+    "SkillIcon": "skillicon_W016505",
+    "Attr": [
+      [
+        "Condition1,string,"
+      ],
+      [
+        "Condition1Para,string,"
+      ],
+      [
+        "Condition2,string,"
+      ],
+      [
+        "Condition2Para,string,"
+      ],
+      [
+        "Condition3,string,"
+      ],
+      [
+        "Condition3Para,string,"
+      ],
+      [
+        "Condition4,string,"
+      ],
+      [
+        "Condition4Para,string,"
+      ],
+      [
+        "Condition5,string,"
+      ],
+      [
+        "Condition5Para,string,"
+      ],
+      [
+        "Trigger,string,"
+      ],
+      [
+        "TriggerPara,string,"
+      ],
+      [
+        "Timer,string,Fixed"
+      ],
+      [
+        "TimerPara,string,"
+      ],
+      [
+        "Effect1,string,Buff_W0165_hz_S"
+      ],
+      [
+        "Effect1Para,string,"
       ],
       [
         "Effect1Tips,string,"

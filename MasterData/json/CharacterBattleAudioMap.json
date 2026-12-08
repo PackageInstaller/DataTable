@@ -703,6 +703,38 @@
       "character_loseLine_2_A0139001"
     ]
   },
+  "A0142001": {
+    "Id": "A0142001",
+    "Name": "星形石",
+    "Display": [
+      "character_displayLine_1_A0142001",
+      "character_displayLine_2_A0142001"
+    ],
+    "SwitchTo": [
+      "character_switchToLine_A0142001",
+      "character_switchToLine_2_A0142001",
+      "character_switchToLine_3_A0142001"
+    ],
+    "Skill": [
+      "character_skillLine_A0142001",
+      "character_skillLine_2_A0142001"
+    ],
+    "BeDying": [
+      "character_beDyingLine_A0142001"
+    ],
+    "SkillReady": [
+      "character_skillReadyLine_A0142001",
+      "character_skillReadyLine_2_A0142001"
+    ],
+    "Victory": [
+      "character_victoryLine_1_A0142001",
+      "character_victoryLine_2_A0142001"
+    ],
+    "Lose": [
+      "character_loseLine_1_A0142001",
+      "character_loseLine_2_A0142001"
+    ]
+  },
   "A0144001": {
     "Id": "A0144001",
     "Name": "天球仪",
@@ -2591,6 +2623,38 @@
       "character_loseLine_2_S0181001"
     ]
   },
+  "S0186001": {
+    "Id": "S0186001",
+    "Name": "金翅鸟",
+    "Display": [
+      "character_displayLine_1_S0186001",
+      "character_displayLine_2_S0186001"
+    ],
+    "SwitchTo": [
+      "character_switchToLine_S0186001",
+      "character_switchToLine_2_S0186001",
+      "character_switchToLine_3_S0186001"
+    ],
+    "Skill": [
+      "character_skillLine_S0186001",
+      "character_skillLine_2_S0186001"
+    ],
+    "BeDying": [
+      "character_beDyingLine_S0186001"
+    ],
+    "SkillReady": [
+      "character_skillReadyLine_S0186001",
+      "character_skillReadyLine_2_S0186001"
+    ],
+    "Victory": [
+      "character_victoryLine_1_S0186001",
+      "character_victoryLine_2_S0186001"
+    ],
+    "Lose": [
+      "character_loseLine_1_S0186001",
+      "character_loseLine_2_S0186001"
+    ]
+  },
   "V0006001": {
     "Id": "V0006001",
     "Name": "蒙医药袋",
@@ -3581,6 +3645,38 @@
     "Lose": [
       "character_loseLine_1_V0177001",
       "character_loseLine_2_V0177001"
+    ]
+  },
+  "V0187001": {
+    "Id": "V0187001",
+    "Name": "银摩竭",
+    "Display": [
+      "character_displayLine_1_V0187001",
+      "character_displayLine_2_V0187001"
+    ],
+    "SwitchTo": [
+      "character_switchToLine_V0187001",
+      "character_switchToLine_2_V0187001",
+      "character_switchToLine_3_V0187001"
+    ],
+    "Skill": [
+      "character_skillLine_V0187001",
+      "character_skillLine_2_V0187001"
+    ],
+    "BeDying": [
+      "character_beDyingLine_V0187001"
+    ],
+    "SkillReady": [
+      "character_skillReadyLine_V0187001",
+      "character_skillReadyLine_2_V0187001"
+    ],
+    "Victory": [
+      "character_victoryLine_1_V0187001",
+      "character_victoryLine_2_V0187001"
+    ],
+    "Lose": [
+      "character_loseLine_1_V0187001",
+      "character_loseLine_2_V0187001"
     ]
   },
   "W0002001": {

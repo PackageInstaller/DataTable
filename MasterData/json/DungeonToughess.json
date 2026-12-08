@@ -616,5 +616,80 @@
     "ToughnessInfo": [
       "34001"
     ]
+  },
+  {
+    "ID": "C2001",
+    "StartProgress": 1000,
+    "Progress": [
+      [
+        "1000",
+        "7000"
+      ],
+      [
+        "7001",
+        "13000"
+      ],
+      [
+        "13001",
+        "19000"
+      ]
+    ],
+    "ProgressBuff": [
+      [
+        "Buff_Season_GlobalPoise1",
+        "1",
+        "Buff_Season_GlobalPoise2",
+        "1",
+        "Buff_Season_GlobalPoise5",
+        "0",
+        "Buff_Season_GlobalPoise6",
+        "0",
+        "Buff_Season_GlobalPoise7",
+        "0",
+        "Buff_Season_PoiseBreak_Player",
+        "0"
+      ],
+      [
+        "Buff_Season_GlobalPoise2",
+        "1",
+        "Buff_Season_GlobalPoise5",
+        "0",
+        "Buff_Season_GlobalPoise6",
+        "0",
+        "Buff_Season_GlobalPoise7",
+        "0",
+        "Buff_Season_PoiseBreak_Player",
+        "0"
+      ],
+      [
+        "Buff_Season_GlobalPoise4",
+        "1",
+        "Buff_Season_GlobalPoise5",
+        "0",
+        "Buff_Season_GlobalPoise6",
+        "0",
+        "Buff_Season_GlobalPoise7",
+        "0",
+        "Buff_Season_PoiseBreak_Player",
+        "0"
+      ]
+    ],
+    "ProgressInfo": [
+      [
+        "34012",
+        "34022"
+      ],
+      [
+        "34011",
+        "34023"
+      ],
+      [
+        "34010",
+        "34015"
+      ]
+    ],
+    "ToughnessInfo": [
+      "34001"
+    ]
   }
 ]

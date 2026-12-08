@@ -55,5 +55,16 @@
     "MonsterToughnessId": "BL001",
     "DungeonToughnessId": "BL001",
     "ExtraConfiguration": []
+  },
+  {
+    "ID": "C2001",
+    "MonsterToughnessId": "C1001",
+    "DungeonToughnessId": "C2001",
+    "ExtraConfiguration": [
+      [
+        "7c00000000000001",
+        "C2001"
+      ]
+    ]
   }
 ]

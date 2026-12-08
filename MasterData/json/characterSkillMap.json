@@ -24513,6 +24513,1176 @@
       ]
     ]
   },
+  "A0142011": {
+    "HeroId": "A0142",
+    "GroupId": "A014201",
+    "Level": 1,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420101",
+    "NameLanText": "琢胚",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420101",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "琢胚",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_3",
+    "SkillTagText": "十字3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_A",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,3"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,#1,0,0,0,0"
+      ],
+      [
+        "Effect1Para,string,100"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,5"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142012": {
+    "HeroId": "A0142",
+    "GroupId": "A014201",
+    "Level": 2,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420102",
+    "NameLanText": "琢胚",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420102",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "琢胚",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_3",
+    "SkillTagText": "十字3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_A",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,3"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,#1,0,0,0,0"
+      ],
+      [
+        "Effect1Para,string,105"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,5"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142013": {
+    "HeroId": "A0142",
+    "GroupId": "A014201",
+    "Level": 3,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420103",
+    "NameLanText": "琢胚",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420103",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "琢胚",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_3",
+    "SkillTagText": "十字3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_A",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,3"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,#1,0,0,0,0"
+      ],
+      [
+        "Effect1Para,string,110"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,5"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142014": {
+    "HeroId": "A0142",
+    "GroupId": "A014201",
+    "Level": 4,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420104",
+    "NameLanText": "琢胚",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420104",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "琢胚",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_3",
+    "SkillTagText": "十字3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_A",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,3"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,#1,0,0,0,0"
+      ],
+      [
+        "Effect1Para,string,115"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,5"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142015": {
+    "HeroId": "A0142",
+    "GroupId": "A014201",
+    "Level": 5,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420105",
+    "NameLanText": "琢胚",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420105",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "琢胚",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_3",
+    "SkillTagText": "十字3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_A",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,3"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,#1,0,0,0,0"
+      ],
+      [
+        "Effect1Para,string,120"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,5"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142021": {
+    "HeroId": "A0142",
+    "GroupId": "A014202",
+    "Level": 1,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420201",
+    "NameLanText": "黑星流坠",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420201",
+    "DescriptionLanText": "对选定的敌方单体及其<color=#158bdb>周围2格</color>的敌方全体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害并使其获得<color=#ff6724>禁足</color>状态；\n使用绝技后，自身立即获得再行动<color=#158bdb>1</color>次。",
+    "Name": "黑星流坠",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_7",
+    "SkillTagText": "十字7格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_A014202",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,7"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,2"
+      ],
+      [
+        "EffectRangeType,string,Overlap"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,1"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Covered,Skill,Atk,#1,0,0,0,4"
+      ],
+      [
+        "Effect1Para,string,60"
+      ],
+      [
+        "Effect2,string,After,Self,ActionAgain,0"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Release,Covered,Buff_CannotMove,1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142022": {
+    "HeroId": "A0142",
+    "GroupId": "A014202",
+    "Level": 2,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420202",
+    "NameLanText": "黑星流坠",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420202",
+    "DescriptionLanText": "对选定的敌方单体及其<color=#158bdb>周围2格</color>的敌方全体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害并使其获得<color=#ff6724>禁足</color>状态；\n使用绝技后，自身立即获得再行动<color=#158bdb>1</color>次。",
+    "Name": "黑星流坠",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_7",
+    "SkillTagText": "十字7格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_A014202",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,7"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,2"
+      ],
+      [
+        "EffectRangeType,string,Overlap"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,1"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Covered,Skill,Atk,#1,0,0,0,4"
+      ],
+      [
+        "Effect1Para,string,90"
+      ],
+      [
+        "Effect2,string,After,Self,ActionAgain,0"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Release,Covered,Buff_CannotMove,1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142023": {
+    "HeroId": "A0142",
+    "GroupId": "A014202",
+    "Level": 3,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01420203",
+    "NameLanText": "黑星流坠",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01420203",
+    "DescriptionLanText": "对选定的敌方单体及其<color=#158bdb>周围2格</color>的敌方全体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害并使其获得<color=#ff6724>禁足</color>状态；\n使用绝技后，自身立即获得再行动<color=#158bdb>1</color>次。",
+    "Name": "黑星流坠",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_2_7",
+    "SkillTagText": "十字7格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_A014202",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,2,7"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,2"
+      ],
+      [
+        "EffectRangeType,string,Overlap"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,1"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Covered,Skill,Atk,#1,0,0,0,4"
+      ],
+      [
+        "Effect1Para,string,120"
+      ],
+      [
+        "Effect2,string,After,Self,ActionAgain,0"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Release,Covered,Buff_CannotMove,1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "A0142111": {
+    "HeroId": "A0142",
+    "GroupId": "A014211",
+    "Level": 1,
+    "Type": 11,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_A01421101",
+    "NameLanText": "土石之息",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_A01421101",
+    "DescriptionLanText": "选定自身<color=#158bdb>十字方向</color>内任意<color=#158bdb>1</color>个方向，蓄力<color=#158bdb>1</color>回合后，对该方向<color=#158bdb>前7排的3格</color>范围内的敌方全体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的物理伤害。",
+    "Name": "土石之息",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_A014211",
+    "Attr": [
+      [
+        "SelectType,string,DirectionalCell"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,CellEnemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,7"
+      ],
+      [
+        "EffectRangeType,string,Rect3"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,1"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,ChargeEnd,Covered,Skill,Atk,#1,0,0,0,4"
+      ],
+      [
+        "Effect1Para,string,320"
+      ],
+      [
+        "Effect2,string,Release,Covered,Charge,1,2,0"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Release,Self,Buff_A0142_M_3"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
   "A0144011": {
     "HeroId": "A0144",
     "GroupId": "A014401",
@@ -55079,6 +56249,132 @@
       ],
       [
         "Effect2,string,Release,Self,Buff_CD013_2"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      "[Effect2Tips,string,[buff,-1]]",
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "CD013021": {
+    "HeroId": "CD013",
+    "GroupId": "CD01302",
+    "Level": 1,
+    "Type": 2,
+    "IsConceal": true,
+    "NameLan": "SkillLan_Skill_NameLan_CD0130201",
+    "NameLanText": "无用空技能",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_CD0130201",
+    "Name": "无用空技能",
+    "SkillTag": "",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 999,
+    "SkillIcon": "skillicon_CD01302",
+    "Attr": [
+      [
+        "SelectType,string,Self"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,0,0"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Self"
+      ],
+      [
+        "EffectHeightDiff,string,-9,9"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,999"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,999"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,99"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Self,Heal,Hp,0,0"
+      ],
+      [
+        "Effect1Para,string,"
+      ],
+      [
+        "Effect2,string,"
       ],
       [
         "Effect2Para,string,"
@@ -150391,6 +151687,134 @@
       ]
     ]
   },
+  "False0012351": {
+    "HeroId": "False001",
+    "GroupId": "False001235",
+    "Level": 1,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_False00123501",
+    "NameLanText": "对自己造伤",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_False00123501",
+    "Name": "对自己造伤",
+    "SkillTag": "",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,0,0"
+      ],
+      [
+        "SelectRangeType,string,FullMap"
+      ],
+      [
+        "EffectType,string,Cell"
+      ],
+      [
+        "EffectHeightDiff,string,-9,9"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,FullMap"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Covered,Buff_ZYKP_Group2_12"
+      ],
+      [
+        "Effect1Para,string,"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
   "False001241": {
     "HeroId": "False001",
     "GroupId": "False00124",
@@ -226830,6 +228254,1176 @@
       ]
     ]
   },
+  "S0186011": {
+    "HeroId": "S0186",
+    "GroupId": "S018601",
+    "Level": 1,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860101",
+    "NameLanText": "抟风",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860101",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "抟风",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_S",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,100"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,9"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186012": {
+    "HeroId": "S0186",
+    "GroupId": "S018601",
+    "Level": 2,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860102",
+    "NameLanText": "抟风",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860102",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "抟风",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_S",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,105"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,9"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186013": {
+    "HeroId": "S0186",
+    "GroupId": "S018601",
+    "Level": 3,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860103",
+    "NameLanText": "抟风",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860103",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "抟风",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_S",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,110"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,9"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186014": {
+    "HeroId": "S0186",
+    "GroupId": "S018601",
+    "Level": 4,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860104",
+    "NameLanText": "抟风",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860104",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "抟风",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_S",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,115"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,9"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186015": {
+    "HeroId": "S0186",
+    "GroupId": "S018601",
+    "Level": 5,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860105",
+    "NameLanText": "抟风",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860105",
+    "DescriptionLanText": "对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "抟风",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_S",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,120"
+      ],
+      [
+        "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,9"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186021": {
+    "HeroId": "S0186",
+    "GroupId": "S018602",
+    "Level": 1,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860201",
+    "NameLanText": "镇水金翼",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860201",
+    "DescriptionLanText": "选定<color=#158bdb>1</color>个友方战略单位，使其获得<color=#ff6724>龙泽</color>状态；\n使用绝技后，自身获得<color=#ff6724>崇圣</color>和<color=#ff6724>佑众生</color>状态。{Buff_S0186_2_A}{Buff_S0186_2_B}{Buff_S0186_2_Z}",
+    "Name": "镇水金翼",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_S018602",
+    "Attr": [
+      [
+        "SelectType,string,Ally"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Ally"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,2"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,3"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Self,Buff_S0186_2,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,20,20,20"
+      ],
+      [
+        "Effect2,string,Release,Main,Buff_S0186_2_B"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_S0186_2_1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,BattleBegin,Self,Buff_S0186_2_jjq"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186022": {
+    "HeroId": "S0186",
+    "GroupId": "S018602",
+    "Level": 2,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860202",
+    "NameLanText": "镇水金翼",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860202",
+    "DescriptionLanText": "选定<color=#158bdb>1</color>个友方战略单位，使其获得<color=#ff6724>龙泽</color>状态；\n使用绝技后，自身获得<color=#ff6724>崇圣</color>和<color=#ff6724>佑众生</color>状态。{Buff_S0186_2_A}{Buff_S0186_2_B}{Buff_S0186_2_Z}",
+    "Name": "镇水金翼",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_S018602",
+    "Attr": [
+      [
+        "SelectType,string,Ally"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Ally"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,2"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,3"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Self,Buff_S0186_2,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,40,20,40"
+      ],
+      [
+        "Effect2,string,Release,Main,Buff_S0186_2_B"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_S0186_2_1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,BattleBegin,Self,Buff_S0186_2_jjq"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186023": {
+    "HeroId": "S0186",
+    "GroupId": "S018602",
+    "Level": 3,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01860203",
+    "NameLanText": "镇水金翼",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01860203",
+    "DescriptionLanText": "选定<color=#158bdb>1</color>个友方战略单位，使其获得<color=#ff6724>龙泽</color>状态；\n使用绝技后，自身获得<color=#ff6724>崇圣</color>和<color=#ff6724>佑众生</color>状态。{Buff_S0186_2_A}{Buff_S0186_2_B}{Buff_S0186_2_Z}",
+    "Name": "镇水金翼",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_3",
+    "SkillTagText": "射程3格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_S018602",
+    "Attr": [
+      [
+        "SelectType,string,Ally"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Ally"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,2"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,3"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Self,Buff_S0186_2,#1,#2,#3"
+      ],
+      [
+        "Effect1Para,string,60,20,60"
+      ],
+      [
+        "Effect2,string,Release,Main,Buff_S0186_2_B"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_S0186_2_1"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,BattleBegin,Self,Buff_S0186_2_jjq"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "S0186111": {
+    "HeroId": "S0186",
+    "GroupId": "S018611",
+    "Level": 1,
+    "Type": 11,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_S01861101",
+    "NameLanText": "慑服诸龙",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_S01861101",
+    "DescriptionLanText": "使用后为自身填充<color=#158bdb>3</color>枚<color=#ff6724>礼弹</color>并进入警戒状态：以自身<color=#158bdb>周围3格</color>为警戒范围，对停留在该范围中的敌方单位进行警戒攻击，对其造成自身攻击力<color=#158bdb>[Effect1Para,3]%</color>的构素伤害。{Buff_lidan}",
+    "Name": "慑服诸龙",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_0_0",
+    "SkillTagText": "自身",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Jobskill_S",
+    "Attr": [
+      [
+        "SelectType,string,Self"
+      ],
+      [
+        "SelectHeightDiff,string,-4,4"
+      ],
+      [
+        "SelectRange,string,0,0"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Self"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,2"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,BattleBegin,Self,Buff_AlertAttack"
+      ],
+      [
+        "Effect1Para,string,9999,99,100,Overlap,3"
+      ],
+      [
+        "Effect2,string,After,Self,AddAlertBullet,3,1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
   "SCJ201011": {
     "HeroId": "SCJ201",
     "GroupId": "SCJ20101",
@@ -267601,6 +270195,1176 @@
       ],
       [
         "Effect2,string,"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187011": {
+    "HeroId": "V0187",
+    "GroupId": "V018701",
+    "Level": 1,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870101",
+    "NameLanText": "斩海",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870101",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>10%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "斩海",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_V",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,100"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187012": {
+    "HeroId": "V0187",
+    "GroupId": "V018701",
+    "Level": 2,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870102",
+    "NameLanText": "斩海",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870102",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>10%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "斩海",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_V",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,105"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187013": {
+    "HeroId": "V0187",
+    "GroupId": "V018701",
+    "Level": 3,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870103",
+    "NameLanText": "斩海",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870103",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>10%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "斩海",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_V",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,110"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187014": {
+    "HeroId": "V0187",
+    "GroupId": "V018701",
+    "Level": 4,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870104",
+    "NameLanText": "斩海",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870104",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>10%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "斩海",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_V",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,115"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187015": {
+    "HeroId": "V0187",
+    "GroupId": "V018701",
+    "Level": 5,
+    "Type": 1,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870105",
+    "NameLanText": "斩海",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870105",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>10%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "斩海",
+    "SkillTag": "SkillLan_SkillSelectRange_Cross_1_1",
+    "SkillTagText": "射程1格 ",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_Commonattack_V",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,1"
+      ],
+      [
+        "SelectRangeType,string,Cross"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-1,1"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,1"
+      ],
+      [
+        "Effect1,string,Release,Main,Damage,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,120"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
+      ],
+      [
+        "Effect2Para,string,"
+      ],
+      [
+        "Effect3,string,"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187021": {
+    "HeroId": "V0187",
+    "GroupId": "V018702",
+    "Level": 1,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870201",
+    "NameLanText": "腾鱼化龙",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870201",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>20%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害；\n使用绝技后，对受击敌方单位造成自身攻击力<color=#158bdb>[Effect2Para,1]%</color>的额外构素伤害，该额外伤害可暴击，不触发贯穿。",
+    "Name": "腾鱼化龙",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_2",
+    "SkillTagText": "射程2格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_V018702",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-3,3"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,3"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Main,Skill,Atk,0,#1,0,0,4"
+      ],
+      [
+        "Effect1Para,string,100"
+      ],
+      [
+        "Effect2,string,After,Main,Buff_V0187_ExSkill_Trigger,#1"
+      ],
+      [
+        "Effect2Para,string,200"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_V0187_CHp_2"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187022": {
+    "HeroId": "V0187",
+    "GroupId": "V018702",
+    "Level": 2,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870202",
+    "NameLanText": "腾鱼化龙",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870202",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>20%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害；\n使用绝技后，对受击敌方单位造成自身攻击力<color=#158bdb>[Effect2Para,1]%</color>的额外构素伤害，该额外伤害可暴击，不触发贯穿。",
+    "Name": "腾鱼化龙",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_2",
+    "SkillTagText": "射程2格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_V018702",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-3,3"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,3"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Main,Skill,Atk,0,#1,0,0,4"
+      ],
+      [
+        "Effect1Para,string,125"
+      ],
+      [
+        "Effect2,string,After,Main,Buff_V0187_ExSkill_Trigger,#1"
+      ],
+      [
+        "Effect2Para,string,300"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_V0187_CHp_2"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187023": {
+    "HeroId": "V0187",
+    "GroupId": "V018702",
+    "Level": 3,
+    "Type": 2,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01870203",
+    "NameLanText": "腾鱼化龙",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01870203",
+    "DescriptionLanText": "消耗当前生命值的<color=#158bdb>20%</color>，对选定的敌方单体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害；\n使用绝技后，对受击敌方单位造成自身攻击力<color=#158bdb>[Effect2Para,1]%</color>的额外构素伤害，该额外伤害可暴击，不触发贯穿。",
+    "Name": "腾鱼化龙",
+    "SkillTag": "SkillLan_SkillSelectRange_Edge_1_2",
+    "SkillTagText": "射程2格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_V018702",
+    "Attr": [
+      [
+        "SelectType,string,Enemy"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,3"
+      ],
+      [
+        "SelectRangeType,string,Edge"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-3,3"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,Square"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,3"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,2"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Main,Skill,Atk,0,#1,0,0,4"
+      ],
+      [
+        "Effect1Para,string,150"
+      ],
+      [
+        "Effect2,string,After,Main,Buff_V0187_ExSkill_Trigger,#1"
+      ],
+      [
+        "Effect2Para,string,400"
+      ],
+      [
+        "Effect3,string,Before,Self,Buff_V0187_CHp_2"
+      ],
+      [
+        "Effect3Para,string,"
+      ],
+      [
+        "Effect4,string,"
+      ],
+      [
+        "Effect4Para,string,"
+      ],
+      [
+        "Effect5,string,"
+      ],
+      [
+        "Effect5Para,string,"
+      ],
+      [
+        "Effect1Tips,string,"
+      ],
+      [
+        "Effect2Tips,string,"
+      ],
+      [
+        "Effect3Tips,string,"
+      ],
+      [
+        "Effect4Tips,string,"
+      ],
+      [
+        "Effect5Tips,string,"
+      ],
+      [
+        "Ability,int,"
+      ],
+      [
+        "Cancel,string,"
+      ]
+    ]
+  },
+  "V0187111": {
+    "HeroId": "V0187",
+    "GroupId": "V018711",
+    "Level": 1,
+    "Type": 11,
+    "IsConceal": false,
+    "NameLan": "SkillLan_Skill_NameLan_V01871101",
+    "NameLanText": "摩竭载酒",
+    "DescriptionLan": "SkillLan_Skill_DescriptionLan_V01871101",
+    "DescriptionLanText": "选定自身十字方向的地块进行冲刺，冲刺最大距离为<color=#158bdb>4</color>格，消耗当前生命值的<color=#158bdb>10%</color>，对冲刺路径上的敌方全体造成自身攻击力<color=#158bdb>[Effect1Para,1]%</color>的构素伤害。",
+    "Name": "摩竭载酒",
+    "SkillTag": "SkillLan_SkillSelectRange_Dash_1_4",
+    "SkillTagText": "十字4格",
+    "UniqueSkillType": "",
+    "initializeCoolDownValue": 0,
+    "SkillIcon": "skillicon_V014111",
+    "Attr": [
+      [
+        "SelectType,string,EmptyCell"
+      ],
+      [
+        "SelectHeightDiff,string,-1,1"
+      ],
+      [
+        "SelectRange,string,1,4"
+      ],
+      [
+        "SelectRangeType,string,Dash"
+      ],
+      [
+        "EffectType,string,Enemy"
+      ],
+      [
+        "EffectHeightDiff,string,-4,4"
+      ],
+      [
+        "EffectRange,int,1"
+      ],
+      [
+        "EffectRangeType,string,DashLine"
+      ],
+      [
+        "AimType,string,"
+      ],
+      [
+        "AimChooseType,string,"
+      ],
+      [
+        "AimChoosePropertyKey,string,"
+      ],
+      [
+        "AimChooseBuffKey,string,"
+      ],
+      [
+        "ChargeRounds,int,"
+      ],
+      [
+        "CoolDownRounds,int,2"
+      ],
+      [
+        "CoolDownType,int,"
+      ],
+      [
+        "InitializeCoolDownValue,int,"
+      ],
+      [
+        "UsageCount,int,"
+      ],
+      [
+        "SpecialReleases,string,"
+      ],
+      [
+        "CostEnergy,int,"
+      ],
+      [
+        "RecoverEnergy,int,"
+      ],
+      [
+        "Effect1,string,Release,Covered,TransportAttack,Atk,0,#1,0,0,0"
+      ],
+      [
+        "Effect1Para,string,150"
+      ],
+      [
+        "Effect2,string,Before,Self,Buff_V0187_CHp_1"
       ],
       [
         "Effect2Para,string,"

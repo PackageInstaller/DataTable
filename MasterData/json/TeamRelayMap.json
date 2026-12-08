@@ -51,7 +51,10 @@
     "ScoreType": 0,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420101": {
     "Id": "420101",
@@ -79,7 +82,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420102": {
     "Id": "420102",
@@ -107,7 +113,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420103": {
     "Id": "420103",
@@ -135,7 +144,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420201": {
     "Id": "420201",
@@ -159,7 +171,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420202": {
     "Id": "420202",
@@ -183,7 +198,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420203": {
     "Id": "420203",
@@ -207,7 +225,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420204": {
     "Id": "420204",
@@ -231,7 +252,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "420205": {
     "Id": "420205",
@@ -255,7 +279,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030101": {
     "Id": "42030101",
@@ -277,7 +304,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": "420301"
+    "SeriesId": "420301",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030102": {
     "Id": "42030102",
@@ -299,7 +329,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": "420301"
+    "SeriesId": "420301",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030103": {
     "Id": "42030103",
@@ -321,7 +354,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": "420301"
+    "SeriesId": "420301",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030104": {
     "Id": "42030104",
@@ -344,7 +380,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": "420301"
+    "SeriesId": "420301",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030105": {
     "Id": "42030105",
@@ -368,7 +407,10 @@
     "ScoreType": 1,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": "420301"
+    "SeriesId": "420301",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030107": {
     "Id": "42030107",
@@ -396,7 +438,10 @@
     "ScoreType": 1,
     "StartTime": 1785376800,
     "EndTime": 1787191200,
-    "SeriesId": "420302"
+    "SeriesId": "420302",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030108": {
     "Id": "42030108",
@@ -424,7 +469,10 @@
     "ScoreType": 1,
     "StartTime": 1785463200,
     "EndTime": 1787191200,
-    "SeriesId": "420302"
+    "SeriesId": "420302",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "42030109": {
     "Id": "42030109",
@@ -452,7 +500,103 @@
     "ScoreType": 1,
     "StartTime": 1785549600,
     "EndTime": 1787191200,
-    "SeriesId": "420302"
+    "SeriesId": "420302",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
+  },
+  "42030110": {
+    "Id": "42030110",
+    "ActivityGroup": 5172,
+    "IsCommon": 0,
+    "ShareLimit": 1,
+    "Limit": 3,
+    "Lock": 2,
+    "Name": "征伐演习",
+    "NameLan": "activeLan_BossRelay_nameLan_42030110",
+    "NameLanText": "征伐演习",
+    "Group": [
+      40122,
+      40123,
+      40124,
+      40125,
+      40126
+    ],
+    "TeamId": [
+      "1",
+      "2",
+      "3"
+    ],
+    "MailId": "100200",
+    "ScoreType": 1,
+    "StartTime": 1796263200,
+    "EndTime": 1799892000,
+    "SeriesId": "420303",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
+  },
+  "42030111": {
+    "Id": "42030111",
+    "ActivityGroup": 5172,
+    "IsCommon": 0,
+    "ShareLimit": 1,
+    "Limit": 3,
+    "Lock": 2,
+    "Name": "疗愈演习",
+    "NameLan": "activeLan_BossRelay_nameLan_42030111",
+    "NameLanText": "疗愈演习",
+    "Group": [
+      40127,
+      40128,
+      40129,
+      40130,
+      40131
+    ],
+    "TeamId": [
+      "1",
+      "2",
+      "3"
+    ],
+    "MailId": "100200",
+    "ScoreType": 1,
+    "StartTime": 1796349600,
+    "EndTime": 1799892000,
+    "SeriesId": "420303",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
+  },
+  "42030112": {
+    "Id": "42030112",
+    "ActivityGroup": 5172,
+    "IsCommon": 0,
+    "ShareLimit": 1,
+    "Limit": 3,
+    "Lock": 2,
+    "Name": "坚垒演习",
+    "NameLan": "activeLan_BossRelay_nameLan_42030112",
+    "NameLanText": "坚垒演习",
+    "Group": [
+      40132,
+      40133,
+      40134,
+      40135,
+      40136
+    ],
+    "TeamId": [
+      "1",
+      "2",
+      "3"
+    ],
+    "MailId": "100200",
+    "ScoreType": 1,
+    "StartTime": 1796436000,
+    "EndTime": 1799892000,
+    "SeriesId": "420303",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "517301": {
     "Id": "517301",
@@ -476,7 +620,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "517302": {
     "Id": "517302",
@@ -500,7 +647,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "517303": {
     "Id": "517303",
@@ -524,7 +674,10 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
   },
   "517304": {
     "Id": "517304",
@@ -548,6 +701,108 @@
     "ScoreType": 2,
     "StartTime": 0,
     "EndTime": 0,
-    "SeriesId": ""
+    "SeriesId": "",
+    "LockSeries": "",
+    "Bosspreview": [],
+    "Offset": []
+  },
+  "517401": {
+    "Id": "517401",
+    "ActivityGroup": 5174,
+    "IsCommon": 1,
+    "ShareLimit": 0,
+    "Limit": 0,
+    "Lock": 0,
+    "Name": "地土",
+    "NameLan": "activeLan_BossRelay_nameLan_517401",
+    "NameLanText": "地土",
+    "Group": [
+      517411
+    ],
+    "TeamId": [
+      "1"
+    ],
+    "MailId": "",
+    "ScoreType": 1,
+    "StartTime": 0,
+    "EndTime": 0,
+    "SeriesId": "517401",
+    "LockSeries": "",
+    "Bosspreview": [
+      "BD001"
+    ],
+    "Offset": [
+      "30",
+      "48",
+      "0.38"
+    ]
+  },
+  "517402": {
+    "Id": "517402",
+    "ActivityGroup": 5174,
+    "IsCommon": 1,
+    "ShareLimit": 0,
+    "Limit": 0,
+    "Lock": 0,
+    "Name": "天月",
+    "NameLan": "activeLan_BossRelay_nameLan_517402",
+    "NameLanText": "天月",
+    "Group": [
+      517412
+    ],
+    "TeamId": [
+      "1"
+    ],
+    "MailId": "",
+    "ScoreType": 1,
+    "StartTime": 0,
+    "EndTime": 0,
+    "SeriesId": "517402",
+    "LockSeries": "517401",
+    "Bosspreview": [
+      "BW002"
+    ],
+    "Offset": [
+      "35",
+      "47",
+      "0.34"
+    ]
+  },
+  "517403": {
+    "Id": "517403",
+    "ActivityGroup": 5174,
+    "IsCommon": 0,
+    "ShareLimit": 1,
+    "Limit": 3,
+    "Lock": 0,
+    "Name": "墨义",
+    "NameLan": "activeLan_BossRelay_nameLan_517403",
+    "NameLanText": "墨义",
+    "Group": [
+      517421,
+      517422,
+      517423,
+      517424,
+      517425
+    ],
+    "TeamId": [
+      "1",
+      "2",
+      "3"
+    ],
+    "MailId": "100218",
+    "ScoreType": 1,
+    "StartTime": 1794016800,
+    "EndTime": 1798077599,
+    "SeriesId": "517403",
+    "LockSeries": "517401",
+    "Bosspreview": [
+      "BV003"
+    ],
+    "Offset": [
+      "-24",
+      "85",
+      "0.45"
+    ]
   }
 }

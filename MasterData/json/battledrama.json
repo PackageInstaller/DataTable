@@ -3286,5 +3286,37 @@
     "NameLanText": "基金会提示",
     "ContentLan": "DungeonLan_battledrama_ContentLan_WJ200204_01_02",
     "ContentLanText": "每回合行动<color=#ff7575>开始</color>时，会使随机<color=#ff7575>2</color>个敌方单位获得<color=#ff7575>1</color>层<color=#ff7575>寒天</color>状态。"
+  },
+  "ZLZ110301_01_01": {
+    "ID": "ZLZ110301_01_01",
+    "ProfilePath": "Assets/_BundleResources/Character/JJH01/Avatar/JJH01.png",
+    "NameLan": "DungeonLan_battledrama_NameLan_ZLZ110301_01_01",
+    "NameLanText": "基金会提示",
+    "ContentLan": "DungeonLan_battledrama_ContentLan_ZLZ110301_01_01",
+    "ContentLanText": "本关存在多辆特殊<color=#ff7575>烈焰之乘</color>，不受<color=#ff7575>火婴</color>技能影响。"
+  },
+  "ZLZ110301_01_02": {
+    "ID": "ZLZ110301_01_02",
+    "ProfilePath": "Assets/_BundleResources/Character/JJH01/Avatar/JJH01.png",
+    "NameLan": "DungeonLan_battledrama_NameLan_ZLZ110301_01_02",
+    "NameLanText": "基金会提示",
+    "ContentLan": "DungeonLan_battledrama_ContentLan_ZLZ110301_01_02",
+    "ContentLanText": "<color=#ff7575>烈焰之乘</color>到达目标地块后立即阵亡，并使<color=#ff7575>火婴</color>获得强化。"
+  },
+  "ZLZ110301_01_03": {
+    "ID": "ZLZ110301_01_03",
+    "ProfilePath": "Assets/_BundleResources/Character/JJH01/Avatar/JJH01.png",
+    "NameLan": "DungeonLan_battledrama_NameLan_ZLZ110301_01_03",
+    "NameLanText": "基金会提示",
+    "ContentLan": "DungeonLan_battledrama_ContentLan_ZLZ110301_01_03",
+    "ContentLanText": "注意：目标地块均被占领时，<color=#ff7575>烈焰之乘</color>不会移动。"
+  },
+  "ZSLB100501_01_01": {
+    "ID": "ZSLB100501_01_01",
+    "ProfilePath": "Assets/_BundleResources/Character/JJH01/Avatar/JJH01.png",
+    "NameLan": "DungeonLan_battledrama_NameLan_ZSLB100501_01_01",
+    "NameLanText": "基金会提示",
+    "ContentLan": "DungeonLan_battledrama_ContentLan_ZSLB100501_01_01",
+    "ContentLanText": "进入战斗后的第<color=#158bdb>5</color>轮次及后续轮次，每轮次开始时，我方全体造成的伤害提高<color=#158bdb>200%</color>。"
   }
 }

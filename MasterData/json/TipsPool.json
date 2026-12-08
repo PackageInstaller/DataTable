@@ -8559,6 +8559,38 @@
     "TipEvent": 8
   },
   {
+    "TipsId": "Buff_V0187_PassiveSkillC_Buff3_Count",
+    "HeroId": "V0187",
+    "HeroName": "银摩竭",
+    "TipsDes": "银摩竭-驰桂海·帆",
+    "TipsType": 1,
+    "TipsLan": "TipsLan_Buff_V0187_PassiveSkillC_Buff3_Count",
+    "TipsLanText": "驰桂海·帆",
+    "TipsText": "",
+    "TipsIcon": "",
+    "TipsEffc": "ExSkillTipsEffect",
+    "TipsBottom": 2,
+    "ShowTarget": "Covered",
+    "TriggerTarget": "BuffOwner",
+    "TipEvent": 8
+  },
+  {
+    "TipsId": "Buff_V0187_PassiveSkillAex_Buff1",
+    "HeroId": "V0187",
+    "HeroName": "银摩竭",
+    "TipsDes": "银摩竭-驰桂海·舵",
+    "TipsType": 1,
+    "TipsLan": "TipsLan_Buff_V0187_PassiveSkillAex_Buff1",
+    "TipsLanText": "驰桂海·舵",
+    "TipsText": "",
+    "TipsIcon": "",
+    "TipsEffc": "ExSkillTipsEffect",
+    "TipsBottom": 2,
+    "ShowTarget": "Covered",
+    "TriggerTarget": "BuffOwner",
+    "TipEvent": 8
+  },
+  {
     "TipsId": "Buff_ChangYu_4_1",
     "HeroId": "Common",
     "HeroName": "场域4",

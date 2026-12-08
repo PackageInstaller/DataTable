@@ -1,0 +1,613 @@
+{
+  "1": {
+    "Id": 1,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 1,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 1,
+    "Description": "完成 1 次垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_01",
+    "DescriptionLanText": "完成 1 次垦荒"
+  },
+  "10": {
+    "Id": 10,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 1000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 2,
+    "Sort": 10,
+    "Description": "单次垦荒产量达到 1000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_10",
+    "DescriptionLanText": "单次垦荒产量达到 1000"
+  },
+  "11": {
+    "Id": 11,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 3000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 3,
+    "Sort": 11,
+    "Description": "单次垦荒产量达到 3000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_11",
+    "DescriptionLanText": "单次垦荒产量达到 3000"
+  },
+  "12": {
+    "Id": 12,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 5000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 4,
+    "Sort": 12,
+    "Description": "单次垦荒产量达到 5000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_12",
+    "DescriptionLanText": "单次垦荒产量达到 5000"
+  },
+  "13": {
+    "Id": 13,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 7000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 5,
+    "Sort": 13,
+    "Description": "单次垦荒产量达到 7000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_13",
+    "DescriptionLanText": "单次垦荒产量达到 7000"
+  },
+  "14": {
+    "Id": 14,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "round_enter",
+    "Compare": ">=",
+    "Threshold": 10,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 6,
+    "Sort": 14,
+    "Description": "单次垦荒闯过第 10 轮",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_14",
+    "DescriptionLanText": "单次垦荒闯过第 10 轮"
+  },
+  "15": {
+    "Id": 15,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "place",
+    "Compare": ">=",
+    "Threshold": 30,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 7,
+    "Sort": 15,
+    "Description": "单次垦荒摆放 30 块地块",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_15",
+    "DescriptionLanText": "单次垦荒摆放 30 块地块"
+  },
+  "16": {
+    "Id": 16,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "max_combo",
+    "Compare": ">=",
+    "Threshold": 5,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 8,
+    "Sort": 16,
+    "Description": "单次垦荒连续丰收 5 次",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_16",
+    "DescriptionLanText": "单次垦荒连续丰收 5 次"
+  },
+  "17": {
+    "Id": 17,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "place",
+    "Compare": ">=",
+    "Threshold": 300,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 17,
+    "Description": "累计摆放 300 块地块",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_17",
+    "DescriptionLanText": "累计摆放 300 块地块"
+  },
+  "18": {
+    "Id": 18,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "place",
+    "Compare": ">=",
+    "Threshold": 500,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 18,
+    "Description": "累计摆放 500 块地块",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_18",
+    "DescriptionLanText": "累计摆放 500 块地块"
+  },
+  "19": {
+    "Id": 19,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 10000,
+    "Scope": "single_best",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 19,
+    "Description": "单次垦荒产量首次达到 10000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_19",
+    "DescriptionLanText": "单次垦荒产量首次达到 10000"
+  },
+  "2": {
+    "Id": 2,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 3000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 2,
+    "Description": "单次垦荒产量达到 3000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_02",
+    "DescriptionLanText": "单次垦荒产量达到 3000"
+  },
+  "20": {
+    "Id": 20,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 15000,
+    "Scope": "single_best",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 20,
+    "Description": "单次垦荒产量首次达到 15000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_20",
+    "DescriptionLanText": "单次垦荒产量首次达到 15000"
+  },
+  "21": {
+    "Id": 21,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "line_clear",
+    "Compare": ">=",
+    "Threshold": 150,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 21,
+    "Description": "累计开垦 150 行/列",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_21",
+    "DescriptionLanText": "累计开垦 150 行/列"
+  },
+  "22": {
+    "Id": 22,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "line_clear",
+    "Compare": ">=",
+    "Threshold": 250,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 22,
+    "Description": "累计开垦 250 行/列",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_22",
+    "DescriptionLanText": "累计开垦 250 行/列"
+  },
+  "23": {
+    "Id": 23,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 150000,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 23,
+    "Description": "累计产量达到 150000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_23",
+    "DescriptionLanText": "累计产量达到 150000"
+  },
+  "24": {
+    "Id": 24,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 15,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 24,
+    "Description": "累计完成 15 次垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_24",
+    "DescriptionLanText": "累计完成 15 次垦荒"
+  },
+  "25": {
+    "Id": 25,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 25,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 25,
+    "Description": "累计完成 25 次垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_25",
+    "DescriptionLanText": "累计完成 25 次垦荒"
+  },
+  "26": {
+    "Id": 26,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 35,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 100
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 26,
+    "Description": "累计完成 35 次垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_26",
+    "DescriptionLanText": "累计完成 35 次垦荒"
+  },
+  "27": {
+    "Id": 27,
+    "Type": 2,
+    "Phase": 1,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 45,
+    "Scope": "career",
+    "Reward": [
+      {
+        "id": "1",
+        "count": 140
+      },
+      {
+        "id": "5275",
+        "count": 1000
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 27,
+    "Description": "累计完成 45 次垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_27",
+    "DescriptionLanText": "累计完成 45 次垦荒"
+  },
+  "3": {
+    "Id": 3,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 5000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 3,
+    "Description": "单次垦荒产量达到 5000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_03",
+    "DescriptionLanText": "单次垦荒产量达到 5000"
+  },
+  "4": {
+    "Id": 4,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 7000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 4,
+    "Description": "单次垦荒产量达到 7000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_04",
+    "DescriptionLanText": "单次垦荒产量达到 7000"
+  },
+  "5": {
+    "Id": 5,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "score",
+    "Compare": ">=",
+    "Threshold": 10000,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 5,
+    "Description": "单次垦荒产量达到 10000",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_05",
+    "DescriptionLanText": "单次垦荒产量达到 10000"
+  },
+  "6": {
+    "Id": 6,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "round_enter",
+    "Compare": ">=",
+    "Threshold": 10,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 6,
+    "Description": "单次垦荒闯过第 10 轮",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_06",
+    "DescriptionLanText": "单次垦荒闯过第 10 轮"
+  },
+  "7": {
+    "Id": 7,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "place",
+    "Compare": ">=",
+    "Threshold": 50,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 7,
+    "Description": "单次垦荒摆放 50 块地块",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_07",
+    "DescriptionLanText": "单次垦荒摆放 50 块地块"
+  },
+  "8": {
+    "Id": 8,
+    "Type": 1,
+    "Phase": 1,
+    "Counter": "max_combo",
+    "Compare": ">=",
+    "Threshold": 5,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 100
+      }
+    ],
+    "RepeatMax": 0,
+    "Require": 0,
+    "Sort": 8,
+    "Description": "单次垦荒连续丰收 5 次",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_08",
+    "DescriptionLanText": "单次垦荒连续丰收 5 次"
+  },
+  "9": {
+    "Id": 9,
+    "Type": 1,
+    "Phase": 2,
+    "Counter": "run_finish",
+    "Compare": ">=",
+    "Threshold": 1,
+    "Scope": "single_run",
+    "Reward": [
+      {
+        "id": "5275",
+        "count": 30
+      }
+    ],
+    "RepeatMax": 4,
+    "Require": 1,
+    "Sort": 9,
+    "Description": "每日重复垦荒",
+    "DescriptionLan": "activeLan_TetrisTask_desclan_09",
+    "DescriptionLanText": "每日重复垦荒"
+  }
+}

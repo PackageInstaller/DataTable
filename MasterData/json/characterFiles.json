@@ -1479,6 +1479,80 @@
     ],
     "specialFileUnlockReward": null
   },
+  "A0142": {
+    "id": "A0142",
+    "recordID": "C-991-300306",
+    "typeJJHlan": "characterlan_characterFile_typeJJHlan_A0142",
+    "stafflan": "characterlan_characterFile_stafflan_A0142",
+    "stafflanText": "已登记",
+    "storelan": "characterlan_characterFile_storelan_A0142",
+    "storelanText": "安全",
+    "cardIntrolan": "characterlan_characterFile_cardIntrolan_W0187",
+    "cardIntrolanText": "　　器者外现形象为炭黑色皮肤的高挑女性。拥有惊人的力气和战斗技巧，在战场上有不俗的表现。身体和装备皆有未解的星形元素，人们对于这些象征的猜想层出不穷，从未停止，这也让该器者更显得神秘。星形石质地坚硬，形状规整，器者会时常注意寻找相似的材质，考察其提升作战效果的可能性，实用主义至上的作风促成了星形石独树一帜的行事风格。",
+    "basicFileID": [
+      "A014201",
+      "A014202",
+      "A014203",
+      "A014204"
+    ],
+    "basicFileUnlock": [
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "5",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "9",
+        "Param": 1
+      }
+    ],
+    "specialFileID": [],
+    "specialFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "AVGFileID": [],
+    "AVGFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "basicFileUnlockReward": [
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "1",
+        "count": 10
+      },
+      {
+        "id": "1",
+        "count": 10
+      }
+    ],
+    "specialFileUnlockReward": null
+  },
   "A0144": {
     "id": "A0144",
     "recordID": "C-130-033242",
@@ -5489,6 +5563,80 @@
     ],
     "specialFileUnlockReward": null
   },
+  "S0186": {
+    "id": "S0186",
+    "recordID": "C-991-053336",
+    "typeJJHlan": "characterlan_characterFile_typeJJHlan_S0186",
+    "stafflan": "characterlan_characterFile_stafflan_S0186",
+    "stafflanText": "已登记",
+    "storelan": "characterlan_characterFile_storelan_S0186",
+    "storelanText": "安全",
+    "cardIntrolan": "characterlan_characterFile_cardIntrolan_W0186",
+    "cardIntrolanText": "　　器者大理国金翅鸟，本体外形脱胎于传说故事中的迦楼罗，进入大理后又结合了本土传说中金鸡的意蕴。因此器者具有与迦楼罗传说相符的某些特性，比如常常吓唬有龙特质的器者们自己会将他们吃掉，不过器者并没有真的吃过龙。器者拥有通识考试证书，但据查询已经过期三十五年，也许是因为他从未离开过云南分部，因此没有被发现。由此也可见，器者对家乡有着尤为深厚的感情。器者本体为云南省博物馆的镇馆之宝，其形象的雕像在馆前闪闪发亮，云南省博亦保留了“大理国”之名作为他的来源介绍，如今大理国已经不复存在，而他作为大理的旧物，仍在苍山之巅日复一日地守望。器者通识考试分数虽然不高，但对人类社会友好，其对部门并无特殊意愿，考虑到其目前的生活环境，推荐进入商业部。",
+    "basicFileID": [
+      "S018601",
+      "S018602",
+      "S018603",
+      "S018604"
+    ],
+    "basicFileUnlock": [
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "5",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "9",
+        "Param": 1
+      }
+    ],
+    "specialFileID": [],
+    "specialFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "AVGFileID": [],
+    "AVGFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "basicFileUnlockReward": [
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "1",
+        "count": 10
+      },
+      {
+        "id": "1",
+        "count": 10
+      }
+    ],
+    "specialFileUnlockReward": null
+  },
   "V0006": {
     "id": "V0006",
     "recordID": "C-590-195734",
@@ -7583,6 +7731,80 @@
       "V017702",
       "V017703",
       "V017704"
+    ],
+    "basicFileUnlock": [
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "1",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "5",
+        "Param": 1
+      },
+      {
+        "UnlockType": 2,
+        "ElementID": "9",
+        "Param": 1
+      }
+    ],
+    "specialFileID": [],
+    "specialFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "AVGFileID": [],
+    "AVGFileUnlock": [
+      {
+        "UnlockType": 0,
+        "ElementID": "",
+        "Param": 0
+      }
+    ],
+    "basicFileUnlockReward": [
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "0",
+        "count": 0
+      },
+      {
+        "id": "1",
+        "count": 10
+      },
+      {
+        "id": "1",
+        "count": 10
+      }
+    ],
+    "specialFileUnlockReward": null
+  },
+  "V0187": {
+    "id": "V0187",
+    "recordID": "C-891-341291",
+    "typeJJHlan": "characterlan_characterFile_typeJJHlan_V0187",
+    "stafflan": "characterlan_characterFile_stafflan_V0187",
+    "stafflanText": "已登记",
+    "storelan": "characterlan_characterFile_storelan_V0187",
+    "storelanText": "安全",
+    "cardIntrolan": "characterlan_characterFile_cardIntrolan_V0187",
+    "cardIntrolanText": "　　器者外现为一位具有活力的女孩。因其本身为酒船，故器者甚是喜爱美酒，但其也懂不可贪杯的道理，每次只是小酌几杯。器者的异常能力与其外观有关，具体表现为一艘独具本体风格的船。又因其为鱼龙形的摩竭，器者对鱼跃龙门这一说法坚信不疑，把化龙当作目标。另外，器者在加入基金会前，曾在山中有一段特殊经历（相关请查阅基金会监管记录），评估时已加入考虑范围内。综上所述，推荐器者加入资料部，以便其继续学习各种现代知识。",
+    "basicFileID": [
+      "V018701",
+      "V018702",
+      "V018703",
+      "V018704"
     ],
     "basicFileUnlock": [
       {

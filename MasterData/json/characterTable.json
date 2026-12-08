@@ -1641,6 +1641,88 @@
     ],
     "NotUseRedCard": 0
   },
+  "A0142": {
+    "id": "A0142",
+    "namelan": "characterlan_character_namelan_A0142",
+    "namelanText": "星形石",
+    "UnlockDate": 1794016740,
+    "FullnameLan": "characterlan_character_fullnamelan_A0142",
+    "FullnameLanText": "星形石",
+    "name": "星形石",
+    "TalentRecommend": [
+      [
+        "AH_3003"
+      ],
+      [
+        "A3_01",
+        "A1_01",
+        "A2_01"
+      ]
+    ],
+    "beforefullimage": "",
+    "afterfullimage": "",
+    "dropLine": "",
+    "counterproperty": 0,
+    "attacktype": 1,
+    "job": 3,
+    "JobStyle": [
+      "301",
+      "302",
+      "303"
+    ],
+    "rare": 4,
+    "star": 0,
+    "gender": 1,
+    "type": 0,
+    "area": 6,
+    "typeJJh": 4,
+    "crystalItemId": "10145",
+    "crystalCount": 1,
+    "mapItem": "20145",
+    "skill1": [
+      "A014201",
+      "1"
+    ],
+    "skill2": [
+      "A014202",
+      "1"
+    ],
+    "skill3": [
+      "A014203",
+      "1"
+    ],
+    "skill4": [
+      "A014204",
+      "0"
+    ],
+    "skill5": [
+      "A014205",
+      "0"
+    ],
+    "skill6": [
+      "A014211",
+      "1"
+    ],
+    "mainAvatar": null,
+    "trainingAvatar": null,
+    "setCharacterAvatar": null,
+    "CharacterTagLan": "characterlan_character_characterTagLan_A0142",
+    "CharacterTagLanText": "远程;输出;爆发",
+    "aimode": "A014201",
+    "PVEmode": "model",
+    "PVPmode": "model_pvp",
+    "Specialmode": "",
+    "LYPVPmode": "model_lypvp",
+    "CharacterType": 1,
+    "Switch": 0,
+    "Linkage": "",
+    "AIType": [
+      "A1",
+      "A9",
+      "E"
+    ],
+    "NotUseRedCard": 0
+  },
   "A0144": {
     "id": "A0144",
     "namelan": "characterlan_character_namelan_A0144",
@@ -6138,6 +6220,88 @@
     ],
     "NotUseRedCard": 0
   },
+  "S0186": {
+    "id": "S0186",
+    "namelan": "characterlan_character_namelan_S0186",
+    "namelanText": "金翅鸟",
+    "UnlockDate": 1794016740,
+    "FullnameLan": "characterlan_character_fullnamelan_S0186",
+    "FullnameLanText": "银鎏金嵌珠金翅鸟立像",
+    "name": "金翅鸟",
+    "TalentRecommend": [
+      [
+        "SB_5001"
+      ],
+      [
+        "S2_02",
+        "S3_02",
+        "S1_02"
+      ]
+    ],
+    "beforefullimage": "",
+    "afterfullimage": "",
+    "dropLine": "",
+    "counterproperty": 0,
+    "attacktype": 1,
+    "job": 5,
+    "JobStyle": [
+      "501",
+      "502",
+      "503"
+    ],
+    "rare": 4,
+    "star": 0,
+    "gender": 2,
+    "type": 0,
+    "area": 6,
+    "typeJJh": 2,
+    "crystalItemId": "10144",
+    "crystalCount": 1,
+    "mapItem": "20144",
+    "skill1": [
+      "S018601",
+      "1"
+    ],
+    "skill2": [
+      "S018602",
+      "1"
+    ],
+    "skill3": [
+      "S018603",
+      "1"
+    ],
+    "skill4": [
+      "S018604",
+      "0"
+    ],
+    "skill5": [
+      "S018605",
+      "0"
+    ],
+    "skill6": [
+      "S018611",
+      "1"
+    ],
+    "mainAvatar": null,
+    "trainingAvatar": null,
+    "setCharacterAvatar": null,
+    "CharacterTagLan": "characterlan_character_characterTagLan_S0186",
+    "CharacterTagLanText": "远程;输出;爆发",
+    "aimode": "S018601",
+    "PVEmode": "model",
+    "PVPmode": "model_pvp",
+    "Specialmode": "",
+    "LYPVPmode": "model_lypvp",
+    "CharacterType": 1,
+    "Switch": 0,
+    "Linkage": "",
+    "AIType": [
+      "S1",
+      "S9",
+      "E"
+    ],
+    "NotUseRedCard": 0
+  },
   "SCJ201": {
     "id": "SCJ201",
     "namelan": "characterlan_character_namelan_SCJ201",
@@ -9069,6 +9233,88 @@
     "AIType": [
       "S1",
       "S9",
+      "E"
+    ],
+    "NotUseRedCard": 0
+  },
+  "V0187": {
+    "id": "V0187",
+    "namelan": "characterlan_character_namelan_V0187",
+    "namelanText": "银摩竭",
+    "UnlockDate": 1796090340,
+    "FullnameLan": "characterlan_character_fullnamelan_V0187",
+    "FullnameLanText": "錾花鎏金银摩竭",
+    "name": "银摩竭",
+    "TalentRecommend": [
+      [
+        "VK_2002"
+      ],
+      [
+        "V2_01",
+        "V3_01",
+        "V1_01"
+      ]
+    ],
+    "beforefullimage": "",
+    "afterfullimage": "",
+    "dropLine": "",
+    "counterproperty": 0,
+    "attacktype": 1,
+    "job": 2,
+    "JobStyle": [
+      "201",
+      "202",
+      "203"
+    ],
+    "rare": 4,
+    "star": 0,
+    "gender": 1,
+    "type": 0,
+    "area": 6,
+    "typeJJh": 1,
+    "crystalItemId": "10146",
+    "crystalCount": 1,
+    "mapItem": "20146",
+    "skill1": [
+      "V018701",
+      "1"
+    ],
+    "skill2": [
+      "V018702",
+      "1"
+    ],
+    "skill3": [
+      "V018703",
+      "1"
+    ],
+    "skill4": [
+      "V018704",
+      "0"
+    ],
+    "skill5": [
+      "V018705",
+      "0"
+    ],
+    "skill6": [
+      "V018711",
+      "1"
+    ],
+    "mainAvatar": null,
+    "trainingAvatar": null,
+    "setCharacterAvatar": null,
+    "CharacterTagLan": "characterlan_character_characterTagLan_V0187",
+    "CharacterTagLanText": "近战;输出;爆发",
+    "aimode": "V018701",
+    "PVEmode": "model",
+    "PVPmode": "model_pvp",
+    "Specialmode": "",
+    "LYPVPmode": "model_lypvp",
+    "CharacterType": 1,
+    "Switch": 0,
+    "Linkage": "",
+    "AIType": [
+      "V1",
+      "V9",
       "E"
     ],
     "NotUseRedCard": 0

@@ -1,0 +1,400 @@
+{
+  "M01": {
+    "Id": "M01",
+    "Name": "瑰夏",
+    "Category": 1,
+    "UnlockLv": 1,
+    "TagIds": "T01",
+    "Icon": "ui_hd_wdfh_xyx_ycl_7",
+    "Desc": "精品豆中的大明星，名字好听，所以手卡也做得很漂亮，适合入门并尽情拍照。",
+    "DescLan": "activeLan_coffeeMat_descLan_M01",
+    "DescLanText": "精品豆中的大明星，名字好听，所以手卡也做得很漂亮，适合入门并尽情拍照。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M01",
+    "NameLanText": "瑰夏",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m01",
+      "ui_hd_wdfh_xyx_yl_tc_m01",
+      "ui_hd_wdfh_xyx_yl_xd_m01"
+    ]
+  },
+  "M02": {
+    "Id": "M02",
+    "Name": "云咖2号",
+    "Category": 1,
+    "UnlockLv": 1,
+    "TagIds": "T02",
+    "Icon": "ui_hd_wdfh_xyx_ycl_22",
+    "Desc": "自主选育的本土精品豆，一度刷新国产豆的评分。明亮的果酸让人印象深刻。这个不便宜，不能白请。",
+    "DescLan": "activeLan_coffeeMat_descLan_M02",
+    "DescLanText": "自主选育的本土精品豆，一度刷新国产豆的评分。明亮的果酸让人印象深刻。这个不便宜，不能白请。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M02",
+    "NameLanText": "云咖2号",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m02",
+      "ui_hd_wdfh_xyx_yl_tc_m02",
+      "ui_hd_wdfh_xyx_yl_xd_m02"
+    ]
+  },
+  "M03": {
+    "Id": "M03",
+    "Name": "铁皮卡",
+    "Category": 1,
+    "UnlockLv": 1,
+    "TagIds": "T03",
+    "Icon": "ui_hd_wdfh_xyx_ycl_18",
+    "Desc": "保山小粒咖啡代表之一，来自潞江坝产区，风味干净醇厚。对了，保山有很多好吃的。",
+    "DescLan": "activeLan_coffeeMat_descLan_M03",
+    "DescLanText": "保山小粒咖啡代表之一，来自潞江坝产区，风味干净醇厚。对了，保山有很多好吃的。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M03",
+    "NameLanText": "铁皮卡",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m03",
+      "ui_hd_wdfh_xyx_yl_tc_m03",
+      "ui_hd_wdfh_xyx_yl_xd_m03"
+    ]
+  },
+  "M04": {
+    "Id": "M04",
+    "Name": "卡蒂姆",
+    "Category": 1,
+    "UnlockLv": 2,
+    "TagIds": "T04",
+    "Icon": "ui_hd_wdfh_xyx_ycl_9",
+    "Desc": "普洱出品，传统商业咖啡常用品种，云南咖啡豆的基石。怎么了，大品牌有的我们也要有。",
+    "DescLan": "activeLan_coffeeMat_descLan_M04",
+    "DescLanText": "普洱出品，传统商业咖啡常用品种，云南咖啡豆的基石。怎么了，大品牌有的我们也要有。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M04",
+    "NameLanText": "卡蒂姆",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m04",
+      "ui_hd_wdfh_xyx_yl_tc_m04",
+      "ui_hd_wdfh_xyx_yl_xd_m04"
+    ]
+  },
+  "M05": {
+    "Id": "M05",
+    "Name": "波旁",
+    "Category": 1,
+    "UnlockLv": 2,
+    "TagIds": "T05",
+    "Icon": "ui_hd_wdfh_xyx_ycl_2",
+    "Desc": "日晒处理，突出花香风味，还有苹果的香气。没喝出来？再买一杯。",
+    "DescLan": "activeLan_coffeeMat_descLan_M05",
+    "DescLanText": "日晒处理，突出花香风味，还有苹果的香气。没喝出来？再买一杯。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M05",
+    "NameLanText": "波旁",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m05",
+      "ui_hd_wdfh_xyx_yl_tc_m05",
+      "ui_hd_wdfh_xyx_yl_xd_m05"
+    ]
+  },
+  "M06": {
+    "Id": "M06",
+    "Name": "意式拼配",
+    "Category": 1,
+    "UnlockLv": 3,
+    "TagIds": "T06",
+    "Icon": "ui_hd_wdfh_xyx_ycl_21",
+    "Desc": "绕着高黎贡山产区收来的很多种好豆，有黑巧、焦糖的味道，适合浓缩一口闷，做奶咖也不错。",
+    "DescLan": "activeLan_coffeeMat_descLan_M06",
+    "DescLanText": "绕着高黎贡山产区收来的很多种好豆，有黑巧、焦糖的味道，适合浓缩一口闷，做奶咖也不错。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M06",
+    "NameLanText": "意式拼配",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m06",
+      "ui_hd_wdfh_xyx_yl_tc_m06",
+      "ui_hd_wdfh_xyx_yl_xd_m06"
+    ]
+  },
+  "M07": {
+    "Id": "M07",
+    "Name": "萨奇姆",
+    "Category": 1,
+    "UnlockLv": 3,
+    "TagIds": "T07",
+    "Icon": "ui_hd_wdfh_xyx_ycl_15",
+    "Desc": "经历数代本土化，非常适合高海平种植的新星，也是很好的抗病品种。人喝了当然不抗病。",
+    "DescLan": "activeLan_coffeeMat_descLan_M07",
+    "DescLanText": "经历数代本土化，非常适合高海平种植的新星，也是很好的抗病品种。人喝了当然不抗病。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M07",
+    "NameLanText": "萨奇姆",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_jd_m07",
+      "ui_hd_wdfh_xyx_yl_tc_m07",
+      "ui_hd_wdfh_xyx_yl_xd_m07"
+    ]
+  },
+  "M08": {
+    "Id": "M08",
+    "Name": "罗勒",
+    "Category": 2,
+    "UnlockLv": 1,
+    "TagIds": "T08",
+    "Icon": "ui_hd_wdfh_xyx_ycl_11",
+    "Desc": "时髦的洋名字，在菜市场叫荆芥，炒牛肉好吃，要配大芫荽——好吧！就是老缅香菜。",
+    "DescLan": "activeLan_coffeeMat_descLan_M08",
+    "DescLanText": "时髦的洋名字，在菜市场叫荆芥，炒牛肉好吃，要配大芫荽——好吧！就是老缅香菜。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M08",
+    "NameLanText": "罗勒",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m08"
+    ]
+  },
+  "M09": {
+    "Id": "M09",
+    "Name": "丑苹果",
+    "Category": 2,
+    "UnlockLv": 1,
+    "TagIds": "T09",
+    "Icon": "ui_hd_wdfh_xyx_ycl_3",
+    "Desc": "昭通和团结乡交替供货，表皮的疤是生长时候互相剐蹭到的，说明大家很努力！要珍惜地吃。",
+    "DescLan": "activeLan_coffeeMat_descLan_M09",
+    "DescLanText": "昭通和团结乡交替供货，表皮的疤是生长时候互相剐蹭到的，说明大家很努力！要珍惜地吃。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M09",
+    "NameLanText": "丑苹果",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m09"
+    ]
+  },
+  "M10": {
+    "Id": "M10",
+    "Name": "薄荷",
+    "Category": 2,
+    "UnlockLv": 1,
+    "TagIds": "T10",
+    "Icon": "ui_hd_wdfh_xyx_ycl_1",
+    "Desc": "配菜配肉配饮料都好。什么叫牙膏味？明明是薄荷先来的。",
+    "DescLan": "activeLan_coffeeMat_descLan_M10",
+    "DescLanText": "配菜配肉配饮料都好。什么叫牙膏味？明明是薄荷先来的。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M10",
+    "NameLanText": "薄荷",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m10"
+    ]
+  },
+  "M11": {
+    "Id": "M11",
+    "Name": "香茅草",
+    "Category": 2,
+    "UnlockLv": 1,
+    "TagIds": "T11",
+    "Icon": "ui_hd_wdfh_xyx_ycl_20",
+    "Desc": "泡水甜甜的，傣族做烧烤爱用它，烤好了蘸酸菜膏，不可能不好吃。",
+    "DescLan": "activeLan_coffeeMat_descLan_M11",
+    "DescLanText": "泡水甜甜的，傣族做烧烤爱用它，烤好了蘸酸菜膏，不可能不好吃。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M11",
+    "NameLanText": "香茅草",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m11"
+    ]
+  },
+  "M12": {
+    "Id": "M12",
+    "Name": "酸角汁",
+    "Category": 2,
+    "UnlockLv": 1,
+    "TagIds": "T12",
+    "Icon": "ui_hd_wdfh_xyx_ycl_16",
+    "Desc": "酸酸甜甜，没人不喜欢。酸角树很高，会开金黄色的花，然后结弯弯的酸角，像月亮一样。",
+    "DescLan": "activeLan_coffeeMat_descLan_M12",
+    "DescLanText": "酸酸甜甜，没人不喜欢。酸角树很高，会开金黄色的花，然后结弯弯的酸角，像月亮一样。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M12",
+    "NameLanText": "酸角汁",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m12"
+    ]
+  },
+  "M13": {
+    "Id": "M13",
+    "Name": "酸木瓜",
+    "Category": 2,
+    "UnlockLv": 2,
+    "TagIds": "T13",
+    "Icon": "ui_hd_wdfh_xyx_ycl_17",
+    "Desc": "酸才爽口嘛。酸木瓜、冰菠萝和糖渣是滇西南的解暑饮料三巨头，配舂鸡脚最香。",
+    "DescLan": "activeLan_coffeeMat_descLan_M13",
+    "DescLanText": "酸才爽口嘛。酸木瓜、冰菠萝和糖渣是滇西南的解暑饮料三巨头，配舂鸡脚最香。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M13",
+    "NameLanText": "酸木瓜",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m13"
+    ]
+  },
+  "M14": {
+    "Id": "M14",
+    "Name": "凤庆滇红",
+    "Category": 2,
+    "UnlockLv": 2,
+    "TagIds": "T14",
+    "Icon": "ui_hd_wdfh_xyx_ycl_5",
+    "Desc": "滇红诞生在战争年代，曾用于出口创汇，有“一吨茶换十吨钢”的佳话。它的味道很亮。",
+    "DescLan": "activeLan_coffeeMat_descLan_M14",
+    "DescLanText": "滇红诞生在战争年代，曾用于出口创汇，有“一吨茶换十吨钢”的佳话。它的味道很亮。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M14",
+    "NameLanText": "凤庆滇红",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m14"
+    ]
+  },
+  "M15": {
+    "Id": "M15",
+    "Name": "牛奶",
+    "Category": 2,
+    "UnlockLv": 2,
+    "TagIds": "T15",
+    "Icon": "ui_hd_wdfh_xyx_ycl_14",
+    "Desc": "来自大理牧场最好的奶牛，今年打算派它们去和乍甸奶牛打擂台。",
+    "DescLan": "activeLan_coffeeMat_descLan_M15",
+    "DescLanText": "来自大理牧场最好的奶牛，今年打算派它们去和乍甸奶牛打擂台。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M15",
+    "NameLanText": "牛奶",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m15"
+    ]
+  },
+  "M16": {
+    "Id": "M16",
+    "Name": "古树普洱",
+    "Category": 2,
+    "UnlockLv": 3,
+    "TagIds": "T16",
+    "Icon": "ui_hd_wdfh_xyx_ycl_6",
+    "Desc": "最好的茶都长在树上，景迈山的老茶树比许多器者都要年长。用园子茶招待你的人心不诚。",
+    "DescLan": "activeLan_coffeeMat_descLan_M16",
+    "DescLanText": "最好的茶都长在树上，景迈山的老茶树比许多器者都要年长。用园子茶招待你的人心不诚。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M16",
+    "NameLanText": "古树普洱",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m16"
+    ]
+  },
+  "M17": {
+    "Id": "M17",
+    "Name": "见手青",
+    "Category": 2,
+    "UnlockLv": 3,
+    "TagIds": "T17",
+    "Icon": "ui_hd_wdfh_xyx_ycl_8",
+    "Desc": "放心吧，这么一点提取风味不可能中毒。想见小人人有很多其他办法，你看这个拳头大不大？",
+    "DescLan": "activeLan_coffeeMat_descLan_M17",
+    "DescLanText": "放心吧，这么一点提取风味不可能中毒。想见小人人有很多其他办法，你看这个拳头大不大？",
+    "NameLan": "activeLan_coffeeMat_nameLan_M17",
+    "NameLanText": "见手青",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m17"
+    ]
+  },
+  "M18": {
+    "Id": "M18",
+    "Name": "滇橄榄",
+    "Category": 2,
+    "UnlockLv": 3,
+    "TagIds": "T18",
+    "Icon": "ui_hd_wdfh_xyx_ycl_4",
+    "Desc": "直接蘸辣子盐巴，第一口吃不下，但是越嚼就越回甘！",
+    "DescLan": "activeLan_coffeeMat_descLan_M18",
+    "DescLanText": "直接蘸辣子盐巴，第一口吃不下，但是越嚼就越回甘！",
+    "NameLan": "activeLan_coffeeMat_nameLan_M18",
+    "NameLanText": "滇橄榄",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_tc_m18"
+    ]
+  },
+  "M19": {
+    "Id": "M19",
+    "Name": "玫瑰蜜",
+    "Category": 3,
+    "UnlockLv": 1,
+    "TagIds": "T19",
+    "Icon": "ui_hd_wdfh_xyx_ycl_12",
+    "Desc": "喜欢甜味加这个。食用玫瑰是单独的品种，不许偷扯别个家的花啊。",
+    "DescLan": "activeLan_coffeeMat_descLan_M19",
+    "DescLanText": "喜欢甜味加这个。食用玫瑰是单独的品种，不许偷扯别个家的花啊。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M19",
+    "NameLanText": "玫瑰蜜",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m19"
+    ]
+  },
+  "M20": {
+    "Id": "M20",
+    "Name": "夏威夷果",
+    "Category": 3,
+    "UnlockLv": 1,
+    "TagIds": "T20",
+    "Icon": "ui_hd_wdfh_xyx_ycl_19",
+    "Desc": "要是谁的产量高就叫谁的名字，那夏威夷正统应该在临沧。",
+    "DescLan": "activeLan_coffeeMat_descLan_M20",
+    "DescLanText": "要是谁的产量高就叫谁的名字，那夏威夷正统应该在临沧。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M20",
+    "NameLanText": "夏威夷果",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m20"
+    ]
+  },
+  "M21": {
+    "Id": "M21",
+    "Name": "米布",
+    "Category": 3,
+    "UnlockLv": 2,
+    "TagIds": "T21",
+    "Icon": "ui_hd_wdfh_xyx_ycl_13",
+    "Desc": "米粉和牛奶加糖煮成稠稠的糊，原来是给小娃娃吃的，现在么，谁都争着当小娃娃。",
+    "DescLan": "activeLan_coffeeMat_descLan_M21",
+    "DescLanText": "米粉和牛奶加糖煮成稠稠的糊，原来是给小娃娃吃的，现在么，谁都争着当小娃娃。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M21",
+    "NameLanText": "米布",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m21"
+    ]
+  },
+  "M22": {
+    "Id": "M22",
+    "Name": "云腿",
+    "Category": 3,
+    "UnlockLv": 2,
+    "TagIds": "T22",
+    "Icon": "ui_hd_wdfh_xyx_ycl_23",
+    "Desc": "加火腿奇怪？你没吃过糖腿包子噶？这是正宗的宣威火腿！",
+    "DescLan": "activeLan_coffeeMat_descLan_M22",
+    "DescLanText": "加火腿奇怪？你没吃过糖腿包子噶？这是正宗的宣威火腿！",
+    "NameLan": "activeLan_coffeeMat_nameLan_M22",
+    "NameLanText": "云腿",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m22"
+    ]
+  },
+  "M23": {
+    "Id": "M23",
+    "Name": "折耳根",
+    "Category": 3,
+    "UnlockLv": 3,
+    "TagIds": "T23",
+    "Icon": "ui_hd_wdfh_xyx_ycl_24",
+    "Desc": "哪里有怪味道？折耳根煮水是清火的，对身体好得很！",
+    "DescLan": "activeLan_coffeeMat_descLan_M23",
+    "DescLanText": "哪里有怪味道？折耳根煮水是清火的，对身体好得很！",
+    "NameLan": "activeLan_coffeeMat_nameLan_M23",
+    "NameLanText": "折耳根",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m23"
+    ]
+  },
+  "M24": {
+    "Id": "M24",
+    "Name": "榴莲",
+    "Category": 3,
+    "UnlockLv": 3,
+    "TagIds": "T24",
+    "Icon": "ui_hd_wdfh_xyx_ycl_10",
+    "Desc": "原来没人吃，后来所有人要吃，现在又很没人吃了。它的味道也没变嘛，人类真奇怪。",
+    "DescLan": "activeLan_coffeeMat_descLan_M24",
+    "DescLanText": "原来没人吃，后来所有人要吃，现在又很没人吃了。它的味道也没变嘛，人类真奇怪。",
+    "NameLan": "activeLan_coffeeMat_nameLan_M24",
+    "NameLanText": "榴莲",
+    "ColorIcon": [
+      "ui_hd_wdfh_xyx_yl_xd_m24"
+    ]
+  }
+}

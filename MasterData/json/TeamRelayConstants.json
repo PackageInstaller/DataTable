@@ -1,6 +1,6 @@
 {
   "HelpGetExp": 10,
-  "ScorePara": 0.01,
+  "ScorePara": 0.001,
   "ShowDiff": [
     10104,
     10105,
@@ -145,5 +145,7 @@
     "1",
     "51731014",
     "1"
-  ]
+  ],
+  "RankTeamScoreMaxLimit": 9999999,
+  "RankScoreCountMinLimit": 19999
 }

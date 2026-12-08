@@ -34982,6 +34982,453 @@
     ],
     "SeasonalLevel": 0
   },
+  "367": {
+    "ID": "367",
+    "CharacterId": "S0186",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "S018601",
+      "1"
+    ],
+    "Skill2": [
+      "S018602",
+      "3"
+    ],
+    "Skill3": [
+      "S018603",
+      "3"
+    ],
+    "Skill4": [
+      "S018604",
+      "3"
+    ],
+    "Skill5": [
+      "S018605ex",
+      "3"
+    ],
+    "Skill6": [
+      "S018611",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31545",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 0,
+    "PropertyLevel": 0,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 502,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001035",
+        "5"
+      ],
+      [
+        "AA001033",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "368": {
+    "ID": "368",
+    "CharacterId": "A0142",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 0,
+    "Skill1": [
+      "A014201",
+      "3"
+    ],
+    "Skill2": [
+      "A014202",
+      "3"
+    ],
+    "Skill3": [
+      "A014203ex",
+      "3"
+    ],
+    "Skill4": [
+      "A014204",
+      "3"
+    ],
+    "Skill5": [
+      "A014205",
+      "3"
+    ],
+    "Skill6": [
+      "A014211",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31543",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 0,
+    "PropertyLevel": 0,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 303,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "369": {
+    "ID": "369",
+    "CharacterId": "W0079",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "W007901",
+      "3"
+    ],
+    "Skill2": [
+      "W007902",
+      "3"
+    ],
+    "Skill3": [
+      "W007903",
+      "3"
+    ],
+    "Skill4": [
+      "W007904",
+      "3"
+    ],
+    "Skill5": [
+      "W007905ex",
+      "3"
+    ],
+    "Skill6": [
+      "W007911",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31344",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 0,
+    "PropertyLevel": 0,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 401,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
   "37": {
     "ID": "37",
     "CharacterId": "W0011",
@@ -35084,6 +35531,900 @@
     "Sector": [],
     "GoodFeel": 0,
     "WeaponAtt": [],
+    "SeasonalLevel": 0
+  },
+  "370": {
+    "ID": "370",
+    "CharacterId": "S0087",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "S008701",
+      "1"
+    ],
+    "Skill2": [
+      "S008702",
+      "3"
+    ],
+    "Skill3": [
+      "S008703",
+      "3"
+    ],
+    "Skill4": [
+      "S008704",
+      "3"
+    ],
+    "Skill5": [
+      "S008705ex",
+      "3"
+    ],
+    "Skill6": [
+      "S008711",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31545",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 1,
+    "PropertyLevel": 3,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 502,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001035",
+        "5"
+      ],
+      [
+        "AA001033",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "371": {
+    "ID": "371",
+    "CharacterId": "V0064",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "V006401",
+      "3"
+    ],
+    "Skill2": [
+      "V006402",
+      "3"
+    ],
+    "Skill3": [
+      "V006403",
+      "3"
+    ],
+    "Skill4": [
+      "V006404",
+      "3"
+    ],
+    "Skill5": [
+      "V006405ex",
+      "3"
+    ],
+    "Skill6": [
+      "V006411",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31342",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 2,
+    "PropertyLevel": 3,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 202,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "372": {
+    "ID": "372",
+    "CharacterId": "A0163",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "A016301",
+      "3"
+    ],
+    "Skill2": [
+      "A016302",
+      "3"
+    ],
+    "Skill3": [
+      "A016303ex",
+      "3"
+    ],
+    "Skill4": [
+      "A016304",
+      "3"
+    ],
+    "Skill5": [
+      "A016305",
+      "3"
+    ],
+    "Skill6": [
+      "A016311",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31443",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 1,
+    "PropertyLevel": 3,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 303,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "373": {
+    "ID": "373",
+    "CharacterId": "V0187",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "V018701",
+      "3"
+    ],
+    "Skill2": [
+      "V018702",
+      "3"
+    ],
+    "Skill3": [
+      "V018703",
+      "3"
+    ],
+    "Skill4": [
+      "V018704",
+      "3"
+    ],
+    "Skill5": [
+      "V018705ex",
+      "3"
+    ],
+    "Skill6": [
+      "V018711",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31342",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 0,
+    "PropertyLevel": 0,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 202,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "374": {
+    "ID": "374",
+    "CharacterId": "W0165",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "W016501",
+      "3"
+    ],
+    "Skill2": [
+      "W016502",
+      "3"
+    ],
+    "Skill3": [
+      "W016503",
+      "3"
+    ],
+    "Skill4": [
+      "W016504ex",
+      "3"
+    ],
+    "Skill5": [
+      "W016505",
+      "3"
+    ],
+    "Skill6": [
+      "W016511",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31344",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 1,
+    "PropertyLevel": 3,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 401,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001034",
+        "5"
+      ],
+      [
+        "AA001028",
+        "5"
+      ]
+    ],
+    "SeasonalLevel": 0
+  },
+  "375": {
+    "ID": "375",
+    "CharacterId": "S0123",
+    "SkinType": 1,
+    "SkinParam": "",
+    "Level": 100,
+    "CharactRank": 6,
+    "Skill1": [
+      "S012301",
+      "1"
+    ],
+    "Skill2": [
+      "S012302",
+      "3"
+    ],
+    "Skill3": [
+      "S012303",
+      "3"
+    ],
+    "Skill4": [
+      "S012304",
+      "3"
+    ],
+    "Skill5": [
+      "S012305ex",
+      "3"
+    ],
+    "Skill6": [
+      "S012311",
+      "1"
+    ],
+    "AttrId": "",
+    "WeaponId": "31545",
+    "WeaponLevel": 60,
+    "WeaponStar": 6,
+    "AIMode": "",
+    "Attr": [
+      [
+        "Hp,integer,"
+      ],
+      [
+        "Atk,integer,"
+      ],
+      [
+        "PhysicDef,integer,"
+      ],
+      [
+        "MagicDef,integer,"
+      ],
+      [
+        "Speed,integer,"
+      ],
+      [
+        "HitRate,integer,"
+      ],
+      [
+        "MissRate,integer,"
+      ],
+      [
+        "Critical,integer,"
+      ],
+      [
+        "CritDmg,integer,"
+      ],
+      [
+        "CritRes,integer,"
+      ],
+      [
+        "CritDmgRes,integer,"
+      ],
+      [
+        "PenetrationRate,integer,"
+      ],
+      [
+        "BlockPenetrate,integer,"
+      ],
+      [
+        "EnergyLimit,integer,"
+      ],
+      [
+        "Mov,integer,"
+      ],
+      [
+        "InaitialEnergy,integer,"
+      ],
+      [
+        "EnergyRecoveryCycle,Int,"
+      ],
+      [
+        "Block,int,"
+      ],
+      [
+        "AllDefPenetrationRate,int,"
+      ]
+    ],
+    "RareLevel": 1,
+    "PropertyLevel": 3,
+    "Talents": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "Style": 502,
+    "Sector": [
+      7,
+      3,
+      0,
+      0
+    ],
+    "GoodFeel": 0,
+    "WeaponAtt": [
+      [
+        "AA001025",
+        "5"
+      ],
+      [
+        "AA001035",
+        "5"
+      ],
+      [
+        "AA001033",
+        "5"
+      ]
+    ],
     "SeasonalLevel": 0
   },
   "38": {

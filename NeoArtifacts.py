@@ -41,7 +41,9 @@ GAME = "物华弥新"
 PKG = "com.cipaishe.wuhua.bilibili"
 PLATFORM = "Android"
 LANG = "CN"
-CLIENT_VERSION = "3.2.0"
+OFFICIAL_SITE_URL = "https://whmx.cipaishe.com/"
+APK_VERSION_RE = re.compile(r"Client/package/([0-9]+(?:\.[0-9]+)+)/laigu-cps-[^\s\"'<>]+\.apk")
+CLIENT_VERSION = ""
 UNITY_VERSION = "2018.4.36f1"
 PACKET_FILE = "packet_config"
 FIX_CONFIG = "fix_config"
@@ -54,15 +56,12 @@ TMPL_LANG = "{origin}/langdata_v3/{ver}/{lang}"
 TMPL_CFC = "{origin}/cfc_v2/{md5}"
 
 PATCH_ORIGINS = (
-    "https://l4-prod-patch-lgmx.bilibiligame.net",
-    "https://l1-prod-patch-lgmx.bilibiligame.net",
-    "https://l3-prod-patch-lgmx.bilibiligame.net",
+    "https://laigu-dl.allmytracks.com",
 )
 PATCH_HOSTS = tuple(f"{o}/resource" for o in PATCH_ORIGINS)
 GATEWAYS = (
-    "https://le4-prod-all-gateway-lgmx.bilibiligame.net/",
-    "https://le3-prod-all-gateway-lgmx.bilibiligame.net/",
-    "https://le1-prod-all-gateway-lgmx.bilibiligame.net/",
+    "https://laigu-cn.allmytracks.com/",
+    "https://laigu-cn.cipaishe.com/",
 )
 
 HTTP_HEADERS = {
@@ -86,7 +85,7 @@ LAUNCH_HEADERS = {
 # static+0x20 xorHeader    16DF53EA5F1339186DD08D4CD8DD543E32CE6E64
 AES_KEY = bytes.fromhex("202011092152e1d5d3dab5eedcdf02de")
 AES_KEY_TW = bytes.fromhex("202401111620e5d5d3dab7efddfb02ee")
-SERVER_AES_KEY = bytes.fromhex("45ba18f59c0582de9f4dd96cbf3334ed")
+SERVER_AES_KEY = bytes.fromhex("4795de45997a8b47b10637e4e6446bff")
 XOR_HEADER = bytes.fromhex("556e69747946530000000006352e782e7800323031382e342e33366631")
 XOR_RANGE = 73
 BLOCKS_INFO_AT_THE_END = 0x80
@@ -420,24 +419,49 @@ def extra_from_launch(data: dict[str, Any]) -> dict[str, Any]:
     return extra
 
 
+def discover_client_version() -> str:
+    """优先从官网 Android 下载直链提取最新客户端版本号，失败时回退本地 version.json。"""
+    if CLIENT_VERSION:
+        return CLIENT_VERSION
+    try:
+        resp = get_session().get(
+            OFFICIAL_SITE_URL,
+            headers={"User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36"},
+            timeout=10,
+        )
+        resp.raise_for_status()
+        match = APK_VERSION_RE.search(resp.text)
+        if match:
+            return match.group(1)
+    except Exception:  # noqa: BLE001
+        pass
+    cached = load_state().get("clientVersion")
+    if isinstance(cached, str) and cached:
+        return cached
+    raise RuntimeError("无法从官网解析最新客户端版本号且 version.json 中无缓存版本")
+
+
 def fetch_launch_data() -> dict[str, Any]:
+    client_ver = discover_client_version()
     payload = json.dumps(
         {
             "Platform": PLATFORM,
-            "Channel": "onesdk",
-            "ClientVersion": CLIENT_VERSION,
+            "Channel": "cps",
+            "ClientVersion": client_ver,
             "ResVersion": "r1",
             "FixVersion": "",
-            "ServerId": "prod",
+            "ServerId": "cn",
         },
         separators=(",", ":"),
     ).encode("utf-8")
     body = aes_ecb_encrypt(payload, SERVER_AES_KEY)
+    headers = dict(LAUNCH_HEADERS)
+    headers["KeyVersion"] = client_ver
     last_err: Exception | None = None
     for gw in GATEWAYS:
         url = gw.rstrip("/") + "/get_launch_data_v2"
         try:
-            resp = get_session().post(url, data=body, headers=LAUNCH_HEADERS, timeout=20)
+            resp = get_session().post(url, data=body, headers=headers, timeout=20)
             resp.raise_for_status()
             pt = aes_ecb_decrypt(resp.content, SERVER_AES_KEY)
             doc = json.loads(pt.decode("utf-8"))

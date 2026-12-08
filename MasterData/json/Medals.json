@@ -862,5 +862,77 @@
         "Param": 1
       }
     ]
+  },
+  {
+    "Id": "M10049",
+    "Activity": "35101",
+    "Type": 1,
+    "NameLan": "privacypolicylan_medal_nameLan_M10049",
+    "NameLanText": "穿风饮花",
+    "DesLan": "privacypolicylan_medal_desLan_M10049",
+    "DesLanText": "“都说了迦楼罗大人现在不吃龙，坐在洱海边吹吹风，嚼点花花草草就好，当然喝咖啡也不错。哪个在戳我！说谁可爱？你等着吧，我长大了有你好看！”",
+    "RemarksLan": "privacypolicylan_medal_remarksLan_M10049",
+    "RemarksLanText": "【一日店长】获得评价210⭐",
+    "Condition": [
+      {
+        "UnlockType": 128,
+        "ElementID": "210",
+        "Param": 1
+      }
+    ]
+  },
+  {
+    "Id": "M10050",
+    "Activity": "35101",
+    "Type": 1,
+    "NameLan": "privacypolicylan_medal_nameLan_M10050",
+    "NameLanText": "遗我远星",
+    "DesLan": "privacypolicylan_medal_desLan_M10050",
+    "DesLanText": "这是一颗来自以前的星星……你问那是多久以前？星形石自己也不记得了，就如同她同样忘记了自己最初是用来做什么的，不过，现在她已经在这里找到了自己的位置和同伴。",
+    "RemarksLan": "privacypolicylan_medal_remarksLan_M10050",
+    "RemarksLanText": "通关【诅盟·03】",
+    "Condition": [
+      {
+        "UnlockType": 1,
+        "ElementID": "WDFH100303",
+        "Param": 1
+      }
+    ]
+  },
+  {
+    "Id": "M10051",
+    "Activity": "35201",
+    "Type": 1,
+    "NameLan": "privacypolicylan_medal_nameLan_M10051",
+    "NameLanText": "气吞百川",
+    "DesLan": "privacypolicylan_medal_desLan_M10051",
+    "DesLanText": "《大智度论》有载，有大鱼名摩伽罗鱼王，“两日是鱼眼，白山是鱼齿，水流奔趣是入其口”，这不就是说的我么！",
+    "RemarksLan": "privacypolicylan_medal_remarksLan_M10051",
+    "RemarksLanText": " 累计游玩 20 次垦荒拓野",
+    "Condition": [
+      {
+        "UnlockType": 129,
+        "ElementID": "20",
+        "Param": 1
+      }
+    ]
+  },
+  {
+    "Id": "M10052",
+    "Activity": "35201",
+    "Type": 1,
+    "NameLan": "privacypolicylan_medal_nameLan_M10052",
+    "NameLanText": "玉碧罗青",
+    "DesLan": "privacypolicylan_medal_desLan_M10052",
+    "DesLanText": "江作青罗带，山如碧玉篸。远胜登仙去，飞鸾不假骖。",
+    "RemarksLan": "privacypolicylan_medal_remarksLan_M10052",
+    "RemarksLanText": " 通关【镇海·03】",
+    "Condition": [
+      {
+        "UnlockType": 1,
+        "ElementID": "SHYL100303",
+        "Param": 1
+      }
+    ]
   }
 ]

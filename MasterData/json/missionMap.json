@@ -29326,6 +29326,364 @@
       }
     ]
   },
+  "802082001": {
+    "id": "802082001",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082001",
+    "NameLanText": "本周累计登录3天",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 55,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 3,
+        "ElementIds": []
+      }
+    ]
+  },
+  "802082002": {
+    "id": "802082002",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082002",
+    "NameLanText": "累计消耗活力值300",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 300,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "802082003": {
+    "id": "802082003",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082003",
+    "NameLanText": "拜访1次好友顿舍",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 91,
+        "ElementID": "friends-visit-friend",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "friends-visit-friend"
+        ]
+      }
+    ]
+  },
+  "802082004": {
+    "id": "802082004",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082004",
+    "NameLanText": "在【鲜花小铺】购买一次商品",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "49002",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "5274",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "5274"
+        ]
+      }
+    ]
+  },
+  "802082005": {
+    "id": "802082005",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082005",
+    "NameLanText": "累计完成【狩猎】关卡1次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "802082006": {
+    "id": "802082006",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802082006",
+    "NameLanText": "累计完成【狩猎】关卡5次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 82,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 5,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "802083001": {
+    "id": "802083001",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083001",
+    "NameLanText": "本周累计登录3天",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 55,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 3,
+        "ElementIds": []
+      }
+    ]
+  },
+  "802083002": {
+    "id": "802083002",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083002",
+    "NameLanText": "累计消耗活力值300",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 300,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "802083003": {
+    "id": "802083003",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083003",
+    "NameLanText": "拜访1次好友顿舍",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 91,
+        "ElementID": "friends-visit-friend",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "friends-visit-friend"
+        ]
+      }
+    ]
+  },
+  "802083004": {
+    "id": "802083004",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083004",
+    "NameLanText": "在【鱼龙酒垆】购买一次商品",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "5275",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "5275"
+        ]
+      }
+    ]
+  },
+  "802083005": {
+    "id": "802083005",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083005",
+    "NameLanText": "累计完成【兴波】关卡1次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "802083006": {
+    "id": "802083006",
+    "tab": "weekly",
+    "type": "802",
+    "NameLan": "missionslan_PassesTask_namelan_802083006",
+    "NameLanText": "累计完成【兴波】关卡5次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 83,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 5,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
   "803003001": {
     "id": "803003001",
     "tab": "period",
@@ -44937,6 +45295,1377 @@
         "Count": 1,
         "ElementIds": [
           "BT208805"
+        ]
+      }
+    ]
+  },
+  "803121001": {
+    "id": "803121001",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121001",
+    "NameLanText": "招集30名器者",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "1009",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 47,
+        "ElementID": "draw",
+        "ElementID2": "",
+        "Count": 30,
+        "ElementIds": [
+          "draw"
+        ]
+      }
+    ]
+  },
+  "803121002": {
+    "id": "803121002",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121002",
+    "NameLanText": "招集60名器者",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1500
+      }
+    ],
+    "pageSkip": "1009",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 47,
+        "ElementID": "draw",
+        "ElementID2": "",
+        "Count": 60,
+        "ElementIds": [
+          "draw"
+        ]
+      }
+    ]
+  },
+  "803121003": {
+    "id": "803121003",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121003",
+    "NameLanText": "招集90名器者",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "1009",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 47,
+        "ElementID": "draw",
+        "ElementID2": "",
+        "Count": 90,
+        "ElementIds": [
+          "draw"
+        ]
+      }
+    ]
+  },
+  "803121004": {
+    "id": "803121004",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121004",
+    "NameLanText": "完成【无渡风花】中的所有剧情",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 3,
+        "ElementID": "E054017",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "E054017"
+        ]
+      }
+    ]
+  },
+  "803121005": {
+    "id": "803121005",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121005",
+    "NameLanText": "通关【破瘴·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100202",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100202"
+        ]
+      }
+    ]
+  },
+  "803121006": {
+    "id": "803121006",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121006",
+    "NameLanText": "通关【破瘴·04】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100204",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100204"
+        ]
+      }
+    ]
+  },
+  "803121007": {
+    "id": "803121007",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121007",
+    "NameLanText": "通关【破瘴·06】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100206",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100206"
+        ]
+      }
+    ]
+  },
+  "803121008": {
+    "id": "803121008",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121008",
+    "NameLanText": "通关【诅盟·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100301",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100301"
+        ]
+      }
+    ]
+  },
+  "803121009": {
+    "id": "803121009",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121009",
+    "NameLanText": "通关【诅盟·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100302",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100302"
+        ]
+      }
+    ]
+  },
+  "803121010": {
+    "id": "803121010",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121010",
+    "NameLanText": "通关【诅盟·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100303",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100303"
+        ]
+      }
+    ]
+  },
+  "803121011": {
+    "id": "803121011",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121011",
+    "NameLanText": "累计完成【狩猎】关卡10次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 10,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803121012": {
+    "id": "803121012",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121012",
+    "NameLanText": "累计完成【狩猎】关卡20次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1500
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 20,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803121013": {
+    "id": "803121013",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121013",
+    "NameLanText": "累计完成【狩猎】关卡25次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 25,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803121014": {
+    "id": "803121014",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121014",
+    "NameLanText": "【一日店长】获得30⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 30,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121015": {
+    "id": "803121015",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121015",
+    "NameLanText": "【一日店长】获得60⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 60,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121016": {
+    "id": "803121016",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121016",
+    "NameLanText": "【一日店长】获得90⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 90,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121017": {
+    "id": "803121017",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121017",
+    "NameLanText": "【一日店长】获得120⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 120,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121018": {
+    "id": "803121018",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121018",
+    "NameLanText": "【一日店长】获得150⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 150,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121019": {
+    "id": "803121019",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121019",
+    "NameLanText": "【一日店长】获得180⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 180,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121020": {
+    "id": "803121020",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121020",
+    "NameLanText": "【一日店长】获得210⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 210,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121021": {
+    "id": "803121021",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121021",
+    "NameLanText": "职员考评总积分达到6000000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "36031",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 195,
+        "ElementID": "5174",
+        "ElementID2": "",
+        "Count": 6000000,
+        "ElementIds": [
+          "5174"
+        ]
+      }
+    ]
+  },
+  "803121022": {
+    "id": "803121022",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121022",
+    "NameLanText": "职员考评总积分达到12000000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "36031",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 195,
+        "ElementID": "5174",
+        "ElementID2": "",
+        "Count": 12000000,
+        "ElementIds": [
+          "5174"
+        ]
+      }
+    ]
+  },
+  "803121023": {
+    "id": "803121023",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121023",
+    "NameLanText": "职员考评总积分达到20000000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "36031",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 195,
+        "ElementID": "5174",
+        "ElementID2": "",
+        "Count": 20000000,
+        "ElementIds": [
+          "5174"
+        ]
+      }
+    ]
+  },
+  "803121024": {
+    "id": "803121024",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121024",
+    "NameLanText": "职员考评总积分达到30000000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2500
+      }
+    ],
+    "pageSkip": "36031",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 195,
+        "ElementID": "5174",
+        "ElementID2": "",
+        "Count": 30000000,
+        "ElementIds": [
+          "5174"
+        ]
+      }
+    ]
+  },
+  "803121025": {
+    "id": "803121025",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121025",
+    "NameLanText": "职员考评总积分达到40000000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2500
+      }
+    ],
+    "pageSkip": "36031",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 195,
+        "ElementID": "5174",
+        "ElementID2": "",
+        "Count": 40000000,
+        "ElementIds": [
+          "5174"
+        ]
+      }
+    ]
+  },
+  "803121031": {
+    "id": "803121031",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121031",
+    "NameLanText": "完成试炼·墨华谱·湖石",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 3000
+      }
+    ],
+    "pageSkip": "3070",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "BT208905",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "BT208905"
+        ]
+      }
+    ]
+  },
+  "803121032": {
+    "id": "803121032",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121032",
+    "NameLanText": "完成试炼·墨华谱·画石",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 3000
+      }
+    ],
+    "pageSkip": "3070",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "BT209005",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "BT209005"
+        ]
+      }
+    ]
+  },
+  "803121033": {
+    "id": "803121033",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121033",
+    "NameLanText": "完成【山河育灵】中的所有剧情",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 3,
+        "ElementID": "E055008",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "E055008"
+        ]
+      }
+    ]
+  },
+  "803121034": {
+    "id": "803121034",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892209",
+    "NameLanText": "通关【起浪·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100202",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100202"
+        ]
+      }
+    ]
+  },
+  "803121035": {
+    "id": "803121035",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892211",
+    "NameLanText": "通关【起浪·04】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100204",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100204"
+        ]
+      }
+    ]
+  },
+  "803121036": {
+    "id": "803121036",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892213",
+    "NameLanText": "通关【起浪·06】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100206",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100206"
+        ]
+      }
+    ]
+  },
+  "803121037": {
+    "id": "803121037",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892214",
+    "NameLanText": "通关【镇海·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100301",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100301"
+        ]
+      }
+    ]
+  },
+  "803121038": {
+    "id": "803121038",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892215",
+    "NameLanText": "通关【镇海·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100302",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100302"
+        ]
+      }
+    ]
+  },
+  "803121039": {
+    "id": "803121039",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892216",
+    "NameLanText": "通关【镇海·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100303",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100303"
+        ]
+      }
+    ]
+  },
+  "803121040": {
+    "id": "803121040",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121040",
+    "NameLanText": "累计完成【兴波】关卡 10 次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 10,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803121041": {
+    "id": "803121041",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121041",
+    "NameLanText": "累计完成【兴波】关卡 20 次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1500
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 20,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803121042": {
+    "id": "803121042",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121042",
+    "NameLanText": "累计完成【兴波】关卡 25 次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 25,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803121043": {
+    "id": "803121043",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121043",
+    "NameLanText": "【垦荒拓野】累计获得 6000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 6000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121044": {
+    "id": "803121044",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121044",
+    "NameLanText": "【垦荒拓野】累计获得 12000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 12000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121045": {
+    "id": "803121045",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121045",
+    "NameLanText": "【垦荒拓野】累计获得 20000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 20000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121046": {
+    "id": "803121046",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121046",
+    "NameLanText": "【垦荒拓野】累计获得 30000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 30000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121047": {
+    "id": "803121047",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121047",
+    "NameLanText": "【垦荒拓野】累计获得 50000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 50000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121048": {
+    "id": "803121048",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121048",
+    "NameLanText": "【垦荒拓野】累计获得 80000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 80000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121049": {
+    "id": "803121049",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121049",
+    "NameLanText": "【垦荒拓野】累计获得 100000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 1000
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 100000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121050": {
+    "id": "803121050",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121050",
+    "NameLanText": "舟师厉兵第2期总积分达 50000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2500
+      }
+    ],
+    "pageSkip": "31101",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 167,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 50000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121051": {
+    "id": "803121051",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121051",
+    "NameLanText": "舟师厉兵第2期总积分达 100000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2500
+      }
+    ],
+    "pageSkip": "31101",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 167,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 100000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121052": {
+    "id": "803121052",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121052",
+    "NameLanText": "舟师厉兵第2期总积分达 200000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 2500
+      }
+    ],
+    "pageSkip": "31101",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 167,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 200000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121053": {
+    "id": "803121053",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121053",
+    "NameLanText": "舟师厉兵第2期总积分达 600000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 3000
+      }
+    ],
+    "pageSkip": "31101",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 167,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 600000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803121054": {
+    "id": "803121054",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121054",
+    "NameLanText": "完成试炼·墨华谱·芝草-伍",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 3000
+      }
+    ],
+    "pageSkip": "3070",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "BT209105",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "BT209105"
+        ]
+      }
+    ]
+  },
+  "803121055": {
+    "id": "803121055",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803121055",
+    "NameLanText": "完成试炼·墨华谱·蓉桂-伍",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 3000
+      }
+    ],
+    "pageSkip": "3070",
+    "skipTip": "",
+    "group": 120,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "BT209205",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "BT209205"
         ]
       }
     ]
@@ -70199,6 +71928,1439 @@
         "ElementID": "",
         "ElementID2": "",
         "Count": 21500,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892101": {
+    "id": "803892101",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892101",
+    "NameLanText": "累计消耗活力值300",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 300,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892102": {
+    "id": "803892102",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892102",
+    "NameLanText": "累计消耗活力值600",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 600,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892103": {
+    "id": "803892103",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892103",
+    "NameLanText": "累计消耗活力值1500",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 1500,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892104": {
+    "id": "803892104",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892104",
+    "NameLanText": "累计消耗活力值2000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 2000,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892105": {
+    "id": "803892105",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892105",
+    "NameLanText": "累计消耗活力值2500",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 2500,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892106": {
+    "id": "803892106",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892106",
+    "NameLanText": "累计消耗活力值3000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 3000,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892107": {
+    "id": "803892107",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892107",
+    "NameLanText": "完成【无渡风花】中的所有剧情",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 300
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 3,
+        "ElementID": "E054017",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "E054017"
+        ]
+      }
+    ]
+  },
+  "803892108": {
+    "id": "803892108",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892108",
+    "NameLanText": "通关【破瘴·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100201",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100201"
+        ]
+      }
+    ]
+  },
+  "803892109": {
+    "id": "803892109",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892109",
+    "NameLanText": "通关【破瘴·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100202",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100202"
+        ]
+      }
+    ]
+  },
+  "803892110": {
+    "id": "803892110",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892110",
+    "NameLanText": "通关【破瘴·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100203",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100203"
+        ]
+      }
+    ]
+  },
+  "803892111": {
+    "id": "803892111",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892111",
+    "NameLanText": "通关【破瘴·04】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100204",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100204"
+        ]
+      }
+    ]
+  },
+  "803892112": {
+    "id": "803892112",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892112",
+    "NameLanText": "通关【破瘴·05】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100205",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100205"
+        ]
+      }
+    ]
+  },
+  "803892113": {
+    "id": "803892113",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892113",
+    "NameLanText": "通关【破瘴·06】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100206",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100206"
+        ]
+      }
+    ]
+  },
+  "803892114": {
+    "id": "803892114",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892114",
+    "NameLanText": "通关【诅盟·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100301",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100301"
+        ]
+      }
+    ]
+  },
+  "803892115": {
+    "id": "803892115",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892115",
+    "NameLanText": "通关【诅盟·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100302",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100302"
+        ]
+      }
+    ]
+  },
+  "803892116": {
+    "id": "803892116",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892116",
+    "NameLanText": "通关【诅盟·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 300
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "WDFH100303",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "WDFH100303"
+        ]
+      }
+    ]
+  },
+  "803892117": {
+    "id": "803892117",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892117",
+    "NameLanText": "累计完成【狩猎】关卡10次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 10,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803892118": {
+    "id": "803892118",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892118",
+    "NameLanText": "累计完成【狩猎】关卡20次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 20,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803892119": {
+    "id": "803892119",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892119",
+    "NameLanText": "累计完成【狩猎】关卡25次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "WDFH100101,WDFH100102,WDFH100103,WDFH100104,WDFH100105,WDFH100106,WDFH100107,WDFH100108,WDFH100109,WDFH100110,WDFH100111,WDFH100112",
+        "ElementID2": "",
+        "Count": 25,
+        "ElementIds": [
+          "WDFH100101",
+          "WDFH100102",
+          "WDFH100103",
+          "WDFH100104",
+          "WDFH100105",
+          "WDFH100106",
+          "WDFH100107",
+          "WDFH100108",
+          "WDFH100109",
+          "WDFH100110",
+          "WDFH100111",
+          "WDFH100112"
+        ]
+      }
+    ]
+  },
+  "803892120": {
+    "id": "803892120",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892120",
+    "NameLanText": "【一日店长】获得30⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 30,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892121": {
+    "id": "803892121",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892121",
+    "NameLanText": "【一日店长】获得60⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 60,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892122": {
+    "id": "803892122",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892122",
+    "NameLanText": "【一日店长】获得90⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 90,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892123": {
+    "id": "803892123",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892123",
+    "NameLanText": "【一日店长】获得120⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 120,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892124": {
+    "id": "803892124",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892124",
+    "NameLanText": "【一日店长】获得150⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 150,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892125": {
+    "id": "803892125",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892125",
+    "NameLanText": "【一日店长】获得180⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 180,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892126": {
+    "id": "803892126",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892126",
+    "NameLanText": "【一日店长】获得210⭐评价",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "49001",
+    "skipTip": "",
+    "group": 731,
+    "condition1": [
+      {
+        "ConditionType": 194,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 210,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892201": {
+    "id": "803892201",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892201",
+    "NameLanText": "累计消耗活力值300",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 300,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892202": {
+    "id": "803892202",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892202",
+    "NameLanText": "累计消耗活力值600",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 600,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892203": {
+    "id": "803892203",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892203",
+    "NameLanText": "累计消耗活力值1500",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 1500,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892204": {
+    "id": "803892204",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892204",
+    "NameLanText": "累计消耗活力值2000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 2000,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892205": {
+    "id": "803892205",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892205",
+    "NameLanText": "累计消耗活力值2500",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 100
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 2500,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892206": {
+    "id": "803892206",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892206",
+    "NameLanText": "累计消耗活力值3000",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "2000",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 43,
+        "ElementID": "101",
+        "ElementID2": "",
+        "Count": 3000,
+        "ElementIds": [
+          "101"
+        ]
+      }
+    ]
+  },
+  "803892207": {
+    "id": "803892207",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892207",
+    "NameLanText": "完成【山河育灵】中的所有剧情",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 300
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 3,
+        "ElementID": "E055008",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "E055008"
+        ]
+      }
+    ]
+  },
+  "803892208": {
+    "id": "803892208",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892208",
+    "NameLanText": "通关【起浪·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100201",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100201"
+        ]
+      }
+    ]
+  },
+  "803892209": {
+    "id": "803892209",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892209",
+    "NameLanText": "通关【起浪·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100202",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100202"
+        ]
+      }
+    ]
+  },
+  "803892210": {
+    "id": "803892210",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892210",
+    "NameLanText": "通关【起浪·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100203",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100203"
+        ]
+      }
+    ]
+  },
+  "803892211": {
+    "id": "803892211",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892211",
+    "NameLanText": "通关【起浪·04】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100204",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100204"
+        ]
+      }
+    ]
+  },
+  "803892212": {
+    "id": "803892212",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892212",
+    "NameLanText": "通关【起浪·05】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100205",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100205"
+        ]
+      }
+    ]
+  },
+  "803892213": {
+    "id": "803892213",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892213",
+    "NameLanText": "通关【起浪·06】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100206",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100206"
+        ]
+      }
+    ]
+  },
+  "803892214": {
+    "id": "803892214",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892214",
+    "NameLanText": "通关【镇海·01】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100301",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100301"
+        ]
+      }
+    ]
+  },
+  "803892215": {
+    "id": "803892215",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892215",
+    "NameLanText": "通关【镇海·02】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100302",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100302"
+        ]
+      }
+    ]
+  },
+  "803892216": {
+    "id": "803892216",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892216",
+    "NameLanText": "通关【镇海·03】",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 300
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 1,
+        "ElementID": "SHYL100303",
+        "ElementID2": "",
+        "Count": 1,
+        "ElementIds": [
+          "SHYL100303"
+        ]
+      }
+    ]
+  },
+  "803892217": {
+    "id": "803892217",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892217",
+    "NameLanText": "累计完成【兴波】关卡10次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 10,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803892218": {
+    "id": "803892218",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892218",
+    "NameLanText": "累计完成【兴波】关卡20次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 200
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 20,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803892219": {
+    "id": "803892219",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892219",
+    "NameLanText": "累计完成【兴波】关卡25次",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 250
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 94,
+        "ElementID": "SHYL100101,SHYL100102,SHYL100103,SHYL100104,SHYL100105,SHYL100106,SHYL100107,SHYL100108,SHYL100109",
+        "ElementID2": "",
+        "Count": 25,
+        "ElementIds": [
+          "SHYL100101",
+          "SHYL100102",
+          "SHYL100103",
+          "SHYL100104",
+          "SHYL100105",
+          "SHYL100106",
+          "SHYL100107",
+          "SHYL100108",
+          "SHYL100109"
+        ]
+      }
+    ]
+  },
+  "803892220": {
+    "id": "803892220",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892220",
+    "NameLanText": "【垦荒拓野】累计获得 6000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 6000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892221": {
+    "id": "803892221",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892221",
+    "NameLanText": "【垦荒拓野】累计获得 12000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 12000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892222": {
+    "id": "803892222",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892222",
+    "NameLanText": "【垦荒拓野】累计获得 20000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 20000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892223": {
+    "id": "803892223",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892223",
+    "NameLanText": "【垦荒拓野】累计获得 30000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 30000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892224": {
+    "id": "803892224",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892224",
+    "NameLanText": "【垦荒拓野】累计获得 50000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 50000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892225": {
+    "id": "803892225",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892225",
+    "NameLanText": "【垦荒拓野】累计获得 80000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 80000,
+        "ElementIds": []
+      }
+    ]
+  },
+  "803892226": {
+    "id": "803892226",
+    "tab": "period",
+    "type": "803",
+    "NameLan": "missionslan_PassesTask_namelan_803892226",
+    "NameLanText": "【垦荒拓野】累计获得 100000 分",
+    "rewards": [
+      {
+        "itemId": "19",
+        "count": 150
+      }
+    ],
+    "pageSkip": "50001",
+    "skipTip": "",
+    "group": 732,
+    "condition1": [
+      {
+        "ConditionType": 196,
+        "ElementID": "",
+        "ElementID2": "",
+        "Count": 100000,
         "ElementIds": []
       }
     ]

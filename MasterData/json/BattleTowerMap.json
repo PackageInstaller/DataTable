@@ -6328,5 +6328,297 @@
       "Buff_BT_Lively",
       "Buff_BT_Lively_2"
     ]
+  },
+  "BT2089": {
+    "GroupId": "BT2089",
+    "GroupnameLan": "activeLan_BattleTower_groupnameLan_BT2089",
+    "GroupnameLanText": "湖石",
+    "Condition": [
+      [
+        "number",
+        "12"
+      ],
+      [
+        "level",
+        "104",
+        "50",
+        "104",
+        "2"
+      ]
+    ],
+    "ConditionShowLan": "activeLan_BattleTower_conditionShowLan_BT2089",
+    "ConditionShowLanText": "1.上阵总人数达到12人;\n2.至少2名器者等级达到50级",
+    "RuleShow": [
+      [
+        "1",
+        "2",
+        "100"
+      ],
+      [
+        "3",
+        "60"
+      ],
+      [
+        "107",
+        "Buff_BT_Group107_Lan",
+        "0"
+      ]
+    ],
+    "Drop": null,
+    "StageReward": [
+      {
+        "id": "1",
+        "count": 200
+      },
+      {
+        "id": "1",
+        "count": 190
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "3",
+        "count": 100000
+      }
+    ],
+    "RotationType": 4,
+    "RotationId": 43,
+    "Second": 1814400,
+    "PrevCond": "BT2004",
+    "Opentime": 0,
+    "RotationUI": "mo6",
+    "TiredBuff": [
+      "Buff_BT_Weary",
+      "Buff_BT_Weary_2"
+    ],
+    "ActiveBuff": [
+      "Buff_BT_Lively",
+      "Buff_BT_Lively_2"
+    ]
+  },
+  "BT2090": {
+    "GroupId": "BT2090",
+    "GroupnameLan": "activeLan_BattleTower_groupnameLan_BT2090",
+    "GroupnameLanText": "画石",
+    "Condition": [
+      [
+        "number",
+        "12"
+      ],
+      [
+        "level",
+        "104",
+        "50",
+        "104",
+        "2"
+      ]
+    ],
+    "ConditionShowLan": "activeLan_BattleTower_conditionShowLan_BT2090",
+    "ConditionShowLanText": "1.上阵总人数达到12人;\n2.至少2名器者等级达到50级",
+    "RuleShow": [
+      [
+        "1",
+        "2",
+        "100"
+      ],
+      [
+        "3",
+        "60"
+      ],
+      [
+        "108",
+        "Buff_BT_Group108_Lan",
+        "0"
+      ]
+    ],
+    "Drop": null,
+    "StageReward": [
+      {
+        "id": "1",
+        "count": 200
+      },
+      {
+        "id": "1",
+        "count": 190
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "3",
+        "count": 100000
+      }
+    ],
+    "RotationType": 4,
+    "RotationId": 43,
+    "Second": 1814400,
+    "PrevCond": "BT2089",
+    "Opentime": 0,
+    "RotationUI": "mo6",
+    "TiredBuff": [
+      "Buff_BT_Weary",
+      "Buff_BT_Weary_2"
+    ],
+    "ActiveBuff": [
+      "Buff_BT_Lively",
+      "Buff_BT_Lively_2"
+    ]
+  },
+  "BT2091": {
+    "GroupId": "BT2091",
+    "GroupnameLan": "activeLan_BattleTower_groupnameLan_BT2091",
+    "GroupnameLanText": "芝草",
+    "Condition": [
+      [
+        "number",
+        "12"
+      ],
+      [
+        "level",
+        "104",
+        "50",
+        "104",
+        "2"
+      ]
+    ],
+    "ConditionShowLan": "activeLan_BattleTower_conditionShowLan_BT2091",
+    "ConditionShowLanText": "1.上阵总人数达到12人;\n2.至少2名器者等级达到50级",
+    "RuleShow": [
+      [
+        "1",
+        "2",
+        "100"
+      ],
+      [
+        "3",
+        "60"
+      ],
+      [
+        "109",
+        "Buff_BT_Group109_Lan",
+        "0"
+      ]
+    ],
+    "Drop": null,
+    "StageReward": [
+      {
+        "id": "1",
+        "count": 200
+      },
+      {
+        "id": "1",
+        "count": 190
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "3",
+        "count": 100000
+      }
+    ],
+    "RotationType": 4,
+    "RotationId": 44,
+    "Second": 1814400,
+    "PrevCond": "BT2004",
+    "Opentime": 0,
+    "RotationUI": "mo7",
+    "TiredBuff": [
+      "Buff_BT_Weary",
+      "Buff_BT_Weary_2"
+    ],
+    "ActiveBuff": [
+      "Buff_BT_Lively",
+      "Buff_BT_Lively_2"
+    ]
+  },
+  "BT2092": {
+    "GroupId": "BT2092",
+    "GroupnameLan": "activeLan_BattleTower_groupnameLan_BT2092",
+    "GroupnameLanText": "蓉桂",
+    "Condition": [
+      [
+        "number",
+        "12"
+      ],
+      [
+        "level",
+        "104",
+        "50",
+        "104",
+        "2"
+      ]
+    ],
+    "ConditionShowLan": "activeLan_BattleTower_conditionShowLan_BT2092",
+    "ConditionShowLanText": "1.上阵总人数达到12人;\n2.至少2名器者等级达到50级",
+    "RuleShow": [
+      [
+        "1",
+        "2",
+        "100"
+      ],
+      [
+        "3",
+        "60"
+      ],
+      [
+        "110",
+        "Buff_BT_Group110_Lan",
+        "0"
+      ]
+    ],
+    "Drop": null,
+    "StageReward": [
+      {
+        "id": "1",
+        "count": 200
+      },
+      {
+        "id": "1",
+        "count": 190
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "1",
+        "count": 180
+      },
+      {
+        "id": "3",
+        "count": 100000
+      }
+    ],
+    "RotationType": 4,
+    "RotationId": 44,
+    "Second": 1814400,
+    "PrevCond": "BT2091",
+    "Opentime": 0,
+    "RotationUI": "mo7",
+    "TiredBuff": [
+      "Buff_BT_Weary",
+      "Buff_BT_Weary_2"
+    ],
+    "ActiveBuff": [
+      "Buff_BT_Lively",
+      "Buff_BT_Lively_2"
+    ]
   }
 }

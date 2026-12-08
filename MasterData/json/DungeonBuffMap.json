@@ -308,6 +308,134 @@
       ]
     ]
   },
+  "BT208901": {
+    "Id": "BT208901",
+    "BuffId": [
+      "Buff_BT_Group_83_A_1"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "BT208904": {
+    "Id": "BT208904",
+    "BuffId": [
+      "Buff_BT_Group_83_A_3"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "BT209001": {
+    "Id": "BT209001",
+    "BuffId": [
+      "Buff_BT_Group_83_B_1"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "BT209004": {
+    "Id": "BT209004",
+    "BuffId": [
+      "Buff_BT_Group_83_B_2"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "BT209101": {
+    "Id": "BT209101",
+    "BuffId": [
+      "Buff_BT_Group_84_A_1"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "BT209104": {
+    "Id": "BT209104",
+    "BuffId": [
+      "Buff_BT_Group_84_A_2"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "BT209201": {
+    "Id": "BT209201",
+    "BuffId": [
+      "Buff_BT_Group_85_B_1"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "BT209204": {
+    "Id": "BT209204",
+    "BuffId": [
+      "Buff_BT_Group_85_B_2"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
   "BT_TYMO": {
     "Id": "BT_TYMO",
     "BuffId": [
@@ -408,70 +536,6 @@
       ]
     ]
   },
-  "Buff_GBX_Basic1_1": {
-    "Id": "Buff_GBX_Basic1_1",
-    "BuffId": [
-      "Buff_GBX_Basic1_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_GBX_Basic1_2": {
-    "Id": "Buff_GBX_Basic1_2",
-    "BuffId": [
-      "Buff_GBX_Basic1_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_GBX_Basic1_3": {
-    "Id": "Buff_GBX_Basic1_3",
-    "BuffId": [
-      "Buff_GBX_Basic1_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_GBX_Basic1_4": {
-    "Id": "Buff_GBX_Basic1_4",
-    "BuffId": [
-      "Buff_GBX_Basic1_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
   "Buff_LimitPercentageDamage_Common": {
     "Id": "Buff_LimitPercentageDamage_Common",
     "BuffId": [
@@ -484,646 +548,6 @@
       [
         "1",
         "1",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_20": {
-    "Id": "Buff_MZ_Group6_20",
-    "BuffId": [
-      "Buff_MZ_Group6_20"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_21": {
-    "Id": "Buff_MZ_Group6_21",
-    "BuffId": [
-      "Buff_MZ_Group6_21"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_22": {
-    "Id": "Buff_MZ_Group6_22",
-    "BuffId": [
-      "Buff_MZ_Group6_22"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_23": {
-    "Id": "Buff_MZ_Group6_23",
-    "BuffId": [
-      "Buff_MZ_Group6_23"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_24": {
-    "Id": "Buff_MZ_Group6_24",
-    "BuffId": [
-      "Buff_MZ_Group6_24"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_25": {
-    "Id": "Buff_MZ_Group6_25",
-    "BuffId": [
-      "Buff_MZ_Group6_25"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_26": {
-    "Id": "Buff_MZ_Group6_26",
-    "BuffId": [
-      "Buff_MZ_Group6_26"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_27": {
-    "Id": "Buff_MZ_Group6_27",
-    "BuffId": [
-      "Buff_MZ_Group6_27"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_28": {
-    "Id": "Buff_MZ_Group6_28",
-    "BuffId": [
-      "Buff_MZ_Group6_28"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_29": {
-    "Id": "Buff_MZ_Group6_29",
-    "BuffId": [
-      "Buff_MZ_Group6_29"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_30": {
-    "Id": "Buff_MZ_Group6_30",
-    "BuffId": [
-      "Buff_MZ_Group6_30"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_31": {
-    "Id": "Buff_MZ_Group6_31",
-    "BuffId": [
-      "Buff_MZ_Group6_31"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_32": {
-    "Id": "Buff_MZ_Group6_32",
-    "BuffId": [
-      "Buff_MZ_Group6_32"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_33": {
-    "Id": "Buff_MZ_Group6_33",
-    "BuffId": [
-      "Buff_MZ_Group6_33"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_34": {
-    "Id": "Buff_MZ_Group6_34",
-    "BuffId": [
-      "Buff_MZ_Group6_34"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_35": {
-    "Id": "Buff_MZ_Group6_35",
-    "BuffId": [
-      "Buff_MZ_Group6_35"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_36": {
-    "Id": "Buff_MZ_Group6_36",
-    "BuffId": [
-      "Buff_MZ_Group6_36"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_37": {
-    "Id": "Buff_MZ_Group6_37",
-    "BuffId": [
-      "Buff_MZ_Group6_37"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_38": {
-    "Id": "Buff_MZ_Group6_38",
-    "BuffId": [
-      "Buff_MZ_Group6_38"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_39": {
-    "Id": "Buff_MZ_Group6_39",
-    "BuffId": [
-      "Buff_MZ_Group6_39"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_40": {
-    "Id": "Buff_MZ_Group6_40",
-    "BuffId": [
-      "Buff_MZ_Group6_40"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_41": {
-    "Id": "Buff_MZ_Group6_41",
-    "BuffId": [
-      "Buff_MZ_Group6_41"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_42": {
-    "Id": "Buff_MZ_Group6_42",
-    "BuffId": [
-      "Buff_MZ_Group6_42"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_43": {
-    "Id": "Buff_MZ_Group6_43",
-    "BuffId": [
-      "Buff_MZ_Group6_43"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_44": {
-    "Id": "Buff_MZ_Group6_44",
-    "BuffId": [
-      "Buff_MZ_Group6_44"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_45": {
-    "Id": "Buff_MZ_Group6_45",
-    "BuffId": [
-      "Buff_MZ_Group6_45"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_46": {
-    "Id": "Buff_MZ_Group6_46",
-    "BuffId": [
-      "Buff_MZ_Group6_46"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_47": {
-    "Id": "Buff_MZ_Group6_47",
-    "BuffId": [
-      "Buff_MZ_Group6_47"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_48": {
-    "Id": "Buff_MZ_Group6_48",
-    "BuffId": [
-      "Buff_MZ_Group6_48"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_49": {
-    "Id": "Buff_MZ_Group6_49",
-    "BuffId": [
-      "Buff_MZ_Group6_49"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_50": {
-    "Id": "Buff_MZ_Group6_50",
-    "BuffId": [
-      "Buff_MZ_Group6_50"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_51": {
-    "Id": "Buff_MZ_Group6_51",
-    "BuffId": [
-      "Buff_MZ_Group6_51"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_52": {
-    "Id": "Buff_MZ_Group6_52",
-    "BuffId": [
-      "Buff_MZ_Group6_52"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_53": {
-    "Id": "Buff_MZ_Group6_53",
-    "BuffId": [
-      "Buff_MZ_Group6_53"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_54": {
-    "Id": "Buff_MZ_Group6_54",
-    "BuffId": [
-      "Buff_MZ_Group6_54"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_55": {
-    "Id": "Buff_MZ_Group6_55",
-    "BuffId": [
-      "Buff_MZ_Group6_55"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_56": {
-    "Id": "Buff_MZ_Group6_56",
-    "BuffId": [
-      "Buff_MZ_Group6_56"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_57": {
-    "Id": "Buff_MZ_Group6_57",
-    "BuffId": [
-      "Buff_MZ_Group6_57"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_58": {
-    "Id": "Buff_MZ_Group6_58",
-    "BuffId": [
-      "Buff_MZ_Group6_58"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_MZ_Group6_59": {
-    "Id": "Buff_MZ_Group6_59",
-    "BuffId": [
-      "Buff_MZ_Group6_59"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
         "0"
       ]
     ]
@@ -3021,22 +2445,6 @@
       ]
     ]
   },
-  "Buff_ZSLB_Group_1": {
-    "Id": "Buff_ZSLB_Group_1",
-    "BuffId": [
-      "Buff_ZSLB_Group_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
   "Buff_ZSLB_Group_10": {
     "Id": "Buff_ZSLB_Group_10",
     "BuffId": [
@@ -3197,22 +2605,6 @@
       ]
     ]
   },
-  "Buff_ZSLB_Group_2": {
-    "Id": "Buff_ZSLB_Group_2",
-    "BuffId": [
-      "Buff_ZSLB_Group_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
   "Buff_ZSLB_Group_20": {
     "Id": "Buff_ZSLB_Group_20",
     "BuffId": [
@@ -3346,54 +2738,6 @@
       ]
     ]
   },
-  "Buff_ZSLB_Group_3": {
-    "Id": "Buff_ZSLB_Group_3",
-    "BuffId": [
-      "Buff_ZSLB_Group_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_ZSLB_Group_4": {
-    "Id": "Buff_ZSLB_Group_4",
-    "BuffId": [
-      "Buff_ZSLB_Group_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_ZSLB_Group_5": {
-    "Id": "Buff_ZSLB_Group_5",
-    "BuffId": [
-      "Buff_ZSLB_Group_5"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
   "Buff_ZSLB_Group_7": {
     "Id": "Buff_ZSLB_Group_7",
     "BuffId": [
@@ -3443,38 +2787,6 @@
       [
         "1",
         "1",
-        "0"
-      ]
-    ]
-  },
-  "Buff_ZYKP_Group_1": {
-    "Id": "Buff_ZYKP_Group_1",
-    "BuffId": [
-      "Buff_ZYKP_Group_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 1,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "Buff_ZYKP_Group_2": {
-    "Id": "Buff_ZYKP_Group_2",
-    "BuffId": [
-      "Buff_ZYKP_Group_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 1,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
         "0"
       ]
     ]
@@ -5294,6 +4606,286 @@
       ]
     ]
   },
+  "ZLZ110101": {
+    "Id": "ZLZ110101",
+    "BuffId": [
+      "Buff_ZYKP_Group2_4"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110201": {
+    "Id": "ZLZ110201",
+    "BuffId": [
+      "Buff_ZYKP_Group2_5"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110300_1": {
+    "Id": "ZLZ110300_1",
+    "BuffId": [
+      "Buff_ZYKP_Group2_17"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110300_2": {
+    "Id": "ZLZ110300_2",
+    "BuffId": [
+      "Buff_ZYKP_Group2_18"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110300_3": {
+    "Id": "ZLZ110300_3",
+    "BuffId": [
+      "Buff_ZYKP_Group2_19"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110301_1": {
+    "Id": "ZLZ110301_1",
+    "BuffId": [
+      "Buff_ZYKP_Group2_8",
+      "Buff_ZYKP_Group2_10"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110301_2": {
+    "Id": "ZLZ110301_2",
+    "BuffId": [
+      "Buff_ZYKP_Group2_9"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000002",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000006",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ110311_1": {
+    "Id": "ZLZ110311_1",
+    "BuffId": [
+      "Buff_ZYKP_Group2_14"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ110311_2": {
+    "Id": "ZLZ110311_2",
+    "BuffId": [
+      "Buff_ZYKP_Group2_13"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110311_3": {
+    "Id": "ZLZ110311_3",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1",
+      "Buff_ZYKP_Group2_2",
+      "Buff_ZYKP_Group2_3",
+      "Buff_ZYKP_Group2_20"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110311_4": {
+    "Id": "ZLZ110311_4",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1",
+      "Buff_ZYKP_Group2_2",
+      "Buff_ZYKP_Group2_20"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000002",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110321_1": {
+    "Id": "ZLZ110321_1",
+    "BuffId": [
+      "Buff_ZYKP_Group2_7",
+      "Buff_ZYKP_Group2_5"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ110321_2": {
+    "Id": "ZLZ110321_2",
+    "BuffId": [
+      "Buff_ZYKP_Group2_6"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000006",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000007",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000008",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000009",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000a",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000b",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000c",
+        "1"
+      ]
+    ]
+  },
   "ZLZ900101": {
     "Id": "ZLZ900101",
     "BuffId": [
@@ -5442,6 +5034,255 @@
       ]
     ]
   },
+  "ZLZ_TY_1": {
+    "Id": "ZLZ_TY_1",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1",
+      "Buff_ZYKP_Group2_2",
+      "Buff_ZYKP_Group2_3",
+      "Buff_ZYKP_Group2_20"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000001",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ_TY_2": {
+    "Id": "ZLZ_TY_2",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1",
+      "Buff_ZYKP_Group2_2",
+      "Buff_ZYKP_Group2_3",
+      "Buff_ZYKP_Group2_20"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000002",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000001",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ_TY_3": {
+    "Id": "ZLZ_TY_3",
+    "BuffId": [
+      "Buff_ZYKP_Group2_16"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "ZLZ_TY_4": {
+    "Id": "ZLZ_TY_4",
+    "BuffId": [
+      "Buff_ZYKP_Group2_3"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000006",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000007",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000008",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000009",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000a",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000b",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000c",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ_TY_5": {
+    "Id": "ZLZ_TY_5",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000006",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000007",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000008",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000009",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000a",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000b",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000c",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ_TY_5_ZLZ110301": {
+    "Id": "ZLZ_TY_5_ZLZ110301",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c0000000000000b",
+        "1"
+      ],
+      [
+        "2",
+        "7c0000000000000c",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ_TY_5_ZLZ110311": {
+    "Id": "ZLZ_TY_5_ZLZ110311",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ]
+    ]
+  },
+  "ZLZ_TY_5_ZLZ110321": {
+    "Id": "ZLZ_TY_5_ZLZ110321",
+    "BuffId": [
+      "Buff_ZYKP_Group2_1"
+    ],
+    "Description": "",
+    "ToSummon": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000004",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000005",
+        "1"
+      ]
+    ]
+  },
   "ZSLB100101": {
     "Id": "ZSLB100101",
     "BuffId": [
@@ -5538,14 +5379,46 @@
       ]
     ]
   },
-  "ZT_0": {
-    "Id": "ZT_0",
+  "ZSLB100501_1": {
+    "Id": "ZSLB100501_1",
     "BuffId": [
-      "ZT_0"
+      "Buff_ZSLB_Group_41"
     ],
     "Description": "",
     "ToSummon": 1,
-    "ToMonster": 0,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "ZSLB100601_1": {
+    "Id": "ZSLB100601_1",
+    "BuffId": [
+      "Buff_ZSLB_Group_34"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "ZSLB100601_2": {
+    "Id": "ZSLB100601_2",
+    "BuffId": [
+      "Buff_ZSLB_Group_35"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
     "TargetSelection": [
       [
         "1",
@@ -5554,819 +5427,114 @@
       ]
     ]
   },
-  "ZT_0_1": {
-    "Id": "ZT_0_1",
+  "ZSLB100601_3": {
+    "Id": "ZSLB100601_3",
     "BuffId": [
-      "ZT_0_1"
+      "Buff_ZSLB_Group_36"
     ],
     "Description": "",
     "ToSummon": 1,
-    "ToMonster": 0,
+    "ToMonster": 1,
     "TargetSelection": [
       [
         "1",
         "0",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "ZSLB100601_4": {
+    "Id": "ZSLB100601_4",
+    "BuffId": [
+      "Buff_ZSLB_Group_37"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "2",
+        "7c00000000000002",
+        "1"
+      ],
+      [
+        "2",
+        "7c00000000000003",
+        "1"
+      ]
+    ]
+  },
+  "ZSLB100701_1": {
+    "Id": "ZSLB100701_1",
+    "BuffId": [
+      "Buff_ZSLB_Group_39"
+    ],
+    "Description": "",
+    "ToSummon": 1,
+    "ToMonster": 1,
+    "TargetSelection": [
+      [
+        "1",
+        "1",
         "0"
       ]
     ]
   },
-  "ZT_0_10": {
-    "Id": "ZT_0_10",
+  "ZSLB_TY_DIFF_3": {
+    "Id": "ZSLB_TY_DIFF_3",
     "BuffId": [
-      "ZT_0_10"
+      "Buff_ZSLB_Group_31"
     ],
     "Description": "",
     "ToSummon": 1,
-    "ToMonster": 0,
+    "ToMonster": 1,
     "TargetSelection": [
       [
         "1",
-        "0",
+        "1",
         "0"
       ]
     ]
   },
-  "ZT_0_11": {
-    "Id": "ZT_0_11",
+  "ZSLB_TY_DIFF_4": {
+    "Id": "ZSLB_TY_DIFF_4",
     "BuffId": [
-      "ZT_0_11"
+      "Buff_ZSLB_Group_32"
     ],
     "Description": "",
     "ToSummon": 1,
-    "ToMonster": 0,
+    "ToMonster": 1,
     "TargetSelection": [
       [
         "1",
-        "0",
+        "1",
         "0"
       ]
     ]
   },
-  "ZT_0_12": {
-    "Id": "ZT_0_12",
+  "ZSLB_TY_DIFF_5": {
+    "Id": "ZSLB_TY_DIFF_5",
     "BuffId": [
-      "ZT_0_12"
+      "Buff_ZSLB_Group_33"
     ],
     "Description": "",
     "ToSummon": 1,
-    "ToMonster": 0,
+    "ToMonster": 1,
     "TargetSelection": [
       [
         "1",
         "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_13": {
-    "Id": "ZT_0_13",
-    "BuffId": [
-      "ZT_0_13"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
+        "1"
+      ],
       [
         "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_2": {
-    "Id": "ZT_0_2",
-    "BuffId": [
-      "ZT_0_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
         "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_3": {
-    "Id": "ZT_0_3",
-    "BuffId": [
-      "ZT_0_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_4": {
-    "Id": "ZT_0_4",
-    "BuffId": [
-      "ZT_0_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_5": {
-    "Id": "ZT_0_5",
-    "BuffId": [
-      "ZT_0_5"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_6": {
-    "Id": "ZT_0_6",
-    "BuffId": [
-      "ZT_0_6"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_7": {
-    "Id": "ZT_0_7",
-    "BuffId": [
-      "ZT_0_7"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_8": {
-    "Id": "ZT_0_8",
-    "BuffId": [
-      "ZT_0_8"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_0_9": {
-    "Id": "ZT_0_9",
-    "BuffId": [
-      "ZT_0_9"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_1_1": {
-    "Id": "ZT_1_1",
-    "BuffId": [
-      "ZT_1_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_1_2": {
-    "Id": "ZT_1_2",
-    "BuffId": [
-      "ZT_1_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_1_3": {
-    "Id": "ZT_1_3",
-    "BuffId": [
-      "ZT_1_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_2_1": {
-    "Id": "ZT_2_1",
-    "BuffId": [
-      "ZT_2_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_2_2": {
-    "Id": "ZT_2_2",
-    "BuffId": [
-      "ZT_2_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_2_3": {
-    "Id": "ZT_2_3",
-    "BuffId": [
-      "ZT_2_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_2_4": {
-    "Id": "ZT_2_4",
-    "BuffId": [
-      "ZT_2_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_3_1": {
-    "Id": "ZT_3_1",
-    "BuffId": [
-      "ZT_3_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_3_2": {
-    "Id": "ZT_3_2",
-    "BuffId": [
-      "ZT_3_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_3_3": {
-    "Id": "ZT_3_3",
-    "BuffId": [
-      "ZT_3_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_3_4": {
-    "Id": "ZT_3_4",
-    "BuffId": [
-      "ZT_3_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_3_5": {
-    "Id": "ZT_3_5",
-    "BuffId": [
-      "ZT_3_5"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_4_1": {
-    "Id": "ZT_4_1",
-    "BuffId": [
-      "ZT_4_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_4_2": {
-    "Id": "ZT_4_2",
-    "BuffId": [
-      "ZT_4_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_4_3": {
-    "Id": "ZT_4_3",
-    "BuffId": [
-      "ZT_4_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_4_4": {
-    "Id": "ZT_4_4",
-    "BuffId": [
-      "ZT_4_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_5_1": {
-    "Id": "ZT_5_1",
-    "BuffId": [
-      "ZT_5_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_5_2": {
-    "Id": "ZT_5_2",
-    "BuffId": [
-      "ZT_5_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "ZT_5_3": {
-    "Id": "ZT_5_3",
-    "BuffId": [
-      "ZT_5_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_1": {
-    "Id": "buff_S1PR01_1",
-    "BuffId": [
-      "buff_S1PR01_1"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_10": {
-    "Id": "buff_S1PR01_10",
-    "BuffId": [
-      "buff_S1PR01_10"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_11": {
-    "Id": "buff_S1PR01_11",
-    "BuffId": [
-      "buff_S1PR01_11"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_12": {
-    "Id": "buff_S1PR01_12",
-    "BuffId": [
-      "buff_S1PR01_12"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_13": {
-    "Id": "buff_S1PR01_13",
-    "BuffId": [
-      "buff_S1PR01_13"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_14": {
-    "Id": "buff_S1PR01_14",
-    "BuffId": [
-      "buff_S1PR01_14"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_15": {
-    "Id": "buff_S1PR01_15",
-    "BuffId": [
-      "buff_S1PR01_15"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_16": {
-    "Id": "buff_S1PR01_16",
-    "BuffId": [
-      "buff_S1PR01_16"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_17": {
-    "Id": "buff_S1PR01_17",
-    "BuffId": [
-      "buff_S1PR01_17"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_18": {
-    "Id": "buff_S1PR01_18",
-    "BuffId": [
-      "buff_S1PR01_18"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_19": {
-    "Id": "buff_S1PR01_19",
-    "BuffId": [
-      "buff_S1PR01_19"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_2": {
-    "Id": "buff_S1PR01_2",
-    "BuffId": [
-      "buff_S1PR01_2"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_3": {
-    "Id": "buff_S1PR01_3",
-    "BuffId": [
-      "buff_S1PR01_3"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_4": {
-    "Id": "buff_S1PR01_4",
-    "BuffId": [
-      "buff_S1PR01_4"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_5": {
-    "Id": "buff_S1PR01_5",
-    "BuffId": [
-      "buff_S1PR01_5"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_6": {
-    "Id": "buff_S1PR01_6",
-    "BuffId": [
-      "buff_S1PR01_6"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_7": {
-    "Id": "buff_S1PR01_7",
-    "BuffId": [
-      "buff_S1PR01_7"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_8": {
-    "Id": "buff_S1PR01_8",
-    "BuffId": [
-      "buff_S1PR01_8"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
-      ]
-    ]
-  },
-  "buff_S1PR01_9": {
-    "Id": "buff_S1PR01_9",
-    "BuffId": [
-      "buff_S1PR01_9"
-    ],
-    "Description": "",
-    "ToSummon": 1,
-    "ToMonster": 0,
-    "TargetSelection": [
-      [
-        "1",
-        "0",
-        "0"
+        "1"
       ]
     ]
   }

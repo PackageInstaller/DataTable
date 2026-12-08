@@ -62,6 +62,132 @@
     "Closegroupphoto": false,
     "Closecollect": false
   },
+  "12": {
+    "ID": "12",
+    "ChannelId": "cps",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "1000",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 0,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
+  "13": {
+    "ID": "13",
+    "ChannelId": "cps_ios",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "1000",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 1,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
+  "14": {
+    "ID": "14",
+    "ChannelId": "cps_lingyi",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 0,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
+  "15": {
+    "ID": "15",
+    "ChannelId": "cps_ios_lingyi",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 0,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
+  "16": {
+    "ID": "16",
+    "ChannelId": "cps_juliang",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "1000",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 1,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
+  "17": {
+    "ID": "17",
+    "ChannelId": "cps_xiaohongshu",
+    "Close": true,
+    "Hide": true,
+    "Customerservice": "1000",
+    "Icon": "ui_fx_ewm_guanwang",
+    "Usercenter": false,
+    "UIType": 1,
+    "CloseNewYear": true,
+    "Media": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Prompt": false,
+    "Closegroupphoto": true,
+    "Closecollect": true
+  },
   "2": {
     "ID": "2",
     "ChannelId": "laigu_ios",

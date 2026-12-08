@@ -1527,7 +1527,7 @@
     "titleLan": "operatorLan_questionnaire_titleLan_391064753",
     "titleLanText": "3.4（下）版本调研",
     "cover": "questionnaire_cover_1",
-    "address": "https://usersurvey.wjx.cn/vm/Pee1LS9.aspx",
+    "address": "https://pxbukvf8.jsjform.com/f/FqkiLh",
     "reward": [
       {
         "id": "1",
@@ -1537,17 +1537,50 @@
     "addressNew": [
       [
         "prod",
-        "onesdk:https://usersurvey.wjx.cn/vm/Pee1LS9.aspx"
+        "onesdk:https://pxbukvf8.jsjform.com/f/FqkiLh"
       ],
       [
         "zhb",
-        "onesdk:https://usersurvey.wjx.cn/vm/Pee1LS9.aspx"
+        "onesdk:https://pxbukvf8.jsjform.com/f/FqkiLh"
       ]
     ],
     "startTime": 1793843940,
     "endTime": 1795658340,
     "conditionDescription": "通关2-10开启",
     "conditionDescriptionLan": "operatorLan_questionnaire_conditionDescriptionLan_391064753",
+    "conditionDescriptionLanText": "通关2-10开启"
+  },
+  "391064754": {
+    "id": "391064754",
+    "title": "3.5（上）版本调研",
+    "require": [
+      "2",
+      "M200010"
+    ],
+    "titleLan": "operatorLan_questionnaire_titleLan_391064754",
+    "titleLanText": "3.5（上）版本调研",
+    "cover": "questionnaire_cover_1",
+    "address": "https://bmoepgb2.jsjform.com/f/BMxDkw",
+    "reward": [
+      {
+        "id": "1",
+        "count": 200
+      }
+    ],
+    "addressNew": [
+      [
+        "prod",
+        "onesdk:https://bmoepgb2.jsjform.com/f/BMxDkw"
+      ],
+      [
+        "zhb",
+        "onesdk:https://bmoepgb2.jsjform.com/f/BMxDkw"
+      ]
+    ],
+    "startTime": 1795658340,
+    "endTime": 1797472740,
+    "conditionDescription": "通关2-10开启",
+    "conditionDescriptionLan": "operatorLan_questionnaire_conditionDescriptionLan_391064754",
     "conditionDescriptionLanText": "通关2-10开启"
   }
 }

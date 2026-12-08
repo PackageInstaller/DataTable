@@ -1,0 +1,1053 @@
+{
+  "R001": {
+    "Id": "R001",
+    "CustomerId": "C01",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M01",
+      "M01"
+    ],
+    "TagList": [
+      "T01"
+    ],
+    "Name": "手冲瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R001",
+    "NameLanText": "手冲瑰夏",
+    "Desc": "要个甜感的，简洁明了。有劳。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R001",
+    "DescLanText": "要个甜感的，简洁明了。有劳。",
+    "Icon": [
+      "ui_coffee_recipe_01"
+    ]
+  },
+  "R002": {
+    "Id": "R002",
+    "CustomerId": "C01",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M01",
+      "M19"
+    ],
+    "TagList": [
+      "T01",
+      "T19"
+    ],
+    "Name": "花蜜瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R002",
+    "NameLanText": "花蜜瑰夏",
+    "Desc": "要个甜感的，简洁明了。可以加点花的味道。有劳。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R002",
+    "DescLanText": "要个甜感的，简洁明了。可以加点花的味道。有劳。",
+    "Icon": [
+      "ui_coffee_recipe_02"
+    ]
+  },
+  "R003": {
+    "Id": "R003",
+    "CustomerId": "C01",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M08",
+      "M19"
+    ],
+    "TagList": [
+      "T01",
+      "T08",
+      "T19"
+    ],
+    "Name": "花田瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R003",
+    "NameLanText": "花田瑰夏",
+    "Desc": "要个甜感的，简洁明了。可以加点花和清爽的味道。有劳。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R003",
+    "DescLanText": "要个甜感的，简洁明了。可以加点花和清爽的味道。有劳。",
+    "Icon": [
+      "ui_coffee_recipe_03"
+    ]
+  },
+  "R004": {
+    "Id": "R004",
+    "CustomerId": "C02",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M01",
+      "M20"
+    ],
+    "TagList": [
+      "T01",
+      "T20"
+    ],
+    "Name": "坚果瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R004",
+    "NameLanText": "坚果瑰夏",
+    "Desc": "我试试甜感和坚果风味怎么样？你的手艺肯定没问题！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R004",
+    "DescLanText": "我试试甜感和坚果风味怎么样？你的手艺肯定没问题！",
+    "Icon": [
+      "ui_coffee_recipe_04"
+    ]
+  },
+  "R005": {
+    "Id": "R005",
+    "CustomerId": "C02",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M09",
+      "M20"
+    ],
+    "TagList": [
+      "T01",
+      "T09",
+      "T20"
+    ],
+    "Name": "苹苹坚果瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R005",
+    "NameLanText": "苹苹坚果瑰夏",
+    "Desc": "我试试甜感和坚果、水果风味怎么样？你的手艺肯定没问题！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R005",
+    "DescLanText": "我试试甜感和坚果、水果风味怎么样？你的手艺肯定没问题！",
+    "Icon": [
+      "ui_coffee_recipe_05"
+    ]
+  },
+  "R006": {
+    "Id": "R006",
+    "CustomerId": "C02",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M01",
+      "M10",
+      "M20"
+    ],
+    "TagList": [
+      "T01",
+      "T10",
+      "T20"
+    ],
+    "Name": "薄荷坚果瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R006",
+    "NameLanText": "薄荷坚果瑰夏",
+    "Desc": "我试试甜感和坚果、清凉风味怎么样？你的手艺肯定没问题！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R006",
+    "DescLanText": "我试试甜感和坚果、清凉风味怎么样？你的手艺肯定没问题！",
+    "Icon": [
+      "ui_coffee_recipe_06"
+    ]
+  },
+  "R007": {
+    "Id": "R007",
+    "CustomerId": "C03",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M02",
+      "M02"
+    ],
+    "TagList": [
+      "T02"
+    ],
+    "Name": "手冲云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R007",
+    "NameLanText": "手冲云咖",
+    "Desc": "没有酒吗？那来杯酸的，有特色的吧！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R007",
+    "DescLanText": "没有酒吗？那来杯酸的，有特色的吧！",
+    "Icon": [
+      "ui_coffee_recipe_07"
+    ]
+  },
+  "R008": {
+    "Id": "R008",
+    "CustomerId": "C03",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M02",
+      "M19"
+    ],
+    "TagList": [
+      "T02",
+      "T19"
+    ],
+    "Name": "花蜜云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R008",
+    "NameLanText": "花蜜云咖",
+    "Desc": "没有酒吗？那来杯酸的吧！要加花花！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R008",
+    "DescLanText": "没有酒吗？那来杯酸的吧！要加花花！",
+    "Icon": [
+      "ui_coffee_recipe_08"
+    ]
+  },
+  "R009": {
+    "Id": "R009",
+    "CustomerId": "C03",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M08",
+      "M19"
+    ],
+    "TagList": [
+      "T02",
+      "T08",
+      "T19"
+    ],
+    "Name": "花田云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R009",
+    "NameLanText": "花田云咖",
+    "Desc": "还是没有酒吗？那来杯酸的吧！要加花花和草草！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R009",
+    "DescLanText": "还是没有酒吗？那来杯酸的吧！要加花花和草草！",
+    "Icon": [
+      "ui_coffee_recipe_09"
+    ]
+  },
+  "R010": {
+    "Id": "R010",
+    "CustomerId": "C04",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M02",
+      "M20"
+    ],
+    "TagList": [
+      "T02",
+      "T20"
+    ],
+    "Name": "坚果云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R010",
+    "NameLanText": "坚果云咖",
+    "Desc": "听说咖啡就要喝酸味。我还想要坚果味。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R010",
+    "DescLanText": "听说咖啡就要喝酸味。我还想要坚果味。",
+    "Icon": [
+      "ui_coffee_recipe_10"
+    ]
+  },
+  "R011": {
+    "Id": "R011",
+    "CustomerId": "C04",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M09",
+      "M20"
+    ],
+    "TagList": [
+      "T02",
+      "T09",
+      "T20"
+    ],
+    "Name": "苹苹坚果云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R011",
+    "NameLanText": "苹苹坚果云咖",
+    "Desc": "听说咖啡就要喝酸味。我还想要坚果和水果味。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R011",
+    "DescLanText": "听说咖啡就要喝酸味。我还想要坚果和水果味。",
+    "Icon": [
+      "ui_coffee_recipe_11"
+    ]
+  },
+  "R012": {
+    "Id": "R012",
+    "CustomerId": "C04",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M02",
+      "M11",
+      "M20"
+    ],
+    "TagList": [
+      "T02",
+      "T11",
+      "T20"
+    ],
+    "Name": "香茅坚果云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R012",
+    "NameLanText": "香茅坚果云咖",
+    "Desc": "听说咖啡就要喝酸味。我还想要坚果和香草味。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R012",
+    "DescLanText": "听说咖啡就要喝酸味。我还想要坚果和香草味。",
+    "Icon": [
+      "ui_coffee_recipe_12"
+    ]
+  },
+  "R013": {
+    "Id": "R013",
+    "CustomerId": "C05",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M03",
+      "M03"
+    ],
+    "TagList": [
+      "T03"
+    ],
+    "Name": "手冲铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R013",
+    "NameLanText": "手冲铁皮卡",
+    "Desc": "我不太了解咖啡，好像没有特别想要的突出风味……但你做的我一定会喜欢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R013",
+    "DescLanText": "我不太了解咖啡，好像没有特别想要的突出风味……但你做的我一定会喜欢。",
+    "Icon": [
+      "ui_coffee_recipe_13"
+    ]
+  },
+  "R014": {
+    "Id": "R014",
+    "CustomerId": "C05",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M03",
+      "M19"
+    ],
+    "TagList": [
+      "T03",
+      "T19"
+    ],
+    "Name": "花蜜铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R014",
+    "NameLanText": "花蜜铁皮卡",
+    "Desc": "我不太了解咖啡，好像没有特别想要的突出风味……有云南的花香会好喝吗？你做的我一定会喜欢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R014",
+    "DescLanText": "我不太了解咖啡，好像没有特别想要的突出风味……有云南的花香会好喝吗？你做的我一定会喜欢。",
+    "Icon": [
+      "ui_coffee_recipe_14"
+    ]
+  },
+  "R015": {
+    "Id": "R015",
+    "CustomerId": "C05",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M08",
+      "M19"
+    ],
+    "TagList": [
+      "T03",
+      "T08",
+      "T19"
+    ],
+    "Name": "花田铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R015",
+    "NameLanText": "花田铁皮卡",
+    "Desc": "我不太了解咖啡，好像没有特别想要的突出风味……有云南的花香和清爽香料会好喝吗？你做的我一定会喜欢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R015",
+    "DescLanText": "我不太了解咖啡，好像没有特别想要的突出风味……有云南的花香和清爽香料会好喝吗？你做的我一定会喜欢。",
+    "Icon": [
+      "ui_coffee_recipe_15"
+    ]
+  },
+  "R016": {
+    "Id": "R016",
+    "CustomerId": "C06",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M03",
+      "M20"
+    ],
+    "TagList": [
+      "T03",
+      "T20"
+    ],
+    "Name": "坚果铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R016",
+    "NameLanText": "坚果铁皮卡",
+    "Desc": "有没有口感比较均衡的豆子？坚果可以来点。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R016",
+    "DescLanText": "有没有口感比较均衡的豆子？坚果可以来点。",
+    "Icon": [
+      "ui_coffee_recipe_16"
+    ]
+  },
+  "R017": {
+    "Id": "R017",
+    "CustomerId": "C06",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M10",
+      "M20"
+    ],
+    "TagList": [
+      "T03",
+      "T10",
+      "T20"
+    ],
+    "Name": "薄荷坚果铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R017",
+    "NameLanText": "薄荷坚果铁皮卡",
+    "Desc": "有没有口感比较均衡的豆子？坚果和清凉感可以来点。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R017",
+    "DescLanText": "有没有口感比较均衡的豆子？坚果和清凉感可以来点。",
+    "Icon": [
+      "ui_coffee_recipe_17"
+    ]
+  },
+  "R018": {
+    "Id": "R018",
+    "CustomerId": "C06",
+    "UnlockLv": 1,
+    "MaterialList": [
+      "M03",
+      "M12",
+      "M20"
+    ],
+    "TagList": [
+      "T03",
+      "T12",
+      "T20"
+    ],
+    "Name": "酸角坚果铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R018",
+    "NameLanText": "酸角坚果铁皮卡",
+    "Desc": "有没有口感比较均衡的豆子？坚果和跳脱味道可以来点。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R018",
+    "DescLanText": "有没有口感比较均衡的豆子？坚果和跳脱味道可以来点。",
+    "Icon": [
+      "ui_coffee_recipe_18"
+    ]
+  },
+  "R019": {
+    "Id": "R019",
+    "CustomerId": "C07",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M01",
+      "M01",
+      "M21"
+    ],
+    "TagList": [
+      "T01",
+      "T21"
+    ],
+    "Name": "米布瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R019",
+    "NameLanText": "米布瑰夏",
+    "Desc": "我不太会喝苦咖啡，有奶香或许可以试试。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R019",
+    "DescLanText": "我不太会喝苦咖啡，有奶香或许可以试试。",
+    "Icon": [
+      "ui_coffee_recipe_19"
+    ]
+  },
+  "R020": {
+    "Id": "R020",
+    "CustomerId": "C07",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M01",
+      "M13",
+      "M22"
+    ],
+    "TagList": [
+      "T01",
+      "T13",
+      "T22"
+    ],
+    "Name": "木瓜火腿瑰夏",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R020",
+    "NameLanText": "木瓜火腿瑰夏",
+    "Desc": "我不太会喝苦咖啡，有奶香或许可以试试。咸味和重口的配料也不错。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R020",
+    "DescLanText": "我不太会喝苦咖啡，有奶香或许可以试试。咸味和重口的配料也不错。",
+    "Icon": [
+      "ui_coffee_recipe_20"
+    ]
+  },
+  "R021": {
+    "Id": "R021",
+    "CustomerId": "C07",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M01",
+      "M15",
+      "M21"
+    ],
+    "TagList": [
+      "T01",
+      "T15",
+      "T21"
+    ],
+    "Name": "米布瑰夏拿铁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R021",
+    "NameLanText": "米布瑰夏拿铁",
+    "Desc": "我不太会喝苦咖啡，加奶和有奶香或许可以试试。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R021",
+    "DescLanText": "我不太会喝苦咖啡，加奶和有奶香或许可以试试。",
+    "Icon": [
+      "ui_coffee_recipe_21"
+    ]
+  },
+  "R022": {
+    "Id": "R022",
+    "CustomerId": "C08",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M02",
+      "M02",
+      "M21"
+    ],
+    "TagList": [
+      "T02",
+      "T21"
+    ],
+    "Name": "米布云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R022",
+    "NameLanText": "米布云咖",
+    "Desc": "不要黑咖啡，你嫌日子不够苦啊？就要甜的小料怎么了？",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R022",
+    "DescLanText": "不要黑咖啡，你嫌日子不够苦啊？就要甜的小料怎么了？",
+    "Icon": [
+      "ui_coffee_recipe_22"
+    ]
+  },
+  "R023": {
+    "Id": "R023",
+    "CustomerId": "C08",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M02",
+      "M13",
+      "M22"
+    ],
+    "TagList": [
+      "T02",
+      "T13",
+      "T22"
+    ],
+    "Name": "木瓜火腿云咖",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R023",
+    "NameLanText": "木瓜火腿云咖",
+    "Desc": "不要黑咖啡，你嫌日子不够苦啊？就要又酸又咸的小料怎么了？",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R023",
+    "DescLanText": "不要黑咖啡，你嫌日子不够苦啊？就要又酸又咸的小料怎么了？",
+    "Icon": [
+      "ui_coffee_recipe_23"
+    ]
+  },
+  "R024": {
+    "Id": "R024",
+    "CustomerId": "C08",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M02",
+      "M15",
+      "M21"
+    ],
+    "TagList": [
+      "T02",
+      "T15",
+      "T21"
+    ],
+    "Name": "米布云咖拿铁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R024",
+    "NameLanText": "米布云咖拿铁",
+    "Desc": "不要黑咖啡，你嫌日子不够苦啊？就要甜的小料、就要奶咖怎么了？",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R024",
+    "DescLanText": "不要黑咖啡，你嫌日子不够苦啊？就要甜的小料、就要奶咖怎么了？",
+    "Icon": [
+      "ui_coffee_recipe_24"
+    ]
+  },
+  "R025": {
+    "Id": "R025",
+    "CustomerId": "C09",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M03",
+      "M03",
+      "M21"
+    ],
+    "TagList": [
+      "T03",
+      "T21"
+    ],
+    "Name": "米布铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R025",
+    "NameLanText": "米布铁皮卡",
+    "Desc": "甜的苦的酸的豆都不要，奶味小料可以有。这也不算为难人吧！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R025",
+    "DescLanText": "甜的苦的酸的豆都不要，奶味小料可以有。这也不算为难人吧！",
+    "Icon": [
+      "ui_coffee_recipe_25"
+    ]
+  },
+  "R026": {
+    "Id": "R026",
+    "CustomerId": "C09",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M03",
+      "M13",
+      "M22"
+    ],
+    "TagList": [
+      "T03",
+      "T13",
+      "T22"
+    ],
+    "Name": "木瓜火腿铁皮卡",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R026",
+    "NameLanText": "木瓜火腿铁皮卡",
+    "Desc": "甜的苦的酸的豆都不要，咸香或者超酸小料可以有。这也不算为难人吧！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R026",
+    "DescLanText": "甜的苦的酸的豆都不要，咸香或者超酸小料可以有。这也不算为难人吧！",
+    "Icon": [
+      "ui_coffee_recipe_26"
+    ]
+  },
+  "R027": {
+    "Id": "R027",
+    "CustomerId": "C09",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M03",
+      "M15",
+      "M21"
+    ],
+    "TagList": [
+      "T03",
+      "T15",
+      "T21"
+    ],
+    "Name": "米布铁皮卡拿铁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R027",
+    "NameLanText": "米布铁皮卡拿铁",
+    "Desc": "甜的苦的酸的豆都不要，奶味小料和丝滑口感可以有。这也不算为难人吧！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R027",
+    "DescLanText": "甜的苦的酸的豆都不要，奶味小料和丝滑口感可以有。这也不算为难人吧！",
+    "Icon": [
+      "ui_coffee_recipe_27"
+    ]
+  },
+  "R028": {
+    "Id": "R028",
+    "CustomerId": "C10",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M04",
+      "M04",
+      "M04"
+    ],
+    "TagList": [
+      "T04"
+    ],
+    "Name": "手冲卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R028",
+    "NameLanText": "手冲卡蒂姆",
+    "Desc": "给奶奶来杯苦味的纯咖啡吧，好孩子，辛苦你了。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R028",
+    "DescLanText": "给奶奶来杯苦味的纯咖啡吧，好孩子，辛苦你了。",
+    "Icon": [
+      "ui_coffee_recipe_28"
+    ]
+  },
+  "R029": {
+    "Id": "R029",
+    "CustomerId": "C10",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M04",
+      "M04",
+      "M21"
+    ],
+    "TagList": [
+      "T04",
+      "T21"
+    ],
+    "Name": "米布卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R029",
+    "NameLanText": "米布卡蒂姆",
+    "Desc": "给奶奶来杯苦味的咖啡吧，加点奶味更好。好孩子，辛苦你了。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R029",
+    "DescLanText": "给奶奶来杯苦味的咖啡吧，加点奶味更好。好孩子，辛苦你了。",
+    "Icon": [
+      "ui_coffee_recipe_29"
+    ]
+  },
+  "R030": {
+    "Id": "R030",
+    "CustomerId": "C10",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M04",
+      "M14",
+      "M21"
+    ],
+    "TagList": [
+      "T04",
+      "T14",
+      "T21"
+    ],
+    "Name": "滇红米布卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R030",
+    "NameLanText": "滇红米布卡蒂姆",
+    "Desc": "给奶奶来杯苦味的咖啡吧，加点奶味，还有醇厚的云南茶更好。好孩子，辛苦你了。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R030",
+    "DescLanText": "给奶奶来杯苦味的咖啡吧，加点奶味，还有醇厚的云南茶更好。好孩子，辛苦你了。",
+    "Icon": [
+      "ui_coffee_recipe_30"
+    ]
+  },
+  "R031": {
+    "Id": "R031",
+    "CustomerId": "C11",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M05",
+      "M05",
+      "M05"
+    ],
+    "TagList": [
+      "T05"
+    ],
+    "Name": "手冲波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R031",
+    "NameLanText": "手冲波旁",
+    "Desc": "嘟嘟，提问，有没有带酸味的咖啡？",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R031",
+    "DescLanText": "嘟嘟，提问，有没有带酸味的咖啡？",
+    "Icon": [
+      "ui_coffee_recipe_31"
+    ]
+  },
+  "R032": {
+    "Id": "R032",
+    "CustomerId": "C11",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M05",
+      "M05",
+      "M21"
+    ],
+    "TagList": [
+      "T05",
+      "T21"
+    ],
+    "Name": "米布波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R032",
+    "NameLanText": "米布波旁",
+    "Desc": "嘟嘟，提问，有没有带酸味的咖啡？还想加一点奶香！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R032",
+    "DescLanText": "嘟嘟，提问，有没有带酸味的咖啡？还想加一点奶香！",
+    "Icon": [
+      "ui_coffee_recipe_32"
+    ]
+  },
+  "R033": {
+    "Id": "R033",
+    "CustomerId": "C11",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M05",
+      "M14",
+      "M21"
+    ],
+    "TagList": [
+      "T05",
+      "T14",
+      "T21"
+    ],
+    "Name": "滇红米布波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R033",
+    "NameLanText": "滇红米布波旁",
+    "Desc": "嘟嘟，提问，有没有带酸味的咖啡？还想加一点奶香和茶香！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R033",
+    "DescLanText": "嘟嘟，提问，有没有带酸味的咖啡？还想加一点奶香和茶香！",
+    "Icon": [
+      "ui_coffee_recipe_33"
+    ]
+  },
+  "R034": {
+    "Id": "R034",
+    "CustomerId": "C12",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M04",
+      "M04",
+      "M22"
+    ],
+    "TagList": [
+      "T04",
+      "T22"
+    ],
+    "Name": "咸香卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R034",
+    "NameLanText": "咸香卡蒂姆",
+    "Desc": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……咸的风味。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R034",
+    "DescLanText": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……咸的风味。",
+    "Icon": [
+      "ui_coffee_recipe_34"
+    ]
+  },
+  "R035": {
+    "Id": "R035",
+    "CustomerId": "C12",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M04",
+      "M16",
+      "M22"
+    ],
+    "TagList": [
+      "T04",
+      "T16",
+      "T22"
+    ],
+    "Name": "咸香普洱卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R035",
+    "NameLanText": "咸香普洱卡蒂姆",
+    "Desc": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……咸的风味，茶的香味。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R035",
+    "DescLanText": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……咸的风味，茶的香味。",
+    "Icon": [
+      "ui_coffee_recipe_35"
+    ]
+  },
+  "R036": {
+    "Id": "R036",
+    "CustomerId": "C12",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M04",
+      "M17",
+      "M23"
+    ],
+    "TagList": [
+      "T04",
+      "T17",
+      "T23"
+    ],
+    "Name": "双煞卡蒂姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R036",
+    "NameLanText": "双煞卡蒂姆",
+    "Desc": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……神秘材料，奇异风味，我不怕。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R036",
+    "DescLanText": "你在柜台里头的样子倒也新鲜。来个基础的苦豆子，再加点……神秘材料，奇异风味，我不怕。",
+    "Icon": [
+      "ui_coffee_recipe_36"
+    ]
+  },
+  "R037": {
+    "Id": "R037",
+    "CustomerId": "C13",
+    "UnlockLv": 2,
+    "MaterialList": [
+      "M05",
+      "M05",
+      "M22"
+    ],
+    "TagList": [
+      "T05",
+      "T22"
+    ],
+    "Name": "咸香波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R037",
+    "NameLanText": "咸香波旁",
+    "Desc": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点咸香味道。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R037",
+    "DescLanText": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点咸香味道。",
+    "Icon": [
+      "ui_coffee_recipe_37"
+    ]
+  },
+  "R038": {
+    "Id": "R038",
+    "CustomerId": "C13",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M05",
+      "M16",
+      "M22"
+    ],
+    "TagList": [
+      "T05",
+      "T16",
+      "T22"
+    ],
+    "Name": "咸香普洱波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R038",
+    "NameLanText": "咸香普洱波旁",
+    "Desc": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点咸香味道，加点浓厚云南茶味道。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R038",
+    "DescLanText": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点咸香味道，加点浓厚云南茶味道。",
+    "Icon": [
+      "ui_coffee_recipe_38"
+    ]
+  },
+  "R039": {
+    "Id": "R039",
+    "CustomerId": "C13",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M05",
+      "M17",
+      "M23"
+    ],
+    "TagList": [
+      "T05",
+      "T17",
+      "T23"
+    ],
+    "Name": "双煞波旁",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R039",
+    "NameLanText": "双煞波旁",
+    "Desc": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点稀奇的东西，加点古怪的东西。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R039",
+    "DescLanText": "咖啡有啥子稀奇，老头我爱喝有一点酸的豆，再加点稀奇的东西，加点古怪的东西。",
+    "Icon": [
+      "ui_coffee_recipe_39"
+    ]
+  },
+  "R040": {
+    "Id": "R040",
+    "CustomerId": "C14",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M06",
+      "M06",
+      "M06"
+    ],
+    "TagList": [
+      "T06"
+    ],
+    "Name": "超浓意式",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R040",
+    "NameLanText": "超浓意式",
+    "Desc": "麻烦做一杯很苦的，我得再加会儿班，多谢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R040",
+    "DescLanText": "麻烦做一杯很苦的，我得再加会儿班，多谢。",
+    "Icon": [
+      "ui_coffee_recipe_40"
+    ]
+  },
+  "R041": {
+    "Id": "R041",
+    "CustomerId": "C14",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M06",
+      "M06",
+      "M23"
+    ],
+    "TagList": [
+      "T06",
+      "T23"
+    ],
+    "Name": "折耳根意式",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R041",
+    "NameLanText": "折耳根意式",
+    "Desc": "麻烦做一杯很苦的，最好能提提神，我得再加会儿班，多谢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R041",
+    "DescLanText": "麻烦做一杯很苦的，最好能提提神，我得再加会儿班，多谢。",
+    "Icon": [
+      "ui_coffee_recipe_41"
+    ]
+  },
+  "R042": {
+    "Id": "R042",
+    "CustomerId": "C14",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M06",
+      "M16",
+      "M24"
+    ],
+    "TagList": [
+      "T06",
+      "T16",
+      "T24"
+    ],
+    "Name": "普洱榴榴意式",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R042",
+    "NameLanText": "普洱榴榴意式",
+    "Desc": "麻烦做一杯很苦的，额外加茶也行，味道诡异也行，我得再加会儿班，多谢。",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R042",
+    "DescLanText": "麻烦做一杯很苦的，额外加茶也行，味道诡异也行，我得再加会儿班，多谢。",
+    "Icon": [
+      "ui_coffee_recipe_42"
+    ]
+  },
+  "R043": {
+    "Id": "R043",
+    "CustomerId": "C15",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M07",
+      "M07",
+      "M07"
+    ],
+    "TagList": [
+      "T07"
+    ],
+    "Name": "手冲萨奇姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R043",
+    "NameLanText": "手冲萨奇姆",
+    "Desc": "有点甜的咖啡一定不奇怪吧？我想来一个！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R043",
+    "DescLanText": "有点甜的咖啡一定不奇怪吧？我想来一个！",
+    "Icon": [
+      "ui_coffee_recipe_43"
+    ]
+  },
+  "R044": {
+    "Id": "R044",
+    "CustomerId": "C15",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M07",
+      "M07",
+      "M23"
+    ],
+    "TagList": [
+      "T07",
+      "T23"
+    ],
+    "Name": "折耳根萨奇姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R044",
+    "NameLanText": "折耳根萨奇姆",
+    "Desc": "有点甜的咖啡一定不奇怪吧？再加入特殊风味。我想来一个！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R044",
+    "DescLanText": "有点甜的咖啡一定不奇怪吧？再加入特殊风味。我想来一个！",
+    "Icon": [
+      "ui_coffee_recipe_44"
+    ]
+  },
+  "R045": {
+    "Id": "R045",
+    "CustomerId": "C15",
+    "UnlockLv": 3,
+    "MaterialList": [
+      "M07",
+      "M18",
+      "M24"
+    ],
+    "TagList": [
+      "T07",
+      "T18",
+      "T24"
+    ],
+    "Name": "天外来味萨奇姆",
+    "NameLan": "activeLan_coffeeRecipe_nameLan_R045",
+    "NameLanText": "天外来味萨奇姆",
+    "Desc": "有点甜的咖啡一定不奇怪吧？其他配料越莫名其妙、越强烈越好。我想来一个！",
+    "DescLan": "activeLan_coffeeRecipe_descLan_R045",
+    "DescLanText": "有点甜的咖啡一定不奇怪吧？其他配料越莫名其妙、越强烈越好。我想来一个！",
+    "Icon": [
+      "ui_coffee_recipe_45"
+    ]
+  }
+}

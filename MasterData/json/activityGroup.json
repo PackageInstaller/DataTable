@@ -7,7 +7,7 @@
     "nameLanText": "良宵百载",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -36,7 +36,48 @@
     "TimerBool": 0,
     "IconPanel": [
       "NianBeastMainViewModel"
-    ]
+    ],
+    "SubTabs": []
+  },
+  "10002": {
+    "id": 10002,
+    "key": "CampPlot",
+    "name": "集训风云",
+    "nameLan": "operatorLan_activityGroup_namelan_10002",
+    "nameLanText": "集训风云",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "3"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2037-05-18 09:59:59",
+    "endTimeUnix": 2126224799,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 112,
+    "open": true,
+    "text": "",
+    "panel": "MoreTeamlineupActivityPupup",
+    "RedId": "18811",
+    "Remarks": "集训风云入口（仅运营界面展示）",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "",
+    "IconOrder": 1016,
+    "TimerBool": 0,
+    "IconPanel": [
+      "TrainingDungeonSeriesViewModel"
+    ],
+    "SubTabs": []
   },
   "101": {
     "id": 101,
@@ -46,7 +87,7 @@
     "nameLanText": "新手签到",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -73,7 +114,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1011": {
     "id": 1011,
@@ -83,7 +125,7 @@
     "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>\n金瓯永固杯",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -110,7 +152,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1012": {
     "id": 1012,
@@ -120,7 +163,7 @@
     "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>\n狸猫盘",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -147,7 +190,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1013": {
     "id": 1013,
@@ -157,7 +201,7 @@
     "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>\n十二花卉杯",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -184,7 +228,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1014": {
     "id": 1014,
@@ -194,7 +239,7 @@
     "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>\n洛神赋图",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -221,17 +266,18 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1015": {
     "id": 1015,
     "key": "UpactorOne",
-    "name": "奇技初试",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
     "nameLan": "operatorLan_activityGroup_namelan_1015",
     "nameLanText": "奇技初试",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -246,7 +292,7 @@
     "timeDelay": 0,
     "refreshRule": null,
     "system": [],
-    "order": 300,
+    "order": 301,
     "open": true,
     "text": "",
     "panel": "ActivityUpactorTempOneViewModel",
@@ -258,17 +304,18 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1016": {
     "id": 1016,
     "key": "UpactorTwo",
-    "name": "奇技初试",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
     "nameLan": "operatorLan_activityGroup_namelan_1016",
     "nameLanText": "奇技初试",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -283,7 +330,7 @@
     "timeDelay": 0,
     "refreshRule": null,
     "system": [],
-    "order": 400,
+    "order": 302,
     "open": true,
     "text": "",
     "panel": "ActivityUpactorTempTwoViewModel",
@@ -295,17 +342,18 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1017": {
     "id": 1017,
     "key": "UpactorThree",
-    "name": "奇技初试",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
     "nameLan": "operatorLan_activityGroup_namelan_1017",
     "nameLanText": "奇技初试",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -320,7 +368,7 @@
     "timeDelay": 0,
     "refreshRule": null,
     "system": [],
-    "order": 500,
+    "order": 303,
     "open": true,
     "text": "",
     "panel": "ActivityUpactorTempThreeViewModel",
@@ -332,17 +380,18 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1018": {
     "id": 1018,
     "key": "UpactorFour",
-    "name": "奇技初试",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
     "nameLan": "operatorLan_activityGroup_namelan_1018",
     "nameLanText": "奇技初试",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -357,7 +406,7 @@
     "timeDelay": 0,
     "refreshRule": null,
     "system": [],
-    "order": 600,
+    "order": 304,
     "open": true,
     "text": "",
     "panel": "ActivityUpactorTempFourViewModel",
@@ -369,7 +418,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "102": {
     "id": 102,
@@ -379,7 +429,7 @@
     "nameLanText": "问卷调查",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -409,7 +459,8 @@
     "IconPanel": [
       "ActivityOnViewModel",
       "questionnaire"
-    ]
+    ],
+    "SubTabs": []
   },
   "1020": {
     "id": 1020,
@@ -419,7 +470,7 @@
     "nameLanText": "备物焕彰",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -427,8 +478,8 @@
     ],
     "startTime": "2024-06-18 10:00:00",
     "startTimeUnix": 1718676000,
-    "endTime": "2026-11-12 09:59:00",
-    "endTimeUnix": 1794448740,
+    "endTime": "2037-05-18 10:00:00",
+    "endTimeUnix": 2126224800,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -436,7 +487,7 @@
     "system": [],
     "order": 600,
     "open": true,
-    "text": "W0079;A0163;A0144;A0170",
+    "text": "W0165;S0123;V0064;S0087",
     "panel": "HuanZhangActivityViewModel",
     "RedId": "18301",
     "Remarks": "角色焕彰试用关卡",
@@ -446,7 +497,122 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
+  },
+  "1021": {
+    "id": 1021,
+    "key": "UpactorFive",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
+    "nameLan": "operatorLan_activityGroup_namelan_1021",
+    "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>",
+    "type": 1,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2024-05-18 10:00:00",
+    "startTimeUnix": 1715997600,
+    "endTime": "2037-05-18 10:00:00",
+    "endTimeUnix": 2126224800,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 305,
+    "open": true,
+    "text": "",
+    "panel": "ActivityUpactorTempFiveViewModel",
+    "RedId": "18513",
+    "Remarks": "角色试用关卡",
+    "sendMail": true,
+    "mailId": "",
+    "IconType": "",
+    "IconRes": "",
+    "IconOrder": 0,
+    "TimerBool": 1,
+    "IconPanel": [],
+    "SubTabs": []
+  },
+  "1022": {
+    "id": 1022,
+    "key": "UpactorSix",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
+    "nameLan": "operatorLan_activityGroup_namelan_1022",
+    "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>",
+    "type": 1,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2024-05-18 10:00:00",
+    "startTimeUnix": 1715997600,
+    "endTime": "2037-05-18 10:00:00",
+    "endTimeUnix": 2126224800,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 306,
+    "open": true,
+    "text": "",
+    "panel": "ActivityUpactorTempSixViewModel",
+    "RedId": "18514",
+    "Remarks": "角色试用关卡",
+    "sendMail": true,
+    "mailId": "",
+    "IconType": "",
+    "IconRes": "",
+    "IconOrder": 0,
+    "TimerBool": 1,
+    "IconPanel": [],
+    "SubTabs": []
+  },
+  "1023": {
+    "id": 1023,
+    "key": "UpactorSeven",
+    "name": "<color=#b28252><size=22>奇技初试</size></color>",
+    "nameLan": "operatorLan_activityGroup_namelan_1023",
+    "nameLanText": "<color=#b28252><size=22>奇技初试</size></color>",
+    "type": 1,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2024-05-18 10:00:00",
+    "startTimeUnix": 1715997600,
+    "endTime": "2037-05-18 10:00:00",
+    "endTimeUnix": 2126224800,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 307,
+    "open": true,
+    "text": "",
+    "panel": "ActivityUpactorTempSevenViewModel",
+    "RedId": "18515",
+    "Remarks": "角色试用关卡",
+    "sendMail": true,
+    "mailId": "",
+    "IconType": "",
+    "IconRes": "",
+    "IconOrder": 0,
+    "TimerBool": 1,
+    "IconPanel": [],
+    "SubTabs": []
   },
   "103": {
     "id": 103,
@@ -456,7 +622,7 @@
     "nameLanText": "新人特惠",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 0,
     "unlock": [
       "1",
@@ -489,7 +655,8 @@
     "IconPanel": [
       "MainShopViewModel",
       "push_3001101"
-    ]
+    ],
+    "SubTabs": []
   },
   "104": {
     "id": 104,
@@ -499,7 +666,7 @@
     "nameLanText": "零食答礼",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -528,7 +695,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ActivitySnacksViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "105": {
     "id": 105,
@@ -538,7 +706,7 @@
     "nameLanText": "<color=#b28252><size=22>启程！</size></color>\n博物馆日",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -565,7 +733,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1050": {
     "id": 1050,
@@ -575,7 +744,7 @@
     "nameLanText": "织影缀光",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -604,7 +773,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SawPuzzleSelectViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "1070": {
     "id": 1070,
@@ -614,7 +784,7 @@
     "nameLanText": "岁时迢迢",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -643,7 +813,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "NiaoYinShanShuiMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "1080": {
     "id": 1080,
@@ -653,7 +824,7 @@
     "nameLanText": "物博胜收",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -682,7 +853,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "AreaDailyViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "1081": {
     "id": 1081,
@@ -692,7 +864,7 @@
     "nameLanText": "研学二期",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -721,7 +893,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CollectorPracticeHomeVersion2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "110": {
     "id": 110,
@@ -731,7 +904,7 @@
     "nameLanText": "旧谊弥坚",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 9,
     "unlock": [],
     "startTime": "",
@@ -755,7 +928,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "1100": {
     "id": 1100,
@@ -765,7 +939,7 @@
     "nameLanText": "弈局测演",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -797,7 +971,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ActivityBossChallengeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "190": {
     "id": 190,
@@ -807,7 +982,7 @@
     "nameLanText": "花朝昔时",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -836,7 +1011,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "FlowerFestivalViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "191": {
     "id": 191,
@@ -846,7 +1022,7 @@
     "nameLanText": "花朝昔时任务",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -875,7 +1051,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "FlowerFestivalViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "2000": {
     "id": 2000,
@@ -885,7 +1062,7 @@
     "nameLanText": "异变之域",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -914,7 +1091,8 @@
     "TimerBool": 1,
     "IconPanel": [
       "CrisisContractMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "2001": {
     "id": 2001,
@@ -924,7 +1102,7 @@
     "nameLanText": "此刻同书",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -944,14 +1122,15 @@
     "text": "",
     "panel": "ActivityBZHalfYearViewModel",
     "RedId": "",
-    "Remarks": "b站筹备活动",
+    "Remarks": "筹备活动",
     "sendMail": false,
     "mailId": "",
     "IconType": "big",
     "IconRes": "ui_home_yunying_s3",
     "IconOrder": 1010,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "2002": {
     "id": 2002,
@@ -961,7 +1140,7 @@
     "nameLanText": "研学二期",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -994,7 +1173,8 @@
     "IconPanel": [
       "ActivityOnViewModel",
       "ZhongQiuJie"
-    ]
+    ],
+    "SubTabs": []
   },
   "2003": {
     "id": 2003,
@@ -1004,7 +1184,7 @@
     "nameLanText": "朝闻以行",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1033,7 +1213,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "AnalectMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "2004": {
     "id": 2004,
@@ -1043,7 +1224,7 @@
     "nameLanText": "紧急拉练",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -1073,7 +1254,8 @@
     "IconPanel": [
       "TrainingDungeonSeriesViewModel",
       "20001"
-    ]
+    ],
+    "SubTabs": []
   },
   "202": {
     "id": 202,
@@ -1083,7 +1265,7 @@
     "nameLanText": "新年开笔",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1112,7 +1294,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "NewYearViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "204": {
     "id": 204,
@@ -1122,7 +1305,7 @@
     "nameLanText": "云游山海",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios",
+    "channel": "onesdk;onesdk_ios;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1155,7 +1338,8 @@
     "IconPanel": [
       "ActivityOnViewModel",
       "yunyou"
-    ]
+    ],
+    "SubTabs": []
   },
   "205": {
     "id": 205,
@@ -1165,7 +1349,7 @@
     "nameLanText": "冬谷福礼",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1197,7 +1381,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "LuckyDrawViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "2050": {
     "id": 2050,
@@ -1207,7 +1392,7 @@
     "nameLanText": "昔时今游",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1236,7 +1421,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "Qin2MainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "206": {
     "id": 206,
@@ -1246,7 +1432,7 @@
     "nameLanText": "冬谷福礼",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1276,7 +1462,8 @@
     "IconRes": "ui_home_hd_icon_dgfl",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "207": {
     "id": 207,
@@ -1286,7 +1473,7 @@
     "nameLanText": "通行证",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1315,7 +1502,8 @@
     "TimerBool": 1,
     "IconPanel": [
       "TrafficPermitViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "208": {
     "id": 208,
@@ -1325,7 +1513,7 @@
     "nameLanText": "通行证任务",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1352,7 +1540,8 @@
     "IconRes": "ui_home_hd_icon_txz",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "2080": {
     "id": 2080,
@@ -1362,7 +1551,7 @@
     "nameLanText": "轶闻录",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -1392,7 +1581,8 @@
     "IconPanel": [
       "BranchMissionViewModel",
       "branchAnecdote"
-    ]
+    ],
+    "SubTabs": []
   },
   "209": {
     "id": 209,
@@ -1402,7 +1592,7 @@
     "nameLanText": "南船北马行",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1431,7 +1621,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "TravelMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "210": {
     "id": 210,
@@ -1441,7 +1632,7 @@
     "nameLanText": "梦归长安",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1470,7 +1661,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ChanganMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "211": {
     "id": 211,
@@ -1480,7 +1672,7 @@
     "nameLanText": "长安任务",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1507,7 +1699,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "212": {
     "id": 212,
@@ -1517,7 +1710,7 @@
     "nameLanText": "长安福利",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1547,7 +1740,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "220": {
     "id": 220,
@@ -1557,7 +1751,7 @@
     "nameLanText": "大秦回音",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1586,7 +1780,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SlgHomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "221": {
     "id": 221,
@@ -1596,7 +1791,7 @@
     "nameLanText": "大秦回音",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1623,7 +1818,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "222": {
     "id": 222,
@@ -1633,7 +1829,7 @@
     "nameLanText": "大秦回音",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1660,7 +1856,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "230": {
     "id": 230,
@@ -1670,7 +1867,7 @@
     "nameLanText": "海上远旅人",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1699,7 +1896,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "VoyageViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "231": {
     "id": 231,
@@ -1709,7 +1907,7 @@
     "nameLanText": "音游登录",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1736,7 +1934,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "233": {
     "id": 233,
@@ -1746,7 +1945,7 @@
     "nameLanText": "音游任务",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1773,7 +1972,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "235": {
     "id": 235,
@@ -1783,7 +1983,7 @@
     "nameLanText": "协韵行歌",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1812,7 +2012,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "RhythmGameMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3000": {
     "id": 3000,
@@ -1822,7 +2023,7 @@
     "nameLanText": "金穗长野望",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1851,7 +2052,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "FarmRoom"
-    ]
+    ],
+    "SubTabs": []
   },
   "3001": {
     "id": 3001,
@@ -1861,7 +2063,7 @@
     "nameLanText": "金穗长野望",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -1890,7 +2092,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "FarmRoom"
-    ]
+    ],
+    "SubTabs": []
   },
   "301": {
     "id": 301,
@@ -1900,7 +2103,7 @@
     "nameLanText": "清风霁月",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -1929,7 +2132,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CollectActivityViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3010": {
     "id": 3010,
@@ -1939,7 +2143,7 @@
     "nameLanText": "物博胜收",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -1968,7 +2172,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "AreaDailyViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "30101": {
     "id": 30101,
@@ -1978,7 +2183,7 @@
     "nameLanText": "松石有信",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2007,7 +2212,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SSYXOutHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "30102": {
     "id": 30102,
@@ -2017,7 +2223,7 @@
     "nameLanText": "调派特典万壑松风图",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2049,7 +2255,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2092"
-    ]
+    ],
+    "SubTabs": []
   },
   "302": {
     "id": 302,
@@ -2059,7 +2266,7 @@
     "nameLanText": "清风霁月",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -2086,7 +2293,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3020": {
     "id": 3020,
@@ -2096,7 +2304,7 @@
     "nameLanText": "人间千古",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2125,7 +2333,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "GuoBaoMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "30201": {
     "id": 30201,
@@ -2135,7 +2344,7 @@
     "nameLanText": "衡门无忧",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2164,7 +2373,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "HMWYMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "30202": {
     "id": 30202,
@@ -2174,7 +2384,7 @@
     "nameLanText": "调派特典天王石刻",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2206,7 +2416,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2095"
-    ]
+    ],
+    "SubTabs": []
   },
   "30203": {
     "id": 30203,
@@ -2216,7 +2427,7 @@
     "nameLanText": "云想集珍",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2224,8 +2435,8 @@
     ],
     "startTime": "2026-09-30 10:00:00",
     "startTimeUnix": 1790733600,
-    "endTime": "2026-12-10 09:59:59",
-    "endTimeUnix": 1796867999,
+    "endTime": "2026-11-12 09:59:59",
+    "endTimeUnix": 1794448799,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -2243,7 +2454,8 @@
     "IconRes": "ui_hd_yxjz_rkicon_01",
     "IconOrder": 3101,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3021": {
     "id": 3021,
@@ -2253,7 +2465,7 @@
     "nameLanText": "国家宝藏转盘",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2283,7 +2495,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3022": {
     "id": 3022,
@@ -2293,7 +2506,7 @@
     "nameLanText": "博行金匮",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 0,
     "unlock": [
       "1",
@@ -2323,7 +2536,8 @@
     "IconPanel": [
       "MainShopViewModel",
       "totalRecharge"
-    ]
+    ],
+    "SubTabs": []
   },
   "3023": {
     "id": 3023,
@@ -2333,7 +2547,7 @@
     "nameLanText": "果汁牌",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2362,7 +2576,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BalatroLaunchPanel2"
-    ]
+    ],
+    "SubTabs": []
   },
   "303": {
     "id": 303,
@@ -2372,7 +2587,7 @@
     "nameLanText": "清风霁月",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -2399,7 +2614,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3030": {
     "id": 3030,
@@ -2409,7 +2625,7 @@
     "nameLanText": "工巧新途",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2438,7 +2654,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SGYMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "304": {
     "id": 304,
@@ -2448,7 +2665,7 @@
     "nameLanText": "清风霁月",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -2475,7 +2692,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3040": {
     "id": 3040,
@@ -2485,7 +2703,7 @@
     "nameLanText": "绘影循迹",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2514,7 +2732,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "KingDeerMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3041": {
     "id": 3041,
@@ -2524,7 +2743,7 @@
     "nameLanText": "绘影循迹（随机商人）",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2551,7 +2770,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3042": {
     "id": 3042,
@@ -2561,7 +2781,7 @@
     "nameLanText": "绘影循迹区域完成度1",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2588,7 +2808,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3043": {
     "id": 3043,
@@ -2598,7 +2819,7 @@
     "nameLanText": "绘影循迹区域完成度3",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2625,7 +2846,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3044": {
     "id": 3044,
@@ -2635,7 +2857,7 @@
     "nameLanText": "绘影循迹区域完成度4",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2662,7 +2884,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3045": {
     "id": 3045,
@@ -2672,7 +2895,7 @@
     "nameLanText": "绘影循迹区域完成度4",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2699,7 +2922,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3046": {
     "id": 3046,
@@ -2709,7 +2933,7 @@
     "nameLanText": "绘影循迹区域完成度4",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2736,7 +2960,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3047": {
     "id": 3047,
@@ -2746,7 +2971,7 @@
     "nameLanText": "预热活动",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2773,7 +2998,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3048": {
     "id": 3048,
@@ -2783,7 +3009,7 @@
     "nameLanText": "岁岁如昔",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2810,7 +3036,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3049": {
     "id": 3049,
@@ -2820,7 +3047,7 @@
     "nameLanText": "工作年报",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2847,7 +3074,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3050": {
     "id": 3050,
@@ -2857,7 +3085,7 @@
     "nameLanText": "若故人来",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2886,7 +3114,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "DHHomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3051": {
     "id": 3051,
@@ -2896,7 +3125,7 @@
     "nameLanText": "莲居秋训营",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2925,7 +3154,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "Dungeon66LevelViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3052": {
     "id": 3052,
@@ -2935,7 +3165,7 @@
     "nameLanText": "桃符春训营",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -2964,7 +3194,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SpringCampLevelViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3060": {
     "id": 3060,
@@ -2974,7 +3205,7 @@
     "nameLanText": "怀珠韫玉",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3003,7 +3234,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ActivityCheckInYearViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3061": {
     "id": 3061,
@@ -3013,7 +3245,7 @@
     "nameLanText": "怀珠韫玉",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3040,7 +3272,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3070": {
     "id": 3070,
@@ -3050,7 +3283,7 @@
     "nameLanText": "流光如梦",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3077,7 +3310,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "3071": {
     "id": 3071,
@@ -3087,7 +3321,7 @@
     "nameLanText": "调派特典\n此待君归",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3119,7 +3353,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2085"
-    ]
+    ],
+    "SubTabs": []
   },
   "3072": {
     "id": 3072,
@@ -3129,7 +3364,7 @@
     "nameLanText": "调派特典\n山止川行",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3161,7 +3396,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2093"
-    ]
+    ],
+    "SubTabs": []
   },
   "3073": {
     "id": 3073,
@@ -3171,7 +3407,7 @@
     "nameLanText": "焕彰赠礼",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3200,7 +3436,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BrilliantGiftViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3074": {
     "id": 3074,
@@ -3210,7 +3447,7 @@
     "nameLanText": "如邀飞光",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3239,7 +3476,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "DHHome2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3080": {
     "id": 3080,
@@ -3249,7 +3487,7 @@
     "nameLanText": "职员考评",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3278,7 +3516,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ActivityBossDummyViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3085": {
     "id": 3085,
@@ -3288,7 +3527,7 @@
     "nameLanText": "折光澄心",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3317,7 +3556,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ZGCXHomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3090": {
     "id": 3090,
@@ -3327,7 +3567,7 @@
     "nameLanText": "小型竞赛",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3356,7 +3596,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MiniBattleViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3091": {
     "id": 3091,
@@ -3366,7 +3607,7 @@
     "nameLanText": "冬谷竞赛-巅峰赛",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3395,7 +3636,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MiniBattle2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3092": {
     "id": 3092,
@@ -3405,7 +3647,7 @@
     "nameLanText": "冬谷竞赛-夺魁赛",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3434,7 +3676,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MiniBattle5ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "3095": {
     "id": 3095,
@@ -3444,7 +3687,7 @@
     "nameLanText": "淬魄承华",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 0,
     "unlock": [
       "1",
@@ -3471,7 +3714,8 @@
     "IconRes": "",
     "IconOrder": 1013,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "31101": {
     "id": 31101,
@@ -3481,7 +3725,7 @@
     "nameLanText": "人世丹心",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3510,7 +3754,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "RSDXMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "31102": {
     "id": 31102,
@@ -3520,7 +3765,7 @@
     "nameLanText": "招集赠礼秋操杯",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3552,7 +3797,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2098"
-    ]
+    ],
+    "SubTabs": []
   },
   "31201": {
     "id": 31201,
@@ -3562,7 +3808,7 @@
     "nameLanText": "浮生觅源",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3591,7 +3837,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "FSMYMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "31202": {
     "id": 31202,
@@ -3601,7 +3848,7 @@
     "nameLanText": "招集赠礼桃园仙境图",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3633,7 +3880,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2100"
-    ]
+    ],
+    "SubTabs": []
   },
   "32101": {
     "id": 32101,
@@ -3643,7 +3891,7 @@
     "nameLanText": "烬中起舞",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3672,7 +3920,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "JZQWHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "32102": {
     "id": 32102,
@@ -3682,7 +3931,7 @@
     "nameLanText": "调派特典艺格敷词",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3714,7 +3963,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2103"
-    ]
+    ],
+    "SubTabs": []
   },
   "32201": {
     "id": 32201,
@@ -3724,7 +3974,7 @@
     "nameLanText": "两河三岸",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3753,7 +4003,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "LHSAMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "32202": {
     "id": 32202,
@@ -3763,7 +4014,7 @@
     "nameLanText": "招集赠礼汉谟拉比法典",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3795,7 +4046,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2106"
-    ]
+    ],
+    "SubTabs": []
   },
   "33101": {
     "id": 33101,
@@ -3805,7 +4057,7 @@
     "nameLanText": "寂夜长生",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3834,7 +4086,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "JYCSHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "33102": {
     "id": 33102,
@@ -3844,7 +4097,7 @@
     "nameLanText": "招集赠礼李小孩项链",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3876,7 +4129,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2109"
-    ]
+    ],
+    "SubTabs": []
   },
   "33201": {
     "id": 33201,
@@ -3886,7 +4140,7 @@
     "nameLanText": "无稽妄语",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3915,7 +4169,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "WJWYHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "33202": {
     "id": 33202,
@@ -3925,7 +4180,7 @@
     "nameLanText": "招集赠礼幻戏图",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3957,7 +4212,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2111"
-    ]
+    ],
+    "SubTabs": []
   },
   "34101": {
     "id": 34101,
@@ -3967,7 +4223,7 @@
     "nameLanText": "经以山海",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -3997,7 +4253,8 @@
     "IconPanel": [
       "SeasonSLG1Main1ViewModel",
       "1"
-    ]
+    ],
+    "SubTabs": []
   },
   "34102": {
     "id": 34102,
@@ -4007,7 +4264,7 @@
     "nameLanText": "调派特典博山炉",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4039,7 +4296,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2114"
-    ]
+    ],
+    "SubTabs": []
   },
   "34103": {
     "id": 34103,
@@ -4049,7 +4307,7 @@
     "nameLanText": "同赴山海",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4076,7 +4334,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "34104": {
     "id": 34104,
@@ -4086,7 +4345,7 @@
     "nameLanText": "良辰金匮",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4113,7 +4372,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "34105": {
     "id": 34105,
@@ -4123,7 +4383,7 @@
     "nameLanText": "同行之愿",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4152,7 +4412,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "TongXingZhiYuanPanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "34201": {
     "id": 34201,
@@ -4162,7 +4423,7 @@
     "nameLanText": "游灵万象",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4192,7 +4453,8 @@
     "IconPanel": [
       "SeasonSLG1Main1ViewModel",
       "1"
-    ]
+    ],
+    "SubTabs": []
   },
   "34202": {
     "id": 34202,
@@ -4202,7 +4464,7 @@
     "nameLanText": "招集赠礼幻戏图",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4210,8 +4472,8 @@
     ],
     "startTime": "2026-10-22 10:00:00",
     "startTimeUnix": 1792634400,
-    "endTime": "2026-12-10 09:59:59",
-    "endTimeUnix": 1796867999,
+    "endTime": "2026-11-12 09:59:59",
+    "endTimeUnix": 1794448799,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -4234,7 +4496,217 @@
     "TimerBool": 0,
     "IconPanel": [
       "2117"
-    ]
+    ],
+    "SubTabs": []
+  },
+  "35101": {
+    "id": 35101,
+    "key": "WDFH",
+    "name": "无渡风花",
+    "nameLan": "operatorLan_activityGroup_namelan_35101",
+    "nameLanText": "无渡风花",
+    "type": 1,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2026-12-03 09:59:59",
+    "endTimeUnix": 1796263199,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 108,
+    "open": true,
+    "text": "",
+    "panel": "WDFHActivityPanel",
+    "RedId": "18800",
+    "Remarks": "3.5上活动",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "ui_home_yunying_wdfh",
+    "IconOrder": 1015,
+    "TimerBool": 0,
+    "IconPanel": [
+      "WDFHHomePanel"
+    ],
+    "SubTabs": []
+  },
+  "35102": {
+    "id": 35102,
+    "key": "GiftCharacter6",
+    "name": "招集赠礼金翅鸟",
+    "nameLan": "operatorLan_activityGroup_namelan_35102",
+    "nameLanText": "招集赠礼金翅鸟",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2026-12-03 09:59:59",
+    "endTimeUnix": 1796263199,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [
+      5,
+      2
+    ],
+    "order": 101,
+    "open": true,
+    "text": "zjzl",
+    "panel": "",
+    "RedId": "16848",
+    "Remarks": "",
+    "sendMail": true,
+    "mailId": "100219",
+    "IconType": "",
+    "IconRes": "ui_home_hd_icon_qzl",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [
+      "2119"
+    ],
+    "SubTabs": []
+  },
+  "35103": {
+    "id": 35103,
+    "key": "GiftCharacter6",
+    "name": "招集赠礼星形石",
+    "nameLan": "operatorLan_activityGroup_namelan_35103",
+    "nameLanText": "招集赠礼星形石",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2026-12-03 09:59:59",
+    "endTimeUnix": 1796263199,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [
+      5,
+      2
+    ],
+    "order": 101,
+    "open": true,
+    "text": "zjzl",
+    "panel": "",
+    "RedId": "16848",
+    "Remarks": "",
+    "sendMail": true,
+    "mailId": "100221",
+    "IconType": "",
+    "IconRes": "ui_home_hd_icon_qzl",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [
+      "2120"
+    ],
+    "SubTabs": []
+  },
+  "35201": {
+    "id": 35201,
+    "key": "SHYL",
+    "name": "山河育灵",
+    "nameLan": "operatorLan_activityGroup_namelan_35201",
+    "nameLanText": "山河育灵",
+    "type": 1,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-12-03 10:00:00",
+    "startTimeUnix": 1796263200,
+    "endTime": "2026-12-24 09:59:59",
+    "endTimeUnix": 1798077599,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 108,
+    "open": true,
+    "text": "",
+    "panel": "SHYLActivityPanel",
+    "RedId": "18900",
+    "Remarks": "3.5下活动",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "ui_home_yunying_shyl",
+    "IconOrder": 1015,
+    "TimerBool": 0,
+    "IconPanel": [
+      "SHYLHomePanel"
+    ],
+    "SubTabs": []
+  },
+  "35202": {
+    "id": 35202,
+    "key": "GiftCharacter6",
+    "name": "招集赠礼银摩竭",
+    "nameLan": "operatorLan_activityGroup_namelan_35202",
+    "nameLanText": "招集赠礼银摩竭",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-12-01 10:00:00",
+    "startTimeUnix": 1796090400,
+    "endTime": "2026-12-24 09:59:59",
+    "endTimeUnix": 1798077599,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [
+      5,
+      2
+    ],
+    "order": 101,
+    "open": true,
+    "text": "zjzl",
+    "panel": "",
+    "RedId": "16848",
+    "Remarks": "",
+    "sendMail": true,
+    "mailId": "100222",
+    "IconType": "",
+    "IconRes": "ui_home_hd_icon_qzl",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [
+      "2123"
+    ],
+    "SubTabs": []
   },
   "4000": {
     "id": 4000,
@@ -4244,7 +4716,7 @@
     "nameLanText": "长风万里",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4273,7 +4745,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MainLine1HomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4001": {
     "id": 4001,
@@ -4283,7 +4756,7 @@
     "nameLanText": "长风万里",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4312,7 +4785,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MainLine1HomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4005": {
     "id": 4005,
@@ -4322,7 +4796,7 @@
     "nameLanText": "阨会之域",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4351,7 +4825,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CrisisContract2MainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4006": {
     "id": 4006,
@@ -4361,7 +4836,7 @@
     "nameLanText": "九幽行域",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4393,7 +4868,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CrisisContract3MainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4009": {
     "id": 4009,
@@ -4403,7 +4879,7 @@
     "nameLanText": "框中日月",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4432,7 +4908,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "KZRYMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "401": {
     "id": 401,
@@ -4442,16 +4919,16 @@
     "nameLanText": "关注有礼",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 0,
     "unlock": [
       "1",
       "1"
     ],
-    "startTime": "2024-04-19 04:00:00",
-    "startTimeUnix": 1713470400,
-    "endTime": "2026-11-12 09:59:00",
-    "endTimeUnix": 1794448740,
+    "startTime": "",
+    "startTimeUnix": 0,
+    "endTime": "",
+    "endTimeUnix": 0,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -4469,7 +4946,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "40101": {
     "id": 40101,
@@ -4479,7 +4957,7 @@
     "nameLanText": "榑桑遗境",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4509,7 +4987,8 @@
     "IconPanel": [
       "SeasonSLG1Main1ViewModel",
       "1"
-    ]
+    ],
+    "SubTabs": []
   },
   "40102": {
     "id": 40102,
@@ -4519,7 +4998,7 @@
     "nameLanText": "赛季制S1：下半",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4548,7 +5027,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SeasonSLG1Main2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4071": {
     "id": 4071,
@@ -4558,7 +5038,7 @@
     "nameLanText": "招集赠礼\n无尽轮回",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4590,7 +5070,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2066"
-    ]
+    ],
+    "SubTabs": []
   },
   "4072": {
     "id": 4072,
@@ -4600,7 +5081,7 @@
     "nameLanText": "招集赠礼\n今夜晨星",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4632,7 +5113,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2067"
-    ]
+    ],
+    "SubTabs": []
   },
   "4073": {
     "id": 4073,
@@ -4642,7 +5124,7 @@
     "nameLanText": "招集赠礼\n睡莲",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4674,7 +5156,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2068"
-    ]
+    ],
+    "SubTabs": []
   },
   "4074": {
     "id": 4074,
@@ -4684,7 +5167,7 @@
     "nameLanText": "招集赠礼\n天球仪",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4716,7 +5199,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2115"
-    ]
+    ],
+    "SubTabs": []
   },
   "4075": {
     "id": 4075,
@@ -4726,7 +5210,7 @@
     "nameLanText": "招集赠礼\n海错图",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4758,7 +5242,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2073"
-    ]
+    ],
+    "SubTabs": []
   },
   "4076": {
     "id": 4076,
@@ -4768,7 +5253,7 @@
     "nameLanText": "招集赠礼\n瓷生莲心",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4800,7 +5285,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2074"
-    ]
+    ],
+    "SubTabs": []
   },
   "4077": {
     "id": 4077,
@@ -4810,7 +5296,7 @@
     "nameLanText": "招集赠礼小宋香炉",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4842,7 +5328,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2116"
-    ]
+    ],
+    "SubTabs": []
   },
   "4078": {
     "id": 4078,
@@ -4852,7 +5339,7 @@
     "nameLanText": "调派特典赤壁赋",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4884,7 +5371,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2078"
-    ]
+    ],
+    "SubTabs": []
   },
   "4079": {
     "id": 4079,
@@ -4894,7 +5382,7 @@
     "nameLanText": "调派特典太阳神鸟",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4926,7 +5414,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2084"
-    ]
+    ],
+    "SubTabs": []
   },
   "4080": {
     "id": 4080,
@@ -4936,7 +5425,7 @@
     "nameLanText": "掠影成花",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -4965,7 +5454,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "WaterlilyHomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4090": {
     "id": 4090,
@@ -4975,7 +5465,7 @@
     "nameLanText": "职员考评-策论",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5004,7 +5494,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ActivityBossDummy3ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4091": {
     "id": 4091,
@@ -5014,7 +5505,7 @@
     "nameLanText": "职员考评-明经",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5043,7 +5534,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BossDummy4ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4092": {
     "id": 4092,
@@ -5053,7 +5545,7 @@
     "nameLanText": "职员考评-明法",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5082,7 +5574,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BossDummy5ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4093": {
     "id": 4093,
@@ -5092,7 +5585,7 @@
     "nameLanText": "职员考评-演算",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5121,7 +5614,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BossDummy4ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4095": {
     "id": 4095,
@@ -5131,7 +5625,7 @@
     "nameLanText": "愿为穹宇",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5160,7 +5654,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "RogueMain1ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4096": {
     "id": 4096,
@@ -5170,7 +5665,7 @@
     "nameLanText": "星海絮语",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5199,7 +5694,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "XingHaiXuYuHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4097": {
     "id": 4097,
@@ -5209,7 +5705,7 @@
     "nameLanText": "邀请回归领好礼",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5236,7 +5732,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "4098": {
     "id": 4098,
@@ -5246,7 +5743,7 @@
     "nameLanText": "望识沧海",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5275,7 +5772,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "Rogue2Main1ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4100": {
     "id": 4100,
@@ -5285,7 +5783,7 @@
     "nameLanText": "驶入烟波",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5314,7 +5812,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MiniBattle3ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4101": {
     "id": 4101,
@@ -5324,7 +5823,7 @@
     "nameLanText": "冬谷协作赛",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5353,7 +5852,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "MiniBattle4ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4150": {
     "id": 4150,
@@ -5363,7 +5863,7 @@
     "nameLanText": "釉生净土",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5392,7 +5892,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "PackUpMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4160": {
     "id": 4160,
@@ -5402,7 +5903,7 @@
     "nameLanText": "镂忆琢名",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5431,7 +5932,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ManagementHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4170": {
     "id": 4170,
@@ -5441,7 +5943,7 @@
     "nameLanText": "问平生",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5470,7 +5972,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "YPSMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4180": {
     "id": 4180,
@@ -5480,7 +5983,7 @@
     "nameLanText": "只香留",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5509,7 +6012,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "ZXLHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4190": {
     "id": 4190,
@@ -5519,7 +6023,7 @@
     "nameLanText": "日升如恒",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5548,7 +6052,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "XCHDMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4195": {
     "id": 4195,
@@ -5558,7 +6063,7 @@
     "nameLanText": "万木逢春",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5587,7 +6092,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "WMFCHomeViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4198": {
     "id": 4198,
@@ -5597,7 +6103,7 @@
     "nameLanText": "金羽逐日",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5624,7 +6130,8 @@
     "IconRes": "",
     "IconOrder": 1016,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "4200": {
     "id": 4200,
@@ -5634,7 +6141,7 @@
     "nameLanText": "岁除纳吉",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5663,7 +6170,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "SCNJHomePanel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4201": {
     "id": 4201,
@@ -5673,7 +6181,7 @@
     "nameLanText": "驶入金辉",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5702,7 +6210,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "TeamRelay2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4202": {
     "id": 4202,
@@ -5712,7 +6221,7 @@
     "nameLanText": "梦魇之墟",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5741,7 +6250,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CrisisContract4MainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "4250": {
     "id": 4250,
@@ -5751,7 +6261,7 @@
     "nameLanText": "良辰金匮",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5778,7 +6288,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "5000": {
     "id": 5000,
@@ -5788,7 +6299,7 @@
     "nameLanText": "来古快讯",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5796,8 +6307,8 @@
     ],
     "startTime": "2025-12-04 10:00:00",
     "startTimeUnix": 1764813600,
-    "endTime": "2026-11-12 09:59:00",
-    "endTimeUnix": 1794448740,
+    "endTime": "2037-12-25 10:00:00",
+    "endTimeUnix": 2145319200,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -5815,7 +6326,8 @@
     "IconRes": "",
     "IconOrder": 1015,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "501": {
     "id": 501,
@@ -5825,7 +6337,7 @@
     "nameLanText": "新知结游",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5854,7 +6366,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "WelfareBuyHeroViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5100": {
     "id": 5100,
@@ -5864,7 +6377,7 @@
     "nameLanText": "招集赠礼金石录",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5896,7 +6409,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2081"
-    ]
+    ],
+    "SubTabs": []
   },
   "5101": {
     "id": 5101,
@@ -5906,7 +6420,7 @@
     "nameLanText": "招集赠礼卷云金喇叭",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5938,7 +6452,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2087"
-    ]
+    ],
+    "SubTabs": []
   },
   "5102": {
     "id": 5102,
@@ -5948,7 +6463,7 @@
     "nameLanText": "招集赠礼金冠带",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -5980,7 +6495,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "2089"
-    ]
+    ],
+    "SubTabs": []
   },
   "5130": {
     "id": 5130,
@@ -5990,7 +6506,7 @@
     "nameLanText": "沃土织金",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6019,7 +6535,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "JSYZMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5160": {
     "id": 5160,
@@ -6029,7 +6546,7 @@
     "nameLanText": "穿松访塔",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6058,7 +6575,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "TeamTowerMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5170": {
     "id": 5170,
@@ -6068,7 +6586,7 @@
     "nameLanText": "余烬述异志",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6097,7 +6615,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "YJSYZPanelViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5171": {
     "id": 5171,
@@ -6107,16 +6626,135 @@
     "nameLanText": "日积月累",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "3"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2037-05-18 09:59:59",
+    "endTimeUnix": 2126224799,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 109,
+    "open": true,
+    "text": "",
+    "panel": "",
+    "RedId": "18810",
+    "Remarks": "日积月累常驻入口",
+    "sendMail": true,
+    "mailId": "",
+    "IconType": "",
+    "IconRes": "",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [],
+    "SubTabs": [
+      "5172",
+      "5174",
+      "10002"
+    ]
+  },
+  "517101": {
+    "id": 517101,
+    "key": "ZSLB",
+    "name": "舟师厉兵标签",
+    "nameLan": "",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
       "1"
     ],
-    "startTime": "2026-07-30 10:00:00",
-    "startTimeUnix": 1785376800,
-    "endTime": "2026-08-20 10:00:00",
-    "endTimeUnix": 1787191200,
+    "startTime": "2026-12-03 10:00:00",
+    "startTimeUnix": 1796263200,
+    "endTime": "2026-12-24 10:00:00",
+    "endTimeUnix": 1798077600,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 101,
+    "open": true,
+    "text": "",
+    "panel": "",
+    "RedId": "17510",
+    "Remarks": "",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "ui_home_yunying_zslb",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [
+      "TeamRelay2ViewModel"
+    ],
+    "SubTabs": []
+  },
+  "517102": {
+    "id": 517102,
+    "key": "BossDummy7",
+    "name": "职员考评标签",
+    "nameLan": "",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2026-12-03 10:00:00",
+    "endTimeUnix": 1796263200,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 101,
+    "open": true,
+    "text": "",
+    "panel": "",
+    "RedId": "18021",
+    "Remarks": "",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "ui_home_yunying_zykp7",
+    "IconOrder": 3101,
+    "TimerBool": 0,
+    "IconPanel": [
+      "ActivityBossDummyHome"
+    ],
+    "SubTabs": []
+  },
+  "517103": {
+    "id": 517103,
+    "key": "",
+    "name": "集训风云标签",
+    "nameLan": "",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "1"
+    ],
+    "startTime": "",
+    "startTimeUnix": 0,
+    "endTime": "",
+    "endTimeUnix": 0,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -6127,14 +6765,15 @@
     "text": "",
     "panel": "",
     "RedId": "",
-    "Remarks": "3.2下半多队",
-    "sendMail": true,
+    "Remarks": "",
+    "sendMail": false,
     "mailId": "",
-    "IconType": "",
+    "IconType": "big",
     "IconRes": "",
     "IconOrder": 3101,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "5172": {
     "id": 5172,
@@ -6142,38 +6781,39 @@
     "name": "舟师厉兵",
     "nameLan": "operatorLan_activityGroup_namelan_5172",
     "nameLanText": "舟师厉兵",
-    "type": 1,
+    "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
       "3"
     ],
-    "startTime": "2026-07-30 10:00:00",
-    "startTimeUnix": 1785376800,
-    "endTime": "2026-08-20 10:00:00",
-    "endTimeUnix": 1787191200,
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2037-05-18 09:59:59",
+    "endTimeUnix": 2126224799,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
     "refreshRule": null,
     "system": [],
-    "order": 109,
+    "order": 111,
     "open": true,
     "text": "",
-    "panel": "TeamRelay2ActivityPopup",
+    "panel": "MoreTeamlineupActivityPupup",
     "RedId": "17510",
     "Remarks": "3.2下多队",
     "sendMail": true,
     "mailId": "",
     "IconType": "big",
-    "IconRes": "ui_home_yunying_zslb",
+    "IconRes": "",
     "IconOrder": 1016,
     "TimerBool": 0,
     "IconPanel": [
       "TeamRelay2ViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5173": {
     "id": 5173,
@@ -6183,7 +6823,7 @@
     "nameLanText": "灾厄之原",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6212,7 +6852,48 @@
     "TimerBool": 0,
     "IconPanel": [
       "CrisisContract4MainViewModel"
-    ]
+    ],
+    "SubTabs": []
+  },
+  "5174": {
+    "id": 5174,
+    "key": "BossDummy7",
+    "name": "职员考评",
+    "nameLan": "operatorLan_activityGroup_namelan_5174",
+    "nameLanText": "职员考评",
+    "type": 0,
+    "zone": 1,
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
+    "timeType": 2,
+    "unlock": [
+      "1",
+      "3"
+    ],
+    "startTime": "2026-11-07 10:00:00",
+    "startTimeUnix": 1794016800,
+    "endTime": "2037-05-18 09:59:59",
+    "endTimeUnix": 2126224799,
+    "timeQuantum": 0,
+    "delTime": 0,
+    "timeDelay": 0,
+    "refreshRule": null,
+    "system": [],
+    "order": 110,
+    "open": true,
+    "text": "",
+    "panel": "MoreTeamlineupActivityPupup",
+    "RedId": "18021",
+    "Remarks": "职员考评",
+    "sendMail": false,
+    "mailId": "",
+    "IconType": "big",
+    "IconRes": "",
+    "IconOrder": 1016,
+    "TimerBool": 0,
+    "IconPanel": [
+      "ActivityBossDummyHome"
+    ],
+    "SubTabs": []
   },
   "5180": {
     "id": 5180,
@@ -6222,7 +6903,7 @@
     "nameLanText": "良辰金匮",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6249,7 +6930,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "5185": {
     "id": 5185,
@@ -6259,7 +6941,7 @@
     "nameLanText": "华埠兰讯",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6288,7 +6970,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "TRJMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "5186": {
     "id": 5186,
@@ -6298,7 +6981,7 @@
     "nameLanText": "工作年报",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6325,7 +7008,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "5187": {
     "id": 5187,
@@ -6335,7 +7019,7 @@
     "nameLanText": "福禄轮盘",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6362,7 +7046,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "5188": {
     "id": 5188,
@@ -6372,7 +7057,7 @@
     "nameLanText": "岁岁如昔",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6399,7 +7084,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "600": {
     "id": 600,
@@ -6409,7 +7095,7 @@
     "nameLanText": "新人入职",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 0,
     "unlock": [
       "1",
@@ -6438,7 +7124,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "JoinJobTaskViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "701": {
     "id": 701,
@@ -6448,7 +7135,7 @@
     "nameLanText": "昔我专栏",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -6480,7 +7167,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BranchMissionViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "702": {
     "id": 702,
@@ -6490,7 +7178,7 @@
     "nameLanText": "昔我专栏",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "2",
@@ -6522,7 +7210,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "BranchMissionViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "800": {
     "id": 800,
@@ -6532,7 +7221,7 @@
     "nameLanText": "启程庆典",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 1,
     "unlock": [
       "1",
@@ -6561,7 +7250,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "CelebrationViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "801": {
     "id": 801,
@@ -6571,7 +7261,7 @@
     "nameLanText": "太平长安",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6598,7 +7288,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2011,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "802": {
     "id": 802,
@@ -6608,7 +7299,7 @@
     "nameLanText": "<color=#b28252><size=22>旅程将启</size></color>\n旅者瑰礼",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6635,7 +7326,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "803": {
     "id": 803,
@@ -6645,7 +7337,7 @@
     "nameLanText": "繁花送春",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6672,7 +7364,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2013,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "804": {
     "id": 804,
@@ -6682,7 +7375,7 @@
     "nameLanText": "<color=#b28252><size=22>只此青绿</size></color>\n联名签到",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6709,7 +7402,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2014,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "805": {
     "id": 805,
@@ -6719,7 +7413,7 @@
     "nameLanText": "<color=#b28252><size=22>彼美人兮</size></color>\n联动签到",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6746,7 +7440,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "806": {
     "id": 806,
@@ -6756,7 +7451,7 @@
     "nameLanText": "<color=#b28252><size=22>雪林绘意</size></color>\n七日签到",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6783,7 +7478,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "807": {
     "id": 807,
@@ -6793,7 +7489,7 @@
     "nameLanText": "<color=#b28252><size=22>旅程将启</size></color>\n无渡风花",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6801,8 +7497,8 @@
     ],
     "startTime": "2026-11-05 10:00:00",
     "startTimeUnix": 1793844000,
-    "endTime": "2026-11-12 09:59:59",
-    "endTimeUnix": 1794448799,
+    "endTime": "2026-12-03 09:59:59",
+    "endTimeUnix": 1796263199,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -6820,26 +7516,27 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "808": {
     "id": 808,
     "key": "SignIn14Two",
-    "name": "<color=#b28252><size=22>旅程将启</size></color>\n游灵万象",
+    "name": "<color=#b28252><size=22>旅程将启</size></color>\n山河育灵",
     "nameLan": "operatorLan_activityGroup_namelan_808",
     "nameLanText": "<color=#b28252><size=22>旅程将启</size></color>\n游灵万象",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cps_juliang;cps_xiaohongshu;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
       "1"
     ],
-    "startTime": "2026-10-15 10:00:00",
-    "startTimeUnix": 1792029600,
-    "endTime": "2026-12-10 09:59:59",
-    "endTimeUnix": 1796867999,
+    "startTime": "2026-11-26 10:00:00",
+    "startTimeUnix": 1795658400,
+    "endTime": "2026-12-24 09:59:59",
+    "endTimeUnix": 1798077599,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -6857,7 +7554,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "809": {
     "id": 809,
@@ -6867,7 +7565,7 @@
     "nameLanText": "半载献礼",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6894,7 +7592,8 @@
     "IconRes": "ui_hd_icon_bzxl",
     "IconOrder": 2011,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "900": {
     "id": 900,
@@ -6904,7 +7603,7 @@
     "nameLanText": "诗过万重山",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6936,7 +7635,8 @@
     "TimerBool": 0,
     "IconPanel": [
       "WalkMountMainViewModel"
-    ]
+    ],
+    "SubTabs": []
   },
   "901": {
     "id": 901,
@@ -6946,7 +7646,7 @@
     "nameLanText": "诗过万重山",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -6976,7 +7676,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "902": {
     "id": 902,
@@ -6986,7 +7687,7 @@
     "nameLanText": "诗过万重山",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -7016,7 +7717,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "903": {
     "id": 903,
@@ -7026,7 +7728,7 @@
     "nameLanText": "诗过万重山",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -7056,7 +7758,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "904": {
     "id": 904,
@@ -7066,7 +7769,7 @@
     "nameLanText": "诗过万重山",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -7096,7 +7799,8 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "905": {
     "id": 905,
@@ -7106,16 +7810,16 @@
     "nameLanText": "<color=#b28252><size=22>旅程将启</size></color>\n万木逢春",
     "type": 1,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
       "1"
     ],
-    "startTime": "2026-12-03 10:00:00",
-    "startTimeUnix": 1796263200,
-    "endTime": "2026-12-31 09:59:59",
-    "endTimeUnix": 1798682399,
+    "startTime": "2026-02-26 10:00:00",
+    "startTimeUnix": 1772071200,
+    "endTime": "2026-03-26 10:00:00",
+    "endTimeUnix": 1774490400,
     "timeQuantum": 0,
     "delTime": 0,
     "timeDelay": 0,
@@ -7133,7 +7837,8 @@
     "IconRes": "ui_home_hd_icon_qcqd",
     "IconOrder": 2012,
     "TimerBool": 1,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   },
   "999001": {
     "id": 999001,
@@ -7143,7 +7848,7 @@
     "nameLanText": "相伴历程",
     "type": 0,
     "zone": 1,
-    "channel": "onesdk;onesdk_ios;ly",
+    "channel": "onesdk;onesdk_ios;ly;cps;cps_ios;cps_lingyi;cipaishe",
     "timeType": 2,
     "unlock": [
       "1",
@@ -7170,6 +7875,7 @@
     "IconRes": "",
     "IconOrder": 0,
     "TimerBool": 0,
-    "IconPanel": []
+    "IconPanel": [],
+    "SubTabs": []
   }
 }
