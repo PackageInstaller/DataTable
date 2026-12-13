@@ -1,0 +1,290 @@
+[
+  {
+    "ExpeditionId": 10000001,
+    "Name": "シュガースポット",
+    "ExpeditionSubTypeId": 1,
+    "DifficultyLevel": 1,
+    "RequiredCharacterCount": 3,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_minatomachi/bg_minatomachi_hiru"
+  },
+  {
+    "ExpeditionId": 10000002,
+    "Name": "スイーツ横丁",
+    "ExpeditionSubTypeId": 1,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_minatomachi/bg_minatomachi_hiru"
+  },
+  {
+    "ExpeditionId": 10000003,
+    "Name": "ヒーリングリバー",
+    "ExpeditionSubTypeId": 1,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kawagishi/bg_kawagishi_hiru"
+  },
+  {
+    "ExpeditionId": 10000004,
+    "Name": "ドリームヴィレッジ",
+    "ExpeditionSubTypeId": 1,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kawagishi/bg_kawagishi_hiru"
+  },
+  {
+    "ExpeditionId": 10000101,
+    "Name": "モーニング広場",
+    "ExpeditionSubTypeId": 2,
+    "DifficultyLevel": 1,
+    "RequiredCharacterCount": 3,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kyoka_shibafugaaden/bg_kyoka_shibafugaaden"
+  },
+  {
+    "ExpeditionId": 10000102,
+    "Name": "ふれあいフォト園",
+    "ExpeditionSubTypeId": 2,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kyoka_shibafugaaden/bg_kyoka_shibafugaaden"
+  },
+  {
+    "ExpeditionId": 10000103,
+    "Name": "フラワーガーデン",
+    "ExpeditionSubTypeId": 2,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_hanabatake/bg_hanabatake_hiru"
+  },
+  {
+    "ExpeditionId": 10000104,
+    "Name": "ロイヤルガーデン",
+    "ExpeditionSubTypeId": 2,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_hanabatake/bg_hanabatake_hiru"
+  },
+  {
+    "ExpeditionId": 10000201,
+    "Name": "ストリートショー",
+    "ExpeditionSubTypeId": 3,
+    "DifficultyLevel": 1,
+    "RequiredCharacterCount": 3,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_minatomachi/bg_minatomachi_hiru"
+  },
+  {
+    "ExpeditionId": 10000202,
+    "Name": "シアター舞台",
+    "ExpeditionSubTypeId": 3,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_minatomachi/bg_minatomachi_hiru"
+  },
+  {
+    "ExpeditionId": 10000203,
+    "Name": "パブリックステージ",
+    "ExpeditionSubTypeId": 3,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_atorakushommae/bg_atorakushommae_hiru"
+  },
+  {
+    "ExpeditionId": 10000204,
+    "Name": "ガラショーホール",
+    "ExpeditionSubTypeId": 3,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_atorakushommae/bg_atorakushommae_hiru"
+  },
+  {
+    "ExpeditionId": 10000301,
+    "Name": "ドリンクスペース",
+    "ExpeditionSubTypeId": 4,
+    "DifficultyLevel": 1,
+    "RequiredCharacterCount": 3,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kafue/bg_kafue_meido_hiru"
+  },
+  {
+    "ExpeditionId": 10000302,
+    "Name": "エナジーラボ",
+    "ExpeditionSubTypeId": 4,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kafue/bg_kafue_meido_hiru"
+  },
+  {
+    "ExpeditionId": 10000303,
+    "Name": "ミラクルテラス",
+    "ExpeditionSubTypeId": 4,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kajino/bg_kajino_yuu"
+  },
+  {
+    "ExpeditionId": 10000304,
+    "Name": "シークレット・ベース",
+    "ExpeditionSubTypeId": 4,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_kajino/bg_kajino_yuu"
+  },
+  {
+    "ExpeditionId": 10000401,
+    "Name": "フラワーカップ",
+    "ExpeditionSubTypeId": 5,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hana/bg_reidobosu_hana_hiru"
+  },
+  {
+    "ExpeditionId": 10000402,
+    "Name": "彩りカルーセル",
+    "ExpeditionSubTypeId": 5,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hana/bg_reidobosu_hana_hiru"
+  },
+  {
+    "ExpeditionId": 10000403,
+    "Name": "花飾りコースター",
+    "ExpeditionSubTypeId": 5,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hana/bg_reidobosu_hana_hiru"
+  },
+  {
+    "ExpeditionId": 10000404,
+    "Name": "花のパレード通り",
+    "ExpeditionSubTypeId": 5,
+    "DifficultyLevel": 5,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hana/bg_reidobosu_hana_hiru"
+  },
+  {
+    "ExpeditionId": 10000501,
+    "Name": "迷宮ハウス",
+    "ExpeditionSubTypeId": 6,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_tuki/bg_reidobosu_tuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000502,
+    "Name": "ナイトメア列車",
+    "ExpeditionSubTypeId": 6,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_tuki/bg_reidobosu_tuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000503,
+    "Name": "亡霊の舞踏ホール",
+    "ExpeditionSubTypeId": 6,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_tuki/bg_reidobosu_tuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000504,
+    "Name": "ミッドナイトホール",
+    "ExpeditionSubTypeId": 6,
+    "DifficultyLevel": 5,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_tuki/bg_reidobosu_tuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000601,
+    "Name": "陽光のビーチ",
+    "ExpeditionSubTypeId": 7,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hi/bg_reidobosu_hi_hiru"
+  },
+  {
+    "ExpeditionId": 10000602,
+    "Name": "海賊ショー桟橋",
+    "ExpeditionSubTypeId": 7,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hi/bg_reidobosu_hi_hiru"
+  },
+  {
+    "ExpeditionId": 10000603,
+    "Name": "密林リバークルーズ",
+    "ExpeditionSubTypeId": 7,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hi/bg_reidobosu_hi_hiru"
+  },
+  {
+    "ExpeditionId": 10000604,
+    "Name": "黄金のラグーン",
+    "ExpeditionSubTypeId": 7,
+    "DifficultyLevel": 5,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_hi/bg_reidobosu_hi_hiru"
+  },
+  {
+    "ExpeditionId": 10000701,
+    "Name": "氷のスケート場",
+    "ExpeditionSubTypeId": 8,
+    "DifficultyLevel": 2,
+    "RequiredCharacterCount": 4,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_yuki/bg_reidobosu_yuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000702,
+    "Name": "ボブスレーコース",
+    "ExpeditionSubTypeId": 8,
+    "DifficultyLevel": 3,
+    "RequiredCharacterCount": 5,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_yuki/bg_reidobosu_yuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000703,
+    "Name": "スノーマン広場",
+    "ExpeditionSubTypeId": 8,
+    "DifficultyLevel": 4,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_yuki/bg_reidobosu_yuki_hiru"
+  },
+  {
+    "ExpeditionId": 10000704,
+    "Name": "氷のスペクタクル",
+    "ExpeditionSubTypeId": 8,
+    "DifficultyLevel": 5,
+    "RequiredCharacterCount": 6,
+    "RequiredTime": 960,
+    "BackgroundAssetKey": "Novel/Background/bg_reidobosu_yuki/bg_reidobosu_yuki_hiru"
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "MissionCondition": 0,
+    "Text": "{QuestGroup:1}を{String:2}回クリアしよう"
+  },
+  {
+    "MissionCondition": 1,
+    "Text": "{MissionType:1}を{String:2}個以上達成しよう"
+  },
+  {
+    "MissionCondition": 2,
+    "Text": "スタミナを{String:1}以上消費しよう"
+  },
+  {
+    "MissionCondition": 3,
+    "Text": "ログインを{String:1}日以上しよう"
+  },
+  {
+    "MissionCondition": 4,
+    "Text": "今日もようこそ、クロスドリィミアへ！"
+  },
+  {
+    "MissionCondition": 5,
+    "Text": "{BattleElementType:2}の{CharacterCategory:3}を{String:1}人以上、レベル{String:4}以上にしよう"
+  },
+  {
+    "MissionCondition": 6,
+    "Text": "{BattleElementType:1}の{CharacterCategory:2}のレベル上限解放を{String:3}回行おう"
+  },
+  {
+    "MissionCondition": 7,
+    "Text": "{BattleElementType:2}の{CharacterCategory:3}を{String:1}人以上、好感度{String:4}以上にしよう"
+  },
+  {
+    "MissionCondition": 8,
+    "Text": "{BattleElementType:1}の{CharacterCategory:2}の限界突破を{String:3}回以上行おう"
+  },
+  {
+    "MissionCondition": 9,
+    "Text": "{BattleElementType:1}のバトルキャラを{String:2}回以上超越しよう"
+  },
+  {
+    "MissionCondition": 10,
+    "Text": "マスコットのレベル上限解放を{String:1}回行おう"
+  },
+  {
+    "MissionCondition": 11,
+    "Text": "マスコットのアレンジ付与を{String:1}回行おう"
+  },
+  {
+    "MissionCondition": 12,
+    "Text": "タウンのチケットカウンターでチケットを{String:1}回受け取ろう"
+  },
+  {
+    "MissionCondition": 13,
+    "Text": "遠征を{String:1}回行おう"
+  },
+  {
+    "MissionCondition": 14,
+    "Text": "祝祭の時計塔の祝祭Lvを{String:1}以上に強化しよう"
+  },
+  {
+    "MissionCondition": 15,
+    "Text": "スタンプラリーでスタンプを{String:1}個以上押そう"
+  },
+  {
+    "MissionCondition": 16,
+    "Text": "プレイヤーランクを{String:1}以上にしよう"
+  },
+  {
+    "MissionCondition": 17,
+    "Text": "サークルに加入しよう"
+  },
+  {
+    "MissionCondition": 18,
+    "Text": "{GachaName:1}を{String:2}回以上回そう"
+  },
+  {
+    "MissionCondition": 19,
+    "Text": "ガチャを{String:1}回以上引こう"
+  },
+  {
+    "MissionCondition": 20,
+    "Text": "ハウジングで家具を配置しよう"
+  },
+  {
+    "MissionCondition": 21,
+    "Text": "ハウジングでバトルキャラを配置しよう"
+  },
+  {
+    "MissionCondition": 23,
+    "Text": "ミラクルストーンを{String:1}個使用しよう"
+  },
+  {
+    "MissionCondition": 24,
+    "Text": "ショップで商品を{String:1}回購入しよう"
+  },
+  {
+    "MissionCondition": 25,
+    "Text": "バトルキャラを{String:1}人、レベル{String:2}まで強化しよう"
+  },
+  {
+    "MissionCondition": 26,
+    "Text": "アシストキャラを{String:1}人、レベル{String:2}まで強化しよう"
+  },
+  {
+    "MissionCondition": 27,
+    "Text": "バトルキャラを{String:1}人、パッシブスキルを{String:2}回強化しよう"
+  },
+  {
+    "MissionCondition": 28,
+    "Text": "アシストキャラを{String:1}人、パッシブスキルを{String:2}回強化しよう"
+  },
+  {
+    "MissionCondition": 29,
+    "Text": "バトルキャラを{String:1}人、スペシャルスキルを{String:2}回強化しよう"
+  },
+  {
+    "MissionCondition": 30,
+    "Text": "マスコットを{String:1}体、レベル{String:2}にしよう"
+  },
+  {
+    "MissionCondition": 31,
+    "Text": "バトルキャラを{String:1}人、スキルを{String:2}回強化しよう"
+  },
+  {
+    "MissionCondition": 32,
+    "Text": "アシストキャラを{String:1}人、スキルを{String:2}回強化しよう"
+  },
+  {
+    "MissionCondition": 33,
+    "Text": "バトルキャラを{String:1}人、好感度{String:2}にしよう"
+  },
+  {
+    "MissionCondition": 34,
+    "Text": "アシストキャラを{String:1}人、好感度{String:2}にしよう"
+  },
+  {
+    "MissionCondition": 35,
+    "Text": "バトルキャラを{String:1}人、限界突破を{String:2}回行おう"
+  },
+  {
+    "MissionCondition": 36,
+    "Text": "アシストキャラを{String:1}人、限界突破を{String:2}回行おう"
+  },
+  {
+    "MissionCondition": 37,
+    "Text": "★1キャラ1人の限界突破を{String:1}回しよう"
+  },
+  {
+    "MissionCondition": 38,
+    "Text": "★2キャラ1人の限界突破を{String:1}回しよう"
+  },
+  {
+    "MissionCondition": 39,
+    "Text": "★3キャラ1人の限界突破を{String:1}回しよう"
+  },
+  {
+    "MissionCondition": 40,
+    "Text": "バトルキャラを{String:1}人、レベル上限解放を{String:2}回行おう"
+  },
+  {
+    "MissionCondition": 41,
+    "Text": "アシストキャラを{String:1}人、レベル上限解放を{String:2}回行おう"
+  },
+  {
+    "MissionCondition": 42,
+    "Text": "{QuestName:1,クエスト}を{String:2}回クリアしよう"
+  },
+  {
+    "MissionCondition": 43,
+    "Text": "{QuestName:1}で最高ダメージ{String:2}以上を達成しよう"
+  },
+  {
+    "MissionCondition": 44,
+    "Text": "{QuestName:1}で最高討伐数{String:2}以上を達成しよう"
+  },
+  {
+    "MissionCondition": 45,
+    "Text": "{QuestName:1}でボス討伐数{String:2}以上を達成しよう"
+  },
+  {
+    "MissionCondition": 46,
+    "Text": "{ShopName:1}で{String:2}回以上交換しよう"
+  },
+  {
+    "MissionCondition": 47,
+    "Text": "{QuestType:1}に{String:2}回挑戦しよう"
+  },
+  {
+    "MissionCondition": 48,
+    "Text": "タウンのチケットカウンターで{String:1}回受け取ろう"
+  },
+  {
+    "MissionCondition": 49,
+    "Text": "錬成を{String:1}回行おう"
+  },
+  {
+    "MissionCondition": 50,
+    "Text": "{Nickname:1} {ItemName:1}\nの好感度を{String:2}にしよう"
+  },
+  {
+    "MissionCondition": 51,
+    "Text": "{Nickname:1} {ItemName:1}\nの好感度を{String:2}にしよう"
+  },
+  {
+    "MissionCondition": 52,
+    "Text": "チーム戦力を{String:1}以上にしよう"
+  },
+  {
+    "MissionCondition": 53,
+    "Text": "バトルキャラを{String:1}人獲得しよう"
+  },
+  {
+    "MissionCondition": 54,
+    "Text": "アシストキャラを{String:1}人獲得しよう"
+  },
+  {
+    "MissionCondition": 55,
+    "Text": "バトルキャラを{String:1}人超越しよう"
+  },
+  {
+    "MissionCondition": 56,
+    "Text": "アシストキャラを{String:1}人超越しよう"
+  },
+  {
+    "MissionCondition": 57,
+    "Text": "バトルキャラ1人を超越{String:1}にしよう"
+  },
+  {
+    "MissionCondition": 58,
+    "Text": "アシストキャラ1人を超越{String:1}にしよう"
+  },
+  {
+    "MissionCondition": 59,
+    "Text": "★1キャラ1人を超越{String:1}にしよう"
+  },
+  {
+    "MissionCondition": 60,
+    "Text": "★2キャラ1人を超越{String:1}にしよう"
+  },
+  {
+    "MissionCondition": 61,
+    "Text": "★3キャラ1人を超越{String:1}にしよう"
+  },
+  {
+    "MissionCondition": 62,
+    "Text": "{ChapterName:1}{QuestDifficultType:2,\"\"}のクエストでS評価を{String:3}個獲得しよう"
+  },
+  {
+    "MissionCondition": 63,
+    "Text": "アイコンフレームを変更しよう"
+  },
+  {
+    "MissionCondition": 64,
+    "Text": "称号を変更しよう"
+  },
+  {
+    "MissionCondition": 65,
+    "Text": "{String:1}人をフォローしよう"
+  },
+  {
+    "MissionCondition": 66,
+    "Text": "他ユーザーのマイハウスで{String:1}回「いいね」しよう"
+  },
+  {
+    "MissionCondition": 67,
+    "Text": "{CharacterSeriesName:1,シリーズ未登録}のバトルキャラを{String:2}人獲得しよう"
+  },
+  {
+    "MissionCondition": 68,
+    "Text": "{CharacterSeriesName:1,シリーズ未登録}のアシストキャラを{String:2}人獲得しよう"
+  },
+  {
+    "MissionCondition": 69,
+    "Text": "{CharacterSeriesName:1,シリーズ未登録}のキャラを{String:2}人獲得しよう"
+  },
+  {
+    "MissionCondition": 70,
+    "Text": "祝祭の加護を編成しよう"
+  },
+  {
+    "MissionCondition": 71,
+    "Text": "VIPグレードを {String:1} 以上にしよう"
+  },
+  {
+    "MissionCondition": 72,
+    "Text": "入場券を{String:1}枚使おう"
+  },
+  {
+    "MissionCondition": 73,
+    "Text": "{ItemName:1}を{String:2}枚使おう"
+  },
+  {
+    "MissionCondition": 74,
+    "Text": "プロフィールアイコンを変更しよう"
+  },
+  {
+    "MissionCondition": 75,
+    "Text": "ドッペルファンタジーで{String:1}回勝利しよう"
+  },
+  {
+    "MissionCondition": 76,
+    "Text": "ドッペルファンタジーの{String:2}に昇格しよう"
+  },
+  {
+    "MissionCondition": 77,
+    "Text": "{QuestSetName:1,クエスト}を{String:2}回クリアしよう"
+  },
+  {
+    "MissionCondition": 78,
+    "Text": "{QuestSetName:1,クエスト}に{String:2}回挑戦しよう"
+  }
+]

@@ -1,0 +1,2747 @@
+[
+  {
+    "SceneEventId": 100101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100102,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 25,
+    "EventValue": 101,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_01"
+  },
+  {
+    "SceneEventId": 100102,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100103,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100102,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 9,
+    "EventValue": 10000001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100103,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100201,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100103,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 24,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_battle_00_01"
+  },
+  {
+    "SceneEventId": 100103,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_02"
+  },
+  {
+    "SceneEventId": 100201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 23,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "tutorial_gacha"
+  },
+  {
+    "SceneEventId": 100201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100301,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 5,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_gacha_00_01"
+  },
+  {
+    "SceneEventId": 100301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tyutoriaru_gatya_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 100301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tyutoriaru_gatya_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 100301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100401,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tyutoriaru_gatya_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 100401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100601,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 7,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100600,
+    "No": 1,
+    "Platform": 3,
+    "EventType": 20,
+    "EventValue": 100701,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100600,
+    "No": 2,
+    "Platform": 3,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_03_H"
+  },
+  {
+    "SceneEventId": 100600,
+    "No": 3,
+    "Platform": 2,
+    "EventType": 20,
+    "EventValue": 100801,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100600,
+    "No": 4,
+    "Platform": 2,
+    "EventType": 7,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100601,
+    "No": 1,
+    "Platform": 3,
+    "EventType": 20,
+    "EventValue": 100602,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100601,
+    "No": 2,
+    "Platform": 2,
+    "EventType": 20,
+    "EventValue": 100701,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/dousen_tyutoriaru_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 100601,
+    "No": 5,
+    "Platform": 3,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_03"
+  },
+  {
+    "SceneEventId": 100601,
+    "No": 6,
+    "Platform": 2,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_03_g"
+  },
+  {
+    "SceneEventId": 100602,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100701,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100602,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_00_03_H"
+  },
+  {
+    "SceneEventId": 100701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100801,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100701,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 7,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100801,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 100901,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100801,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/taungamen_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 100801,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/taungamen_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 100801,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 11,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100901,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 100901,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/taungamen_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 100901,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/taungamen_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 100901,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 12,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101001,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101101,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101001,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 101001,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 101001,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 17,
+    "EventValue": 11001001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101201,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 101101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 101101,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 14,
+    "EventValue": 11001001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_5"
+  },
+  {
+    "SceneEventId": 101201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_6"
+  },
+  {
+    "SceneEventId": 101201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101301,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101201,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 16,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101302,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_7"
+  },
+  {
+    "SceneEventId": 101301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 25,
+    "EventValue": 101,
+    "EventValue2": 100001,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101301,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 19,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101302,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 26,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "after-auto-deck"
+  },
+  {
+    "SceneEventId": 101302,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_8"
+  },
+  {
+    "SceneEventId": 101302,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101303,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101302,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_9"
+  },
+  {
+    "SceneEventId": 101302,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 12,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101303,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101401,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101501,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyougamen_tutorial_event_10"
+  },
+  {
+    "SceneEventId": 101401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_01_01"
+  },
+  {
+    "SceneEventId": 101501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101502,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 9,
+    "EventValue": 11001001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101502,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101601,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101602,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101601,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/rizarutogamen_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 101601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/rizarutogamen_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 101601,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 12,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101602,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101701,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101602,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 17,
+    "EventValue": 11001002,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101801,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101701,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syutsugekimaedaiarogu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 101701,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syutsugekimaedaiarogu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 101701,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 15,
+    "EventValue": 11001002,
+    "EventValue2": 2,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101802,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/asisutohenkou_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 26,
+    "EventValue": 173002005,
+    "EventValue2": 0,
+    "Action": "after-select-assist"
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 25,
+    "EventValue": 101,
+    "EventValue2": 100002,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/asisutohenkou_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 101801,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 12,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101802,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101901,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101901,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102001,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 101901,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syutsugekimaedaiarogu_nikaime_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 101901,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 4,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Novel/Script/Quest/quest_01_02"
+  },
+  {
+    "SceneEventId": 102001,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102002,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102001,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 9,
+    "EventValue": 11001002,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102002,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102101,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102301,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/rizarutogamen_nikaime_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 102101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/rizarutogamen_nikaime_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 102101,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 6,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102302,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezento_homugamen_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 102301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezento_homugamen_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 102301,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 18,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezentobokkusu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezentobokkusu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 26,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "get-present-box"
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezentobokkusu_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 21,
+    "EventValue": 102303,
+    "EventValue2": 1105,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102302,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 19,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102303,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purezentobokkusu_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 102303,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 21,
+    "EventValue": 102304,
+    "EventValue2": 1101,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102304,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/homugamen_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 102304,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 22,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 102304,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 26,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "tutorial-complete"
+  },
+  {
+    "SceneEventId": 109001,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 101602,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 109001,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 25,
+    "EventValue": 101,
+    "EventValue2": 100001,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 109001,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 12,
+    "EventValue": 1,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 109002,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 20,
+    "EventValue": 102301,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 109002,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 25,
+    "EventValue": 101,
+    "EventValue2": 100002,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 109002,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 6,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": ""
+  },
+  {
+    "SceneEventId": 110201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sakuru_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 110201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sakuru_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 110201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sakuru_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 110301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syojihin_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 110301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syojihin_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 110301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syojihin_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 110401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purofiru_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 110401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purofiru_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 110401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/purofiru_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 110601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/CircleHouse_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 110601,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/CircleHouse_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 110601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/CircleHouse_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 110601,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/CircleHouse_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 110601,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/CircleHouse_tutorial_event_5"
+  },
+  {
+    "SceneEventId": 120201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Reinforce_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 120201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Reinforce_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 120201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Reinforce_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 120301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tua_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 120301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tua_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 120301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tua_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 120401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/charenji_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 120401,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/charenji_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 120501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_fifth_battle_1_adv"
+  },
+  {
+    "SceneEventId": 120501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_fifth_battle_2_nav"
+  },
+  {
+    "SceneEventId": 120501,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_fifth_battle_3_adv"
+  },
+  {
+    "SceneEventId": 120601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_eighth_battle_1_adv"
+  },
+  {
+    "SceneEventId": 120601,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_eighth_battle_2_nav"
+  },
+  {
+    "SceneEventId": 120601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_eighth_battle_3_adv"
+  },
+  {
+    "SceneEventId": 120701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_23rd_battle_1_nav"
+  },
+  {
+    "SceneEventId": 120701,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_one_23rd_battle_2_adv"
+  },
+  {
+    "SceneEventId": 121401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/issyoukuriaji_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 123101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Raid_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 123101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Raid_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 123101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_Raid_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 123201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_MultiRaid_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 123201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_MultiRaid_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 123201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/Quest_MultiRaid_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 124301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_ticktock_1_adv"
+  },
+  {
+    "SceneEventId": 124301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_ticktock_2_nav"
+  },
+  {
+    "SceneEventId": 124301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_ticktock_3_adv"
+  },
+  {
+    "SceneEventId": 124401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_trouble_crisis_1_adv"
+  },
+  {
+    "SceneEventId": 124401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_trouble_crisis_2_nav"
+  },
+  {
+    "SceneEventId": 124401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_trouble_crisis_3_adv"
+  },
+  {
+    "SceneEventId": 124501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_pvp_1_adv"
+  },
+  {
+    "SceneEventId": 124501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_pvp_2_nav"
+  },
+  {
+    "SceneEventId": 124501,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_pvp_3_adv"
+  },
+  {
+    "SceneEventId": 124601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_clock_chase_1_adv"
+  },
+  {
+    "SceneEventId": 124601,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_clock_chase_2_nav"
+  },
+  {
+    "SceneEventId": 124601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_clock_chase_3_adv"
+  },
+  {
+    "SceneEventId": 131101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/maihausu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 131101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/maihausu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 131101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/maihausu_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 131101,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/maihausu_tutorial_event_4"
+  },
+  {
+    "SceneEventId": 132101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/daitosyokan_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 132101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/daitosyokan_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 132101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/daitosyokan_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 133101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syukusainotokeitou_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 133101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syukusainotokeitou_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 133101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syukusainotokeitou_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 134101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sutanpurarii_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 134101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sutanpurarii_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 134101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sutanpurarii_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 135101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/chikettokaunta_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 135101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/chikettokaunta_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 135101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/chikettokaunta_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 136101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_expedition_1_adv"
+  },
+  {
+    "SceneEventId": 136101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_expedition_2_nav"
+  },
+  {
+    "SceneEventId": 136101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_expedition_3_adv"
+  },
+  {
+    "SceneEventId": 137101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/rensei_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 141101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 141101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 141101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 142101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/masukottosyokai_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 142201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/masukottogenkaitoppa_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 142301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/masukottoreberueighty_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 142401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/masukottokoukahenkou_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 142501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/arenjikekkadaiarogu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 142501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/arenjikekkadaiarogu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 142501,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/arenjikekkadaiarogu_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 143101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 143101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 143101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/koukandotyutoriaru_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 144101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sukirukyouka_daiarogu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 144101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sukirukyouka_daiarogu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 144101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/sukirukyouka_daiarogu_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 145101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/jougenkaihou_daiarogu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 145101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/jougenkaihou_daiarogu_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 170101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_vip"
+  },
+  {
+    "SceneEventId": 170201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_BeginnerMission"
+  },
+  {
+    "SceneEventId": 170301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_SeasonPass"
+  },
+  {
+    "SceneEventId": 170401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_treasure_mission_1_adv"
+  },
+  {
+    "SceneEventId": 170401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_treasure_mission_2_nav"
+  },
+  {
+    "SceneEventId": 170401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_treasure_mission_3_adv"
+  },
+  {
+    "SceneEventId": 170501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_halfanniversary_mission_1_adv"
+  },
+  {
+    "SceneEventId": 170501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_halfanniversary_mission_2_nav"
+  },
+  {
+    "SceneEventId": 170501,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_halfanniversary_mission_3_adv"
+  },
+  {
+    "SceneEventId": 170601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_iosrelease_mission_1_adv"
+  },
+  {
+    "SceneEventId": 170601,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_iosrelease_mission_2_nav"
+  },
+  {
+    "SceneEventId": 170601,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_iosrelease_mission_3_adv"
+  },
+  {
+    "SceneEventId": 170701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_silverweek_mission_1_adv"
+  },
+  {
+    "SceneEventId": 170701,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_silverweek_mission_2_nav"
+  },
+  {
+    "SceneEventId": 170701,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_silverweek_mission_3_adv"
+  },
+  {
+    "SceneEventId": 180101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/syopputoppu_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 190101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_battle_top_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 190101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_battle_top_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 190101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_battle_top_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 190201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_coop_battle_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 190201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_coop_battle_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 190201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_coop_battle_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 190301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_first_half_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 190301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_first_half_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 190301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_first_half_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 190401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_tutorial_event_1"
+  },
+  {
+    "SceneEventId": 190401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_tutorial_event_2"
+  },
+  {
+    "SceneEventId": 190401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/circle_record_tutorial_event_3"
+  },
+  {
+    "SceneEventId": 500001,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_first_1_adv"
+  },
+  {
+    "SceneEventId": 500101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_stamprally_1_adv"
+  },
+  {
+    "SceneEventId": 501101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_1_adv"
+  },
+  {
+    "SceneEventId": 501101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_2_nav"
+  },
+  {
+    "SceneEventId": 501101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_3_adv"
+  },
+  {
+    "SceneEventId": 501101,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_4_nav"
+  },
+  {
+    "SceneEventId": 501101,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_5_adv"
+  },
+  {
+    "SceneEventId": 501301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_battle_1_adv"
+  },
+  {
+    "SceneEventId": 501301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_battle_2_nav"
+  },
+  {
+    "SceneEventId": 501301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_side_story_battle_3_adv"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_1_adv"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_2_nav"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_3_adv"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_4_nav"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_5_adv"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_6_nav"
+  },
+  {
+    "SceneEventId": 501401,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap4_7_adv"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_1_adv"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_2_nav"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_3_adv"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_4_nav"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_5_adv"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_6_nav"
+  },
+  {
+    "SceneEventId": 501701,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_season_7_adv"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_1_adv"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_2_nav"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_3_adv"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_4_nav"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_5_adv"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_6_nav"
+  },
+  {
+    "SceneEventId": 501801,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_unitia_side_story_7_adv"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_1_adv"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_2_nav"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_3_adv"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_4_nav"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_5_adv"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_6_nav"
+  },
+  {
+    "SceneEventId": 501901,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap5_7_adv"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_1_adv"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_2_nav"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_3_adv"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_4_nav"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_5_adv"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_6_nav"
+  },
+  {
+    "SceneEventId": 502101,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_common_7_adv"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_1_adv"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_2_nav"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_3_adv"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_4_nav"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_5_adv"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_6_nav"
+  },
+  {
+    "SceneEventId": 502201,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_7_adv"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_1_adv"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_2_nav"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_3_adv"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_4_nav"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_5_adv"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_6_nav"
+  },
+  {
+    "SceneEventId": 502301,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_7_adv"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_1_adv"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_2_nav"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_3_adv"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_4_nav"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_5_adv"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_6_nav"
+  },
+  {
+    "SceneEventId": 502401,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_raid_solo_7_adv"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_1_adv"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 2,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_2_nav"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 3,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_3_adv"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 4,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_4_nav"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 5,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_5_adv"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 6,
+    "Platform": 1,
+    "EventType": 2,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_6_nav"
+  },
+  {
+    "SceneEventId": 502501,
+    "No": 7,
+    "Platform": 1,
+    "EventType": 1,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "Common/Tutorial/tutorial_event_story_chap6_7_adv"
+  },
+  {
+    "SceneEventId": 502601,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_Minigame01"
+  },
+  {
+    "SceneEventId": 502701,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_Minigame02"
+  },
+  {
+    "SceneEventId": 502801,
+    "No": 1,
+    "Platform": 1,
+    "EventType": 3,
+    "EventValue": 0,
+    "EventValue2": 0,
+    "Action": "UI/SubTutorial/SubTutorial_Minigame03"
+  }
+]

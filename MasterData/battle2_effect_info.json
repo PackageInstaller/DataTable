@@ -1,0 +1,51 @@
+[
+  {
+    "EffectType": 1001,
+    "IconPath": "UI/SkillIcon/Defence_Taunt",
+    "Category": 1,
+    "Label": "ターゲット集中",
+    "Description": "敵からの攻撃をかばう"
+  },
+  {
+    "EffectType": 1002,
+    "IconPath": "UI/SkillIcon/Buff_Barrier",
+    "Category": 1,
+    "Label": "HPバリア",
+    "Description": "ダメージを肩代わりする"
+  },
+  {
+    "EffectType": 1005,
+    "IconPath": "UI/SkillIcon/StatuDebuff_ATK",
+    "Category": 2,
+    "Label": "デバフ",
+    "Description": "デバフ"
+  },
+  {
+    "EffectType": 1006,
+    "IconPath": "UI/SkillIcon/StatusBuff_ATK",
+    "Category": 1,
+    "Label": "バフ",
+    "Description": "バフ"
+  },
+  {
+    "EffectType": 1007,
+    "IconPath": "UI/SkillIcon/Buff_Barrier",
+    "Category": 1,
+    "Label": "デバフバリア",
+    "Description": "デバフを無効化する"
+  },
+  {
+    "EffectType": 1008,
+    "IconPath": "UI/SkillIcon/StatusBuff_ATK",
+    "Category": 3,
+    "Label": "ポジティブ",
+    "Description": "ポジティブ"
+  },
+  {
+    "EffectType": 1010,
+    "IconPath": "UI/SkillIcon/StatuDebuff_ATK",
+    "Category": 4,
+    "Label": "ネガティブ",
+    "Description": "ネガティブ"
+  }
+]

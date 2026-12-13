@@ -1,0 +1,38 @@
+[
+  {
+    "MiniGameId": 1,
+    "MiniGameType": 1,
+    "ParameterId": 1,
+    "PlayBackgroundAssetKey": "Novel/Background/bg_majonoyakata/bg_majonoyakata_yoru",
+    "PlayBackgroundPrefabKey": "Quest/Background/chapter6/expert_bg",
+    "PlayBackgroundPrefabOffsetY": -1.7999999523162842,
+    "PlayBackgroundPrefabBrightnessPermille": 450,
+    "PlayGroundRaiseY": 0.0,
+    "PlayBgmCueName": "bgm_scenario_0033",
+    "ResultBgmCueName": "bgm_battle_win"
+  },
+  {
+    "MiniGameId": 2,
+    "MiniGameType": 2,
+    "ParameterId": 2,
+    "PlayBackgroundAssetKey": "Novel/Background/bg_majonoyakata/bg_majonoyakata_yoru",
+    "PlayBackgroundPrefabKey": "Quest/Background/chapter3/normal_bg",
+    "PlayBackgroundPrefabOffsetY": -0.20000000298023224,
+    "PlayBackgroundPrefabBrightnessPermille": 700,
+    "PlayGroundRaiseY": 0.25,
+    "PlayBgmCueName": "bgm_evt_battle2",
+    "ResultBgmCueName": "bgm_battle_win"
+  },
+  {
+    "MiniGameId": 3,
+    "MiniGameType": 1,
+    "ParameterId": 1,
+    "PlayBackgroundAssetKey": "Novel/Background/bg_atorakushommae/bg_atorakushommae_kurisumasu_yoru",
+    "PlayBackgroundPrefabKey": "Quest/Background/chapter6/expert_bg",
+    "PlayBackgroundPrefabOffsetY": -1.7999999523162842,
+    "PlayBackgroundPrefabBrightnessPermille": 450,
+    "PlayGroundRaiseY": 0.0,
+    "PlayBgmCueName": "bgm_scenario_0033",
+    "ResultBgmCueName": "bgm_battle_win"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "SurveyId": 1,
+    "QuestionNo": 1,
+    "QuestionType": 3,
+    "QuestionText": "直近のイベントを振り返って、以下の項目それぞれの満足度をお答えください。",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 2,
+    "QuestionType": 3,
+    "QuestionText": "キャラクターについて、以下の項目それぞれの満足度をお答えください。",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 3,
+    "QuestionType": 3,
+    "QuestionText": "編成やバトルについて、以下の項目それぞれの満足度をお答えください。",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 4,
+    "QuestionType": 1,
+    "QuestionText": "あなたが現在このゲームを遊び続けている理由を、最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 5,
+    "QuestionType": 0,
+    "QuestionText": "始めた頃、または一番熱中していた頃と比べて、今の楽しさはどう変化していますか？",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 6,
+    "QuestionType": 1,
+    "QuestionText": "楽しさが下がった理由として、近いものを最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 7,
+    "QuestionType": 0,
+    "QuestionText": "「遊びたいのに、十分に遊べない」と感じることはありますか？",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 8,
+    "QuestionType": 1,
+    "QuestionText": "どのような理由で「十分に遊べない」と感じますか？最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 9,
+    "QuestionType": 0,
+    "QuestionText": "現在のコンテンツ量について、どのように感じていますか？",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 10,
+    "QuestionType": 0,
+    "QuestionText": "現在の更新頻度について、どのように感じていますか？",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 11,
+    "QuestionType": 1,
+    "QuestionText": "今後、特に増えてほしいものを最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 12,
+    "QuestionType": 0,
+    "QuestionText": "キャラクターを育成した時に、「強くなった」と実感できていますか？",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 13,
+    "QuestionType": 1,
+    "QuestionText": "強さを実感したい、または発揮したい場面を最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 14,
+    "QuestionType": 1,
+    "QuestionText": "あなたが「課金してもよい」と感じやすいのは、どのような時ですか？最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 15,
+    "QuestionType": 1,
+    "QuestionText": "課金しようとして迷った、またはやめたことがある理由として近いものを最大3つまで選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 1,
+    "MaxSelectCount": 3,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 16,
+    "QuestionType": 0,
+    "QuestionText": "1日の平均プレイ時間を選んでください。",
+    "IsRequired": true,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 0
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 17,
+    "QuestionType": 4,
+    "QuestionText": "今後「これがあればもっと遊びたくなる」「これなら課金したくなる」と思うものがあれば、自由にご記入ください。",
+    "IsRequired": false,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 1000
+  },
+  {
+    "SurveyId": 1,
+    "QuestionNo": 18,
+    "QuestionType": 4,
+    "QuestionText": "その他、テクロノスへのご意見・改善してほしい点はございましたらご記入ください。",
+    "IsRequired": false,
+    "MinSelectCount": 0,
+    "MaxSelectCount": 0,
+    "MaxTextLength": 1000
+  }
+]

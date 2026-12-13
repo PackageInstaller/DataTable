@@ -1,0 +1,272 @@
+[
+  {
+    "MatchSlotGroupId": 1,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1600,
+    "ThreatMaxOffset": 3000,
+    "PowerRateMin": 0,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 1,
+    "SlotKey": 1,
+    "ThreatMinOffset": 600,
+    "ThreatMaxOffset": 1500,
+    "PowerRateMin": 0,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 1,
+    "SlotKey": 2,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 0,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 1,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 0,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 1,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 0,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 2,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1400,
+    "ThreatMaxOffset": 1600,
+    "PowerRateMin": 110,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 2,
+    "SlotKey": 1,
+    "ThreatMinOffset": 500,
+    "ThreatMaxOffset": 1400,
+    "PowerRateMin": 100,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 2,
+    "SlotKey": 2,
+    "ThreatMinOffset": 0,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 95,
+    "PowerRateMax": 100,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 2,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 0,
+    "PowerRateMin": 85,
+    "PowerRateMax": 95,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 2,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 75,
+    "PowerRateMax": 85,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 3,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1400,
+    "ThreatMaxOffset": 1600,
+    "PowerRateMin": 110,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 3,
+    "SlotKey": 1,
+    "ThreatMinOffset": 500,
+    "ThreatMaxOffset": 1400,
+    "PowerRateMin": 100,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 3,
+    "SlotKey": 2,
+    "ThreatMinOffset": 0,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 95,
+    "PowerRateMax": 100,
+    "StatusDownRate": 5
+  },
+  {
+    "MatchSlotGroupId": 3,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 0,
+    "PowerRateMin": 85,
+    "PowerRateMax": 95,
+    "StatusDownRate": 10
+  },
+  {
+    "MatchSlotGroupId": 3,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 75,
+    "PowerRateMax": 85,
+    "StatusDownRate": 20
+  },
+  {
+    "MatchSlotGroupId": 4,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1400,
+    "ThreatMaxOffset": 1600,
+    "PowerRateMin": 110,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 4,
+    "SlotKey": 1,
+    "ThreatMinOffset": 500,
+    "ThreatMaxOffset": 1400,
+    "PowerRateMin": 100,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 4,
+    "SlotKey": 2,
+    "ThreatMinOffset": 0,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 95,
+    "PowerRateMax": 100,
+    "StatusDownRate": 5
+  },
+  {
+    "MatchSlotGroupId": 4,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 0,
+    "PowerRateMin": 85,
+    "PowerRateMax": 95,
+    "StatusDownRate": 10
+  },
+  {
+    "MatchSlotGroupId": 4,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 75,
+    "PowerRateMax": 85,
+    "StatusDownRate": 20
+  },
+  {
+    "MatchSlotGroupId": 5,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1400,
+    "ThreatMaxOffset": 1600,
+    "PowerRateMin": 110,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 5,
+    "SlotKey": 1,
+    "ThreatMinOffset": 500,
+    "ThreatMaxOffset": 1400,
+    "PowerRateMin": 100,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 5,
+    "SlotKey": 2,
+    "ThreatMinOffset": 0,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 95,
+    "PowerRateMax": 100,
+    "StatusDownRate": 5
+  },
+  {
+    "MatchSlotGroupId": 5,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 0,
+    "PowerRateMin": 85,
+    "PowerRateMax": 95,
+    "StatusDownRate": 10
+  },
+  {
+    "MatchSlotGroupId": 5,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 75,
+    "PowerRateMax": 85,
+    "StatusDownRate": 20
+  },
+  {
+    "MatchSlotGroupId": 6,
+    "SlotKey": 0,
+    "ThreatMinOffset": 1400,
+    "ThreatMaxOffset": 1600,
+    "PowerRateMin": 110,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 6,
+    "SlotKey": 1,
+    "ThreatMinOffset": 500,
+    "ThreatMaxOffset": 1400,
+    "PowerRateMin": 100,
+    "PowerRateMax": 0,
+    "StatusDownRate": 0
+  },
+  {
+    "MatchSlotGroupId": 6,
+    "SlotKey": 2,
+    "ThreatMinOffset": 0,
+    "ThreatMaxOffset": 500,
+    "PowerRateMin": 95,
+    "PowerRateMax": 100,
+    "StatusDownRate": 5
+  },
+  {
+    "MatchSlotGroupId": 6,
+    "SlotKey": 3,
+    "ThreatMinOffset": -500,
+    "ThreatMaxOffset": 0,
+    "PowerRateMin": 85,
+    "PowerRateMax": 95,
+    "StatusDownRate": 10
+  },
+  {
+    "MatchSlotGroupId": 6,
+    "SlotKey": 4,
+    "ThreatMinOffset": -1500,
+    "ThreatMaxOffset": -500,
+    "PowerRateMin": 75,
+    "PowerRateMax": 85,
+    "StatusDownRate": 20
+  }
+]

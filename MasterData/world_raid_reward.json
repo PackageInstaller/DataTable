@@ -1,0 +1,92 @@
+[
+  {
+    "EventId": 9000,
+    "Type": 0,
+    "Group": 1,
+    "TypeMinRange": 1,
+    "TypeMaxRange": 100,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 10
+  },
+  {
+    "EventId": 9000,
+    "Type": 0,
+    "Group": 1,
+    "TypeMinRange": 1,
+    "TypeMaxRange": 100,
+    "SlotNo": 2,
+    "ItemId": 130201001,
+    "Amount": 3
+  },
+  {
+    "EventId": 9000,
+    "Type": 0,
+    "Group": 2,
+    "TypeMinRange": 101,
+    "TypeMaxRange": 0,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 10
+  },
+  {
+    "EventId": 9000,
+    "Type": 1,
+    "Group": 1,
+    "TypeMinRange": 1,
+    "TypeMaxRange": 3,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 100
+  },
+  {
+    "EventId": 9000,
+    "Type": 1,
+    "Group": 2,
+    "TypeMinRange": 4,
+    "TypeMaxRange": 1000,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 10
+  },
+  {
+    "EventId": 9000,
+    "Type": 1,
+    "Group": 3,
+    "TypeMinRange": 1001,
+    "TypeMaxRange": 0,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 1
+  },
+  {
+    "EventId": 9000,
+    "Type": 2,
+    "Group": 1,
+    "TypeMinRange": 1,
+    "TypeMaxRange": 3,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 200
+  },
+  {
+    "EventId": 9000,
+    "Type": 2,
+    "Group": 2,
+    "TypeMinRange": 4,
+    "TypeMaxRange": 1000,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 13
+  },
+  {
+    "EventId": 9000,
+    "Type": 2,
+    "Group": 3,
+    "TypeMinRange": 1001,
+    "TypeMaxRange": 0,
+    "SlotNo": 1,
+    "ItemId": 110015001,
+    "Amount": 2
+  }
+]

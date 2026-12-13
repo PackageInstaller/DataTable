@@ -1,0 +1,759 @@
+[
+  {
+    "ExpeditionId": 10000001,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Support"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000002,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Support"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000003,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Support"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000004,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Support"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000101,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Heal"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000102,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Heal"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000103,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Heal"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000104,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Heal"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000201,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Break"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000202,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Break"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000203,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Break"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000204,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Break"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000301,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Powerful"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000302,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Powerful"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000303,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Powerful"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000304,
+    "Conditions": [
+      {
+        "Type": 2,
+        "Value": "Powerful"
+      },
+      {
+        "Type": 2,
+        "Value": "Trick"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000401,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Flower"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000402,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Flower"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000403,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Flower"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000404,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Flower"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000405,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000406,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000407,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000408,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000409,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000410,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000411,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000412,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000413,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000414,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000415,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000416,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000417,
+    "Conditions": [
+      {
+        "Type": 5,
+        "Value": "1"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000418,
+    "Conditions": [
+      {
+        "Type": 5,
+        "Value": "3"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000419,
+    "Conditions": [
+      {
+        "Type": 5,
+        "Value": "5"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000501,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000502,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000503,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000504,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Moon"
+      },
+      {
+        "Type": 1,
+        "Value": "Space"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000505,
+    "Conditions": [
+      {
+        "Type": 4,
+        "Value": "3"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      },
+      {
+        "Type": 5,
+        "Value": "2"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000506,
+    "Conditions": [
+      {
+        "Type": 4,
+        "Value": "3"
+      },
+      {
+        "Type": 3,
+        "Value": "80"
+      },
+      {
+        "Type": 5,
+        "Value": "3"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000601,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000602,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000603,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000604,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Sun"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000701,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "40"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000702,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "50"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000703,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "60"
+      }
+    ]
+  },
+  {
+    "ExpeditionId": 10000704,
+    "Conditions": [
+      {
+        "Type": 1,
+        "Value": "Snow"
+      },
+      {
+        "Type": 1,
+        "Value": "Star"
+      },
+      {
+        "Type": 3,
+        "Value": "70"
+      }
+    ]
+  }
+]

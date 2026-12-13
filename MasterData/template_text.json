@@ -1,0 +1,682 @@
+[
+  {
+    "TemplateCondition": 0,
+    "Text": "上位{String:1}位までは順位を表示し、それ以降は全体に対する割合（TOP％）で表示されます。"
+  },
+  {
+    "TemplateCondition": 1,
+    "Text": "投票券を集めよう！投票は8月17日から開始予定です。"
+  },
+  {
+    "TemplateCondition": 2,
+    "Text": "あと<color=#ff7e0b><size=42>{String:1}</size></color>タイム短縮で<br>報酬を獲得！"
+  },
+  {
+    "TemplateCondition": 3,
+    "Text": "開催期間外です"
+  },
+  {
+    "TemplateCondition": 4,
+    "Text": "クロックチェイス"
+  },
+  {
+    "TemplateCondition": 5,
+    "Text": "この発言を削除しますか？"
+  },
+  {
+    "TemplateCondition": 6,
+    "Text": "前回のバトルが正常に終了しませんでした。\n途中終了や通信エラーの許容上限に達しています。\n\n許容上限に達した状態で\nバトルが正常に終了しなかった場合\n挑戦回数を<color=#ff2424>1回分消費</color>します。"
+  },
+  {
+    "TemplateCondition": 7,
+    "Text": "前回のバトルが正常に終了しませんでした。\n今回は挑戦回数を消費していません。\n今回の含め、あと<color=#ff2424>{String:1}回</color>\n途中終了や通信エラーが発生すると\n<color=#ff2424>挑戦回数が消費されます</color>のでご注意ください。"
+  },
+  {
+    "TemplateCondition": 8,
+    "Text": "上位{String:1}位までは順位を表示し、それ以降は全体に対する割合（TOP％）で表示されます。"
+  },
+  {
+    "TemplateCondition": 9,
+    "Text": "{String:1}位"
+  },
+  {
+    "TemplateCondition": 10,
+    "Text": "-"
+  },
+  {
+    "TemplateCondition": 11,
+    "Text": "TOP{String:1}%"
+  },
+  {
+    "TemplateCondition": 12,
+    "Text": "前回参加したシーズンの結果に応じて、今シーズンは{String:1}からのスタートです！"
+  },
+  {
+    "TemplateCondition": 13,
+    "Text": "開催中のハーフアニバーサリーミッションが見つかりません。"
+  },
+  {
+    "TemplateCondition": 14,
+    "Text": "{String:1}の有効期限が切れたため\n{String:2}Ptを{String:3}に変換しました。"
+  },
+  {
+    "TemplateCondition": 15,
+    "Text": "アイテムによる限界突破の回数上限に達しました。\nこれ以上アイテムを使用して限界突破はできません。"
+  },
+  {
+    "TemplateCondition": 16,
+    "Text": "アイテムで限界突破できる回数　あと<color=#ff2424>{String:1}回</color>"
+  },
+  {
+    "TemplateCondition": 17,
+    "Text": "＊回数がなくなるとアイテムを使用して限界突破できなくなります。"
+  },
+  {
+    "TemplateCondition": 18,
+    "Text": "まとめて開封できるアイテムがありません。"
+  },
+  {
+    "TemplateCondition": 19,
+    "Text": "アイテムが足りません"
+  },
+  {
+    "TemplateCondition": 20,
+    "Text": "入力されたルームIDが有効期限切です。\n再度ルームIDを確認して、もう一度お試しください。"
+  },
+  {
+    "TemplateCondition": 21,
+    "Text": "入力されたルームIDは上限人数に達しました。\n新しくルームを作成してください。"
+  },
+  {
+    "TemplateCondition": 22,
+    "Text": "入力されたルームIDが正しくありません。\n再度ご確認の上、正しく入力してください。"
+  },
+  {
+    "TemplateCondition": 23,
+    "Text": "初回報酬"
+  },
+  {
+    "TemplateCondition": 24,
+    "Text": "獲得済"
+  },
+  {
+    "TemplateCondition": 25,
+    "Text": "すでにアンケートは回答済みです。\nご参加いただきありがとうございます！"
+  },
+  {
+    "TemplateCondition": 26,
+    "Text": "<color=#ff2424>「必須」</color>と表示された設問は、すべてご回答ください。\n回答を送信すると、回答報酬をプレゼントボックスへお送りします。"
+  },
+  {
+    "TemplateCondition": 27,
+    "Text": "回答内容は端末に保存され、次回再開できます。\nアンケート回答画面を閉じますか？"
+  },
+  {
+    "TemplateCondition": 28,
+    "Text": "確認"
+  },
+  {
+    "TemplateCondition": 29,
+    "Text": "アンケート完了"
+  },
+  {
+    "TemplateCondition": 30,
+    "Text": "通信エラーが発生しました。\n通信環境をご確認のうえ、もう一度お試しください。"
+  },
+  {
+    "TemplateCondition": 31,
+    "Text": "通信エラー"
+  },
+  {
+    "TemplateCondition": 32,
+    "Text": "エラーが発生しました。\nお手数ですが、一度画面を閉じてから\n再度アンケートを開いてください。\n答えていただいた内容は保持されています。"
+  },
+  {
+    "TemplateCondition": 33,
+    "Text": "このアンケートは受付期間を終了したため、\n回答できません。"
+  },
+  {
+    "TemplateCondition": 34,
+    "Text": "このアンケートは受付期間が終了したため、\n回答を送信できませんでした。"
+  },
+  {
+    "TemplateCondition": 35,
+    "Text": "受付終了"
+  },
+  {
+    "TemplateCondition": 36,
+    "Text": "回答時間：約{String:1}分\n質問数　：{String:2}\n回答期限：{String:3}まで\n回答報酬：{String:4}"
+  },
+  {
+    "TemplateCondition": 37,
+    "Text": "回答の送信は完了しましたが、\n報酬の送付に失敗しました。\n再ログイン後、プレゼントボックスに送付されます。"
+  },
+  {
+    "TemplateCondition": 38,
+    "Text": "報酬送付エラー"
+  },
+  {
+    "TemplateCondition": 39,
+    "Text": "アンケートへの回答を送信しました。\nご協力いただき、ありがとうございました。\n回答報酬をプレゼントボックスにお送りしました。"
+  },
+  {
+    "TemplateCondition": 40,
+    "Text": "ツアー花（HARD）"
+  },
+  {
+    "TemplateCondition": 41,
+    "Text": "ツアー月（HARD）"
+  },
+  {
+    "TemplateCondition": 42,
+    "Text": "ツアー雪（HARD）"
+  },
+  {
+    "TemplateCondition": 43,
+    "Text": "ツアー宙（HARD）"
+  },
+  {
+    "TemplateCondition": 44,
+    "Text": "ツアー星（HARD）"
+  },
+  {
+    "TemplateCondition": 45,
+    "Text": "ツアー日（HARD）"
+  },
+  {
+    "TemplateCondition": 46,
+    "Text": "開催中のトレジャーミッションが見つかりません。"
+  },
+  {
+    "TemplateCondition": 47,
+    "Text": "称号が解放されました。"
+  },
+  {
+    "TemplateCondition": 48,
+    "Text": "称号解放"
+  },
+  {
+    "TemplateCondition": 49,
+    "Text": "<size=22>{String:1}</size> {String:2}"
+  },
+  {
+    "TemplateCondition": 50,
+    "Text": "<color=#ff7e0b><size=42>{String:1}</size></color>以内にクリアで<br>報酬を獲得！"
+  },
+  {
+    "TemplateCondition": 51,
+    "Text": "ベストタイム"
+  },
+  {
+    "TemplateCondition": 52,
+    "Text": "上位{String:1}位までは順位を表示し、それ以降は全体に対する割合（TOP％）で表示されます。"
+  },
+  {
+    "TemplateCondition": 53,
+    "Text": "～{String:1}"
+  },
+  {
+    "TemplateCondition": 54,
+    "Text": "クリアタイム"
+  },
+  {
+    "TemplateCondition": 55,
+    "Text": "ランク"
+  },
+  {
+    "TemplateCondition": 56,
+    "Text": "{String:1}位"
+  },
+  {
+    "TemplateCondition": 57,
+    "Text": "{String:1}位～{String:2}位"
+  },
+  {
+    "TemplateCondition": 58,
+    "Text": "TOP{String:1}%"
+  },
+  {
+    "TemplateCondition": 59,
+    "Text": "現在解放されている最大Lvに到達しました"
+  },
+  {
+    "TemplateCondition": 60,
+    "Text": "必要な素材が足りないため、強化できません"
+  },
+  {
+    "TemplateCondition": 61,
+    "Text": "入場券が不足しています。\nショップで購入するか、チケットカウンターで受け取れます。"
+  },
+  {
+    "TemplateCondition": 62,
+    "Text": "ショップ"
+  },
+  {
+    "TemplateCondition": 63,
+    "Text": "チケットカウンター"
+  },
+  {
+    "TemplateCondition": 64,
+    "Text": "入場券不足"
+  },
+  {
+    "TemplateCondition": 65,
+    "Text": "ルール"
+  },
+  {
+    "TemplateCondition": 66,
+    "Text": "部位破壊"
+  },
+  {
+    "TemplateCondition": 67,
+    "Text": "クロックチェイス"
+  },
+  {
+    "TemplateCondition": 68,
+    "Text": "入場券が不足しています。\nクロックチェイスで獲得できます。"
+  },
+  {
+    "TemplateCondition": 69,
+    "Text": "マルチボスレイドバトル"
+  },
+  {
+    "TemplateCondition": 70,
+    "Text": "確認"
+  },
+  {
+    "TemplateCondition": 71,
+    "Text": "サークルハントの開催期間中は\nサークルの脱退・除名・解散はできません"
+  },
+  {
+    "TemplateCondition": 72,
+    "Text": "サークルカードを更新しました。"
+  },
+  {
+    "TemplateCondition": 73,
+    "Text": "編集した内容が保存されていませんが、\n保存しないでよろしいですか？"
+  },
+  {
+    "TemplateCondition": 74,
+    "Text": "yyyy/MM/dd HH:mmまで"
+  },
+  {
+    "TemplateCondition": 75,
+    "Text": "※撃破時点で報酬は直接付与されています。"
+  },
+  {
+    "TemplateCondition": 76,
+    "Text": "{String:1}周目クリア！"
+  },
+  {
+    "TemplateCondition": 77,
+    "Text": "サークルの協力で {String:1}周目のボスを\nすべて撃破しました。\n{String:2}周目が開放されます。"
+  },
+  {
+    "TemplateCondition": 78,
+    "Text": "{String:1}周目"
+  },
+  {
+    "TemplateCondition": 79,
+    "Text": "{String:1}周目以降"
+  },
+  {
+    "TemplateCondition": 80,
+    "Text": "撃破報酬"
+  },
+  {
+    "TemplateCondition": 81,
+    "Text": "トータル"
+  },
+  {
+    "TemplateCondition": 82,
+    "Text": "累計ダメージ"
+  },
+  {
+    "TemplateCondition": 83,
+    "Text": "{String:1}位"
+  },
+  {
+    "TemplateCondition": 84,
+    "Text": "－"
+  },
+  {
+    "TemplateCondition": 85,
+    "Text": "まだダメージを与えたメンバーはいません。\n挑戦すると、メンバーの累計ダメージがここに表示されます。"
+  },
+  {
+    "TemplateCondition": 86,
+    "Text": "確認"
+  },
+  {
+    "TemplateCondition": 87,
+    "Text": "サークルハントチケットが不足しています"
+  },
+  {
+    "TemplateCondition": 88,
+    "Text": "イベントの開催期間は終了しました"
+  },
+  {
+    "TemplateCondition": 89,
+    "Text": "このボスは他のメンバーによって撃破されました。"
+  },
+  {
+    "TemplateCondition": 90,
+    "Text": "消費入場券"
+  },
+  {
+    "TemplateCondition": 92,
+    "Text": "EASY"
+  },
+  {
+    "TemplateCondition": 93,
+    "Text": "NORMAL"
+  },
+  {
+    "TemplateCondition": 94,
+    "Text": "HARD"
+  },
+  {
+    "TemplateCondition": 95,
+    "Text": "VERY HARD"
+  },
+  {
+    "TemplateCondition": 96,
+    "Text": "EXTREME"
+  },
+  {
+    "TemplateCondition": 97,
+    "Text": "※ 挑戦中にボスのHPを減らした割合に応じて、各難易度の最大値までダメージを与えられます"
+  },
+  {
+    "TemplateCondition": 98,
+    "Text": "HPに最大{String:1}%のダメージ"
+  },
+  {
+    "TemplateCondition": 99,
+    "Text": "{String:1}%"
+  },
+  {
+    "TemplateCondition": 100,
+    "Text": "yyyy年MM月dd日 HH:mm～"
+  },
+  {
+    "TemplateCondition": 101,
+    "Text": "yyyy年MM月dd日 HH:mm"
+  },
+  {
+    "TemplateCondition": 102,
+    "Text": "サークルハント"
+  },
+  {
+    "TemplateCondition": 103,
+    "Text": "現在{String:1}周目"
+  },
+  {
+    "TemplateCondition": 104,
+    "Text": "サークルハウスに置かれている家具をすべて片付けます。<br>よろしいですか？"
+  },
+  {
+    "TemplateCondition": 105,
+    "Text": "挨拶を送りました。"
+  },
+  {
+    "TemplateCondition": 106,
+    "Text": "挨拶の報酬を受け取りました。"
+  },
+  {
+    "TemplateCondition": 107,
+    "Text": "サークルマスターのみ変更できます。"
+  },
+  {
+    "TemplateCondition": 108,
+    "Text": "サークル名を入力してください。"
+  },
+  {
+    "TemplateCondition": 109,
+    "Text": "サークル名は{String:1}文字以内で入力してください。"
+  },
+  {
+    "TemplateCondition": 110,
+    "Text": "サークル名は変更後24時間は再変更できません。"
+  },
+  {
+    "TemplateCondition": 111,
+    "Text": "そのサークル名は既に使用されています。"
+  },
+  {
+    "TemplateCondition": 112,
+    "Text": "{String:1}文字以内で入力してください。"
+  },
+  {
+    "TemplateCondition": 113,
+    "Text": "おすすめできるサークルが見つかりませんでした。"
+  },
+  {
+    "TemplateCondition": 114,
+    "Text": "現在申請中のサークルはありません。"
+  },
+  {
+    "TemplateCondition": 115,
+    "Text": "<size=26>サークルメンバー上限が{String:1}人に拡張</size>"
+  },
+  {
+    "TemplateCondition": 116,
+    "Text": "<size=26>1人あたりの家具配置上限が{String:1}個に拡張</size>"
+  },
+  {
+    "TemplateCondition": 117,
+    "Text": "<size=26>バトルキャラの会心率+{String:1}%、会心ダメージ+{String:2}%</size>"
+  },
+  {
+    "TemplateCondition": 118,
+    "Text": "サークルを設立しました"
+  },
+  {
+    "TemplateCondition": 119,
+    "Text": "{String:1}が加入しました"
+  },
+  {
+    "TemplateCondition": 120,
+    "Text": "{String:1}が脱退しました"
+  },
+  {
+    "TemplateCondition": 121,
+    "Text": "{String:1}が{String:2}になりました"
+  },
+  {
+    "TemplateCondition": 122,
+    "Text": "サークルレベルが{String:1}に上がりました"
+  },
+  {
+    "TemplateCondition": 123,
+    "Text": "<size=26>サークルカードの{String:1}が解放</size>"
+  },
+  {
+    "TemplateCondition": 124,
+    "Text": "このキャラをリンク元に設定しますか？\n\n※リンク中のキャラには\n新しいリンク元のレベルが適用されます"
+  },
+  {
+    "TemplateCondition": 125,
+    "Text": "このキャラのリンク元設定を解除しますか？"
+  },
+  {
+    "TemplateCondition": 126,
+    "Text": "選択したキャラをリンクスロットに設定しますか？"
+  },
+  {
+    "TemplateCondition": 127,
+    "Text": "このキャラのリンクを解除しますか？\n\n<color=#ff2424>※解除すると、この枠は一定時間設定できません</color>"
+  },
+  {
+    "TemplateCondition": 128,
+    "Text": "先にリンク元を設定してください。"
+  },
+  {
+    "TemplateCondition": 129,
+    "Text": "<color=#f23d85>ミラクルストーン</color>を<color=#f23d85>{String:1}個</color>消費して\nスロットを解放しますか？\n\n<size=26><color=#f23d85>※ミラクルストーンの使用は先に無償が消費されます。</color></size>"
+  },
+  {
+    "TemplateCondition": 130,
+    "Text": "<color=#f23d85>ミラクルストーン</color>を<color=#f23d85>{String:1}個</color>消費します\nクールタイムを即時解除しますか？\n\n<size=26><color=#f23d85>※ミラクルストーンの使用は先に無償が消費されます。</color></size>"
+  },
+  {
+    "TemplateCondition": 131,
+    "Text": "ミラクルストーンが不足しています。"
+  },
+  {
+    "TemplateCondition": 132,
+    "Text": "リンク元に設定するバトルキャラクターを選択してください。"
+  },
+  {
+    "TemplateCondition": 133,
+    "Text": "リンク元に設定するアシストキャラクターを選択してください。"
+  },
+  {
+    "TemplateCondition": 134,
+    "Text": "リンクスロットに設定するバトルキャラクターを選択してください。"
+  },
+  {
+    "TemplateCondition": 135,
+    "Text": "リンクスロットに設定するアシストキャラクターを選択してください。"
+  },
+  {
+    "TemplateCondition": 136,
+    "Text": "レベルリンク中のため強化できません。"
+  },
+  {
+    "TemplateCondition": 137,
+    "Text": "レベルリンク中のためレベルリセットは出来ません。"
+  },
+  {
+    "TemplateCondition": 138,
+    "Text": "解除"
+  },
+  {
+    "TemplateCondition": 139,
+    "Text": "確認"
+  },
+  {
+    "TemplateCondition": 140,
+    "Text": "まだランキングに記録がありません。"
+  },
+  {
+    "TemplateCondition": 141,
+    "Text": "{String:1}位"
+  },
+  {
+    "TemplateCondition": 142,
+    "Text": "－"
+  },
+  {
+    "TemplateCondition": 143,
+    "Text": "TOP{String:1}%"
+  },
+  {
+    "TemplateCondition": 144,
+    "Text": "ハイスコア"
+  },
+  {
+    "TemplateCondition": 145,
+    "Text": "累計スコア {String:1}"
+  },
+  {
+    "TemplateCondition": 146,
+    "Text": "現在の累計スコア {String:1}"
+  },
+  {
+    "TemplateCondition": 147,
+    "Text": "累計スコア報酬"
+  },
+  {
+    "TemplateCondition": 148,
+    "Text": "受取スピード{String:1}倍中"
+  },
+  {
+    "TemplateCondition": 149,
+    "Text": "受取スピード{String:1}倍中（{String:2}時間で最大に！）"
+  },
+  {
+    "TemplateCondition": 150,
+    "Text": "※受取スピード{String:1}倍キャンペーン実施中実時間あたりの獲得量が{String:1}倍になります。\n※受取スピード{String:1}倍キャンペーン実施中お急ぎ受取による獲得報酬は増加しません。"
+  },
+  {
+    "TemplateCondition": 151,
+    "Text": "{String:1}が足りません"
+  },
+  {
+    "TemplateCondition": 152,
+    "Text": "※ 出撃で与えたダメージがそのまま共有HPに反映されます"
+  },
+  {
+    "TemplateCondition": 153,
+    "Text": "{String:1}体目"
+  },
+  {
+    "TemplateCondition": 154,
+    "Text": "TOP{String:1}%"
+  },
+  {
+    "TemplateCondition": 155,
+    "Text": "確認"
+  },
+  {
+    "TemplateCondition": 156,
+    "Text": "ここからはレコードボスへの累計ダメージで\nサークル対抗のランキングを競います\n\n<size=28><color=#f23d85>※出撃で与えたダメージがそのまま反映されます\n※模擬戦ではチケットを使わずにダメージを試せます\n※前半のチケットは使えなくなり、後半チケットを使用します</color></size>"
+  },
+  {
+    "TemplateCondition": 157,
+    "Text": "本バトルは模擬戦のため\nリワードはありません"
+  },
+  {
+    "TemplateCondition": 158,
+    "Text": "本バトルは模擬戦のため\nダメージの反映とリワードはありません。"
+  },
+  {
+    "TemplateCondition": 159,
+    "Text": "獲得した報酬はありません。"
+  },
+  {
+    "TemplateCondition": 160,
+    "Text": "サークルランキング報酬は、開催終了後に順位が確定した時点で数日以内に自動で付与されます"
+  },
+  {
+    "TemplateCondition": 161,
+    "Text": "{String:1}位～{String:2}位"
+  },
+  {
+    "TemplateCondition": 162,
+    "Text": "現在集計中です"
+  },
+  {
+    "TemplateCondition": 163,
+    "Text": "サークルレコードの開催期間中は\nサークルの脱退・除名・解散はできません"
+  },
+  {
+    "TemplateCondition": 164,
+    "Text": "サークルレコード"
+  },
+  {
+    "TemplateCondition": 165,
+    "Text": "{String:1}<sprite=14>"
+  },
+  {
+    "TemplateCondition": 166,
+    "Text": "<sprite=13>"
+  },
+  {
+    "TemplateCondition": 167,
+    "Text": "保存済みのマイセットです\nサムネイルはこの端末ではまだ作成されていません。\n「マイセットを適用」すると表示されます。\n\n壁紙：{String:1}\n床：{String:2}\n家具配置：{String:3}点"
+  },
+  {
+    "TemplateCondition": 168,
+    "Text": "<sprite=16><sprite=17><sprite=18>{String:1}<sprite=15>"
+  },
+  {
+    "TemplateCondition": 169,
+    "Text": "{String:1} {String:2}"
+  },
+  {
+    "TemplateCondition": 170,
+    "Text": "{String:1}体目以降"
+  }
+]

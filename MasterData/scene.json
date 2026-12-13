@@ -1,0 +1,583 @@
+[
+  {
+    "SceneId": 1001,
+    "TitleUI": false,
+    "SceneName": "タイトル",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1101,
+    "TitleUI": false,
+    "SceneName": "ホーム",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1102,
+    "TitleUI": false,
+    "SceneName": "サークル(未加入時)",
+    "HelpPath": "",
+    "ReadEventId": 110201
+  },
+  {
+    "SceneId": 1103,
+    "TitleUI": false,
+    "SceneName": "所持品",
+    "HelpPath": "",
+    "ReadEventId": 110301
+  },
+  {
+    "SceneId": 1104,
+    "TitleUI": false,
+    "SceneName": "プロフィール",
+    "HelpPath": "",
+    "ReadEventId": 110401
+  },
+  {
+    "SceneId": 1105,
+    "TitleUI": true,
+    "SceneName": "プレゼントBOX",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1106,
+    "TitleUI": true,
+    "SceneName": "サークルハウス",
+    "HelpPath": "Common/Help/circle-housing",
+    "ReadEventId": 110601
+  },
+  {
+    "SceneId": 1201,
+    "TitleUI": true,
+    "SceneName": "ストーリー",
+    "HelpPath": "Common/Help/main-quest",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1202,
+    "TitleUI": true,
+    "SceneName": "強化クエスト",
+    "HelpPath": "Common/Help/enhancement-quest",
+    "ReadEventId": 120201
+  },
+  {
+    "SceneId": 1203,
+    "TitleUI": true,
+    "SceneName": "ツアー",
+    "HelpPath": "Common/Help/tour",
+    "ReadEventId": 120301
+  },
+  {
+    "SceneId": 1204,
+    "TitleUI": true,
+    "SceneName": "チャレンジ",
+    "HelpPath": "Common/Help/challenge",
+    "ReadEventId": 120401
+  },
+  {
+    "SceneId": 1205,
+    "TitleUI": true,
+    "SceneName": "メインクエスト１章5話出撃準備画面",
+    "HelpPath": "",
+    "ReadEventId": 120501
+  },
+  {
+    "SceneId": 1206,
+    "TitleUI": true,
+    "SceneName": "メインクエスト１章8話出撃準備画面",
+    "HelpPath": "",
+    "ReadEventId": 120601
+  },
+  {
+    "SceneId": 1207,
+    "TitleUI": true,
+    "SceneName": "メインクエスト１章23話出撃準備画面",
+    "HelpPath": "",
+    "ReadEventId": 120701
+  },
+  {
+    "SceneId": 1211,
+    "TitleUI": true,
+    "SceneName": "ストーリー",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1212,
+    "TitleUI": true,
+    "SceneName": "強化クエスト",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1213,
+    "TitleUI": true,
+    "SceneName": "ツアー",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1214,
+    "TitleUI": true,
+    "SceneName": "メインクエスト１章クリア時",
+    "HelpPath": "",
+    "ReadEventId": 121401
+  },
+  {
+    "SceneId": 1221,
+    "TitleUI": true,
+    "SceneName": "出撃確認",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1231,
+    "TitleUI": true,
+    "SceneName": "レイド",
+    "HelpPath": "Common/Help/raid",
+    "ReadEventId": 123101
+  },
+  {
+    "SceneId": 1232,
+    "TitleUI": true,
+    "SceneName": "レイド",
+    "HelpPath": "Common/Help/raid",
+    "ReadEventId": 123201
+  },
+  {
+    "SceneId": 1241,
+    "TitleUI": true,
+    "SceneName": "イベントスタンプラリー",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1242,
+    "TitleUI": true,
+    "SceneName": "バウンティパレード",
+    "HelpPath": "Common/Help/bounty-parade",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1243,
+    "TitleUI": true,
+    "SceneName": "チクタクレコード",
+    "HelpPath": "Common/Help/time-trial",
+    "ReadEventId": 124301
+  },
+  {
+    "SceneId": 1244,
+    "TitleUI": true,
+    "SceneName": "トラブルクライシス",
+    "HelpPath": "Common/Help/trouble-crisis",
+    "ReadEventId": 124401
+  },
+  {
+    "SceneId": 1245,
+    "TitleUI": true,
+    "SceneName": "ドッペルファンタジー",
+    "HelpPath": "Common/Help/doppel-fantasy",
+    "ReadEventId": 124501
+  },
+  {
+    "SceneId": 1246,
+    "TitleUI": true,
+    "SceneName": "クロックチェイス",
+    "HelpPath": "Common/Help/clock-chase",
+    "ReadEventId": 124601
+  },
+  {
+    "SceneId": 1301,
+    "TitleUI": true,
+    "SceneName": "タウン",
+    "HelpPath": "Common/Help/town",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1311,
+    "TitleUI": true,
+    "SceneName": "マイハウス",
+    "HelpPath": "Common/Help/my-house",
+    "ReadEventId": 131101
+  },
+  {
+    "SceneId": 1321,
+    "TitleUI": true,
+    "SceneName": "大図書館",
+    "HelpPath": "Common/Help/academic-library",
+    "ReadEventId": 132101
+  },
+  {
+    "SceneId": 1331,
+    "TitleUI": true,
+    "SceneName": "祝祭の時計塔",
+    "HelpPath": "Common/Help/festival-clock-tower",
+    "ReadEventId": 133101
+  },
+  {
+    "SceneId": 1341,
+    "TitleUI": true,
+    "SceneName": "スタンプラリー",
+    "HelpPath": "Common/Help/stamp-rally",
+    "ReadEventId": 134101
+  },
+  {
+    "SceneId": 1351,
+    "TitleUI": true,
+    "SceneName": "チケットカウンター",
+    "HelpPath": "Common/Help/souvenir-shop",
+    "ReadEventId": 135101
+  },
+  {
+    "SceneId": 1361,
+    "TitleUI": true,
+    "SceneName": "遠征",
+    "HelpPath": "Common/Help/expedition",
+    "ReadEventId": 136101
+  },
+  {
+    "SceneId": 1371,
+    "TitleUI": true,
+    "SceneName": "錬成",
+    "HelpPath": "",
+    "ReadEventId": 137101
+  },
+  {
+    "SceneId": 1401,
+    "TitleUI": true,
+    "SceneName": "仲間",
+    "HelpPath": "Common/Help/family-character",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1411,
+    "TitleUI": true,
+    "SceneName": "バトルキャラ",
+    "HelpPath": "Common/Help/character-detail",
+    "ReadEventId": 141101
+  },
+  {
+    "SceneId": 1412,
+    "TitleUI": true,
+    "SceneName": "アシストキャラ",
+    "HelpPath": "Common/Help/character-detail",
+    "ReadEventId": 141101
+  },
+  {
+    "SceneId": 1421,
+    "TitleUI": true,
+    "SceneName": "マスコット初回",
+    "HelpPath": "Common/Help/character-detail",
+    "ReadEventId": 142101
+  },
+  {
+    "SceneId": 1422,
+    "TitleUI": true,
+    "SceneName": "マスコットの限界突破ダイアログ開いた時",
+    "HelpPath": "",
+    "ReadEventId": 142201
+  },
+  {
+    "SceneId": 1423,
+    "TitleUI": true,
+    "SceneName": "マスコットの限界突破でLv80到達した時",
+    "HelpPath": "",
+    "ReadEventId": 142301
+  },
+  {
+    "SceneId": 1424,
+    "TitleUI": true,
+    "SceneName": "マスコット効果変更",
+    "HelpPath": "",
+    "ReadEventId": 142401
+  },
+  {
+    "SceneId": 1425,
+    "TitleUI": true,
+    "SceneName": "アレンジ結果ダイアログ",
+    "HelpPath": "",
+    "ReadEventId": 142501
+  },
+  {
+    "SceneId": 1431,
+    "TitleUI": true,
+    "SceneName": "LvUP/好感度",
+    "HelpPath": "",
+    "ReadEventId": 143101
+  },
+  {
+    "SceneId": 1441,
+    "TitleUI": true,
+    "SceneName": "スキル強化ダイアログ",
+    "HelpPath": "",
+    "ReadEventId": 144101
+  },
+  {
+    "SceneId": 1451,
+    "TitleUI": true,
+    "SceneName": "上限解放ダイアログ",
+    "HelpPath": "",
+    "ReadEventId": 145101
+  },
+  {
+    "SceneId": 1501,
+    "TitleUI": true,
+    "SceneName": "デッキ編成トップ",
+    "HelpPath": "Common/Help/deck",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1601,
+    "TitleUI": true,
+    "SceneName": "ガチャトップ",
+    "HelpPath": "Common/Help/gacha",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1701,
+    "TitleUI": true,
+    "SceneName": "VIP",
+    "HelpPath": "Common/Help/vip",
+    "ReadEventId": 170101
+  },
+  {
+    "SceneId": 1702,
+    "TitleUI": true,
+    "SceneName": "初心者ミッション",
+    "HelpPath": "",
+    "ReadEventId": 170201
+  },
+  {
+    "SceneId": 1703,
+    "TitleUI": true,
+    "SceneName": "シーズンパス",
+    "HelpPath": "Common/Help/season-pass",
+    "ReadEventId": 170301
+  },
+  {
+    "SceneId": 1704,
+    "TitleUI": true,
+    "SceneName": "トレジャーミッション",
+    "HelpPath": "",
+    "ReadEventId": 170401
+  },
+  {
+    "SceneId": 1705,
+    "TitleUI": true,
+    "SceneName": "ハーフアニバーサリーミッション",
+    "HelpPath": "",
+    "ReadEventId": 170501
+  },
+  {
+    "SceneId": 1706,
+    "TitleUI": true,
+    "SceneName": "iOSリリース記念ミッション",
+    "HelpPath": "",
+    "ReadEventId": 170601
+  },
+  {
+    "SceneId": 1707,
+    "TitleUI": true,
+    "SceneName": "シルバーウィークミッション",
+    "HelpPath": "",
+    "ReadEventId": 170701
+  },
+  {
+    "SceneId": 1751,
+    "TitleUI": true,
+    "SceneName": "バンドルアイテム全獲得",
+    "HelpPath": "Common/Help/bundle-batch",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1752,
+    "TitleUI": true,
+    "SceneName": "バンドルアイテム1つ抽選",
+    "HelpPath": "Common/Help/bundle-lottery",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1753,
+    "TitleUI": true,
+    "SceneName": "バンドルアイテム選択獲得",
+    "HelpPath": "Common/Help/bundle-select",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 1801,
+    "TitleUI": true,
+    "SceneName": "ショップ",
+    "HelpPath": "Common/Help/shop",
+    "ReadEventId": 180101
+  },
+  {
+    "SceneId": 1901,
+    "TitleUI": true,
+    "SceneName": "サークルバトルトップ",
+    "HelpPath": "Common/Help/circle-battle-top",
+    "ReadEventId": 190101
+  },
+  {
+    "SceneId": 1902,
+    "TitleUI": true,
+    "SceneName": "サークル協力バトルトップ",
+    "HelpPath": "Common/Help/circle-coop-battle",
+    "ReadEventId": 190201
+  },
+  {
+    "SceneId": 1903,
+    "TitleUI": true,
+    "SceneName": "サークルレコードトップ（前半）",
+    "HelpPath": "Common/Help/circle-record",
+    "ReadEventId": 190301
+  },
+  {
+    "SceneId": 1904,
+    "TitleUI": true,
+    "SceneName": "サークルレコードトップ（後半）",
+    "HelpPath": "Common/Help/circle-record",
+    "ReadEventId": 190401
+  },
+  {
+    "SceneId": 5000,
+    "TitleUI": true,
+    "SceneName": "イベント",
+    "HelpPath": "",
+    "ReadEventId": 500001
+  },
+  {
+    "SceneId": 5001,
+    "TitleUI": true,
+    "SceneName": "スタンプラリーイベント",
+    "HelpPath": "",
+    "ReadEventId": 500101
+  },
+  {
+    "SceneId": 5011,
+    "TitleUI": true,
+    "SceneName": "サイドストーリーイベント（トップ）",
+    "HelpPath": "Common/Help/event-side-story",
+    "ReadEventId": 501101
+  },
+  {
+    "SceneId": 5012,
+    "TitleUI": true,
+    "SceneName": "サイドストーリーイベント（ストーリーパート）",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 5013,
+    "TitleUI": true,
+    "SceneName": "サイドストーリーイベント（バトルパート）",
+    "HelpPath": "",
+    "ReadEventId": 501301
+  },
+  {
+    "SceneId": 5014,
+    "TitleUI": true,
+    "SceneName": "メインストーリー先行イベント（トップ）",
+    "HelpPath": "Common/Help/event-main-story",
+    "ReadEventId": 501401
+  },
+  {
+    "SceneId": 5015,
+    "TitleUI": true,
+    "SceneName": "メインストーリー先行イベント（ストーリーパート）",
+    "HelpPath": "",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 5016,
+    "TitleUI": true,
+    "SceneName": "メインストーリー先行イベント（バトルパート）",
+    "HelpPath": "Common/Help/raid",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 5017,
+    "TitleUI": true,
+    "SceneName": "メイドイベント",
+    "HelpPath": "Common/Help/event-season",
+    "ReadEventId": 501701
+  },
+  {
+    "SceneId": 5018,
+    "TitleUI": true,
+    "SceneName": "UNITIAイベント",
+    "HelpPath": "Common/Help/event-season-unitia",
+    "ReadEventId": 501801
+  },
+  {
+    "SceneId": 5019,
+    "TitleUI": true,
+    "SceneName": "メインストーリー先行イベント（トップ）EXバトル",
+    "HelpPath": "Common/Help/event-main-story-ex",
+    "ReadEventId": 501901
+  },
+  {
+    "SceneId": 5020,
+    "TitleUI": true,
+    "SceneName": "メインストーリー先行イベント（バトルパート）",
+    "HelpPath": "Common/Help/event-main-story-ex",
+    "ReadEventId": 0
+  },
+  {
+    "SceneId": 5021,
+    "TitleUI": true,
+    "SceneName": "ウェディングイベント",
+    "HelpPath": "Common/Help/event-season-ex",
+    "ReadEventId": 502101
+  },
+  {
+    "SceneId": 5022,
+    "TitleUI": true,
+    "SceneName": "水着イベント",
+    "HelpPath": "Common/Help/event-season-raid-ex",
+    "ReadEventId": 502201
+  },
+  {
+    "SceneId": 5023,
+    "TitleUI": true,
+    "SceneName": "テクロスフェスイベント",
+    "HelpPath": "Common/Help/event-season-raid-ex",
+    "ReadEventId": 502301
+  },
+  {
+    "SceneId": 5024,
+    "TitleUI": true,
+    "SceneName": "ハーフアニバーサリーイベント",
+    "HelpPath": "Common/Help/event-season",
+    "ReadEventId": 502401
+  },
+  {
+    "SceneId": 5025,
+    "TitleUI": true,
+    "SceneName": "メインストーリー6章先行イベント（トップ）EXバトル",
+    "HelpPath": "Common/Help/event-main-story-ex",
+    "ReadEventId": 502501
+  },
+  {
+    "SceneId": 5026,
+    "TitleUI": true,
+    "SceneName": "ミニゲームイベント",
+    "HelpPath": "",
+    "ReadEventId": 502601
+  },
+  {
+    "SceneId": 5027,
+    "TitleUI": true,
+    "SceneName": "ミニゲームイベント第2弾",
+    "HelpPath": "",
+    "ReadEventId": 502701
+  },
+  {
+    "SceneId": 5028,
+    "TitleUI": true,
+    "SceneName": "ミニゲームイベント第3弾",
+    "HelpPath": "",
+    "ReadEventId": 502801
+  }
+]

@@ -1,0 +1,4462 @@
+[
+  {
+    "ParameterId": 2,
+    "PlayTimeMs": 30000,
+    "ReadyCountdownMs": 3000,
+    "ResumeCountdownMs": 3000,
+    "PlayAreaMinX": -4.5,
+    "PlayAreaMaxX": 4.5,
+    "PlayerFixedX": -2.5,
+    "PlayerGroundY": -3.0,
+    "PlayerCollisionWidth": 0.800000011920929,
+    "PlayerCollisionHeight": 0.800000011920929,
+    "PlayerCollisionOffsetY": 0.30000001192092896,
+    "CandyCollisionSize": 0.5600000023841858,
+    "SpawnAheadX": 20.0,
+    "DespawnX": -5.199999809265137,
+    "BaseScrollSpeed": 5.5,
+    "ScrollSpeedLevelsPermille": [
+      800,
+      1000,
+      1250,
+      1500,
+      1800
+    ],
+    "SpeedUpGaugeThresholds": [
+      12,
+      14,
+      18,
+      22
+    ],
+    "ScorePerDistance": 300,
+    "JumpHeight": 1.2999999523162842,
+    "JumpGravity": 36.0,
+    "MaxFallSpeed": 14.0,
+    "MaxJumpCount": 2,
+    "JumpReleaseVelocity": 0.0,
+    "JumpReleaseMinHeight": 0.0,
+    "FeverBaseThreshold": 100,
+    "FeverThresholdMultiplier": 1,
+    "FeverThresholdIncrement": 50,
+    "FeverThresholds": [
+      100,
+      150,
+      200,
+      300,
+      400,
+      600,
+      800,
+      1000
+    ],
+    "FeverDurationMs": 8000,
+    "FeverExtendMaxMs": 6000,
+    "MassCatchAttractDurationMs": 120,
+    "FeverAutoCatchAttractDurationMs": 180,
+    "FeverItemCountMultiplierPermille": 1000,
+    "FeverMassCatchOnEntry": false,
+    "Lanes": [
+      {
+        "Type": 1,
+        "CenterY": -2.200000047683716,
+        "RequiresJump": false
+      },
+      {
+        "Type": 2,
+        "CenterY": -1.2999999523162842,
+        "RequiresJump": true
+      },
+      {
+        "Type": 3,
+        "CenterY": -0.8999999761581421,
+        "RequiresJump": true
+      },
+      {
+        "Type": 4,
+        "CenterY": -0.30000001192092896,
+        "RequiresJump": true
+      },
+      {
+        "Type": 5,
+        "CenterY": -0.3499999940395355,
+        "RequiresJump": true
+      }
+    ],
+    "BlockPatterns": [
+      {
+        "PatternId": 1,
+        "Weight": 10,
+        "Length": 7.199999809265137,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": []
+      },
+      {
+        "PatternId": 2,
+        "Weight": 10,
+        "Length": 8.399999618530273,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": []
+      },
+      {
+        "PatternId": 3,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": []
+      },
+      {
+        "PatternId": 27,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": []
+      },
+      {
+        "PatternId": 4,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 21,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 10,
+        "Weight": 10,
+        "Length": 12.0,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 13,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 26,
+        "Weight": 10,
+        "Length": 13.199999809265137,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 11.399999618530273,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 12.600000381469727,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 28,
+        "Weight": 10,
+        "Length": 8.399999618530273,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 29,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 30,
+        "Weight": 10,
+        "Length": 13.199999809265137,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 12.600000381469727,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 33,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 31,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 32,
+        "Weight": 10,
+        "Length": 13.199999809265137,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 12.600000381469727,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 5,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 2.4000000953674316,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 5.400000095367432,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 8,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 2.4000000953674316,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 2,
+            "AlternativeObstacleIds": [
+              1,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 34,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 23,
+        "Weight": 10,
+        "Length": 8.399999618530273,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 17,
+        "Weight": 10,
+        "Length": 12.0,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 5.400000095367432,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 5,
+            "AlternativeObstacleIds": [
+              1,
+              2,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 7,
+        "Weight": 10,
+        "Length": 12.0,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 16,
+        "Weight": 10,
+        "Length": 12.0,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 4,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 4,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 4,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 9,
+        "Weight": 10,
+        "Length": 3.5999999046325684,
+        "GapAfter": 4.800000190734863,
+        "Rows": [],
+        "Obstacles": [
+          {
+            "OffsetX": 3.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 35,
+        "Weight": 10,
+        "Length": 4.800000190734863,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 4.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": []
+      },
+      {
+        "PatternId": 6,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 1.7999999523162842,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 12,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 2.4000000953674316,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 14,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 25,
+        "Weight": 10,
+        "Length": 12.0,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 5.400000095367432,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 18,
+        "Weight": 10,
+        "Length": 10.800000190734863,
+        "GapAfter": 2.4000000953674316,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 19,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 5,
+            "AlternativeObstacleIds": [
+              1,
+              2,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 22,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 20,
+        "Weight": 10,
+        "Length": 9.600000381469727,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 9.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 4,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 4,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 11,
+        "Weight": 10,
+        "Length": 14.399999618530273,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 6.599999904632568,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 11.399999618530273,
+            "Lane": 3,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 12.600000381469727,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 2,
+            "AlternativeObstacleIds": [
+              1,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 5.400000095367432,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 13.800000190734863,
+            "ObstacleId": 5,
+            "AlternativeObstacleIds": [
+              1,
+              2,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 15,
+        "Weight": 10,
+        "Length": 14.399999618530273,
+        "GapAfter": 2.4000000953674316,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 11.399999618530273,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 13.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 2,
+            "AlternativeObstacleIds": [
+              1,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 12.600000381469727,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 36,
+        "Weight": 10,
+        "Length": 13.199999809265137,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 0.6000000238418579,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 7.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 12.600000381469727,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      },
+      {
+        "PatternId": 37,
+        "Weight": 10,
+        "Length": 15.600000381469727,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 10.199999809265137,
+            "Lane": 4,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 13.800000190734863,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 15.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 12.600000381469727,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 38,
+        "Weight": 10,
+        "Length": 14.399999618530273,
+        "GapAfter": 3.5999999046325684,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 11.399999618530273,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 13.800000190734863,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 7.800000190734863,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 12.600000381469727,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "PatternId": 39,
+        "Weight": 10,
+        "Length": 14.399999618530273,
+        "GapAfter": 4.800000190734863,
+        "Rows": [
+          {
+            "StartOffsetX": 3.0,
+            "Lane": 1,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          },
+          {
+            "StartOffsetX": 5.400000095367432,
+            "Lane": 2,
+            "Count": 1,
+            "Spacing": 1.2000000476837158,
+            "ItemWeights": [
+              {
+                "Type": 1,
+                "PlayWeight": 1,
+                "FeverWeight": 1
+              }
+            ]
+          }
+        ],
+        "Obstacles": [
+          {
+            "OffsetX": 1.7999999523162842,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 4.199999809265137,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 6.599999904632568,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 9.0,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 10.199999809265137,
+            "ObstacleId": 3,
+            "AlternativeObstacleIds": []
+          },
+          {
+            "OffsetX": 11.399999618530273,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 13.800000190734863,
+            "ObstacleId": 1,
+            "AlternativeObstacleIds": [
+              2,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "OffsetX": 13.800000190734863,
+            "ObstacleId": 6,
+            "AlternativeObstacleIds": []
+          }
+        ]
+      }
+    ],
+    "BlockGapSpeedScalePermille": 300,
+    "BlockStages": [
+      {
+        "StartElapsedMs": 0,
+        "PatternWeights": [
+          {
+            "PatternId": 1,
+            "Weight": 10
+          },
+          {
+            "PatternId": 2,
+            "Weight": 8
+          },
+          {
+            "PatternId": 3,
+            "Weight": 6
+          },
+          {
+            "PatternId": 27,
+            "Weight": 6
+          },
+          {
+            "PatternId": 4,
+            "Weight": 14
+          },
+          {
+            "PatternId": 9,
+            "Weight": 10
+          },
+          {
+            "PatternId": 28,
+            "Weight": 14
+          },
+          {
+            "PatternId": 35,
+            "Weight": 4
+          },
+          {
+            "PatternId": 6,
+            "Weight": 10
+          },
+          {
+            "PatternId": 21,
+            "Weight": 10
+          },
+          {
+            "PatternId": 22,
+            "Weight": 8
+          }
+        ],
+        "DistanceScalePermille": 1000
+      },
+      {
+        "StartElapsedMs": 8000,
+        "PatternWeights": [
+          {
+            "PatternId": 2,
+            "Weight": 3
+          },
+          {
+            "PatternId": 3,
+            "Weight": 12
+          },
+          {
+            "PatternId": 10,
+            "Weight": 7
+          },
+          {
+            "PatternId": 5,
+            "Weight": 15
+          },
+          {
+            "PatternId": 6,
+            "Weight": 3
+          },
+          {
+            "PatternId": 8,
+            "Weight": 3
+          },
+          {
+            "PatternId": 12,
+            "Weight": 3
+          },
+          {
+            "PatternId": 14,
+            "Weight": 3
+          },
+          {
+            "PatternId": 19,
+            "Weight": 3
+          },
+          {
+            "PatternId": 22,
+            "Weight": 4
+          },
+          {
+            "PatternId": 28,
+            "Weight": 3
+          },
+          {
+            "PatternId": 29,
+            "Weight": 13
+          },
+          {
+            "PatternId": 32,
+            "Weight": 3
+          },
+          {
+            "PatternId": 34,
+            "Weight": 15
+          },
+          {
+            "PatternId": 4,
+            "Weight": 10
+          }
+        ],
+        "DistanceScalePermille": 950
+      },
+      {
+        "StartElapsedMs": 16000,
+        "PatternWeights": [
+          {
+            "PatternId": 10,
+            "Weight": 12
+          },
+          {
+            "PatternId": 26,
+            "Weight": 5
+          },
+          {
+            "PatternId": 3,
+            "Weight": 7
+          },
+          {
+            "PatternId": 2,
+            "Weight": 12
+          },
+          {
+            "PatternId": 11,
+            "Weight": 7
+          },
+          {
+            "PatternId": 36,
+            "Weight": 14
+          },
+          {
+            "PatternId": 30,
+            "Weight": 9
+          },
+          {
+            "PatternId": 7,
+            "Weight": 3
+          },
+          {
+            "PatternId": 17,
+            "Weight": 3
+          },
+          {
+            "PatternId": 29,
+            "Weight": 3
+          },
+          {
+            "PatternId": 33,
+            "Weight": 13
+          },
+          {
+            "PatternId": 16,
+            "Weight": 3
+          },
+          {
+            "PatternId": 15,
+            "Weight": 3
+          },
+          {
+            "PatternId": 34,
+            "Weight": 3
+          },
+          {
+            "PatternId": 14,
+            "Weight": 3
+          }
+        ],
+        "DistanceScalePermille": 880
+      },
+      {
+        "StartElapsedMs": 24000,
+        "PatternWeights": [
+          {
+            "PatternId": 10,
+            "Weight": 17
+          },
+          {
+            "PatternId": 26,
+            "Weight": 5
+          },
+          {
+            "PatternId": 3,
+            "Weight": 4
+          },
+          {
+            "PatternId": 11,
+            "Weight": 3
+          },
+          {
+            "PatternId": 36,
+            "Weight": 16
+          },
+          {
+            "PatternId": 30,
+            "Weight": 3
+          },
+          {
+            "PatternId": 7,
+            "Weight": 4
+          },
+          {
+            "PatternId": 33,
+            "Weight": 18
+          },
+          {
+            "PatternId": 29,
+            "Weight": 13
+          },
+          {
+            "PatternId": 15,
+            "Weight": 3
+          },
+          {
+            "PatternId": 38,
+            "Weight": 4
+          },
+          {
+            "PatternId": 39,
+            "Weight": 3
+          },
+          {
+            "PatternId": 37,
+            "Weight": 3
+          },
+          {
+            "PatternId": 25,
+            "Weight": 4
+          }
+        ],
+        "DistanceScalePermille": 780
+      },
+      {
+        "StartElapsedMs": 32000,
+        "PatternWeights": [
+          {
+            "PatternId": 10,
+            "Weight": 18
+          },
+          {
+            "PatternId": 26,
+            "Weight": 3
+          },
+          {
+            "PatternId": 3,
+            "Weight": 5
+          },
+          {
+            "PatternId": 11,
+            "Weight": 3
+          },
+          {
+            "PatternId": 36,
+            "Weight": 21
+          },
+          {
+            "PatternId": 30,
+            "Weight": 4
+          },
+          {
+            "PatternId": 7,
+            "Weight": 4
+          },
+          {
+            "PatternId": 33,
+            "Weight": 19
+          },
+          {
+            "PatternId": 29,
+            "Weight": 3
+          },
+          {
+            "PatternId": 15,
+            "Weight": 7
+          },
+          {
+            "PatternId": 38,
+            "Weight": 4
+          },
+          {
+            "PatternId": 39,
+            "Weight": 3
+          },
+          {
+            "PatternId": 25,
+            "Weight": 6
+          }
+        ],
+        "DistanceScalePermille": 740
+      }
+    ],
+    "Items": [
+      {
+        "Type": 1,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 1000,
+        "DisplayScalePermille": 1000,
+        "TimeBonusMs": 100,
+        "IconItemId": 130323003,
+        "SpeedGaugePoint": 1,
+        "EnabledDuringPlay": true,
+        "EnabledDuringFever": true,
+        "FeverExtendMs": 0,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_home_reward"
+      },
+      {
+        "Type": 2,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 1500,
+        "DisplayScalePermille": 1500,
+        "TimeBonusMs": 0,
+        "IconItemId": 0,
+        "SpeedGaugePoint": 0,
+        "EnabledDuringPlay": false,
+        "EnabledDuringFever": false,
+        "FeverExtendMs": 0,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_battle_postive2"
+      },
+      {
+        "Type": 3,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 2000,
+        "DisplayScalePermille": 2000,
+        "TimeBonusMs": 0,
+        "IconItemId": 0,
+        "SpeedGaugePoint": 0,
+        "EnabledDuringPlay": false,
+        "EnabledDuringFever": false,
+        "FeverExtendMs": 0,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_battle_postive3"
+      },
+      {
+        "Type": 4,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 1500,
+        "DisplayScalePermille": 1500,
+        "TimeBonusMs": 2000,
+        "IconItemId": 0,
+        "SpeedGaugePoint": 0,
+        "EnabledDuringPlay": false,
+        "EnabledDuringFever": false,
+        "FeverExtendMs": 0,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_battle_ctup"
+      },
+      {
+        "Type": 5,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 1000,
+        "DisplayScalePermille": 1000,
+        "TimeBonusMs": 0,
+        "IconItemId": 0,
+        "SpeedGaugePoint": 0,
+        "EnabledDuringPlay": false,
+        "EnabledDuringFever": false,
+        "FeverExtendMs": 0,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_battle_spup"
+      },
+      {
+        "Type": 6,
+        "FeverPoint": 0,
+        "CollisionScalePermille": 1500,
+        "DisplayScalePermille": 1500,
+        "TimeBonusMs": 0,
+        "IconItemId": 0,
+        "SpeedGaugePoint": 0,
+        "EnabledDuringPlay": false,
+        "EnabledDuringFever": true,
+        "FeverExtendMs": 2000,
+        "AutoCatchDuringFever": false,
+        "DisplayColor": "",
+        "CatchSeName": "se_home_reward"
+      }
+    ],
+    "Obstacles": [
+      {
+        "ObstacleId": 1,
+        "AssetKey": "kamban_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.6000000238418579,
+        "CollisionHeight": 0.800000011920929,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 2,
+        "AssetKey": "hako_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.5,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 3,
+        "AssetKey": "fusen_mizube_hiru_en",
+        "Lane": 2,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.6000000238418579,
+        "CollisionOffsetY": 0.4000000059604645,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 4,
+        "AssetKey": "gaito_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.4000000059604645,
+        "CollisionHeight": 1.100000023841858,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 5,
+        "AssetKey": "manju_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.6000000238418579,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 6,
+        "AssetKey": "fusen_mizube_hiru_en",
+        "Lane": 4,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.800000011920929,
+        "CollisionOffsetY": 0.4000000059604645,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 7,
+        "AssetKey": "kappu_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.4000000059604645,
+        "CollisionHeight": 0.6000000238418579,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 8,
+        "AssetKey": "aisu_mizube_hiru_en",
+        "Lane": 1,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.6000000238418579,
+        "CollisionOffsetY": 0.0,
+        "DisplayScalePermille": 1000
+      },
+      {
+        "ObstacleId": 9,
+        "AssetKey": "fusen_mizube_hiru_en",
+        "Lane": 5,
+        "CollisionWidth": 0.5,
+        "CollisionHeight": 0.6000000238418579,
+        "CollisionOffsetY": 0.4000000059604645,
+        "DisplayScalePermille": 1000
+      }
+    ],
+    "ObstacleSpawnDuringFever": true,
+    "ObstacleHitPenaltyMs": 2000,
+    "ObstacleHitScorePenaltyPermille": 50,
+    "RandomObstacleStages": [
+      {
+        "StartElapsedMs": 0,
+        "SpawnIntervalMs": 0,
+        "ObstacleWeights": []
+      },
+      {
+        "StartElapsedMs": 8000,
+        "SpawnIntervalMs": 4000,
+        "ObstacleWeights": [
+          {
+            "ObstacleId": 1,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 2,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 5,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 7,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 8,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 3,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 9,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 6,
+            "Weight": 2
+          }
+        ]
+      },
+      {
+        "StartElapsedMs": 16000,
+        "SpawnIntervalMs": 2000,
+        "ObstacleWeights": [
+          {
+            "ObstacleId": 1,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 2,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 5,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 7,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 8,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 3,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 9,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 6,
+            "Weight": 2
+          }
+        ]
+      },
+      {
+        "StartElapsedMs": 24000,
+        "SpawnIntervalMs": 1000,
+        "ObstacleWeights": [
+          {
+            "ObstacleId": 1,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 2,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 5,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 7,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 8,
+            "Weight": 2
+          },
+          {
+            "ObstacleId": 3,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 9,
+            "Weight": 3
+          },
+          {
+            "ObstacleId": 6,
+            "Weight": 2
+          }
+        ]
+      }
+    ],
+    "RandomObstacleAttempts": 16,
+    "FeverBlowAwayVelocityX": 12.0,
+    "FeverBlowAwayVelocityY": 9.0,
+    "FeverBlowAwayGravity": 12.0,
+    "StrikeSeName": "se_battle_hit_enemy",
+    "StrikeObstaclesAlways": true,
+    "FeverSpeedMultiplierPermille": 1500,
+    "ObstacleSpacingIgnoresSpeed": true,
+    "StrikeFeverPoint": 10,
+    "StrikeScore": 150,
+    "FeverRandomObstacleIntervalMs": 1000,
+    "FeverRandomObstacleCountPerSpawn": 6,
+    "FeverRandomObstacleWindowX": 8.0,
+    "FeverRandomObstacleWeights": [
+      {
+        "ObstacleId": 1,
+        "Weight": 3
+      },
+      {
+        "ObstacleId": 2,
+        "Weight": 2
+      },
+      {
+        "ObstacleId": 5,
+        "Weight": 2
+      },
+      {
+        "ObstacleId": 7,
+        "Weight": 2
+      },
+      {
+        "ObstacleId": 8,
+        "Weight": 2
+      },
+      {
+        "ObstacleId": 3,
+        "Weight": 3
+      },
+      {
+        "ObstacleId": 9,
+        "Weight": 5
+      }
+    ],
+    "FeverAirObstacleDropPermille": 400,
+    "ObstacleHitInvincibleMs": 500,
+    "ObstacleHitSeName": "se_battle_negative1",
+    "MaxConcurrentCandyCount": 200,
+    "CatchPopScalePermille": 1500,
+    "CatchPopDurationMs": 200,
+    "HitEffectScalePermille": 1000,
+    "HitEffectDurationMs": 700,
+    "AfterimageMinSpeedLevel": 3,
+    "RainbowAfterimageMinSpeedLevel": 4,
+    "AfterimageCount": 4,
+    "AfterimageIntervalMs": 50,
+    "AfterimageAlphaPermille": 450,
+    "RainbowHueCycleMs": 1200
+  }
+]

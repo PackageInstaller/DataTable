@@ -1,0 +1,782 @@
+[
+  {
+    "ShopTagId": 100001,
+    "Name": "セール",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 100002,
+    "Name": "おすすめ",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 1
+  },
+  {
+    "ShopTagId": 100003,
+    "Name": "ミラクルストーン",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 7,
+    "AssetKey": "",
+    "BadgeResetPeriod": 4
+  },
+  {
+    "ShopTagId": 100005,
+    "Name": "デイリー",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 1,
+    "SortNo": 4,
+    "AssetKey": "",
+    "BadgeResetPeriod": 1
+  },
+  {
+    "ShopTagId": 100006,
+    "Name": "ウィークリー",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 1,
+    "SortNo": 5,
+    "AssetKey": "",
+    "BadgeResetPeriod": 2
+  },
+  {
+    "ShopTagId": 100007,
+    "Name": "マンスリー",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 1,
+    "SortNo": 6,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 100009,
+    "Name": "1回限定",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 3,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 110000,
+    "Name": "サブスク",
+    "ShopId": 1,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 8,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200010,
+    "Name": "ミラクルストーン",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 100,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 200012,
+    "Name": "レイド-花",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 102,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200013,
+    "Name": "レイド-月",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 103,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200014,
+    "Name": "レイド-日",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 104,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200015,
+    "Name": "レイド-雪",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 105,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200016,
+    "Name": "レイド-その他",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 106,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 200021,
+    "Name": "チャレンジ",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 107,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 200031,
+    "Name": "ツアー",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 108,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300094,
+    "Name": "クリスマス",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 94,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300095,
+    "Name": "ハロウィン",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 95,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300096,
+    "Name": "豪華客船",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 96,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300097,
+    "Name": "海の家",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 97,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300098,
+    "Name": "ネオラント",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 98,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300099,
+    "Name": "ミストレア",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300100,
+    "Name": "メイド喫茶",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 100,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300101,
+    "Name": "お屋敷",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 101,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300201,
+    "Name": "陰陽寮",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 201,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300301,
+    "Name": "クラシック",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 301,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300401,
+    "Name": "ワンダーランド",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 401,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300501,
+    "Name": "ログハウス",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 501,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300601,
+    "Name": "モダン",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 601,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 300701,
+    "Name": "ハッピーランド",
+    "ShopId": 3,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 701,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 400012,
+    "Name": "ガチャポイント-紫",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 400013,
+    "Name": "ガチャポイント-緑",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 3,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 400014,
+    "Name": "ガチャポイント-赤",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 400015,
+    "Name": "ガチャポイント-青",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 3
+  },
+  {
+    "ShopTagId": 500010,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 8,
+    "AssetKey": "event_sidestory00001",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500020,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 7,
+    "AssetKey": "event_mainadvance00001",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500030,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 9,
+    "AssetKey": "event_sidestory00002",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500031,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "event_season00001",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500032,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500031,
+    "Layer": 1,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500033,
+    "Name": "チケット交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500031,
+    "Layer": 2,
+    "SortNo": 3,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500034,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 9,
+    "AssetKey": "event_sidestory00003",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500035,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "event_season00003",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500036,
+    "Name": "ミストレア",
+    "ShopId": 5,
+    "ParentShopTagId": 500035,
+    "Layer": 1,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500037,
+    "Name": "ネオラント",
+    "ShopId": 5,
+    "ParentShopTagId": 500035,
+    "Layer": 1,
+    "SortNo": 3,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500038,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999999,
+    "AssetKey": "event_sidestory00004",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500039,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999998,
+    "AssetKey": "event_mainadvance00002",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500040,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999997,
+    "AssetKey": "event_season00004",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500041,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999996,
+    "AssetKey": "event_sidestory00005",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500042,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999995,
+    "AssetKey": "event_season00006",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500043,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500042,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500044,
+    "Name": "チケット交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500042,
+    "Layer": 1,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500045,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999994,
+    "AssetKey": "event_sidestory00006",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500046,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999993,
+    "AssetKey": "event_season00008",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500047,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500046,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500048,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999992,
+    "AssetKey": "event_season00010",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500049,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500048,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500050,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999991,
+    "AssetKey": "event_sidestory00007",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500051,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999992,
+    "AssetKey": "event_season00012",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500052,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500051,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500053,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999991,
+    "AssetKey": "event_sidestory00008",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500054,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500053,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500055,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999990,
+    "AssetKey": "event_mainadvance00003",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500056,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500055,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500057,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999989,
+    "AssetKey": "event_season00014",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500058,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500057,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500059,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999988,
+    "AssetKey": "event_season00016",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500060,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500059,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500061,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999987,
+    "AssetKey": "event_season00018",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500062,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500061,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500063,
+    "Name": "イベント",
+    "ShopId": 5,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 99999986,
+    "AssetKey": "event_season00020",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 500064,
+    "Name": "コイン交換",
+    "ShopId": 5,
+    "ParentShopTagId": 500063,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 600001,
+    "Name": "Vip",
+    "ShopId": 6,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 600002,
+    "Name": "GP",
+    "ShopId": 7,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 600003,
+    "Name": "タイムセール",
+    "ShopId": 8,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 600004,
+    "Name": "非表示用",
+    "ShopId": 9,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 1000001,
+    "Name": "ドッペル交換所",
+    "ShopId": 2,
+    "ParentShopTagId": 0,
+    "Layer": 0,
+    "SortNo": 112,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 1000002,
+    "Name": "ゴールドコイン",
+    "ShopId": 2,
+    "ParentShopTagId": 1000001,
+    "Layer": 1,
+    "SortNo": 1,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  },
+  {
+    "ShopTagId": 1000003,
+    "Name": "シルバーコイン",
+    "ShopId": 2,
+    "ParentShopTagId": 1000001,
+    "Layer": 2,
+    "SortNo": 2,
+    "AssetKey": "",
+    "BadgeResetPeriod": 0
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "Id": 10001,
+    "Icon": "UI/SkillIcon/Heel_Back",
+    "BuffType": 0,
+    "Label": "後衛回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 10002,
+    "Icon": "UI/SkillIcon/Heel_DeBuff",
+    "BuffType": 0,
+    "Label": "デバフ回復",
+    "Description": "デバフを回復する"
+  },
+  {
+    "Id": 10003,
+    "Icon": "UI/SkillIcon/Heel_Front",
+    "BuffType": 0,
+    "Label": "前衛回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 10004,
+    "Icon": "UI/SkillIcon/Buff_Recovery_Up",
+    "BuffType": 0,
+    "Label": "蘇生",
+    "Description": "HPが0になったら最大HPの{0}%回復する"
+  },
+  {
+    "Id": 10005,
+    "Icon": "UI/SkillIcon/Heel_Large",
+    "BuffType": 0,
+    "Label": "回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 10006,
+    "Icon": "UI/SkillIcon/Heel_Normal",
+    "BuffType": 0,
+    "Label": "回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 10007,
+    "Icon": "UI/SkillIcon/Heel_Range_Large",
+    "BuffType": 0,
+    "Label": "全体回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 10008,
+    "Icon": "UI/SkillIcon/Heel_Range_Normal",
+    "BuffType": 0,
+    "Label": "全体回復",
+    "Description": "HPを回復する"
+  },
+  {
+    "Id": 20001,
+    "Icon": "UI/SkillIcon/StatusBuff_ATK",
+    "BuffType": 1,
+    "Label": "攻撃UP",
+    "Description": "攻撃力{0}%UP"
+  },
+  {
+    "Id": 20002,
+    "Icon": "UI/SkillIcon/StatuDebuff_ATK",
+    "BuffType": 2,
+    "Label": "攻撃DOWN",
+    "Description": "攻撃力{0}%DOWN"
+  },
+  {
+    "Id": 20003,
+    "Icon": "UI/SkillIcon/Buff_SpecialEffect",
+    "BuffType": 1,
+    "Label": "奥義ダメージUP",
+    "Description": "奥義ダメージ{0}%UP"
+  },
+  {
+    "Id": 20004,
+    "Icon": "UI/SkillIcon/DamageUp",
+    "BuffType": 2,
+    "Label": "スキルダメージDOWN",
+    "Description": "スキルダメージ{0}%DOWN"
+  },
+  {
+    "Id": 20005,
+    "Icon": "UI/SkillIcon/Buff_SkillEffect",
+    "BuffType": 1,
+    "Label": "スキルダメージUP",
+    "Description": "スキルダメージ{0}%UP"
+  },
+  {
+    "Id": 20006,
+    "Icon": "UI/SkillIcon/StatusBuff_ATK",
+    "BuffType": 1,
+    "Label": "バフ数によって攻撃UP",
+    "Description": "バフの量に応じて攻撃力UP"
+  },
+  {
+    "Id": 20007,
+    "Icon": "UI/SkillIcon/Buff_TP_Boost",
+    "BuffType": 1,
+    "Label": "TPブースト",
+    "Description": "TPを{0}回復する"
+  },
+  {
+    "Id": 20008,
+    "Icon": "UI/SkillIcon/Charge_Delete",
+    "BuffType": 2,
+    "Label": "チャージ減少",
+    "Description": "仮"
+  },
+  {
+    "Id": 20009,
+    "Icon": "UI/SkillIcon/Charge_Stop",
+    "BuffType": 2,
+    "Label": "チャージ停止",
+    "Description": "仮"
+  },
+  {
+    "Id": 20010,
+    "Icon": "UI/SkillIcon/StatusBuff_CRT",
+    "BuffType": 1,
+    "Label": "会心率UP",
+    "Description": "会心率{0}%UP"
+  },
+  {
+    "Id": 20011,
+    "Icon": "UI/SkillIcon/StatuDebuff_CRT",
+    "BuffType": 2,
+    "Label": "会心率DOWN",
+    "Description": "会心率{0}%DOWN"
+  },
+  {
+    "Id": 20012,
+    "Icon": "UI/SkillIcon/StatusBuff_CRTR",
+    "BuffType": 1,
+    "Label": "会心力UP",
+    "Description": "会心力{0}%UP"
+  },
+  {
+    "Id": 20013,
+    "Icon": "UI/SkillIcon/StatuDebuff_CRTR",
+    "BuffType": 2,
+    "Label": "会心力DOWN",
+    "Description": "会心力{0}%DOWN"
+  },
+  {
+    "Id": 20014,
+    "Icon": "UI/SkillIcon/StatusBuff_HP",
+    "BuffType": 1,
+    "Label": "HP増加",
+    "Description": "仮"
+  },
+  {
+    "Id": 20015,
+    "Icon": "UI/SkillIcon/StatuDebuff_HP",
+    "BuffType": 2,
+    "Label": "HP減少",
+    "Description": "仮"
+  },
+  {
+    "Id": 20016,
+    "Icon": "UI/SkillIcon/Buff_RangeAttack",
+    "BuffType": 1,
+    "Label": "範囲攻撃UP",
+    "Description": "仮"
+  },
+  {
+    "Id": 20101,
+    "Icon": "UI/SkillIcon/Defense_Normal",
+    "BuffType": 1,
+    "Label": "防御UP",
+    "Description": "防御力{0}%UP"
+  },
+  {
+    "Id": 20102,
+    "Icon": "UI/SkillIcon/DamageUp",
+    "BuffType": 2,
+    "Label": "防御DOWN",
+    "Description": "防御力{0}%DOWN"
+  },
+  {
+    "Id": 20103,
+    "Icon": "UI/SkillIcon/Defence_Protect",
+    "BuffType": 1,
+    "Label": "防護",
+    "Description": "仮"
+  },
+  {
+    "Id": 20104,
+    "Icon": "UI/SkillIcon/Defence_Reflection",
+    "BuffType": 1,
+    "Label": "反射",
+    "Description": "仮"
+  },
+  {
+    "Id": 20105,
+    "Icon": "UI/SkillIcon/Defense_Counter",
+    "BuffType": 1,
+    "Label": "カウンター",
+    "Description": "仮"
+  },
+  {
+    "Id": 20106,
+    "Icon": "UI/SkillIcon/Defense_Debuff",
+    "BuffType": 2,
+    "Label": "防御DOWN",
+    "Description": "防御力{0}%DOWN"
+  },
+  {
+    "Id": 29101,
+    "Icon": "UI/SkillIcon/Buff_Barrier",
+    "BuffType": 0,
+    "Label": "HPバリア",
+    "Description": "ダメージを肩代わりする"
+  },
+  {
+    "Id": 29201,
+    "Icon": "UI/SkillIcon/Defence_Taunt",
+    "BuffType": 0,
+    "Label": "ターゲット集中",
+    "Description": "敵からの攻撃をかばう"
+  },
+  {
+    "Id": 29202,
+    "Icon": "UI/SkillIcon/Defence_Taunt",
+    "BuffType": 0,
+    "Label": "ターゲット集中（後衛）",
+    "Description": "後衛に向かう敵の攻撃をかばう"
+  },
+  {
+    "Id": 30001,
+    "Icon": "UI/SkillIcon/Buff_Invincible",
+    "BuffType": 1,
+    "Label": "無敵",
+    "Description": "ダメージを受けない状態"
+  },
+  {
+    "Id": 30002,
+    "Icon": "UI/SkillIcon/Buff_Barrier",
+    "BuffType": 1,
+    "Label": "バリア",
+    "Description": "ダメージを肩代わりする"
+  },
+  {
+    "Id": 30002,
+    "Icon": "UI/SkillIcon/Buff_Delete",
+    "BuffType": 4,
+    "Label": "デバフ削除",
+    "Description": "バフを解除する"
+  },
+  {
+    "Id": 40001,
+    "Icon": "UI/SkillIcon/Sleep",
+    "BuffType": 4,
+    "Label": "ねむけ",
+    "Description": "奥義ダメージが減少している状態"
+  },
+  {
+    "Id": 40002,
+    "Icon": "UI/SkillIcon/Blind",
+    "BuffType": 4,
+    "Label": "まやかし",
+    "Description": "仮"
+  },
+  {
+    "Id": 40003,
+    "Icon": "UI/SkillIcon/Burn",
+    "BuffType": 4,
+    "Label": "炎上",
+    "Description": "仮"
+  },
+  {
+    "Id": 40004,
+    "Icon": "UI/SkillIcon/Cold",
+    "BuffType": 4,
+    "Label": "フリーズ",
+    "Description": "仮"
+  },
+  {
+    "Id": 40005,
+    "Icon": "UI/SkillIcon/Confusion_01",
+    "BuffType": 4,
+    "Label": "スタン",
+    "Description": "仮"
+  },
+  {
+    "Id": 40006,
+    "Icon": "UI/SkillIcon/Confusion_02",
+    "BuffType": 4,
+    "Label": "パニック",
+    "Description": "仮"
+  },
+  {
+    "Id": 40007,
+    "Icon": "UI/SkillIcon/Paralysis",
+    "BuffType": 4,
+    "Label": "麻痺",
+    "Description": "仮"
+  },
+  {
+    "Id": 40008,
+    "Icon": "UI/SkillIcon/Penetration",
+    "BuffType": 4,
+    "Label": "貫通",
+    "Description": "仮"
+  },
+  {
+    "Id": 40009,
+    "Icon": "UI/SkillIcon/Poison",
+    "BuffType": 4,
+    "Label": "毒",
+    "Description": "仮"
+  },
+  {
+    "Id": 40010,
+    "Icon": "UI/SkillIcon/Pursuit",
+    "BuffType": 4,
+    "Label": "追撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 40011,
+    "Icon": "UI/SkillIcon/Stop",
+    "BuffType": 4,
+    "Label": "停止",
+    "Description": "仮"
+  },
+  {
+    "Id": 50001,
+    "Icon": "UI/SkillIcon/Attack_All",
+    "BuffType": 0,
+    "Label": "全体攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 50002,
+    "Icon": "UI/SkillIcon/Attack_Back",
+    "BuffType": 0,
+    "Label": "後衛攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 50003,
+    "Icon": "UI/SkillIcon/Attack_Front",
+    "BuffType": 0,
+    "Label": "前衛攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 50004,
+    "Icon": "UI/SkillIcon/Attack_Normal",
+    "BuffType": 0,
+    "Label": "単体攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 50005,
+    "Icon": "UI/SkillIcon/Attack_Range",
+    "BuffType": 0,
+    "Label": "ランダム攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 50006,
+    "Icon": "UI/SkillIcon/Attack_Vertical",
+    "BuffType": 0,
+    "Label": "縦列攻撃",
+    "Description": "仮"
+  },
+  {
+    "Id": 60001,
+    "Icon": "UI/SkillIcon/Defense_Endure",
+    "BuffType": 3,
+    "Label": "踏ん張り",
+    "Description": "仮"
+  },
+  {
+    "Id": 70001,
+    "Icon": "UI/SkillIcon/Weapon_Axe_01",
+    "BuffType": 0,
+    "Label": "斧01",
+    "Description": "仮"
+  },
+  {
+    "Id": 70002,
+    "Icon": "UI/SkillIcon/Weapon_Axe_02",
+    "BuffType": 0,
+    "Label": "斧02",
+    "Description": "仮"
+  },
+  {
+    "Id": 70003,
+    "Icon": "UI/SkillIcon/Weapon_Bow",
+    "BuffType": 0,
+    "Label": "弓",
+    "Description": "仮"
+  },
+  {
+    "Id": 70004,
+    "Icon": "UI/SkillIcon/Weapon_Dagger",
+    "BuffType": 0,
+    "Label": "短刀",
+    "Description": "仮"
+  },
+  {
+    "Id": 70005,
+    "Icon": "UI/SkillIcon/Weapon_Gun_Handgun",
+    "BuffType": 0,
+    "Label": "ハンドガン",
+    "Description": "仮"
+  },
+  {
+    "Id": 70006,
+    "Icon": "UI/SkillIcon/Weapon_Gun_Launcher",
+    "BuffType": 0,
+    "Label": "ランチャー",
+    "Description": "仮"
+  },
+  {
+    "Id": 70007,
+    "Icon": "UI/SkillIcon/Weapon_Gun_Rifle",
+    "BuffType": 0,
+    "Label": "ライフル",
+    "Description": "仮"
+  },
+  {
+    "Id": 70008,
+    "Icon": "UI/SkillIcon/Weapon_Gun_Shotgun",
+    "BuffType": 0,
+    "Label": "ショットガン",
+    "Description": "仮"
+  },
+  {
+    "Id": 70009,
+    "Icon": "UI/SkillIcon/Weapon_Hammer_01",
+    "BuffType": 0,
+    "Label": "ハンマー01",
+    "Description": "仮"
+  },
+  {
+    "Id": 70010,
+    "Icon": "UI/SkillIcon/Weapon_Hammer_02",
+    "BuffType": 0,
+    "Label": "ハンマー02",
+    "Description": "仮"
+  },
+  {
+    "Id": 70011,
+    "Icon": "UI/SkillIcon/Weapon_Knuckle",
+    "BuffType": 0,
+    "Label": "ナックル",
+    "Description": "仮"
+  },
+  {
+    "Id": 70012,
+    "Icon": "UI/SkillIcon/Weapon_Kunai",
+    "BuffType": 0,
+    "Label": "クナイ",
+    "Description": "仮"
+  },
+  {
+    "Id": 70013,
+    "Icon": "UI/SkillIcon/Weapon_Rod_01",
+    "BuffType": 0,
+    "Label": "杖01",
+    "Description": "仮"
+  },
+  {
+    "Id": 70014,
+    "Icon": "UI/SkillIcon/Weapon_Rod_02",
+    "BuffType": 0,
+    "Label": "杖02",
+    "Description": "仮"
+  },
+  {
+    "Id": 70015,
+    "Icon": "UI/SkillIcon/Weapon_Shuriken",
+    "BuffType": 0,
+    "Label": "手裏剣",
+    "Description": "仮"
+  },
+  {
+    "Id": 70016,
+    "Icon": "UI/SkillIcon/Weapon_Spear_01",
+    "BuffType": 0,
+    "Label": "槍01",
+    "Description": "仮"
+  },
+  {
+    "Id": 70017,
+    "Icon": "UI/SkillIcon/Weapon_Spear_02",
+    "BuffType": 0,
+    "Label": "槍02",
+    "Description": "仮"
+  },
+  {
+    "Id": 70018,
+    "Icon": "UI/SkillIcon/Weapon_Spear_03",
+    "BuffType": 0,
+    "Label": "槍03",
+    "Description": "仮"
+  },
+  {
+    "Id": 70019,
+    "Icon": "UI/SkillIcon/Weapon_Sword_01",
+    "BuffType": 0,
+    "Label": "剣01",
+    "Description": "仮"
+  },
+  {
+    "Id": 70020,
+    "Icon": "UI/SkillIcon/Weapon_Sword_02",
+    "BuffType": 0,
+    "Label": "剣02",
+    "Description": "仮"
+  },
+  {
+    "Id": 70021,
+    "Icon": "UI/SkillIcon/Weapon_Sword_03",
+    "BuffType": 0,
+    "Label": "剣03",
+    "Description": "仮"
+  },
+  {
+    "Id": 70022,
+    "Icon": "UI/SkillIcon/Weapon_Sword_04",
+    "BuffType": 0,
+    "Label": "剣04",
+    "Description": "仮"
+  }
+]

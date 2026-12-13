@@ -1,0 +1,1512 @@
+[
+  {
+    "Id": 101,
+    "IconPath": "UI/SkillIcon/Attack_All",
+    "AssetPath": "",
+    "Text": "ダメージ分散",
+    "Description": "ダメージが他の敵に分散する",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 102,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP回復",
+    "Description": "WAVE開始時、SPを50回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 103,
+    "IconPath": "UI/SkillIcon/Heal_Normal",
+    "AssetPath": "",
+    "Text": "ライフ継続回復",
+    "Description": "味方はライフを毎秒2%回復、敵はライフを毎秒1%回復(40秒)",
+    "Value1Type": 1,
+    "Value2Type": 2,
+    "Category": 1
+  },
+  {
+    "Id": 104,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル攻撃回数UP",
+    "Description": "スキルの攻撃回数を+1",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 105,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "SP攻撃回数UP",
+    "Description": "SPの攻撃回数を+1",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 106,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "CT速度UP",
+    "Description": "CT速度を25%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 107,
+    "IconPath": "UI/SkillIcon/Heal_Normal",
+    "AssetPath": "",
+    "Text": "ライフ継続回復",
+    "Description": "味方はライフを毎秒2%回復(30秒)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 108,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "CT速度UP",
+    "Description": "CT速度を100%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 109,
+    "IconPath": "UI/SkillIcon/StatusBuff_CRTR",
+    "AssetPath": "",
+    "Text": "クリティカル率UP",
+    "Description": "クリティカル率を40%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 110,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージUP",
+    "Description": "スキルダメージを50%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 111,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSP",
+    "AssetPath": "",
+    "Text": "SP耐性UP",
+    "Description": "SP耐性を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 112,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージUP",
+    "Description": "スキルダメージを30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 113,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージUP",
+    "Description": "バトル開始10秒ごとにスキルダメージ+30％（最大+120%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 114,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSkill",
+    "AssetPath": "",
+    "Text": "スキル耐性UP",
+    "Description": "スキル耐性を{1}%アップ\n※この効果は打ち消せない",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 115,
+    "IconPath": "UI/SkillIcon/Heal_Normal",
+    "AssetPath": "",
+    "Text": "ライフ継続回復",
+    "Description": "バトル開始から30秒間のみライフを2秒ごとに2%回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 116,
+    "IconPath": "UI/SkillIcon/StatusBuff_ATK",
+    "AssetPath": "",
+    "Text": "パワーUP",
+    "Description": "パワーを30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 117,
+    "IconPath": "UI/SkillIcon/Debuff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "アシストスキル停止",
+    "Description": "バトル開始から10秒間、アシストCTが増えない",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 118,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "",
+    "Text": "SP回復",
+    "Description": "バトル開始時、SPを40回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 119,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSP",
+    "AssetPath": "",
+    "Text": "SP耐性UP",
+    "Description": "SP耐性を{1}%アップ\n※この効果は打ち消せない",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 120,
+    "IconPath": "UI/SkillIcon/Buff_SP_Boost",
+    "AssetPath": "",
+    "Text": "SP上昇量UP",
+    "Description": "SP上昇量を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 121,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "CT速度UP",
+    "Description": "CT速度を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 122,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP継続回復",
+    "Description": "戦闘開始から50秒間、SPを5秒ごとに20回復",
+    "Value1Type": 1,
+    "Value2Type": 2,
+    "Category": 1
+  },
+  {
+    "Id": 123,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "",
+    "Text": "SP回復",
+    "Description": "SPを10回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 124,
+    "IconPath": "UI/SkillIcon/Debuff_LifeRecovery",
+    "AssetPath": "",
+    "Text": "ライフ回復量DOWN",
+    "Description": "ライフ回復量を50%ダウン",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 125,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージUP",
+    "Description": "WAVE開始から30秒間、スキルダメージを\n40%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 126,
+    "IconPath": "UI/SkillIcon/Buff_SP_Boost",
+    "AssetPath": "",
+    "Text": "SP上昇量UP",
+    "Description": "SP上昇量を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 127,
+    "IconPath": "UI/SkillIcon/StatusBuff_CRTR",
+    "AssetPath": "",
+    "Text": "クリティカル率UP",
+    "Description": "クリティカル率を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 128,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP継続回復",
+    "Description": "WAVE開始から25秒間、\nSPを5秒ごとに20回復",
+    "Value1Type": 1,
+    "Value2Type": 2,
+    "Category": 1
+  },
+  {
+    "Id": 129,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "アシストCT短縮",
+    "Description": "WAVE開始時、すべてのアシストの\nCTを7秒短縮",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 130,
+    "IconPath": "UI/SkillIcon/Confusion_01",
+    "AssetPath": "",
+    "Text": "継続ダメージ",
+    "Description": "30秒間、3秒ごとに最大ライフの5%のダメージ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 131,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSP",
+    "AssetPath": "",
+    "Text": "SP耐性UP",
+    "Description": "30秒間、SP耐性50%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 132,
+    "IconPath": "UI/SkillIcon/Buff_SkillEffect",
+    "AssetPath": "",
+    "Text": "SPダメージUP",
+    "Description": "SPダメージを30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 133,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSkill",
+    "AssetPath": "",
+    "Text": "スキル耐性UP",
+    "Description": "スキル耐性を30%アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 134,
+    "IconPath": "UI/SkillIcon/Debuff_LifeRecovery",
+    "AssetPath": "",
+    "Text": "ライフ回復量DOWN",
+    "Description": "ライフ回復量を{1}%ダウン\n※この効果は打ち消せない",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 10001,
+    "IconPath": "UI/SkillIcon/Attack_Normal",
+    "AssetPath": "",
+    "Text": "単体攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10002,
+    "IconPath": "UI/SkillIcon/Attack_All",
+    "AssetPath": "",
+    "Text": "全体攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10003,
+    "IconPath": "UI/SkillIcon/Attack_Front",
+    "AssetPath": "",
+    "Text": "前衛攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10004,
+    "IconPath": "UI/SkillIcon/Attack_Back",
+    "AssetPath": "",
+    "Text": "後衛攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10005,
+    "IconPath": "UI/SkillIcon/Attack_Range",
+    "AssetPath": "",
+    "Text": "ランダム攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10006,
+    "IconPath": "UI/SkillIcon/Attack_Range",
+    "AssetPath": "",
+    "Text": "追加攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 10007,
+    "IconPath": "UI/SkillIcon/Attack_Vertical",
+    "AssetPath": "",
+    "Text": "縦列攻撃",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 0
+  },
+  {
+    "Id": 20001,
+    "IconPath": "UI/SkillIcon/Heal_Normal",
+    "AssetPath": "",
+    "Text": "ライフ回復",
+    "Description": "ライフを{1}回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20002,
+    "IconPath": "UI/SkillIcon/Heal_Large",
+    "AssetPath": "",
+    "Text": "全体回復",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20003,
+    "IconPath": "UI/SkillIcon/Heal_Range_Normal",
+    "AssetPath": "",
+    "Text": "回復大",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20004,
+    "IconPath": "UI/SkillIcon/Heal_Range_Large",
+    "AssetPath": "",
+    "Text": "全体回復大",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20005,
+    "IconPath": "UI/SkillIcon/Heal_Front",
+    "AssetPath": "",
+    "Text": "前衛回復",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20006,
+    "IconPath": "UI/SkillIcon/Heal_Back",
+    "AssetPath": "",
+    "Text": "後衛回復",
+    "Description": "",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20007,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP回復",
+    "Description": "SPを{1}回復",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 20008,
+    "IconPath": "UI/SkillIcon/Heal_Normal",
+    "AssetPath": "",
+    "Text": "ライフ継続回復",
+    "Description": "ライフを{2}秒ごとに{1}回復",
+    "Value1Type": 1,
+    "Value2Type": 2,
+    "Category": 1
+  },
+  {
+    "Id": 20009,
+    "IconPath": "UI/SkillIcon/Heal_Sp",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP継続回復",
+    "Description": "SPを{2}秒ごとに{1}回復",
+    "Value1Type": 1,
+    "Value2Type": 2,
+    "Category": 1
+  },
+  {
+    "Id": 30001,
+    "IconPath": "UI/SkillIcon/StatusBuff_HP",
+    "AssetPath": "",
+    "Text": "最大ライフUP",
+    "Description": "最大ライフを{1}アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30002,
+    "IconPath": "UI/SkillIcon/StatusBuff_ATK",
+    "AssetPath": "",
+    "Text": "パワーUP",
+    "Description": "パワーを{1}アップ",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30003,
+    "IconPath": "UI/SkillIcon/StatusBuff_CRT",
+    "AssetPath": "",
+    "Text": "会心率UP",
+    "Description": "会心率を{1}%アップ",
+    "Value1Type": 2,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30004,
+    "IconPath": "UI/SkillIcon/StatusBuff_CRTR",
+    "AssetPath": "",
+    "Text": "会心力UP",
+    "Description": "会心力を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30005,
+    "IconPath": "UI/SkillIcon/Buff_Recovery_Up",
+    "AssetPath": "",
+    "Text": "ライフ回復量UP",
+    "Description": "ライフ回復量を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30006,
+    "IconPath": "UI/SkillIcon/Buff_SP_Boost",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "SP上昇量UP",
+    "Description": "SP上昇量+{1}%",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30007,
+    "IconPath": "UI/SkillIcon/Buff_SP_Boost",
+    "AssetPath": "common_SP_UP_001",
+    "Text": "【ステージ効果】SP上昇量UP",
+    "Description": "SP上昇量を50%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30008,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージUP",
+    "Description": "スキルダメージを{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30009,
+    "IconPath": "UI/SkillIcon/Buff_SkillEffect",
+    "AssetPath": "",
+    "Text": "SPダメージUP",
+    "Description": "SPダメージを{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30010,
+    "IconPath": "UI/SkillIcon/StatusBuff_DEF",
+    "AssetPath": "",
+    "Text": "ダメージ耐性UP",
+    "Description": "ダメージ耐性を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30011,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSkill",
+    "AssetPath": "",
+    "Text": "スキル耐性UP",
+    "Description": "スキル耐性を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30012,
+    "IconPath": "UI/SkillIcon/Buff_DefenseSP",
+    "AssetPath": "",
+    "Text": "SP耐性UP",
+    "Description": "SP耐性を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30013,
+    "IconPath": "UI/SkillIcon/StatusBuff_DEF",
+    "AssetPath": "",
+    "Text": "会心耐性UP",
+    "Description": "会心耐性を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30014,
+    "IconPath": "UI/SkillIcon/Heal_DeBuff",
+    "AssetPath": "",
+    "Text": "デバフ解除",
+    "Description": "デバフを{1}個、解除",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30015,
+    "IconPath": "UI/SkillIcon/Defense_Debuff",
+    "AssetPath": "",
+    "Text": "デバフ無効",
+    "Description": "デバフを{1}回、無効",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30016,
+    "IconPath": "UI/SkillIcon/Buff_Barrier",
+    "AssetPath": "common_shield_player_001",
+    "Text": "シールド",
+    "Description": "ライフ{1}相当のシールドを付与",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30017,
+    "IconPath": "UI/SkillIcon/Buff_SkillEffect",
+    "AssetPath": "",
+    "Text": "【ステージ効果】SPダメージUP",
+    "Description": "SPのダメージが+25％になる",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30018,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "common_CT_UP_001",
+    "Text": "CT速度UP",
+    "Description": "CT速度を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30019,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル攻撃回数UP",
+    "Description": "スキル1と2の攻撃回数を+{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30020,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "SP攻撃回数UP",
+    "Description": "SPの攻撃回数を+{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30021,
+    "IconPath": "UI/SkillIcon/StatusBuff_CRT",
+    "AssetPath": "",
+    "Text": "クリティカル率UP",
+    "Description": "クリティカル率を{1}%アップ",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30022,
+    "IconPath": "UI/SkillIcon/Buff_SkillChargeTime",
+    "AssetPath": "",
+    "Text": "アシストCT短縮",
+    "Description": "アシストCTを{1}秒、短縮",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30031,
+    "IconPath": "UI/SkillIcon/Buff_Barrier",
+    "AssetPath": "common_shield_enemy_001",
+    "Text": "シールド",
+    "Description": "ライフ{1}相当のシールドを付与",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30101,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル1攻撃回数UP",
+    "Description": "スキル1の攻撃回数を+5(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30102,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル1攻撃回数UP",
+    "Description": "スキル1の攻撃回数を+6(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30103,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル1攻撃回数UP",
+    "Description": "スキル1の攻撃回数を+7(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30104,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル2攻撃回数UP",
+    "Description": "スキル2の攻撃回数を+5(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30105,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル2攻撃回数UP",
+    "Description": "スキル2の攻撃回数を+6(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 30106,
+    "IconPath": "UI/SkillIcon/Buff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル2攻撃回数UP",
+    "Description": "スキル2の攻撃回数を+7(1回のみ)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 39001,
+    "IconPath": "Character/ui/ui_oku_kam_2025_01_mc/ui_oku_kam_2025_01_mc_skill_icon",
+    "AssetPath": "",
+    "Text": "絆の因子",
+    "Description": "因子の数に応じて様々な効果を得られる\nスペシャル使用時にすべての因子を消費する",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 1
+  },
+  {
+    "Id": 40001,
+    "IconPath": "UI/SkillIcon/StatusDebuff_HP",
+    "AssetPath": "",
+    "Text": "最大ライフDOWN",
+    "Description": "最大ライフを{1}ダウン",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40002,
+    "IconPath": "UI/SkillIcon/StatusDebuff_ATK",
+    "AssetPath": "",
+    "Text": "パワーDOWN",
+    "Description": "パワーを{1}ダウン",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40003,
+    "IconPath": "UI/SkillIcon/StatusDebuff_CRT",
+    "AssetPath": "",
+    "Text": "会心率DOWN",
+    "Description": "会心率を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40004,
+    "IconPath": "UI/SkillIcon/StatusDebuff_CRTR",
+    "AssetPath": "",
+    "Text": "会心力DOWN",
+    "Description": "会心力を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40005,
+    "IconPath": "UI/SkillIcon/Debuff_LifeRecovery",
+    "AssetPath": "",
+    "Text": "ライフ回復量DOWN",
+    "Description": "ライフ回復量を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40006,
+    "IconPath": "UI/SkillIcon/Debuff_Sp_Boost",
+    "AssetPath": "common_SP_DOWN_001",
+    "Text": "SP上昇量DOWN",
+    "Description": "SP上昇量を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40007,
+    "IconPath": "UI/SkillIcon/StatusDebuff_CRT",
+    "AssetPath": "",
+    "Text": "クリティカル率DOWN",
+    "Description": "クリティカル率を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40008,
+    "IconPath": "UI/SkillIcon/Debuff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキルダメージDOWN",
+    "Description": "スキルダメージを{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40009,
+    "IconPath": "UI/SkillIcon/Debuff_SkillEffect",
+    "AssetPath": "",
+    "Text": "SPダメージDOWN",
+    "Description": "SPダメージを{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40010,
+    "IconPath": "UI/SkillIcon/StatusDebuff_DEF",
+    "AssetPath": "",
+    "Text": "ダメージ耐性DOWN",
+    "Description": "ダメージ耐性を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40011,
+    "IconPath": "UI/SkillIcon/DeBuff_DefenseSkill",
+    "AssetPath": "",
+    "Text": "スキル耐性DOWN",
+    "Description": "スキル耐性を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40012,
+    "IconPath": "UI/SkillIcon/DeBuff_DefenseSP",
+    "AssetPath": "",
+    "Text": "SP耐性DOWN",
+    "Description": "SP耐性を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40013,
+    "IconPath": "UI/SkillIcon/StatusDebuff_DEF",
+    "AssetPath": "",
+    "Text": "会心耐性DOWN",
+    "Description": "会心耐性を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40014,
+    "IconPath": "Buff_Delete",
+    "AssetPath": "",
+    "Text": "バフ解除",
+    "Description": "バフを{1}個、解除",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40015,
+    "IconPath": "UI/SkillIcon/Buff_Delete",
+    "AssetPath": "",
+    "Text": "特定バフ解除",
+    "Description": "特定のバフを1個、解除",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40016,
+    "IconPath": "UI/SkillIcon/Confusion_01",
+    "AssetPath": "",
+    "Text": "継続ダメージ",
+    "Description": "※未使用",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40018,
+    "IconPath": "UI/SkillIcon/Debuff_SkillChargeTime",
+    "AssetPath": "common_CT_DOWN_001",
+    "Text": "CT速度DOWN",
+    "Description": "CT速度を{1}%ダウン",
+    "Value1Type": 4,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40019,
+    "IconPath": "UI/SkillIcon/Debuff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "スキル攻撃回数DOWN",
+    "Description": "スキル攻撃回数を-{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40020,
+    "IconPath": "UI/SkillIcon/Debuff_SkillDamageCount",
+    "AssetPath": "",
+    "Text": "SP攻撃回数DOWN",
+    "Description": "SP攻撃回数を-{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40021,
+    "IconPath": "UI/SkillIcon/DeBuff_SkillDamageReceived",
+    "AssetPath": "",
+    "Text": "スキル被攻撃回数UP",
+    "Description": "受けるスキルの攻撃回数を+{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 40022,
+    "IconPath": "UI/SkillIcon/DeBuff_SPDamageReceived",
+    "AssetPath": "",
+    "Text": "SP被攻撃回数UP",
+    "Description": "受けるSPの攻撃回数を+{1}",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 2
+  },
+  {
+    "Id": 50001,
+    "IconPath": "UI/SkillIcon/Positive_Fine",
+    "AssetPath": "common_positive_set",
+    "Text": "元気",
+    "Description": "ライフを回復するたび、スキルダメージ上昇\n(+1%×元気の数) ※最大+200%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50002,
+    "IconPath": "UI/SkillIcon/Positive_Hustle",
+    "AssetPath": "common_positive_set",
+    "Text": "やる気",
+    "Description": "ライフを回復するたび、SPダメージ上昇\n(+1%×やる気の数) ※最大+200%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50003,
+    "IconPath": "UI/SkillIcon/Positive_Spread",
+    "AssetPath": "common_positive_set",
+    "Text": "制圧",
+    "Description": "スキルでダメージを与えたとき、他の敵にも\nダメージ(4%×制圧の数) ※最大40%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50004,
+    "IconPath": "UI/SkillIcon/Positive_Radiance",
+    "AssetPath": "common_positive_set",
+    "Text": "御利益",
+    "Description": "スペシャルを使用したとき、SP回復\n(+3×御利益の数) ※最大+30",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50005,
+    "IconPath": "UI/SkillIcon/Positive_Resolve",
+    "AssetPath": "common_positive_set",
+    "Text": "信念",
+    "Description": "日属性のキャラ数に応じてスキルダメージ上昇\n(+1%×キャラ数×信念の数) ※最大+120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50006,
+    "IconPath": "UI/SkillIcon/Positive_Yell",
+    "AssetPath": "common_positive_set",
+    "Text": "応援",
+    "Description": "バフが付与されるたび、スキルダメージ上昇\n(+1%×応援の数) ※最大+100%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50007,
+    "IconPath": "UI/SkillIcon/Positive_Overdrive",
+    "AssetPath": "common_positive_set",
+    "Text": "活性",
+    "Description": "日属性のキャラ数に応じてSPダメージ上昇\n(+1%×キャラ数×活性の数) ※最大+120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50008,
+    "IconPath": "UI/SkillIcon/Positive_Kudos",
+    "AssetPath": "common_positive_set",
+    "Text": "称賛",
+    "Description": "バフが付与されるたび、SPダメージ上昇\n(+1%×称賛の数) ※最大+100%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50009,
+    "IconPath": "UI/SkillIcon/Positive_Tailwind",
+    "AssetPath": "common_positive_set",
+    "Text": "追風",
+    "Description": "追風の数だけスキルダメージ上昇(+20%×追風の数) ※最大+200% 月属性はパワー上昇(+3%×追風の数) ※最大+30%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50010,
+    "IconPath": "UI/SkillIcon/Positive_Tailwind",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※追風用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50011,
+    "IconPath": "UI/SkillIcon/Positive_Bold",
+    "AssetPath": "common_positive_set",
+    "Text": "大胆",
+    "Description": "スペシャルを使用するたび、SPダメージ上昇\n(+4%×大胆の数) ※最大+100%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50012,
+    "IconPath": "UI/SkillIcon/Positive_Motivate",
+    "AssetPath": "common_positive_set",
+    "Text": "モチベ",
+    "Description": "パワーとCT速度上昇\n(+4%×モチベの数) ※最大+32%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50013,
+    "IconPath": "UI/SkillIcon/Positive_Motivate",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※モチベ用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50014,
+    "IconPath": "UI/SkillIcon/Positive_Sunnyspot",
+    "AssetPath": "common_positive_set",
+    "Text": "陽だまり",
+    "Description": "次の1回のSP発動後、SP回復\n(+40×陽だまりの数) ※最大+80 SP上昇量の影響を受けない",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50015,
+    "IconPath": "Character/ui/ui_nike_kam_2026_01_mc/ui_nike_kam_2026_01_mc_skill_icon",
+    "AssetPath": "common_positive_set",
+    "Text": "祝福のダイス",
+    "Description": "パワー・SPダメージ・スキルダメージ上昇\n(ダイスの数に応じて各+1%〜最大+21%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50016,
+    "IconPath": "Character/ui/ui_nike_kam_2026_01_mc/ui_nike_kam_2026_01_mc_skill_icon",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※祝福のダイス用に3つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50017,
+    "IconPath": "Character/ui/ui_nike_kam_2026_01_mc/ui_nike_kam_2026_01_mc_skill_icon",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※祝福のダイス用に3つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50018,
+    "IconPath": "UI/SkillIcon/Positive_Luckystar",
+    "AssetPath": "common_positive_set",
+    "Text": "幸運の星",
+    "Description": "クリティカルが発生するたび\nSPダメージ・スキルダメージ上昇(+2%×幸運の星の数) ※各最大+120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50019,
+    "IconPath": "UI/SkillIcon/Positive_Luckystar",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※幸運の星用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50020,
+    "IconPath": "Character/ui/ui_hoenhaimu_leg_2026_01_ac/ui_hoenhaimu_leg_2026_01_ac_skill_icon",
+    "AssetPath": "common_positive_set",
+    "Text": "英気",
+    "Description": "スキル1とスキル2の攻撃回数上昇\n(+1×英気の数) ※最大+4",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50021,
+    "IconPath": "UI/SkillIcon/Positive_Banreinoutage",
+    "AssetPath": "common_positive_set",
+    "Text": "万霊の宴",
+    "Description": "スキルダメージ・CT速度上昇\n(+4%・+1.6%×万霊の宴の数 ※最大15個)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50022,
+    "IconPath": "UI/SkillIcon/Positive_Banreinoutage",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※万霊の宴用に3つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50023,
+    "IconPath": "UI/SkillIcon/Positive_Banreinoutage",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※万霊の宴用に3つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50024,
+    "IconPath": "UI/SkillIcon/Positive_Gaisinhu",
+    "AssetPath": "common_positive_set",
+    "Text": "凱神布",
+    "Description": "SPダメージ上昇(5個以上で追加効果)\n(+10%×凱神布の数 ※最大+100%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50025,
+    "IconPath": "UI/SkillIcon/Positive_Gaisinhu",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※凱神布用に4つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50026,
+    "IconPath": "UI/SkillIcon/Positive_Gaisinhu",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※凱神布用に4つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50027,
+    "IconPath": "UI/SkillIcon/Positive_Gaisinhu",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※凱神布用に4つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50028,
+    "IconPath": "UI/SkillIcon/Positive_kobu",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※鼓舞は2026/10/23のアシスト調整で廃止したため欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50029,
+    "IconPath": "UI/SkillIcon/Positive_QueenStrategy",
+    "AssetPath": "common_positive_set",
+    "Text": "女王の知略",
+    "Description": "SPダメージ・スキルダメージ上昇\n(+6%×女王の知略の数) ※各最大+30%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50030,
+    "IconPath": "UI/SkillIcon/Positive_QueenStrategy",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※女王の知略用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50031,
+    "IconPath": "UI/SkillIcon/Positive_QueenMajesty",
+    "AssetPath": "common_positive_set",
+    "Text": "女王の威容",
+    "Description": "パワー上昇、6個以上でクリティカル率上昇\n(+6%×女王の威容の数) ※最大+96%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50032,
+    "IconPath": "UI/SkillIcon/Positive_Gekko",
+    "AssetPath": "common_positive_set",
+    "Text": "月光",
+    "Description": "SPダメージ上昇(月属性はパワーも)\n(+12%×月光の数 ※最大+180%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50033,
+    "IconPath": "UI/SkillIcon/Positive_Gekko",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※月光用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50034,
+    "IconPath": "UI/SkillIcon/Positive_Bunnycharge",
+    "AssetPath": "common_positive_set",
+    "Text": "バニーチャージ",
+    "Description": "パワー上昇\n(+2%×バニーチャージの数 ※最大+40%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50035,
+    "IconPath": "UI/SkillIcon/Positive_Seishojo",
+    "AssetPath": "common_positive_set",
+    "Text": "聖少女の加護",
+    "Description": "バフの数だけSPダメージ・スキルダメージ上昇\n(+0.5%×バフの数×加護の数 ※最大+117%)",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50036,
+    "IconPath": "UI/SkillIcon/Positive_Seishojo",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※聖少女の加護用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50037,
+    "IconPath": "UI/SkillIcon/Positive_Presentbunny",
+    "AssetPath": "common_positive_set",
+    "Text": "プレゼントバニー",
+    "Description": "ライフを回復するたび、SPダメージ・スキルダメージ上昇\n(+1%×プレゼントバニーの数) ※最大+160%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 50038,
+    "IconPath": "UI/SkillIcon/Positive_Presentbunny",
+    "AssetPath": "common_positive_set",
+    "Text": "※欠番",
+    "Description": "※プレゼントバニー用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 3
+  },
+  {
+    "Id": 60001,
+    "IconPath": "UI/SkillIcon/Negative_Fear",
+    "AssetPath": "common_negative_set",
+    "Text": "魅惑",
+    "Description": "花属性のキャラ数に応じてスキル耐性低下\n(-1%×キャラ数×魅惑の数) ※最大-120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60002,
+    "IconPath": "UI/SkillIcon/Negative_Enfeeble",
+    "AssetPath": "common_negative_set",
+    "Text": "圧迫",
+    "Description": "スキル耐性低下\n(-20%×圧迫の数) ※最大-200%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60003,
+    "IconPath": "UI/SkillIcon/Negative_Prank",
+    "AssetPath": "common_negative_set",
+    "Text": "悪戯",
+    "Description": "デバフが付与されるたび、SP耐性低下\n(-1%×悪戯の数) ※最大-100%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60004,
+    "IconPath": "UI/SkillIcon/Negative_Overwhelm",
+    "AssetPath": "common_negative_set",
+    "Text": "抱擁",
+    "Description": "スペシャルで攻撃されるたび、SP耐性低下\n(-4%×抱擁の数) ※最大-100%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60005,
+    "IconPath": "UI/SkillIcon/Negative_Pressure",
+    "AssetPath": "common_negative_set",
+    "Text": "束縛",
+    "Description": "1秒に1回、ダメージ\n(合計パワー5%×束縛の数) ※最大50%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60006,
+    "IconPath": "UI/SkillIcon/Negative_Crack",
+    "AssetPath": "common_negative_set",
+    "Text": "寒気",
+    "Description": "雪属性のキャラ数に応じてSP耐性低下\n(-1%×キャラ数×寒気の数) ※最大-120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60007,
+    "IconPath": "UI/SkillIcon/Negative_StunLock",
+    "AssetPath": "common_kugizuke_001",
+    "Text": "行動不能",
+    "Description": "クールタイムを停止する",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60008,
+    "IconPath": "UI/SkillIcon/Negative_Loss",
+    "AssetPath": "common_negative_set",
+    "Text": "喪失",
+    "Description": "SP耐性低下\n(-40%×喪失の数) ※最大-160%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60009,
+    "IconPath": "UI/SkillIcon/Negative_Burden",
+    "AssetPath": "common_negative_set",
+    "Text": "重圧",
+    "Description": "スペシャルを使用するたび、SP耐性とスキル耐性低下\n(-25%×重圧の数) ※最大-250%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60010,
+    "IconPath": "UI/SkillIcon/Negative_Burden",
+    "AssetPath": "common_negative_set",
+    "Text": "※欠番",
+    "Description": "※重圧用に2つ利用するのでこちらは欠番",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60011,
+    "IconPath": "UI/SkillIcon/Negative_Hazymonn",
+    "AssetPath": "common_negative_set",
+    "Text": "朧月",
+    "Description": "SP耐性低下\n(-20%×朧月の数) ※最大-200%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  },
+  {
+    "Id": 60012,
+    "IconPath": "UI/SkillIcon/Negative_Kyoka",
+    "AssetPath": "common_negative_set",
+    "Text": "虚花",
+    "Description": "SP耐性低下\n(-4%×虚花の数) ※最大-120%",
+    "Value1Type": 1,
+    "Value2Type": 1,
+    "Category": 4
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "TownFacilityId": 1,
+    "Name": "スタンプラリー",
+    "RequiredQuestId": 11002022,
+    "RequiredRank": 40,
+    "FacilityType": 0
+  },
+  {
+    "TownFacilityId": 2,
+    "Name": "祝祭の時計塔",
+    "RequiredQuestId": 11003015,
+    "RequiredRank": 0,
+    "FacilityType": 2
+  },
+  {
+    "TownFacilityId": 3,
+    "Name": "おみやげや",
+    "RequiredQuestId": 11001005,
+    "RequiredRank": 5,
+    "FacilityType": 1
+  },
+  {
+    "TownFacilityId": 4,
+    "Name": "大図書館",
+    "RequiredQuestId": 11001025,
+    "RequiredRank": 20,
+    "FacilityType": 3
+  },
+  {
+    "TownFacilityId": 5,
+    "Name": "遠征",
+    "RequiredQuestId": 11003015,
+    "RequiredRank": 50,
+    "FacilityType": 4
+  },
+  {
+    "TownFacilityId": 6,
+    "Name": "マイハウス",
+    "RequiredQuestId": 11001001,
+    "RequiredRank": 0,
+    "FacilityType": 5
+  },
+  {
+    "TownFacilityId": 7,
+    "Name": "イベント",
+    "RequiredQuestId": 11001025,
+    "RequiredRank": 0,
+    "FacilityType": 6
+  },
+  {
+    "TownFacilityId": 8,
+    "Name": "錬成",
+    "RequiredQuestId": 11003015,
+    "RequiredRank": 0,
+    "FacilityType": 7
+  },
+  {
+    "TownFacilityId": 9,
+    "Name": "チケットカウンター",
+    "RequiredQuestId": 11001005,
+    "RequiredRank": 5,
+    "FacilityType": 8
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "FurnitureTagId": 1,
+    "ParentFurnitureTagId": 0,
+    "Name": "家具",
+    "SortNo": 1
+  },
+  {
+    "FurnitureTagId": 2,
+    "ParentFurnitureTagId": 0,
+    "Name": "インテリア",
+    "SortNo": 2
+  },
+  {
+    "FurnitureTagId": 3,
+    "ParentFurnitureTagId": 0,
+    "Name": "内装",
+    "SortNo": 3
+  },
+  {
+    "FurnitureTagId": 4,
+    "ParentFurnitureTagId": 0,
+    "Name": "その他",
+    "SortNo": 4
+  },
+  {
+    "FurnitureTagId": 101,
+    "ParentFurnitureTagId": 1,
+    "Name": "椅子",
+    "SortNo": 101
+  },
+  {
+    "FurnitureTagId": 102,
+    "ParentFurnitureTagId": 1,
+    "Name": "机",
+    "SortNo": 102
+  },
+  {
+    "FurnitureTagId": 103,
+    "ParentFurnitureTagId": 1,
+    "Name": "ベッド",
+    "SortNo": 103
+  },
+  {
+    "FurnitureTagId": 104,
+    "ParentFurnitureTagId": 1,
+    "Name": "収納家具",
+    "SortNo": 104
+  },
+  {
+    "FurnitureTagId": 201,
+    "ParentFurnitureTagId": 2,
+    "Name": "敷物",
+    "SortNo": 201
+  },
+  {
+    "FurnitureTagId": 202,
+    "ParentFurnitureTagId": 2,
+    "Name": "扉・窓",
+    "SortNo": 202
+  },
+  {
+    "FurnitureTagId": 203,
+    "ParentFurnitureTagId": 2,
+    "Name": "壁の装飾品",
+    "SortNo": 203
+  },
+  {
+    "FurnitureTagId": 204,
+    "ParentFurnitureTagId": 2,
+    "Name": "雑貨",
+    "SortNo": 204
+  },
+  {
+    "FurnitureTagId": 301,
+    "ParentFurnitureTagId": 3,
+    "Name": "壁紙",
+    "SortNo": 301
+  },
+  {
+    "FurnitureTagId": 302,
+    "ParentFurnitureTagId": 3,
+    "Name": "床",
+    "SortNo": 302
+  }
+]

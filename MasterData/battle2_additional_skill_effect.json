@@ -1,0 +1,2451 @@
+[
+  {
+    "Id": 91000020,
+    "SkillId": 100002,
+    "Slot": 0,
+    "Name": "バフ強化",
+    "Description": "味方全体にパワー<color=#ff0078>+7%</color>、スキルダメージ<color=#ff0078>+10%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30002,
+        "Values": {
+          "target_type": "FriendAll",
+          "atk_up": "0.07",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30008,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.1",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000021,
+    "SkillId": 100002,
+    "Slot": 1,
+    "Name": "回復追加",
+    "Description": "味方全体に<color=#ff0078>35%</color>のヒール、スキルダメージ<color=#ff0078>+7%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 20001,
+        "Values": {
+          "target_type": "FriendAll",
+          "heal": "0.35",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30008,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.07",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000220,
+    "SkillId": 100022,
+    "Slot": 0,
+    "Name": "追撃",
+    "Description": "追加で敵単体に<color=#009cff>1100%</color>のダメージ",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "11.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000221,
+    "SkillId": 100022,
+    "Slot": 1,
+    "Name": "追撃・ヒール",
+    "Description": "追加で敵単体に<color=#009cff>600%</color>のダメージ\n味方前衛に<color=#ff0078>20%</color>のヒール",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "6.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 20001,
+        "Values": {
+          "target_type": "FriendFront",
+          "heal": "0.2",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000320,
+    "SkillId": 100032,
+    "Slot": 0,
+    "Name": "スキルダメージアップ・れじぇくろ支援",
+    "Description": "味方全体にスキルダメージ<color=#ff0078>+7%</color>(30秒)、デバフを2つ解除\n味方れじぇくろキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30008,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.07",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30014,
+        "Values": {
+          "target_type": "FriendAll",
+          "debuff_remove_count": "2",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000420,
+    "SkillId": 100042,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン・UNITIA・テクロノス支援",
+    "Description": "敵前衛にスキル耐性<color=#009cff>-7%</color>(30秒)\n味方UNITIA・テクロノスキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40011,
+        "Values": {
+          "target_type": "EnemyFrontAll",
+          "skill_damage_resist_down": "0.07",
+          "debuff_time": "30",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000620,
+    "SkillId": 100062,
+    "Slot": 0,
+    "Name": "パワーアップ",
+    "Description": "味方全体にパワー<color=#ff0078>+15%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30002,
+        "Values": {
+          "target_type": "FriendAll",
+          "atk_up": "0.15",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000621,
+    "SkillId": 100062,
+    "Slot": 1,
+    "Name": "ヒール能力",
+    "Description": "味方全体に<color=#ff0078>45%</color>のヒール",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 20001,
+        "Values": {
+          "target_type": "FriendAll",
+          "heal": "0.45",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000720,
+    "SkillId": 100072,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-2%</color>(最大<color=#009cff>-14%</color>)(30秒)\n(対象のネガティブの数だけスキル耐性<color=#009cff>-3%</color>)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.02 + {TargetNegativeCount:4} * 0.03",
+          "debuff_time": "30",
+          "trigger_id": "6",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000721,
+    "SkillId": 100072,
+    "Slot": 1,
+    "Name": "追撃・SP上昇量ダウン",
+    "Description": "追加で敵全体に<color=#009cff>400%</color>のダメージ\n敵全体にSP上昇量<color=#009cff>-15%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "4.0",
+          "damage_count": "1",
+          "trigger_id": "6",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40006,
+        "Values": {
+          "target_type": "EnemyAll",
+          "sp_multiplier_down": "0.15",
+          "debuff_time": "30",
+          "trigger_id": "6",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000820,
+    "SkillId": 100082,
+    "Slot": 0,
+    "Name": "追撃",
+    "Description": "追加でランダムに2回<color=#009cff>750%</color>のダメージ",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "7.5",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "7.5",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000821,
+    "SkillId": 100082,
+    "Slot": 1,
+    "Name": "追撃・SP耐性ダウン",
+    "Description": "追加でランダムに2回<color=#009cff>400%</color>のダメージ\n敵全体にSP耐性<color=#009cff>-20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "4.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "4.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.2",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91000920,
+    "SkillId": 100092,
+    "Slot": 0,
+    "Name": "SP上昇量ダウン・あやらぶ支援",
+    "Description": "敵全体にSP上昇量<color=#009cff>-15%</color>(30秒)\n味方あやらぶキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40006,
+        "Values": {
+          "target_type": "EnemyAll",
+          "sp_multiplier_down": "0.15",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001020,
+    "SkillId": 100102,
+    "Slot": 0,
+    "Name": "追撃・神姫支援",
+    "Description": "追加でランダムに1回<color=#009cff>1100%</color>のダメージ\n味方神姫キャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "11.0",
+          "damage_count": "1",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "trigger_id": "4",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001120,
+    "SkillId": 100112,
+    "Slot": 0,
+    "Name": "SP耐性アップ・れじぇくろ支援",
+    "Description": "味方前衛にSP耐性<color=#ff0078>+15%</color>(60秒)\n味方れじぇくろキャラにSP<color=#ff0078>+12</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30012,
+        "Values": {
+          "target_type": "FriendFront",
+          "special_damage_resist_up": "0.15",
+          "buff_time": "60",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "12",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001320,
+    "SkillId": 100132,
+    "Slot": 0,
+    "Name": "後衛にもバフ",
+    "Description": "味方後衛にCT速度<color=#ff0078>+16%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30024,
+        "Values": {
+          "target_type": "FriendBack",
+          "skill_speed_up": "0.16",
+          "buff_time": "30",
+          "trigger_id": "11",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001321,
+    "SkillId": 100132,
+    "Slot": 1,
+    "Name": "デバフ追加",
+    "Description": "敵全体にSP上昇量<color=#009cff>-10%</color>、CT速度<color=#009cff>-10%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40006,
+        "Values": {
+          "target_type": "EnemyAll",
+          "sp_multiplier_down": "0.1",
+          "debuff_time": "30",
+          "trigger_id": "11",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40024,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_speed_down": "0.1",
+          "debuff_time": "30",
+          "trigger_id": "11",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001520,
+    "SkillId": 100152,
+    "Slot": 0,
+    "Name": "SPチャージ・UNITIA・テクロノス支援",
+    "Description": "自分のポジティブの数だけ味方全体にSP<color=#ff0078>+2</color>(最大<color=#ff0078>+12</color>)\n味方UNITIA・テクロノスキャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "{PositiveCount:6} * 2",
+          "trigger": "SelfPositive",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001620,
+    "SkillId": 100162,
+    "Slot": 0,
+    "Name": "追撃・あやらぶ支援",
+    "Description": "追加で敵単体に<color=#009cff>1000%</color>のダメージ　この攻撃はクリティカル率+40%\n味方あやらぶキャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10005,
+        "Values": {
+          "cri_percent": "40",
+          "damage": "10.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91001720,
+    "SkillId": 100172,
+    "Slot": 0,
+    "Name": "ヒール・神姫支援",
+    "Description": "味方全体は3秒毎に対象のパワーの<color=#ff0078>10%</color>分のライフを回復(30秒)\n味方神姫キャラにSP<color=#ff0078>+12</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 20002,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "{TargetCurrentAtk} * 0.1",
+          "interval": "3",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "12",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002020,
+    "SkillId": 100202,
+    "Slot": 0,
+    "Name": "SPダメージダウン・UNITIA・テクロノス支援",
+    "Description": "敵全体にCT速度<color=#009cff>-10%</color>、SPダメージ<color=#009cff>-10%</color>(30秒)\n味方UNITIA・テクロノスキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40024,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_speed_down": "0.1",
+          "debuff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40009,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_down": "0.1",
+          "debuff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002220,
+    "SkillId": 100222,
+    "Slot": 0,
+    "Name": "追撃・れじぇくろ支援",
+    "Description": "追加で敵全体に<color=#009cff>950%</color>のダメージ\n味方れじぇくろキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "9.5",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002320,
+    "SkillId": 100232,
+    "Slot": 0,
+    "Name": "SPチャージ・あやらぶ支援",
+    "Description": "味方後衛にSP<color=#ff0078>+12</color>\n味方あやらぶキャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 21001,
+        "Values": {
+          "target_type": "FriendBack",
+          "sp_heal": "12",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "2",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002420,
+    "SkillId": 100242,
+    "Slot": 0,
+    "Name": "SP耐性ダウン・れじぇくろ支援",
+    "Description": "敵全体にSP耐性<color=#009cff>-7%</color>(30秒)\n味方れじぇくろキャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.07",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002820,
+    "SkillId": 100282,
+    "Slot": 0,
+    "Name": "ヒール・神姫支援",
+    "Description": "味方前衛に<color=#ff0078>20%</color>のヒール\n味方神姫キャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 20000,
+        "Values": {
+          "target_type": "FriendFront",
+          "formulas": "{CurrentAtk} * 0.2",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91002920,
+    "SkillId": 100292,
+    "Slot": 0,
+    "Name": "追撃・あやらぶ支援",
+    "Description": "追加でランダムに2回<color=#009cff>480%</color>のダメージ\n味方あやらぶキャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "4.8",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 10002,
+        "Values": {
+          "target_type": "EnemyOne",
+          "damage": "4.8",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003120,
+    "SkillId": 100312,
+    "Slot": 0,
+    "Name": "回復量ダウン・あやらぶ支援",
+    "Description": "敵全体に回復量<color=#009cff>-15%</color>(30秒)、バフを2つ解除\n味方あやらぶキャラにSP<color=#ff0078>+12</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40005,
+        "Values": {
+          "target_type": "EnemyAll",
+          "hp_multiplier": "0.15",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40014,
+        "Values": {
+          "target_type": "EnemyAll",
+          "buff_remove_count": "2",
+          "trigger_id": "1",
+          "trigger_index": "2"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "12",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003220,
+    "SkillId": 100322,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-10%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.1",
+          "debuff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003221,
+    "SkillId": 100322,
+    "Slot": 1,
+    "Name": "両隣パワーアップ",
+    "Description": "両隣の味方にパワー<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30002,
+        "Values": {
+          "target_type": "FriendSide",
+          "atk_up": "0.2",
+          "buff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003320,
+    "SkillId": 100332,
+    "Slot": 0,
+    "Name": "回復量アップ・神姫支援",
+    "Description": "味方全体に回復量<color=#ff0078>+7%</color>(30秒)\n味方神姫キャラのスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30005,
+        "Values": {
+          "target_type": "FriendAll",
+          "hp_multiplier": "0.07",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30021,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "is_duplicate": "false",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003420,
+    "SkillId": 100342,
+    "Slot": 0,
+    "Name": "ダメージ強化",
+    "Description": "追加で敵全体に<color=#009cff>1000%</color>(<color=#009cff>2000%</color>)のダメージ\n(自分のライフが最大値のとき)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10003,
+        "Values": {
+          "damage": "10",
+          "damage_count": "1",
+          "trigger": "SelfHpRateBellow",
+          "trigger_value": "1.00",
+          "effect_trigger": "None",
+          "effect_trigger_value": "0",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 10003,
+        "Values": {
+          "damage": "(10 + 10)",
+          "damage_count": "1",
+          "trigger": "SelfHpRateOver",
+          "trigger_value": "1.00",
+          "effect_trigger": "None",
+          "effect_trigger_value": "0",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003421,
+    "SkillId": 100342,
+    "Slot": 1,
+    "Name": "ダメージ+デバフ追加",
+    "Description": "追加で敵全体に<color=#009cff>800%</color>のダメージ\n敵全体にSP耐性<color=#009cff>-15%</color>、スキル耐性<color=#009cff>-15%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "8",
+          "damage_count": "1",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.15",
+          "debuff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.15",
+          "debuff_time": "30",
+          "trigger_id": "3",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003820,
+    "SkillId": 100382,
+    "Slot": 0,
+    "Name": "ダメージ+デバフ強化",
+    "Description": "追加で敵単体に<color=#009cff>800%</color>のダメージ\n敵単体にSP耐性<color=#009cff>-20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10001,
+        "Values": {
+          "damage": "8",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "None",
+          "special_damage_resist_down": "0.2",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91003821,
+    "SkillId": 100382,
+    "Slot": 1,
+    "Name": "自己強化",
+    "Description": "自分のSP<color=#ff0078>+20</color>、パワー<color=#ff0078>+20%</color>(最大<color=#ff0078>+60%</color>)(90秒)\n(使用するたびにパワー+20%)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "SelfTarget",
+          "formulas": "20",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "effect_trigger": "None",
+          "effect_trigger_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30002,
+        "Values": {
+          "target_type": "SelfTarget",
+          "atk_up": "({SpecialSkillUsedCount:3} * 0.2)",
+          "buff_time": "90",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91004020,
+    "SkillId": 100402,
+    "Slot": 0,
+    "Name": "スキルダメージアップ",
+    "Description": "味方全体にスキルダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30008,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91004021,
+    "SkillId": 100402,
+    "Slot": 1,
+    "Name": "バフデバフ強化",
+    "Description": "敵単体にSP耐性<color=#009cff>-20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "EnemyFrontOne",
+          "special_damage_resist_down": "0.2",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 91004220,
+    "SkillId": 100422,
+    "Slot": 0,
+    "Name": "SP耐性ダウン・れじぇくろ支援",
+    "Description": "敵全体にSP耐性<color=#009cff>-7%</color>(30秒)\n味方れじぇくろキャラのSPダメージ<color=#ff0078>+20%</color>(30秒)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 40012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.07",
+          "debuff_time": "30",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 35009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.2",
+          "buff_time": "30",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000220,
+    "SkillId": 200022,
+    "Slot": 0,
+    "Name": "ヒール・神姫支援",
+    "Description": "追加で味方全体にライフ最大値の<color=#ff0078>12%</color>を回復\n味方神姫キャラのSP上昇量<color=#ff0078>+5%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 20000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "({TargetMaxHp} * 0.12)",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30006",
+          "target_type": "FriendAll",
+          "status": "SkillTakeSp",
+          "formulas": "0.05",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000320,
+    "SkillId": 200032,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-5%</color>、SP上昇量<color=#009cff>-4%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.05",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 43006,
+        "Values": {
+          "target_type": "EnemyAll",
+          "sp_multiplier_down": "0.04",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000720,
+    "SkillId": 200072,
+    "Slot": 0,
+    "Name": "バフ強化",
+    "Description": "味方全体にパワー<color=#ff0078>+6%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33002,
+        "Values": {
+          "target_type": "FriendAll",
+          "atk_up": "0.06",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000721,
+    "SkillId": 200072,
+    "Slot": 1,
+    "Name": "追風付与",
+    "Description": "味方前衛に<color=#ff0078>追風</color>を1つ付与し、スキルダメージ<color=#ff0078>+9%</color>\n<color=#a0a0a0>【追風】追風の数だけスキルダメージ+20％(最大200％)、月属性キャラはさらにパワー+3％(最大30％)追風の数だけ増加量が増える</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 50009,
+        "Values": {
+          "target_type": "FriendFront",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 33008,
+        "Values": {
+          "target_type": "FriendFront",
+          "skill_damage_up": "0.09",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000820,
+    "SkillId": 200082,
+    "Slot": 0,
+    "Name": "威力強化",
+    "Description": "追加で敵全体に合計パワーの<color=#009cff>300%</color>のダメージ\n味方全体のデバフを4つ解除",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10006,
+        "Values": {
+          "formulas": "{FriendTotalCurrentPower} * 3.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30014,
+        "Values": {
+          "target_type": "FriendAll",
+          "debuff_remove_count": "4",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000821,
+    "SkillId": 200082,
+    "Slot": 1,
+    "Name": "単体パワー+追加",
+    "Description": "追加で敵全体に合計パワーの<color=#009cff>150%</color>のダメージ\n最もパワーの高い味方にパワー<color=#ff0078>+8%</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10006,
+        "Values": {
+          "formulas": "{FriendTotalCurrentPower} * 1.5",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 33002,
+        "Values": {
+          "target_type": "FriendMaxPower",
+          "atk_up": "0.08",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92000920,
+    "SkillId": 200092,
+    "Slot": 0,
+    "Name": "追撃・あやらぶ支援",
+    "Description": "追加で敵単体に合計パワーの<color=#009cff>200%</color>のダメージ\n味方あやらぶキャラのSP<color=#ff0078>+7</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "7",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10006,
+        "Values": {
+          "formulas": "{FriendTotalCurrentPower} * 2.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001020,
+    "SkillId": 200102,
+    "Slot": 0,
+    "Name": "追撃・UNITIA・テクロノス支援",
+    "Description": "追加で敵全体に合計パワーの<color=#009cff>200%</color>のダメージ\n味方UNITIA・テクロノスキャラのSP<color=#ff0078>+7</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10000,
+        "Values": {
+          "target_type": "EnemyAll",
+          "formulas": "{FriendTotalCurrentPower} * 2.0",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "damage_count": "1",
+          "cri_percent": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "7",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001120,
+    "SkillId": 200112,
+    "Slot": 0,
+    "Name": "れじぇくろ支援",
+    "Description": "味方れじぇくろキャラにパワー<color=#ff0078>+4%</color>、デバフを2つ解除",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33018,
+        "Values": {
+          "target_type": "FriendAll",
+          "atk_up": "0.04",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0"
+        }
+      },
+      {
+        "EffectBundleId": 32014,
+        "Values": {
+          "target_type": "FriendAll",
+          "debuff_remove_count": "2",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001320,
+    "SkillId": 200132,
+    "Slot": 0,
+    "Name": "威力強化",
+    "Description": "追加で敵全体に合計パワーの<color=#009cff>500%</color>(<color=#009cff>600%</color>)のダメージ\n(敵が1体のとき)",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10006,
+        "Values": {
+          "formulas": "{FriendTotalCurrentPower} * 5.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "8"
+        }
+      },
+      {
+        "EffectBundleId": 10000,
+        "Values": {
+          "target_type": "EnemyAll",
+          "formulas": "{FriendTotalCurrentPower} * 1.0",
+          "trigger": "EnemyCountUnder",
+          "trigger_value": "1",
+          "condition": "None",
+          "condition_value": "0",
+          "damage_count": "1",
+          "cri_percent": "0",
+          "trigger_id": "1",
+          "trigger_index": "8"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001321,
+    "SkillId": 200132,
+    "Slot": 1,
+    "Name": "追撃・SPチャージ",
+    "Description": "追加で敵全体に合計パワーの<color=#009cff>200%</color>のダメージ\n最もパワーが高い味方のSP<color=#ff0078>+15</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10006,
+        "Values": {
+          "formulas": "{FriendTotalCurrentPower} * 2.0",
+          "damage_count": "1",
+          "trigger_id": "1",
+          "trigger_index": "8"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendMaxPower",
+          "formulas": "15",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "8"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001420,
+    "SkillId": 200142,
+    "Slot": 0,
+    "Name": "れじぇくろ支援",
+    "Description": "味方れじぇくろキャラのスキルダメージ<color=#ff0078>+5%</color>、デバフを1つ解除",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30008",
+          "target_type": "FriendAll",
+          "status": "SkillDamage",
+          "formulas": "0.05",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 32014,
+        "Values": {
+          "target_type": "FriendAll",
+          "debuff_remove_count": "1",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001520,
+    "SkillId": 200152,
+    "Slot": 0,
+    "Name": "神姫支援",
+    "Description": "味方神姫キャラのSPダメージ<color=#ff0078>+5%</color>、SP<color=#ff0078>+4</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30009",
+          "target_type": "FriendAll",
+          "status": "SpecialDamage",
+          "formulas": "0.05",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "4",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesKamihime",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001720,
+    "SkillId": 200172,
+    "Slot": 0,
+    "Name": "あやらぶ支援",
+    "Description": "味方あやらぶキャラのSP上昇量<color=#ff0078>+6%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30006",
+          "target_type": "FriendAll",
+          "status": "SkillTakeSp",
+          "formulas": "0.06",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001920,
+    "SkillId": 200192,
+    "Slot": 0,
+    "Name": "圧迫追加",
+    "Description": "敵全体に圧迫を追加で1つ付与し、SP上昇量<color=#009cff>-2%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 60002,
+        "Values": {
+          "target_type": "EnemyAll",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 43006,
+        "Values": {
+          "target_type": "EnemyAll",
+          "sp_multiplier_down": "0.02",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92001921,
+    "SkillId": 200192,
+    "Slot": 1,
+    "Name": "スキル耐性デバフ＆CT速度バフ",
+    "Description": "敵前衛にスキル耐性<color=#009cff>-4%</color>\n味方前衛にCT速度<color=#ff0078>+3%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyFrontAll",
+          "skill_damage_resist_down": "0.04",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 33024,
+        "Values": {
+          "target_type": "FriendFront",
+          "skill_speed_up": "0.03",
+          "buff_time": "0",
+          "effect_trigger": "None",
+          "effect_trigger_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002020,
+    "SkillId": 200202,
+    "Slot": 0,
+    "Name": "あやらぶ支援",
+    "Description": "味方あやらぶキャラのSPダメージ<color=#ff0078>+7%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30009",
+          "target_type": "FriendAll",
+          "status": "SpecialDamage",
+          "formulas": "0.07",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002120,
+    "SkillId": 200212,
+    "Slot": 0,
+    "Name": "SP耐性ダウン",
+    "Description": "敵全体にSP耐性<color=#009cff>-5%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.05",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002320,
+    "SkillId": 200232,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-7%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.07",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002620,
+    "SkillId": 200262,
+    "Slot": 0,
+    "Name": "ヒール・れじぇくろ支援",
+    "Description": "追加で味方全体にライフ最大値の<color=#ff0078>12%</color>を回復\n味方れじぇくろキャラのスキルダメージ<color=#ff0078>+6%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 20000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "({TargetMaxHp} * 0.12)",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30008",
+          "target_type": "FriendAll",
+          "status": "SkillDamage",
+          "formulas": "0.06",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002720,
+    "SkillId": 200272,
+    "Slot": 0,
+    "Name": "あやらぶ支援",
+    "Description": "味方あやらぶキャラのスキル耐性<color=#ff0078>+4%</color>、SP耐性<color=#ff0078>+4%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30011",
+          "target_type": "FriendAll",
+          "status": "SkillDamageResist",
+          "formulas": "0.04",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30012",
+          "target_type": "FriendAll",
+          "status": "SpecialDamageResist",
+          "formulas": "0.04",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002820,
+    "SkillId": 200282,
+    "Slot": 0,
+    "Name": "SPダメージダウン",
+    "Description": "敵全体にSPダメージ<color=#009cff>-4%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43009,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_down": "0.04",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92002920,
+    "SkillId": 200292,
+    "Slot": 0,
+    "Name": "れじぇくろ支援",
+    "Description": "味方れじぇくろキャラは3秒毎にライフ最大値の<color=#ff0078>3%</color>を回復(18秒)",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 23002,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "{TargetHpMax} * 0.03",
+          "interval": "3",
+          "buff_time": "18",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesLegekuro",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003020,
+    "SkillId": 200302,
+    "Slot": 0,
+    "Name": "束縛追加",
+    "Description": "敵全体に束縛を追加で1つ付与(60秒)し、バフを4つ解除",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 60005,
+        "Values": {
+          "target_type": "EnemyAll",
+          "debuff_time": "60",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40014,
+        "Values": {
+          "target_type": "EnemyAll",
+          "buff_remove_count": "4",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003021,
+    "SkillId": 200302,
+    "Slot": 1,
+    "Name": "SP耐性デバフ強化",
+    "Description": "敵全体にSP耐性<color=#009cff>-3%</color>(最大<color=#009cff>-15%</color>)\n(雪属性の味方の数だけSP耐性-1%)",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.03 + {SnowCharacterCount} * 0.01",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003120,
+    "SkillId": 200312,
+    "Slot": 0,
+    "Name": "パワー+追加",
+    "Description": "味方全体にパワー<color=#ff0078>+6%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33002,
+        "Values": {
+          "target_type": "FriendAll",
+          "atk_up": "0.06",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003121,
+    "SkillId": 200312,
+    "Slot": 1,
+    "Name": "SP再生",
+    "Description": "味方全体は3秒毎にSP<color=#ff0078>+2</color>を回復(21秒)",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 21002,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "2",
+          "interval": "3",
+          "buff_time": "21",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003220,
+    "SkillId": 200322,
+    "Slot": 0,
+    "Name": "UNITIA・テクロノス支援",
+    "Description": "味方UNITIA・テクロノスキャラにSP<color=#ff0078>+15</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 21000,
+        "Values": {
+          "target_type": "FriendAll",
+          "formulas": "15",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003320,
+    "SkillId": 200332,
+    "Slot": 0,
+    "Name": "追撃・UNITIA・テクロノス支援",
+    "Description": "追加で敵前衛に合計パワーの<color=#009cff>250%</color>のダメージ\n味方UNITIA・テクロノスキャラのSP上昇量<color=#ff0078>+4%</color>",
+    "BeforeEffects": [],
+    "InvokeEffects": [
+      {
+        "EffectBundleId": 10000,
+        "Values": {
+          "target_type": "EnemyFrontAll",
+          "formulas": "{FriendTotalCurrentPower} * 2.5",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "None",
+          "condition_value": "0",
+          "damage_count": "1",
+          "cri_percent": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30006",
+          "target_type": "FriendAll",
+          "status": "SkillTakeSp",
+          "formulas": "0.04",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesOther",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003420,
+    "SkillId": 200342,
+    "Slot": 0,
+    "Name": "SP耐性ダウン",
+    "Description": "敵全体にSP耐性<color=#009cff>-6%</color>、バフを2つ解除",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.06",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 40014,
+        "Values": {
+          "target_type": "EnemyAll",
+          "buff_remove_count": "2",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003520,
+    "SkillId": 200352,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-7%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.07",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003820,
+    "SkillId": 200382,
+    "Slot": 0,
+    "Name": "魅惑強化",
+    "Description": "敵前衛に魅惑を付与",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 60001,
+        "Values": {
+          "target_type": "EnemyFrontAll",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003821,
+    "SkillId": 200382,
+    "Slot": 1,
+    "Name": "スキル耐性ダウン・パワーアップ",
+    "Description": "敵全体にスキル耐性<color=#009cff>-4%</color>\n最もパワーが高い味方のパワー<color=#ff0078>+7%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.04",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      },
+      {
+        "EffectBundleId": 33002,
+        "Values": {
+          "target_type": "FriendMaxPower",
+          "atk_up": "0.07",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92003920,
+    "SkillId": 200392,
+    "Slot": 0,
+    "Name": "スキル耐性ダウン",
+    "Description": "敵全体にスキル耐性<color=#009cff>-7%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.07",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004020,
+    "SkillId": 200402,
+    "Slot": 0,
+    "Name": "やる気追加",
+    "Description": "味方前衛にやる気を追加で1つ付与",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 50002,
+        "Values": {
+          "target_type": "FriendFront",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004021,
+    "SkillId": 200402,
+    "Slot": 1,
+    "Name": "バフ追加",
+    "Description": "味方全体にSPダメージ<color=#ff0078>+9%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33009,
+        "Values": {
+          "target_type": "FriendAll",
+          "special_damage_up": "0.09",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004120,
+    "SkillId": 200412,
+    "Slot": 0,
+    "Name": "SP耐性-強化",
+    "Description": "敵全体にSP耐性<color=#009cff>-5%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43012,
+        "Values": {
+          "target_type": "EnemyAll",
+          "special_damage_resist_down": "0.05",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004121,
+    "SkillId": 200412,
+    "Slot": 1,
+    "Name": "スキル耐性-追加",
+    "Description": "敵全体にスキル耐性-6%(最大<color=#009cff>-12%</color>)(編成中の花属性キャラクターの数だけスキル耐性-0.5%)",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 43011,
+        "Values": {
+          "target_type": "EnemyAll",
+          "skill_damage_resist_down": "0.06 + {FlowerCharacterCount} * 0.005",
+          "debuff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004220,
+    "SkillId": 200422,
+    "Slot": 0,
+    "Name": "スキルダメージ+強化",
+    "Description": "味方全体にスキルダメージ<color=#ff0078>+10%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33008,
+        "Values": {
+          "target_type": "FriendAll",
+          "skill_damage_up": "0.1",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004221,
+    "SkillId": 200422,
+    "Slot": 1,
+    "Name": "シールド付与",
+    "Description": "味方前衛にライフの<color=#ff0078>25%</color>のシールドを付与",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 33016,
+        "Values": {
+          "target_type": "FriendFront",
+          "shield": "0.25",
+          "buff_time": "0",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  },
+  {
+    "Id": 92004620,
+    "SkillId": 200462,
+    "Slot": 0,
+    "Name": "あやらぶ支援",
+    "Description": "味方あやらぶキャラのCT速度<color=#ff0078>+6%</color>",
+    "BeforeEffects": [
+      {
+        "EffectBundleId": 30000,
+        "Values": {
+          "icon_id": "30018",
+          "target_type": "FriendAll",
+          "status": "SkillSpeed",
+          "formulas": "0.06",
+          "trigger": "None",
+          "trigger_value": "0",
+          "condition": "CharacterSeriesAyakashi",
+          "condition_value": "0",
+          "buff_time": "0",
+          "buff_count": "0",
+          "is_duplicate": "true",
+          "trigger_id": "1",
+          "trigger_index": "0"
+        }
+      }
+    ],
+    "InvokeEffects": [],
+    "AfterEffects": [],
+    "AfterMotionEffects": []
+  }
+]
