@@ -316,7 +316,7 @@ class AbyssDownloader:
                 if ext in file_name:
                     file_name = file_name.split(ext)[0] + ext
                     break
-            dest_path = os.path.join("downloads", file_name)
+            dest_path = os.path.join("Assets", file_name)
 
             try:
                 ok = self.download_file(url, dest_path, expected_size=size)
@@ -423,7 +423,7 @@ class AbyssDownloader:
                 if ext in file_name:
                     file_name = file_name.split(ext)[0] + ext
                     break
-            dest_path = os.path.join("downloads", file_name)
+            dest_path = os.path.join("Assets", file_name)
 
             if dest_path not in seen_dest_paths:
                 seen_dest_paths.add(dest_path)
